@@ -18,6 +18,8 @@ const columns = [items.slice(0, midpoint), items.slice(midpoint)].map((column, c
 );
 const exploreLabel: string = d.exploreLabel || '';
 const exploreUrl: string = d.exploreUrl || '';
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : exploreUrl;
 ---
 
 <section id="faq" class="scroll-mt-24 bg-[#f7f3ed] pt-20 pb-10 md:pt-28 md:pb-12" aria-labelledby="faq-heading">
@@ -56,7 +58,7 @@ const exploreUrl: string = d.exploreUrl || '';
 
     {exploreLabel && exploreUrl && (
       <div class="mt-8 flex justify-center">
-        <a href={exploreUrl} class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B7355] underline decoration-[#8B7355]/30 underline-offset-4 transition-colors duration-300 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37]">
+        <a href={exploreHref} class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B7355] underline decoration-[#8B7355]/30 underline-offset-4 transition-colors duration-300 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37]">
           {exploreLabel}
           <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
