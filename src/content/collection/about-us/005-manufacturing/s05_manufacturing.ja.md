@@ -17,7 +17,7 @@ s05_manufacturing:
     - "丁番、ねじ、金属部品"
     - "レンズ"
   videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a2c1129a0e544789cbda7b2/main.mp4"
-  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster.webp"
+  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster-0030.webp"
   videoTitle: "工場の現場"
   videoDuration: "0:44"
   videoCaption: "深セン市竜崗区にあるKssmi工場内。"

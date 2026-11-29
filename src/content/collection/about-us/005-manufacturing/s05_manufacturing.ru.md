@@ -17,7 +17,7 @@ s05_manufacturing:
     - "Шарниры, винты и металлические детали"
     - "Линзы"
   videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a2c1129a0e544789cbda7b2/main.mp4"
-  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster.webp"
+  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster-0030.webp"
   videoTitle: "Производственный цех"
   videoDuration: "0:44"
   videoCaption: "Внутри фабрики Kssmi в Лунгане, Шэньчжэнь."

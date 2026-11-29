@@ -17,7 +17,7 @@ s05_manufacturing:
     - "힌지, 나사, 금속 부품"
     - "렌즈"
   videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a2c1129a0e544789cbda7b2/main.mp4"
-  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster.webp"
+  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster-0030.webp"
   videoTitle: "공장 현장"
   videoDuration: "0:44"
   videoCaption: "선전 룽강에 위치한 Kssmi 공장 내부."

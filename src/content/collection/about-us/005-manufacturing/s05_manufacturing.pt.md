@@ -17,7 +17,7 @@ s05_manufacturing:
     - "Dobradiças, parafusos e componentes metálicos"
     - "Lentes"
   videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a2c1129a0e544789cbda7b2/main.mp4"
-  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster.webp"
+  posterImage: "/media/collection/about/005-manufacturing/005-manufacturing-video-poster-0030.webp"
   videoTitle: "Chão de fábrica"
   videoDuration: "0:44"
   videoCaption: "Dentro da fábrica da Kssmi em Longgang, Shenzhen."
