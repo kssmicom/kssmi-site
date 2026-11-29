@@ -1,0 +1,60 @@
+---
+import { getEntry } from 'astro:content';
+import SectionHeader from './SectionHeader.astro';
+
+const { lang = 'en' } = Astro.props as { lang?: string };
+
+const entry =
+  (await getEntry('collection', `contact/002-brief/contact-brief.${lang}`)) ??
+  (await getEntry('collection', 'contact/002-brief/contact-brief.en'));
+const d = entry?.data?.contact_brief as any;
+
+if (!d) return;
+
+const items: Array<{ number?: string; title?: string; detail?: string }> = d.items || [];
+---
+
+<section id="contact-brief" class="bg-[#faf8f4] py-20 md:py-28" aria-labelledby="contact-brief-heading">
+  <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
+    <SectionHeader
+      eyebrow={d.eyebrow}
+      heading={d.heading}
+      intro={d.intro}
+      headingId="contact-brief-heading"
+    />
+
+    <div class="mt-12 grid gap-10 lg:grid-cols-12 lg:items-start">
+      <ol class="divide-y divide-stone-200 border-y border-stone-200 pr-12 md:pr-0 lg:col-span-7">
+        {items.map((item) => (
+          <li class="flex gap-5 py-6 sm:gap-7">
+            <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#C9A66B]/40 bg-white text-[10px] font-bold text-[#8B7355]">
+              {item.number}
+            </span>
+            <div class="min-w-0">
+              <h3 class="text-lg font-bold leading-snug text-[#3B2F26]">{item.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-stone-600 md:text-base">{item.detail}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+
+      <aside class="lg:col-span-5">
+        <div class="rounded-3xl bg-[#2F221B] py-7 pl-7 pr-12 text-white md:py-9 md:pl-9 md:pr-9">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#E0C48F]">{d.noteTitle}</p>
+          <p class="mt-4 text-xl font-semibold leading-relaxed text-white md:text-2xl">{d.noteText}</p>
+          {d.cta && (
+            <a
+              href={d.ctaUrl || '#contact-inquiry'}
+              class="group mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A66B] px-6 py-3.5 text-sm font-semibold text-[#24170F] transition-colors duration-300 hover:bg-[#D8B77F] active:bg-[#D8B77F] focus-visible:bg-[#D8B77F] focus-within:bg-[#D8B77F]"
+            >
+              {d.cta}
+              <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          )}
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

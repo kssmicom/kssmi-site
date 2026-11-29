@@ -1,12 +1,12 @@
 ---
 /**
- * Contact Page - Multi-language
- * URL: /{lang}/contact/
+ * Contact Page.
  *
- * Composes section components:
- *   - src/components/collection/contact/S01_FirstScreen.astro
- *
- * Meta + SEO are read from src/content/collection/contact/contact.{lang}.md
+ * English uses the new section architecture under
+ * src/content/collection/contact/001-… through 005-….
+ * Other languages keep the existing first-screen placeholder until their
+ * sections are translated. The page stays noindex until the full language
+ * matrix is ready.
  */
 
 import Layout from '../../layouts/Layout.astro';
@@ -14,23 +14,53 @@ import { getEntry } from 'astro:content';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import S01_FirstScreen from '../../components/collection/contact/S01_FirstScreen.astro';
+import ContactHero from '../../components/collection/contact/ContactHero.astro';
+import ContactBrief from '../../components/collection/contact/ContactBrief.astro';
+import ContactVisit from '../../components/collection/contact/ContactVisit.astro';
+import ContactProcess from '../../components/collection/contact/ContactProcess.astro';
+import ContactFAQ from '../../components/collection/contact/ContactFAQ.astro';
+import InquiryFormLazy from '../../components/InquiryFormLazy.astro';
 
-const { lang } = Astro.props;
+const { lang = 'en' } = Astro.props as { lang?: string };
 const isRTL = lang === 'ar';
+const isEnglish = lang === 'en';
 
-// SEO meta only — first-screen content is handled by S01_FirstScreen.
 const entry = await getEntry('collection', `contact/contact.${lang}`);
 const data = entry?.data as any;
 
-const seoTitle = data?.seoTitle || "Contact Kssmi Eyewear | OEM/ODM Eyewear Manufacturer";
-const seoDescription = data?.seoDescription || "Get in touch with Kssmi Eyewear for OEM/ODM eyewear manufacturing. Reach our sales team for quotes, samples, and global partnership inquiries.";
+const seoTitle = data?.seoTitle || 'Contact Kssmi | Custom Eyewear Factory in Shenzhen';
+const seoDescription = data?.seoDescription || 'Talk to Kssmi about a custom eyewear project. Send a sketch, reference or tech pack; we reply within one business day with a realistic next step.';
+const seoKeywords = data?.seoKeywords || undefined;
+const ogImage = data?.ogImage || undefined;
 ---
 
-<Layout title={seoTitle} description={seoDescription} lang={lang} noindex={true}>
+<Layout
+  title={seoTitle}
+  description={seoDescription}
+  keywords={seoKeywords}
+  image={ogImage}
+  lang={lang}
+  noindex={true}
+>
   <Header lang={lang} />
 
   <main id="main-content" tabindex="-1" dir={isRTL ? 'rtl' : 'ltr'}>
-    <S01_FirstScreen lang={lang} />
+    {isEnglish ? (
+      <>
+        <ContactHero lang={lang} />
+        <ContactBrief lang={lang} />
+
+        <div id="contact-inquiry" class="scroll-mt-24">
+          <InquiryFormLazy lang={lang} source="contact_page" productUrl="/contact/" />
+        </div>
+
+        <ContactVisit lang={lang} />
+        <ContactProcess lang={lang} />
+        <ContactFAQ lang={lang} />
+      </>
+    ) : (
+      <S01_FirstScreen lang={lang} />
+    )}
   </main>
 
   <Footer lang={lang} />
