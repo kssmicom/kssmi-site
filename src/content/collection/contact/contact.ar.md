@@ -3,6 +3,8 @@ lang: ar
 slug: "contact"
 fileType: "page"
 title: "اتصل بنا"
-seoTitle: "اتصل بنا | Kssmi لل eyewear - شركة تصنيع OEM/ODM"
-seoDescription: "تواصل مع Kssmi لل eyewear لتصنيع النظارات OEM/ODM. فريقنا متاح للاقتباسات والعينات والشراكات العالمية."
+seoTitle: "تواصل مع Kssmi | مصنع نظارات مخصصة في شنتشن"
+seoDescription: "تحدّث مع Kssmi حول مشروع نظارات مخصصة. أرسل رسمًا تخطيطيًا أو مرجعًا أو ملفًا فنيًا؛ ونرد خلال يوم عمل واحد بخطوة تالية واقعية."
+seoKeywords: "تواصل مع Kssmi, مصنع نظارات مخصصة في شنتشن, استفسار نظارات OEM ODM, زيارة مصنع النظارات"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

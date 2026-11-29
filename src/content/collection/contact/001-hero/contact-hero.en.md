@@ -17,6 +17,8 @@ contact_hero:
   email: "sales@kssmi.com"
   phoneDisplay: "+86 135 1053 2553"
   phoneHref: "+8613510532553"
+  emailLabel: "Email"
+  phoneLabel: "Phone"
   whatsappLabel: "WhatsApp"
   whatsappUrl: "https://wa.me/8613510532553"
   addressLine: "Longgang, Shenzhen, China"

@@ -3,21 +3,20 @@ import { getEntry } from 'astro:content';
 
 const { lang = 'en' } = Astro.props as { lang?: string };
 
-const entry =
-  (await getEntry('collection', `contact/001-hero/contact-hero.${lang}`)) ??
-  (await getEntry('collection', 'contact/001-hero/contact-hero.en'));
+const entry = await getEntry('collection', `contact/001-hero/contact-hero.${lang}`);
 const d = entry?.data?.contact_hero as any;
 
-if (!d) return;
+if (!d) throw new Error(`Missing contact hero data for ${lang}`);
 
 const phoneHref = d.phoneHref ? `tel:${d.phoneHref}` : '#';
+const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
 ---
 
 <section
   id="contact-hero"
   class="relative isolate overflow-hidden bg-[#160d08]"
   aria-labelledby="contact-hero-title"
-  dir="ltr"
+  dir={lang === 'ar' ? 'rtl' : 'ltr'}
 >
   {d.image && (
     <img
@@ -65,7 +64,7 @@ const phoneHref = d.phoneHref ? `tel:${d.phoneHref}` : '#';
           </p>
         )}
 
-        <div class="mt-9 flex flex-col gap-3 pr-12 sm:flex-row sm:flex-wrap sm:pr-0">
+        <div class="mt-9 flex flex-col gap-3 pe-12 sm:flex-row sm:flex-wrap sm:pe-0">
           {d.primaryCta && (
             <a
               href={d.primaryCtaUrl || '#contact-inquiry'}
@@ -96,14 +95,14 @@ const phoneHref = d.phoneHref ? `tel:${d.phoneHref}` : '#';
         </div>
 
         {d.responseNote && (
-          <p class="mt-5 pr-12 text-xs font-medium uppercase tracking-[0.14em] text-stone-300/75 sm:pr-0">
+          <p class="mt-5 pe-12 text-xs font-medium uppercase tracking-[0.14em] text-stone-300/75 sm:pe-0">
             {d.responseNote}
           </p>
         )}
       </div>
 
       <aside class="lg:col-span-5">
-        <div class="rounded-3xl border border-white/15 bg-white/10 py-6 pl-6 pr-12 shadow-2xl shadow-black/20 backdrop-blur-md md:py-8 md:pl-8 md:pr-8">
+        <div class="rounded-3xl border border-white/15 bg-white/10 py-6 ps-6 pe-12 shadow-2xl shadow-black/20 backdrop-blur-md md:py-8 md:ps-8 md:pe-8">
           <p class="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#E0C48F]">{d.directTitle || 'Direct line'}</p>
 
           <div class="mt-5 flex items-start justify-between gap-4 border-b border-white/15 pb-5">
@@ -127,8 +126,8 @@ const phoneHref = d.phoneHref ? `tel:${d.phoneHref}` : '#';
                 </svg>
               </span>
               <span class="min-w-0">
-                <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-stone-400">Email</span>
-                <span class="mt-0.5 block break-all text-sm font-medium text-white group-hover:text-[#F1E3C8] group-active:text-[#F1E3C8] group-focus-visible:text-[#F1E3C8] group-focus-within:text-[#F1E3C8]">{d.email}</span>
+                <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-stone-400">{d.emailLabel || 'Email'}</span>
+                <span class="mt-0.5 block break-all text-sm font-medium text-white group-hover:text-[#F1E3C8] group-active:text-[#F1E3C8] group-focus-visible:text-[#F1E3C8] group-focus-within:text-[#F1E3C8]">{emailDisplay}</span>
               </span>
             </a>
 
@@ -161,7 +160,7 @@ const phoneHref = d.phoneHref ? `tel:${d.phoneHref}` : '#';
                 </svg>
               </span>
               <span class="min-w-0">
-                <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-stone-400">Phone</span>
+                <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-stone-400">{d.phoneLabel || 'Phone'}</span>
                 <span class="mt-0.5 block text-sm font-medium text-white group-hover:text-[#F1E3C8] group-active:text-[#F1E3C8] group-focus-visible:text-[#F1E3C8] group-focus-within:text-[#F1E3C8]">{d.phoneDisplay}</span>
               </span>
             </a>

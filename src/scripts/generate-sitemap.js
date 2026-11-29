@@ -89,14 +89,14 @@ const coreSourceMap = {
   '':            'index.astro',
   'faq':         'faq.astro',
   'about-us':    'about-us.astro',
+  'contact':     'contact.astro',
   'quote':       'quote.astro',
   'terms-privacy': 'terms-privacy.astro',
   'product':     'product/index.astro',
 };
-// contact, search, blog and eyewear render with noindex, so they are not listed:
-// a sitemap must only contain canonical, indexable URLs. Add a page back here when
-// its noindex is removed (scripts/validate-seo-output.mjs fails the build if a
-// listed page is noindex).
+// search, blog and eyewear render with noindex, so they are not listed: a sitemap
+// must only contain canonical, indexable URLs. Add a page back here when its noindex
+// is removed (scripts/validate-seo-output.mjs fails the build if a listed page is noindex).
 
 // Canonical customization landing pages across all 17 languages (excluding pagination /2/, /3/).
 const getCustomizationRoutes = () => {
@@ -180,6 +180,7 @@ locales.forEach(lang => {
     { slug: '', route: '' },
     { slug: 'faq', route: 'faq' },
     { slug: 'about-us', route: 'about-us' },
+    { slug: 'contact', route: 'contact' },
     { slug: 'quote', route: 'quote' },
     { slug: 'terms-privacy', route: 'terms-privacy' },
     { slug: 'product', route: 'product' },
@@ -197,6 +198,9 @@ locales.forEach(lang => {
     }
     if (d.slug === 'about-us') {
       extraDates.push(langContentDate('src/content/collection/about-us', lang));
+    }
+    if (d.slug === 'contact') {
+      extraDates.push(langContentDate('src/content/collection/contact', lang));
     }
     if (d.slug === 'terms-privacy') {
       extraDates.push(langContentDate('src/content/collection/terms-privacy', lang));

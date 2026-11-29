@@ -3,6 +3,8 @@ lang: tg
 slug: "contact"
 fileType: "page"
 title: "Тамос"
-seoTitle: "Тамос | Kssmi Eyewear - Истеҳсолкунандаи OEM/ODM"
-seoDescription: "Бо Kssmi Eyewear барои истеҳсоли айнакҳои OEM/ODM тамос гиред. Дастаи мо барои нархномаҳо, намунаҳо ва шарикии ҷаҳонӣ дастрас аст."
+seoTitle: "Тамос бо Kssmi | Корхонаи айнаксозӣ дар Shenzhen"
+seoDescription: "Дар бораи лоиҳаи айнаки фармоишӣ бо Kssmi сӯҳбат кунед. Эскиз, намуна ё бастаи техникӣ фиристед; мо дар давоми як рӯзи корӣ бо қадами навбатии воқеӣ ҷавоб медиҳем."
+seoKeywords: "тамос бо Kssmi, истеҳсолкунандаи айнаки фармоишӣ дар Shenzhen, дархости OEM ODM айнак, боздиди корхонаи айнак"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

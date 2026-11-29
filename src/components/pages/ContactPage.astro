@@ -2,18 +2,16 @@
 /**
  * Contact Page.
  *
- * English uses the new section architecture under
+ * All 17 languages render the new section architecture under
  * src/content/collection/contact/001-… through 005-….
- * Other languages keep the existing first-screen placeholder until their
- * sections are translated. The page stays noindex until the full language
- * matrix is ready.
+ * The page is indexable now that the full language matrix and sitemap entries
+ * exist.
  */
 
 import Layout from '../../layouts/Layout.astro';
 import { getEntry } from 'astro:content';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import S01_FirstScreen from '../../components/collection/contact/S01_FirstScreen.astro';
 import ContactHero from '../../components/collection/contact/ContactHero.astro';
 import ContactBrief from '../../components/collection/contact/ContactBrief.astro';
 import ContactVisit from '../../components/collection/contact/ContactVisit.astro';
@@ -23,7 +21,7 @@ import InquiryFormLazy from '../../components/InquiryFormLazy.astro';
 
 const { lang = 'en' } = Astro.props as { lang?: string };
 const isRTL = lang === 'ar';
-const isEnglish = lang === 'en';
+const prefix = lang === 'en' ? '' : `/${lang}`;
 
 const entry = await getEntry('collection', `contact/contact.${lang}`);
 const data = entry?.data as any;
@@ -40,27 +38,21 @@ const ogImage = data?.ogImage || undefined;
   keywords={seoKeywords}
   image={ogImage}
   lang={lang}
-  noindex={true}
+  noindex={false}
 >
   <Header lang={lang} />
 
   <main id="main-content" tabindex="-1" dir={isRTL ? 'rtl' : 'ltr'}>
-    {isEnglish ? (
-      <>
-        <ContactHero lang={lang} />
-        <ContactBrief lang={lang} />
+    <ContactHero lang={lang} />
+    <ContactBrief lang={lang} />
 
-        <div id="contact-inquiry" class="scroll-mt-24">
-          <InquiryFormLazy lang={lang} source="contact_page" productUrl="/contact/" />
-        </div>
+    <div id="contact-inquiry" class="scroll-mt-24">
+      <InquiryFormLazy lang={lang} source="contact_page" productUrl={`${prefix}/contact/`} />
+    </div>
 
-        <ContactVisit lang={lang} />
-        <ContactProcess lang={lang} />
-        <ContactFAQ lang={lang} />
-      </>
-    ) : (
-      <S01_FirstScreen lang={lang} />
-    )}
+    <ContactVisit lang={lang} />
+    <ContactProcess lang={lang} />
+    <ContactFAQ lang={lang} />
   </main>
 
   <Footer lang={lang} />
