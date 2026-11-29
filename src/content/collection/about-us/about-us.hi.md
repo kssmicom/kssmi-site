@@ -1,8 +1,9 @@
 ---
-lang: hi
+lang: "hi"
 slug: "about-us"
 title: "हमारे बारे में"
-seoTitle: "हमारे बारे में | यीटियन eyewear - प्रिसिजन मैन्युफैक्चरिंग विशेषज्ञ"
-seoDescription: "यीटियन eyewear की 20 साल की history, हमारी विशेष टाइटेनियम और acetate production lines, और zero-defect quality assurance के प्रति हमारी प्रतिबद्धता के बारे में जानें।"
-seoKeywords: "eyewear निर्माता, acetate sunglasses फैक्ट्री, प्रिसिजन फ्रेम manufacturing, OEM ODM eyewear चीन"
+seoTitle: "Kssmi | 2003 से शेन्ज़ेन में कस्टम चश्मा और सनग्लास निर्माता"
+seoDescription: "2003 से शेन्ज़ेन में कस्टम सनग्लास और ऑप्टिकल फ्रेम का निर्माण, लगभग 200 कर्मचारी, प्रति माह 100,000 जोड़ों की क्षमता, इन-हाउस इंजीनियरिंग और 100% निरीक्षण।"
+seoKeywords: "कस्टम चश्मा निर्माता, शेन्ज़ेन OEM चश्मा फैक्ट्री, ODM सनग्लास निर्माता, प्राइवेट लेबल चश्मा, कस्टम ऑप्टिकल फ्रेम, चश्मा फैक्ट्री चीन"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

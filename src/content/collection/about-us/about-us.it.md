@@ -1,8 +1,9 @@
 ---
-lang: it
+lang: "it"
 slug: "about-us"
-title: "Chi Siamo"
-seoTitle: "Chi Siamo | Kssmi Occhialeria - Esperto di Produzione di Precisione"
-seoDescription: "Scopri i 20 anni di storia di Kssmi Eyewear, le nostre linee specializzate in titanio e acetato, e il nostro impegno per l'assicurazione di qualita zero-difetti."
-seoKeywords: "fabbrica occhiali, produttore occhiali da sole acetato, produzione montature precisione, OEM ODM occhialeria Cina"
+title: "Chi siamo"
+seoTitle: "Chi è Kssmi | Produttore di occhiali su misura a Shenzhen"
+seoDescription: "Occhiali da sole e montature ottiche su misura da Shenzhen dal 2003: circa 200 persone, 100.000 paia al mese, progettazione interna e controllo al 100%."
+seoKeywords: "produttore occhiali su misura, fabbrica occhiali OEM Shenzhen, produttore occhiali da sole ODM, occhiali private label, montature ottiche personalizzate"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

@@ -1,8 +1,9 @@
 ---
-lang: jv
+lang: "jv"
 slug: "about-us"
-title: "Tentang Kami"
-seoTitle: "Tentang Kami | Kssmi Eyewear - Pakar Manufaktur Presisi"
-seoDescription: "Mbekami babagan sejarah 20 taun Kssmi Eyewear, lini produksi titanium lan asetat khusus, lan komitmene kanggo quality assurance零-defect."
-seoKeywords: "eyewear manufacturer, asetat sunglasses factory, precision frame manufacturing, OEM ODM eyewear China"
+title: "Babagan Kita"
+seoTitle: "Babagan Kssmi | Pabrik Kaca Mata Custom ing Shenzhen"
+seoDescription: "Kaca mata srengéngé lan pigura optik custom saking Shenzhen wiwit 2003: 200 karyawan, kapasitas 100,000 pasang saben wulan, rékayasa internal, pamriksan 100%."
+seoKeywords: "produsen kaca mata custom, pabrik kaca mata OEM Shenzhen, produsen kaca mata srengéngé ODM, kaca mata private label, pigura optik custom"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

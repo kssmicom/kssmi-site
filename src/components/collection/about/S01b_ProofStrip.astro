@@ -1,0 +1,33 @@
+---
+import { getEntry } from 'astro:content';
+import VideoPlayer from './VideoPlayer.astro';
+
+const { lang = 'en' } = Astro.props as { lang?: string };
+
+const entry =
+  (await getEntry('collection', `about-us/001-hero/s01_hero.${lang}`)) ??
+  (await getEntry('collection', 'about-us/001-hero/s01_hero.en'));
+const d = entry?.data?.s01_hero as any;
+
+if (!d) return;
+
+const proofVideos: Array<{ title: string; duration?: string; url: string; poster?: string }> = d.proofVideos || [];
+---
+
+<section id="watch" class="scroll-mt-24 border-b border-stone-200 bg-[#f7f3ed] py-10 md:py-12" aria-labelledby="watch-heading">
+  <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
+    <div class="max-w-3xl">
+      <p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8B7355]">
+        <span class="h-px w-8 bg-[#C9A66B]" aria-hidden="true"></span>
+        {d.proofEyebrow}
+      </p>
+      <h2 id="watch-heading" class="mt-3 text-2xl font-bold leading-tight text-[#3B2F26] md:text-3xl">{d.proofHeading}</h2>
+      <p class="mt-2 text-sm leading-relaxed text-stone-600">{d.proofText}</p>
+    </div>
+    <div class="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
+      {proofVideos.map((video) => (
+        <VideoPlayer src={video.url} poster={video.poster} title={video.title} duration={video.duration} />
+      ))}
+    </div>
+  </div>
+</section>

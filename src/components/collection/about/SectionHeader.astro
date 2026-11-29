@@ -1,0 +1,62 @@
+---
+interface Props {
+  eyebrow?: string;
+  heading: string;
+  intro?: string;
+  align?: 'left' | 'center';
+  theme?: 'light' | 'dark';
+  headingId?: string;
+}
+
+const {
+  eyebrow,
+  heading,
+  intro,
+  align = 'left',
+  theme = 'light',
+  headingId,
+} = Astro.props;
+
+const centered = align === 'center';
+const dark = theme === 'dark';
+---
+
+<div class:list={['max-w-3xl', centered && 'mx-auto text-center']}>
+  {eyebrow && (
+    <div class:list={['mb-4 flex items-center gap-3', centered && 'justify-center']}>
+      <span
+        class:list={['h-px w-8', dark ? 'bg-[#C9A66B]' : 'bg-[#B49A6E]']}
+        aria-hidden="true"
+      ></span>
+      <span
+        class:list={[
+          'text-[11px] font-semibold uppercase tracking-[0.22em]',
+          dark ? 'text-[#E0C48F]' : 'text-[#8B7355]',
+        ]}
+      >
+        {eyebrow}
+      </span>
+    </div>
+  )}
+
+  <h2
+    id={headingId}
+    class:list={[
+      'text-3xl font-bold leading-[1.12] tracking-tight md:text-4xl lg:text-[2.65rem]',
+      dark ? 'text-white' : 'text-[#3B2F26]',
+    ]}
+  >
+    {heading}
+  </h2>
+
+  {intro && (
+    <p
+      class:list={[
+        'mt-5 text-base leading-relaxed md:text-lg',
+        dark ? 'text-stone-300' : 'text-stone-600',
+      ]}
+    >
+      {intro}
+    </p>
+  )}
+</div>

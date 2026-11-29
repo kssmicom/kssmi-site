@@ -1,8 +1,9 @@
 ---
-lang: ja
+lang: "ja"
 slug: "about-us"
-title: "私たちについて"
-seoTitle: "私たちについて | 乙天アイウェア - 精密製造のエキスパート"
-seoDescription: "乙天アイウェアの20年の歴史、チタンとアセテート専門生产线、以及zero-defect品質保証への取り組みについてをご覧ください。"
-seoKeywords: "アイウェア製造者、アセテートサングラス工場、精密フレーム製造、OEM ODM 中国アイウェア"
+title: "会社概要"
+seoTitle: "Kssmiについて | 深センのカスタムアイウェア工場、2003年創業、OEM/ODM対応"
+seoDescription: "2003年創業、深セン拠点のカスタムアイウェア工場です。サングラスと光学フレームを、約200名の体制と月産10万本の能力で、社内設計から出荷前100%検査まで一貫して製造します。"
+seoKeywords: "カスタムアイウェアメーカー,深セン アイウェア工場,OEM サングラス,ODM サングラス製造,プライベートブランド アイウェア,カスタム光学フレーム"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

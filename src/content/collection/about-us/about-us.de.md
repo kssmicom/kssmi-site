@@ -1,8 +1,9 @@
 ---
-lang: de
+lang: "de"
 slug: "about-us"
 title: "Über uns"
-seoTitle: "Über uns | Kssmi Eyewear - Präzisionsfertigungsexperte"
-seoDescription: "Erfahren Sie mehr über die 20-jährige Geschichte von Kssmi Eyewear, unsere spezialisierten Titan- und Acetat-Produktionslinien und unser Engagement für eine nullfehler-Qualitätssicherung."
-seoKeywords: "Brillenhersteller, Acetat-Sonnenbrillen-Fabrik, Präzisionsrahmenfertigung, OEM ODM Brillen China"
+seoTitle: "Kssmi | Brillenhersteller für Sonderanfertigungen in Shenzhen"
+seoDescription: "Seit 2003 fertigt Kssmi in Shenzhen Sonnenbrillen und optische Fassungen nach Maß: 200 Mitarbeitende, 100.000 Paar pro Monat, eigene Entwicklung, 100 % Prüfung."
+seoKeywords: "Brillenhersteller Sonderanfertigung, OEM-Brillenfabrik Shenzhen, ODM-Sonnenbrillenhersteller, Private-Label-Brillen, optische Fassungen nach Maß"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

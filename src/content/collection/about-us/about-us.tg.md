@@ -1,8 +1,9 @@
 ---
-lang: tg
+lang: "tg"
 slug: "about-us"
 title: "Дар бораи мо"
-seoTitle: "Дар бораи мо | Kssmi Eyewear - Коршиноси истеҳсоли ҳассос"
-seoDescription: "Оид ба таърихи 20-солаи Kssmi Eyewear, хатҳои истеҳсоли титан ва ацетатӣ, ва ҳ commitment ба кафолатнокии сифати бе нуқсон."
-seoKeywords: "eyewear manufacturer, acetate sunglasses factory, precision frame manufacturing, OEM ODM eyewear China"
+seoTitle: "Дар бораи Kssmi | Истеҳсолкунандаи айнаки фармоишӣ дар Шэньчжэнь"
+seoDescription: "Айнакҳои офтобӣ ва чорчӯбаҳои оптикии фармоишӣ аз Шэньчжэнь аз соли 2003: тақрибан 200 корманд, иқтидори моҳонаи 100,000 ҷуфт, тарҳрезии дохилӣ ва тафтиши 100%."
+seoKeywords: "истеҳсолкунандаи айнаки фармоишӣ, корхонаи айнаки OEM дар Шэньчжэнь, истеҳсолкунандаи айнаки офтобии ODM, айнаки private label, чорчӯбаи оптикии фармоишӣ"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

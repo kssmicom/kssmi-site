@@ -1,0 +1,120 @@
+---
+import { getEntry } from 'astro:content';
+import SectionHeader from './SectionHeader.astro';
+import VideoPlayer from './VideoPlayer.astro';
+
+const { lang = 'en' } = Astro.props as { lang?: string };
+const entry =
+  (await getEntry('collection', `about-us/005-manufacturing/s05_manufacturing.${lang}`)) ??
+  (await getEntry('collection', 'about-us/005-manufacturing/s05_manufacturing.en'));
+const d = entry?.data?.s05_manufacturing as any;
+
+if (!d) return;
+
+const inHouseItems: string[] = d.inHouseItems || [];
+const sourcedItems: string[] = d.sourcedItems || [];
+const processSteps: Array<{ number?: string; title?: string; description?: string; videoTitle?: string; videoDuration?: string; videoUrl?: string; videoPoster?: string }> = d.processSteps || [];
+const processVideos = processSteps.filter((step) => step.videoUrl && step.videoPoster);
+const exploreLabel: string = d.exploreLabel || '';
+const exploreUrl: string = d.exploreUrl || '';
+---
+
+<section id="manufacturing" class="scroll-mt-24 bg-[#f7f3ed] py-20 md:py-28" aria-labelledby="manufacturing-heading">
+  <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
+    <SectionHeader
+      eyebrow={d.eyebrow}
+      heading={d.heading}
+      intro={d.intro}
+      headingId="manufacturing-heading"
+    />
+
+    <div class="mt-12 grid gap-8 lg:grid-cols-12 lg:items-start">
+      <div class="lg:col-span-7">
+        {d.videoUrl && (
+          <VideoPlayer
+            src={d.videoUrl}
+            poster={d.posterImage}
+            title={d.videoTitle || 'Factory floor'}
+            duration={d.videoDuration || '0:44'}
+          />
+        )}
+        {d.videoCaption && <p class="mt-3 text-xs leading-relaxed text-stone-500">{d.videoCaption}</p>}
+
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-3xl border border-stone-200 bg-white p-6 md:p-8">
+          <h3 class="text-sm font-semibold uppercase tracking-[0.18em] text-[#8B7355]">{d.inHouseTitle}</h3>
+          <ul class="mt-5 space-y-3.5">
+            {inHouseItems.map((item) => (
+              <li class="flex gap-3 text-sm leading-relaxed text-stone-700">
+                <svg class="mt-0.5 h-4 w-4 shrink-0 text-[#5D4E37]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 13l4 4L19 7" />
+                </svg>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="mt-5 rounded-3xl border border-stone-200 bg-[#faf8f4] p-6 md:p-8">
+          <h3 class="text-sm font-semibold uppercase tracking-[0.18em] text-[#8B7355]">{d.sourcedTitle}</h3>
+          <ul class="mt-5 space-y-3.5">
+            {sourcedItems.map((item) => (
+              <li class="flex gap-3 text-sm leading-relaxed text-stone-700">
+                <svg class="mt-0.5 h-4 w-4 shrink-0 text-[#C9A66B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    {processSteps.length > 0 && (
+      <div class="mt-14 border-t border-stone-200 pt-10">
+        <div class="max-w-3xl">
+          <h3 class="text-2xl font-bold leading-tight text-[#3B2F26] md:text-3xl">{d.processTitle}</h3>
+          {d.processNote && <p class="mt-3 text-sm leading-relaxed text-stone-600 md:text-base">{d.processNote}</p>}
+        </div>
+        <div class="mt-8 grid gap-5 md:grid-cols-2">
+          {processSteps.map((step) => (
+            <div class="rounded-2xl border border-stone-200 bg-white p-6">
+              <div class="flex items-start gap-4">
+                <span class="text-3xl font-bold leading-none text-[#E3D2B3]">{step.number}</span>
+                <div class="min-w-0">
+                  <h4 class="text-base font-bold leading-snug text-[#3B2F26]">{step.title}</h4>
+                  <p class="mt-2 text-sm leading-relaxed text-stone-600">{step.description}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {processVideos.length > 0 && (
+      <div class="mt-10">
+        <h3 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8B7355]">{d.processFilmsLabel || 'Process films'}</h3>
+        <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {processVideos.map((step) => (
+            <VideoPlayer src={step.videoUrl || ''} poster={step.videoPoster} title={step.videoTitle || step.title || 'Process film'} duration={step.videoDuration} />
+          ))}
+        </div>
+      </div>
+    )}
+
+    {d.closing && (
+      <p class="mt-10 max-w-4xl text-sm leading-relaxed text-stone-600 md:text-base">{d.closing}</p>
+    )}
+
+    {exploreLabel && exploreUrl && (
+      <a href={exploreUrl} class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B7355] underline decoration-[#8B7355]/30 underline-offset-4 transition-colors duration-300 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37]">
+        {exploreLabel}
+        <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </a>
+    )}
+  </div>
+</section>

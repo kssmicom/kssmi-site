@@ -1,0 +1,115 @@
+---
+import { getEntry } from 'astro:content';
+
+const { lang = 'en' } = Astro.props as { lang?: string };
+const prefix = lang === 'en' ? '' : `/${lang}`;
+
+const entry =
+  (await getEntry('collection', `about-us/001-hero/s01_hero.${lang}`)) ??
+  (await getEntry('collection', 'about-us/001-hero/s01_hero.en'));
+const d = entry?.data?.s01_hero as any;
+
+if (!d) return;
+
+const stats: Array<{ value?: string; label?: string }> = d.stats || [];
+
+const toHref = (url?: string) => {
+  if (!url) return '#';
+  if (url.startsWith('http') || url.startsWith('mailto:') || url.startsWith('#')) return url;
+  return `${prefix}${url}`;
+};
+
+const primaryHref = toHref(d.primaryCtaUrl);
+const secondaryHref = toHref(d.secondaryCtaUrl);
+---
+
+<section
+  id="about-hero"
+  class="relative isolate overflow-hidden bg-[#160d08]"
+  aria-labelledby="about-hero-title"
+  dir="ltr"
+>
+  {d.image && (
+    <img
+      src={d.image}
+      alt={d.imageAlt || ''}
+      class="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+    />
+  )}
+
+  <div
+    class="absolute inset-0 -z-10 bg-gradient-to-r from-[#120a06]/95 via-[#1b1009]/85 to-[#1b1009]/35"
+    aria-hidden="true"
+  ></div>
+  <div
+    class="absolute inset-x-0 bottom-0 -z-10 h-56 bg-gradient-to-t from-[#120a06] via-[#120a06]/70 to-transparent"
+    aria-hidden="true"
+  ></div>
+
+  <div class="relative mx-auto w-[95%] max-w-[1860px] px-4 pb-14 pt-16 md:pb-20 md:pt-24 lg:w-[92%] lg:px-0 2xl:w-[87%]">
+    <div class="max-w-3xl">
+      {d.eyebrow && (
+        <p class="mb-5 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#E0C48F]">
+          <span class="h-px w-8 bg-[#C9A66B]" aria-hidden="true"></span>
+          {d.eyebrow}
+        </p>
+      )}
+
+      <h1
+        id="about-hero-title"
+        class="text-4xl font-bold leading-[1.04] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl"
+      >
+        <span class="block">{d.titleLine1}</span>
+        <span class="mt-2 block text-[#E8C98F]">{d.titleLine2}</span>
+      </h1>
+
+      {d.description && (
+        <p class="mt-6 max-w-2xl text-base leading-relaxed text-stone-200/90 md:text-lg">
+          {d.description}
+        </p>
+      )}
+
+      <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        {d.primaryCta && (
+          <a
+            href={primaryHref}
+            class="group inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A66B] px-7 py-3.5 text-sm font-semibold text-[#24170F] shadow-lg shadow-black/20 transition-colors duration-300 hover:bg-[#D8B77F] active:bg-[#D8B77F] focus-visible:bg-[#D8B77F] focus-within:bg-[#D8B77F]"
+          >
+            {d.primaryCta}
+            <svg class="h-4 w-4 transition-transform duration-300 rtl:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        )}
+
+        {d.secondaryCta && (
+          <a
+            href={secondaryHref}
+            class="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-colors duration-300 hover:bg-white/10 active:bg-white/10 focus-visible:bg-white/10 focus-within:bg-white/10"
+          >
+            {d.secondaryCta}
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </a>
+        )}
+      </div>
+    </div>
+
+    {stats.length > 0 && (
+      <div class="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-white/15 pt-8 md:mt-20 md:grid-cols-4">
+        {stats.map((stat) => (
+          <div>
+            <p class="text-3xl font-bold tracking-tight text-white md:text-4xl">{stat.value}</p>
+            <p class="mt-2 max-w-[12rem] text-xs leading-relaxed text-stone-300/80">{stat.label}</p>
+          </div>
+        ))}
+      </div>
+    )}
+  </div>
+</section>

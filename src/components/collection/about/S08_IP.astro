@@ -1,0 +1,81 @@
+---
+import { getEntry } from 'astro:content';
+import SectionHeader from './SectionHeader.astro';
+
+const { lang = 'en' } = Astro.props as { lang?: string };
+const entry =
+  (await getEntry('collection', `about-us/008-ip/s08_ip.${lang}`)) ??
+  (await getEntry('collection', 'about-us/008-ip/s08_ip.en'));
+const d = entry?.data?.s08_ip as any;
+
+if (!d) return;
+
+const cards: Array<{ title?: string; description?: string }> = d.cards || [];
+
+const icons = [
+  'M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z',
+  'M7 3h7l4 4v14H7V3zm7 0v5h5M10 13h6M10 17h6',
+  'M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6 1.4 1.4 6-6a4 4 0 0 0 5.4-5.4l-2.1 2.1-1.4-1.4 2.1-2.1z',
+  'M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.2A10 10 0 0 1 12 5c5 0 9 4.5 9 7a11 11 0 0 1-2.2 3.3M6.2 6.2A11 11 0 0 0 3 12c0 2.5 4 7 9 7a10 10 0 0 0 4.1-.9',
+  'M12 3l9 5-9 5-9-5 9-5zM3 12l9 5 9-5M3 16l9 5 9-5',
+];
+---
+
+<section id="ip" class="scroll-mt-24 bg-white py-20 md:py-28" aria-labelledby="ip-heading">
+  <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
+    <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <div>
+        <SectionHeader
+          eyebrow={d.eyebrow}
+          heading={d.heading}
+          intro={d.intro}
+          headingId="ip-heading"
+        />
+
+        {d.legalNote && (
+          <p class="mt-6 rounded-xl border border-[#C9A66B]/30 bg-[#faf8f4] p-4 text-xs leading-relaxed text-stone-600">
+            {d.legalNote}
+          </p>
+        )}
+
+        {d.resourceUrl && (
+          <div class="mt-4 rounded-xl border border-stone-200 bg-white p-5">
+            <h3 class="text-sm font-bold leading-snug text-[#3B2F26]">{d.resourceTitle}</h3>
+            <p class="mt-2 text-xs leading-relaxed text-stone-600">{d.resourceText}</p>
+            <a
+              href={d.resourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[#5D4E37] transition-colors duration-300 hover:text-[#8B7355] active:text-[#8B7355] focus-visible:text-[#8B7355] focus-within:text-[#8B7355]"
+            >
+              {d.resourceLabel}
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        )}
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        {cards.map((card, index) => (
+          <div class:list={['rounded-2xl border border-stone-200 bg-[#faf8f4] p-6', index === cards.length - 1 && cards.length % 2 === 1 && 'sm:col-span-2']}>
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#5D4E37] text-[#F1E3C8]">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d={icons[index % icons.length]} />
+              </svg>
+            </span>
+            <h3 class="mt-4 text-base font-bold leading-snug text-[#3B2F26]">{card.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-stone-600">{card.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    {d.closing && (
+      <p class="mt-12 max-w-4xl text-xl font-semibold leading-relaxed text-[#3B2F26] md:text-2xl">
+        {d.closing}
+      </p>
+    )}
+  </div>
+</section>

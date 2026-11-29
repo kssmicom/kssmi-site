@@ -1,8 +1,9 @@
 ---
-lang: es
+lang: "es"
 slug: "about-us"
-title: "Sobre Nosotros"
-seoTitle: "Sobre Nosotros | Kssmi Eyewear - Experto en Fabricacion de Precision"
-seoDescription: "Conozca los 20 anos de historia de Kssmi Eyewear, nuestras lineas especializadas en titanio y acetato, y nuestro compromiso con el aseguramiento de calidad zero defectos."
-seoKeywords: "fabricante de gafas, fabrica de gafas de sol de acetato, fabricacion de monturas de precision, OEM ODM gafas China"
+title: "Sobre nosotros"
+seoTitle: "Sobre Kssmi | Fabricante de gafas personalizadas en Shenzhen"
+seoDescription: "Gafas de sol y monturas ópticas personalizadas desde Shenzhen desde 2003: unas 200 personas, 100.000 pares al mes, ingeniería propia e inspección del 100%."
+seoKeywords: "fabricante de gafas personalizadas, fábrica de gafas OEM en Shenzhen, fabricante de gafas de sol ODM, gafas de marca privada, monturas ópticas personalizadas"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

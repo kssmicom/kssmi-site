@@ -1,8 +1,9 @@
 ---
-lang: zh
+lang: "zh"
 slug: "about-us"
-title: "关于我们 - 可米"
-seoTitle: "中国高端眼镜和太阳镜制造商 | 可米"
-seoDescription: "可米是您的眼镜OEM/ODM合作伙伴，提供Mazzucchelli板材、钛金属等优质材料。工厂直营，MOQ灵活，国际认证。"
-seoKeywords: "眼镜制造商,太阳镜OEM,深圳眼镜厂,私牌眼镜,板材镜架,钛金属眼镜"
+title: "关于我们"
+seoTitle: "可米 | 深圳定制太阳镜与光学镜架OEM/ODM工厂，2003年至今"
+seoDescription: "可米自2003年在深圳生产定制太阳镜与光学镜架，约200名员工，月产能约10万副，自建工程团队，出货前100%全检，长期服务欧洲与北美品牌。"
+seoKeywords: "定制眼镜制造商,深圳眼镜OEM工厂,太阳镜ODM制造商,私牌眼镜,定制光学镜架"
+ogImage: "/media/collection/about/001-hero/001-hero-factory-og.webp"
 ---

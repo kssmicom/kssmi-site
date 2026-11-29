@@ -1,0 +1,109 @@
+---
+interface Props {
+  src: string;
+  poster?: string;
+  title: string;
+  duration?: string;
+  tone?: 'light' | 'dark';
+  dim?: boolean;
+}
+
+const { src, poster, title, duration, tone = 'light', dim = false } = Astro.props;
+---
+
+<figure
+  class:list={[
+    'overflow-hidden rounded-2xl border',
+    tone === 'dark' ? 'border-white/10 bg-white/5' : 'border-stone-200 bg-white',
+  ]}
+>
+  <div class="relative aspect-video bg-black" data-video-stage>
+    <button
+      type="button"
+      class="group relative block h-full w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white/80"
+      data-video-play
+      data-src={src}
+      data-poster={poster}
+      data-title={title}
+      data-dim={dim ? '1' : undefined}
+      aria-label={`Play video: ${title}`}
+    >
+      {poster ? (
+        <img
+          src={poster}
+          alt=""
+          class="h-full w-full object-contain"
+          width="640"
+          height="360"
+          loading="lazy"
+          decoding="async"
+        />
+      ) : (
+        <span class="block h-full w-full bg-gradient-to-br from-stone-800 to-stone-950"></span>
+      )}
+      {dim && <span class="pointer-events-none absolute inset-0 bg-black/30" aria-hidden="true"></span>}
+      <span class:list={['pointer-events-none absolute inset-0 flex items-center justify-center', dim ? 'bg-transparent' : 'bg-black/15']}>
+        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/20 text-white shadow-2xl shadow-black/30 backdrop-blur-md sm:h-12 sm:w-12 lg:h-16 lg:w-16">
+          <svg class="ml-0.5 h-4 w-4 drop-shadow-md sm:h-5 sm:w-5 lg:h-6 lg:w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+        </span>
+      </span>
+    </button>
+  </div>
+  <figcaption class="flex flex-col gap-1 px-3 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:px-4 sm:py-3">
+    <span class:list={['min-w-0 text-[13px] font-semibold leading-snug sm:text-sm', tone === 'dark' ? 'text-white' : 'text-[#3B2F26]']}>{title}</span>
+    {duration && (
+      <span class:list={['shrink-0 text-[10px] font-medium', tone === 'dark' ? 'text-stone-400' : 'text-stone-500']}>{duration}</span>
+    )}
+  </figcaption>
+</figure>
+
+<script>
+  if (!(window as any).__kssmiVideoFacadeReady) {
+    (window as any).__kssmiVideoFacadeReady = true;
+
+    const pauseOthers = (current: HTMLVideoElement) => {
+      document.querySelectorAll('video').forEach((video) => {
+        if (video !== current && !video.paused) video.pause();
+      });
+    };
+
+    document.addEventListener(
+      'play',
+      (event) => {
+        if (event.target instanceof HTMLVideoElement) pauseOthers(event.target);
+      },
+      true,
+    );
+
+    document.addEventListener('click', (event) => {
+      const button = (event.target as Element | null)?.closest('[data-video-play]') as HTMLButtonElement | null;
+      if (!button) return;
+
+      const stage = button.closest('[data-video-stage]') as HTMLElement | null;
+      const src = button.dataset.src;
+      if (!stage || !src) return;
+
+      document.querySelectorAll('video').forEach((video) => video.pause());
+
+      const video = document.createElement('video');
+      video.src = src;
+      if (button.dataset.poster) video.poster = button.dataset.poster;
+      video.controls = true;
+      video.autoplay = true;
+      video.preload = 'auto';
+      video.setAttribute('playsinline', '');
+      video.setAttribute('aria-label', button.dataset.title || 'Video');
+      video.className = 'h-full w-full object-contain';
+      stage.replaceChildren(video);
+      if (button.dataset.dim === '1') {
+        const mask = document.createElement('span');
+        mask.className = 'pointer-events-none absolute inset-0 z-10 bg-black/30';
+        mask.setAttribute('aria-hidden', 'true');
+        stage.appendChild(mask);
+      }
+      video.play().catch(() => {});
+    });
+  }
+</script>
