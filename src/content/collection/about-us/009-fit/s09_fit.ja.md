@@ -15,7 +15,7 @@ s09_fit:
     - "1本だけ欲しい、ドロップシッピング用データだけ欲しい、あるいは生産計画のないサンプルだけを求めるバイヤー。"
     - "試作を飛ばして直接量産したいバイヤー。"
     - "数量が素材または構造の最小ロットに満たないバイヤー。"
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Kssmi工場のCNC加工機"
   visitImageCaption: "深セン市竜崗区の工場でのCNC加工。見学は事前予約制です。"
   marketsTitle: "市場"

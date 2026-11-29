@@ -15,7 +15,7 @@ s09_fit:
     - "Pembeli yang memerlukan sepasang sahaja, suapan dropshipping, atau sampel tanpa rancangan pengeluaran."
     - "Pembeli yang mahu melangkau pensampelan dan terus ke pengeluaran pukal."
     - "Pembeli yang kuantitinya tidak mencapai minimum bahan atau struktur."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Mesin CNC di lantai kilang Kssmi"
   visitImageCaption: "Pemesinan CNC di lantai kilang di Longgang, Shenzhen. Lawatan diatur dengan temu janji."
   marketsTitle: "Pasaran"

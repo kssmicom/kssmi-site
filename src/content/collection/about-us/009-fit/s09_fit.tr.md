@@ -15,7 +15,7 @@ s09_fit:
     - "Tek bir çift, dropshipping beslemesi veya üretim planı olmayan numune isteyen alıcılar."
     - "Numune aşamasını atlayıp doğrudan seri üretime geçmek isteyen alıcılar."
     - "Hacmi malzeme veya konstrüksiyon minimumunu karşılamayan alıcılar."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Kssmi fabrika sahasındaki CNC makinesi"
   visitImageCaption: "Longgang, Shenzhen'deki fabrika sahasında CNC işleme. Ziyaretler randevuyla düzenlenir."
   marketsTitle: "Pazarlar"

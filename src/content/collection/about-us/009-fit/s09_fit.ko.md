@@ -15,7 +15,7 @@ s09_fit:
     - "한 쌍만 필요로 하는 경우, 드롭쉬핑 피드가 필요한 경우, 생산 계획 없이 샘플만 원하는 경우."
     - "샘플링을 생략하고 바로 양산을 원하는 구매자."
     - "물량이 소재 또는 구조 최소 수량에 미치지 못하는 구매자."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Kssmi 공장 현장의 CNC 장비"
   visitImageCaption: "선전 룽강 공장 현장의 CNC 가공. 방문은 예약제로 진행됩니다."
   marketsTitle: "시장"

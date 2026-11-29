@@ -15,7 +15,7 @@ s09_fit:
     - "Panuku ingkang mbetahaken setunggal pasang, feed dropshipping, utawi sampel tanpa rencana produksi."
     - "Panuku ingkang badhe nglangkungi sampling lan langsung dhateng produksi massal."
     - "Panuku ingkang volumeipun boten saged nyukupi minimal bahan utawi konstruksi."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Mesin CNC ing lantai pabrik Kssmi"
   visitImageCaption: "Pamesinan CNC ing lantai pabrik ing Longgang, Shenzhen. Kunjungan dipunatur kanthi janji."
   marketsTitle: "Pasar"

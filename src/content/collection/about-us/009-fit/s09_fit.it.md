@@ -15,7 +15,7 @@ s09_fit:
     - "Acquirenti che hanno bisogno di un solo paio, di un feed per dropshipping o di un campione senza un piano di produzione."
     - "Acquirenti che vogliono saltare la campionatura e passare direttamente alla produzione in serie."
     - "Acquirenti il cui volume non raggiunge il minimo di materiale o di costruzione."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Macchina CNC nel reparto produttivo di Kssmi"
   visitImageCaption: "Lavorazione CNC nel reparto produttivo di Longgang, Shenzhen. Le visite si concordano su appuntamento."
   marketsTitle: "Mercati"

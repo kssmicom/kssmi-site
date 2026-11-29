@@ -15,7 +15,7 @@ s09_fit:
     - "Người mua chỉ cần một đôi, cần nguồn hàng dropshipping, hoặc mẫu không kèm kế hoạch sản xuất."
     - "Người mua muốn bỏ qua làm mẫu và đi thẳng vào sản xuất hàng loạt."
     - "Người mua có sản lượng không đạt mức tối thiểu về vật liệu hoặc kết cấu."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Máy CNC trên sàn nhà máy Kssmi"
   visitImageCaption: "Gia công CNC trên sàn nhà máy tại Longgang, Thâm Quyến. Chuyến thăm theo lịch hẹn."
   marketsTitle: "Thị trường"

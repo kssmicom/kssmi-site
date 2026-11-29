@@ -15,7 +15,7 @@ s09_fit:
     - "只需要一副、需要一件代发数据，或只要样品而没有量产计划的采购方。"
     - "希望跳过打样、直接量产的采购方。"
     - "数量无法达到材质或结构起订量的采购方。"
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "可米工厂车间的CNC设备"
   visitImageCaption: "深圳龙岗工厂车间的CNC加工。参观需提前预约。"
   marketsTitle: "市场"

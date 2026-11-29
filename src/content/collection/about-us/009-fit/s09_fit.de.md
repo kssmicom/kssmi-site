@@ -15,7 +15,7 @@ s09_fit:
     - "Einkäufer, die ein einzelnes Paar, einen Dropshipping-Feed oder ein Muster ohne Produktionsplan brauchen."
     - "Einkäufer, die die Bemusterung überspringen und direkt in die Serie gehen wollen."
     - "Einkäufer, deren Volumen das Material- oder Konstruktionsminimum nicht erreicht."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "CNC-Maschine in der Kssmi-Fertigung"
   visitImageCaption: "CNC-Bearbeitung in der Fertigungshalle in Longgang, Shenzhen. Besuche nach Vereinbarung."
   marketsTitle: "Märkte"

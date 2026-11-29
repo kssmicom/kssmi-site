@@ -15,7 +15,7 @@ s09_fit:
     - "Buyers who need a single pair, a dropshipping feed, or a sample with no production plan."
     - "Buyers who want to skip sampling and go straight to bulk."
     - "Buyers whose volume cannot meet the material or construction minimum."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "CNC machine on the Kssmi factory floor"
   visitImageCaption: "CNC machining on the factory floor in Longgang, Shenzhen. Visits are arranged by appointment."
   marketsTitle: "Markets"

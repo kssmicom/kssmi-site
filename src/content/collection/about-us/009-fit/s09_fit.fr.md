@@ -15,7 +15,7 @@ s09_fit:
     - "Acheteurs ayant besoin d'une seule paire, d'un flux de dropshipping ou d'un échantillon sans plan de production."
     - "Acheteurs qui veulent sauter l'échantillonnage et passer directement à la série."
     - "Acheteurs dont le volume ne peut pas atteindre le minimum de matériau ou de construction."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Machine CNC dans l'atelier Kssmi"
   visitImageCaption: "Usinage CNC dans l'atelier de Longgang, Shenzhen. Les visites se font sur rendez-vous."
   marketsTitle: "Marchés"

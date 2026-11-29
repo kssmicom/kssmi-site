@@ -15,7 +15,7 @@ s09_fit:
     - "Compradores que necesitan un solo par, un feed de dropshipping o una muestra sin plan de producción."
     - "Compradores que quieren saltarse el muestreo e ir directos a la producción en serie."
     - "Compradores cuyo volumen no alcanza el mínimo de material o de construcción."
-  image: "/media/collection/about/009-fit/009-fit-factory.webp"
+  image: "/media/collection/about/009-fit/009-fit-factory-frame-0011.webp"
   imageAlt: "Máquina CNC en la planta de Kssmi"
   visitImageCaption: "Mecanizado CNC en la planta de Longgang, Shenzhen. Las visitas se conciertan con cita previa."
   marketsTitle: "Mercados"
