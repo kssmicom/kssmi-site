@@ -196,6 +196,11 @@ export const CUSTOMIZATION_MS: CustomizationLocaleBundle = {
       "seoDescription": "Pilih daripada 122 rona kanta cermin mata tersuai di Kssmi: kelabu, coklat, hijau, biru, rona fesyen, penyekat cahaya biru dan salutan cermin dalam TAC, CR-39, Nylon serta PC.",
       "heading": "Pilihan Kanta & Contoh Rona",
       "intro": "Layari 122 pilihan kanta hitam, fesyen, bersalut cermin dan penapis cahaya biru. Tersedia dalam TAC terpolarisasi, CR-39, Nylon (PA), Polikarbonat (PC) serta kanta demo optik tanpa preskripsi dengan perlindungan UV400.",
+      "relatedGuide": {
+        "href": "/ms/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Belum pasti bahan, warna atau salutan lensa yang sesuai untuk projek anda? Bandingkan pilihan dalam {anchor}.",
+        "anchor": "panduan perbandingan bahan lensa kami"
+      },
       "quickPills": [
         "Substrat: TAC / CR-39 / Nylon / PC",
         "Perlindungan Standard UV400",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_MS: CustomizationLocaleBundle = {
       "seoDescription": "Terokai 18 warna penyaduran vakum IP/PVD untuk cermin mata titanium dan logam tersuai: emas digilap dan separa kusam, emas mawar, emas Jepun, tembaga antik, perak, gunmetal dan hitam.",
       "heading": "Kemasan Saduran (IP / PVD)",
       "intro": "Pilih daripada 18 tona logam pemendapan vakum IP/PVD merentasi kemasan digilap cermin dan satin separa kusam. Direka khusus untuk titanium, keluli tahan karat, bingkai Monel serta engsel atau pelapik hidung logam yang sepadan.",
+      "relatedGuide": {
+        "href": "/ms/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Sedang merancang warna plating IP/PVD untuk bingkai atau perkakas logo? Lihat cara kemasan selaras dengan penjenamaan dalam {anchor}.",
+        "anchor": "panduan plating dan kemasan logo kami"
+      },
       "quickPills": [
         "Proses: Penyaduran Vakum IP / PVD",
         "Kemasan: Digilap & Separa Kusam",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_MS: CustomizationLocaleBundle = {
       "seoDescription": "Pilih daripada 65 komponen engsel cermin mata ketepatan merentasi siri BC, BD, BS dan BT: diperkukuh, 3/5/7-laras kelihatan, hentian 90°/180° dan engsel penentuan kedudukan.",
       "heading": "Perkakasan Engsel",
       "intro": "Bandingkan 65 komponen engsel mesin ketepatan merentasi empat siri kejuruteraan (BC, BD, BS, BT)—termasuk engsel laras diperkukuh, reka bentuk berivet kelihatan, hentian 90°/180° dan sambungan hadapan Perancis.",
+      "relatedGuide": {
+        "href": "/ms/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Memilih engsel untuk bingkai berjenama sendiri? Lihat cara reka bentuk barrel dan perkakas berjenama digabungkan dalam {anchor}.",
+        "anchor": "panduan penjenamaan dan perkakas tersuai kami"
+      },
       "quickPills": [
         "65 Profil Perkakasan Ketepatan",
         "4 Siri: BC / BD / BS / BT",

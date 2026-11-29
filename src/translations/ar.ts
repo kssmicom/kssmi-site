@@ -182,6 +182,9 @@ export default {
       productsInCategory: "منتج في هذه الفئة",
       // Sidebar CTA
       needCustomSolutions: "تحتاج نظارات مخصصة؟",
+      oemOdmGuideAnchor: "الفرق بين OEM و ODM لعلامات النظارات",
+      frameMaterialsGuideSentence: "تحتار بين إطارات الأسيتات والتيتانيوم وألياف الكربون والمعدن؟ قارن الوزن والمتانة والراحة في {anchor}.",
+      frameMaterialsGuideAnchor: "دليلنا لمقارنة مواد إطارات النظارات",
       oemServices: "نحن نقدم خدمات تصنيع بالتفويض وتصميم وتصنيع بالكامل لعلامتك التجارية.",
       // Certifications
       certificationsTitle: "الشهادات والامتثال",

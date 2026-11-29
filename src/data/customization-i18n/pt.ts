@@ -196,6 +196,11 @@ export const CUSTOMIZATION_PT: CustomizationLocaleBundle = {
       "seoDescription": "Escolha entre 122 tonalidades de lentes personalizadas na Kssmi: cinza, marrom, verde, azul, tons fashion, filtro de luz azul e revestimentos espelhados em TAC, CR-39, Nylon e PC.",
       "heading": "Opções de Lentes e Amostras de Tonalidades",
       "intro": "Explore 122 opções de lentes solares, fashion, espelhadas e com filtro de luz azul. Disponíveis em TAC polarizado, CR-39, Nylon (PA), Policarbonato (PC) e lentes demo ópticas sem grau com proteção UV400.",
+      "relatedGuide": {
+        "href": "/pt/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Não sabe qual material, cor ou tratamento de lentes combina com o seu projeto? Compare as opções em {anchor}.",
+        "anchor": "nosso guia comparativo de materiais de lentes"
+      },
       "quickPills": [
         "Substratos: TAC / CR-39 / Nylon / PC",
         "Proteção Padrão UV400",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_PT: CustomizationLocaleBundle = {
       "seoDescription": "Explore 18 cores de galvanoplastia a vácuo IP/PVD para óculos de titânio e metal: dourado, ouro rosê, ouro japonês, cobre antigo, prata, grafite e preto nos acabamentos polido e semifosco.",
       "heading": "Acabamentos de Galvanoplastia (IP / PVD)",
       "intro": "Escolha entre 18 tons metálicos depositados a vácuo IP/PVD em acabamentos espelhados polidos e acetinados semifoscos. Desenvolvidos para armações de titânio, aço inoxidável, Monel e dobradiças ou plaquetas nasais combinando.",
+      "relatedGuide": {
+        "href": "/pt/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Planeja cores de banho IP/PVD para armações ou ferragens do logo? Veja como coordenar os acabamentos com a marca em {anchor}.",
+        "anchor": "nosso guia de banhos e acabamentos de logo"
+      },
       "quickPills": [
         "Processo: Galvanoplastia a Vácuo IP / PVD",
         "Acabamentos: Polido e Semifosco",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_PT: CustomizationLocaleBundle = {
       "seoDescription": "Selecione entre 65 dobradiças de precisão para óculos nas séries BC, BD, BS e BT: reforçadas, aparentes de 3/5/7 elos, trava 90°/180° e dobradiças de posicionamento.",
       "heading": "Dobradiças",
       "intro": "Compare 65 componentes de dobradiça usinados com precisão em quatro séries de engenharia (BC, BD, BS, BT) — incluindo dobradiças reforçadas, modelos rebitados aparentes, travas 90°/180° e juntas frontais francesas.",
+      "relatedGuide": {
+        "href": "/pt/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Escolhendo dobradiças para uma armação com marca própria? Veja como o design do cano e as ferragens personalizadas se combinam em {anchor}.",
+        "anchor": "nosso guia de branding e ferragens personalizadas"
+      },
       "quickPills": [
         "65 Perfis de Ferragens de Precisão",
         "4 Séries: BC / BD / BS / BT",

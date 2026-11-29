@@ -182,6 +182,9 @@ export default {
       productsInCategory: "prodotti in questa categoria",
       // Sidebar CTA
       needCustomSolutions: "Hai bisogno di occhiali personalizzati?",
+      oemOdmGuideAnchor: "OEM vs ODM per i marchi di occhiali",
+      frameMaterialsGuideSentence: "Indeciso tra montature in acetato, titanio, fibra di carbonio e metallo? Confronta peso, durabilità e comfort nella {anchor}.",
+      frameMaterialsGuideAnchor: "nostra guida comparativa ai materiali delle montature",
       oemServices: "Offriamo servizi completi di Produzione per Conto Terzi e Design e Produzione per il tuo marchio.",
       // Certifications
       certificationsTitle: "Certificazioni e Conformità",

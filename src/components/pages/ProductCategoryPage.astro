@@ -69,6 +69,16 @@ const pt = t.product || {};
 const sidebar = (t as any).sidebar || {};
 const isRTL = lang === 'ar';
 
+// Contextual deep link to the frame-materials guide on the four material
+// category listing pages (acetate / titanium / carbon fiber / metal).
+const FRAME_MATERIAL_GUIDE_SLUGS = ['acetate-sunglasses', 'titanium-sunglasses', 'carbon-fiber-sunglasses', 'metal-sunglasses'];
+const showFrameMaterialsGuide = baseSegment === 'product'
+  && !!categorySlug
+  && FRAME_MATERIAL_GUIDE_SLUGS.includes(categorySlug);
+const frameGuideParts = showFrameMaterialsGuide
+  ? (pt.frameMaterialsGuideSentence || '').split('{anchor}')
+  : null;
+
 const collectionName = baseSegment === 'blog' ? 'blog' : baseSegment === 'eyewear' ? 'feature' : 'products';
 const _allProducts = allProducts.length > 0 ? allProducts : await getCollection(collectionName);
 const langProducts = langProds && langProds.length > 0 ? langProds : _allProducts.filter((p: any) => getProductLang(p) === lang);
@@ -338,6 +348,17 @@ const currentPg = (() => { const segs = Astro.url.pathname.split('/').filter(Boo
                   })()}
                 </span>
               </div>
+
+              {showFrameMaterialsGuide && frameGuideParts && (
+                <p class="mb-3 text-sm text-stone-600 leading-relaxed">
+                  {frameGuideParts[0]}
+                  <a
+                    href={`/${currentPath}blog/eyewear-frame-materials-comparison/`}
+                    class="font-medium text-[#5D4E37] underline decoration-[#8B7355]/50 underline-offset-2 transition-colors hover:text-amber-800 active:text-amber-800 focus-visible:text-amber-800 focus-within:text-amber-800"
+                  >{pt.frameMaterialsGuideAnchor || 'our eyewear frame materials guide'}</a>
+                  {frameGuideParts[1]}
+                </p>
+              )}
 
               <div class="grid grid-cols-2 xl:grid-cols-3 gap-x-4 gap-y-6 xl:gap-x-6 xl:gap-y-10">
                 <slot name="cards" />

@@ -196,6 +196,11 @@ export const CUSTOMIZATION_VI: CustomizationLocaleBundle = {
       "seoDescription": "Chọn từ 122 màu tròng kính tùy chỉnh tại Kssmi: xám, nâu, xanh lá, xanh dương, màu thời trang, chống ánh sáng xanh và tráng gương trên vật liệu TAC, CR-39, Nylon và PC.",
       "heading": "Tùy chọn Tròng kính & Bảng màu",
       "intro": "Khám phá 122 tùy chọn tròng kính mát, màu thời trang, tráng gương và lọc ánh sáng xanh. Hỗ trợ tròng phân cực TAC, CR-39, Nylon (PA), Polycarbonate (PC) và tròng mẫu quang học không độ đạt chuẩn chống tia UV400.",
+      "relatedGuide": {
+        "href": "/vi/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Chưa chắc vật liệu, màu nhuộm hay lớp phủ tròng kính nào phù hợp với dự án? So sánh các lựa chọn trong {anchor}.",
+        "anchor": "cẩm nang so sánh vật liệu tròng kính của chúng tôi"
+      },
       "quickPills": [
         "Chất liệu: TAC / CR-39 / Nylon / PC",
         "Chống tia UV400 tiêu chuẩn",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_VI: CustomizationLocaleBundle = {
       "seoDescription": "Khám phá 18 màu mạ chân không IP/PVD cho gọng kính titan và kim loại tùy chỉnh: vàng bóng và bán mờ, vàng hồng, vàng Nhật, đồng cổ, bạc, xám súng và đen.",
       "heading": "Lớp mạ hoàn thiện (IP / PVD)",
       "intro": "Lựa chọn từ 18 tông kim loại lắng đọng chân không IP/PVD với hai bề mặt bóng gương và bán mờ satin tinh tế. Chế tác chuyên biệt cho gọng Titan, thép không gỉ, Monel cùng bản lề hoặc đệm mũi kim loại đồng bộ.",
+      "relatedGuide": {
+        "href": "/vi/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Đang chọn màu mạ IP/PVD cho gọng hoặc phụ kiện logo? Cách phối giữa bề mặt hoàn thiện và thương hiệu có trong {anchor}.",
+        "anchor": "cẩm nang mạ và hoàn thiện logo của chúng tôi"
+      },
       "quickPills": [
         "Công nghệ: Mạ chân không IP / PVD",
         "Bề mặt: Bóng gương & Bán mờ",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_VI: CustomizationLocaleBundle = {
       "seoDescription": "Chọn từ 65 linh kiện bản lề kính mắt gia công chính xác thuộc dòng BC, BD, BS và BT: bản lề gia cố, bản lề lộ thiên 3/5/7 khớp, bản lề chặn 90°/180° và bản lề định vị.",
       "heading": "Linh kiện Bản lề",
       "intro": "So sánh 65 linh kiện bản lề phay CNC chính xác thuộc bốn dòng kỹ thuật (BC, BD, BS, BT) — bao gồm bản lề nhiều khớp gia cố, bản lề tán đinh lộ thiên, bản lề chặn 90°/180° và khớp nối mặt trước kiểu Pháp.",
+      "relatedGuide": {
+        "href": "/vi/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Đang chọn bản lề cho gọng mang thương hiệu riêng? Cách thiết kế trục bản lề kết hợp phụ kiện thương hiệu có trong {anchor}.",
+        "anchor": "cẩm nang thương hiệu và phụ kiện riêng của chúng tôi"
+      },
       "quickPills": [
         "65 cấu hình linh kiện chính xác",
         "4 dòng: BC / BD / BS / BT",

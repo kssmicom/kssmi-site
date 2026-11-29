@@ -196,6 +196,11 @@ export const CUSTOMIZATION_DE: CustomizationLocaleBundle = {
       "seoDescription": "Wählen Sie aus 122 individuellen Brillenglas-Tönungen bei Kssmi: Grau, Braun, Grün, Blau, Modetönungen, Blaulichtfilter und Verspiegelungen in TAC, CR-39, Nylon und PC.",
       "heading": "Gläseroptionen & Farbmuster",
       "intro": "Entdecken Sie 122 Optionen für Sonnen-, Mode-, verspiegelte und blaulichtfilternde Gläser. Erhältlich in TAC polarisiert, CR-39, Nylon (PA), Polycarbonat (PC) sowie optischen Demogläsern ohne Sehstärke mit UV400-Schutz.",
+      "relatedGuide": {
+        "href": "/de/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Unsicher, welches Linsenmaterial, welche Tönung oder Beschichtung zu Ihrem Projekt passt? Vergleichen Sie die Optionen in {anchor}.",
+        "anchor": "unserem Vergleich der Linsenmaterialien"
+      },
       "quickPills": [
         "Materialien: TAC / CR-39 / Nylon / PC",
         "UV400-Standardschutz",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_DE: CustomizationLocaleBundle = {
       "seoDescription": "Entdecken Sie 18 IP/PVD-Vakuumbeschichtungsfarben für Titan- und Metallbrillen: poliertes und halbmattes Gold, Roségold, Japan-Gold, Antik-Kupfer, Silber, Gunmetal und Schwarz.",
       "heading": "Galvanische Beschichtungen (IP / PVD)",
       "intro": "Wählen Sie aus 18 vakuumgesputterten IP/PVD-Metalltönen in spiegelpolierter oder seidenmatter Ausführung. Entwickelt für Titan, Edelstahl, Monel sowie farblich abgestimmte Metallscharniere und Nasenpolster.",
+      "relatedGuide": {
+        "href": "/de/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Sie planen IP/PVD-Beschichtungsfarben für Fassungen oder Logo-Hardware? Wie Finishes mit dem Branding harmonieren, erfahren Sie in {anchor}.",
+        "anchor": "unserem Ratgeber zu Beschichtung und Logo-Finishes"
+      },
       "quickPills": [
         "Verfahren: IP / PVD-Vakuumbeschichtung",
         "Oberflächen: Poliert & Halbmatt",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_DE: CustomizationLocaleBundle = {
       "seoDescription": "Wählen Sie aus 65 präzisionsgefertigten Brillenscharnieren der Serien BC, BD, BS und BT: verstärkte, sichtbare 3-/5-/7-Rollen-, 90°/180°-Stopp- und Positionierungsscharniere.",
       "heading": "Scharniere",
       "intro": "Vergleichen Sie 65 präzisionsgefräste Scharnierkomponenten aus vier technischen Serien (BC, BD, BS, BT) — darunter verstärkte Rollenscharniere, sichtbare Nietscharniere, 90°/180°-Anschläge und französische Frontscharniere.",
+      "relatedGuide": {
+        "href": "/de/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Scharniere für eine Fassung mit eigenem Logo? Wie Scharnierdesign und gebrandete Hardware zusammenspielen, lesen Sie in {anchor}.",
+        "anchor": "unserem Ratgeber zu Branding & Hardware"
+      },
       "quickPills": [
         "65 Präzisions-Scharnierprofile",
         "4 Serien: BC / BD / BS / BT",

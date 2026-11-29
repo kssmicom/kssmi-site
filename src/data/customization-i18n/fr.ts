@@ -196,6 +196,11 @@ export const CUSTOMIZATION_FR: CustomizationLocaleBundle = {
       "seoDescription": "Choisissez parmi 122 teintes de verres sur mesure chez Kssmi : gris, brun, vert, bleu, teintes mode, filtre lumière bleue et traitements miroir en TAC, CR-39, Nylon et PC.",
       "heading": "Options de Verres & Nuanciers de Teintes",
       "intro": "Parcourez 122 options de verres solaires, mode, miroir et filtre lumière bleue. Disponibles en TAC polarisé, CR-39, Nylon (PA), Polycarbonate (PC) et verres de présentation optiques sans correction, avec protection UV400.",
+      "relatedGuide": {
+        "href": "/fr/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Quel matériau, quelle teinte ou quel traitement de verres choisir pour votre projet ? Comparez les options dans {anchor}.",
+        "anchor": "notre guide comparatif des matériaux de verres"
+      },
       "quickPills": [
         "Substrats : TAC / CR-39 / Nylon / PC",
         "Protection Standard UV400",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_FR: CustomizationLocaleBundle = {
       "seoDescription": "Découvrez 18 teintes de placage sous vide IP/PVD pour montures titane et métal sur mesure : or, or rose, or japonais, cuivre antique, argent, gunmetal et noir en poli ou semi-mat.",
       "heading": "Finitions de Placage (IP / PVD)",
       "intro": "Sélectionnez parmi 18 teintes métalliques déposées sous vide IP/PVD en finition miroir polie ou satinée semi-mate. Conçues pour le titane, l'acier inoxydable, le Monel ainsi que les charnières et plaquettes de nez assorties.",
+      "relatedGuide": {
+        "href": "/fr/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Vous planifiez les coloris IP/PVD des montures ou du hardware du logo ? Découvrez comment coordonner les finitions avec votre marque dans {anchor}.",
+        "anchor": "notre guide des traitements et finitions logo"
+      },
       "quickPills": [
         "Procédé : Placage sous Vide IP / PVD",
         "Finitions : Poli & Semi-Mat",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_FR: CustomizationLocaleBundle = {
       "seoDescription": "Choisissez parmi 65 charnières de précision à travers les séries BC, BD, BS et BT : renforcées, visibles 3/5/7 charnerons, butées 90°/180° et charnières de positionnement.",
       "heading": "Charnières",
       "intro": "Comparez 65 charnières usinées avec précision réparties en quatre séries techniques (BC, BD, BS, BT)—incluant charnières renforcées à charnerons, modèles rivetés visibles, butées 90°/180° et charnières face française.",
+      "relatedGuide": {
+        "href": "/fr/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Vous choisissez des charnières pour une monture à votre marque ? Découvrez comment barillets et hardware de marque s'articulent dans {anchor}.",
+        "anchor": "notre guide branding et hardware sur mesure"
+      },
       "quickPills": [
         "65 Profils Mécaniques de Précision",
         "4 Séries : BC / BD / BS / BT",

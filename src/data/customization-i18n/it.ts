@@ -196,6 +196,11 @@ export const CUSTOMIZATION_IT: CustomizationLocaleBundle = {
       "seoDescription": "Scegli tra 122 tinte lente personalizzate Kssmi: grigio, marrone, verde, blu, tinte moda, filtro luce blu e specchiature in TAC, CR-39, Nylon e PC.",
       "heading": "Opzioni Lenti e Campionario Tinte",
       "intro": "Esplora 122 opzioni tra lenti solari, moda, specchiate e con filtro luce blu. Disponibili in TAC polarizzato, CR-39, Nylon (PA), Policarbonato (PC) e lenti dimostrative ottiche non graduate con protezione UV400.",
+      "relatedGuide": {
+        "href": "/it/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Non sai quale materiale, tinta o trattamento delle lenti sia adatto al tuo progetto? Confronta le opzioni nella {anchor}.",
+        "anchor": "nostra guida comparativa ai materiali delle lenti"
+      },
       "quickPills": [
         "Substrati: TAC / CR-39 / Nylon / PC",
         "Protezione Standard UV400",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_IT: CustomizationLocaleBundle = {
       "seoDescription": "Esplora 18 tonalità di placcatura sottovuoto IP/PVD per occhiali personalizzati in titanio e metallo: oro, oro rosa, oro giapponese, rame antico, argento, canna di fucile e nero, lucidi e semi-opachi.",
       "heading": "Finiture Galvaniche (IP / PVD)",
       "intro": "Scegli tra 18 tonalità metalliche depositate sottovuoto IP/PVD in finitura lucida a specchio e satinata semi-opaca. Progettate per montature in titanio, acciaio inox, Monel e minuteria metallica coordinata come cerniere e naselli.",
+      "relatedGuide": {
+        "href": "/it/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Stai pianificando i colori IP/PVD per montature o hardware del logo? Scopri come coordinare le finiture con il branding nella {anchor}.",
+        "anchor": "nostra guida a placcature e finiture del logo"
+      },
       "quickPills": [
         "Processo: Placcatura Sottovuoto IP / PVD",
         "Finiture: Lucida e Semi-Opaca",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_IT: CustomizationLocaleBundle = {
       "seoDescription": "Scegli tra 65 cerniere di precisione per occhiali nelle serie BC, BD, BS e BT: rinforzate, a vista a 3/5/7 snodi, con fermo 90°/180° e cerniere di posizionamento.",
       "heading": "Cerniere e Minuteria",
       "intro": "Confronta 65 cerniere fresate di precisione suddivise in quattro serie ingegneristiche (BC, BD, BS, BT), incluse cerniere a barilotto rinforzate, modelli a vista con rivetti, fermi a 90°/180° e cerniere frontali francesi.",
+      "relatedGuide": {
+        "href": "/it/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Stai scegliendo le cerniere per una montura a marchio proprio? Scopri come design del barilotto e hardware personalizzato si incontrano nella {anchor}.",
+        "anchor": "nostra guida al branding e hardware personalizzato"
+      },
       "quickPills": [
         "65 Profili di Minuteria di Precisione",
         "4 Serie: BC / BD / BS / BT",

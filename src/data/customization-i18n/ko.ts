@@ -196,6 +196,11 @@ export const CUSTOMIZATION_KO: CustomizationLocaleBundle = {
       "seoDescription": "Kssmi의 122종 맞춤형 아이웨어 렌즈 틴트를 확인하세요: 그레이, 브라운, 그린, 블루, 패션 틴트, 블루라이트 차단, 미러 코팅 (TAC, CR-39, 나일론, PC).",
       "heading": "렌즈 옵션 & 틴트 스와치",
       "intro": "122종의 선글라스, 패션 틴트, 미러 코팅 및 블루라이트 차단 렌즈 옵션을 살펴보세요. UV400 차단 기능이 적용된 TAC 편광, CR-39, 나일론(PA), 폴리카보네이트(PC) 및 무도수 광학 데모 렌즈로 제작 가능합니다.",
+      "relatedGuide": {
+        "href": "/ko/blog/eyewear-lens-materials-comparison/",
+        "sentence": "프로젝트에 맞는 렌즈 소재·색조·코팅을 아직 정하지 못하셨나요? {anchor}에서 선택지를 비교해 보세요.",
+        "anchor": "렌즈 소재 비교 가이드"
+      },
       "quickPills": [
         "소재: TAC / CR-39 / 나일론 / PC",
         "UV400 표준 자외선 차단",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_KO: CustomizationLocaleBundle = {
       "seoDescription": "커스텀 티타늄 및 메탈 아이웨어용 18종 IP/PVD 진공 도금 컬러: 유광 및 반무광 골드, 로즈 골드, 일본 골드, 앤티크 코퍼, 실버, 건메탈, 블랙.",
       "heading": "도금 마감 (IP / PVD)",
       "intro": "거울처럼 빛나는 유광(폴리시드)과 절제된 새틴 질감의 반무광(세미 매트) 마감으로 구성된 18종의 진공 증착 IP/PVD 메탈릭 컬러를 선택하세요. 티타늄, 스테인리스 스틸, 모넬 프레임은 물론 매칭 메탈 힌지와 코 패드에도 최적화되어 있습니다.",
+      "relatedGuide": {
+        "href": "/ko/blog/eyewear-branding-logo-hardware/",
+        "sentence": "프레임이나 로고 하드웨어의 IP/PVD 도금 색상을 계획 중이신가요? 마감과 브랜딩의 조합은 {anchor}에서 확인하세요.",
+        "anchor": "도금 및 로고 마감 가이드"
+      },
       "quickPills": [
         "공정: IP / PVD 진공 도금",
         "마감: 유광 & 반무광",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_KO: CustomizationLocaleBundle = {
       "seoDescription": "BC, BD, BS, BT 4개 시리즈 총 65종의 정밀 아이웨어 힌지 부품: 강화 힌지, 노출형 3/5/7배럴, 90°/180° 스톱 힌지 및 포지셔닝 힌지.",
       "heading": "힌지 하드웨어",
       "intro": "4개 엔지니어링 시리즈(BC, BD, BS, BT)에 걸친 65종의 정밀 가공 힌지 부품을 비교해 보세요. 강화 배럴 힌지, 노출 리벳 디자인, 90°/180° 스톱 힌지, 프렌치 프론트 조인트 등 다양한 사양을 제공합니다.",
+      "relatedGuide": {
+        "href": "/ko/blog/eyewear-branding-logo-hardware/",
+        "sentence": "브랜드 프레임의 힌지를 고르고 계신가요? 배럴 설계와 브랜드 하드웨어의 조합은 {anchor}에서 확인하세요.",
+        "anchor": "커스텀 브랜딩·하드웨어 가이드"
+      },
       "quickPills": [
         "65종 정밀 하드웨어 프로파일",
         "4개 시리즈: BC / BD / BS / BT",

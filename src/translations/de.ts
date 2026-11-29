@@ -189,6 +189,9 @@ export default {
       productsInCategory: "Produkte in dieser Kategorie",
       // Sidebar CTA
       needCustomSolutions: "Benötigen Sie massgeschneiderte Brillen?",
+      oemOdmGuideAnchor: "OEM vs. ODM für Eyewear-Marken",
+      frameMaterialsGuideSentence: "Sie schwanken zwischen Acetat-, Titan-, Carbonfaser- und Metallfassungen? Vergleichen Sie Gewicht, Haltbarkeit und Komfort in {anchor}.",
+      frameMaterialsGuideAnchor: "unserem Vergleich der Fassungsmaterialien",
       oemServices: "Wir bieten vollständige Auftragsfertigung und Design und Fertigung Dienstleistungen für Ihre Marke.",
       // Certifications
       certificationsTitle: "Zertifizierungen und Konformität",

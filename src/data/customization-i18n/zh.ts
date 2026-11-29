@@ -196,6 +196,11 @@ export const CUSTOMIZATION_ZH: CustomizationLocaleBundle = {
       "seoDescription": "在 Kssmi 可米挑选 122 款定制眼镜镜片色号：灰、茶、绿、蓝、时尚浅染、防蓝光及水银镀膜，支持 TAC、CR-39、尼龙 (PA) 与 PC 基材。",
       "heading": "镜片色板与染色选项",
       "intro": "浏览 122 款太阳镜片、时尚浅染色、水银镀膜及防蓝光镜片方案。支持 TAC 偏光、CR-39 树脂、尼龙 (PA)、聚碳酸酯 (PC) 以及具备 UV400 防护的无度数光学衬片。",
+      "relatedGuide": {
+        "href": "/zh/blog/eyewear-lens-materials-comparison/",
+        "sentence": "还在为镜片基材、色调或镀膜的选择犹豫？在{anchor}里并排比较各选项。",
+        "anchor": "我们的镜片材料对比指南"
+      },
       "quickPills": [
         "可选基材：TAC / CR-39 / 尼龙 / PC",
         "UV400 标准防紫外线",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_ZH: CustomizationLocaleBundle = {
       "seoDescription": "探索 18 款适用于定制钛金属与金属眼镜的 IP/PVD 真空电镀色彩：亮面与半哑光金色、玫瑰金、日本金、古铜、银色、枪色及黑色。",
       "heading": "电镀表面处理 (IP / PVD)",
       "intro": "提供 18 款真空离子镀 (IP/PVD) 金属色泽，涵盖镜面亮面与细腻缎面半哑光两大质感。专为纯钛、不锈钢、蒙乃尔合金镜架以及配套金属铰链、鼻托表面工艺打造。",
+      "relatedGuide": {
+        "href": "/zh/blog/eyewear-branding-logo-hardware/",
+        "sentence": "正在为镜框或logo五金规划IP/PVD电镀色？各种表面处理与品牌化的搭配方式见{anchor}。",
+        "anchor": "我们的电镀与logo表面处理指南"
+      },
       "quickPills": [
         "工艺：IP / PVD 真空离子镀",
         "质感：亮面与半哑光可选",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_ZH: CustomizationLocaleBundle = {
       "seoDescription": "挑选 65 款横跨 BC、BD、BS、BT 系列的精密眼镜铰链组件：加固型、明装 3/5/7 齿铰链、90°/180° 限位及定位铰链。",
       "heading": "铰链五金",
       "intro": "对比甄选四大工程系列（BC、BD、BS、BT）共 65 款精密铣削铰链配件——涵盖加固多层齿铰链、明装铆钉式、90°/180° 限位式以及法式前框嵌入式铰链。",
+      "relatedGuide": {
+        "href": "/zh/blog/eyewear-branding-logo-hardware/",
+        "sentence": "为自有品牌镜架挑选铰链？桶形设计与品牌五金的配合方式见{anchor}。",
+        "anchor": "我们的定制品牌化与五金指南"
+      },
       "quickPills": [
         "65 款精密五金结构规格",
         "4 大系列：BC / BD / BS / BT",

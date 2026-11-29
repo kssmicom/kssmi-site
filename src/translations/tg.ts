@@ -182,6 +182,9 @@ export default {
       productsInCategory: "маҳсулот дар ин категория",
       // Sidebar CTA
       needCustomSolutions: "Ба Айнаки Фармоишӣ Эҳтиёҷ Доред?",
+      oemOdmGuideAnchor: "OEM ва ODM барои брендҳои айнак",
+      frameMaterialsGuideSentence: "Дар байни чорчӯбаҳои ацетат, титан, файбери карбон ва металл дилбастагӣ доред? Вазн, дарозмуддат ва роҳатиро дар {anchor} муқоиса кунед.",
+      frameMaterialsGuideAnchor: "раҳнамои муқоисаи материалҳои чорчӯбаи айнаки мо",
       oemServices: "Мо хидматҳои пураи Истехсолоти Шартномавӣ ва Тарроҳӣ ва Истехсолот-ро барои бренди шумо пешниҳод мекунем.",
       // Certifications
       certificationsTitle: "Сертификатсия ва Мутобиқат",

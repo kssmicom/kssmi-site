@@ -189,6 +189,9 @@ export default {
       productsInCategory: "bu kategorideki ürün",
       // Sidebar CTA
       needCustomSolutions: "Özel Gözlük mü Gerekiyor?",
+      oemOdmGuideAnchor: "Gözlük markaları için OEM ve ODM farkları",
+      frameMaterialsGuideSentence: "Asetat, titanyum, karbon fiber ve metal çerçeveler arasında mı kararsınız? Ağırlık, dayanıklılık ve konfor farklarını {anchor} içinde karşılaştırın.",
+      frameMaterialsGuideAnchor: "gözlük çerçeve malzemeleri karşılaştırma rehberimiz",
       oemServices: "Markanız için tam kapsamlı Sözleşmeli Üretim ve Tasarım ve Üretim hizmetleri sunuyoruz.",
       // Certifications
       certificationsTitle: "Sertifikalar ve Uyumluluk",

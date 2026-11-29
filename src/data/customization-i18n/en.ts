@@ -196,6 +196,11 @@ export const CUSTOMIZATION_EN: CustomizationLocaleBundle = {
       "seoDescription": "Choose from 122 custom eyewear lens tints at Kssmi: grey, brown, green, blue, fashion tints, blue-light blocking, and mirror coatings in TAC, CR-39, Nylon, and PC.",
       "heading": "Lens Options & Tint Swatches",
       "intro": "Browse 122 sun, fashion, mirror-coated, and blue-light-filtering lens options. Available in TAC polarized, CR-39, Nylon (PA), Polycarbonate (PC), and non-prescription optical demo lenses with UV400 protection.",
+      "relatedGuide": {
+        "href": "/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Unsure which lens substrate, tint or coating fits your project? Compare the options side by side in {anchor}.",
+        "anchor": "our lens materials comparison guide"
+      },
       "quickPills": [
         "Substrates: TAC / CR-39 / Nylon / PC",
         "UV400 Standard Protection",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_EN: CustomizationLocaleBundle = {
       "seoDescription": "Explore 18 IP/PVD vacuum plating colors for custom titanium and metal eyewear: polished and semi-matte gold, rose gold, Japanese gold, antique copper, silver, gunmetal, and black.",
       "heading": "Plating Finishes (IP / PVD)",
       "intro": "Select from 18 vacuum-deposited IP/PVD metallic tones across mirror-polished and satin semi-matte finishes. Engineered for titanium, stainless steel, Monel frames, and matching metal hinges or nose pads.",
+      "relatedGuide": {
+        "href": "/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Planning IP/PVD plating colors for frames or logo hardware? See how finishes coordinate with branding in {anchor}.",
+        "anchor": "our plating and logo finishes guide"
+      },
       "quickPills": [
         "Process: IP / PVD Vacuum Plating",
         "Finishes: Polished & Semi-Matte",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_EN: CustomizationLocaleBundle = {
       "seoDescription": "Select from 65 precision eyewear hinge components across BC, BD, BS, and BT series: reinforced, visible 3/5/7-barrel, 90°/180° stop, and positioning hinges.",
       "heading": "Hinge Hardware",
       "intro": "Compare 65 precision-milled hinge components across four engineering series (BC, BD, BS, BT)—including reinforced barrel hinges, visible riveted designs, 90°/180° stops, and French front joints.",
+      "relatedGuide": {
+        "href": "/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Choosing hinges for a branded frame? See how barrel design and branded hardware requirements come together in {anchor}.",
+        "anchor": "our custom eyewear branding & hardware guide"
+      },
       "quickPills": [
         "65 Precision Hardware Profiles",
         "4 Series: BC / BD / BS / BT",

@@ -182,6 +182,9 @@ export default {
       productsInCategory: "이 카테고리의 제품수",
       // Sidebar CTA
       needCustomSolutions: "맞춤형 안경이 필요하신가요?",
+      oemOdmGuideAnchor: "아이웨어 브랜드를 위한 OEM vs ODM",
+      frameMaterialsGuideSentence: "아세테이트·티타늄·카본파이버·메탈 프레임 사이에서 고민되시나요? 무게·내구성·착용감은 {anchor}에서 비교하세요.",
+      frameMaterialsGuideAnchor: "안경테 소재 비교 가이드",
       oemServices: "귀사의 브랜드를 위한 완전한 위탁생산 및 디자인 제조 서비스를 제공합니다.",
       // Certifications
       certificationsTitle: "인증 및 규정 준수",

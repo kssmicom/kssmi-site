@@ -182,6 +182,9 @@ export default {
       productsInCategory: "此分类下的产品",
       // Sidebar CTA
       needCustomSolutions: "需要定制眼镜？",
+      oemOdmGuideAnchor: "眼镜品牌的 OEM 与 ODM 区别",
+      frameMaterialsGuideSentence: "还在醋酸纤维、钛、碳纤维和金属镜架之间犹豫？重量、耐用度与佩戴舒适度的对比见{anchor}。",
+      frameMaterialsGuideAnchor: "我们的镜架材料对比指南",
       oemServices: "我们为您的品牌提供全方位的代工生产和设计制造服务。",
       // Certifications
       certificationsTitle: "认证与合规",

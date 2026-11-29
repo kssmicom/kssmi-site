@@ -75,6 +75,12 @@ const activeSub = activeGroup && activeSubSlug
 
 const copy = cl.copy[activeGroupSlug || 'all'] || cl.copy.all;
 
+// Optional contextual deep link to a related blog guide (group pages only).
+const relatedGuide = copy.relatedGuide;
+const relatedGuideParts = relatedGuide
+  ? relatedGuide.sentence.split('{anchor}')
+  : null;
+
 const heading = activeSub
   ? `${activeGroup?.name}: ${activeSub.name}`
   : copy.heading;
@@ -236,9 +242,15 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
             <!-- Sidebar OEM/ODM CTA Card (exact match to ProductListingPage) -->
             <div class="bg-[#5D4E37] rounded-xl p-6 text-white">
               <p class="font-bold mb-2">{pt.needCustomSolutions || 'Need Custom Eyewear?'}</p>
-              <p class="text-sm text-white/95 mb-4 leading-relaxed">
+              <p class="text-sm text-white/95 mb-2 leading-relaxed">
                 {pt.oemServices || 'Select your preferred component codes and share your sketch or reference model for an itemized OEM/ODM quotation.'}
               </p>
+              <a
+                href={`/${currentPath}blog/oem-vs-odm-eyewear/`}
+                class="mb-4 inline-block text-sm text-white/95 underline underline-offset-2 transition-colors hover:text-white active:text-white focus-visible:text-white focus-within:text-white"
+              >
+                {pt.oemOdmGuideAnchor || 'OEM vs ODM for eyewear brands'}
+              </a>
               <a
                 href={`/${currentPath}quote`}
                 class="inline-block bg-white text-[#5D4E37] px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 hover:scale-105 active:scale-105 focus-visible:scale-105 focus-within:scale-105 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg"
@@ -324,6 +336,16 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
             <p class="text-sm text-stone-700 leading-relaxed mb-2.5">
               {copy.intro}
             </p>
+            {relatedGuide && relatedGuideParts && (
+              <p class="text-sm text-stone-700 leading-relaxed mb-2.5">
+                {relatedGuideParts[0]}
+                <a
+                  href={relatedGuide.href}
+                  class="font-medium text-[#5D4E37] underline decoration-[#8B7355]/50 underline-offset-2 transition-colors hover:text-amber-800 active:text-amber-800 focus-visible:text-amber-800 focus-within:text-amber-800"
+                >{relatedGuide.anchor}</a>
+                {relatedGuideParts[1]}
+              </p>
+            )}
             <div class="flex flex-wrap items-center gap-2">
               {copy.quickPills.map((pill) => (
                 <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-stone-100 border border-stone-200/80 text-[11px] font-medium text-stone-700">

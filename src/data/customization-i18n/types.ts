@@ -11,6 +11,9 @@ export interface CustomizationGroupCopy {
   engineeringTips: string[];
   faqTitle: string;
   faqs: Array<{ question: string; answer: string }>;
+  /** Optional contextual deep link to a related blog guide. `{anchor}` in
+   * `sentence` is replaced by the linked `anchor` text at render time. */
+  relatedGuide?: { href: string; sentence: string; anchor: string };
 }
 
 export interface CustomizationUiCopy {

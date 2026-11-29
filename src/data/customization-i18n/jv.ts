@@ -196,6 +196,11 @@ export const CUSTOMIZATION_JV: CustomizationLocaleBundle = {
       "seoDescription": "Pilih saka 122 warna lensa kacamata kustom ing Kssmi: abu-abu, coklat, ijo, biru, warna fesyen, penghalang sinar biru, lan lapisan pangilon ing TAC, CR-39, Nylon, lan PC.",
       "heading": "Pilihan Lensa & Contoh Warna",
       "intro": "Jelajahi 122 pilihan lensa srengenge, fesyen, lapisan pangilon, lan panyaring sinar biru. Kasedhiya ing TAC polarisasi, CR-39, Nylon (PA), Polikarbonat (PC), lan lensa demo optik tanpa resep kanthi perlindungan UV400.",
+      "relatedGuide": {
+        "href": "/jv/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Durung nemu bahan lensa, werna, utawa lapisan sing cocog karo proyekmu? Bandhingake pilihan ing {anchor}.",
+        "anchor": "pandhuan perbandingan bahan lensa"
+      },
       "quickPills": [
         "Bahan Dasar: TAC / CR-39 / Nylon / PC",
         "Perlindungan Standar UV400",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_JV: CustomizationLocaleBundle = {
       "seoDescription": "Jelajahi 18 warna pelapisan vakum IP/PVD kanggo kacamata titanium lan logam kustom: emas kilap lan semi-doff, emas mawar, emas Jepang, tembaga antik, perak, gunmetal, lan ireng.",
       "heading": "Pelapisan Logam (IP / PVD)",
       "intro": "Pilih saka 18 nada logam vakum IP/PVD ing poles kilap pangilon lan satin semi-doff. Dirancang kanggo titanium, baja tahan karat, pigura Monel, sarta engsel utawa bantalan irung logam sing cocog.",
+      "relatedGuide": {
+        "href": "/jv/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Ngrencanakake warna plating IP/PVD kanggo frame utawa hardware logo? Cara finishing selaras karo merek ana ing {anchor}.",
+        "anchor": "pandhuan plating lan finishing logo"
+      },
       "quickPills": [
         "Proses: Pelapisan Vakum IP / PVD",
         "Hasil: Kilap & Semi-Doff",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_JV: CustomizationLocaleBundle = {
       "seoDescription": "Pilih saka 65 komponen engsel kacamata presisi ing seri BC, BD, BS, lan BT: dikukuhake, 3/5/7-laras katon, kunci 90°/180°, lan engsel posisi.",
       "heading": "Perangkat Engsel",
       "intro": "Bandhingake 65 komponen engsel gilingan presisi ing patang seri teknik (BC, BD, BS, BT)—kalebu engsel laras sing dikukuhake, desain paku keling katon, kunci 90°/180°, lan sambungan ngarep gaya Prancis.",
+      "relatedGuide": {
+        "href": "/jv/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Milih hinge kanggo frame merek dhewe? Carane desain barrel lan hardware merek bisa selaras ana ing {anchor}.",
+        "anchor": "pandhuan merek lan hardware khusus"
+      },
       "quickPills": [
         "65 Profil Perangkat Keras Presisi",
         "4 Seri: BC / BD / BS / BT",

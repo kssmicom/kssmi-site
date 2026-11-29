@@ -189,6 +189,9 @@ export default {
       productsInCategory: "продуктов в этой категории",
       // Sidebar CTA
       needCustomSolutions: "Нужны индивидуальные очки?",
+      oemOdmGuideAnchor: "OEM и ODM для брендов очков",
+      frameMaterialsGuideSentence: "Колеблетесь между оправами из ацетата, титана, углеволокна и металла? Сравните вес, долговечность и комфорт в {anchor}.",
+      frameMaterialsGuideAnchor: "нашем руководстве по сравнению материалов оправ",
       oemServices: "Мы предоставляем полные услуги Контрактного Производства и Проектирования и Производства для вашего бренда.",
       // Certifications
       certificationsTitle: "Сертификаты и Соответствие",

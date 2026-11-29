@@ -196,6 +196,11 @@ export const CUSTOMIZATION_ES: CustomizationLocaleBundle = {
       "seoDescription": "Elige entre 122 tintes personalizados de lentes en Kssmi: gris, marrón, verde, azul, tintes moda, filtro de luz azul y recubrimientos espejados en TAC, CR-39, Nylon y PC.",
       "heading": "Opciones de Lentes y Muestrario de Tintes",
       "intro": "Explora 122 opciones de lentes solares, moda, espejadas y con filtro de luz azul. Disponibles en TAC polarizado, CR-39, Nylon (PA), Policarbonato (PC) y lentes demo ópticas sin graduación con protección UV400.",
+      "relatedGuide": {
+        "href": "/es/blog/eyewear-lens-materials-comparison/",
+        "sentence": "¿No sabes qué material, tinte o tratamiento de lentes encaja con tu proyecto? Compara las opciones en {anchor}.",
+        "anchor": "nuestra guía comparativa de materiales de lentes"
+      },
       "quickPills": [
         "Sustratos: TAC / CR-39 / Nylon / PC",
         "Protección Estándar UV400",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_ES: CustomizationLocaleBundle = {
       "seoDescription": "Explora 18 colores de galvanoplastia al vacío IP/PVD para gafas personalizadas de titanio y metal: oro, oro rosa, oro japonés, cobre antiguo, plata, gunmetal y negro en acabado pulido y semimate.",
       "heading": "Acabados de Galvanoplastia (IP / PVD)",
       "intro": "Elige entre 18 tonos metálicos depositados al vacío IP/PVD en acabados pulido espejo y satinado semimate. Diseñados para monturas de titanio, acero inoxidable, Monel y herrajes metálicos a juego como bisagras o plaquetas.",
+      "relatedGuide": {
+        "href": "/es/blog/eyewear-branding-logo-hardware/",
+        "sentence": "¿Planificas los colores de baño IP/PVD para monturas o herrajes del logo? Descubre cómo coordinar los acabados con tu marca en {anchor}.",
+        "anchor": "nuestra guía de baños y acabados de logo"
+      },
       "quickPills": [
         "Proceso: Galvanoplastia al Vacío IP / PVD",
         "Acabados: Pulido y Semimate",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_ES: CustomizationLocaleBundle = {
       "seoDescription": "Selecciona entre 65 componentes de bisagra de precisión en las series BC, BD, BS y BT: reforzadas, visibles de 3/5/7 charnelas, tope de 90°/180° y bisagras de posicionamiento.",
       "heading": "Bisagras y Herrajes",
       "intro": "Compara 65 bisagras mecanizadas de precisión repartidas en cuatro series de ingeniería (BC, BD, BS, BT), incluyendo bisagras de charnelas reforzadas, diseños visibles remachados, topes de 90°/180° y bisagras frontales francesas.",
+      "relatedGuide": {
+        "href": "/es/blog/eyewear-branding-logo-hardware/",
+        "sentence": "¿Eligiendo bisagras para una montura con marca propia? Descubre cómo se combinan el diseño del cañón y la herrajería personalizada en {anchor}.",
+        "anchor": "nuestra guía de marca y herrajes personalizados"
+      },
       "quickPills": [
         "65 Perfiles de Herrajes de Precisión",
         "4 Series: BC / BD / BS / BT",

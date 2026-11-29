@@ -196,6 +196,11 @@ export const CUSTOMIZATION_JA: CustomizationLocaleBundle = {
       "seoDescription": "Kssmiの122種類のカスタムレンズカラー：グレー、ブラウン、グリーン、ブルー、ファッションティント、ブルーライトカット、ミラーコート。TAC・CR-39・ナイロン・PC対応。",
       "heading": "レンズオプション＆カラー見本",
       "intro": "122種類のサングラス用・ファッション用・ミラーコート・ブルーライトカットレンズをご覧いただけます。TAC偏光、CR-39、ナイロン (PA)、ポリカーボネート (PC)、度なし光学デモレンズ（すべてUV400保護対応）で製造可能です。",
+      "relatedGuide": {
+        "href": "/ja/blog/eyewear-lens-materials-comparison/",
+        "sentence": "レンズの素材・色調・コーティングに迷ったら、{anchor}で各方式を比較できます。",
+        "anchor": "レンズ素材比較ガイド"
+      },
       "quickPills": [
         "対応素材：TAC / CR-39 / ナイロン / PC",
         "UV400標準プロテクション",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_JA: CustomizationLocaleBundle = {
       "seoDescription": "チタン・メタルフレーム向け18種類のIP/PVD真空メッキカラー：ポリッシュおよびセミマットのゴールド、ローズゴールド、日本金、アンティークカッパー、シルバー、ガンメタル、ブラック。",
       "heading": "メッキ仕上げ (IP / PVD)",
       "intro": "鏡面仕上げのポリッシュと落ち着いたサテン調のセミマットから、18種類の真空蒸着IP/PVDメタリックカラーをお選びいただけます。チタン、ステンレススチール、モネル製フレームおよびヒンジ・ノーズパッドとの色合わせに最適化されています。",
+      "relatedGuide": {
+        "href": "/ja/blog/eyewear-branding-logo-hardware/",
+        "sentence": "フレームやロゴ金具のIP/PVDめっき色をお探しなら、{anchor}でブランドとの合わせ方を解説しています。",
+        "anchor": "めっき・ロゴ仕上げガイド"
+      },
       "quickPills": [
         "工程：IP / PVD 真空メッキ",
         "仕上げ：ポリッシュ＆セミマット",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_JA: CustomizationLocaleBundle = {
       "seoDescription": "BC・BD・BS・BTの4シリーズ計65種類の精密アイウェアヒンジ：強化ヒンジ、露出型3/5/7枚バレル、90°/180°ストップ機構、位置決めヒンジ各種。",
       "heading": "ヒンジハードウェア",
       "intro": "4つのエンジニアリングシリーズ（BC、BD、BS、BT）にわたる65種類の精密切削ヒンジを比較・選定できます。強化バレルヒンジ、露出リベット仕様、90°/180°ストップ機構、フレンチフロントジョイントなどを幅広く網羅しています。",
+      "relatedGuide": {
+        "href": "/ja/blog/eyewear-branding-logo-hardware/",
+        "sentence": "ブランドフレームのヒンジ選びなら、{anchor}でバレル設計とブランド金具の組み合わせを解説しています。",
+        "anchor": "カスタムブランディング＆金具ガイド"
+      },
       "quickPills": [
         "65種類の精密ハードウェア仕様",
         "4シリーズ：BC / BD / BS / BT",

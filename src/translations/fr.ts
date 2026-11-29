@@ -189,6 +189,9 @@ export default {
       productsInCategory: "produits dans cette categorie",
       // Sidebar CTA
       needCustomSolutions: "Besoin de lunettes personnalisees?",
+      oemOdmGuideAnchor: "OEM vs ODM pour les marques de lunettes",
+      frameMaterialsGuideSentence: "Vous hésitez entre des montures en acétate, titane, fibre de carbone et métal ? Comparez poids, durabilité et confort dans {anchor}.",
+      frameMaterialsGuideAnchor: "notre guide comparatif des matériaux de montures",
       oemServices: "Nous offrons des services complets de Fabrication sous Contrat et Conception et Fabrication pour votre marque.",
       // Certifications
       certificationsTitle: "Certifications et Conformité",

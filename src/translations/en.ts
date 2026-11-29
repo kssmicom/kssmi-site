@@ -203,6 +203,9 @@ export default {
       // Sidebar CTA
       needCustomSolutions: "Need Custom Eyewear?",
       oemServices: "We offer full Contract Manufacturing & Design Manufacturing services for your brand.",
+      oemOdmGuideAnchor: "OEM vs ODM for eyewear brands",
+      frameMaterialsGuideSentence: "Choosing between acetate, titanium, carbon fiber and metal frames? Compare their weight, durability and comfort in {anchor}.",
+      frameMaterialsGuideAnchor: "our eyewear frame materials comparison guide",
       // Certifications
       certificationsTitle: "Certifications & Compliance",
       certificationsSubtitle: "International Quality Standards",

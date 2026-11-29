@@ -196,6 +196,11 @@ export const CUSTOMIZATION_TR: CustomizationLocaleBundle = {
       "seoDescription": "Kssmi’de 122 özel gözlük lens tonunu keşfedin: TAC, CR-39, Naylon ve PC malzemelerde gri, kahverengi, yeşil, mavi, moda tonları, mavi ışık filtreli ve aynalı kaplamalar.",
       "heading": "Lens Seçenekleri ve Renk Kartelaları",
       "intro": "122 güneş, moda, aynalı ve mavi ışık filtreli lens seçeneğini inceleyin. UV400 korumalı TAC polarize, CR-39, Naylon (PA), Polikarbonat (PC) ve numarasız optik demo lens seçenekleriyle sunulur.",
+      "relatedGuide": {
+        "href": "/tr/blog/eyewear-lens-materials-comparison/",
+        "sentence": "Projeniz için hangi lens malzemesi, renk veya kaplamanın uygun olduğundan emin değil misiniz? Seçenekleri {anchor} içinde karşılaştırın.",
+        "anchor": "lens malzemeleri karşılaştırma rehberimiz"
+      },
       "quickPills": [
         "Malzemeler: TAC / CR-39 / Naylon / PC",
         "UV400 Standart Koruma",
@@ -268,6 +273,11 @@ export const CUSTOMIZATION_TR: CustomizationLocaleBundle = {
       "seoDescription": "Özel titanyum ve metal gözlükler için 18 IP/PVD vakum kaplama rengini keşfedin: parlak ve yarı mat altın, rose altın, Japon altını, antik bakır, gümüş, füme ve siyah.",
       "heading": "Kaplama Yüzeyleri (IP / PVD)",
       "intro": "Ayna parlaklığında ve saten yarı mat yüzeylerde 18 vakum biriktirmeli IP/PVD metalik ton arasından seçim yapın. Titanyum, paslanmaz çelik, Monel çerçeveler ve uyumlu metal menteşe veya burun pedleri için geliştirilmiştir.",
+      "relatedGuide": {
+        "href": "/tr/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Çerçeveler veya logo donanımları için IP/PVD kaplama renkleri mi planlıyorsunuz? Kaplamaların marka ile uyumunu {anchor} içinde görün.",
+        "anchor": "kaplama ve logo finisaj rehberimiz"
+      },
       "quickPills": [
         "İşlem: IP / PVD Vakum Kaplama",
         "Yüzeyler: Parlak ve Yarı Mat",
@@ -376,6 +386,11 @@ export const CUSTOMIZATION_TR: CustomizationLocaleBundle = {
       "seoDescription": "BC, BD, BS ve BT serilerinden 65 hassas gözlük menteşe bileşeni seçin: güçlendirilmiş, görünür 3/5/7 halkalı, 90°/180° durdurmalı ve konumlandırma menteşeleri.",
       "heading": "Menteşe Donanımları",
       "intro": "Dört mühendislik serisindeki (BC, BD, BS, BT) 65 hassas işlenmiş menteşe bileşenini karşılaştırın — güçlendirilmiş halkalı menteşeler, görünür perçinli tasarımlar, 90°/180° durdurucular ve Fransız ön bağlantılar dahil.",
+      "relatedGuide": {
+        "href": "/tr/blog/eyewear-branding-logo-hardware/",
+        "sentence": "Markalı bir çerçeve için menteşe mi seçiyorsunuz? Barrel tasarımı ile marka donanımının uyumunu {anchor} içinde görün.",
+        "anchor": "özel marka ve donanım rehberimiz"
+      },
       "quickPills": [
         "65 Hassas Donanım Profili",
         "4 Seri: BC / BD / BS / BT",
