@@ -198,8 +198,8 @@ export const CUSTOMIZATION_DE: CustomizationLocaleBundle = {
       "intro": "Entdecken Sie 122 Optionen für Sonnen-, Mode-, verspiegelte und blaulichtfilternde Gläser. Erhältlich in TAC polarisiert, CR-39, Nylon (PA), Polycarbonat (PC) sowie optischen Demogläsern ohne Sehstärke mit UV400-Schutz.",
       "relatedGuide": {
         "href": "/de/blog/eyewear-lens-materials-comparison/",
-        "sentence": "Unsicher, welches Linsenmaterial, welche Tönung oder Beschichtung zu Ihrem Projekt passt? Vergleichen Sie die Optionen in {anchor}.",
-        "anchor": "unserem Vergleich der Linsenmaterialien"
+        "sentence": "Unsicher, welches Brillenglas-Material, welche Tönung oder Beschichtung zu Ihrem Projekt passt? Vergleichen Sie die Optionen in {anchor}.",
+        "anchor": "unserem Vergleich der Brillenglas-Materialien"
       },
       "quickPills": [
         "Materialien: TAC / CR-39 / Nylon / PC",
@@ -275,8 +275,8 @@ export const CUSTOMIZATION_DE: CustomizationLocaleBundle = {
       "intro": "Wählen Sie aus 18 vakuumgesputterten IP/PVD-Metalltönen in spiegelpolierter oder seidenmatter Ausführung. Entwickelt für Titan, Edelstahl, Monel sowie farblich abgestimmte Metallscharniere und Nasenpolster.",
       "relatedGuide": {
         "href": "/de/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Sie planen IP/PVD-Beschichtungsfarben für Fassungen oder Logo-Hardware? Wie Finishes mit dem Branding harmonieren, erfahren Sie in {anchor}.",
-        "anchor": "unserem Ratgeber zu Beschichtung und Logo-Finishes"
+        "sentence": "Sie planen IP/PVD-Beschichtungsfarben für Fassungen oder Metallteile des Logos? Wie Finishes mit dem Branding harmonieren, erfahren Sie in {anchor}.",
+        "anchor": "unserem Ratgeber zu Galvanik und Logo-Finishes"
       },
       "quickPills": [
         "Verfahren: IP / PVD-Vakuumbeschichtung",
@@ -388,8 +388,8 @@ export const CUSTOMIZATION_DE: CustomizationLocaleBundle = {
       "intro": "Vergleichen Sie 65 präzisionsgefräste Scharnierkomponenten aus vier technischen Serien (BC, BD, BS, BT) — darunter verstärkte Rollenscharniere, sichtbare Nietscharniere, 90°/180°-Anschläge und französische Frontscharniere.",
       "relatedGuide": {
         "href": "/de/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Scharniere für eine Fassung mit eigenem Logo? Wie Scharnierdesign und gebrandete Hardware zusammenspielen, lesen Sie in {anchor}.",
-        "anchor": "unserem Ratgeber zu Branding & Hardware"
+        "sentence": "Scharniere für eine Fassung mit eigenem Logo? Wie Scharnierdesign und gebrandete Metallkomponenten zusammenspielen, lesen Sie in {anchor}.",
+        "anchor": "unserem Ratgeber zu Branding & Metallkomponenten"
       },
       "quickPills": [
         "65 Präzisions-Scharnierprofile",

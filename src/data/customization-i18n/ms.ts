@@ -198,8 +198,8 @@ export const CUSTOMIZATION_MS: CustomizationLocaleBundle = {
       "intro": "Layari 122 pilihan kanta hitam, fesyen, bersalut cermin dan penapis cahaya biru. Tersedia dalam TAC terpolarisasi, CR-39, Nylon (PA), Polikarbonat (PC) serta kanta demo optik tanpa preskripsi dengan perlindungan UV400.",
       "relatedGuide": {
         "href": "/ms/blog/eyewear-lens-materials-comparison/",
-        "sentence": "Belum pasti bahan, warna atau salutan lensa yang sesuai untuk projek anda? Bandingkan pilihan dalam {anchor}.",
-        "anchor": "panduan perbandingan bahan lensa kami"
+        "sentence": "Belum pasti bahan, warna atau salutan kanta yang sesuai untuk projek anda? Bandingkan pilihan dalam {anchor}.",
+        "anchor": "panduan perbandingan bahan kanta kami"
       },
       "quickPills": [
         "Substrat: TAC / CR-39 / Nylon / PC",
@@ -275,8 +275,8 @@ export const CUSTOMIZATION_MS: CustomizationLocaleBundle = {
       "intro": "Pilih daripada 18 tona logam pemendapan vakum IP/PVD merentasi kemasan digilap cermin dan satin separa kusam. Direka khusus untuk titanium, keluli tahan karat, bingkai Monel serta engsel atau pelapik hidung logam yang sepadan.",
       "relatedGuide": {
         "href": "/ms/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Sedang merancang warna plating IP/PVD untuk bingkai atau perkakas logo? Lihat cara kemasan selaras dengan penjenamaan dalam {anchor}.",
-        "anchor": "panduan plating dan kemasan logo kami"
+        "sentence": "Sedang merancang warna saduran IP/PVD untuk bingkai atau perkakas logo? Lihat cara saduran selaras dengan penjenamaan dalam {anchor}.",
+        "anchor": "panduan saduran dan kemasan logo kami"
       },
       "quickPills": [
         "Proses: Penyaduran Vakum IP / PVD",

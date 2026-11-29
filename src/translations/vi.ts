@@ -183,7 +183,7 @@ export default {
       needCustomSolutions: "Cần Cung cấp kính mắt tùy chỉnh?",
       oemOdmGuideAnchor: "OEM và ODM cho thương hiệu kính",
       frameMaterialsGuideSentence: "Còn phân vân giữa gọng acetate, titan, sợi carbon và kim loại? So sánh trọng lượng, độ bền và độ êm ái trong {anchor}.",
-      frameMaterialsGuideAnchor: "cẩm nang so sánh vật liệu gọng kính của chúng tôi",
+      frameMaterialsGuideAnchor: "cẩm nang so sánh chất liệu gọng kính của chúng tôi",
       oemServices: "Chúng tôi cung cấp dịch vụ Gia công và Thiết kế & SX cho thương hiệu của bạn.",
       certificationsTitle: "Giấy chứng nhận",
       certificationsSubtitle: "Theo chất lượng chuẩn Thế Giới",

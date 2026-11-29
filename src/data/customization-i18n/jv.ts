@@ -275,8 +275,8 @@ export const CUSTOMIZATION_JV: CustomizationLocaleBundle = {
       "intro": "Pilih saka 18 nada logam vakum IP/PVD ing poles kilap pangilon lan satin semi-doff. Dirancang kanggo titanium, baja tahan karat, pigura Monel, sarta engsel utawa bantalan irung logam sing cocog.",
       "relatedGuide": {
         "href": "/jv/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Ngrencanakake warna plating IP/PVD kanggo frame utawa hardware logo? Cara finishing selaras karo merek ana ing {anchor}.",
-        "anchor": "pandhuan plating lan finishing logo"
+        "sentence": "Ngrencanakake warna pelapisan IP/PVD kanggo bingkai utawa hardware logo? Cara pelapisan selaras karo merek ana ing {anchor}.",
+        "anchor": "pandhuan pelapisan lan branding kacamata"
       },
       "quickPills": [
         "Proses: Pelapisan Vakum IP / PVD",
@@ -388,8 +388,8 @@ export const CUSTOMIZATION_JV: CustomizationLocaleBundle = {
       "intro": "Bandhingake 65 komponen engsel gilingan presisi ing patang seri teknik (BC, BD, BS, BT)—kalebu engsel laras sing dikukuhake, desain paku keling katon, kunci 90°/180°, lan sambungan ngarep gaya Prancis.",
       "relatedGuide": {
         "href": "/jv/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Milih hinge kanggo frame merek dhewe? Carane desain barrel lan hardware merek bisa selaras ana ing {anchor}.",
-        "anchor": "pandhuan merek lan hardware khusus"
+        "sentence": "Milih engsel kanggo bingkai merek dhewe? Carane desain engsel laras lan hardware merek bisa selaras ana ing {anchor}.",
+        "anchor": "pandhuan branding lan hardware khusus"
       },
       "quickPills": [
         "65 Profil Perangkat Keras Presisi",

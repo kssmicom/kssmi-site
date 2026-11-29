@@ -199,7 +199,7 @@ export const CUSTOMIZATION_ZH: CustomizationLocaleBundle = {
       "relatedGuide": {
         "href": "/zh/blog/eyewear-lens-materials-comparison/",
         "sentence": "还在为镜片基材、色调或镀膜的选择犹豫？在{anchor}里并排比较各选项。",
-        "anchor": "我们的镜片材料对比指南"
+        "anchor": "我们的镜片材质对比指南"
       },
       "quickPills": [
         "可选基材：TAC / CR-39 / 尼龙 / PC",
@@ -389,7 +389,7 @@ export const CUSTOMIZATION_ZH: CustomizationLocaleBundle = {
       "relatedGuide": {
         "href": "/zh/blog/eyewear-branding-logo-hardware/",
         "sentence": "为自有品牌镜架挑选铰链？桶形设计与品牌五金的配合方式见{anchor}。",
-        "anchor": "我们的定制品牌化与五金指南"
+        "anchor": "我们的眼镜品牌定制与五金指南"
       },
       "quickPills": [
         "65 款精密五金结构规格",

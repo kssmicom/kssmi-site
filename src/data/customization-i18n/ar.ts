@@ -198,8 +198,8 @@ export const CUSTOMIZATION_AR: CustomizationLocaleBundle = {
       "intro": "تصفح 122 خياراً من عدسات الشمس والموضة والطلاء العاكس ومرشحات الضوء الأزرق. تتوفر بخامات TAC المستقطبة، CR-39، Nylon (PA)، Polycarbonate (PC)، وعدسات العرض البصرية غير الطبية مع حماية UV400.",
       "relatedGuide": {
         "href": "/ar/blog/eyewear-lens-materials-comparison/",
-        "sentence": "لست متأكدًا من مادة العدسة أو الصبغة أو الطلاء المناسب لمشروعك؟ قارن الخيارات في {anchor}.",
-        "anchor": "دليلنا لمقارنة مواد العدسات"
+        "sentence": "لست متأكدًا من خامة العدسة أو الصبغة أو الطلاء المناسب لمشروعك؟ قارن الخيارات في {anchor}.",
+        "anchor": "دليلنا لمقارنة خامات العدسات"
       },
       "quickPills": [
         "الخامات: TAC / CR-39 / Nylon / PC",
@@ -389,7 +389,7 @@ export const CUSTOMIZATION_AR: CustomizationLocaleBundle = {
       "relatedGuide": {
         "href": "/ar/blog/eyewear-branding-logo-hardware/",
         "sentence": "تختار المفصلات لإطار يحمل علامتك التجارية؟ تعرف على انسجام تصميم المفصلة مع المعدنيات المخصصة في {anchor}.",
-        "anchor": "دليلنا للعلامة التجارية والمعدنيات المخصصة"
+        "anchor": "دليلنا للعلامة التجارية والقطع المعدنية المخصصة"
       },
       "quickPills": [
         "65 بروفيل هاردوير دقيقاً",

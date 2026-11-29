@@ -198,8 +198,8 @@ export const CUSTOMIZATION_VI: CustomizationLocaleBundle = {
       "intro": "Khám phá 122 tùy chọn tròng kính mát, màu thời trang, tráng gương và lọc ánh sáng xanh. Hỗ trợ tròng phân cực TAC, CR-39, Nylon (PA), Polycarbonate (PC) và tròng mẫu quang học không độ đạt chuẩn chống tia UV400.",
       "relatedGuide": {
         "href": "/vi/blog/eyewear-lens-materials-comparison/",
-        "sentence": "Chưa chắc vật liệu, màu nhuộm hay lớp phủ tròng kính nào phù hợp với dự án? So sánh các lựa chọn trong {anchor}.",
-        "anchor": "cẩm nang so sánh vật liệu tròng kính của chúng tôi"
+        "sentence": "Chưa chắc chất liệu, màu nhuộm hay lớp phủ tròng kính nào phù hợp với dự án? So sánh các lựa chọn trong {anchor}.",
+        "anchor": "cẩm nang so sánh chất liệu tròng kính của chúng tôi"
       },
       "quickPills": [
         "Chất liệu: TAC / CR-39 / Nylon / PC",
@@ -389,7 +389,7 @@ export const CUSTOMIZATION_VI: CustomizationLocaleBundle = {
       "relatedGuide": {
         "href": "/vi/blog/eyewear-branding-logo-hardware/",
         "sentence": "Đang chọn bản lề cho gọng mang thương hiệu riêng? Cách thiết kế trục bản lề kết hợp phụ kiện thương hiệu có trong {anchor}.",
-        "anchor": "cẩm nang thương hiệu và phụ kiện riêng của chúng tôi"
+        "anchor": "cẩm nang thương hiệu và phụ kiện kim loại của chúng tôi"
       },
       "quickPills": [
         "65 cấu hình linh kiện chính xác",

@@ -198,8 +198,8 @@ export const CUSTOMIZATION_TR: CustomizationLocaleBundle = {
       "intro": "122 güneş, moda, aynalı ve mavi ışık filtreli lens seçeneğini inceleyin. UV400 korumalı TAC polarize, CR-39, Naylon (PA), Polikarbonat (PC) ve numarasız optik demo lens seçenekleriyle sunulur.",
       "relatedGuide": {
         "href": "/tr/blog/eyewear-lens-materials-comparison/",
-        "sentence": "Projeniz için hangi lens malzemesi, renk veya kaplamanın uygun olduğundan emin değil misiniz? Seçenekleri {anchor} içinde karşılaştırın.",
-        "anchor": "lens malzemeleri karşılaştırma rehberimiz"
+        "sentence": "Projeniz için hangi gözlük camı malzemesi, renk veya kaplamanın uygun olduğundan emin değil misiniz? Seçenekleri {anchor} içinde karşılaştırın.",
+        "anchor": "gözlük camı malzemeleri karşılaştırma rehberimiz"
       },
       "quickPills": [
         "Malzemeler: TAC / CR-39 / Naylon / PC",
@@ -388,8 +388,8 @@ export const CUSTOMIZATION_TR: CustomizationLocaleBundle = {
       "intro": "Dört mühendislik serisindeki (BC, BD, BS, BT) 65 hassas işlenmiş menteşe bileşenini karşılaştırın — güçlendirilmiş halkalı menteşeler, görünür perçinli tasarımlar, 90°/180° durdurucular ve Fransız ön bağlantılar dahil.",
       "relatedGuide": {
         "href": "/tr/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Markalı bir çerçeve için menteşe mi seçiyorsunuz? Barrel tasarımı ile marka donanımının uyumunu {anchor} içinde görün.",
-        "anchor": "özel marka ve donanım rehberimiz"
+        "sentence": "Markalı bir çerçeve için menteşe mi seçiyorsunuz? Menteşe tasarımı ile marka donanımının uyumunu {anchor} içinde görün.",
+        "anchor": "özel markalama ve donanım rehberimiz"
       },
       "quickPills": [
         "65 Hassas Donanım Profili",

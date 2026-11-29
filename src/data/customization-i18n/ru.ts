@@ -199,7 +199,7 @@ export const CUSTOMIZATION_RU: CustomizationLocaleBundle = {
       "relatedGuide": {
         "href": "/ru/blog/eyewear-lens-materials-comparison/",
         "sentence": "Не уверены, какой материал, тонировка или покрытие линз подойдут для вашего проекта? Сравните варианты в {anchor}.",
-        "anchor": "нашем руководстве по сравнению материалов линз"
+        "anchor": "нашем руководстве по сравнению материалов очковых линз"
       },
       "quickPills": [
         "Материалы: TAC / CR-39 / Nylon / PC",

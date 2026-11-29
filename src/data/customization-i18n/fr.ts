@@ -275,8 +275,8 @@ export const CUSTOMIZATION_FR: CustomizationLocaleBundle = {
       "intro": "Sélectionnez parmi 18 teintes métalliques déposées sous vide IP/PVD en finition miroir polie ou satinée semi-mate. Conçues pour le titane, l'acier inoxydable, le Monel ainsi que les charnières et plaquettes de nez assorties.",
       "relatedGuide": {
         "href": "/fr/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Vous planifiez les coloris IP/PVD des montures ou du hardware du logo ? Découvrez comment coordonner les finitions avec votre marque dans {anchor}.",
-        "anchor": "notre guide des traitements et finitions logo"
+        "sentence": "Vous planifiez les coloris IP/PVD des montures ou des pièces métalliques du logo ? Découvrez comment coordonner les finitions avec votre marque dans {anchor}.",
+        "anchor": "notre guide de placage et finitions logo"
       },
       "quickPills": [
         "Procédé : Placage sous Vide IP / PVD",
@@ -388,8 +388,8 @@ export const CUSTOMIZATION_FR: CustomizationLocaleBundle = {
       "intro": "Comparez 65 charnières usinées avec précision réparties en quatre séries techniques (BC, BD, BS, BT)—incluant charnières renforcées à charnerons, modèles rivetés visibles, butées 90°/180° et charnières face française.",
       "relatedGuide": {
         "href": "/fr/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Vous choisissez des charnières pour une monture à votre marque ? Découvrez comment barillets et hardware de marque s'articulent dans {anchor}.",
-        "anchor": "notre guide branding et hardware sur mesure"
+        "sentence": "Vous choisissez des charnières pour une monture à votre marque ? Découvrez comment barillets et pièces métalliques de marque s'articulent dans {anchor}.",
+        "anchor": "notre guide branding et composants métal sur mesure"
       },
       "quickPills": [
         "65 Profils Mécaniques de Précision",

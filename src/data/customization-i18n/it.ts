@@ -275,7 +275,7 @@ export const CUSTOMIZATION_IT: CustomizationLocaleBundle = {
       "intro": "Scegli tra 18 tonalità metalliche depositate sottovuoto IP/PVD in finitura lucida a specchio e satinata semi-opaca. Progettate per montature in titanio, acciaio inox, Monel e minuteria metallica coordinata come cerniere e naselli.",
       "relatedGuide": {
         "href": "/it/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Stai pianificando i colori IP/PVD per montature o hardware del logo? Scopri come coordinare le finiture con il branding nella {anchor}.",
+        "sentence": "Stai pianificando i colori IP/PVD per montature o componenti metallici del logo? Scopri come coordinare le finiture con il branding nella {anchor}.",
         "anchor": "nostra guida a placcature e finiture del logo"
       },
       "quickPills": [
@@ -388,8 +388,8 @@ export const CUSTOMIZATION_IT: CustomizationLocaleBundle = {
       "intro": "Confronta 65 cerniere fresate di precisione suddivise in quattro serie ingegneristiche (BC, BD, BS, BT), incluse cerniere a barilotto rinforzate, modelli a vista con rivetti, fermi a 90°/180° e cerniere frontali francesi.",
       "relatedGuide": {
         "href": "/it/blog/eyewear-branding-logo-hardware/",
-        "sentence": "Stai scegliendo le cerniere per una montura a marchio proprio? Scopri come design del barilotto e hardware personalizzato si incontrano nella {anchor}.",
-        "anchor": "nostra guida al branding e hardware personalizzato"
+        "sentence": "Stai scegliendo le cerniere per una montura a marchio proprio? Scopri come design del barilotto e componenti metallici personalizzati si incontrano nella {anchor}.",
+        "anchor": "nostra guida al branding e ai componenti metallici"
       },
       "quickPills": [
         "65 Profili di Minuteria di Precisione",
