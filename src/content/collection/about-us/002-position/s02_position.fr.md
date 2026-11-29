@@ -24,7 +24,7 @@ s02_position:
     - "Fournir des verres correcteurs."
     - "Fabriquer ou revendre des emballages de vente au détail."
     - "Accepter un projet sous le minimum de matériau ou de construction."
-  closing: "Une lacune du catalogue n'est pas une lacune de compétence. Si votre design appelle une construction absente du catalogue, nous étudions la voie de matériau réalisable — une vraie monture enveloppante, par exemple, relève de l'injection TR-90 et non de la feuille d'acétate — et nous chiffrons ce qui peut réellement être produit."
+  closing: "Une lacune du catalogue n'est pas une lacune de compétence. Au contraire, les designs du catalogue ne sont là que pour vous inspirer : si votre design appelle une construction absente du catalogue, nous étudions la voie de matériau réalisable — une vraie monture enveloppante, par exemple, relève de l'injection TR-90 et non de la feuille d'acétate — et nous chiffrons ce qui peut réellement être produit."
   exploreLabel: "Voir comment fonctionne le développement sur mesure"
   exploreUrl: "/customization/"
 ---

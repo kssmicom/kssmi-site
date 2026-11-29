@@ -24,7 +24,7 @@ s02_position:
     - "Korrektionsgläser liefern."
     - "Einzelhandelsverpackungen herstellen oder weiterverkaufen."
     - "Ein Projekt unterhalb des Material- oder Konstruktionsminimums annehmen."
-  closing: "Eine Lücke im Katalog ist keine Lücke in der Kompetenz. Verlangt Ihr Design eine Konstruktion, die der Katalog nicht zeigt, prüfen wir den machbaren Materialweg – eine echte Wraparound-Fassung etwa entsteht im TR-90-Spritzguss und nicht aus Acetatplatte – und kalkulieren, was tatsächlich produziert werden kann."
+  closing: "Eine Lücke im Katalog ist keine Lücke in der Kompetenz. Im Gegenteil: Die Designs im Katalog dienen nur Ihrer Inspiration. Verlangt Ihr Design eine Konstruktion, die der Katalog nicht zeigt, prüfen wir den machbaren Materialweg – eine echte Wraparound-Fassung etwa entsteht im TR-90-Spritzguss und nicht aus Acetatplatte – und kalkulieren, was tatsächlich produziert werden kann."
   exploreLabel: "So läuft die individuelle Entwicklung ab"
   exploreUrl: "/customization/"
 ---

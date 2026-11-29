@@ -24,7 +24,7 @@ s02_position:
     - "Fornire lenti da vista."
     - "Produrre o rivendere packaging per il dettaglio."
     - "Accettare un progetto al di sotto del minimo di materiale o di costruzione."
-  closing: "Una lacuna nel catalogo non è una lacuna nelle capacità. Se il vostro design richiede una costruzione che il catalogo non mostra, valutiamo il percorso di materiale praticabile — una vera montatura avvolgente, per esempio, richiede iniezione di TR-90 anziché lastra di acetato — e preventiviamo ciò che può essere effettivamente prodotto."
+  closing: "Una lacuna nel catalogo non è una lacuna nelle capacità. Anzi, i design del catalogo servono solo a ispirarvi: se il vostro design richiede una costruzione che il catalogo non mostra, valutiamo il percorso di materiale praticabile — una vera montatura avvolgente, per esempio, richiede iniezione di TR-90 anziché lastra di acetato — e preventiviamo ciò che può essere effettivamente prodotto."
   exploreLabel: "Scoprite come funziona lo sviluppo su misura"
   exploreUrl: "/customization/"
 ---

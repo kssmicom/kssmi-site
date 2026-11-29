@@ -24,7 +24,7 @@ s02_position:
     - "Nyedhiyakake lensa resep."
     - "Damel utawi nyade malih kemasan ritel."
     - "Nampi proyèk ing sangandhaping minimal bahan utawi konstruksi."
-  closing: "Kekosongan ing katalog sanés kekosongan kapasitas. Menawi desain panjenengan mbetahaken konstruksi ingkang boten kapacak ing katalog, kita nliti jalur bahan ingkang saged dipunwujudaken — tuladhanipun, pigura wrap ingkang saé punika asil injeksi TR-90, sanés lembaran asetat — lajeng maringi penawaran ingkang saestu saged dipunproduksi."
+  closing: "Kekosongan ing katalog sanés kekosongan kapasitas. Kosok wangsulipun, desain ing katalog namung dados sumber inspirasi panjenengan: menawi desain panjenengan mbetahaken konstruksi ingkang boten kapacak ing katalog, kita nliti jalur bahan ingkang saged dipunwujudaken — tuladhanipun, pigura wrap ingkang saé punika asil injeksi TR-90, sanés lembaran asetat — lajeng maringi penawaran ingkang saestu saged dipunproduksi."
   exploreLabel: "Pirsani cara pangembangan custom"
   exploreUrl: "/customization/"
 ---

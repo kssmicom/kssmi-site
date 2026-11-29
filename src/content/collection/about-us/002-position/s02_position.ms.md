@@ -24,7 +24,7 @@ s02_position:
     - "Membekalkan kanta preskripsi."
     - "Mengilang atau menjual semula pembungkusan runcit."
     - "Menerima projek di bawah minimum bahan atau struktur."
-  closing: "Kekurangan dalam katalog bukan kekurangan keupayaan. Jika reka bentuk anda memerlukan struktur yang tidak dipaparkan dalam katalog, kami meneliti laluan bahan yang boleh dilaksanakan — contohnya, bingkai wrap sebenar dihasilkan melalui acuan suntikan TR-90 dan bukan kepingan asetat — dan menyebut harga apa yang benar-benar boleh dihasilkan."
+  closing: "Kekurangan dalam katalog bukan kekurangan keupayaan. Sebaliknya, reka bentuk dalam katalog hanyalah sumber inspirasi anda: jika reka bentuk anda memerlukan struktur yang tidak dipaparkan dalam katalog, kami meneliti laluan bahan yang boleh dilaksanakan — contohnya, bingkai wrap sebenar dihasilkan melalui acuan suntikan TR-90 dan bukan kepingan asetat — dan menyebut harga apa yang benar-benar boleh dihasilkan."
   exploreLabel: "Lihat cara pembangunan tersuai berfungsi"
   exploreUrl: "/customization/"
 ---

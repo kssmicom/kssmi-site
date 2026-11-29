@@ -24,7 +24,7 @@ s02_position:
     - "Cung cấp tròng kính thuốc."
     - "Sản xuất hoặc bán lại bao bì bán lẻ."
     - "Nhận dự án dưới mức tối thiểu về vật liệu hoặc kết cấu."
-  closing: "Khoảng trống trong catalogue không phải khoảng trống về năng lực. Nếu thiết kế cần một kết cấu không có trong catalogue, chúng tôi xem xét hướng vật liệu khả thi — ví dụ, gọng ôm sát thực sự phải dùng TR-90 ép phun chứ không phải tấm axetat — và báo giá những gì thực sự có thể sản xuất."
+  closing: "Khoảng trống trong catalogue không phải khoảng trống về năng lực. Ngược lại, các thiết kế trong catalogue chỉ để truyền cảm hứng cho bạn: nếu thiết kế cần một kết cấu không có trong catalogue, chúng tôi xem xét hướng vật liệu khả thi — ví dụ, gọng ôm sát thực sự phải dùng TR-90 ép phun chứ không phải tấm axetat — và báo giá những gì thực sự có thể sản xuất."
   exploreLabel: "Xem cách phát triển theo yêu cầu"
   exploreUrl: "/customization/"
 ---

@@ -24,7 +24,7 @@ s02_position:
     - "Suministrar lentes graduadas."
     - "Fabricar o revender embalaje de venta al público."
     - "Aceptar un proyecto por debajo del mínimo de material o de construcción."
-  closing: "Una laguna en el catálogo no es una laguna de capacidad. Si su diseño requiere una construcción que el catálogo no muestra, revisamos la ruta de material viable —una montura envolvente real, por ejemplo, se hace por inyección de TR-90 y no con lámina de acetato— y cotizamos lo que realmente se puede producir."
+  closing: "Una laguna en el catálogo no es una laguna de capacidad. Más bien, los diseños del catálogo solo sirven para inspirarle: si su diseño requiere una construcción que el catálogo no muestra, revisamos la ruta de material viable —una montura envolvente real, por ejemplo, se hace por inyección de TR-90 y no con lámina de acetato— y cotizamos lo que realmente se puede producir."
   exploreLabel: "Vea cómo funciona el desarrollo a medida"
   exploreUrl: "/customization/"
 ---

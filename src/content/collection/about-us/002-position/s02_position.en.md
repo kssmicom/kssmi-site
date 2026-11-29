@@ -24,7 +24,7 @@ s02_position:
     - "Supply prescription lenses."
     - "Manufacture or resell retail packaging."
     - "Take a project below the material or construction minimum."
-  closing: "A catalog gap is not a capability gap. If your design calls for a construction the catalog does not show, we review the workable material route — a true wrap frame, for example, is TR-90 injection rather than acetate sheet — and quote what can actually be produced."
+  closing: "A catalog gap is not a capability gap. Rather, the designs in the catalog are only there to inspire you: if your design calls for a construction the catalog does not show, we review the workable material route — a true wrap frame, for example, is TR-90 injection rather than acetate sheet — and quote what can actually be produced."
   exploreLabel: "See how custom development works"
   exploreUrl: "/customization/"
 ---

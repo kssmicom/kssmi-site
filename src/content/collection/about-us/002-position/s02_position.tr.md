@@ -24,7 +24,7 @@ s02_position:
     - "Reçeteli cam tedarik etmeyiz."
     - "Perakende ambalaj üretmeyiz veya yeniden satmayız."
     - "Malzeme veya konstrüksiyon minimumunun altında proje almayız."
-  closing: "Katalogda bir boşluk olması, kapasite eksiği olduğu anlamına gelmez. Tasarımınız katalogda yer almayan bir konstrüksiyon gerektiriyorsa, uygulanabilir malzeme yolunu inceleriz — örneğin gerçek bir wrap çerçeve, asetat levha değil TR-90 enjeksiyondur — ve gerçekte üretilebilecek olanın fiyatını veririz."
+  closing: "Katalogda bir boşluk olması, kapasite eksiği olduğu anlamına gelmez. Aksine, katalogdaki tasarımlar yalnızca size ilham vermek içindir: tasarımınız katalogda yer almayan bir konstrüksiyon gerektiriyorsa, uygulanabilir malzeme yolunu inceleriz — örneğin gerçek bir wrap çerçeve, asetat levha değil TR-90 enjeksiyondur — ve gerçekte üretilebilecek olanın fiyatını veririz."
   exploreLabel: "Özel geliştirme sürecinin nasıl işlediğini görün"
   exploreUrl: "/customization/"
 ---

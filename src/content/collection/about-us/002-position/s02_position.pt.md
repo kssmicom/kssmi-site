@@ -24,7 +24,7 @@ s02_position:
     - "Fornecer lentes com graduação."
     - "Fabricar ou revender embalagens de retalho."
     - "Aceitar um projeto abaixo do mínimo de material ou de construção."
-  closing: "Uma lacuna no catálogo não é uma lacuna de capacidade. Se o seu design exige uma construção que o catálogo não apresenta, analisamos a via de material viável — uma verdadeira armação wrap, por exemplo, é injeção de TR-90 e não acetato em chapa — e orçamentamos o que pode efetivamente ser produzido."
+  closing: "Uma lacuna no catálogo não é uma lacuna de capacidade. Pelo contrário, os designs do catálogo servem apenas para o inspirar: se o seu design exige uma construção que o catálogo não apresenta, analisamos a via de material viável — uma verdadeira armação wrap, por exemplo, é injeção de TR-90 e não acetato em chapa — e orçamentamos o que pode efetivamente ser produzido."
   exploreLabel: "Ver como funciona o desenvolvimento personalizado"
   exploreUrl: "/customization/"
 ---
