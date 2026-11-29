@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "写真だけで構造を約束することはありません。機構はデザインに合わせて設計し、試作前に2D図面で確定します。"
+  imageCaption: "2D図面で、金型製作前に形状、寸法、色、部品の位置を確定します。"
 ---

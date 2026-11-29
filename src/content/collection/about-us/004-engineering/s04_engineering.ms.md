@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Kami tidak menjanjikan sesuatu struktur berdasarkan foto. Mekanisme direka untuk reka bentuk berkenaan dan disahkan dalam lukisan 2D sebelum pensampelan."
+  imageCaption: "Lukisan 2D menentukan bentuk, dimensi, warna dan kedudukan komponen sebelum pembuatan acuan."
 ---

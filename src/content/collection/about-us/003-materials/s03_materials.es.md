@@ -47,4 +47,8 @@ s03_materials:
       url: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a80517080185520c2b70630/main.mp4"
       poster: "/media/collection/about/videos/LXFKGe.webp"
   imageCaption: "Acabado del acetato en la fábrica de Kssmi en Longgang, Shenzhen."
+  tableLabels:
+    material: "Material"
+    bestFor: "Ideal para"
+    whatWeDo: "Qué hacemos"
 ---

@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Bir fotoğraftan yola çıkarak konstrüksiyon vaat etmeyiz. Mekanizma, tasarım için mühendislikle geliştirilir ve numuneden önce 2D çizimde teyit edilir."
+  imageCaption: "2D çizim, kalıp üretiminden önce şekli, ölçüleri, renkleri ve bileşen konumlarını tanımlar."
 ---

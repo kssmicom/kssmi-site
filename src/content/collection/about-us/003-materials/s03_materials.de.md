@@ -47,4 +47,8 @@ s03_materials:
       url: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a80517080185520c2b70630/main.mp4"
       poster: "/media/collection/about/videos/LXFKGe.webp"
   imageCaption: "Acetat-Finish im Kssmi-Werk in Longgang, Shenzhen."
+  tableLabels:
+    material: "Material"
+    bestFor: "Ideal für"
+    whatWeDo: "Was wir tun"
 ---

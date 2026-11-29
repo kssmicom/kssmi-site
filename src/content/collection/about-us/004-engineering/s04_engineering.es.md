@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "No prometemos una construcción a partir de una foto. El mecanismo se diseña para el proyecto y se confirma en el plano 2D antes del muestreo."
+  imageCaption: "El dibujo 2D define la forma, las dimensiones, los colores y la posición de los componentes antes del utillaje."
 ---

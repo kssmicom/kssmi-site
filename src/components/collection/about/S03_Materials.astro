@@ -51,9 +51,9 @@ const materialVideos: Array<{ title: string; duration?: string; url: string; pos
             <caption class="sr-only">Kssmi eyewear frame materials and construction routes</caption>
             <thead class="bg-[#5D4E37] text-white">
               <tr>
-                <th scope="col" class="px-5 py-4 text-[11px] font-semibold uppercase tracking-[0.14em]">Material</th>
-                <th scope="col" class="px-5 py-4 text-[11px] font-semibold uppercase tracking-[0.14em]">Best for</th>
-                <th scope="col" class="px-5 py-4 text-[11px] font-semibold uppercase tracking-[0.14em]">What we do</th>
+                <th scope="col" class="px-5 py-4 text-[11px] font-semibold uppercase tracking-[0.14em]">{d.tableLabels?.material || 'Material'}</th>
+                <th scope="col" class="px-5 py-4 text-[11px] font-semibold uppercase tracking-[0.14em]">{d.tableLabels?.bestFor || 'Best for'}</th>
+                <th scope="col" class="px-5 py-4 text-[11px] font-semibold uppercase tracking-[0.14em]">{d.tableLabels?.whatWeDo || 'What we do'}</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-stone-100">

@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Chúng tôi không cam kết một kết cấu chỉ từ bức ảnh. Cơ cấu được thiết kế cho từng mẫu và xác nhận trong bản vẽ 2D trước khi làm mẫu."
+  imageCaption: "Bản vẽ 2D xác định hình dạng, kích thước, màu sắc và vị trí các linh kiện trước khi làm khuôn."
 ---

@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "We do not promise a construction from a photo. The mechanism is engineered for the design and confirmed in the 2D drawing before sampling."
+  imageCaption: "The 2D drawing defines shape, dimensions, colors and component positions before tooling."
 ---

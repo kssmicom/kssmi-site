@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "हम फोटो देखकर किसी बनावट का वादा नहीं करते। तंत्र को डिज़ाइन के लिए इंजीनियर किया जाता है और नमूना बनाने से पहले 2D ड्रॉइंग में पुष्ट किया जाता है।"
+  imageCaption: "2D ड्रॉइंग टूलिंग से पहले आकार, माप, रंग और कंपोनेंट की स्थिति तय करती है।"
 ---

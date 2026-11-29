@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Мо конструксияро аз рӯи акс ваъда намедиҳем. Механизм барои тарҳ тарҳрезӣ ва дар расми 2D пеш аз гирифтани намуна тасдиқ мешавад."
+  imageCaption: "Расми 2D шакл, андоза, ранг ва ҷойгиршавии қисмҳоро пеш аз сохтани қолаб муайян мекунад."
 ---

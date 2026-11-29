@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Wir sagen keine Konstruktion anhand eines Fotos zu. Der Mechanismus wird für das Design konstruiert und vor der Bemusterung in der 2D-Zeichnung bestätigt."
+  imageCaption: "Die 2D-Zeichnung legt Form, Abmessungen, Farben und Position der Komponenten vor dem Werkzeugbau fest."
 ---

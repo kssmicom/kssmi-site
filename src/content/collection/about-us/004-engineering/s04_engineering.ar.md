@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "لا نعد بهيكل انطلاقًا من صورة. تُهندس الآلية للتصميم وتُعتمد في الرسم ثنائي الأبعاد قبل أخذ العينات."
+  imageCaption: "يحدد الرسم ثنائي الأبعاد الشكل والأبعاد والألوان ومواضع المكونات قبل تصنيع القوالب."
 ---

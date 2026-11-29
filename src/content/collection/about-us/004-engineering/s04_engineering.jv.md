@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Kita boten njajikaken konstruksi saking foto. Mekanismenipun dipunrancang kagem desainipun lan dipunkonfirmasi ing gambar 2D saderengipun sampling."
+  imageCaption: "Gambar 2D nemtokake wangun, ukuran, warna, lan posisi komponen sadurunge nggawe cetakan."
 ---

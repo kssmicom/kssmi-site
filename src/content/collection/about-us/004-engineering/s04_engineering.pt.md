@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Não prometemos uma construção a partir de uma fotografia. O mecanismo é concebido para o design e confirmado no desenho 2D antes da amostragem."
+  imageCaption: "O desenho 2D define a forma, as dimensões, as cores e a posição dos componentes antes de abrir moldes."
 ---

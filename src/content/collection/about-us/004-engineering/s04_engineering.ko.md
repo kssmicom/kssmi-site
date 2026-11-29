@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "사진만 보고 구조를 약속하지 않습니다. 기구는 디자인에 맞춰 설계되고 샘플 제작 전에 2D 도면에서 확인됩니다."
+  imageCaption: "2D 도면은 금형 제작 전에 형상, 치수, 색상 및 부품 위치를 정의합니다."
 ---

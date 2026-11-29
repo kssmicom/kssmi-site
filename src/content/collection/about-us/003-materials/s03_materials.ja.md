@@ -47,4 +47,8 @@ s03_materials:
       url: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a80517080185520c2b70630/main.mp4"
       poster: "/media/collection/about/videos/LXFKGe.webp"
   imageCaption: "深セン龍崗のKssmi工場でのアセテート仕上げ。"
+  tableLabels:
+    material: "素材"
+    bestFor: "最適用途"
+    whatWeDo: "当社の対応"
 ---

@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Мы не обещаем конструкцию по фотографии. Механизм проектируется под дизайн и фиксируется в 2D-чертеже до изготовления образцов."
+  imageCaption: "2D-чертёж определяет форму, размеры, цвета и расположение компонентов до изготовления оснастки."
 ---

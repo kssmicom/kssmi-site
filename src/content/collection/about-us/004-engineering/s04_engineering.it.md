@@ -35,4 +35,5 @@ s04_engineering:
       videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6af5cac421c425d15e5a142c/main.mp4"
       videoPoster: "/media/collection/about/videos/Adyayx.webp"
   closing: "Non promettiamo una costruzione partendo da una foto. Il meccanismo viene progettato per il design e confermato nel disegno 2D prima della campionatura."
+  imageCaption: "Il disegno 2D definisce forma, dimensioni, colori e posizione dei componenti prima di realizzare gli stampi."
 ---
