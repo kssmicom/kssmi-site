@@ -19,6 +19,8 @@ interface Props {
   type?: 'website' | 'product' | 'article';
   noindex?: boolean;
   noHreflang?: boolean;
+  /** Languages a real translated page exists for; defaults to all site languages. */
+  hreflangLangs?: string[];
 }
 
 const {
@@ -31,7 +33,8 @@ const {
   canonical,
   type = 'website',
   noindex = false,
-  noHreflang = false
+  noHreflang = false,
+  hreflangLangs
 } = Astro.props;
 
 const t = await getTranslations(lang);
@@ -271,7 +274,7 @@ const websiteSchema = {
   )}
 
   <!-- Hreflang Tags for Multilingual SEO -->
-  {shouldRenderHreflang && languages.map((l) => (
+  {shouldRenderHreflang && (hreflangLangs ?? languages).map((l) => (
     <link
       rel="alternate"
       hreflang={l}

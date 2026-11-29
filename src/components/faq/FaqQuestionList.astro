@@ -8,6 +8,7 @@
  * live from the article search box without collapsing answers.
  */
 import { groupFaqItems, type FaqItem, type FaqTopic } from './faqData';
+import { faqAnswerToHtml, faqAnswerPlainText } from '../../utils/faqAnswer';
 
 interface Props {
   items: FaqItem[];
@@ -36,7 +37,7 @@ const faqSchema = items.length > 0 ? {
     "name": item.question,
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": item.answer
+      "text": faqAnswerPlainText(item.answer)
     }
   }))
 } : null;
@@ -68,7 +69,7 @@ const faqSchema = items.length > 0 ? {
                 <span class="faq-item__num" aria-hidden="true">{item.n}</span>
                 <QuestionHeading class="faq-item__q">{item.question}</QuestionHeading>
               </div>
-              <p class="faq-item__a">{item.answer}</p>
+              <div class="faq-item__a" set:html={faqAnswerToHtml(item.answer)} />
             </div>
             {item.image && (
               <figure class="faq-item__media">
@@ -218,6 +219,50 @@ const faqSchema = items.length > 0 ? {
     color: var(--faq-body);
     font-size: 0.975rem;
     line-height: 1.8;
+  }
+
+  /* Answer content below is injected via set:html (no scope attribute),
+     so these selectors must be global to match. */
+  :global(.faq-item__a p) {
+    margin: 0;
+  }
+
+  :global(.faq-item__a p + p),
+  :global(.faq-item__a ul),
+  :global(.faq-item__a ol) {
+    margin-top: 0.55rem;
+  }
+
+  :global(.faq-item__a ul),
+  :global(.faq-item__a ol) {
+    display: grid;
+    gap: 0.3rem;
+    padding-inline-start: 1.3rem;
+  }
+
+  :global(.faq-item__a ul) {
+    list-style: disc;
+  }
+
+  :global(.faq-item__a ol) {
+    list-style: decimal;
+  }
+
+  :global(.faq-item__a li::marker) {
+    color: var(--faq-accent);
+    font-weight: 600;
+  }
+
+  :global(.faq-item__a strong) {
+    color: var(--faq-ink);
+    font-weight: 700;
+  }
+
+  :global(.faq-item__a a) {
+    color: var(--faq-accent-strong);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
 
   .faq-item__media {
@@ -412,6 +457,11 @@ const faqSchema = items.length > 0 ? {
 
     .faq-item__a {
       padding-inline-start: 0;
+    }
+
+    :global(.faq-item__a ul),
+    :global(.faq-item__a ol) {
+      padding-inline-start: 1.1rem;
     }
   }
 </style>

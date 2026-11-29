@@ -58,7 +58,7 @@ if (subtopicObj?.href) {
 breadcrumbItems.push({ label: article.heading, href: '#' });
 ---
 
-<Layout title={article.seoTitle} lang={lang} description={article.seoDescription} image={article.cover} type="article">
+<Layout title={article.seoTitle} lang={lang} description={article.seoDescription} image={article.cover} type="article" keywords={article.seoKeywords} hreflangLangs={article.translationLangs}>
   <Header lang={lang} />
   <Breadcrumb items={breadcrumbItems} lang={lang} />
 

@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript';
@@ -225,6 +225,97 @@ for (const [lang, items] of faqByLanguage) {
       ? (text.match(/\d+(?:[-–]\d+)?/g) ?? []).map((value) => value.replace('–', '-')).sort()
       : null);
     assert(numbers(item.answer) === numbers(english?.answer), `${lang} FAQ item ${index + 1} must preserve numeric facts.`);
+  }
+}
+
+// ── All FAQ articles: translation states, required fields, keywords, internal links ──
+// The legacy block above pins eyewear-factory-faq to 17 languages. Newer articles
+// ship language-by-language (EN first), so this block checks whatever really exists.
+const allFaqRoot = path.join(root, 'src', 'content', 'faq');
+const faqArticleDirs = readdirSync(allFaqRoot, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory() && entry.name !== 'index')
+  .map((entry) => entry.name)
+  .sort();
+const knownArticleSlugs = new Set(faqArticleDirs);
+
+for (const slug of faqArticleDirs) {
+  const dirPath = path.join(allFaqRoot, slug);
+  const files = readdirSync(dirPath).filter((name) => name !== '.DS_Store').sort();
+  const enFileName = `${slug}.en.md`;
+  if (!files.includes(enFileName)) {
+    failures.push(`src/content/faq/${slug}: missing ${enFileName} (the EN master is required).`);
+    continue;
+  }
+  const parseFaqArticle = (file) => {
+    // read() resolves paths against the project root, so pass a root-relative path.
+    const source = read(path.join('src', 'content', 'faq', slug, file));
+    const match = source.match(/^---\n([\s\S]*?)\n---\s*$/);
+    if (!match) throw new Error('must have frontmatter and an empty Markdown body.');
+    const data = yaml.load(match[1]);
+    const fileLang = file.match(/\.([a-z]{2})\.md$/)?.[1];
+    if (data?.lang !== fileLang || data?.slug !== slug) throw new Error('lang/slug must match the file name.');
+    if (!Array.isArray(data?.items) || data.items.length === 0) throw new Error('requires a non-empty items array.');
+    for (const [index, item] of data.items.entries()) {
+      for (const field of ['question', 'answer']) {
+        if (typeof item?.[field] !== 'string' || !item[field].trim()) throw new Error(`item ${index + 1} requires a non-empty ${field}.`);
+      }
+    }
+    const serialized = JSON.stringify(data);
+    if (data.lang === 'zh') {
+      // The legal entity names must stay verbatim so buyers can verify contracts
+      // and payment beneficiaries; every other brand mention must use 可米.
+      const brandText = serialized.replace(/Kssmi Technology Co\., (Limited|Ltd\.?)/g, '');
+      if (/Kssmi|KSSMI|柯视觅/.test(brandText) || !brandText.includes('可米')) {
+        throw new Error('must preserve the localized brand (可米); only the legal entity names may appear in English.');
+      }
+    }
+    return data;
+  };
+  try {
+    const enData = parseFaqArticle(enFileName);
+    const keywordCount = typeof enData?.seoKeywords === 'string'
+      ? enData.seoKeywords.split(',').filter((phrase) => phrase.trim()).length
+      : 0;
+    if (keywordCount < 6 || keywordCount > 8) {
+      failures.push(`src/content/faq/${slug}/${enFileName}: seoKeywords must list 6-8 comma-separated phrases (got ${keywordCount}).`);
+    }
+    const checkAnswerLinks = (fileName, lang, items) => {
+      // Non-EN answers must link to their own language tree; every link target must
+      // exist *in that language* — a link to an untranslated article would 404.
+      const expectedPrefix = lang === 'en' ? '/faq/' : `/${lang}/faq/`;
+      for (const [index, item] of items.entries()) {
+        for (const linkMatch of item.answer.matchAll(/\]\((\/(?:[a-z]{2}\/)?faq\/)([a-z0-9-]+)\//g)) {
+          const [linkPath, targetSlug] = [linkMatch[1], linkMatch[2]];
+          if (linkPath !== expectedPrefix) {
+            failures.push(`src/content/faq/${slug}/${fileName}: item ${index + 1} link "${linkPath}${targetSlug}/" must use the "${expectedPrefix}" prefix for language ${lang}.`);
+          } else if (!knownArticleSlugs.has(targetSlug)) {
+            failures.push(`src/content/faq/${slug}/${fileName}: item ${index + 1} links to unknown FAQ article "${expectedPrefix}${targetSlug}/".`);
+          } else if (!existsSync(path.join(allFaqRoot, targetSlug, `${targetSlug}.${lang}.md`))) {
+            failures.push(`src/content/faq/${slug}/${fileName}: item ${index + 1} links to ${expectedPrefix}${targetSlug}/ but ${targetSlug}.${lang}.md does not exist yet.`);
+          }
+        }
+      }
+    };
+    checkAnswerLinks(enFileName, 'en', enData.items);
+    for (const name of files.filter((file) => file !== enFileName)) {
+      try {
+        const data = parseFaqArticle(name);
+        checkAnswerLinks(name, data.lang, data.items);
+        if (data.items.length !== enData.items.length) {
+          failures.push(`src/content/faq/${slug}/${name}: item count (${data.items.length}) must match the EN master (${enData.items.length}).`);
+        }
+        const numericSignature = (text) => JSON.stringify(((text || '').match(/\d+(?:[-–]\d+)?/g) || []).map((v) => v.replace('–', '-')).sort());
+        data.items.forEach((item, index) => {
+          if (numericSignature(item.answer) !== numericSignature(enData.items[index]?.answer)) {
+            failures.push(`src/content/faq/${slug}/${name}: item ${index + 1} numeric tokens differ from the EN master.`);
+          }
+        });
+      } catch (error) {
+        failures.push(`src/content/faq/${slug}/${name}: ${error.message}`);
+      }
+    }
+  } catch (error) {
+    failures.push(`src/content/faq/${slug}/${enFileName}: ${error.message}`);
   }
 }
 

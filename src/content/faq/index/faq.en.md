@@ -1,8 +1,8 @@
 ---
 lang: "en"
 slug: "faq"
-seoTitle: "Eyewear Factory FAQ: Acetate, Metal & TR-90 Sunglasses | Kssmi"
-seoDescription: "FAQ from Kssmi, a Shenzhen eyewear factory since 2003: MOQ, OEM/ODM, samples, lead time, acetate, metal & TR-90 sunglasses and optical frames, QC and shipping."
+seoTitle: "Eyewear Manufacturing Help Center: MOQ, OEM, QC | Kssmi"
+seoDescription: "Browse Kssmi's eyewear manufacturing guides: MOQ rules, OEM/ODM samples and fees, payment verification, lead times, quality inspection, compliance and shipping."
 heading: "Frequently Asked Questions"
 subtitle: "Everything you need to know about working with Kssmi Eyewear"
 ui:

@@ -5,9 +5,14 @@ import { getActiveFaqFilterPaths, getFaqArticleSlugs } from '../../../components
 import { LANGUAGES } from '../../../translations';
 
 export async function getStaticPaths() {
-  const [slugs, filters] = await Promise.all([getFaqArticleSlugs(), getActiveFaqFilterPaths()]);
   const nonEnLangs = LANGUAGES.filter((l) => l !== 'en');
-  return nonEnLangs.flatMap((lang) => [
+  // Only publish languages with a real translation; the EN master must not be
+  // re-published as another language's page.
+  const perLang = await Promise.all(nonEnLangs.map(async (lang) => {
+    const [slugs, filters] = await Promise.all([getFaqArticleSlugs(lang), getActiveFaqFilterPaths(lang)]);
+    return { lang, slugs, filters };
+  }));
+  return perLang.flatMap(({ lang, slugs, filters }) => [
     ...slugs.map((slug) => ({
       params: { lang, path: slug },
       props: { kind: 'article' as const, slug },

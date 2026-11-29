@@ -4,69 +4,152 @@ slug: "eyewear-factory-faq"
 faqTopic: "oem-odm"
 faqSubtopic: "oem-odm-private-label"
 seoTitle: "FAQ Pabrik Kacamata: Kacamata Ireng Asetat, Logam & TR-90 | Kssmi"
-seoDescription: "FAQ saka Kssmi, pabrik kacamata ing Shenzhen wiwit 2003: MOQ, OEM/ODM, sampel, wektu produksi, kacamata ireng lan frame optik asetat, logam & TR-90, QC lan pengiriman."
+seoDescription: "FAQ saka Kssmi, pabrik kacamata ing Shenzhen wiwit 2003: MOQ, OEM/ODM, sampel, wektu produksi, kacamata ireng lan bingkai optik asetat, logam & TR-90, QC lan pengiriman."
 heading: "FAQ Pabrik Kacamata: Kacamata Ireng Asetat, Logam & TR-90"
 subtitle: "Kabeh sing perlu sampeyan ngerteni babagan kerja sama karo Kssmi Eyewear"
 items:
   - question: "Pira pesenan minimal saben model lan warna?"
-    answer: "Umume model asetat, logam lan titanium khusus diwiwiti saka 300 pasang saben model, biasane nganti 3 warna kanthi 100 pasang saben warna. Model serat karbon diwiwiti saka 200 pasang saben model. Model TR-90 mbutuhake 1200 pasang saben model, minimal 600 pasang saben warna. Bahan khusus lan warna lensa bisa duwe minimum dhewe. Model beda ora bisa digabung kanggo nyukupi MOQ, lan minimum digawe ing siji puteran produksi."
+    answer: |-
+      **Umume model asetat, logam lan titanium miwiti saka 300 pasang saben model** — biasane nganti 3 warna kanthi 100 pasang saben warna.
+
+      - Serat karbon: **200 pasang saben model**
+      - TR-90: **1200 pasang saben gaya**, kanthi paling sethithik **600 pasang saben warna**
+      - Bahan khusus lan warna lensa bisa duwe pesenan minimal kapisah
+      - Model sing beda ora bisa nganggo MOQ bebarengan; pesenan minimal digawe ing **siji puteran produksi**
+
+      Waca lengkapé: [Kepriye kerjane pesenan minimal kacamata khusus](/jv/faq/custom-eyewear-moq/).
     topic: "moq"
     image: "/media/faq/eyewear-factory-faq/moq-order-quantities.webp"
     imageAlt: "Pira pesenan minimal saben model lan warna?"
-  - question: "Apa sampeyan nawakake pangembangan OEM, ODM lan merek pribadi?"
-    answer: "Ya. Kssmi nggawe miturut desain sing sampeyan setujoni, ngembangake desain asli saka konsep sampeyan lan masang merek ing model katalog sing dipilih. Kita mriksa kelayakan lan menehi penawaran ruang lingkup sadurunge karya mbayar diwiwiti. Urutan lumrah yaiku persetujuan gambar, cetakan yen perlu, persetujuan sampel banjur produksi massal. Gambar referensi dadi arah desain asli; wenehana mung desain lan logo sing sampeyan duwe hak nggunakake."
+  - question: "Apa sampeyan nawakake pangembangan OEM, ODM lan private label?"
+    answer: |-
+      **Ya — OEM, ODM lan private label.** Kssmi nggawe miturut desain sing sampeyan setujoni, ngembangake desain asli saka konsep sampeyan, lan nateplikasi merek private-label ing model katalog sing dipilih.
+
+      - Tinjauan kelayakan lan penawaran lingkup teka **sadurunge karya mbayar apa wae diwiwiti**
+      - Urutan lumrah: persetujuan gambar → cetakan yen perlu → persetujuan sampel → produksi massal
+      - Gambar referensi menehi arah desain asli; mangga menehi mung desain lan logo sing sampeyan duwe hak nggunakake
     topic: "oem-odm"
     image: "/media/faq/eyewear-factory-faq/oem-odm-development.webp"
-    imageAlt: "Apa sampeyan nawakake pangembangan OEM, ODM lan merek pribadi?"
+    imageAlt: "Apa sampeyan nawakake pangembangan OEM, ODM lan private label?"
   - question: "Suwene pangembangan lan produksi massal?"
-    answer: "Gambar teknis mbutuhake 3–10 dina kerja. Sampel khusus sakabehe, kalebu nggawe cetakan yen perlu, mbutuhake 60 dina kerja sawise gambar disetujoni lan biaya sing gegandhengan dibayar lunas. Produksi massal mbutuhake 60 dina kerja sawise sampel disetujoni lan DP 50% ditampa, kanggo kabeh bahan kalebu bingkai TR-90 cetak injeksi."
+    answer: |-
+      **Gambar teknis butuh 3–10 dina kerja.**
+
+      - Sampel khusus lengkap, klebu cetakan yen dibutuhake: kira-kira **60 dina kerja** sawise persetujuan gambar lan pembayaran lunas biaya sing gegandhengan
+      - Produksi massal: kira-kira **60 dina kerja** sawise persetujuan sampel lan panriman dhuwit muka 50% — kanggo kabeh bahan, klebu bingkai TR-90 cetak injeksi
+
+      Waca lengkapé: [Wektu produksi kacamata khusus, tahap demi tahap](/jv/faq/oem-odm-production-lead-times/).
     topic: "production"
     image: "/media/faq/eyewear-factory-faq/development-lead-times.webp"
     imageAlt: "Suwene pangembangan lan produksi massal?"
-  - question: "Apa aku bisa ngevaluasi sampel lan nyuda biaya pangembangan?"
-    answer: "Ya. Sampel katalog kanggo evaluasi kualitas lan sampel pangembangan khusus duwe jalur beda; kasedhiyan, biaya lan kurir dikonfirmasi dhisik. Sampel lan spesifikasi sing disetujoni dadi patokan produksi. Kanggo pesenan non-TR-90, kabeh biaya kalebu pangembangan, desain, cetakan, sampel lan logo dikreditake kanthi lengkap menyang pembayaran massal nalika model sing padha tekan akumulasi 1000 pasang sajrone 12 sasi; mung ongkir sing ora kalebu. Biaya cetakan injeksi lan sampel TR-90 dikreditake kanthi lengkap nalika model sing padha tekan akumulasi 30000 pasang sajrone 24 sasi; ongkir lan pajeg ora kalebu."
+  - question: "Apa aku bisa ngevaluasi sampel lan biaya pangembangan bisa dikreditake?"
+    answer: |-
+      **Ya — sampel kanggo evaluasi, lan biaya bali minangka kredit produksi.**
+
+      - Sampel evaluasi katalog lan sampel pangembangan khusus nuruti jalur sing beda; kasedhiyan, biaya lan ongkos kurir dikonfirmasi dhisik
+      - Sampel lan spesifikasi sing disetujoni menehi arah produksi massal
+      - **Non-TR-90:** biaya pangembangan, desain, cetakan, sampel lan logo **dikreditake lengkap** menyang pembayaran massal ing **1000 pasang** model sing padha ing sajroning **12 sasi** (mung ongkir sing ora klebu)
+      - **TR-90:** biaya cetakan injeksi lan sampel dikreditake lengkap ing **30000 pasang** ing sajroning **24 sasi** (ongkir lan pajeg ora klebu)
+
+      Waca lengkapé: [Biaya sampel lan pangembangan, dijelasake](/jv/faq/oem-sample-development-fees/).
     topic: "production"
     image: "/media/faq/eyewear-factory-faq/samples-fee-credit.webp"
-    imageAlt: "Apa aku bisa ngevaluasi sampel lan nyuda biaya pangembangan?"
+    imageAlt: "Apa aku bisa ngevaluasi sampel lan biaya pangembangan bisa dikreditake?"
   - question: "Bahan bingkai lan pilihan lensa apa sing kasedhiya?"
-    answer: "Kita nggunakake asetat, titanium murni lan beta, baja tahan karat, paduan tembaga-nikel, serat karbon lan TR-90. Lensa kalebu TAC, CR-39, PC lan nilon, kanthi lensa surya UV400 lan pilihan polarisasi, gradien, pangilon, fotokromik utawa saringan cahya biru. Bahan, lensa lan komponen dicocogake karo desain lan pasar. Bingkai optik dilengkapi lensa demo; kita ora nggawe lensa resep."
+    answer: |-
+      **Bingkai:** asetat, titanium murni lan beta, baja tahan karat, paduan tembaga-nikel, serat karbon lan TR-90.
+
+      **Lensa:** TAC, CR-39, PC lan nilon — lensa surya UV400 minangka standar, kanthi pilihan polarisasi, gradien, pangilon, fotokromik utawa saring cahya biru.
+
+      - Bahan, lensa lan hardware dicocogake karo desain lan pasar sampeyan
+      - Bingkai optik teka karo lensa demo; kita **ora** nggawe lensa resep
+
+      Waca lengkapé: [Bahan bingkai lan lensa](/jv/faq/eyewear-frame-materials/) lan [milih bahan lensa sing pas](/jv/faq/sunglasses-lens-options/).
     topic: "materials"
     image: "/media/faq/eyewear-factory-faq/frame-materials-lenses.webp"
     imageAlt: "Bahan bingkai lan pilihan lensa apa sing kasedhiya?"
   - question: "Dokumen kualitas lan kepatuhan apa sing bisa diwenehake?"
-    answer: "Sistem manajemen kualitas kita disertifikasi ISO 9001; salinan sertifikat kasedhiya sawise pesenan digawe. Dokumen kesesuaian produk dikonfirmasi dhewe miturut pasar tujuan lan spesifikasi pungkasan. Laporan kualitas pabrik ora ngganti dokumen pasar utawa tes independen. Yen cocog, tes pihak katelu bisa dikoordinasi kanthi biaya nyata. Laporan model liyane ora nyertifikasi desain anyar."
+    answer: |-
+      **Manajemen kualitas tersertifikasi ISO 9001** — salinan sertifikat kasedhiya sawise pesenan digawe.
+
+      - Dokumen kesesuaian produk dikonfirmasi kapisah kanggo pasar tujuan lan spesifikasi final
+      - Laporan mutu pabrik **ora ngganti** dokumen khusus pasar utawa tes independen
+      - Yen berlaku, tes pihak katelu bisa dikoordinasi kanthi biaya nyata; laporan kanggo gaya liya **ora nyertifikasi** desain anyar
+
+      Waca lengkapé: [Dokumen kepatuhan saben pasar](/jv/faq/sunglasses-compliance-documents/).
     topic: "quality"
     image: "/media/faq/eyewear-factory-faq/quality-compliance-docs.webp"
     imageAlt: "Dokumen kualitas lan kepatuhan apa sing bisa diwenehake?"
   - question: "Apa sampeyan bisa masang logo lan nyedhiyakake kemasan ritel?"
-    answer: "Kita bisa ngukir utawa nyetak logo lan ngembangake komponen merek sing cocog; kirim file vektor, ukuran lan posisi kanggo dipriksa. Kita ora nggawe, nyedhiyakake utawa adol maneh kemasan ritel khusus. Tuku wadhah kacamata, kothak lan kain pembersih langsung saka pemasok kemasan khusus banjur kirim menyang pabrik. Kita ngemas kacamata rampung ing kemasan saka sampeyan tanpa biaya tambahan, kanthi spesifikasi lan tanggal teka disepakati sadurunge."
+    answer: |-
+      **Ya — kirim karya vektor, dimensi lan posisi kanggo ditinjau.** Kita ngukir utawa nyetak logo sampeyan lan ngembangake hardware merek sing cocog.
+
+      - Kita **ora** nggawe, nyediakake utawa adol maneh kemasan ritel khusus — pesen sarung, kothak lan kain pembersih langsung saka pemasok kemasan spesialis banjur kirimake menyang pabrik kita
+      - Kita ngemas eyewear rampung menyang kemasan sing dikekspos pelanggan **tanpa biaya tambahan**, kanthi spesifikasi lan tanggal teka sing disepakati sadurunge
     topic: "oem-odm"
     image: "/media/faq/eyewear-factory-faq/logo-and-packaging.webp"
     imageAlt: "Apa sampeyan bisa masang logo lan nyedhiyakake kemasan ritel?"
   - question: "Apa syarat pembayaran sampeyan?"
-    answer: "Biaya sampel, pangembangan lan cetakan dibayar lunas sadurunge tahap masing-masing diwiwiti. Sawise sampel disetujoni, produksi massal butuh dhuwit muka 50% lan sisa 50% sadurunge dikirim. Pembayaran nganggo USD liwat transfer bank T/T; bayar nalika barang teka ora ditampa. Jumlah saben tahap ditulis ing penawaran. Sadurunge transfer, priksa rincian panampa karo kita liwat saluran resmi."
+    answer: |-
+      **Biaya sampel, pangembangan lan cetakan dibayar lunas sadurunge tahap masing-masing diwiwiti.**
+
+      - Produksi massal: **dhuwit muka 50%** sawise sampel disetujoni, sisané **50% sadurunge dikirim**
+      - Pembayaran ing USD liwat transfer bank T/T; pembayaran nalika barang teka ora ditampa
+      - Jumlah saben tahap kasebut ing penawaran
+      - **Verifikasi rincian panrima karo kita liwat saluran kontak resmi kita sadurunge ngirim dana**
+
+      Waca lengkapé: [Ngbayar pabrikan kacamata sampeyan kanthi aman](/jv/faq/sunglasses-supplier-payment-verification/).
     topic: "shipping"
     image: "/media/faq/eyewear-factory-faq/payment-terms.webp"
     imageAlt: "Apa syarat pembayaran sampeyan?"
   - question: "Kepiye pangiriman lan ongkire diatur?"
-    answer: "Kita ngatur pangiriman DHL utawa kerja bareng agen angkutan sing sampeyan pilih. Rute, wektu, ongkir, bea cukai lan pajeg gumantung tujuan lan pesenan sing wis dikemas. Rega saben unit bakune EXW; syarat kirim tekan tujuan ditawarake dhewe yen kasedhiya. Kurir sampel, ongkir massal lan tes njaba ditulis kapisah. Kirim alamat lengkap lan jumlah supaya ruang lingkup bisa dikonfirmasi sadurunge pesen angkutan."
+    answer: |-
+      **Kita nata pangiriman DHL utawa kerja sama karo freight forwarder sing sampeyan tunjuk.**
+
+      - Rute, wektu, ongkir, kesepakatan bea cukai lan bea gumantung tujuan lan pesenan sing wis dikemas
+      - Rega unit **EXW minangka standar**; syarat kirim tekan tujuan ditawarake kapisah yen kasedhiya
+      - Kurir sampel, ongkir massal lan tes pihak katelu ditandhani kapisah ing penawaran
+      - Kirim alamat pangiriman lengkap lan jumlah supaya kita bisa ngonfirmasi lingkup sadurunge pesen
+
+      Waca lengkapé: [Syarat dagang lan pengiriman, dijelasake](/jv/faq/sunglasses-factory-shipping-incoterms/).
     topic: "shipping"
     image: "/media/faq/eyewear-factory-faq/shipping-and-delivery.webp"
     imageAlt: "Kepiye pangiriman lan ongkire diatur?"
-  - question: "Informasi apa sing dibutuhake kanggo penawaran rega?"
-    answer: "Gunakake kaca Penawaran Rega (/jv/quote/) lan kirim desain utawa referensi, ukuran sing ana, bahan, syarat lensa, warna, file logo, jumlah saben model, pasar lan tanggal peluncuran sing direncanakake. Sketsa utawa gambar konsep sing cetha cukup kanggo tinjauan awal; CAD ora wajib. Kita mriksa kelayakan sadurunge menehi rega lan ngonfirmasi wektu penawaran. Pangembangan, cetakan, sampel, produksi, tes lan ongkir dirinci karo sing kalebu lan ora kalebu."
+  - question: "Informasi apa sing dibutuhake kanggo nyiapake penawaran?"
+    answer: |-
+      **Gunakake kaca Penawaran kita (/jv/quote/)** lan bagi:
+
+      - Desain utawa referensi sampeyan, dimensi sing kasedhiya, bahan, syarat lensa lan warna
+      - Karya logo, jumlah saben model, pasar tujuan lan tanggal peluncuran target
+
+      Sketsa cetha utawa gambar konsep cukup kanggo tinjauan awal; **CAD ora dibutuhake**. Kita nliti kelayakan sadurunge nawarake rega lan ngonfirmasi wektu penawaran. Pangembangan, cetakan, sampel, produksi, tes lan ongkir dirinci, kanthi sing klebu lan sing ora klebu kasebut.
     topic: "moq"
     image: "/media/faq/eyewear-factory-faq/quotation-requirements.webp"
-    imageAlt: "Informasi apa sing dibutuhake kanggo penawaran rega?"
-  - question: "Apa sampeyan bisa nandhatangani NDA lan sapa sing duwe desain lan cetakan?"
-    answer: "Kita bisa mriksa NDA sampeyan utawa menehi perjanjian rahasia bebarengan yen dijaluk sadurunge desain rahasia dibagekake. Kanggo proyek khusus sakabehe adhedhasar desain sampeyan, gambar proyek dadi duwek sampeyan sawise biaya pangembangan dibayar. Cetakan sing wis dibayar lunas duwek sampeyan lan mung kanggo proyek sampeyan; njupuk maneh mbutuhake kabeh tagihan sing wis jatuh tempo dilunasi, kanthi ongkir sampeyan tanggung. Model katalog lan kawruh produksi tetep duweke Kssmi. Pangiriman file lan syarat proyek disepakati kanthi tulisan sadurunge karya diwiwiti."
+    imageAlt: "Informasi apa sing dibutuhake kanggo nyiapake penawaran?"
+  - question: "Apa sampeyan bisa nandha tangan NDA, lan sapa sing duwe desain lan cetakan aku?"
+    answer: |-
+      **Ya — kita bisa nliti NDA sampeyan utawa nyediakake NDA timbal balik kita miturut panjalukan**, sadurunge desain rahasia disebarake.
+
+      - Karya khusus lengkap adhedhasar desain sampeyan: gambar proyek dadi duweké **sampeyan** sawise biaya pangembangan sing gegandhengan dibayar
+      - Cetakan sing dibayar lunas dadi **duweké sampeyan** lan mung digunakake kanggo proyek sampeyan; pegelane butuh kabeh tagihan dilunasi, kanthi transportasi nganggo biaya sampeyan
+      - Model katalog lan know-how manufaktur tetep dadi duweké **Kssmi**
+      - Serah terima berkas lan syarat khusus proyek disepakati kanthi tertulis sadurunge karya diwiwiti
+
+      Waca lengkapé: [Sapa sing duwe cetakan lan gambar](/jv/faq/eyewear-nda-and-tooling-ownership/).
     topic: "oem-odm"
     image: "/media/faq/eyewear-factory-faq/nda-tooling-ownership.webp"
-    imageAlt: "Apa sampeyan bisa nandhatangani NDA lan sapa sing duwe desain lan cetakan?"
-  - question: "Kepiye kontrol kualitas lan penanganan masalah sing dilaporake?"
-    answer: "Kita mriksa bahan lan komponen, ngawasi produksi lan mriksa 100% saben pesenan sadurunge pangiriman miturut sampel lan spesifikasi sing disetujoni. Pamriksan kalebu tampilan, ukuran, rakitan, engsel, lensa, kesesuaian lan asil pungkasan. Kriteria lan tes tambahan disepakati sadurunge. Priksa barang nalika teka lan laporake masalah sajrone 3 dina kanthi referensi pesenan, jumlah sing kena lan foto utawa video sing cetha. Kita mriksa bukti banjur ngonfirmasi asil lan langkah sabanjure."
+    imageAlt: "Apa sampeyan bisa nandha tangan NDA, lan sapa sing duwe desain lan cetakan aku?"
+  - question: "Kepriye sampeyan ngontrol mutu lan nanggepi masalah sing dilaporake?"
+    answer: |-
+      **100% saben pesenan dipriksa sadurunge dikirim** miturut sampel lan spesifikasi sing disetujoni.
+
+      - Pemriksan nyakup penampilan, dimensi, perakitan, engsel, lensa, pas lan finishing; kriteria pemriksan proyek lan tes tambahan disepakati sadurunge
+      - Priksa barang nalika teka lan laporake masalah **ing sajroning 3 dina** — karo referensi pesenan, jumlah sing kena lan foto utawa video sing cetha
+      - Kita nliti bukti lan ngonfirmasi temuan lan langkah sabanjure
+
+      Waca lengkapé: [Pamriksan pra-pengiriman](/jv/faq/eyewear-factory-quality-inspection/) lan [kebijakan jaminan lan klaim kita](/jv/faq/eyewear-manufacturer-warranty-policy/).
     topic: "quality"
     image: "/media/faq/eyewear-factory-faq/quality-control-inspection.webp"
-    imageAlt: "Kepiye kontrol kualitas lan penanganan masalah sing dilaporake?"
+    imageAlt: "Kepriye sampeyan ngontrol mutu lan nanggepi masalah sing dilaporake?"
 cover: "/media/faq/eyewear-factory-faq/cover.webp"
 ---

@@ -4,6 +4,7 @@
  * borderless shadow-md/shadow-xl card, hover overlay, centered title + 2-line body excerpt).
  */
 import { faqPath, type FaqArticle } from './faqData';
+import { faqAnswerPlainText } from '../../utils/faqAnswer';
 
 interface Props {
   article: FaqArticle;
@@ -23,7 +24,9 @@ const {
 
 const isRTL = lang === 'ar';
 const href = faqPath(lang, article.slug);
-const excerpt = article.items[0]?.answer || article.seoDescription;
+const excerpt = article.items[0]
+  ? faqAnswerPlainText(article.items[0].answer)
+  : article.seoDescription;
 const searchHaystack = [
   article.heading,
   topicTitle || '',

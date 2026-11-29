@@ -224,7 +224,9 @@ locales.forEach(lang => {
       const enFile = path.join(faqContentDir, slug, `${slug}.en.md`);
       if (!fs.existsSync(enFile)) continue;
       const localizedFile = path.join(faqContentDir, slug, `${slug}.${lang}.md`);
-      const targetFile = fs.existsSync(localizedFile) ? localizedFile : enFile;
+      // List only languages with a real translation; never ship the EN master as another language's page.
+      if (!fs.existsSync(localizedFile)) continue;
+      const targetFile = localizedFile;
       const articleDir = `src/content/faq/${slug}`;
       const articleLastmod = newestDateString([langContentDate(articleDir, lang), langContentDate(articleDir, 'en')]);
 

@@ -10,6 +10,8 @@
  * empty topics/subtopics render without links so zero 404s or empty listing pages are shipped.
  */
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
+import { readdirSync } from 'node:fs';
+import path from 'node:path';
 
 export interface FaqItem {
   question: string;
@@ -72,9 +74,12 @@ export interface FaqArticle {
   faqSubtopic?: string;
   seoTitle: string;
   seoDescription: string;
+  seoKeywords?: string;
   heading: string;
   subtitle?: string;
   items: FaqItem[];
+  /** Languages that have a real translation file for this article (used for hreflang/routing). */
+  translationLangs: string[];
 }
 
 export const faqPath = (lang: string, segment?: string) =>
@@ -134,6 +139,9 @@ export async function getFaqArticles(lang: string): Promise<FaqArticle[]> {
   for (const [slug, langMap] of [...bySlug.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
     const enEntry = langMap.get('en');
     if (!enEntry) continue;
+    // Publish only real translations for non-EN trees: never ship the EN master
+    // as another language's page (would create false hreflang/sitemap paths).
+    if (lang !== 'en' && !langMap.has(lang)) continue;
     const picked = langMap.get(lang) ?? enEntry;
     const data = picked.data;
     articles.push({
@@ -144,23 +152,51 @@ export async function getFaqArticles(lang: string): Promise<FaqArticle[]> {
       faqSubtopic: (data.faqSubtopic as string | undefined) ?? (enEntry.data.faqSubtopic as string | undefined),
       seoTitle: (data.seoTitle as string) || (data.heading as string) || slug,
       seoDescription: (data.seoDescription as string) || (data.subtitle as string) || '',
+      // seoKeywords is maintained on the EN master only; translations intentionally
+      // share the EN keywords via this fallback (documented convention).
+      seoKeywords: (data.seoKeywords as string | undefined) ?? (enEntry.data.seoKeywords as string | undefined),
       heading: (data.heading as string) || slug,
       subtitle: data.subtitle as string | undefined,
       items: (data.items as FaqItem[]) || [],
+      translationLangs: faqArticleTranslationLangs(slug),
     });
   }
   return articles;
 }
 
-/** Unique FAQ article slugs (requires an English entry). */
-export async function getFaqArticleSlugs(): Promise<string[]> {
-  const articles = await getFaqArticles('en');
+const translationLangCache = new Map<string, string[]>();
+
+/**
+ * Languages that have a real translation file on disk for this article.
+ * Articles ship language-by-language after EN review, so routing, hreflang and
+ * sitemaps must reflect only the languages that actually exist — an EN master
+ * must never be published as another language's page.
+ */
+export function faqArticleTranslationLangs(slug: string): string[] {
+  const cached = translationLangCache.get(slug);
+  if (cached) return cached;
+  let langs: string[] = [];
+  try {
+    const dir = path.resolve(process.cwd(), 'src', 'content', 'faq', slug);
+    langs = readdirSync(dir)
+      .map((name) => name.match(/\.([a-z]{2})\.md$/)?.[1] ?? '')
+      .filter((lang) => Boolean(lang));
+  } catch {
+    langs = [];
+  }
+  translationLangCache.set(slug, langs);
+  return langs;
+}
+
+/** FAQ article slugs that have a real translation for `lang` (EN always requires an EN file). */
+export async function getFaqArticleSlugs(lang = 'en'): Promise<string[]> {
+  const articles = await getFaqArticles(lang);
   return articles.map(article => article.slug);
 }
 
-/** Active topic and topic/subtopic filter paths that contain at least one FAQ article. */
-export async function getActiveFaqFilterPaths(): Promise<Array<{ path: string; topic: string; subtopic?: string }>> {
-  const articles = await getFaqArticles('en');
+/** Active topic and topic/subtopic filter paths that contain at least one article translated into `lang`. */
+export async function getActiveFaqFilterPaths(lang = 'en'): Promise<Array<{ path: string; topic: string; subtopic?: string }>> {
+  const articles = await getFaqArticles(lang);
   const seen = new Set<string>();
   const filters: Array<{ path: string; topic: string; subtopic?: string }> = [];
 
