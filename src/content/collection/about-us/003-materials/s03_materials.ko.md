@@ -46,4 +46,5 @@ s03_materials:
       duration: "0:07"
       url: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6a80517080185520c2b70630/main.mp4"
       poster: "/media/collection/about/videos/LXFKGe.webp"
+  imageCaption: "선전 룽강 Kssmi 공장에서의 아세테이트 마감."
 ---
