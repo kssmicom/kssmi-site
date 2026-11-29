@@ -8,7 +8,7 @@ contact_hero:
   primaryCtaUrl: "#contact-inquiry"
   secondaryCta: "WhatsApp Jack Gou"
   secondaryCtaUrl: "https://wa.me/8613510532553"
-  responseNote: "Replies within one business day · China Standard Time (UTC+8)"
+  responseNote: "Initial reply within one business day · China Standard Time (UTC+8)"
   image: "/media/collection/about/001-hero/001-hero-factory.webp"
   imageAlt: "Tumbling and finishing equipment on the Kssmi factory floor in Longgang, Shenzhen"
   directTitle: "Direct line"
