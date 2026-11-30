@@ -51,6 +51,60 @@ if (preg_match('#^/en/([A-Za-z0-9._~-]+(?:/[A-Za-z0-9._~-]+)*/?)$#D', $requestPa
 
 $langs = ['it','es','fr','de','pt','ru','ja','tr','ar','ko','zh','hi','vi','jv','ms','tg'];
 
+// Legacy category and privacy URLs: exact 301s. These paths no longer exist;
+// only the confirmed mappings below are redirected. Unknown paths stay 404.
+// Kept here because OpenLiteSpeed did not apply the equivalent .htaccess
+// RewriteRule 301s to these previously-404 paths.
+$legacyCategories = [
+    'acetate-optical-frames',
+    'acetate-sunglasses',
+    'carbon-fiber-eyewear',
+    'carbon-fiber-optical-frames',
+    'carbon-fiber-sunglasses',
+    'fashion-acetate-optical-frames',
+    'fashion-acetate-sunglasses',
+    'fashion-eyewear',
+    'fashion-metal-optical-frames',
+    'fashion-metal-sunglasses',
+    'luxury-acetate-optical-frames',
+    'luxury-acetate-sunglasses',
+    'luxury-eyewear',
+    'luxury-titanium-optical-frames',
+    'luxury-titanium-sunglasses',
+    'metal-optical-frames',
+    'metal-sunglasses',
+    'optical-frames',
+    'rimless-eyewear',
+    'rimless-optical-frames',
+    'rimless-sunglasses',
+    'sunglasses',
+    'titanium-optical-frames',
+    'titanium-sunglasses',
+];
+$legacyLang = '';
+$legacyRest = $requestPath;
+if (preg_match('#^/([a-z]{2})(/.*)$#D', $requestPath, $legacyMatch) === 1
+    && in_array($legacyMatch[1], $langs, true)) {
+    $legacyLang = $legacyMatch[1];
+    $legacyRest = $legacyMatch[2];
+}
+$legacyTarget = null;
+if (preg_match('#^/eyewear/([a-z0-9-]+)/?$#D', $legacyRest, $legacyMatch) === 1
+    && in_array($legacyMatch[1], $legacyCategories, true)) {
+    $legacyTarget = ($legacyLang === '' ? '' : '/' . $legacyLang) . '/product/' . $legacyMatch[1] . '/';
+} elseif (preg_match('#^/([a-z0-9-]+)/?$#D', $legacyRest, $legacyMatch) === 1
+    && in_array($legacyMatch[1], $legacyCategories, true)) {
+    $legacyTarget = ($legacyLang === '' ? '' : '/' . $legacyLang) . '/product/' . $legacyMatch[1] . '/';
+} elseif (preg_match('#^/privacy/?$#D', $legacyRest) === 1) {
+    $legacyTarget = ($legacyLang === '' ? '' : '/' . $legacyLang) . '/terms-privacy/';
+}
+if ($legacyTarget !== null) {
+    header('Location: ' . $legacyTarget, true, 301);
+    header('Cache-Control: public, max-age=3600');
+    exit;
+}
+
+
 // Extract language prefix: /zh/eyewear/xxx -> zh
 $matched = null;
 foreach ($langs as $l) {
