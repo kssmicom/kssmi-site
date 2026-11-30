@@ -9,6 +9,8 @@ import path from 'node:path';
 export default defineConfig({
   site: 'https://kssmi.com',
   output: 'static',
+  // The dev toolbar overlaps mobile cookie controls in the local preview.
+  devToolbar: { enabled: false },
   // Preserve legacy misspellings while product tags use the canonical slug.
   redirects: {
     '/product/fashion-eyवear/': '/product/fashion-eyewear/',

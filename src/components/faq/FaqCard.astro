@@ -12,6 +12,7 @@ interface Props {
   topicTitle?: string;
   subtopicTitle?: string;
   viewDetailsLabel?: string;
+  isLcpCandidate?: boolean;
 }
 
 const {
@@ -20,6 +21,7 @@ const {
   topicTitle,
   subtopicTitle,
   viewDetailsLabel = 'View Details',
+  isLcpCandidate = false,
 } = Astro.props;
 
 const isRTL = lang === 'ar';
@@ -53,7 +55,8 @@ const searchHaystack = [
           alt={article.heading}
           width="400"
           height="300"
-          loading="lazy"
+          loading={isLcpCandidate ? 'eager' : 'lazy'}
+          fetchpriority={isLcpCandidate ? 'high' : 'auto'}
           decoding="async"
           class="kx-productcard-2"
         />

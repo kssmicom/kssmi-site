@@ -43,7 +43,7 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
       )}
       {dim && <span class="pointer-events-none absolute inset-0 bg-black/30" aria-hidden="true"></span>}
       <span class:list={['pointer-events-none absolute inset-0 flex items-center justify-center', dim ? 'bg-transparent' : 'bg-black/15']}>
-        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/20 text-white shadow-2xl shadow-black/30 backdrop-blur-md sm:h-12 sm:w-12 lg:h-16 lg:w-16">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/20 text-white shadow-2xl shadow-black/30 sm:h-12 sm:w-12 lg:h-16 lg:w-16">
           <svg class="ml-0.5 h-4 w-4 drop-shadow-md sm:h-5 sm:w-5 lg:h-6 lg:w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M8 5v14l11-7z" />
           </svg>
