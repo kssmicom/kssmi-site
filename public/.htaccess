@@ -67,6 +67,166 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# --- Legacy category URLs -> current product category pages (301) -----------
+# One exact rule per category, for the 24 slugs in src/content/category-product/.
+# Unknown /eyewear/*, /{lang}/* and paginated legacy URLs keep returning 404.
+# /eyewear/ itself is not redirected. Keep these rules after HTTPS enforcement.
+# Remove or narrow a rule if real content is later published at that URL.
+
+# acetate-optical-frames
+RewriteRule ^eyewear/acetate-optical-frames/?$ /product/acetate-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/acetate-optical-frames/?$ /$1/product/acetate-optical-frames/ [R=301,L]
+RewriteRule ^acetate-optical-frames/?$ /product/acetate-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/acetate-optical-frames/?$ /$1/product/acetate-optical-frames/ [R=301,L]
+
+# acetate-sunglasses
+RewriteRule ^eyewear/acetate-sunglasses/?$ /product/acetate-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/acetate-sunglasses/?$ /$1/product/acetate-sunglasses/ [R=301,L]
+RewriteRule ^acetate-sunglasses/?$ /product/acetate-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/acetate-sunglasses/?$ /$1/product/acetate-sunglasses/ [R=301,L]
+
+# carbon-fiber-eyewear
+RewriteRule ^eyewear/carbon-fiber-eyewear/?$ /product/carbon-fiber-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/carbon-fiber-eyewear/?$ /$1/product/carbon-fiber-eyewear/ [R=301,L]
+RewriteRule ^carbon-fiber-eyewear/?$ /product/carbon-fiber-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/carbon-fiber-eyewear/?$ /$1/product/carbon-fiber-eyewear/ [R=301,L]
+
+# carbon-fiber-optical-frames
+RewriteRule ^eyewear/carbon-fiber-optical-frames/?$ /product/carbon-fiber-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/carbon-fiber-optical-frames/?$ /$1/product/carbon-fiber-optical-frames/ [R=301,L]
+RewriteRule ^carbon-fiber-optical-frames/?$ /product/carbon-fiber-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/carbon-fiber-optical-frames/?$ /$1/product/carbon-fiber-optical-frames/ [R=301,L]
+
+# carbon-fiber-sunglasses
+RewriteRule ^eyewear/carbon-fiber-sunglasses/?$ /product/carbon-fiber-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/carbon-fiber-sunglasses/?$ /$1/product/carbon-fiber-sunglasses/ [R=301,L]
+RewriteRule ^carbon-fiber-sunglasses/?$ /product/carbon-fiber-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/carbon-fiber-sunglasses/?$ /$1/product/carbon-fiber-sunglasses/ [R=301,L]
+
+# fashion-acetate-optical-frames
+RewriteRule ^eyewear/fashion-acetate-optical-frames/?$ /product/fashion-acetate-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/fashion-acetate-optical-frames/?$ /$1/product/fashion-acetate-optical-frames/ [R=301,L]
+RewriteRule ^fashion-acetate-optical-frames/?$ /product/fashion-acetate-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/fashion-acetate-optical-frames/?$ /$1/product/fashion-acetate-optical-frames/ [R=301,L]
+
+# fashion-acetate-sunglasses
+RewriteRule ^eyewear/fashion-acetate-sunglasses/?$ /product/fashion-acetate-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/fashion-acetate-sunglasses/?$ /$1/product/fashion-acetate-sunglasses/ [R=301,L]
+RewriteRule ^fashion-acetate-sunglasses/?$ /product/fashion-acetate-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/fashion-acetate-sunglasses/?$ /$1/product/fashion-acetate-sunglasses/ [R=301,L]
+
+# fashion-eyewear
+RewriteRule ^eyewear/fashion-eyewear/?$ /product/fashion-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/fashion-eyewear/?$ /$1/product/fashion-eyewear/ [R=301,L]
+RewriteRule ^fashion-eyewear/?$ /product/fashion-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/fashion-eyewear/?$ /$1/product/fashion-eyewear/ [R=301,L]
+
+# fashion-metal-optical-frames
+RewriteRule ^eyewear/fashion-metal-optical-frames/?$ /product/fashion-metal-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/fashion-metal-optical-frames/?$ /$1/product/fashion-metal-optical-frames/ [R=301,L]
+RewriteRule ^fashion-metal-optical-frames/?$ /product/fashion-metal-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/fashion-metal-optical-frames/?$ /$1/product/fashion-metal-optical-frames/ [R=301,L]
+
+# fashion-metal-sunglasses
+RewriteRule ^eyewear/fashion-metal-sunglasses/?$ /product/fashion-metal-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/fashion-metal-sunglasses/?$ /$1/product/fashion-metal-sunglasses/ [R=301,L]
+RewriteRule ^fashion-metal-sunglasses/?$ /product/fashion-metal-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/fashion-metal-sunglasses/?$ /$1/product/fashion-metal-sunglasses/ [R=301,L]
+
+# luxury-acetate-optical-frames
+RewriteRule ^eyewear/luxury-acetate-optical-frames/?$ /product/luxury-acetate-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/luxury-acetate-optical-frames/?$ /$1/product/luxury-acetate-optical-frames/ [R=301,L]
+RewriteRule ^luxury-acetate-optical-frames/?$ /product/luxury-acetate-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/luxury-acetate-optical-frames/?$ /$1/product/luxury-acetate-optical-frames/ [R=301,L]
+
+# luxury-acetate-sunglasses
+RewriteRule ^eyewear/luxury-acetate-sunglasses/?$ /product/luxury-acetate-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/luxury-acetate-sunglasses/?$ /$1/product/luxury-acetate-sunglasses/ [R=301,L]
+RewriteRule ^luxury-acetate-sunglasses/?$ /product/luxury-acetate-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/luxury-acetate-sunglasses/?$ /$1/product/luxury-acetate-sunglasses/ [R=301,L]
+
+# luxury-eyewear
+RewriteRule ^eyewear/luxury-eyewear/?$ /product/luxury-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/luxury-eyewear/?$ /$1/product/luxury-eyewear/ [R=301,L]
+RewriteRule ^luxury-eyewear/?$ /product/luxury-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/luxury-eyewear/?$ /$1/product/luxury-eyewear/ [R=301,L]
+
+# luxury-titanium-optical-frames
+RewriteRule ^eyewear/luxury-titanium-optical-frames/?$ /product/luxury-titanium-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/luxury-titanium-optical-frames/?$ /$1/product/luxury-titanium-optical-frames/ [R=301,L]
+RewriteRule ^luxury-titanium-optical-frames/?$ /product/luxury-titanium-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/luxury-titanium-optical-frames/?$ /$1/product/luxury-titanium-optical-frames/ [R=301,L]
+
+# luxury-titanium-sunglasses
+RewriteRule ^eyewear/luxury-titanium-sunglasses/?$ /product/luxury-titanium-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/luxury-titanium-sunglasses/?$ /$1/product/luxury-titanium-sunglasses/ [R=301,L]
+RewriteRule ^luxury-titanium-sunglasses/?$ /product/luxury-titanium-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/luxury-titanium-sunglasses/?$ /$1/product/luxury-titanium-sunglasses/ [R=301,L]
+
+# metal-optical-frames
+RewriteRule ^eyewear/metal-optical-frames/?$ /product/metal-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/metal-optical-frames/?$ /$1/product/metal-optical-frames/ [R=301,L]
+RewriteRule ^metal-optical-frames/?$ /product/metal-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/metal-optical-frames/?$ /$1/product/metal-optical-frames/ [R=301,L]
+
+# metal-sunglasses
+RewriteRule ^eyewear/metal-sunglasses/?$ /product/metal-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/metal-sunglasses/?$ /$1/product/metal-sunglasses/ [R=301,L]
+RewriteRule ^metal-sunglasses/?$ /product/metal-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/metal-sunglasses/?$ /$1/product/metal-sunglasses/ [R=301,L]
+
+# optical-frames
+RewriteRule ^eyewear/optical-frames/?$ /product/optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/optical-frames/?$ /$1/product/optical-frames/ [R=301,L]
+RewriteRule ^optical-frames/?$ /product/optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/optical-frames/?$ /$1/product/optical-frames/ [R=301,L]
+
+# rimless-eyewear
+RewriteRule ^eyewear/rimless-eyewear/?$ /product/rimless-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/rimless-eyewear/?$ /$1/product/rimless-eyewear/ [R=301,L]
+RewriteRule ^rimless-eyewear/?$ /product/rimless-eyewear/ [R=301,L]
+RewriteRule ^([a-z]{2})/rimless-eyewear/?$ /$1/product/rimless-eyewear/ [R=301,L]
+
+# rimless-optical-frames
+RewriteRule ^eyewear/rimless-optical-frames/?$ /product/rimless-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/rimless-optical-frames/?$ /$1/product/rimless-optical-frames/ [R=301,L]
+RewriteRule ^rimless-optical-frames/?$ /product/rimless-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/rimless-optical-frames/?$ /$1/product/rimless-optical-frames/ [R=301,L]
+
+# rimless-sunglasses
+RewriteRule ^eyewear/rimless-sunglasses/?$ /product/rimless-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/rimless-sunglasses/?$ /$1/product/rimless-sunglasses/ [R=301,L]
+RewriteRule ^rimless-sunglasses/?$ /product/rimless-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/rimless-sunglasses/?$ /$1/product/rimless-sunglasses/ [R=301,L]
+
+# sunglasses
+RewriteRule ^eyewear/sunglasses/?$ /product/sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/sunglasses/?$ /$1/product/sunglasses/ [R=301,L]
+RewriteRule ^sunglasses/?$ /product/sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/sunglasses/?$ /$1/product/sunglasses/ [R=301,L]
+
+# titanium-optical-frames
+RewriteRule ^eyewear/titanium-optical-frames/?$ /product/titanium-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/titanium-optical-frames/?$ /$1/product/titanium-optical-frames/ [R=301,L]
+RewriteRule ^titanium-optical-frames/?$ /product/titanium-optical-frames/ [R=301,L]
+RewriteRule ^([a-z]{2})/titanium-optical-frames/?$ /$1/product/titanium-optical-frames/ [R=301,L]
+
+# titanium-sunglasses
+RewriteRule ^eyewear/titanium-sunglasses/?$ /product/titanium-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/titanium-sunglasses/?$ /$1/product/titanium-sunglasses/ [R=301,L]
+RewriteRule ^titanium-sunglasses/?$ /product/titanium-sunglasses/ [R=301,L]
+RewriteRule ^([a-z]{2})/titanium-sunglasses/?$ /$1/product/titanium-sunglasses/ [R=301,L]
+
+# --- Legacy privacy URL -> terms & privacy (301) ----------------------------
+RewriteRule ^privacy/?$ /terms-privacy/ [R=301,L]
+RewriteRule ^([a-z]{2})/privacy/?$ /$1/terms-privacy/ [R=301,L]
+
+# --- Localized 404 routes must return a real 404 status --------------------
+# /404/ and /{lang}/404/ are build directories (404/index.html), so the
+# static -d rule would answer them with HTTP 200. Hand them to the PHP
+# 404 router, which returns the same language template with a real 404 status.
+RewriteRule ^([a-z]{2}/)?404/?$ /404-router.php [L]
+
 # ─── Legacy root llms-*.txt → /en/llms-*.txt (301) ─────────────────────────
 # English llms sub-indexes live under /en/. Redirect legacy root-level requests
 # cleanly without looping against the /en/ !-f rule above.
@@ -90,26 +250,6 @@ RewriteRule ^short-links/?$ short-links.php [L,QSA]
 # KSSMI RUNTIME ASSET REWRITES BEGIN
 # Generated during build by scripts/materialize-runtime-assets.mjs.
 # KSSMI RUNTIME ASSET REWRITES END
-
-# ─── Legacy category URLs → current product category pages (301) ───────────
-# Exact mappings only, for the 24 slugs in src/content/category-product/.
-# Unknown /eyewear/*, /{lang}/* and paginated legacy URLs must remain 404.
-# Both trailing-slash forms are covered; /eyewear/ itself is not redirected.
-# Remove or narrow these rules if real content is later published at these URLs.
-RewriteRule ^eyewear/(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /product/$1/ [R=301,L]
-RewriteRule ^([a-z]{2})/eyewear/(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /$1/product/$2/ [R=301,L]
-RewriteRule ^(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /product/$1/ [R=301,L]
-RewriteRule ^([a-z]{2})/(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /$1/product/$2/ [R=301,L]
-
-# ─── Legacy privacy URL → terms & privacy (301) ────────────────────────────
-RewriteRule ^privacy/?$ /terms-privacy/ [R=301,L]
-RewriteRule ^([a-z]{2})/privacy/?$ /$1/terms-privacy/ [R=301,L]
-
-# ─── Localized 404 routes must return a real 404 status ────────────────────
-# /404/ and /{lang}/404/ are build directories (404/index.html), so the
-# static -d rule below would answer them with HTTP 200. Hand them to the PHP
-# 404 router, which returns the same language template with a real 404 status.
-RewriteRule ^([a-z]{2}/)?404/?$ /404-router.php [L]
 
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
