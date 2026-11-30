@@ -102,6 +102,49 @@ test('product pagination ends on a real page without an extra redirect page', as
   }
 });
 
+// Page one has no /1/ route. Test the rendered category links and actual
+// ClientRouter navigation for both flat and nested category paths, including RTL.
+for (const prefix of ['', '/zh', '/ar']) {
+  for (const category of ['nose-pads', 'nose-pads/et-series']) {
+    test(`customization pagination: ${prefix || 'en'}/${category} previous returns to canonical page one`, async ({ page }, testInfo) => {
+      const base = `${prefix}/customization/${category}/`;
+      expect((await page.goto(`${base}2/`)).status()).toBe(200);
+      if (await page.locator('#cookie-btn-reject').isVisible()) {
+        await page.locator('#cookie-btn-reject').click();
+      }
+      const previous = page.locator('nav[aria-label="Pagination"] a').first();
+      await expect(previous).toHaveAttribute('href', base);
+      await previous.click();
+      await page.waitForURL((url) => url.pathname === base);
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://kssmi.com${base}`);
+      await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(0);
+      await expectCleanPage(page, testInfo);
+    });
+  }
+}
+
+test('customization pagination: later-page previous and go-to-first keep valid routes', async ({ page }, testInfo) => {
+  const base = '/customization/nose-pads/';
+  expect((await page.goto(`${base}3/`)).status()).toBe(200);
+  await page.locator('#cookie-btn-reject').click();
+  await page.locator('nav[aria-label="Pagination"] a').first().click();
+  await page.waitForURL((url) => url.pathname === `${base}2/`);
+  await page.locator('.pagination-goto-input').fill('1');
+  await page.locator('.pagination-goto-btn').click();
+  await page.waitForURL((url) => url.pathname.replace(/\/$/, '') === base.replace(/\/$/, ''));
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://kssmi.com${base}`);
+  await expectCleanPage(page, testInfo);
+});
+
+test('map vendor images: all standard Leaflet icons are packaged as PNGs', async ({ request }) => {
+  for (const name of ['layers.png', 'layers-2x.png', 'marker-icon.png', 'marker-icon-2x.png', 'marker-shadow.png']) {
+    const response = await request.get(`/vendor/short-link-map/images/${name}`);
+    expect(response.status(), name).toBe(200);
+    expect(response.headers()['content-type'], name).toContain('image/png');
+    expect((await response.body()).subarray(0, 8).toString('hex'), name).toBe('89504e470d0a1a0a');
+  }
+});
+
 test('consent: reject, save, withdraw and accept update storage and Consent Mode', async ({ page }) => {
   await page.goto('/');
   await page.locator('#cookie-btn-reject').click();

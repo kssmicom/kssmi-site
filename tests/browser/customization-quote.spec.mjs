@@ -51,9 +51,13 @@ test.beforeEach(async ({ page, baseURL }, testInfo) => {
 
 async function dismissCookieBannerIfPresent(page) {
   const reject = page.locator('#cookie-btn-reject');
-  if (await reject.count()) {
-    await reject.click();
-  }
+  // Each caller starts in a fresh context. The banner loads asynchronously;
+  // wait for its action to finish before a test reloads or clicks the tray.
+  await expect(reject).toBeVisible();
+  await reject.click();
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('cookie-consent') || 'null')))
+    .toMatchObject({ analytics: false, ads: false });
+  await expect(page.locator('#cookie-banner')).toHaveCount(0);
 }
 
 async function expectCleanPage(page, testInfo) {

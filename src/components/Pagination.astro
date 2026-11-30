@@ -50,6 +50,7 @@ const prevLabel = Astro.props.prevLabel ?? (t?.product?.previousPage ?? 'Previou
 const nextLabel = Astro.props.nextLabel ?? (t?.product?.nextPage ?? 'Next');
 const goToLabel = Astro.props.goToLabel ?? (t?.product?.goToPage ?? 'Go to page');
 const goToButton = Astro.props.goToButton ?? (t?.product?.goToButton ?? 'Go');
+const firstPagePath = categorySlug ? `${basePath}/${categorySlug}` : basePath;
 ---
 
 {
@@ -58,11 +59,9 @@ const goToButton = Astro.props.goToButton ?? (t?.product?.goToButton ?? 'Go');
       <!-- Previous Button -->
       {currentPage > 1 ? (
         <a
-          href={prevUrl ?? (categorySlug
-            ? `${basePath}/${categorySlug}/${currentPage - 1}`
-            : currentPage === 2
-              ? basePath
-              : `${basePath}/${currentPage - 1}`
+          href={prevUrl ?? (currentPage === 2
+            ? firstPagePath
+            : `${firstPagePath}/${currentPage - 1}`
           )}
           class="flex items-center gap-1 px-2 py-1.5 sm:px-4 sm:py-2 border border-gray-200 rounded-lg text-gray-600 hover:bg-gray-50 active:bg-gray-50 focus-visible:bg-gray-50 focus-within:bg-gray-50 hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355] hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] transition-colors"
           aria-label={prevLabel}
@@ -85,7 +84,7 @@ const goToButton = Astro.props.goToButton ?? (t?.product?.goToButton ?? 'Go');
       <div class="hidden sm:flex items-center gap-1">
         <!-- First page -->
         <a
-          href={categorySlug ? `${basePath}/${categorySlug}` : basePath}
+          href={firstPagePath}
           class={`w-10 h-10 flex items-center justify-center rounded-lg text-sm font-medium transition-colors ${
             currentPage === 1
               ? 'bg-[#5D4E37] text-white shadow-xs'
