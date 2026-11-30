@@ -83,9 +83,7 @@
     "validate:rendered-product-media": "node scripts/validate-product-rendered-media.mjs dist",
     "validate:no-inline-style": "node scripts/validate-no-inline-style.mjs dist",
     "test:inquiry-privacy": "php scripts/test-inquiry-privacy.php",
-    "test:contact-consent": "node scripts/test-contact-consent.mjs && php scripts/test-contact-consent-http.php",
-    "gsc": "node scripts/search-console.mjs",
-    "test:gsc": "node --test tests/search-console.test.mjs"
+    "test:contact-consent": "node scripts/test-contact-consent.mjs && php scripts/test-contact-consent-http.php"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

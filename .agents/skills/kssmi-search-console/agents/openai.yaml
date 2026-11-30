@@ -1,6 +1,0 @@
-interface:
-  display_name: "KSSMI Search Console"
-  short_description: "Submit sitemaps and inspect Google indexing"
-  default_prompt: "使用 $kssmi-search-console，检查 KSSMI 博客的 Google 索引状态，并按我的要求提交 Sitemap 或请求编入索引。"
-policy:
-  allow_implicit_invocation: true
