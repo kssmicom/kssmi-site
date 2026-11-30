@@ -91,6 +91,26 @@ RewriteRule ^short-links/?$ short-links.php [L,QSA]
 # Generated during build by scripts/materialize-runtime-assets.mjs.
 # KSSMI RUNTIME ASSET REWRITES END
 
+# ─── Legacy category URLs → current product category pages (301) ───────────
+# Exact mappings only, for the 24 slugs in src/content/category-product/.
+# Unknown /eyewear/*, /{lang}/* and paginated legacy URLs must remain 404.
+# Both trailing-slash forms are covered; /eyewear/ itself is not redirected.
+# Remove or narrow these rules if real content is later published at these URLs.
+RewriteRule ^eyewear/(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /product/$1/ [R=301,L]
+RewriteRule ^([a-z]{2})/eyewear/(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /$1/product/$2/ [R=301,L]
+RewriteRule ^(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /product/$1/ [R=301,L]
+RewriteRule ^([a-z]{2})/(acetate-optical-frames|acetate-sunglasses|carbon-fiber-eyewear|carbon-fiber-optical-frames|carbon-fiber-sunglasses|fashion-acetate-optical-frames|fashion-acetate-sunglasses|fashion-eyewear|fashion-metal-optical-frames|fashion-metal-sunglasses|luxury-acetate-optical-frames|luxury-acetate-sunglasses|luxury-eyewear|luxury-titanium-optical-frames|luxury-titanium-sunglasses|metal-optical-frames|metal-sunglasses|optical-frames|rimless-eyewear|rimless-optical-frames|rimless-sunglasses|sunglasses|titanium-optical-frames|titanium-sunglasses)/?$ /$1/product/$2/ [R=301,L]
+
+# ─── Legacy privacy URL → terms & privacy (301) ────────────────────────────
+RewriteRule ^privacy/?$ /terms-privacy/ [R=301,L]
+RewriteRule ^([a-z]{2})/privacy/?$ /$1/terms-privacy/ [R=301,L]
+
+# ─── Localized 404 routes must return a real 404 status ────────────────────
+# /404/ and /{lang}/404/ are build directories (404/index.html), so the
+# static -d rule below would answer them with HTTP 200. Hand them to the PHP
+# 404 router, which returns the same language template with a real 404 status.
+RewriteRule ^([a-z]{2}/)?404/?$ /404-router.php [L]
+
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
