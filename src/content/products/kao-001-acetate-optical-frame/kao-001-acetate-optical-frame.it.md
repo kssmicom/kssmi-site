@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Montature audaci in acetato | Fabbrica OEM/ODM"
-seoDescription: "Montature in acetato Mazzucchelli, cerniere a 7 snodi e loghi su misura. OEM/ODM dal disegno 2D al campione; minimo 300 paia/modello."
-seoKeywords: "produttore di montature ottiche audaci in acetato, montature ottiche OEM in acetato personalizzate, ingrosso occhiali in acetato Mazzucchelli, fabbrica di occhiali in acetato in Cina, montature ottiche private label per boutique, produzione di montature ottiche con logo personalizzato, occhiali in acetato con cerniere, campionatura ODM di montature in acetato"
+seoTitle: "Produttore di montature Mazzucchelli su misura | KAO-001"
+seoDescription: "Montature tonde in acetato Mazzucchelli con ponte a chiave. Invia il disegno per approvazione CAD e campionatura prima della produzione OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali su misura, montature Mazzucchelli, produttore di montature tonde in acetato, montature per occhiali OEM, montature ottiche con ponte a chiave, occhiali in acetato a marchio privato, sviluppo di montature ottiche su misura, campionatura di montature in acetato"
 ---
 
 ## Caratteristiche Tecniche

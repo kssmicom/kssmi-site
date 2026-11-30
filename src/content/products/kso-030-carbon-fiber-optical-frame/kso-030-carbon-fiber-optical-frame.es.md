@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-030 Montura Óptica de Fibra de Carbono de Lujo | Fabricante OEM"
-seoDescription: "Pida monturas ópticas de fibra de carbono KSO-030 personalizadas de una fábrica líder. Resistencia de grado aeroespacial con texturas de madera, MOQ 200 para OEM/ODM de marca propia."
-seoKeywords: "fabricante de monturas ópticas de fibra de carbono, gafas de fibra de carbono personalizadas China, monturas ópticas de marca propia OEM, venta al por mayor de monturas de fibra de carbono de lujo, fábrica de monturas de fibra de carbono KSO-030, proveedor de gafas de titanio y fibra de carbono, personalización ODM de monturas ópticas premium, gafas de fibra de carbono calidad de exportación"
+seoTitle: "Fábrica OEM de monturas de fibra de carbono con barra superior metálica a medida | KSO-030"
+seoDescription: "Monturas ópticas rectangulares de fibra de carbono con barra superior metálica y patillas finas; ajusta proporciones y calce para proyectos ODM desde 200 pares/modelo."
+seoKeywords: "monturas ópticas rectangulares con barra metálica personalizadas, fabricante de monturas rectangulares de fibra de carbono, fábrica de monturas ópticas de fibra de carbono, monturas ópticas rectangulares marca propia, gafas de fibra de carbono con patillas de titanio OEM, monturas de fibra de carbono a medida, desarrollo ODM de monturas de fibra de carbono"
 ---
 
 ## Características Técnicas

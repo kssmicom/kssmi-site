@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-016 Kacamata Hitam Asetat Mewah Trendi | Pengilang Bespoke"
-seoDescription: "Tingkatkan jenama kacamata mewah anda dengan kacamata hitam asetat Mazzucchelli premium KAS-016. Kami menawarkan penyesuaian OEM/ODM penuh dengan 300 MOQ. Rakan kongsi dengan kami hari ini."
-seoKeywords: "kacamata hitam asetat Mazzucchelli, pengilang kacamata tersuai, kilang kacamata OEM, pengeluar kacamata China, pembekal jenama fesyen mewah, pengeluaran kacamata label peribadi, bingkai asetat boleh suai, pengeluaran kacamata hitam bespoke"
+seoTitle: "Pengeluar OEM Cermin Mata Hitam Asetat Heksagon Tersuai | KAS-016"
+seoDescription: "Cermin mata hitam heksagon daripada asetat Mazzucchelli dengan geometri bingkai yang jelas, dihasilkan dalam kepingan asetat dan warna kanta nilon pilihan anda. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat Mazzucchelli, cermin mata hitam heksagon asetat OEM, kilang cermin mata hitam asetat geometri, cermin mata hitam heksagon label peribadi ODM, pembekal cermin mata hitam heksagon tersuai, pembangunan cermin mata hitam heksagon OEM, pengeluar cermin mata hitam asetat bingkai tebal"
 ---
 
 ## Ciri-ciri Utama

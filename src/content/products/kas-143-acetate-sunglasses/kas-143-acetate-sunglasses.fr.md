@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Lunettes de Soleil en Acétate Vintage de Luxe | Partenaire de Production"
-seoDescription: "Associez-vous à une usine de premier plan pour les lunettes de soleil en acétate vintage de luxe KAS-143. Nous offrons une personnalisation complète OEM/ODM et un MOQ de 300 pièces pour les marques de mode haut de gamme."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes OEM personnalisées, maisons de mode de luxe, usine de lunettes en Chine, production de lunettes sur mesure, montures en acétate en gros, acétate Mazzucchelli premium, fournisseur de lunettes de mode"
+seoTitle: "Fabricant de lunettes de soleil rectangulaires en acétate sur mesure | KAS-143"
+seoDescription: "Lunettes de soleil rectangulaires vintage en acétate Mazzucchelli à double pont. Adaptez proportions et coloris de face pour la production ODM en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate sur mesure, lunettes de soleil rectangulaires en acétate OEM, usine de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil en acétate de marque propre, fournisseur de lunettes de soleil vintage en acétate, développement de lunettes de soleil en acétate ODM, usine de lunettes de soleil en acétate OEM"
 ---
 
 ## Caractéristiques

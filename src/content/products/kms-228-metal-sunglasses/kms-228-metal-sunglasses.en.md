@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Luxury Fashion Metal Sunglasses | Wholesale Supplier"
-seoDescription: "Partner with a premier custom manufacturer for KMS-228 luxury metal sunglasses featuring ion plating and nylon lenses. 300 MOQ with full OEM/ODM support."
-seoKeywords: "metal sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale metal frames, Chinese eyewear factory, customizable sunglasses manufacturer, premium sunglasses supplier, China eyewear production"
+seoTitle: "Oversized Geometric Metal Sunglasses ODM Factory | KMS-228"
+seoDescription: "Oversized geometric metal sunglasses with a wide front and gradient nylon lenses. Develop the shape and finish through ODM work. 300 pairs/model."
+seoKeywords: "sunglasses manufacturer, custom sunglasses manufacturer, private label sunglasses manufacturer, oversized sunglasses manufacturer, geometric metal sunglasses factory, custom eyewear manufacturer, OEM/ODM eyewear manufacturing"
 ---
 
 ## Technical Features

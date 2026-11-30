@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Acétate Classiques Rétro KAO-348 | Fournisseur"
-seoDescription: "Élevez votre chaîne optique avec les montures en acétate premium Mazzucchelli KAO-348. Nous offrons une personnalisation OEM/ODM complète avec un faible MOQ de 300."
-seoKeywords: "fabricant de montures optiques en acétate, lunettes OEM personnalisées, lunettes de luxe de marque privée, montures en acétate sur mesure en gros"
+seoTitle: "Fabricant OEM/ODM de montures rectangulaires épaisses en acétate | KAO-348"
+seoDescription: "Montures en acétate Mazzucchelli à devant rectangulaire massif et ligne droite, noir ou écaille. Adaptez l'ajustement et le profil de face en OEM/ODM ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures rectangulaires massives en acétate OEM, usine de montures à bord épais sur mesure, montures optiques en acétate marque privée ODM, développement de montures en acétate à devant droit, personnalisation de l'ajustement des montures larges, fournisseur de lunettes en acétate Mazzucchelli"
 ---
 
 ## Caractéristiques

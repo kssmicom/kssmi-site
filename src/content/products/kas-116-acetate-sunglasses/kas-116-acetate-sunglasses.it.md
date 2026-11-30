@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Occhiali da Sole in Acetato Unisex di Lusso | Produttore su Misura"
-seoDescription: "Migliora la tua collezione di occhiali premium con i nostri audaci occhiali da sole in acetato Mazzucchelli. Offriamo completa personalizzazione OEM/ODM e un MOQ accessibile di 300 pezzi."
-seoKeywords: "produttore di occhiali da sole in acetato, fabbrica di occhiali OEM su misura, occhiali da sole di lusso a marchio privato, montature unisex in acetato all'ingrosso, fornitore cinese di occhiali su misura, produzione di occhiali premium, OEM di occhiali da sole in Cina, occhiali in acetato personalizzabili"
+seoTitle: "Produttore OEM di occhiali da sole in acetato marmorizzato verde su misura | KAS-116"
+seoDescription: "Occhiali da sole in acetato marmorizzato verde con frontale sfaccettato e aste larghe. Sviluppate la colorazione marmorizzata e la tinta delle lenti in nylon per OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato marmo su misura, occhiali da sole in acetato marmo verde OEM ODM, occhiali da sole in acetato private label, fabbrica di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole in acetato marmo verde, occhiali da sole in acetato marmo con lenti in nylon OEM, produttore di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche Tecniche

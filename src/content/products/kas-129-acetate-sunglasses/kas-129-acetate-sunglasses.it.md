@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Occhiali da Sole in Acetato di Lusso Audaci | Fornitore Custom"
-seoDescription: "Collabora con un produttore leader di occhiali da sole in acetato audaci. Specializzato in OEM/ODM di lusso per marchi private label con MOQ 300. Logo personalizzato."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali private label lusso, montature acetato ingrosso, fabbrica occhiali premium cina, occhiali sole unisex personalizzabili, produzione occhiali su misura, fornitore occhiali cina"
+seoTitle: "Produttore OEM di occhiali da sole cat-eye appuntiti in acetato Mazzucchelli | KAS-129"
+seoDescription: "Occhiali da sole cat-eye appuntiti in acetato Mazzucchelli con linea superiore rialzata; frontale scolpito adattato al private label. 300 paia/modello."
+seoKeywords: "occhiali da sole cat-eye in acetato Mazzucchelli, produttore di occhiali da sole cat-eye appuntiti, occhiali da sole cat-eye in acetato OEM, fabbrica di occhiali da sole in acetato su misura, occhiali da sole cat-eye private label ODM, adattamento del design del frontale in acetato, fornitore di occhiali da sole con lenti in nylon"
 ---
 
 ## Caratteristiche

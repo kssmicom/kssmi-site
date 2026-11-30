@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Kacamata Hitam Logam Kustom Mewah | Produsen"
-seoDescription: "Golek kacamata mewah kustom? Kerja bareng pabrik premium kita kanggo kacamata logam sing apik kanthi plating ion sing canggih. OEM/ODM wiwit 300 MOQ."
-seoKeywords: "produsen kacamata hitam logam mewah, kacamata oem kustom china, pabrik frame logam pesenan, supplier kacamata hitam label pribadi, produksi kacamata butik grosir"
+seoTitle: "Pabrik OEM Kacamata Hitam Logam Tanpa Rangka Label Pribadi | KJS-024"
+seoDescription: "Kacamata hitam logam tanpa rangka kanthi gagang wujud skulptural warna emas, dikembangake liwat ODM kanggo lini label pribadi kanthi desain sing kaya wujud skulptural, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam logam tanpa rangka, kacamata hitam tanpa rangka OEM kustom, pabrik kacamata hitam logam label pribadi, pemasok kacamata hitam tanpa rangka, pangembangan desain kacamata hitam logam, kacamata hitam gagang wujud skulptural OEM, pabrik kacamata hitam logam kustom"
 ---
 
 ## Fitur

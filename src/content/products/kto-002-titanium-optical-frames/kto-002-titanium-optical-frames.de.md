@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-002 Luxus-Titan-Brillenfassungen | Maßgeschneiderter Hersteller"
-seoDescription: "Partnern Sie mit einer erstklassigen Titan-Brillenfabrik für KTO-002-Fassungen. Luft- und Raumfahrtqualität mit vollständiger OEM/ODM-Anpassung und 300 Mindestbestellmenge für globale Marken."
-seoKeywords: "Hersteller von Titan-Brillenfassungen, Fabrik für individuelle Titan-Brillen, OEM Luxus-Brillenfassungen China, Großhandel Luftfahrt-Titan-Brillen, Private Label Brillenproduktion, Lieferant maßgeschneiderte Titan-Fassungen, Premium-Brillen-Designer-Kollektion, chinesische Titan-Brillenfabrik"
+seoTitle: "Hersteller runder optischer Fassungen aus Titan OEM/ODM | KTO-002"
+seoDescription: "Runde optische Fassungen aus Titan mit dünnem Vollrand und ionenplattierter Oberfläche; passen Sie Passform und Finish für Private Label an, 300 Paar/Modell."
+seoKeywords: "individuelle runde optische Fassungen aus Titan, Hersteller runder optischer Fassungen aus Titan, Fabrik für optische Fassungen aus Titan OEM/ODM, runde optische Fassungen aus Titan Private Label, Fertigung von Titanbrillen OEM/ODM, Entwicklung runder Titanbrillen, Lieferant optischer Fassungen aus Titan"
 ---
 
 ## Eigenschaften

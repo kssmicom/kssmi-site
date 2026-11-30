@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-314 Trendige Fashion Acetat-Sonnenbrillen | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit den individualisierbaren KAS-314 Acetat-Sonnenbrillen. Premium Mazzucchelli-Konstruktion mit 300 MOQ und vollem OEM/ODM-Support."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, kundenspezifische OEM-Sonnenbrillen, Luxus-Private-Label-Brillen, Acetat-Rahmen Großhandel, chinesische Brillenfabrik, Premium-Sonnenbrillen-Lieferant, individualisierbare Brillenproduktion, China Brillenhersteller"
+seoTitle: "OEM-Hersteller für Acetat-Piloten-Sonnenbrillen nach Maß | KAS-314"
+seoDescription: "Breite Aviator-Sonnenbrillen aus Acetat mit Doppelsteg aus Mazzucchelli-Platte. Entwickeln Sie Obersteg und Gläserton für Ihr Private Label; 300 Paar/Modell."
+seoKeywords: "Hersteller von Aviator-Sonnenbrillen aus Acetat, Sonnenbrillen mit Doppelsteg nach Maß OEM, Aviator-Sonnenbrillen aus Mazzucchelli-Acetat, Aviator-Sonnenbrillen-Fabrik für Private Label, OEM-ODM-Entwicklung von Aviator-Sonnenbrillen, Hersteller von Acetatbrillen nach Maß, Designanpassung von Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

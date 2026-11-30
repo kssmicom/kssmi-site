@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-322 Klasik Retro Asetat Optik Çerçeve | Özel Üretici"
-seoDescription: "KAO-322 premium asetat optik çerçevelerle özel markanızı yükseltin. 4+3 barelli perçin menteşeler ve Mazzucchelli malzemeler içerir. Tam OEM/ODM ve 300 MOQ."
-seoKeywords: "asetat optik çerçeveler, moda gözlükleri, gözlük üreticisi, Çin asetat çerçeve fabrikası, lüks özel marka gözlükler, toptan optik çerçeveler, özel asetat çerçeve üretimi, ısmarlama gözlük tedarikçisi"
+seoTitle: "Özel üretim dikdörtgen asetat optik çerçeve OEM fabrikası | KAO-322"
+seoDescription: "Zeytin rengi düz kaşlı dikdörtgen Mazzucchelli asetat optik çerçeveler. Çerçeve ölçülerini ve renklerini OEM veya ODM programları için uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, özel dikdörtgen asetat çerçeveler, düz kaşlı asetat çerçeveler OEM, özel etiket gözlük çerçevesi ODM fabrikası, zeytin asetat optik çerçeve tedarikçisi, özel asetat çerçeve ölçüleri, dikdörtgen gözlük geliştirme"
 ---
 
 ## Özellikler

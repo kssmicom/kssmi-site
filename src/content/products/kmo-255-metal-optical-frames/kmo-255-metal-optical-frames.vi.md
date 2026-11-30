@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính quang học kim loại thời trang cao cấp KMO-255 | Nhà máy tùy chỉnh"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh cao cấp cho gọng kính quang học kim loại KMO-255. Với cấu trúc hỗn hợp axetat/kim loại và công nghệ Mạ Ion. MOQ 300 chiếc cho OEM/ODM."
-seoKeywords: "nhà sản xuất gọng kính kim loại, kính mắt OEM tùy chỉnh Trung Quốc, gọng kính nhãn hiệu riêng cao cấp, kính hỗn hợp axetat kim loại, nhà máy bán sỉ gọng kính, sản xuất kính mắt tùy chỉnh, gọng kính cao cấp cho nhà thiết kế, nhà cung cấp gọng kính Trung Quốc"
+seoTitle: "Nhà Sản Xuất Gọng Kính Kim Loại Hình Học Nhãn Riêng | KMO-255"
+seoDescription: "Gọng kính cận kim loại hình học màu tím với thanh ngang trên màu vàng bóng và chi tiết axetat. Phát triển màu sắc và lớp hoàn thiện theo ODM trên cơ sở 300 cặp/mẫu."
+seoKeywords: "gọng kính kim loại hình học, gọng kính hybrid axetat kim loại theo yêu cầu, nhà sản xuất kính hình học nhãn hiệu riêng, gọng kính kim loại OEM ODM, kính kim loại thanh ngang mạ vàng, nhà cung cấp kính kim loại theo yêu cầu, nhà máy gọng kính kim loại màu tím"
 ---
 
 ## Đặc điểm

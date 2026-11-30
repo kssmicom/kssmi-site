@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-208 Fashion Rimless Metal Sunglasses | Wholesale Supplier"
-seoDescription: "Partner with a leading Chinese manufacturer for KRS-208 rimless metal sunglasses. Offering premium OEM/ODM customization and 300 MOQ for global B2B brands."
-seoKeywords: "rimless sunglasses manufacturer, custom metal sunglasses OEM, wholesale rimless eyewear China, luxury sunglasses factory, private label metal frames, ODM sunglasses supplier, export-quality rimless glasses, B2B eyewear manufacturer"
+seoTitle: "Custom Rimless Metal Sunglasses OEM/ODM Manufacturer | KRS-208"
+seoDescription: "Soft rectangular rimless sunglasses in premium metal with nylon lenses, produced as private-label ODM with custom lens gradients, minimum 300 pairs/model."
+seoKeywords: "rimless metal sunglasses manufacturer, custom metal sunglasses OEM, private label sunglasses manufacturer, rimless eyewear ODM supplier, nylon lens sunglasses manufacturer, gradient lens development, custom sunglasses factory"
 ---
 
 ## Technical Features

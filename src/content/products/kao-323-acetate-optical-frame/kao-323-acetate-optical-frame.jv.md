@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Frame Optik Asetat Retro Gaya | Mitra Produksi"
-seoDescription: "Mitra karo pabrik China sing unggul kanggo frame optik asetat retro gaya KAO-323. Kustomisasi OEM/ODM lengkap kanthi MOQ 300 kanggo label fashion mewah."
-seoKeywords: "frame optik asetat, produsen frame asetat kustom, pabrik kacamata China, kacamata label fashion mewah, produksi frame asetat pesanan, frame optik label pribadi, grosir kacamata retro gaya, supplier kacamata China"
+seoTitle: "Pabrik bingkai asetat persegi bunder manut pesenan | KAO-323"
+seoDescription: "Bingkai optik asetat Mazzucchelli persegi bunder werna abang bening. Iyolah werna lan proporsi kanggo pangembangan ODM; 300 pasang/model."
+seoKeywords: "produsen bingkai optik asetat Mazzucchelli, bingkai asetat persegi bunder manut pesenan, bingkai asetat abang bening OEM, pabrik bingkai optik label pribadi ODM, supplier bingkai kacamata asetat manut pesenan, kustomisasi werna bingkai asetat, pangembangan kacamata asetat bunder"
 ---
 
 ## Fitur

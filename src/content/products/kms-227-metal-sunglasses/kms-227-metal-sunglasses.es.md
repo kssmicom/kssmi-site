@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Gafas de Sol de Metal Clásicas de Lujo | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder de gafas personalizadas para gafas de sol de metal con chapado iónico premium. Ofrecemos personalización OEM/ODM completa para marcas de lujo con un MOQ de 300 piezas."
-seoKeywords: "fabricante de gafas de sol de metal, gafas de sol OEM personalizadas, gafas de marca propia de lujo, monturas de metal al por mayor, fábrica de gafas de China, proveedor de gafas de sol de metal premium, producción de gafas a medida, fabricación de gafas en China"
+seoTitle: "OEM Fabricante de gafas de sol de metal aviador de doble puente a medida | KMS-227"
+seoDescription: "Gafas de sol aviador de metal con doble puente y lentes de nailon; nuestro equipo ODM lleva el frontal a producción OEM para su marca. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol aviador, fabricante de gafas de sol, fabricante de gafas de sol personalizadas, fabricante de gafas de sol de marca propia, gafas de sol de metal personalizadas, fábrica de gafas aviador de doble puente, fabricación de gafas OEM/ODM"
 ---
 
 ## Características

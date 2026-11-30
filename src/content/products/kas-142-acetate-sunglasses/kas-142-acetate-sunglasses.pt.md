@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Óculos de Sol de Acetato Modernos | Fabricante Sob Medida"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol de luxo em acetato KAS-142 personalizáveis. Com acetato Mazzucchelli e MOQ de 300 para marcas de moda globais."
-seoKeywords: "óculos de sol de acetato, fabricante de óculos de moda, fábrica de óculos na China, casas de moda de luxo, armações de acetato personalizáveis, óculos de sol por atacado, produção de óculos OEM ODM"
+seoTitle: "Fábrica OEM de óculos de sol retangulares de acetato sob medida | KAS-142"
+seoDescription: "Óculos de sol retangulares de acetato Mazzucchelli, desenvolvidos para fabricação OEM e de marca própria, com seleção personalizada de lentes de nylon e 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol retangulares de acetato, óculos de sol de acetato personalizados OEM, fábrica de óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol de marca própria, produção OEM de óculos de sol, fornecedor de armações de acetato, fabricante de óculos de sol personalizados"
 ---
 
 ## Características

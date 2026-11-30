@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Cesur Moda Premium Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "Premium Mazzucchelli asetat güneş gözlükleri için lider bir özel üretici ile ortak olun. KAS-104, 300 MOQ ile tam OEM/ODM özelleştirme sunar."
-seoKeywords: "Mazzucchelli asetat gözlük üreticisi, özel OEM asetat güneş gözlüğü, özel marka gözlük fabrikası Çin, toptan moda güneş gözlüğü tedarikçisi, özelleştirilebilir tasarım gözlük üretimi, Çinli premium gözlük üreticisi, ısmarlama asetat çerçeve tedarikçisi, güneş gözlüğü OEM ODM"
+seoTitle: "Özel etiket kedi gözü asetat güneş gözlüğü üreticisi | KAS-104"
+seoDescription: "Mazzucchelli asetat ve naylon lensli ince kedi gözü güneş gözlükleri; özel etiket üretimi için form ve renk uyarlaması yapıyoruz. 300 çift/model."
+seoKeywords: "Mazzucchelli kedi gözü asetat güneş gözlüğü, ince kedi gözü güneş gözlüğü üreticisi, özel etiket kedi gözü güneş gözlüğü OEM, özel asetat güneş gözlüğü fabrikası, asetat güneş gözlüğü ODM geliştirme, naylon lensli güneş gözlüğü tedarikçisi, asetat güneş gözlüğü çerçevesi tedariki"
 ---
 
 ## Özellikler

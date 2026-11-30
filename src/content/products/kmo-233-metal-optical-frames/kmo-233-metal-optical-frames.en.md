@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-233 Sleek Classic Metal Optical Frames | Custom Factory"
-seoDescription: "Elevate your private label portfolio with our customizable KMO-233 metal optical frames. Premium Mazzucchelli acetate, 300 MOQ, and full B2B OEM/ODM production."
-seoKeywords: "metal optical frames manufacturer, custom acetate eyewear factory, luxury private label optical frames, wholesale metal glasses China, bespoke eyewear production, China optical frame supplier, premium designer eyewear OEM, customizable optical frames"
+seoTitle: "Mazzucchelli Round Acetate Optical Frames Manufacturer | KMO-233"
+seoDescription: "Round Mazzucchelli acetate front with slim gold-tone metal temples in two colourways. Choose the acetate colours and sizing for private label; 300 pairs/model."
+seoKeywords: "round Mazzucchelli acetate optical frames, custom acetate frames manufacturer, private label optical frames, OEM ODM optical frames, Mazzucchelli acetate frames supplier, custom eyewear manufacturer, acetate metal optical frames factory"
 ---
 
 ## Technical Features

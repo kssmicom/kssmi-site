@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Kính mát Axetat cổ điển táo bạo | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu cho kính mát axetat cổ điển táo bạo KAS-111. Gọng Mazzucchelli cao cấp với bản lề 3+2. Hỗ trợ OEM/ODM toàn diện với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, bán sỉ kính mắt cổ điển táo bạo, nhà máy kính mắt axetat Trung Quốc, nhà cung cấp kính mát nhãn hiệu riêng, gọng axetat Mazzucchelli Trung Quốc, kính mát unisex có thể tùy chỉnh, sản xuất kính mắt theo yêu cầu"
+seoTitle: "Nhà sản xuất OEM kính mát axetat vuông theo yêu cầu | KAS-111"
+seoDescription: "Kính mát vuông dáng nổi bật bằng axetat Mazzucchelli với góc ngoài tạo hình khối; nhận phát triển nhãn riêng, điều chỉnh độ rộng và nhuộm tròng, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát acetate Mazzucchelli, kính mát vuông acetate OEM, nhà máy kính mát axetat nhãn hiệu riêng, nhà sản xuất gọng acetate đặt riêng, nhà cung cấp kính mát axetat tạo hình khối, phát triển kính mát ODM, nhà sản xuất kính mát vuông cá tính"
 ---
 
 ## Đặc điểm

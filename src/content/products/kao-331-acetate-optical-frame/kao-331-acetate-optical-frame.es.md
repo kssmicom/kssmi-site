@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Montura Óptica Retro Elegante de Acetato | Proveedor Custom"
-seoDescription: "¿Buscas gafas personalizadas? Las monturas de acetato KAO-331 cuentan con acetato Mazzucchelli, JIMEI, JINYU, bisagras robustas y personalización OEM/ODM completa. MOQ de 300 uds."
-seoKeywords: "monturas ópticas de acetato personalizadas, venta de gafas personalizadas al por mayor, fabricante de gafas de acetato premium, monturas ópticas de marca propia, fábrica de gafas de acetato en China, gafas retro personalizables, monturas ópticas de diseñador boutique, proveedor de monturas de acetato de China"
+seoTitle: "Fabricante de monturas marcadas rectangulares de acetato a medida | KAO-331"
+seoDescription: "Monturas ópticas rectangulares gruesas de acetato Mazzucchelli, negras y miel. Desarrolla proporciones y tono miel en OEM/ODM; 300 pares/modelo."
+seoKeywords: "monturas ópticas rectangulares gruesas de acetato, monturas de acetato Mazzucchelli, fabricante de monturas de acetato a medida, monturas ópticas de marca privada OEM, monturas de acetato negras y miel, fábrica de gafas de acetato, desarrollo de monturas de perfil grueso"
 ---
 
 ## Características

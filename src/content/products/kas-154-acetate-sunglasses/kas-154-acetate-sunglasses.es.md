@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol KAS-154 de Acetato Clásico de Lujo | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato personalizables KAS-154. Material Mazzucchelli premium, bisagras de 4+3 remaches, MOQ 300. Soporte OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca propia de lujo, fábrica de gafas de acetato en China, producción de gafas de sol a medida, proveedor de gafas premium en China, gafas unisex personalizables, fabricante de gafas boutique"
+seoTitle: "Fabricante OEM de gafas de sol redondas de acetato Mazzucchelli | KAS-154"
+seoDescription: "Gafas de sol redondas de acetato Mazzucchelli, fabricadas bajo su marca propia con frontal redondo clásico y varillas de acetato, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol redondas de acetato, gafas de sol redondas de acetato a medida OEM, gafas de sol redondas de marca propia, fábrica de gafas de sol de acetato Mazzucchelli, gafas de sol redondas clásicas de acetato, desarrollo de diseño de gafas de sol de acetato, proveedor de gafas de sol personalizadas"
 ---
 
 ## Características

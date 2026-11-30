@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Óculos de Sol em Acetato de Luxo Ousados | Fornecedor Custom"
-seoDescription: "Seja parceiro de um fabricante líder de óculos de sol em acetato ousados. Especializado em OEM/ODM de luxo para marcas de marca própria con MOQ 300. Logotipos personalizados."
-seoKeywords: "fabricante óculos de sol acetato, óculos de sol OEM personalizados, óculos marca própria luxo, armações acetato atacado, fábrica óculos premium china, óculos sol unissex personalizáveis, produção óculos sob medida, fornecedor óculos china"
+seoTitle: "Fabricante OEM de óculos de sol cat-eye pontiagudos de acetato Mazzucchelli | KAS-129"
+seoDescription: "Óculos de sol cat-eye pontiagudos em acetato Mazzucchelli com linha superior elevada; frente esculpida adaptada para marca própria. 300 pares/modelo."
+seoKeywords: "óculos de sol cat-eye de acetato Mazzucchelli, fabricante de óculos de sol cat-eye pontiagudos, óculos de sol cat-eye de acetato OEM, fábrica de óculos de sol de acetato sob medida, óculos de sol cat-eye marca própria ODM, adaptação do design da frente em acetato, fornecedor de óculos de sol com lentes de nylon"
 ---
 
 ## Características

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Lujo de Fibra de Carbono KSS-043 | Fábrica OEM"
-seoDescription: "Asóciese con una fábrica china líder en gafas de sol de lujo de fibra de carbono KSS-043. Monturas ligeras de alta resistencia con MOQ 200. Experto OEM/ODM para marcas."
-seoKeywords: "fabricante de gafas de sol de fibra de carbono, venta al por mayor de gafas de sol KSS-043, gafas de fibra de carbono personalizadas China, fábrica de gafas de marca propia, monturas de carbono de lujo OEM, proveedor de gafas de alta gama, gafas de grado aeroespacial ODM, gafas de carbono calidad de exportación"
+seoTitle: "Fabricante de gafas de sol browline en fibra de carbono a medida | KSS-043"
+seoDescription: "Gafas de sol browline marcada y aro fino de fibra de carbono; adapta proporciones del frontal y acabado para marca propia, desde 200 pares/modelo."
+seoKeywords: "gafas de sol browline de fibra de carbono personalizadas, fabricante de gafas de sol browline de fibra de carbono, fábrica de gafas de sol de fibra de carbono OEM, gafas de sol de fibra de carbono marca propia, proveedor de gafas de sol de fibra de carbono OEM/ODM, desarrollo de gafas de sol de fibra de carbono, fabricante de gafas de sol browline"
 ---
 
 ## Características

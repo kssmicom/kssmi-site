@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Lunettes de Soleil Unisexe Classiques en Métal | Fabricant sur Mesure"
-seoDescription: "Lunettes de soleil en métal premium avec placage ionique, verres en nylon personnalisables et charnières à barillet 2+1. Conçues pour les marques de luxe avec service OEM/ODM complet et MOQ de 300 pcs."
-seoKeywords: "lunettes de soleil en métal personnalisables, fabricant de lunettes de soleil en métal, lunettes en métal en gros, lunettes de marque de distributeur de luxe, usine de lunettes de soleil en métal en Chine, lunettes de soleil OEM personnalisées, production de lunettes sur mesure, fournisseur de lunettes de soleil avec placage ionique"
+seoTitle: "OEM/ODM Fabricant de Lunettes de Soleil Ovales en Métal sur Mesure | KMS-505"
+seoDescription: "Lunettes de soleil ovales à cerclage fin plaqué ionique et verres nylon teintés. Choisissez vos coloris pour vos séries OEM ou en marque propre ; 300 paires/modèle."
+seoKeywords: "lunettes de soleil ovales en métal sur mesure, fabricant de lunettes de soleil en métal, lunettes de soleil ovales en marque propre, usine de lunettes de soleil en métal OEM ODM, fournisseur de cerclages métal au placage ionique, fabricant de lunettes sur mesure, usine de lunettes de soleil ovales OEM"
 ---
 
 ## Caractéristiques

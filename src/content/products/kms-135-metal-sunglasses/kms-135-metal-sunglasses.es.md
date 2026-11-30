@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Gafas de Sol de Metal de Lujo Moderno | Proveedor Mayorista"
-seoDescription: "Asóciese con un fabricante profesional para gafas de sol de metal KMS-135 personalizables. Diseño de precisión de doble puente para marcas de gafas de lujo con MOQ de 300 unidades."
-seoKeywords: "fabricante de gafas de sol de metal, venta al por mayor de gafas de lujo, producción de gafas de sol personalizables, fábrica de gafas china, marcas de gafas premium, fábrica de gafas OEM, proveedor de gafas KMS-135"
+seoTitle: "Fábrica de OEM gafas de sol navegador de metal para marca propia | KMS-135"
+seoDescription: "Montura navegador de metal con esquinas cuadradas y doble puente; elige el tono del nailon y el acabado para marca propia. Pedidos desde 300 pares/modelo."
+seoKeywords: "gafas de sol navegador de metal, fabricante de gafas de sol navegador personalizadas, gafas de sol navegador con doble puente, gafas de sol navegador marca propia OEM, fábrica de gafas de sol navegador de metal, producción OEM ODM de gafas de sol de metal, gafas de sol navegador con lentes de nailon"
 ---
 
 ## Características

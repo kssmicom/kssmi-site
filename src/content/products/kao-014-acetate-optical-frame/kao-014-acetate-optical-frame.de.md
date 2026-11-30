@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Klassische Acetat-Brillenfassungen | OEM-Fabrik"
-seoDescription: "Mazzucchelli-Acetatfassungen 53-18-140 mm mit genieteten 5-teiligen Scharnieren und Nasenauflagen. OEM/ODM-Maße und gravierte Logos; ab 300 Paar/Modell."
-seoKeywords: "Hersteller klassischer Acetat-Brillenfassungen, OEM-Acetat-Brillenfassungen in individuellen Größen, Brillenfassungsproduktion in China, Eigenmarken-Brillenfassungen für Designer, Großhandel für transparente und rote Acetat-Fassungen, Brillen mit individuell graviertem Logo, Entwicklung von Brillenfassungen mit mehrteiligen Scharnieren, Brillenzulieferer für Mazzucchelli-Acetat"
+seoTitle: "OEM/ODM-Hersteller runder Acetatbrillen nach Maß | KAO-014"
+seoDescription: "OEM/ODM-Maßfertigung dünnrandiger runder Acetatfassungen. Geben Sie Mazzucchelli-Material und Fassungsmaße passend zu Ihrem Design vor; 300 Paar/Modell."
+seoKeywords: "Hersteller maßgefertigter Brillen, optische OEM ODM-Fassungen, runde Acetatbrillen, Hersteller von Mazzucchelli-Acetatfassungen, Brillenfassungen für Eigenmarken, maßgefertigte Acetatfassungsproduktion, dünnrandige runde Brillenfassungen, Brillenfassungen in individuellen Größen"
 ---
 
 ## Eigenschaften

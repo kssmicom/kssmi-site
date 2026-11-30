@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Óculos de Sol de Luxo Esportivos em Acetato | Parceiro de Produção"
-seoDescription: "Seja parceiro de um fabricante líder de óculos de sol esportivos de luxo em acetato. Armações Mazzucchelli de alta qualidade com MOQ de 300 e suporte OEM/ODM completo."
-seoKeywords: "fabricante óculos de sol acetato, fabricante óculos personalizados, óculos de marca própria luxo, fábrica armações acetato China, atacado óculos designer, produção óculos de sol sob medida, fornecedor óculos China"
+seoTitle: "Fabricante de óculos de sol retangulares de acetato de design marcante sob medida | KAS-131"
+seoDescription: "Óculos de sol retangulares ousados de acetato Mazzucchelli, desenvolvidos para marca própria, com seleção de lentes de nylon e mínimo de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol retangulares personalizados, óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol de marca própria, fábrica OEM de óculos de sol de acetato, fornecedor de óculos de sol retangulares de acetato, desenvolvimento de óculos de sol personalizados"
 ---
 
 ## Características

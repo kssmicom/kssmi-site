@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Premium KAS-102 | Kilang Tersuai"
-seoDescription: "Rakan kongsi dengan pengeluar terkemuka China untuk cermin mata hitam asetat KAS-102 yang berani. Penyesuaian penuh OEM/ODM dengan 300 MOQ untuk jenama kacamata fesyen."
-seoKeywords: "pengeluar cermin mata hitam asetat, kacamata asetat boleh suai, cermin mata hitam label peribadi, kilang kacamata asetat China, pembekal kacamata fesyen premium"
+seoTitle: "Pengeluar OEM Cermin Mata Hitam Asetat Segi Empat Tepat Tersuai | KAS-102"
+seoDescription: "Cermin mata hitam segi empat tepat asetat, garis atas lurus, kanta AC atau nilon. Dimensi dan ton kanta label peribadi boleh dibangunkan pada model ini; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam segi empat tepat asetat, cermin mata hitam asetat Mazzucchelli OEM, kilang cermin mata hitam segi empat tepat tersuai, cermin mata hitam asetat garis atas lurus, pembekal cermin mata hitam segi empat tepat label peribadi, pembangunan ODM cermin mata hitam segi empat tepat tebal, pembangunan OEM ODM cermin mata asetat"
 ---
 
 ## Ciri-ciri Utama

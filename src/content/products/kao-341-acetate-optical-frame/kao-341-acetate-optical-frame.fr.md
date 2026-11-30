@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique en Acétate de Luxe Rétro KAO-341 | Fabricant Sur Mesure"
-seoDescription: "Valorisez votre marque avec les montures optiques en acétate premium KAO-341. Personnalisation OEM/ODM complète avec acétate Mazzucchelli, MOQ de 300 pièces et logos personnalisés."
-seoKeywords: "montures optiques en acétate personnalisées, fabricant de lunettes en acétate, montures optiques en acétate en gros, usine de lunettes en Chine, montures optiques marque propre, fournisseur de lunettes de luxe en Chine, montures optiques sur mesure, fabricant de lunettes personnalisé"
+seoTitle: "Usine OEM de montures trapèze transparentes en acétate sur mesure | KAO-341"
+seoDescription: "Montures trapèze en acétate Mazzucchelli, faces bleu et olive translucides. Adaptez teintes et chaussant pour OEM ou marque privée; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate trapèze sur mesure, fabricant de montures en acétate transparentes, montures ODM transparentes en marque privée, fournisseur de montures en acétate translucides, personnalisation des mesures de montures en acétate, usine de développement de lunettes trapèze"
 ---
 
 ## Caractéristiques

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Audaces de Acetato KAS-130 | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato personalizables KAS-130. Con material Mazzucchelli y bisagras 4+3. Soporte OEM/ODM con 300 MOQ."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas China, gafas de lujo de marca propia, fábrica de gafas de acetato Mazzucchelli, producción de gafas a medida, proveedor mayorista de gafas de diseño, fábrica premium de gafas china, monturas de acetato personalizables"
+seoTitle: "Fábrica OEM de gafas de sol redondas compactas de acetato para marca propia | KAS-130"
+seoDescription: "Gafas de sol redondas compactas de acetato Mazzucchelli. Adapte medidas de montura y combinación de lentes para pedidos de marca propia; mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol de acetato Mazzucchelli, gafas de sol redondas compactas de acetato, fabricante de gafas de sol de acetato redondas, gafas de sol de acetato a medida OEM, gafas de sol redondas de marca propia ODM, desarrollo de diseño de gafas de sol de acetato, proveedor de gafas de sol con lentes de nailon"
 ---
 
 ## Características

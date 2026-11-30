@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato com Rebites Clássicos KAS-326 | Fornecedor de Atacado"
-seoDescription: "Adquira óculos de sol de acetato com rebites clássicos personalizados de uma fábrica OEM/ODM de primeira linha. Armações Mazzucchelli de alta qualidade com MOQ de 300 e suporte completo de personalização."
-seoKeywords: "óculos de sol de acetato personalizados, óculos de acetato por atacado, fabricante de óculos de sol de marca própria, fábrica chinesa de óculos personalizados, OEM de óculos de sol premium, óculos de sol com rebites personalizáveis, produção de óculos de designer sob medida"
+seoTitle: "Fábrica de Óculos de Sol Redondos de Acetato Marca Própria | KAS-326"
+seoDescription: "Óculos de sol redondos em acetato Mazzucchelli, desenvolvidos para marca própria com tonalidade de lente de náilon para a sua paleta, desde 300 pares/modelo."
+seoKeywords: "óculos de sol redondos de acetato Mazzucchelli, óculos de sol de acetato redondos personalizados, óculos de sol redondos marca própria, fabricante OEM de óculos de sol redondos, tonalidades de lentes de náilon personalizadas, fábrica de óculos de acetato, desenvolvimento de óculos de sol de marca própria"
 ---
 
 ## Características

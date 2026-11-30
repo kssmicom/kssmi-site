@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Tortoise Unisex Acetate Optical Frames | B2B Factory"
-seoDescription: "Built for optical boutiques, Mazzucchelli acetate frames combine 7-barrel hinges with RX-ready demo lenses. OEM/ODM logos and colors from 300 pairs/model."
-seoKeywords: "unisex tortoise acetate frames manufacturer, RX-ready OEM acetate optical frames, Mazzucchelli optical frames China, private label eyewear for concept stores, wholesale 7-barrel hinge optical frames, custom laser logo optical frames, custom acetate frame production, ODM colorway optical frames"
+seoTitle: "Private Label Slim Round Optical Frames Manufacturer | KAO-004"
+seoDescription: "Slim round optical frames in Mazzucchelli acetate, manufactured under your private label with the frame design adapted to your brand brief; 300 pairs/model."
+seoKeywords: "private label eyewear manufacturer, slim round optical frames, Mazzucchelli acetate eyewear, custom eyeglass frames manufacturer, OEM round acetate frames, private label frame manufacturing, ODM optical frames, custom optical frames supplier"
 ---
 
 ## Technical Features

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações de Acetato de Luxo KAO-342 | Fabricante Personalizado"
-seoDescription: "Procura produção personalizada de armações ópticas de acetato? Oferecemos armações personalizáveis em acetato Mazzucchelli, JIMEI, JINYU com suporte B2B OEM/ODM e um MOQ baixo de 300 peças."
-seoKeywords: "fabricante de armações ópticas de acetato, armações ópticas OEM personalizadas, óculos de marca própria de luxo, armações de acetato no atacado, fábrica chinesa de óculos de acetato, fornecedor de óculos personalizável, produção de armações ópticas sob medida, fabricante de óculos na China"
+seoTitle: "Fabricante de Armações Ópticas Florais em Acetato sob medida | KAO-342"
+seoDescription: "Armações de acetato Mazzucchelli em floral verde ou tartaruga preta com hastes contrastantes. Adapte o modelo para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações florais bicolores de acetato OEM, fábrica de armações de acetato personalizadas, armações ópticas de acetato marca própria, desenvolvimento de armações florais de acetato, personalização de tamanhos de armações de acetato, fornecedor de óculos de acetato Mazzucchelli"
 ---
 
 ## Características

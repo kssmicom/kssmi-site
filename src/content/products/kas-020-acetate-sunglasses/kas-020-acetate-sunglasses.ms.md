@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Cermin Mata Hitam Asetat Mewah Unik | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat KAS-020 yang boleh disesuaikan. Menampilkan bingkai Mazzucchelli premium dan 300 MOQ untuk jenama kacamata mewah."
-seoKeywords: "pengeluar cermin mata hitam asetat, OEM kacamata mewah tersuai, bingkai Mazzucchelli premium, borong cermin mata hitam unisex, kilang pengeluaran kacamata China, kacamata fesyen boleh disesuaikan, pembekal cermin mata asetat tempahan, cermin mata label peribadi China"
+seoTitle: "Pengeluar Cermin Mata Hitam Segi Empat Asetat Label Peribadi | KAS-020"
+seoDescription: "Cermin mata hitam segi empat asetat Mazzucchelli dengan hadapan padat dan kanta nilon. Dimensi dan ton kanta boleh dilaraskan untuk projek OEM; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam segi empat asetat Mazzucchelli, cermin mata hitam segi empat asetat tersuai, kilang OEM cermin mata hitam segi empat, cermin mata hitam segi empat asetat label peribadi, pembekal cermin mata hitam asetat padat, pembangunan ODM cermin mata hitam segi empat, pengeluar cermin mata hitam asetat label peribadi"
 ---
 
 ## Ciri-ciri Utama

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Striped Acetate Optical Frames | Custom Manufacturer"
-seoDescription: "Source striped Mazzucchelli acetate optical frames with 7-barrel hinges and a 48-22-145mm fit. OEM/ODM custom dimensions and metal logos; 300 pairs/model."
-seoKeywords: "striped acetate optical frames manufacturer, custom metal logo optical eyewear, OEM Mazzucchelli acetate frames China, wholesale tortoise optical frames, private label frames for fashion houses, custom dimension acetate eyewear, rivet hinge optical frame supplier, ODM optical frames for retail chains"
+seoTitle: "Private Label Rectangular Acetate Frames OEM Factory | KAO-304"
+seoDescription: "Soft rectangular optical frames with a wide lens and striped acetate temples. Develop your own colourway and frame dimensions for private label; 300 pairs/model."
+seoKeywords: "rectangular acetate optical frames, private label acetate frames manufacturer, OEM ODM optical frames, Mazzucchelli acetate frames, wide rectangular eyeglass frames, custom eyewear manufacturer, acetate frame development"
 ---
 
 ## Technical Features

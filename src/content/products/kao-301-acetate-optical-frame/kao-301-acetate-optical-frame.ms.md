@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Bingkai Optik Asetat Ungu Berasap | Kilang OEM"
-seoDescription: "Bingkai optik asetat Mazzucchelli ungu berasap mempunyai engsel rivet 7 ruas. Saiz dan logo laser tersuai melalui OEM/ODM; 300 pasang/model, 100 pasang/warna."
-seoKeywords: "pengeluar bingkai optik asetat ungu berasap, cermin mata asetat Mazzucchelli OEM, bingkai optik dengan logo laser tersuai, kilang bingkai optik asetat China, bingkai label peribadi untuk jenama butik, borong cermin mata asetat uniseks, pengeluaran bingkai optik dengan engsel rivet, bingkai optik ODM saiz tersuai"
+seoTitle: "Pengeluar Bingkai Cermin Mata Asetat Segi Empat Tersuai | KAO-301"
+seoDescription: "Bingkai optik segi empat klasik daripada asetat Mazzucchelli berjalur dengan garis atas yang jelas. Laraskan warna dan dimensi untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar bingkai cermin mata asetat segi empat tersuai, bingkai asetat berjalur, bingkai optik label peribadi, bingkai asetat Mazzucchelli, bingkai asetat OEM ODM, cermin mata segi empat klasik, pengeluar cermin mata tersuai"
 ---
 
 ## Ciri-ciri Utama

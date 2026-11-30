@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-011 Cermin Mata Hitam Asetat Mewah Unik | Pengilang Tempahan"
-seoDescription: "Bekerjasama dengan kilang pengeluaran terkemuka untuk cermin mata hitam asetat mewah KAS-011. Kami menyediakan penyesuaian OEM/ODM penuh dengan MOQ 300 untuk jenama mewah."
-seoKeywords: "pengilang cermin mata hitam asetat KAS-011, OEM kacamata mewah tersuai, bingkai asetat Mazzucchelli premium, borong cermin mata hitam pereka China, pengeluaran kacamata tempahan, pembekal kacamata label butik, kilang cermin mata hitam unisex boleh suai, pembuatan optik mewah"
+seoTitle: "Pengeluar Cermin Mata Hitam Bujur Tersuai | KAS-011"
+seoDescription: "Cermin mata hitam bujur dengan rim nipis dan tangkai asetat Mazzucchelli. Tentukan warna asetat dan warna kanta nilon untuk OEM label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat Mazzucchelli, cermin mata hitam bujur bertangkai asetat OEM, kilang cermin mata hitam bujur label peribadi, pembekal cermin mata hitam bujur tersuai, pembangunan cermin mata hitam bujur OEM, cermin mata hitam asetat Mazzucchelli ODM, pengeluaran cermin mata hitam bujur"
 ---
 
 ## Ciri-ciri Utama

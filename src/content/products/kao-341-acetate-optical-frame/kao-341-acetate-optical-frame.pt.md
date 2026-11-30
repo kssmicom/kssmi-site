@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato Retro de Luxo KAO-341 | Fabricante Personalizado"
-seoDescription: "Eleve sua marca com as armações ópticas de acetato premium KAO-341. Personalização OEM/ODM completa com acetato Mazzucchelli, MOQ de 300 peças e logotipos personalizados."
-seoKeywords: "armações ópticas de acetato personalizadas, fabricante de óculos de acetato, atacado de armações ópticas de acetato, fábrica de óculos na China, armações ópticas private label, fornecedor de óculos de luxo na China, armações ópticas sob medida, fabricante de óculos personalizado"
+seoTitle: "Fábrica OEM de armações trapezoidais de acetato transparente sob medida | KAO-341"
+seoDescription: "Armações trapezoidais em acetato Mazzucchelli com frentes azul e oliva translúcidas. Adapte cores e ajuste para OEM ou marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato trapezoidais sob medida, fabricante de armações de acetato transparente, armações ODM de marca própria transparentes, fornecedor de armações de acetato translúcidas, personalização de medidas de armações de acetato, fábrica de desenvolvimento de óculos trapezoidais"
 ---
 
 ## Características

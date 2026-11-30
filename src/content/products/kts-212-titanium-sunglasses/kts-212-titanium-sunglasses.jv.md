@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Kacamata Hitam Titanium Mewah Unik | Mitra Produksi"
-seoDescription: "Ningkatake merek kacamata sampeyan nganggo kacamata hitam titanium premium KTS-212. Nampilake engsel tong 2+1 sing awet lan lensa nilon kanthi dhukungan OEM/ODM 300 MOQ lengkap."
-seoKeywords: "produsen kacamata hitam titanium, pemasok kacamata OEM kustom, grosir bingkai titanium mewah, pabrik kacamata titanium China, kacamata hitam mewah sing bisa disesuaikan, produksi kacamata premium China, kacamata hitam desainer pesanan OEM, kacamata titanium label pribadi"
+seoTitle: "Produsen kacamata hitam titanium siji bagean khusus | KTS-212"
+seoDescription: "Kacamata hitam nganggo gagang titanium lan lensa nilon siji lembar awujud tameng mlengkung. Kembangna kontur tameng lan werna lensa liwat ODM; minimal 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam siji bagean khusus, kacamata hitam titanium label pribadi, produsen kacamata hitam siji bagean ODM, pabrik kacamata hitam titanium OEM, pangembangan kacamata hitam titanium khusus, panyedhiya kacamata hitam titanium"
 ---
 
 ## Fitur

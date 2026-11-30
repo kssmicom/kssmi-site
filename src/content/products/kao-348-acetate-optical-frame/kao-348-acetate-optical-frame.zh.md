@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-348 经典复古板材光学镜架 | 定制供应商"
-seoDescription: "用KAO-348优质马祖凯利板材镜架提升您的光学连锁店。我们为全球品牌提供全面的OEM/ODM定制服务，起订量低至300付。"
-seoKeywords: "板材光学镜架制造商, 定制OEM眼镜, 奢华私有品牌眼镜, 批发定制板材镜架, 中国优质光学工厂, 可定制设计师眼镜, 独立品牌眼镜生产"
+seoTitle: "OEM/ODM加厚长方形板材镜架制造商 | KAO-348"
+seoDescription: "马祖凯利（Mazzucchelli）板材加厚长方形镜架，平直上沿线，黑色或玳瑁色。可调整版型与前框，适配OEM/ODM；300付/款。"
+seoKeywords: "马祖凯利板材光学镜架制造商, 加厚长方形板材镜架OEM, 定制 加厚板材眼镜架工厂, 自有品牌板材光学镜架ODM, 平顶板材镜架开发, 宽版板材镜架版型定制, 马祖凯利板材眼镜供应商"
 ---
 
 ## 特点

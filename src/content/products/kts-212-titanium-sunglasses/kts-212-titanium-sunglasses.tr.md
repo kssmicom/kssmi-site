@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Benzersiz Lüks Titanyum Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "KTS-212 premium titanyum güneş gözlükleriyle gözlük markanızı yükseltin. Dayanıklı 2+1 varil menteşeler ve naylon lensler ile tam OEM/ODM 300 MOQ desteği."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM gözlük tedarikçisi, lüks titanyum çerçeve toptan, Çin titanyum gözlük fabrikası, özelleştirilebilir lüks güneş gözlüğü, premium gözlük üretimi Çin, ısmarlama tasarımcı güneş gözlüğü OEM, özel marka titanyum gözlük"
+seoTitle: "Özel üretim kavisli siperlikli titanyum güneş gözlüğü üreticisi | KTS-212"
+seoDescription: "Titanyum saplı, tek parça naylon kavisli siperlik lensli güneş gözlükleri. ODM ile siperlik konturunu ve lens tonunu geliştirin; minimum 300 çift/model."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, özel tek parça siperlikli güneş gözlüğü, özel etiket titanyum güneş gözlüğü, ODM siperlikli güneş gözlüğü üreticisi, OEM titanyum güneş gözlüğü fabrikası, özel titanyum gözlük geliştirme, titanyum güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

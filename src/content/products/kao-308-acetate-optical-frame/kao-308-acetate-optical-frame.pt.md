@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato Clássico Retrô KAO-308 | Fábrica sob Medida"
-seoDescription: "Seja parceiro de um fornecedor de produção líder para armações ópticas de acetato retrô KAO-308. Acabamentos polidos à mão, MOQ 300 e suporte completo para personalização OEM/ODM."
-seoKeywords: "fabricante de armações ópticas de acetato, óculos OEM personalizados China, armações de marca própria de luxo, fábrica de óculos de acetato retrô, produção de armações ópticas sob medida, óculos polidos à mão no atacado, fornecedor de óculos de design premium, fábrica chinesa de armações de acetato"
+seoTitle: "Fabricante de armações quadradas de acetato sob medida | KAO-308"
+seoDescription: "Armações ópticas quadradas em acetato Mazzucchelli com cantos superiores chanfrados. Adapte cores e dimensões para OEM/ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas em acetato Mazzucchelli, armações quadradas em acetato, fabricante de armações ópticas personalizadas, armações em acetato marca própria ODM, fábrica de óculos em acetato, fornecedor OEM de armações quadradas, desenvolvimento de armações ópticas em acetato retrô"
 ---
 
 ## Características

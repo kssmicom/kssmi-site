@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-106 Gafas de Sol Atrevidas de Acetato | Proveedor de Fábrica"
-seoDescription: "Eleve su cartera de marca propia con las atrevidas gafas de sol de acetato KAS-106. Monturas Mazzucchelli acabadas a mano con 300 MOQ y personalización OEM completa."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de lujo de marca propia, monturas de acetato premium China, fábrica de gafas china, proveedor de gafas de sol unisex atrevidas, producción de monturas de acetato a medida, fabricación para diseñadores de gafas"
+seoTitle: "Fábrica OEM de gafas de sol de acetato angulares a medida | KAS-106"
+seoDescription: "Gafas de sol angulares de acetato Mazzucchelli o JIMEI con lentes de nylon; combina el color de la montura con colores de lentes a medida por ODM. 300 pares/modelo."
+seoKeywords: "gafas de sol de acetato Mazzucchelli, fabricante de gafas de sol de acetato angulares, fábrica OEM de gafas de sol de acetato audaces, proveedor de gafas de sol de acetato personalizadas, gafas de sol de acetato de marca privada ODM, desarrollo de gafas de sol con lentes de nylon, combinación de colores de acetato y lentes"
 ---
 
 ## Características

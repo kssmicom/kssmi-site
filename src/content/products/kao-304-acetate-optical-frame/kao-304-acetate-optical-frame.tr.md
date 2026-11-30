@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Çizgili Asetat Optik Çerçeveler | Özel Üretici"
-seoDescription: "Çizgili Mazzucchelli asetat çerçeveleri 7 boğumlu menteşeler ve 48-22-145 mm ölçülerle tedarik edin. OEM/ODM özel ölçüler ve metal logolar; 300 çift/model."
-seoKeywords: "çizgili asetat optik çerçeve üreticisi, özel metal logolu optik gözlükler, Çin OEM Mazzucchelli asetat çerçeveler, havana desenli optik çerçeve toptan satışı, moda evleri için özel markalı çerçeveler, özel ölçülü asetat gözlükler, perçinli menteşeli optik çerçeve tedarikçisi, perakende zincirleri için ODM optik çerçeveler"
+seoTitle: "Özel Markalı Dikdörtgen Asetat Çerçeve OEM Fabrikası | KAO-304"
+seoDescription: "Geniş lensli ve çizgili asetat saplı yumuşak hatlı dikdörtgen optik çerçeveler. Özel marka için kendi renklerinizi ve çerçeve ölçülerinizi geliştirin; 300 çift/model."
+seoKeywords: "dikdörtgen asetat optik çerçeveler, özel markalı asetat çerçeve üreticisi, OEM ODM optik çerçeveler, Mazzucchelli asetat çerçeveler, geniş lensli dikdörtgen gözlük çerçeveleri, siparişe özel gözlük üreticisi, asetat çerçeve geliştirme"
 ---
 
 ## Özellikler

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Retro Şık Asetat Optik Çerçeve | Özel Üretici"
-seoDescription: "Özel yapım gözlük mü arıyorsunuz? KAO-331 asetat optik çerçevelerimiz Mazzucchelli, JIMEI, JINYU asetat, sağlam menteşeler ve tam OEM/ODM özelleştirme sunar. 300 MOQ."
-seoKeywords: "özel asetat optik çerçeveler, toptan özel gözlük, premium asetat gözlük üreticisi, özel marka optik çerçeveler, Çin asetat gözlük fabrikası, özelleştirilebilir retro gözlükler, butik tasarımcı optik çerçeveleri, Çin asetat çerçeve tedarikçisi"
+seoTitle: "Özel üretim kalın dikdörtgen asetat çerçeve üreticisi | KAO-331"
+seoDescription: "Siyah ve bal renkli kalın dikdörtgen Mazzucchelli asetat optik çerçeveler. Kalın profil oranlarını ve bal tonunu OEM/ODM kapsamında geliştirin; 300 çift/model."
+seoKeywords: "kalın dikdörtgen asetat optik çerçeveler, Mazzucchelli asetat gözlük çerçeveleri, özel üretim asetat çerçeve üreticisi, özel etiket optik çerçeve OEM, siyah ve bal renkli asetat çerçeveler, asetat gözlük fabrikası, kalın profil çerçeve geliştirme"
 ---
 
 ## Özellikler

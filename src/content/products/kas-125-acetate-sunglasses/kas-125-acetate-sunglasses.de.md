@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-125 Luxus-Acetat-Sonnenbrillen | Großhandel-Lieferant"
-seoDescription: "Partnern Sie mit einem Premium-Hersteller für KAS-125 individuelle Acetat-Sonnenbrillen. Mit Mazzucchelli-Acetat, 300er MOQ und vollem OEM/ODM-Branding-Service."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelle OEM-Brillen, Luxus-Private-Label-Sonnenbrillen, Acetat-Fassungen Großhandel, chinesische Brillenfabrik, individuelle Brillenproduktion, Premium-Sonnenbrillen-Lieferant, China Acetat-Fassungen Produktion"
+seoTitle: "Hersteller geometrischer Acetat-Sonnenbrillen nach Maß | KAS-125"
+seoDescription: "Geometrische Sonnenbrillen aus Mazzucchelli-Acetat mit facettierter Front und starkem Rahmen; ODM-Farbentwicklung für Private Label. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat-Sonnenbrillen, geometrische Acetat-Sonnenbrillen, Hersteller geometrischer Acetat-Sonnenbrillen, Acetat-Sonnenbrillen nach Maß OEM, Acetat-Sonnenbrillen Private Label ODM, Farbentwicklung für Acetat, Lieferant von Sonnenbrillen mit Nylonlinsen"
 ---
 ## Eigenschaften
 

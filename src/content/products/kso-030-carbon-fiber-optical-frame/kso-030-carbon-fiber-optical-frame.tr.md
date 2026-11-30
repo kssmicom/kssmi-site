@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-030 Lüks Karbon Elyaf Optik Çerçeve | OEM Üreticisi"
-seoDescription: "Lider bir fabrikadan özel KSO-030 karbon elyaf optik çerçeveler sipariş edin. Ahşap dokularla havacılık ve uzay sınıfı güç, özel markalı OEM/ODM için 200 MOQ."
-seoKeywords: "karbon elyaf optik çerçeve üreticisi, özel karbon elyaf gözlük Çin, özel markalı optik çerçeveler OEM, toptan lüks karbon elyaf çerçeveler, KSO-030 karbon elyaf çerçeve fabrikası, titanyum karbon elyaf gözlük tedarikçisi, premium optik çerçeveler ODM özelleştirme, ihracat kalitesinde karbon elyaf gözlük"
+seoTitle: "Özel üretim metal üst barlı karbon elyaf optik çerçeve OEM fabrikası | KSO-030"
+seoDescription: "Metal üst bara ve ince saplara sahip dikdörtgen karbon elyaf optik çerçeveler; oranları ve uyumu ODM projeleri için ayarlayın, 200 çift/modelden itibaren."
+seoKeywords: "özel üretim metal üst barlı optik çerçeveler, dikdörtgen karbon elyaf çerçeve üreticisi, karbon elyaf optik çerçeve fabrikası, dikdörtgen optik çerçeveler özel etiket, titanyum saplı karbon elyaf gözlük OEM, karbon elyaf gözlük çerçevesi özel üretim, ODM karbon elyaf optik çerçeve geliştirme"
 ---
 
 ## Özellikler

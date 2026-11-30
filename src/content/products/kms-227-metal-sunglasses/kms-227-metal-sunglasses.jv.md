@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Kacamata Hitam Logam Klasik Mewah | Produsen Bespoke"
-seoDescription: "Partner karo produsen kustom terkemuka kanggo kacamata hitam logam lapis ion premium. Kita nawakake kustomisasi OEM/ODM lengkap kanggo merek mewah kanthi MOQ 300 pcs."
-seoKeywords: "produsen kacamata hitam logam, kacamata hitam OEM kustom, eyewear private label mewah, grosir frame logam, pabrik kacamata Cina, supplier kacamata hitam logam premium, produksi eyewear bespoke, manufaktur kacamata Cina"
+seoTitle: "OEM Produsen kacamata hitam logam aviator jembatan ganda kustom | KMS-227"
+seoDescription: "Kacamata hitam logam aviator jembatan ganda kanthi lensa nilon. Tim ODM kita nggawa ngarep aviator iki menyang produksi OEM kanggo merek sampeyan. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam aviator, produsen kacamata hitam, produsen kacamata hitam kustom, produsen kacamata hitam label pribadi, kacamata hitam logam kustom, pabrik kacamata aviator jembatan ganda, produksi kacamata OEM/ODM"
 ---
 
 ## Fitur

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Axetat KAS-322 Cao Cấp Phong Cách | Nhà cung cấp bán sỉ"
-seoDescription: "Nâng tầm thương hiệu kính mắt của bạn với kính mát axetat Mazzucchelli cao cấp KAS-322. Hỗ trợ sản xuất OEM/ODM chuyên nghiệp với MOQ 300 chiếc và tùy chỉnh toàn diện."
-seoKeywords: "kính mát axetat Mazzucchelli, nhà sản xuất kính mát axetat, xưởng kính mắt Trung Quốc, thương hiệu kính mắt nhãn hiệu riêng, bán sỉ kính mát thời trang, kính mắt axetat tùy chỉnh, sản xuất kính mát OEM ODM, kính mắt thời trang thiết kế riêng"
+seoTitle: "Nhà sản xuất kính mát axetat chữ nhật OEM/ODM | KAS-322"
+seoDescription: "Kính mát chữ nhật axetat Mazzucchelli với phần trước sâu và càng kính rộng, phát triển cho sản xuất nhãn hiệu riêng OEM/ODM. Đặt hàng từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat chữ nhật, kính mát axetat Mazzucchelli theo yêu cầu, xưởng kính mát chữ nhật, sản xuất nhãn hiệu riêng kính axetat, nhà cung cấp kính mát chữ nhật theo yêu cầu, phát triển kính mát axetat OEM, xưởng kính mát axetat Mazzucchelli"
 ---
 
 ## Đặc điểm

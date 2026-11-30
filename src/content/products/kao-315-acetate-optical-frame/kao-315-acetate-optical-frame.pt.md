@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Armações Ópticas de Acetato Retrô Únicas | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria com as armações ópticas de acetato premium KAO-315. Com dobradiças 4+3 barrel e MOQ de 300 com personalização completa OEM/ODM."
-seoKeywords: "fabricante de armações ópticas de acetato, óculos OEM personalizados, armações de marca própria de luxo, óculos de acetato no atacado, fábrica de óculos na China, armações ópticas sob medida, fornecedor de óculos premium, produção de óculos personalizável"
+seoTitle: "Fábrica de armações de acetato quadradas arredondadas de marca própria | KAO-315"
+seoDescription: "Armações ópticas quadradas arredondadas de acetato Mazzucchelli, JIMEI ou JINYU; desenvolvimento de cores e medidas para marca própria ou OEM/ODM, 300 pares/modelo."
+seoKeywords: "armações ópticas de acetato Mazzucchelli, fabricante de armações de acetato quadradas, armações de grau de acetato de marca própria, armações ópticas de acetato havana OEM, medidas personalizadas para armações de acetato, fábrica ODM de óculos de acetato, fornecedor de armações de acetato"
 ---
 
 ## Características

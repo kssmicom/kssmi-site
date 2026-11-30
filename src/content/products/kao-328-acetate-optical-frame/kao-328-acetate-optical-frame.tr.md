@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Unisex Retro Asetat Optik Çerçeve | Toptan Tedarikçi"
-seoDescription: "Özel 3+2 menteşeli premium Mazzucchelli asetat optik çerçeveler. Gözlük markanız için özelleştirmek üzere toptan OEM/ODM hizmetimizden yararlanın. 300 adet MOQ."
-seoKeywords: "asetat optik çerçeve üreticisi, özel OEM gözlük fabrikası, lüks özel etiket gözlükler, toptan asetat optik çerçeveler, Çin ısmarlama gözlük üretimi, premium optik çerçeve tedarikçisi, özelleştirilebilir asetat gözlükler, bağımsız tasarımcı gözlük OEM"
+seoTitle: "Dikdörtgen asetat optik çerçeve OEM üreticisi | KAO-328"
+seoDescription: "Düz üst çizgili dikdörtgen Mazzucchelli asetat optik çerçeveler. Siyah ve mavi renk seçeneklerini ve çerçeve genişliğini OEM/ODM kapsamında uyarlayın; 300 çift/model."
+seoKeywords: "dikdörtgen asetat optik çerçeveler, Mazzucchelli asetat çerçeve tedarikçisi, özel üretim dikdörtgen çerçeve üreticisi, özel etiket asetat çerçeve ODM, siyah ve mavi asetat çerçeveler, asetat optik çerçeve fabrikası, dikdörtgen çerçeve geliştirme"
 ---
 
 ## Özellikler

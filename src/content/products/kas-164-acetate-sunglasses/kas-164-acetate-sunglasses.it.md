@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-164 Occhiali da Sole in Acetato Audaci e di Lusso | Fabbrica Su Misura"
-seoDescription: "Collabora con una primaria fabbrica di personalizzazione per gli occhiali in acetato audaci KAS-164. Materiale Mazzucchelli, MOQ 300 e supporto OEM/ODM completo."
-seoKeywords: "occhiali da sole in acetato Mazzucchelli, produttore occhiali in acetato su misura, fabbrica occhiali Cina, occhiali da sole luxury private label, occhiali moda all'ingrosso, montature in acetato personalizzabili, occhiali design audace OEM, produzione occhiali in acetato cinese"
+seoTitle: "Produttore OEM di occhiali da sole angolari in acetato su misura | KAS-164"
+seoDescription: "Occhiali da sole angolari e audaci in acetato Mazzucchelli, prodotti secondo le indicazioni OEM come modello a marchio proprio con fronte squadrato, 300 paia/modello."
+seoKeywords: "produttore occhiali da sole angolari in acetato, occhiali da sole audaci OEM su misura, fabbrica occhiali da sole in acetato a marchio proprio, fornitore occhiali da sole in acetato Mazzucchelli, sviluppo occhiali da sole angolari in acetato, progettazione occhiali da sole in acetato ODM, produttore occhiali da sole in acetato personalizzati"
 ---
 
 ## Caratteristiche

@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-021 Montature Ottiche in Titanio di Lusso | Produttore su Misura"
-seoDescription: "Eleva il tuo marchio con le montature in titanio premium KTO-021. Cerniere a 3 bariletti e naselli ergonomici. Personalizzazione OEM/ODM completa, MOQ 300."
-seoKeywords: "produttore montature ottiche titanio, produzione occhiali OEM personalizzati, montature lusso private label, fabbrica occhiali titanio Cina, fornitore montature ottiche premium"
+seoTitle: "Produttore Montature Ottiche Tonde in Titanio OEM/ODM | KTO-021"
+seoDescription: "Montature ottiche tonde e sottili in titanio, toni oro e tartaruga; con minimo 300 paia/modello, larghezza del cerchio e calzata su misura per progetti ODM."
+seoKeywords: "montature ottiche tonde in titanio, produttore montature in titanio su misura, fabbrica montature sottili in titanio, fornitore montature in titanio private label, produzione montature ottiche OEM/ODM, montature ottiche in titanio oro su misura, Produttore di montature in titanio personalizzate"
 ---
 
 ## Caratteristiche

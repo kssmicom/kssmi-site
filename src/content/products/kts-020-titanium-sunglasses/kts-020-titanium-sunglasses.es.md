@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Gafas de Sol de Titanio de Lujo Únicas | Fábrica Custom"
-seoDescription: "Asóciese con una fábrica líder de KSSMI para gafas de sol de titanio premium KTS-020. Personalización OEM/ODM completa para marcas de lujo con un MOQ de 300."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol OEM personalizadas, gafas de marca propia de lujo, fábrica china de gafas de titanio, proveedor de gafas de sol premium, monturas de titanio a medida, producción de gafas en China, venta al por mayor de gafas de sol de lujo"
+seoTitle: "Fabricante OEM de Gafas de Sol Redondas en Titanio a medida | KTS-020"
+seoDescription: "Gafas de sol redondas de titanio con aro y patilla finos y unisex en titanio premium, fabricadas según especificación OEM con selección de lentes de nylon; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol redondas de titanio a medida, gafas de sol de titanio de marca privada, fábrica OEM de gafas de sol de titanio, producción ODM de gafas de titanio, gafas de sol redondas de titanio personalizadas, fabricante de gafas de titanio"
 ---
 
 ## Características

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Kacamata Serat Karbon Kustom | Supplier OEM"
-seoDescription: "Kacamata serat karbon kelas aeroangkasa premium saka produsen ekspor China kanthi kustomisasi OEM/ODM lengkap lan label pribadi wiwit 200 MOQ."
-seoKeywords: "produsen kacamata serat karbon, kacamata OEM kustom, kacamata label pribadi China, bingkai serat karbon grosir, pabrik kacamata CNC, kacamata olahraga OEM, supplier kacamata mewah, kacamata kualitas ekspor"
+seoTitle: "Produsen kacamata hitam persegi panjang serat karbon kustom | KSS-011"
+seoDescription: "Kacamata hitam persegi panjang saka serat karbon kanthi ngarep anyaman karbon matte lan lensa nilon; pilih werna lensa lan pas kanggo OEM, kanthi 200 pasang/model."
+seoKeywords: "kacamata hitam persegi panjang serat karbon, produsen kacamata hitam serat karbon khusus, pabrik kacamata hitam anyaman karbon matte, kacamata hitam lensa nilon OEM, kacamata hitam persegi panjang label pribadi, pangembangan kacamata hitam serat karbon OEM ODM, panyedhiya kacamata hitam serat karbon rangka penuh"
 ---
 
 ## Fitur

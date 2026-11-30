@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 透明板材光学镜架 | B2B工厂"
-seoDescription: "推出透明马祖凯利（Mazzucchelli）板材光学镜架，配备手工抛光镜腿与7牙铆钉铰链。支持OEM/ODM定制Logo与颜色，300付/款起订。"
-seoKeywords: "透明板材光学镜架制造商, OEM手工抛光板材镜腿, 中国定制马祖凯利板材镜架, 精品店私有品牌光学镜架, 玳瑁纹板材眼镜批发, 定制压纹Logo光学镜架, ODM定制颜色光学镜架, 设计师眼镜制造"
+seoTitle: "圆形板材光学镜架OEM制造商 | KAO-307"
+seoDescription: "细框小巧圆形光学镜架，采用马祖凯利（Mazzucchelli）玳瑁板材。可按自有品牌产品线调整配色与尺寸；300付/款。"
+seoKeywords: "圆形板材光学镜架, 定制眼镜制造商, OEM ODM光学镜架, 自有品牌板材眼镜, 马祖凯利板材镜架, 小巧圆形眼镜架, 定制板材镜架制造商"
 ---
 
 ## 特点

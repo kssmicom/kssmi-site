@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-502 Montures Optiques de Luxe en Acétate Rétro | Fabricant Sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec les montures optiques en acétate premium KAO-502. Personnalisation OEM/ODM complète pour les marques de luxe avec un MOQ de 300. Contactez-nous !"
-seoKeywords: "fabricant de montures optiques en acétate, production de lunettes OEM personnalisées, montures optiques de luxe marque propre, vente en gros montures en acétate Chine, usine de lunettes chinoise OEM, fournisseur de montures optiques sur mesure, fabrication de lunettes boutique premium, production de lunettes en acétate personnalisables"
+seoTitle: "Usine de Montures optiques ovales fines en acétate en marque propre OEM | KAO-502"
+seoDescription: "Montures optiques ovales fines en acétate Mazzucchelli, contours polis à la main et structure légère. Adaptez coloris et chaussant en ODM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes sur mesure, montures optiques OEM ODM, lunettes en acétate en marque privée, montures optiques en acétate Mazzucchelli, montures ovales fines en acétate, fabricant de montures en acétate polies à la main, montures en acétate personnalisées OEM"
 ---
 ## Caractéristiques
 

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Lebhafte Mode-Acetat-Sonnenbrillen | Custom Factory China"
-seoDescription: "Partnern Sie mit einem führenden Hersteller für lebhafte KAS-123 Acetat-Sonnenbrillen. Spezialisiert auf OEM/ODM für Luxusmarken mit 300 MOQ und voller Individualisierung."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, Custom OEM Brillen, Luxus-Private-Label-Sonnenbrillen, Acetat-Rahmen Großhandel, chinesische Brillenfabrik, lebhafte Mode-Sonnenbrillen OEM, Premium-Brillenlieferant, China Sonnenbrillenproduktion"
+seoTitle: "OEM-Fabrik für quadratische Acetat-Sonnenbrillen mit gerader Oberkante nach Maß | KAS-123"
+seoDescription: "Quadratische Sonnenbrillen aus Mazzucchelli-, JIMEI- oder JINYU-Acetat mit gerader Oberkante. Entwickeln Sie die kantige obere Rahmenlinie und wählen Sie die Glastönung für OEM; 300 Paar/Modell."
+seoKeywords: "Hersteller quadratischer Acetat-Sonnenbrillen, Fabrik für Acetat-Sonnenbrillen mit gerader Oberkante, Acetat-Sonnenbrillen für Eigenmarken OEM, Lieferant von Mazzucchelli-Acetat-Sonnenbrillen, quadratische Sonnenbrillen OEM ODM, Entwicklung von Acetat-Sonnenbrillen nach Maß, Hersteller von Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

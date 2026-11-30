@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Bingkai Asetat Uniseks Corak Tortoiseshell | Kilang B2B"
-seoDescription: "Untuk butik optik: bingkai asetat Mazzucchelli dengan engsel 7 ruas dan kanta demo untuk diganti dengan kanta preskripsi. Logo dan warna OEM/ODM bermula 300 pasang/model."
-seoKeywords: "pengeluar bingkai asetat uniseks corak tortoiseshell, bingkai optik asetat OEM sedia untuk kanta preskripsi, bingkai optik tersuai di China, cermin mata label peribadi untuk kedai konsep, borong bingkai optik dengan engsel berbilang ruas, bingkai optik dengan logo laser tersuai, pengeluaran bingkai asetat Mazzucchelli, bingkai optik ODM dengan warna tersuai"
+seoTitle: "Pengeluar Bingkai Optik Bulat Nipis Jenama Sendiri | KAO-004"
+seoDescription: "Bingkai optik bulat nipis asetat Mazzucchelli, dihasilkan di bawah jenama sendiri anda dengan reka bentuk bingkai disesuaikan mengikut taklimat jenama; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata jenama sendiri, bingkai optik bulat nipis, cermin mata asetat Mazzucchelli, pengeluar bingkai cermin mata tersuai, bingkai asetat bulat OEM, pembuatan bingkai jenama sendiri, bingkai optik ODM, pembekal bingkai optik tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 Gafas de Sol de Acetato Audaces Vintage Unisex | Fábrica"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato audaces y vintage KAS-112. Marcos premium Mazzucchelli, 300 MOQ. Fábrica experta en OEM/ODM."
-seoKeywords: "fabricante gafas acetato, gafas sol OEM personalizadas, gafas luxury private label, monturas acetato mayoreo, fábrica gafas china, gafas acetato personalizables, proveedor eyewear premium, producción gafas China"
+seoTitle: "Fábrica OEM de gafas de sol rectangulares redondeadas de acetato a medida | KAS-112"
+seoDescription: "Gafas de sol rectangulares redondeadas habana de acetato Mazzucchelli, JIMEI o JINYU. Adapte medidas de montura y tono de lentes para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol a medida, gafas de sol de acetato OEM ODM, gafas de sol de acetato de marca propia, fabricante de gafas de sol de acetato Mazzucchelli, fábrica de gafas de sol rectangulares de acetato, proveedor de gafas de sol de acetato habana, gafas de sol de acetato a medida OEM"
 ---
 
 ## Características

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận Axetat Retro táo bạo KAO-314 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà máy hàng đầu cho dòng gọng kính cận Axetat Retro táo bạo KAO-314. Sử dụng Axetat Mazzucchelli và bản lề 4+3 chốt. Dịch vụ OEM/ODM trọn gói với MOQ 300 cái."
-seoKeywords: "gọng kính cận axetat, kính mắt quang học tùy chỉnh, nhà sản xuất gọng kính OEM, nhà máy kính mắt Trung Quốc, thương hiệu kính mắt xa xỉ, bán buôn gọng axetat, sản xuất kính mắt theo yêu cầu, nhà cung cấp kính mắt ODM"
+seoTitle: "Nhà sản xuất gọng kính axetat cầu đôi dáng nổi bật theo yêu cầu | KAO-314"
+seoDescription: "Gọng kính quang học cầu đôi bằng acetate Mazzucchelli, JIMEI hoặc JINYU; điều chỉnh màu sắc và kích thước gọng theo OEM/ODM, 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học acetate Mazzucchelli, nhà sản xuất gọng kính acetate cầu đôi, gọng kính acetate đậm nét theo yêu cầu, gọng kính quang học acetate nhãn hiệu riêng, nhà máy kính acetate OEM, màu acetate theo yêu cầu, nhà cung cấp gọng kính quang học acetate"
 ---
 
 ## Đặc điểm

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Kính Mát Axetat Xa Xỉ | Nhà Sản Xuất Tùy Chỉnh"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát axetat Mazzucchelli rực rỡ. Cung cấp tùy chỉnh OEM/ODM toàn diện với 300 MOQ cho các thương hiệu xa xỉ."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát oem tùy chỉnh, kính mắt xa xỉ nhãn hiệu riêng, gọng axetat bán buôn, nhà máy kính mắt tùy chỉnh trung quốc, nhà cung cấp kính mát cao cấp, sản xuất kính mắt tùy chỉnh, oem kính mắt trung quốc"
+seoTitle: "Nhà sản xuất kính mát axetat hình bát giác theo yêu cầu | KAS-115"
+seoDescription: "Kính mát axetat bát giác với phần trước vát cạnh bằng axetat Mazzucchelli. Chọn tấm axetat và điều chỉnh kích thước gọng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát bát giác theo yêu cầu, kính mát bát giác axetat OEM ODM, kính mát bát giác axetat nhãn hiệu riêng, nhà sản xuất kính mát axetat Mazzucchelli, xưởng kính mát axetat bát giác vát cạnh, nhà cung cấp kính mát bát giác tròng nylon, kính mát axetat OEM theo yêu cầu"
 ---
 
 ## Đặc Điểm Kỹ Thuật

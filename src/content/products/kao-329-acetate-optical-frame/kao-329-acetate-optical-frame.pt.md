@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-329 Armação Óptica Retro em Acetato | Fábrica de Personalização"
-seoDescription: "Seja parceiro de um fabricante líder para armações ópticas personalizadas em acetato. Acetato Mazzucchelli premium, dobradiças 3+2 e personalização OEM/ODM completa. MOQ de 300 pçs."
-seoKeywords: "armações ópticas de acetato personalizadas, óculos de acetato atacado, fabricante de óculos OEM personalizado, armações ópticas marca própria, fábrica de óculos premium na China, armações de acetato personalizáveis, óculos ópticos de design sob medida, fornecedor de armações de acetato da China"
+seoTitle: "Fabricante OEM de armações cat-eye de acetato Mazzucchelli | KAO-329"
+seoDescription: "Armações ópticas olho de gato largas de acetato Mazzucchelli com linha superior elevada. Adapte a silhueta elevada e a cor à marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas olho de gato de acetato, fabricante de óculos de acetato Mazzucchelli, fabricante de armações olho de gato sob medida, óculos de acetato de marca própria ODM, armações de acetato oliva e tartaruga, fábrica de óculos olho de gato, desenvolvimento de armações olho de gato"
 ---
 
 ## Características

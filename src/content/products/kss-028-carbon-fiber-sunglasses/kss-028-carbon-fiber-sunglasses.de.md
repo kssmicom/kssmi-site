@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Luxus Klassik Kohlefaser-Sonnenbrille | OEM-Hersteller"
-seoDescription: "Partner mit einem führenden chinesischen Export-Hersteller für KSS-028 Kohlefaser-Sonnenbrillen in Luft- und Raumfahrtqualität. Spezialisiert auf OEM/ODM für den Aufbau von Eigenmarken. 200er MOQ."
-seoKeywords: "Kohlefaser-Sonnenbrillen Hersteller, individuelle OEM-Sonnenbrillen, Eigenmarken-Brillen China, Kohlefaser-Rahmen Großhandel, Luxus-Sonnenbrillen Lieferant, Export-Qualitätsbrillen, OEM ODM Sonnenbrillen-Individualisierung, KSS-028 Brillenfabrik"
+seoTitle: "OEM-Hersteller runder Sonnenbrillen aus Carbonfaser nach Maß | KSS-028"
+seoDescription: "Runde Sonnenbrillen aus Carbonfaser mit feinem Gewebe und Nylon-Gläsern; Forged-Carbon- oder matte Finishes in ODM-Produktion bringen. Bestellungen ab 200 Paar/Modell."
+seoKeywords: "runde Sonnenbrillen aus Carbonfaser, Hersteller individueller runder Sonnenbrillen, Sonnenbrillen aus feinem Carbongewebe, Sonnenbrillen aus Schmiedecarbon OEM, runde Sonnenbrillen als Private Label, Entwicklung von Carbonfaser-Sonnenbrillen OEM ODM, Lieferant leichter Sonnenbrillen aus Carbonfaser"
 ---
 
 ## Eigenschaften

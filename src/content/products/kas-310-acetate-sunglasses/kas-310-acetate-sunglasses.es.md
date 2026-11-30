@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Gafas de Sol de Acetato Modernas Clásicas | Socio de Producción"
-seoDescription: "Eleve su marca con las gafas de sol de acetato Mazzucchelli premium KAS-310. Ofrecemos personalización OEM/ODM completa para casas de moda de lujo con un MOQ de 300 unidades."
-seoKeywords: "gafas de sol de acetato Mazzucchelli, gafas de sol de acetato personalizadas OEM, fabricante de gafas en China, gafas de moda de marca propia, gafas de sol de diseño personalizables, gafas premium al por mayor, fábrica de monturas de acetato a medida"
+seoTitle: "Fabricante OEM de gafas de sol aviador de acetato Mazzucchelli | KAS-310"
+seoDescription: "Gafas de sol aviador de acetato Mazzucchelli con doble puente y varillas finas. Adapte las proporciones de montura para producción OEM de marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol aviador de acetato, gafas de sol aviador de acetato a medida OEM, fabricante de monturas de acetato Mazzucchelli, gafas de sol aviador para marca propia, proveedor de gafas de sol de acetato con doble puente, diseño de gafas de sol aviador ODM, fabricante de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

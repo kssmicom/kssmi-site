@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-311 Retro Luxury Acetate Optical Frame | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with the KAO-311 retro luxury acetate optical frames. Featuring Mazzucchelli acetate and 4+3 barrel hinges. 300 MOQ OEM."
-seoKeywords: "acetate optical frames manufacturer, custom OEM eyewear, luxury private label frames, bespoke acetate optical glasses, China eyewear factory, premium glasses supplier, wholesale acetate frames, Chinese optical production"
+seoTitle: "Custom Cat-Eye Acetate Optical Frames Manufacturer | KAO-311"
+seoDescription: "Cat-eye Mazzucchelli acetate optical frames with a lifted outer brow. Adapt colourways and frame widths for OEM/ODM work; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, cat-eye acetate eyeglass frames, custom cat-eye frame manufacturer, private label acetate frames ODM, acetate optical frames factory, brown acetate eyewear OEM supplier, cat-eye frame color development"
 ---
 
 ## Technical Features

@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Gentian Karbon Mewah KSO-012 | Pembekal Borong"
-seoDescription: "Dapatkan bingkai optik gentian karbon KSO-012 ultra-ringan dengan batang titanium dari kilang eksport terkemuka China. Penyesuaian OEM/ODM penuh dengan MOQ 200 unit."
-seoKeywords: "bingkai optik gentian karbon, pengeluar kacamata tersuai, kacamata titanium gentian karbon, bingkai optik borong China, kilang kacamata label peribadi, bingkai gentian karbon mewah OEM, pembekal kacamata mesin CNC, pengeluar eksport bingkai optik"
+seoTitle: "Pengilang Bingkai optik segi empat sama atas rata gentian karbon OEM tersuai | KSO-012"
+seoDescription: "Bingkai segi empat sama atas rata gentian karbon dengan tangkai nipis; bangunkan kemasan bingkai dan padanan untuk label peribadi, 200 pasang/model setiap gaya."
+seoKeywords: "bingkai optik segi empat sama atas rata gentian karbon tersuai, pengilang bingkai segi empat sama gentian karbon, kilang cermin mata gentian karbon tangkai nipis, bingkai optik atas rata label peribadi, bingkai cermin mata gentian karbon OEM, bingkai segi empat sama gentian karbon tersuai, pembangunan bingkai ODM gentian karbon"
 ---
 
 ## Ciri-ciri Utama

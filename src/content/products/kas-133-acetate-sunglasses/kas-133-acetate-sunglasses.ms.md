@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Mewah KAS-133 | Pengilang Khas"
-seoDescription: "Bekerjasama dengan kilang asetat terkemuka China untuk Cermin Mata Hitam Mewah KAS-133. Menawarkan penyesuaian OEM/ODM penuh dengan 300 MOQ untuk pereka global."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, label peribadi cermin mata mewah, bingkai asetat borong, kilang cermin mata China, pembekal cermin mata hitam unisex trendi, pengeluaran cermin mata khas, pembuatan cermin mata China"
+seoTitle: "Kilang cermin mata hitam asetat segi empat tepat nipis label peribadi | KAS-133"
+seoDescription: "Cermin mata hitam asetat Mazzucchelli segi empat nipis, dibangunkan untuk barisan OEM label peribadi, dengan pemilihan kanta nilon dan minimum 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat nipis, cermin mata hitam segi empat tersuai OEM, cermin mata hitam asetat label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam nipis, pengeluaran cermin mata hitam asetat OEM, pengeluar cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

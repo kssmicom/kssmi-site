@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Montatura Ottica Retro Elegante in Acetato | Fornitore Custom"
-seoDescription: "Cerchi occhiali su misura? Le montature in acetato KAO-331 offrono acetato Mazzucchelli, JIMEI, JINYU, cerniere robuste e personalizzazione OEM/ODM completa. MOQ 300 pz."
-seoKeywords: "montature ottiche in acetato personalizzate, ingrosso occhiali personalizzati, produttore occhiali acetato premium, montature ottiche private label, fabbrica occhiali acetato cinese, occhiali retro personalizzabili, montature ottiche designer boutique, fornitore montature acetato Cina"
+seoTitle: "Produttore di montature marcate rettangolari in acetato su misura | KAO-331"
+seoDescription: "Montature ottiche rettangolari massicce in acetato Mazzucchelli, nere e miele. Sviluppa proporzioni e tonalità miele in OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche rettangolari massicce in acetato, montature da vista in acetato Mazzucchelli, produttore montature in acetato su misura, montature ottiche a marchio privato OEM, montature in acetato nere e miele, fabbrica di occhiali in acetato, sviluppo montature dal profilo spesso"
 ---
 
 ## Caratteristiche

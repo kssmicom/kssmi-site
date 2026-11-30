@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-017 Gafas de Sol de Lujo en Titanio | Fabricante OEM Premium"
-seoDescription: "Mejore su cartera de marca propia con gafas de sol de titanio de grado aeroespacial. Lentes de nylon y personalización OEM/ODM completa (MOQ 300)."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas OEM personalizadas, gafas de lujo de marca privada, monturas de titanio a medida, fábrica de gafas premium en China"
+seoTitle: "Fabricante de gafas de sol geométricas de titanio para marca propia | KJS-017"
+seoDescription: "Gafas de sol de titanio con lentes rectangulares angulares. Produzca el modelo con su marca y adapte ajuste y acabado para producción OEM; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio geométricas, gafas de sol geométricas personalizadas OEM, gafas geométricas de marca privada, fábrica de monturas de titanio geométricas, desarrollo de gafas rectangulares de titanio, producción de gafas de sol geométricas OEM/ODM, proveedor de gafas de sol geométricas de lujo"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Kacamata Hitam Asetat Unisex Retro Klasik | Pabrik Kustom"
-seoDescription: "Partner karo pabrik China sing unggul kanggo kacamata hitam asetat KAS-308. Bahan Mazzucchelli premium kanthi kustomisasi OEM/ODM lengkap lan MOQ 300 unit sing fleksibel."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, pabrik frame asetat China, grosir kacamata hitam unisex retro, supplier kacamata hitam premium, produksi eyewear sing bisa dikustomisasi, produksi kacamata China"
+seoTitle: "Produsen Kacamata Hitam Asetat Persegi Label Pribadi | KAS-308"
+seoDescription: "Kacamata hitam persegi amba saka asetat Mazzucchelli, digawe miturut spesifikasi OEM panjenengan kanthi pinggiran ndhuwur lurus lan gagang asetat, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat persegi, kacamata hitam asetat persegi kustom OEM, produsen kacamata hitam asetat Mazzucchelli, kacamata hitam persegi label pribadi, pemasok kacamata hitam asetat persegi amba, desain kacamata hitam asetat ODM, produsen kacamata hitam asetat kustom"
 ---
 
 ## Fitur

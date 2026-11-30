@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Óculos de Sol de Acetato de Moda Vibrantes | Fábrica Custom China"
-seoDescription: "Seja parceiro de um fabricante personalizado líder para os vibrantes óculos de sol de acetato KAS-123. Especialistas em OEM/ODM para marcas de luxo com 300 MOQ e personalização completa."
-seoKeywords: "fabricante óculos de sol acetato, óculos OEM personalizados, óculos de sol private label luxo, armações de acetato atacado, fábrica de óculos chinesa, óculos de sol de moda vibrantes OEM, fornecedor óculos premium, produção óculos de sol China"
+seoTitle: "Fábrica OEM de óculos de sol quadrados de acetato com borda superior reta sob medida | KAS-123"
+seoDescription: "Óculos de sol quadrados em acetato Mazzucchelli, JIMEI ou JINYU com borda superior reta. Desenvolva a linha superior quadrada e escolha o tom das lentes para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol quadrados de acetato, fábrica de óculos de sol de acetato com frente reta, óculos de sol de acetato marca própria OEM, fornecedor de óculos de sol de acetato Mazzucchelli, óculos de sol quadrados OEM ODM, desenvolvimento de óculos de sol de acetato sob medida, fabricante de óculos de sol sob medida"
 ---
 
 ## Características

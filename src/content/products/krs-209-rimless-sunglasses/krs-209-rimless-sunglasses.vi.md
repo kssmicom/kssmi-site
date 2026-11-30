@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Kim Loại Không Gọng Sang Trọng KRS-209 | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát kim loại không gọng cao cấp KRS-209. Dịch vụ OEM/ODM chuyên nghiệp cho các thương hiệu nhãn riêng sang trọng với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát không gọng, kính mát kim loại tùy chỉnh, kính mắt nhãn riêng sang trọng, gọng kính không gọng bán sỉ, kính mát Trung Quốc OEM, nhà máy kính mắt 300 MOQ, nhà cung cấp Trung Quốc cao cấp, sản xuất kính mắt boutique"
+seoTitle: "Nhà sản xuất kính mát kim loại không viền nhiều mặt cắt theo yêu cầu | KRS-209"
+seoDescription: "Kính mát kim loại không viền nhiều mặt cắt với càng kim loại mạ ion và tròng nylon chuyển sắc; tông kim loại và màu tròng điều chỉnh được cho OEM, 300 cặp/mẫu."
+seoKeywords: "Nhà sản xuất kính mát không viền theo yêu cầu, kính mát kim loại không viền nhiều mặt cắt, nhà máy kính mát mạ ion, kính mát không viền nhãn hiệu riêng, kính mát tròng nylon chuyển sắc, nhà cung cấp kính mát OEM/ODM, kính mát kim loại theo yêu cầu"
 ---
 
 ## Đặc điểm

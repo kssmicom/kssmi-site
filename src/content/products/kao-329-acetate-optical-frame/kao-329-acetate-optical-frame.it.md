@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-329 Montatura Ottica Retrò in Acetato | Fabbrica Personalizzata"
-seoDescription: "Collabora con un produttore leader per montature ottiche in acetato personalizzate. Acetato premium Mazzucchelli, cerniere 3+2 e personalizzazione OEM/ODM completa. MOQ di 300 pz."
-seoKeywords: "montature ottiche in acetato personalizzate, occhiali in acetato all'ingrosso, produttore di occhiali OEM personalizzati, montature ottiche a marchio privato, fabbrica di occhiali premium in Cina, montature in acetato personalizzabili, occhiali ottici di design su misura, fornitore di montature in acetato in Cina"
+seoTitle: "Produttore OEM di montature cat-eye in acetato Mazzucchelli | KAO-329"
+seoDescription: "Montature a occhio di gatto ampie in acetato Mazzucchelli con bordo superiore rialzato. Adatta silhouette e colore al marchio privato; 300 paia/modello."
+seoKeywords: "montature ottiche a occhio di gatto in acetato, produttore di occhiali in acetato Mazzucchelli, produttore di montature a occhio di gatto su misura, occhiali in acetato a marchio privato ODM, montature in acetato oliva e tartaruga, fabbrica di occhiali a occhio di gatto, sviluppo montature a occhio di gatto"
 ---
 
 ## Caratteristiche

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Unisex Moda KAS-315 | Fabricante Sob Medida"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol em acetato personalizáveis KAS-315. Com acetato Mazzucchelli premium e MOQ de 300 para OEM/ODM de marcas de luxo."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol OEM personalizados China, óculos de marca própria de luxo, armações em acetato atacado, fábrica de óculos premium chinesa, produção de óculos de sol sob medida, óculos de moda personalizáveis, fornecedor de óculos de designer independente"
+seoTitle: "Fabricante de óculos de sol quadrados de acetato para marca própria | KAS-315"
+seoDescription: "Óculos de sol quadrados em acetato com frente reta em acetato Mazzucchelli, JIMEI ou JINYU. Adapte a silhueta e a cor do acetato para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol quadrados em acetato, óculos de sol quadrados em acetato de marca própria, óculos de sol em acetato Mazzucchelli OEM, óculos de sol em acetato com frente reta sob medida, fábrica OEM ODM de óculos de sol em acetato, adaptação de design de óculos de sol em acetato, fornecedor de óculos em acetato sob medida"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Occhiali da Sole Unisex in Acetato | Produttore su Misura"
-seoDescription: "Collabora con un produttore leader per gli occhiali da sole in acetato KAS-311. Montature Mazzucchelli e cerniere a 4+3 barili. Supporto OEM/ODM completo con MOQ di 300 pz."
-seoKeywords: "produttore occhiali da sole acetato, occhiali unisex personalizzati, montature acetato Mazzucchelli, fabbrica occhiali Cina, ingrosso occhiali sole acetato, occhiali private label lusso, produzione occhiali sole su misura, fornitore occhiali premium"
+seoTitle: "Fabbrica di occhiali da sole quadrati cat-eye in acetato su misura | KAS-311"
+seoDescription: "Occhiali da sole quadrati a occhio di gatto in acetato Mazzucchelli, prodotti con il vostro marchio con linea piatta e lenti squadrate, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole quadrati a occhio di gatto in acetato, occhiali da sole quadrati a occhio di gatto personalizzati OEM, fornitore di occhiali da sole in acetato Mazzucchelli, occhiali da sole a occhio di gatto a marchio proprio, fornitore di occhiali da sole in acetato con linea piatta, sviluppo di occhiali da sole in acetato ODM, produttore di occhiali da sole in acetato personalizzati"
 ---
 
 ## Caratteristiche

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Trendy KAS-312 | Parceiro de Produção"
-seoDescription: "Eleve o seu portfólio de óculos de marca própria com os óculos de sol em acetato modernos KAS-312. Material Mazzucchelli premium, MOQ de 300 e personalização completa OEM/ODM."
-seoKeywords: "fabricante de óculos de acetato, óculos de moda personalizados, fábrica de armações de acetato na China, designers de óculos independentes, fornecedor de óculos por atacado, óculos de acetato personalizáveis, produção de óculos OEM ODM, fábrica de óculos premium na China"
+seoTitle: "Fabricante de óculos de sol wayfarer de acetato de design marcante sob medida | KAS-312"
+seoDescription: "Óculos de sol wayfarer em acetato com armação grossa em acetato Mazzucchelli, JIMEI ou JINYU. Adapte as proporções da frente para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol wayfarer de acetato de design marcante, óculos de sol em acetato com armação grossa sob medida, óculos de sol em acetato Mazzucchelli OEM, fábrica de óculos de sol wayfarer de marca própria, desenvolvimento OEM ODM de óculos de sol em acetato, fabricante de óculos em acetato sob medida, fornecedor de óculos de sol wayfarer em acetato"
 ---
 
 ## Características

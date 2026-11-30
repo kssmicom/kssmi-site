@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Kính râm Titan xa xỉ táo bạo | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm thương hiệu nhãn riêng của bạn với kính râm titan táo bạo. Nổi bật với bản lề 3+2 chốt tùy chỉnh và lớp mạ ion bền bỉ. Hỗ trợ OEM/ODM toàn diện với MOQ 300."
-seoKeywords: "nhà sản xuất kính râm titan tùy chỉnh, nhà máy sản xuất kính mắt OEM theo yêu cầu, kính râm nhãn hiệu riêng xa xỉ, gọng titan bán buôn, sản xuất kính mắt cao cấp trung quốc, nhà cung cấp kính mắt thương hiệu boutique, kính râm titan có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất kính mát titan đỉnh phẳng tùy chỉnh | KJS-023"
+seoDescription: "Kính mát titan đỉnh phẳng với gọng dày tông vàng và càng titan, sản xuất theo quy cách OEM của bạn dưới dạng mẫu nhãn riêng, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan tùy chỉnh, kính mát titan đỉnh phẳng OEM, nhà máy kính mát titan nhãn riêng, nhà cung cấp kính mát titan, phát triển kính mát titan ODM, nhà sản xuất kính mát đỉnh phẳng cá tính, nhà máy kính mát kim loại tùy chỉnh OEM"
 ---
 
 ## Đặc điểm

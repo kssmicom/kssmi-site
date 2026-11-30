@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Titanio di Lusso KTS-207 | Partner di Produzione"
-seoDescription: "Eleva il tuo portafoglio private label con occhiali da sole in titanio di grado aerospaziale personalizzabili. Montature premium KTS-207 con lenti in nylon e MOQ 300 per OEM/ODM."
-seoKeywords: "produttore occhiali da sole in titanio, fabbrica occhiali da sole OEM personalizzati, occhiali lusso private label, fornitore montature titanio cinese, produzione occhiali su misura, ingrosso occhiali unisex Cina, occhiali da sole premium personalizzabili, occhiali per marchi di lusso"
+seoTitle: "Fabbrica di Occhiali da sole in titanio senza montatura private label | KTS-207"
+seoDescription: "Occhiali da sole in titanio senza montatura con profilo lente geometrico a sommità piatta. Lo sviluppo private label e OEM adatta finitura e calzata; minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole in titanio senza montatura, produttore di occhiali da sole geometrici su misura, fabbrica di occhiali da sole senza montatura OEM, occhiali da sole in titanio private label, sviluppo di occhiali ODM, fornitore di occhiali da sole in titanio"
 ---
 
 ## Caratteristiche

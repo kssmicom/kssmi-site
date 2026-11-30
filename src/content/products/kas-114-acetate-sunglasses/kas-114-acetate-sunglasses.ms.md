@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Cermin Mata Hitam Asetat Unisex Mewah | Pengeluar Tersuai"
-seoDescription: "Kembangkan portfolio cermin mata mewah anda dengan cermin mata hitam unisex tersuai yang diperbuat daripada asetat Mazzucchelli premium. Kami menawarkan penyesuaian OEM/ODM penuh pada 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam unisex OEM tersuai, cermin mata label peribadi mewah, bingkai asetat premium borong, kilang cermin mata tersuai China, cermin mata hitam fesyen yang boleh disesuaikan, pembekal cermin mata bebas, pengeluaran cermin mata mewah China"
+seoTitle: "Pengilang OEM cermin mata hitam asetat rata atas tersuai | KAS-114"
+seoDescription: "Cermin mata hitam asetat segi empat rata atas dengan rim atas lurus dan tebal. Bangunkan hadapan yang menonjol daripada asetat pilihan anda dan tetapkan tona kanta; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam tersuai, cermin mata hitam asetat rata atas OEM ODM, kilang cermin mata hitam asetat label peribadi, pengilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam segi empat rata atas, cermin mata hitam asetat garis kening lurus OEM, kilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Teknikal

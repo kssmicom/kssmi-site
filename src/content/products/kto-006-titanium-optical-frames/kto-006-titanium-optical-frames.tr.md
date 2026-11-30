@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Lüks Retro Titanyum Optik Çerçeveler | Özel Fabrika"
-seoDescription: "KTO-006 lüks retro titanyum optik çerçevelerle özel marka portföyünüzü yükseltin. Premium asetat ön kısımlar, 300 MOQ ve tam OEM/ODM özelleştirme."
-seoKeywords: "titanyum optik çerçeve üreticisi, özel retro gözlük OEM, lüks asetat titanyum çerçeve toptan, Çin premium gözlük fabrikası, özel marka optik çerçeve tedarikçisi, özelleştirilebilir titanyum gözlük üretimi, ısmarlama tasarım gözlük üreticisi, Çin titanyum optik çerçeve fabrikası"
+seoTitle: "Özel Markalı Retro Yuvarlak Asetat Titanyum Çerçeve OEM fabrikası | KTO-006"
+seoDescription: "Asetat ön yüz, anahtar deliği köprü ve titanyum saplı retro yuvarlak çerçeveler; ön derinliğini ve renkleri kendi markanız altında uyarlayın, 300 çift/model minimum."
+seoKeywords: "retro yuvarlak asetat titanyum çerçeveler, siparişe özel retro optik çerçeve üreticisi, özel markalı yuvarlak asetat gözlükler, OEM ODM optik çerçeve geliştirme, titanyum saplı optik çerçeve tedarikçisi, siparişe özel gözlük üreticisi, anahtar deliği köprülü optik çerçeve fabrikası"
 ---
 
 ## Özellikler

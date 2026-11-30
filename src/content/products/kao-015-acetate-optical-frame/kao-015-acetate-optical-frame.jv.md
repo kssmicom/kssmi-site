@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Frame Optik Asetat Bening Mewah | Pemasok Pesenan"
-seoDescription: "Frame optik asetat Mazzucchelli dirampungake nganggo tangan nganggo engsel 5 ruas. Ukuran lan logo logam pesenan liwat OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat bening mewah, frame asetat Mazzucchelli OEM dirampungake nganggo tangan, kacamata optik nganggo logo logam pesenan, pemasok frame optik asetat China, frame label pribadi kanggo omah mode, grosir frame optik nganggo engsel akeh ruas, frame optik ODM kanthi ukuran pesenan, frame optik pesenan kanggo jaringan toko"
+seoTitle: "Produsen Frame Kacamata Asetat Flat-Top Pesenan | KAO-015"
+seoDescription: "Bingkai optik persegi dawa flat-top saka asetat Mazzucchelli. Atur kontras warna antarane ngarep lan gagang kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame kacamata asetat pesenan, frame asetat flat-top, frame kacamata persegi panjang OEM, kacamata asetat merek dhewe, frame asetat Mazzucchelli, produsen kacamata pesenan, frame optik OEM ODM"
 ---
 
 ## Fitur

@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Óculos de Sol Clássicos de Luxo de Metal | Fabricante sob Encomenda"
-seoDescription: "Eleve a sua marca própria com os nossos óculos de sol personalizados de metal com galvanoplastia iónica. Dobradiças de barrilete 2+1 premium, plaquetas de silicone e opções de OEM/ODM com MOQ de 300 peças."
-seoKeywords: "fabricante de óculos de sol de metal personalizados, óculos de sol de metal com galvanoplastia iónica por atacado, fábrica de óculos de armação de metal premium, fornecedor de óculos de sol de metal de marca própria, fábrica de óculos de sol OEM ODM na China, óculos de sol de moda unissex personalizáveis, produção de óculos de armação de metal sob encomenda, fornecedor de óculos de sol premium da China"
+seoTitle: "Fábrica de OEM óculos de sol ovais finos de metal para marca própria | KMS-506"
+seoDescription: "Óculos de sol ovais finos em gunmetal brilhante, ouro rosa ou ouro claro. Escolha o tom das lentes e a cor para a sua linha de marca própria; 300 pares/modelo."
+seoKeywords: "óculos de sol ovais finos de metal, fabricante de óculos de sol de metal sob medida, fábrica de óculos de sol de marca própria, óculos de sol de metal em ouro rosa OEM, fornecedor de óculos de sol OEM ODM, desenvolvimento de óculos de metal, fabricante de óculos de sol de metal brilhante"
 ---
 
 ## Características

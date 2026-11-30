@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-324 Classic Unisex Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier custom manufacturer for KAS-324 acetate sunglasses. High-vibrancy Mazzucchelli frames with 300 MOQ for independent designer boutiques."
-seoKeywords: "premium acetate sunglasses, fashion acetate eyewear, eyewear OEM manufacturer, China eyewear factory, luxury eyewear brands, wholesale acetate frames, customizable sunglasses production, bespoke eyewear manufacturer"
+seoTitle: "Mazzucchelli Square Acetate Sunglasses OEM Factory | KAS-324"
+seoDescription: "Chunky square acetate sunglasses in Mazzucchelli material, ready for private label production with your colorway matched on the frame; 300 pairs/model."
+seoKeywords: "Mazzucchelli square acetate sunglasses, custom square acetate sunglasses, private label acetate sunglasses, square sunglasses OEM factory, custom nylon sunglass lenses, acetate eyewear supplier, custom acetate colorways"
 ---
 
 ## Technical Features

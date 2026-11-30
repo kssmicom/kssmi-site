@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Luxus-Metall-Sonnenbrille | OEM Hersteller"
-seoDescription: "Kooperieren Sie mit einem führenden chinesischen Hersteller für KMS-226-Metallsonnenbrillen mit Ionenbeschichtung und Präzisionsscharnieren. OEM/ODM ab 300 Stk."
-seoKeywords: "Metallsonnenbrille Hersteller, OEM Sonnenbrillen anpassen, Luxus Eigenmarke Brillen, Metallfassungen Großhandel, China Brillenfabrik, anpassbare Metallsonnenbrillen, Maßproduktion Brillen, China Brillenlieferant"
+seoTitle: "OEM-Fabrik für runde Metall-Sonnenbrillen für Eigenmarken | KMS-226"
+seoDescription: "Runde Metall-Sonnenbrillen mit schmaler ionenplattierter Fassung und Nylongläsern; in Private-Label-Fertigung legen Sie Farbe und Glas je Auftrag fest. 300 Paar/Modell."
+seoKeywords: "Sonnenbrillenhersteller, individuelle Sonnenbrillen aus Metall, Private-Label-Sonnenbrillenhersteller, Sonnenbrillenhersteller für Sonderanfertigungen, Fabrik für runde Metall-Sonnenbrillen, Private-Label-Brillenhersteller, OEM/ODM-Brillenfertigung"
 ---
 
 ## Eigenschaften

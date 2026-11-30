@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-211 Luxury Rimless Titanium Sunglasses | Custom Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable KRS-211 rimless titanium sunglasses. Premium nylon lenses and 300 MOQ for high-end boutique brands."
-seoKeywords: "rimless titanium sunglasses manufacturer, custom OEM eyewear supplier, luxury private label sunglasses, Chinese titanium eyewear factory, bespoke rimless frames production, boutique eyewear brand partner, China sunglasses production factory"
+seoTitle: "Custom Geometric Titanium Rimless Sunglasses OEM Factory | KRS-211"
+seoDescription: "Geometric titanium rimless sunglasses with gradient nylon lenses; choose your own tint and titanium finish for ODM programs from 300 pairs/model."
+seoKeywords: "custom titanium rimless sunglasses, geometric titanium sunglasses manufacturer, private label titanium sunglasses, rimless titanium eyewear factory, gradient nylon lens sunglasses, OEM ODM titanium sunglasses, custom geometric sunglasses supplier"
 ---
 
 ## Technical Features

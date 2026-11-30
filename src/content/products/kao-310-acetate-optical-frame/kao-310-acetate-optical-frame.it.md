@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-310 Montature Ottiche Classiche Retro in Acetato | Fabbrica su Misura"
-seoDescription: "Collabora con una fabbrica su misura di prim'ordine per le montature ottiche in acetato premium KAO-310. Caratterizzate da acetato Mazzucchelli e cerniere 4+3. Servizio OEM/ODM completo con MOQ 300."
-seoKeywords: "montature in acetato Mazzucchelli, montature ottiche in acetato, produttore OEM ODM occhiali, fabbrica occhiali Cina, produzione case di moda lusso, montature ottiche private label, produttore occhiali su misura"
+seoTitle: "Fabbrica OEM di montature tonde in acetato Mazzucchelli | KAO-310"
+seoDescription: "Montature ottiche tonde in acetato Mazzucchelli in tonalità chiare. Adattate colori e dimensioni per produzione ODM private label; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, montature tonde in acetato, montature trasparenti in acetato, produttore di montature ottiche personalizzate, montature tonde private label ODM, fabbrica di occhiali in acetato OEM, sviluppo di montature in acetato traslucido"
 ---
 
 ## Caratteristiche

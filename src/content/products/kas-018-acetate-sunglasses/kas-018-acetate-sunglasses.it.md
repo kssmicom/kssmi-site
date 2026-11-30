@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Occhiali da Sole in Acetato Unisex di Lusso | Produttore Custom"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole di lusso KAS-018. Montature premium Mazzucchelli con cerniere a 3+2 barili. OEM/ODM completo con MOQ di 300 pz."
-seoKeywords: "produttore occhiali da sole acetato, occhiali lusso private label, occhiali da sole personalizzati Cina, montature acetato KAS-018, occhiali firmati all'ingrosso, fabbrica occhiali Cina, produzione occhiali su misura, occhiali personalizzabili"
+seoTitle: "Produttore di occhiali da sole cat-eye Mazzucchelli su misura | KAS-018"
+seoDescription: "Occhiali da sole cat-eye dalla montatura marcante in acetato Mazzucchelli con lenti in nylon. Adatta la forma del frontale e il tono delle lenti al tuo private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole occhio di gatto in acetato su misura, occhiali da sole occhio di gatto OEM, fabbrica di occhiali da sole in acetato private label, fornitore di occhiali da sole occhio di gatto unisex, sviluppo ODM di occhiali da sole occhio di gatto, produttore di occhiali in acetato su misura"
 ---
 
 ## Caratteristiche

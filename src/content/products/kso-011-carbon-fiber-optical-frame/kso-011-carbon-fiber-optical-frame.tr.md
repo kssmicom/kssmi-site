@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-011 Lüks Karbon Fiber Optik Çerçeve | Toptan Satış Tedarikçisi"
-seoDescription: "Titanyum saplı KSO-011 lüks karbon fiber optik çerçeveler için lider bir Çinli üreticiyle ortak olun. 200 MOQ ile özel markalar için OEM/ODM."
-seoKeywords: "karbon fiber optik çerçeve üreticisi, özel titanyum gözlük Çin, özel marka karbon fiber çerçeveler, toptan lüks optik gözlükler, OEM karbon fiber gözlük fabrikası, B2B optik çerçeve tedarikçisi, yüksek segment karbon fiber gözlük OEM, ihracat kalitesinde optik çerçeveler"
+seoTitle: "Özel etiket Kare Karbon Elyaf Optik Çerçeve OEM Fabrikası | KSO-011"
+seoDescription: "Yumuşatılmış köşeli kare karbon elyaf optik çerçeveler ve titanyum saplar; ön deseni ve uyumu OEM siparişleri için ayarlayın, en az 200 çift/model."
+seoKeywords: "özel üretim kare karbon elyaf optik çerçeveler, kare karbon elyaf gözlük çerçevesi üreticisi, titanyum saplı kare optik çerçeveler, özel etiket kare çerçeve fabrikası, karbon elyaf optik çerçeve OEM tedarikçisi, kare gözlük çerçevesi özel üretim, ODM optik çerçeve geliştirme"
 ---
 
 ## Özellikler

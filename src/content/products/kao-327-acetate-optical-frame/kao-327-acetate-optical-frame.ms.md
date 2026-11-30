@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Bergaya KAO-327 | Pengilang Tersuai"
-seoDescription: "Bekerjasama dengan pengilang tersuai terkemuka untuk bingkai optik asetat premium. Kami menyokong penjenamaan penuh OEM/ODM, engsel rivet 3+2, dan MOQ 300 unit yang fleksibel."
-seoKeywords: "bingkai optik asetat bergaya, pengilang bingkai optik asetat tersuai, pemborongan bingkai optik asetat, kilang kacamata premium China, pembekal kacamata asetat tersuai, pengeluaran bingkai optik label peribadi, cermin mata unisex boleh suai, pembuatan tersuai jenama kacamata"
+seoTitle: "Kilang Bingkai Asetat Segi Empat Berpenjuru Bulat Label Peribadi OEM | KAO-327"
+seoDescription: "Bingkai optik segi empat bulat daripada asetat Mazzucchelli warna tortois. Bangunkan kedalaman warna dan dimensi bingkai melalui OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik segi empat bulat asetat, bingkai optik asetat Mazzucchelli, pengilang bingkai asetat tersuai, bingkai optik label peribadi ODM, bingkai asetat tortois, kilang cermin mata asetat, pembangunan warna asetat"
 ---
 
 ## Ciri-ciri Utama

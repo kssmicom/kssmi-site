@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Luxury Unisex Titanium Optical Frames | Custom Factory"
-seoDescription: "Premium unisex titanium optical frames designed for durability and comfort. Our factory offers full OEM/ODM customization with a 300 PCS MOQ for luxury brands."
-seoKeywords: "titanium optical frames, custom eyewear manufacturer, luxury private label eyewear, OEM titanium frames factory, Chinese eyewear production, wholesale optical frames, bespoke eyewear customization, premium brand eyewear supplier"
+seoTitle: "Custom Round Titanium Double Bridge Frames Manufacturer | KTO-019"
+seoDescription: "Round titanium optical frames with a double bridge and coloured top-bar accents; adapt the accent colour and finish for private label work at 300 pairs/model."
+seoKeywords: "custom titanium optical frames, round titanium eyeglass frames manufacturer, double bridge titanium frames factory, private label titanium optical frames, OEM/ODM titanium frame supplier, custom round optical frames, bespoke titanium eyewear manufacturing"
 ---
 
 ## Technical Features

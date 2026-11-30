@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Titanio KTO-025 | Fabbrica su Misura"
-seoDescription: "Eleva la tua collezione di lusso con le montature in titanio premium KTO-025. Durata di grado aerospaziale, cerniere a 3 barili e produzione completa OEM/ODM con MOQ 300."
-seoKeywords: "produttore montature ottiche titanio, occhiali OEM Cina, montature private label lusso, fornitore occhiali boutique ingrosso, produzione occhiali titanio su misura, fabbrica montature ottiche alta gamma"
+seoTitle: "Produttore di Montature Ottiche Rotonde in Titanio su misura | KTO-025"
+seoDescription: "Montature ottiche rotonde in titanio con frontale e asta leggeri, adattate alle vostre esigenze di calzata e misura prima della produzione private label, da 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in titanio, montature ottiche rotonde in titanio su misura, montature rotonde in titanio private label, montature da vista in titanio OEM, fabbrica di occhiali in titanio, occhiali da vista rotondi in titanio ODM, montature ottiche in titanio su misura"
 ---
 
 ## Caratteristiche

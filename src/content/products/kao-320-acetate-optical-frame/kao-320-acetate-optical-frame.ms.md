@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Bingkai Optik Asetat Mewah Retro | Rakan Pengeluaran"
-seoDescription: "Rakan kongsi dengan pengeluar tersuai terkemuka untuk bingkai optik asetat berkualiti tinggi. Menawarkan OEM/ODM penuh untuk label peribadi mewah dengan MOQ 300 unit."
-seoKeywords: "pengeluar bingkai optik asetat, bingkai optik OEM tersuai, kacamata label peribadi mewah, kilang kacamata asetat China, pengeluaran pereka kacamata bebas, pembekal bingkai asetat tempahan, bingkai optik fesyen borong, rakan pengeluaran kacamata China"
+seoTitle: "Pengilang bingkai asetat bulat dua warna tersuai | KAO-320"
+seoDescription: "Bingkai optik asetat Mazzucchelli bulat dua warna dengan rim atas gelap dan rim havana. Sesuaikan warna rim atas dan saiz untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang bingkai optik asetat Mazzucchelli, bingkai asetat dua warna tersuai, bingkai optik asetat bulat OEM, bingkai optik label peribadi ODM, pembekal bingkai cermin mata asetat havana, saiz bingkai asetat tersuai, kilang pembangunan cermin mata asetat"
 ---
 
 ## Ciri-ciri Utama

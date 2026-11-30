@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 时尚潮流板材太阳镜 | 定制供应商"
-seoDescription: "优质 马祖凯利、集美、金余板材 太阳镜可用于全面 OEM/ODM 定制。定制镜架尺寸、颜色和徽标选项。每个型号 300 起订量。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 板材眼镜, 私有品牌太阳镜供应商, 中国批发板材镜框, 时尚太阳镜 ODM 工厂, 专属太阳镜定制, 中国板材眼镜生产商, 精品品牌高端太阳镜"
+seoTitle: "定制Mazzucchelli板材长方形太阳镜OEM工厂 | KAS-510"
+seoDescription: "采用马祖凯利（Mazzucchelli）、JIMEI或JINYU板材与尼龙镜片的长方形太阳镜。可调整直边框型与哈瓦那配色。MOQ 300付/款。"
+seoKeywords: "马祖凯利长方形板材太阳镜, 长方形板材太阳镜制造商, 定制板材太阳镜OEM, 自有品牌长方形太阳镜开发, 尼龙镜片板材太阳镜供应商, 板材太阳镜ODM制造, 长方形板材太阳镜采购"
 ---
 
 ## 特点

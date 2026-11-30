@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Transparente Acetat-Brillenfassungen | B2B-Fabrik"
-seoDescription: "Starten Sie klare Mazzucchelli-Acetatfassungen mit handpolierten Bügeln und genieteten 7-teiligen Scharnieren. OEM/ODM-Wunschlogos und -Farben; 300 Paar/Modell."
-seoKeywords: "Hersteller transparenter Acetat-Brillenfassungen, handpolierte OEM-Acetat-Bügel, individuelle Mazzucchelli-Acetat-Fassungen aus China, Eigenmarken-Brillenfassungen für Boutiquen, Großhandel für Acetat-Brillen in Schildpatt, Brillenfassungen mit individuell geprägtem Logo, ODM-Brillenfassungen in individuellen Farben, Herstellung von Designerbrillen"
+seoTitle: "OEM-Hersteller runder Acetat-Brillenfassungen | KAO-307"
+seoDescription: "Kleine runde Brillenfassungen aus Mazzucchelli-Acetat in Schildpatt mit schmalem Rand. Passen Sie Farben und Maße für Ihre Private-Label-Linie an; 300 Paar/Modell."
+seoKeywords: "runde Acetat-Brillenfassungen, Brillenhersteller nach Maß, optische Fassungen OEM ODM, Private-Label-Acetatbrillen, Mazzucchelli-Acetatfassungen, kleine runde Brillenfassungen, Hersteller von Acetatfassungen nach Maß"
 ---
 
 ## Eigenschaften

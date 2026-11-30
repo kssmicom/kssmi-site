@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-109 Occhiali da Sole Audaci Vintage in Acetato | Partner di Produzione"
-seoDescription: "Amplia la tua collezione di lusso con gli occhiali da sole audaci vintage in acetato KAS-109. Montature premium Mazzucchelli con cerniere 3+2, MOQ 300 e servizi OEM/ODM completi."
-seoKeywords: "produttore di occhiali da sole in acetato premium, fabbrica di occhiali OEM personalizzati, fornitore cinese di occhiali in acetato, occhiali da sole private label di lusso, occhiali da sole audaci vintage all'ingrosso, produzione di occhiali moda personalizzabili, occhiali in acetato Mazzucchelli Cina, occhiali da sole su misura per marchi di lusso"
+seoTitle: "Fabbrica OEM/ODM di occhiali da sole tondi in acetato su misura | KAS-109"
+seoDescription: "Occhiali da sole tondi in acetato Mazzucchelli con bordo spesso e angoli esterni rialzati; tinta lenti in nylon su misura per private label, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole tondi in acetato OEM, occhiali da sole tondi in acetato private label, occhiali da sole con lenti in nylon tinte su misura, fabbrica di occhiali da sole OEM, fornitore di occhiali in acetato con bordo spesso, produttore di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche

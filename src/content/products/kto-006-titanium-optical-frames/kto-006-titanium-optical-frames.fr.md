@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Montures Optiques Rétro Luxe en Titane | Usine Custom"
-seoDescription: "Élevez votre portefeuille de marque propre avec les montures optiques rétro luxe KTO-006 en titane. Faces en acétate premium, MOQ 300 et personnalisation OEM/ODM complète."
-seoKeywords: "fabricant montures optiques titane, lunettes rétro personnalisées OEM, vente en gros montures luxe acétate titane, usine lunettes premium chine, fournisseur montures optiques marque propre, production lunettes titane personnalisables, fabricant lunettes designer sur mesure, usine montures titane chine"
+seoTitle: "OEM Usine de Montures rondes rétro en acétate et titane en marque propre | KTO-006"
+seoDescription: "Montures optiques rondes rétro à face en acétate, pont clé et branches en titane ; adaptez la profondeur de face et les coloris sous votre marque dès 300 paires/modèle."
+seoKeywords: "montures optiques rondes rétro en acétate et titane, fabricant de montures optiques rétro sur mesure, lunettes en acétate en marque propre, développement de montures optiques OEM ODM, fournisseur de montures à branches en titane, fabricant de lunettes sur mesure, usine de montures optiques à pont clé"
 ---
 
 ## Caractéristiques

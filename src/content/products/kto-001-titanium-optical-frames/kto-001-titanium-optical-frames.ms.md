@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-001 Bingkai Optik Titanium Mewah | Pengeluar Custom"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik titanium KTO-001 yang boleh disesuaikan. Kualiti gred aeroangkasa untuk jenama mewah dengan 300 MOQ dan sokongan OEM."
-seoKeywords: "pengeluar bingkai optik titanium, kacamata OEM custom China, bingkai label peribadi mewah, borong kacamata titanium, kilang bingkai optik China, kacamata titanium tempahan, pengeluaran optik jenama premium, pengeluar kacamata custom"
+seoTitle: "OEM Pengilang bingkai optik tanpa rim titanium tersuai | KTO-001"
+seoDescription: "Bingkai optik tanpa rim dari titanium dengan kanta bersudut; bangunkan bentuk kanta dan padanan bingkai untuk barisan optik anda, minimum 300 pasang/model."
+seoKeywords: "bingkai optik tanpa rim titanium tersuai, pengilang bingkai optik tanpa rim titanium, kilang bingkai optik titanium OEM, bingkai cermin mata titanium label peribadi, pembekal cermin mata titanium OEM/ODM, pembangunan cermin mata tanpa rim, pengilang bingkai optik geometrik titanium"
 ---
 
 ## Ciri-ciri Utama

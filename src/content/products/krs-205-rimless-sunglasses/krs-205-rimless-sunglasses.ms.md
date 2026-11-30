@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Pembekal Pemborong Cermin Mata Hitam Logam Tanpa Bingkai Mewah KRS-205 | OEM"
-seoDescription: "Bekerjasama dengan pengeluar eksport utama China untuk cermin mata hitam logam tanpa bingkai mewah KRS-205 yang berkualiti tinggi. Pakar dalam OEM/ODM dengan MOQ 300. Tanya sekarang!"
-seoKeywords: "pengeluar cermin mata hitam logam tanpa bingkai, borong kacamata mewah China, cermin mata hitam tanpa bingkai tersuai OEM, kilang cermin mata hitam label peribadi, pembekal cermin mata hitam KRS-205, kacamata tanpa bingkai kualiti eksport, cermin mata hitam fesyen ODM China"
+seoTitle: "Pengeluar cermin mata hitam logam tanpa bingkai label peribadi | KRS-205"
+seoDescription: "Pengeluaran untuk label peribadi anda. Cermin mata hitam tanpa bingkai, jambatan logam berpaut dan tangkai logam premium, dilaraskan pada padanan dan warna kanta nilon bagi pesanan OEM/ODM, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam tanpa bingkai logam, cermin mata hitam tersuai OEM, kilang cermin mata hitam label peribadi, pembekal ODM cermin mata tanpa bingkai, pengeluar cermin mata hitam kanta nilon, pembangunan padanan cermin mata hitam, pengeluar cermin mata hitam logam tersuai"
 ---
 ## Ciri-ciri Utama
 

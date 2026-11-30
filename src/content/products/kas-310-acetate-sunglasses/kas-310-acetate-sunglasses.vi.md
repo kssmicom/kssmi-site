@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Kính mát Axetat Cổ điển Xu hướng | Đối tác Sản xuất"
-seoDescription: "Nâng tầm thương hiệu của bạn với kính mát Axetat Mazzucchelli cao cấp KAS-310. Chúng tôi cung cấp dịch vụ tùy chỉnh OEM/ODM toàn diện cho các nhà thời trang xa xỉ với MOQ 300 chiếc."
-seoKeywords: "kính mát axetat Mazzucchelli, kính mát axetat tùy chỉnh OEM, nhà sản xuất kính mắt Trung Quốc, kính mắt thời trang nhãn hiệu riêng, kính mát thiết kế có thể tùy chỉnh, bán buôn kính mắt cao cấp, xưởng sản xuất gọng kính axetat theo yêu cầu"
+seoTitle: "Nhà sản xuất OEM kính mát phi công bằng axetat Mazzucchelli | KAS-310"
+seoDescription: "Kính mát phi công bằng axetat Mazzucchelli với cầu đôi và càng mảnh. Điều chỉnh tỷ lệ gọng cho sản xuất OEM nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat phi công, kính mát axetat phi công theo yêu cầu OEM, nhà sản xuất gọng axetat Mazzucchelli, kính mát phi công nhãn hiệu riêng, nhà cung cấp kính mát axetat cầu đôi, thiết kế kính mát phi công ODM, nhà sản xuất kính mát axetat tùy chỉnh"
 ---
 
 ## Đặc điểm

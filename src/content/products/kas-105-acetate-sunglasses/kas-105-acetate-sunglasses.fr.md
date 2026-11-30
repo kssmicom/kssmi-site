@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Lunettes de Soleil Premium en Acétate Audacieuses Unisexe | Usine Custom"
-seoDescription: "Associez-vous à une usine custom de premier plan pour les lunettes de soleil en acétate audacieuses unisexe KAS-105. Montures Mazzucchelli premium avec charnières 3+2. Service OEM/ODM complet avec MOQ de 300."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes Mazzucchelli premium, vente en gros de lunettes de soleil unisexe, usine chinoise de lunettes en acétate, production de lunettes de mode sur mesure, lunettes de soleil de luxe de marque privée, montures en acétate personnalisables"
+seoTitle: "Fabricant OEM/ODM de lunettes de soleil en acétate épais | KAS-105"
+seoDescription: "Lunettes de soleil à monture épaisse en acétate Mazzucchelli ou JIMEI polies à la main ; nous développons des finitions mates ou brillantes sous votre marque. 300 paires/modèle."
+seoKeywords: "lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes de soleil en acétate à monture épaisse, lunettes de soleil en acétate polies à la main OEM, usine de lunettes de soleil en acétate sur mesure, fabricant marque privée de lunettes de soleil en acétate, développement de lunettes de soleil en acétate mat, fabrication ODM de lunettes en acétate"
 ---
 
 ## Caractéristiques

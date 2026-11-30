@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Zebra ve Havana Asetat Çerçeveler | Özel Üretici"
-seoDescription: "Zebra veya havana desenli Mazzucchelli asetat optik çerçeveleri 7 boğumlu menteşelerle tedarik edin. OEM/ODM özel renkler ve metal logolar 300 çift/modelden başlar."
-seoKeywords: "zebra desenli asetat optik çerçeve üreticisi, özel havana desenli OEM optik çerçeveler, Çin desenli Mazzucchelli asetat gözlükler, özel markalı tasarımcı optik çerçeveleri, butikler için toptan asetat gözlükler, özel metal logolu optik gözlükler, çok boğumlu perçinli menteşeli optik çerçeveler, Çin asetat optik çerçeve fabrikası"
+seoTitle: "Özel Üretim Düz Üstlü Asetat Çerçeve OEM Fabrikası | KAO-003"
+seoDescription: "Kalın kenarlı düz üstlü Mazzucchelli asetat gözlük çerçevelerinin tasarım ve markalama gereksinimlerinize göre özel OEM üretimi; 300 çift/model."
+seoKeywords: "özel üretim asetat çerçeve üreticisi, düz üstlü gözlük çerçeveleri, OEM gözlük çerçeve fabrikası, Mazzucchelli asetat çerçeveler, kalın kenarlı optik çerçeveler, özel markalı çerçeve üretimi, siparişe özel gözlük üretimi, ODM asetat gözlükler"
 ---
 
 ## Özellikler

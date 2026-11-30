@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Cermin Mata Hitam Titanium Mewah | Pembekal Tersuai Borong"
-seoDescription: "Tingkatkan portfolio mewah anda dengan cermin mata hitam titanium premium kami. Kami menyediakan pembuatan OEM/ODM tersuai dengan 300 MOQ yang fleksibel untuk jenama B2B global."
-seoKeywords: "pengilang cermin mata hitam titanium, cermin mata OEM tersuai, cermin mata hitam label peribadi mewah, bingkai titanium borong, kilang cermin mata tersuai Cina, pembekal cermin mata hitam premium, pengeluaran cermin mata hitam yang boleh disesuaikan, pembuatan cermin mata mewah China"
+seoTitle: "Kilang OEM Cermin Mata Hitam Titanium Tanpa Bingkai Geometri tersuai | KJS-010"
+seoDescription: "Cermin mata hitam titanium tanpa bingkai dengan kanta bersudut dengan warna biru atau ungu beransur; geometri dan gabungan warna disesuaikan untuk label peribadi, minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam titanium tanpa bingkai, pengilang cermin mata hitam geometri tanpa bingkai, kilang OEM cermin mata hitam tanpa bingkai tersuai, pembangunan reka bentuk kanta cermin mata hitam tanpa bingkai, pembekal cermin mata hitam tanpa bingkai kanta nilon, perolehan bingkai titanium tanpa rim, pembuatan OEM cermin mata tanpa bingkai"
 ---
 
 ## Ciri-ciri Utama

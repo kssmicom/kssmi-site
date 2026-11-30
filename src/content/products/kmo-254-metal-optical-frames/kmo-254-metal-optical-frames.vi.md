@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Thời Trang Độc Đáo KMO-254 | Đối Tác Sản Xuất"
-seoDescription: "Hợp tác với nhà máy tùy chỉnh hàng đầu cho gọng kính cận kim loại phối màu KMO-254. Có bản lề lò xo và đệm mũi kim loại. MOQ 300 để hỗ trợ OEM toàn diện."
-seoKeywords: "nhà sản xuất gọng kính kim loại, sản xuất kính mắt tùy chỉnh Trung Quốc, gọng kính cận unisex xa xỉ, nhà cung cấp kính mắt kim loại bán sỉ, nhà máy gọng kính Trung Quốc, nhà sản xuất kính mắt nhãn hiệu riêng, gọng kim loại thiết kế riêng OEM, gọng kính cận có thể tùy chỉnh"
+seoTitle: "Nhà Sản Xuất Gọng Kính Kim Loại Lục Giác theo yêu cầu | KMO-254"
+seoDescription: "Gọng kính kim loại lục giác vát cạnh với mặt trước phối màu. Điều chỉnh dáng góc cạnh và lớp hoàn thiện cho nhãn hiệu riêng với mức tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính kim loại lục giác, nhà sản xuất gọng kính kim loại hình học theo yêu cầu, kính lục giác nhãn hiệu riêng, gọng kính kim loại OEM ODM, nhà cung cấp gọng kính kim loại vát cạnh, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính kim loại góc cạnh"
 ---
 
 ## Đặc điểm

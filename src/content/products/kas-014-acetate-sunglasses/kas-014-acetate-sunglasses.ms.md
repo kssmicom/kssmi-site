@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Mewah Unik KAS-014 | Kilang OEM Tersuai"
-seoDescription: "Bekerjasama dengan Kssmi, pengeluar terkemuka untuk cermin mata hitam asetat mewah KAS-014. Kami menawarkan penyesuaian OEM/ODM penuh dengan 300 MOQ untuk jenama fesyen global."
-seoKeywords: "pengeluar cermin mata hitam asetat, OEM cermin mata mewah tersuai, kilang bingkai asetat China, borong cermin mata hitam fesyen unisex, pembekal cermin mata asetat Mazzucchelli, pengeluaran cermin mata hitam tempahan, label peribadi cermin mata premium, cermin mata hitam asetat boleh suai"
+seoTitle: "Kilang OEM Cermin Mata Hitam Tanpa Bingkai Asetat Mazzucchelli | KAS-014"
+seoDescription: "Cermin mata hitam tanpa bingkai dengan tangkai asetat Mazzucchelli, dibangunkan untuk barisan label peribadi: pilih kepingan asetat dan warna kanta. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat Mazzucchelli, cermin mata hitam tanpa bingkai tangkai asetat OEM, kilang cermin mata hitam tanpa bingkai label peribadi, pembekal cermin mata hitam tanpa bingkai tersuai, pembangunan cermin mata hitam tanpa bingkai OEM, cermin mata hitam tanpa bingkai asetat ODM, pengeluaran cermin mata hitam tanpa bingkai"
 ---
 
 ## Ciri-ciri Utama

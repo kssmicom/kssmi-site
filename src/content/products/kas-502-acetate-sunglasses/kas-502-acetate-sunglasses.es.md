@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Modernas KAS-502 | Fábrica Custom"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato personalizables KAS-502. Monturas Mazzucchelli premium, MOQ de 300 y soporte OEM/ODM completo."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas OEM personalizadas, gafas de lujo de marca propia, monturas de acetato al por mayor, fábrica de gafas de China, gafas unisex elegantes, producción de gafas premium, gafas de acetato personalizables"
+seoTitle: "Fábrica de gafas de sol ovaladas estrechas de acetato para marca propia | KAS-502"
+seoDescription: "Gafas de sol ovaladas en acetato Mazzucchelli con lentes de nailon; desarrollamos la silueta compacta y los colores rosa o habana, mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol ovaladas estrechas de acetato Mazzucchelli, gafas de sol ovaladas estrechas de acetato personalizadas, fabricante de gafas de sol de acetato de marca privada, desarrollo OEM de gafas de sol de acetato, fábrica de gafas de sol con lentes de nailon, proveedor de monturas ovaladas compactas de sol, abastecimiento de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-019 Cermin Mata Hitam Asetat Titanium Mewah | Pengilang OEM"
-seoDescription: "Tingkatkan jenama label peribadi anda dengan cermin mata hitam asetat dan titanium mewah yang boleh disesuaikan. Penyaduran ion berketepatan tinggi dan keupayaan OEM/ODM dengan 300 unit MOQ."
-seoKeywords: "cermin mata hitam asetat titanium OEM, cermin mata mewah label peribadi, pengilang bingkai asetat tersuai, kilang cermin mata hitam titanium china, pembekal cermin mata hitam tempahan, pengeluaran cermin mata premium china"
+seoTitle: "Pengilang cermin mata hitam mata kucing asetat titanium tersuai | KJS-019"
+seoDescription: "Bingkai hadapan asetat mata kucing bersudut dengan tangkai titanium untuk edisi label peribadi; warna asetat dan kanta boleh dipilih. Pesanan bermula 300 pasang/model."
+seoKeywords: "cermin mata hitam mata kucing asetat titanium, pengilang cermin mata hitam mata kucing tersuai, cermin mata hitam mata kucing asetat OEM, cermin mata hitam mata kucing label peribadi, kilang cermin mata hitam tangkai titanium, pembangunan cermin mata hitam OEM ODM, pembekal cermin mata hitam mata kucing mewah"
 ---
 
 ## Ciri-ciri Utama

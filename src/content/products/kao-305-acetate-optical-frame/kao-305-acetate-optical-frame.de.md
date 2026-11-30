@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Olivfarbene Acetat-Brillenfassungen | Großhändler"
-seoDescription: "Für Boutiquemarken: olivfarbene Mazzucchelli-Acetatfassungen mit 7-teiligen Scharnieren. OEM/ODM-Wunschmaße und individuell gedruckte Logos ab 300 Paar/Modell."
-seoKeywords: "Hersteller olivfarbener Acetat-Brillenfassungen, OEM-Brillenfassungen in Havana, Brillen mit individuell gedrucktem Logo, Mazzucchelli-Acetat-Fassungszulieferer in China, Eigenmarken-Fassungen für Boutiquemarken, Großhandel für gestreifte Acetat-Brillenfassungen, ODM-Brillenfassungen in individuellen Größen, maßgefertigte Brillen für Optikketten"
+seoTitle: "OEM-Hersteller von Cat-Eye-Acetatfassungen aus Mazzucchelli | KAO-305"
+seoDescription: "Kleine Cat-Eye-Brillenfassungen aus olivem Mazzucchelli-Acetat mit schmaler Oberlinie. Passen Sie Farben und Maße für Ihre Private-Label-Linie an; 300 Paar/Modell."
+seoKeywords: "Hersteller von Cat-Eye-Acetatfassungen, Brillenhersteller nach Maß, Mazzucchelli-Acetatfassungen, olivgrüne Acetat-Brillenfassungen, Private-Label-Acetatbrillen, optische Fassungen OEM ODM, zarte Cat-Eye-Brillen"
 ---
 
 ## Eigenschaften

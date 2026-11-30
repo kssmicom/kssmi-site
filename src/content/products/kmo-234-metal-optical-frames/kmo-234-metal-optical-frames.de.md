@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-234 Luxus-Metall-Brillenfassungen | Individueller Brillenhersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den Luxus-Metall-Brillenfassungen KMO-234. Premium-Ionenplattierung mit 2+1 Scharnieren. 300 MOQ mit vollständigem OEM/ODM."
-seoKeywords: "Metall-Brillenfassungen, OEM-Brillenhersteller, China Brillenfassungs-Fabrik, Luxus-Modedesigner, Eigenmarken-Brillen Großhandel, anpassbare Metallfassungen, Brillenproduktionspartner, maßgeschneiderte Brillenfassungen"
+seoTitle: "Browline-Metall-Brillenfassungen nach Maß vom Hersteller | KMO-234"
+seoDescription: "Browline-Metall-Brillenfassungen mit kräftigem Oberteil und halbmatter ionenplattierter Oberfläche. Oberfläche und Maße für OEM anpassen; 300 Paar/Modell."
+seoKeywords: "Browline-Metall-Brillenfassungen, Hersteller von Browline-Fassungen nach Maß, Private-Label-Brillenfassungen, OEM ODM Brillenfassungen, Lieferant halbmatter Metallfassungen, Brillenhersteller nach Maß, Fabrik für Metall-Brillenfassungen"
 ---
 
 ## Eigenschaften

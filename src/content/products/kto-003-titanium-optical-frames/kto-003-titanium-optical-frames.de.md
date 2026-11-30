@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-003 Luxus Klassik Titan Brillengestelle | Maßgeschneiderte Fabrik"
-seoDescription: "Partner eines führenden Herstellers für KTO-003 Luxus-Titan-Brillengestelle. Premium ionenplattiertes Luft- und Raumfahrt-Titan mit 300 MOQ und vollem OEM/ODM."
-seoKeywords: "Titan Brillengestelle Hersteller, maßgeschneiderte Titanbrillen OEM, Luxus Private Label Brillengestelle, Großhandel Titan Brillengestelle, chinesische Titanbrillen Fabrik, anpassbare Titan Brillengestelle Lieferant, Premium Titanbrillen Produktion, China Titan Brillengestell Fabrik"
+seoTitle: "Fabrik für geometrische optische Fassungen aus Titan OEM nach Maß | KTO-003"
+seoDescription: "Geometrische optische Fassungen aus Titan mit dekorativer Oberstrebe; legen Sie Frontdetails und Passform über ODM-Entwicklung fest, ab 300 Paar/Modell."
+seoKeywords: "individuelle geometrische optische Fassungen aus Titan, Hersteller geometrischer optischer Fassungen aus Titan, Fabrik für optische Fassungen aus Titan OEM, optische Fassungen aus Titan Private Label, Lieferant von Titanbrillen OEM/ODM, Entwicklung von Titanbrillen mit Oberstrebe, Hersteller eckiger optischer Fassungen aus Titan"
 ---
 
 ## Eigenschaften

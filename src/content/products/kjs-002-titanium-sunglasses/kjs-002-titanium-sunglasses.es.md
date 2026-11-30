@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Lujo de Acetato y Titanio KJS-002 | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con gafas de sol personalizadas de acetato de lujo y titanio. Diseño híbrido premium, opciones de lentes a medida y un MOQ de 300 unidades."
-seoKeywords: "fabricante de gafas de sol de acetato y titanio, proveedor de gafas de sol OEM personalizadas, gafas de marca propia de lujo, fábrica china de gafas de sol premium, gafas de acetato personalizables, venta al por mayor de gafas de sol de titanio de lujo, producción de gafas a medida en China"
+seoTitle: "Fabricante de gafas de sol cuadradas de acetato y titanio a medida | KJS-002"
+seoDescription: "Gafas de sol cuadradas con frontal de acetato, patillas de titanio y lentes de nailon; perfeccionamos perfil y colores para marca privada, desde 300 pares/modelo."
+seoKeywords: "gafas de sol cuadradas de acetato y titanio, fabricante de gafas de sol cuadradas a medida, OEM de gafas de sol de marca privada con patillas de titanio, desarrollo ODM de gafas de sol cuadradas, fábrica de gafas de sol de acetato y titanio con lentes de nailon, abastecimiento de monturas cuadradas de acetato y titanio, fabricación de gafas híbridas a medida"
 ---
 
 ## Características

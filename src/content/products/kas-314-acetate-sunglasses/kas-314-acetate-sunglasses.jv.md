@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Fashion Trend KAS-314 | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat KAS-314 sing bisa disesuaikan. Konstruksi Mazzucchelli premium kanthi 300 MOQ lan dhukungan OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, frame asetat grosir, pabrik kacamata Cina, supplier kacamata hitam premium, produksi kacamata sing bisa disesuaikan, produsen kacamata Cina"
+seoTitle: "Produsen OEM Kacamata Hitam Aviator Asetat Pesenan | KAS-314"
+seoDescription: "Kacamata hitam aviator amba kanthi kreteg ganda saka lembaran Mazzucchelli. Bar ndhuwur lan ton lensa bisa dikembangake kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam aviator asetat, kacamata hitam kreteg ganda OEM pesenan, kacamata hitam aviator asetat Mazzucchelli, pabrik kacamata hitam aviator label pribadi, pangembangan kacamata hitam aviator OEM ODM, produsen kacamata asetat pesenan, adaptasi desain kacamata hitam asetat"
 ---
 
 ## Fitur

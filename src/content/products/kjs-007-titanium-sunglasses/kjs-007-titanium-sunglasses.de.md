@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-007 Luxus-Titan-Sonnenbrillen | Premium OEM-Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Brillenportfolio mit unseren Luxus-Titan-Sonnenbrillen. Mit Premium-Ionenplattierung und vollständiger OEM/ODM-Anpassung bei einem MOQ von 300."
-seoKeywords: "hersteller titan sonnenbrillen, luxus eigenmarken brillen, maßgeschneiderte oem sonnenbrillen, maßgeschneiderte titanrahmen, chinesische premium brillenfabrik, lieferant boutique mode sonnenbrillen, großhandel titan sonnenbrillen"
+seoTitle: "Fabrik für markante Titan-Piloten-Sonnenbrillen mit Doppelsteg | KJS-007"
+seoDescription: "Quadratische Titan-Aviator-Sonnenbrille mit Doppelsteg, auftragsbezogen als Private Label oder OEM/ODM gefertigt, mindestens 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, Aviator-Sonnenbrillen mit Doppelsteg, Fabrik für eckige Aviator-Sonnenbrillen, individuell gefertigte Aviator-Sonnenbrillen OEM, Aviator-Sonnenbrillen als Private Label, Hersteller von Luxusbrillen aus Titan, Hersteller von Sonnenbrillen für OEM/ODM"
 ---
 
 ## Eigenschaften

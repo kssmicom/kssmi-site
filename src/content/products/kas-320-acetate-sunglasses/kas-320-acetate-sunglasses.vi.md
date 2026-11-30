@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Axetat Unisex Thời Thượng KAS-320 | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Hợp tác với nhà máy hàng đầu cho dòng kính mát axetat KAS-320. Sử dụng axetat Mazzucchelli cao cấp và bản lề 4+3 chấu. Dịch vụ OEM/ODM trọn gói với MOQ 300. Tùy chỉnh ngay hôm nay!"
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, gọng kính axetat Mazzucchelli, nhà máy kính mắt Trung Quốc, kính mắt thương hiệu riêng xa xỉ, nhà cung cấp kính mát thời trang unisex, sản xuất kính mắt theo yêu cầu, nhà sản xuất kính mắt cao cấp Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát axetat panto tròn theo yêu cầu | KAS-320"
+seoDescription: "Kính mát panto tròn bằng axetat Mazzucchelli với cầu đôi. Chỉ định tròng nylon cho sản xuất OEM/ODM và nhãn hiệu riêng; tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát panto axetat, nhà sản xuất kính mát axetat theo yêu cầu, xưởng kính mát axetat Mazzucchelli, kính mát tròn OEM ODM, kính mát axetat nhãn hiệu riêng, nhà cung cấp kính mát panto theo yêu cầu, sản xuất kính axetat OEM"
 ---
 
 ## Đặc điểm

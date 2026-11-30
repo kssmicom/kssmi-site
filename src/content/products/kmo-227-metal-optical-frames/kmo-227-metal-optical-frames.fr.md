@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-227 Montures Optiques en Métal de Luxe Uniques | Fournisseur en Gros"
-seoDescription: "Élevez votre portefeuille de marque propre avec les montures optiques KMO-227 personnalisables en acétate et métal. Construction hybride premium, MOQ de 300 et support OEM/ODM complet."
-seoKeywords: "montures optiques acétate métal, fabricant de lunettes personnalisées, montures optiques métal en gros, usine de lunettes chinoise, montures optiques OEM ODM, lunettes de luxe marque propre, production de lunettes boutique premium, montures unisexes personnalisables"
+seoTitle: "Fabricant de Montures Carrées Arrondies en Acétate et Métal sur mesure | KMO-227"
+seoDescription: "Montures optiques carrées arrondies en acétate avec branches fines en métal, adaptées à vos exigences de marque propre comme modèle mixte, 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate et métal, montures carrées arrondies sur mesure OEM, montures en acétate et métal de marque propre, usine de montures optiques en acétate, fournisseur de montures à branches métal, développement de montures en acétate ODM, fabricant de montures optiques sur mesure"
 ---
 
 ## Caractéristiques

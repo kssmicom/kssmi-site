@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-016 Gafas de Sol de Acetato y Titanio de Lujo | Fábrica a Medida"
-seoDescription: "Eleve su cartera de marca privada con gafas de sol personalizables de acetato y titanio de lujo. Ofrecemos servicios completos de fábrica OEM/ODM."
-seoKeywords: "fabricante de gafas de titanio y acetato, gafas de lujo OEM, marca privada gafas a medida, monturas de titanio al por mayor, fábrica de gafas premium, producción personalizada"
+seoTitle: "Fábrica Gafas de Sol Cuadradas de Acetato y Titanio a Medida | KJS-016"
+seoDescription: "Frente cuadrado de acetato con barra superior y patillas de titanio, con efecto mármol. Adapta ajuste o acabado para producción de marca privada, desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato y titanio, gafas de sol cuadradas de acetato OEM, gafas de acetato y titanio de marca privada, fábrica de gafas de sol de acetato y titanio con barra superior, desarrollo de gafas cuadradas personalizadas, proveedor de monturas de acetato, fabricación de gafas premium de marca privada"
 ---
 
 ## Características

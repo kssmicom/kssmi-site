@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Şık Unisex Asetat Güneş Gözlüğü | Özel Tedarikçi"
-seoDescription: "Premium Mazzucchelli, JIMEI, JINYU asetat güneş gözlükleri tam OEM/ODM özelleştirme için mevcut. Moda markaları için şık unisex siluetler. 300 MOQ'dan başlayan."
-seoKeywords: "özel asetat güneş gözlüğü üreticisi, OEM asetat güneş gözlüğü, private label güneş gözlüğü tedarikçisi, toptan asetat gözlük Çin, moda güneş gözlüğü OEM fabrikası, özelleştirilebilir unisex güneş gözlüğü, özel asetat gözlük üretimi"
+seoTitle: "Mazzucchelli İnce Oval Asetat Güneş Gözlüğü Üreticisi | KAS-504"
+seoDescription: "Mazzucchelli, JIMEI veya JINYU asetatlı, naylon lensli ince oval güneş gözlükleri. Dar çerçeve ve renkleri özel etiket için uyarlıyoruz. 300 çift/model."
+seoKeywords: "Mazzucchelli ince oval asetat güneş gözlüğü, ince oval asetat güneş gözlüğü üreticisi, özel üretim asetat güneş gözlüğü OEM fabrikası, özel etiket oval güneş gözlüğü geliştirme, naylon lensli asetat güneş gözlüğü tedarikçisi, asetat güneş gözlüğü çerçevesi ODM üretimi, oval asetat güneş gözlüğü tedariki"
 ---
 
 ## Özellikler

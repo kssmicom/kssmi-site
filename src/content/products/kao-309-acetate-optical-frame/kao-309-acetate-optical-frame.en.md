@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-309 Classic Retro Acetate Optical Frames | Custom Factory"
-seoDescription: "Partner with a premier custom manufacturer for KAO-309 retro acetate optical frames. Featuring 4+3 barrel hinges and Mazzucchelli acetate with 300 PCS MOQ."
-seoKeywords: "acetate optical frames manufacturer, custom eyewear OEM, luxury private label eyewear, China eyewear factory, bespoke acetate frames, wholesale optical frames, premium optical frames supplier, retro acetate glasses production"
+seoTitle: "Custom Rectangular Acetate Optical Frames OEM Manufacturer | KAO-309"
+seoDescription: "Rectangular Mazzucchelli acetate optical frames with a straight browline. Develop colourways and frame sizes for OEM/ODM; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, rectangular acetate eyeglass frames, custom optical frame manufacturer, private label optical frames ODM, acetate optical frames factory, OEM rectangular eyeglass frames supplier, rectangular frame design development"
 ---
 
 ## Technical Features

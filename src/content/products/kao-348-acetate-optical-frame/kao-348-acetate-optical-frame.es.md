@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Acetato Clásicas Retro KAO-348 | Proveedor"
-seoDescription: "Eleve su cadena óptica con las monturas de acetato premium Mazzucchelli KAO-348. Ofrecemos personalización OEM/ODM completa con un bajo MOQ de 300."
-seoKeywords: "fabricante de monturas ópticas de acetato, gafas OEM personalizadas, gafas de lujo de marca privada, monturas de acetato a medida al por mayor"
+seoTitle: "Fabricante OEM/ODM de monturas rectangulares gruesas de acetato | KAO-348"
+seoDescription: "Monturas de acetato Mazzucchelli con frontal rectangular macizo y línea recta, en negro o carey. Adapta el ajuste y el perfil frontal a OEM/ODM; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas rectangulares macizas de acetato OEM, fábrica de monturas de aro grueso a medida, monturas ópticas de acetato marca privada ODM, desarrollo de monturas de acetato de frente recto, personalización del ajuste de monturas anchas, proveedor de gafas de acetato Mazzucchelli"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Klasik Retro KAO-308 | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan rakan pengeluaran terkemuka untuk bingkai optik asetat retro KAO-308. Kemasan gilapan tangan, 300 MOQ, dan sokongan penyesuaian OEM/ODM sepenuhnya."
-seoKeywords: "pengilang bingkai optik asetat, kacamata OEM tersuai China, bingkai label peribadi mewah, kilang kacamata asetat retro, pengeluaran bingkai optik tempahan, kacamata gilapan tangan borong, pembekal kacamata pereka premium, kilang bingkai asetat China"
+seoTitle: "Pengilang Bingkai Optik Asetat Segi Empat Sama Tersuai | KAO-308"
+seoDescription: "Bingkai optik segi empat sama daripada asetat Mazzucchelli dengan sudut atas serong. Sesuaikan gabungan warna dan saiz untuk OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli, bingkai cermin mata asetat segi empat sama, pengilang bingkai optik tersuai, bingkai asetat label peribadi ODM, kilang cermin mata asetat, pembekal bingkai segi empat sama OEM, pembangunan bingkai asetat retro"
 ---
 
 ## Ciri-ciri Utama

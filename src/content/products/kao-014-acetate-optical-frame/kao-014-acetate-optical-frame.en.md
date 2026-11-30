@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Classic Acetate Optical Frames | OEM Factory"
-seoDescription: "53-18-140mm Mazzucchelli acetate optical frames feature 5-barrel rivet hinges and integrated nose pads. OEM/ODM sizing and engraved logos; 300 pairs/model."
-seoKeywords: "classic acetate optical frames manufacturer, custom size acetate optical frames OEM, China optical frame production, private label optical frames for designers, wholesale clear and red Mazzucchelli frames, custom engraved logo eyewear, 5-barrel hinge optical frame development, custom acetate eyewear supplier"
+seoTitle: "Custom Round Acetate Eyewear OEM/ODM Manufacturer | KAO-014"
+seoDescription: "Custom OEM/ODM production of slim round acetate optical frames. Specify Mazzucchelli material and frame dimensions to suit your design; 300 pairs/model."
+seoKeywords: "custom eyewear manufacturer, OEM ODM optical frames, round acetate eyewear, Mazzucchelli acetate frames manufacturer, private label spectacle frames, custom acetate frame manufacturing, slim round eyeglass frames, custom size optical frames"
 ---
 
 ## Technical Features

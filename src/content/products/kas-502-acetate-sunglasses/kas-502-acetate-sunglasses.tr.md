@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-502 Şık ve Trend Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "Özelleştirilebilir KAS-502 şık asetat güneş gözlükleriyle özel marka portföyünüzü yükseltin. Premium Mazzucchelli çerçeveler, 300 MOQ ve tam OEM/ODM desteği."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, şık üniseks güneş gözlüğü, premium gözlük üretimi, özelleştirilebilir asetat gözlük"
+seoTitle: "Özel Etiket Dar Oval Asetat Güneş Gözlüğü Fabrikası | KAS-502"
+seoDescription: "Mazzucchelli asetat ve naylon lensli dar oval güneş gözlükleri; kompakt silueti ve gül ya da havana renklerini geliştiriyoruz, minimum 300 çift/model."
+seoKeywords: "Mazzucchelli asetat dar oval güneş gözlüğü, özel üretim dar oval asetat güneş gözlüğü, özel etiket asetat güneş gözlüğü üreticisi, asetat güneş gözlüğü OEM geliştirme, naylon lensli güneş gözlüğü fabrikası, kompakt oval güneş gözlüğü çerçevesi tedarikçisi, özel asetat gözlük tedariki"
 ---
 
 ## Özellikler

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Serat Karbon Mewah KSO-226 | Produsen OEM"
-seoDescription: "Source frame optik serat karbon mewah KSO-226 kanthi serat mahoni unik saka produsen terkemuka China. Kustomisasi OEM/ODM sing bisa diukur kanthi 200 MOQ."
-seoKeywords: "produsen frame optik serat karbon, kacamata serat karbon kustom KSO-226, grosir frame optik China, kacamata serat karbon label pribadi, pemasok OEM kacamata mewah, frame serat karbon serat mahoni, pabrik frame optik B2B, kacamata serat karbon ODM"
+seoTitle: "Pabrik OEM frame optik pesagi serat karbon | KSO-226"
+seoDescription: "Frame optik pesagi kanthi pojok bunder saka serat karbon, finishing mahoni lan gagang titanium; atur pola lan pas kanggo ODM, paling sithik 200 pasang/model."
+seoKeywords: "frame optik pesagi serat karbon, produsen frame pesagi serat karbon, frame serat karbon motif kayu, frame optik pesagi gagang titanium, frame optik pesagi label pribadi, pangembangan frame serat karbon OEM ODM, frame pesagi pojok bunder khusus"
 ---
 
 ## Fitur

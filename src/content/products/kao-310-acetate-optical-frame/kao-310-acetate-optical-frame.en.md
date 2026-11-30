@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-310 Classic Retro Acetate Optical Frames | Custom Factory"
-seoDescription: "Partner with a premier bespoke factory for KAO-310 premium acetate optical frames. Featuring Mazzucchelli acetate and 4+3 hinges. Full OEM/ODM with 300 MOQ."
-seoKeywords: "Mazzucchelli acetate frames, acetate optical frames, eyewear OEM ODM manufacturer, China eyewear factory, luxury fashion house production, private label optical frames, bespoke eyewear manufacturer"
+seoTitle: "Round Mazzucchelli Acetate Optical Frames OEM Factory | KAO-310"
+seoDescription: "Round clear-tone Mazzucchelli acetate optical frames. Adapt colourways and dimensions for private-label ODM production; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, round acetate eyeglass frames, clear acetate optical frames, custom optical frames manufacturer, private label round frames ODM, acetate eyewear OEM factory, translucent acetate frame development"
 ---
 
 ## Technical Features

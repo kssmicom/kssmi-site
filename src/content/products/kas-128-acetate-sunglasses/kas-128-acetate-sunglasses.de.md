@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Kühne Luxus-Acetat-Brillen | Custom-Fabrik"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit der kühnen Unisex-Acetat-Sonnenbrille KAS-128. Aus Mazzucchelli-Acetat, MOQ 300 Stk. Volle OEM/ODM-Individualisierung."
-seoKeywords: "Premium Acetat Brillen Hersteller, KAS-128 Custom OEM Eyewear, Luxus Private Label Sonnenbrillen, Großhandel Acetat-Rahmen China, maßgeschneiderte Modebrillen Produktion, Mazzucchelli Acetat Brillen Lieferant, Brillenfabrik China OEM, anpassbare Unisex Sonnenbrillen"
+seoTitle: "Hersteller facettierter rechteckiger Acetat-Sonnenbrillen nach Maß | KAS-128"
+seoDescription: "Facettierte rechteckige Sonnenbrillen aus Mazzucchelli-Acetat mit kräftigem Rahmen; im ODM stimmen wir Rahmenfarben und Nylonlinsen-Töne ab. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat-Sonnenbrillen, facettierte rechteckige Acetat-Sonnenbrillen, Hersteller kräftiger rechteckiger Acetat-Sonnenbrillen, Fabrik für Acetat-Sonnenbrillen nach Maß, Acetat-Sonnenbrillen für Eigenmarken ODM, Farbabstimmung von Acetat und Nylonlinsen, ODM-Entwicklung von Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

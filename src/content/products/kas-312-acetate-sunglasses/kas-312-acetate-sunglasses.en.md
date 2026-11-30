@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-312 Trendy Fashion Acetate Sunglasses | Production Partner"
-seoDescription: "Elevate your private label eyewear portfolio with KAS-312 trendy acetate sunglasses. Premium Mazzucchelli material, 300 MOQ, and full OEM/ODM customization."
-seoKeywords: "acetate sunglasses manufacturer, custom fashion eyewear, Chinese acetate frames factory, independent eyewear designers, wholesale sunglasses supplier, customizable acetate sunglasses, OEM ODM sunglasses production, premium eyewear China factory"
+seoTitle: "Custom Bold Wayfarer Acetate Sunglasses Manufacturer | KAS-312"
+seoDescription: "Bold wayfarer acetate sunglasses with thick rims in Mazzucchelli, JIMEI or JINYU sheet. Adapt the front proportions for private label runs; 300 pairs/model."
+seoKeywords: "bold wayfarer acetate sunglasses manufacturer, custom thick-rim acetate sunglasses, Mazzucchelli acetate sunglasses OEM, private label wayfarer sunglasses factory, OEM ODM acetate sunglasses development, custom acetate eyewear manufacturer, wayfarer acetate sunglasses supplier"
 ---
 
 ## Technical Features

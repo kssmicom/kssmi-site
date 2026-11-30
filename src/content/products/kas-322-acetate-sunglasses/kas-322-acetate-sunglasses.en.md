@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 Premium Stylish Acetate Sunglasses | Wholesale Supplier"
-seoDescription: "Elevate your eyewear brand with KAS-322 premium Mazzucchelli acetate sunglasses. Expert OEM/ODM manufacturing support with 300 PCS MOQ and full customization."
-seoKeywords: "Mazzucchelli acetate sunglasses, acetate sunglasses manufacturer, China eyewear factory, private label eyewear brands, wholesale fashion sunglasses, customized acetate eyewear, OEM ODM sunglasses production, bespoke fashion glasses"
+seoTitle: "Rectangular Acetate Sunglasses OEM/ODM Manufacturer | KAS-322"
+seoDescription: "Rectangular Mazzucchelli acetate sunglasses with a deep front and broad temples, developed for OEM/ODM private label production. Order from 300 pairs/model."
+seoKeywords: "rectangular acetate sunglasses manufacturer, custom Mazzucchelli acetate sunglasses, rectangular sunglasses factory, private label acetate eyewear production, custom rectangular sunglasses supplier, OEM acetate sunglasses development, Mazzucchelli acetate sunglasses factory"
 ---
 
 ## Technical Features

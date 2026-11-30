@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Unisex KAS-349 | Fabricante Personalizado"
-seoDescription: "Eleve su cartera de marcas con gafas de sol de acetato unisex personalizables. Ofrecemos producción premium OEM/ODM, lentes de nylon y hardware personalizado con MOQ 300."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, marcas de gafas de marca propia, fábrica de gafas en china, gafas de sol de acetato personalizables, gafas de moda al por mayor, proveedor de gafas a medida"
+seoTitle: "Fábrica OEM de gafas de sol cuadradas oversize de acetato para marca propia | KAS-349"
+seoDescription: "Gafas de sol cuadradas oversize en acetato Mazzucchelli con lentes de nailon. Refinamos la ceja marcada y el acabado; mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol oversize de acetato Mazzucchelli, fabricante de gafas de sol cuadradas oversize, gafas de sol de acetato de marca privada OEM, fábrica de gafas de sol con ceja marcada personalizadas, desarrollo ODM de gafas de sol de acetato, proveedor de gafas de sol con lentes de nailon, abastecimiento de monturas de sol de acetato"
 ---
 
 ## Características

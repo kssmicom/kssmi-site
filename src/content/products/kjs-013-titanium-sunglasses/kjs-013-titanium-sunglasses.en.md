@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Luxury Titanium Sunglasses | Bespoke OEM Manufacturer"
-seoDescription: "Looking for bespoke luxury eyewear? Our premium titanium sunglasses feature advanced ion plating and nylon lenses. Full OEM/ODM customization with 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM luxury sunglasses, bespoke titanium eyewear factory, Chinese premium sunglasses supplier, private label titanium frames, customizable sunglasses production, high-end eyewear wholesale"
+seoTitle: "Custom Double-Bridge Titanium Sunglasses Manufacturer | KJS-013"
+seoDescription: "A squared double-bridge titanium frame with ion-plated finish. Adapt frame design or finish through OEM/ODM work, including private label, at 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, custom double bridge sunglasses, private label titanium sunglasses, OEM/ODM sunglasses factory, squared titanium sunglass frames, custom luxury sunglasses development, titanium eyewear manufacturing"
 ---
 
 ## Technical Features

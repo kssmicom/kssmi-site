@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Mewah KAO-342 | Pengilang Tersuai"
-seoDescription: "Mencari pengeluaran bingkai optik asetat tersuai? Kami menawarkan bingkai Mazzucchelli, JIMEI, JINYU yang boleh disesuaikan dengan sokongan B2B OEM/ODM penuh dan MOQ 300 unit yang rendah."
-seoKeywords: "pengilang bingkai optik asetat, bingkai optik OEM tersuai, cermin mata label peribadi mewah, borong bingkai asetat, kilang cermin mata asetat cina, pembekal cermin mata boleh suai, pembuatan bingkai optik tempahan, pengilang cermin mata cina"
+seoTitle: "Pembuat Bingkai Optik Asetat Bunga Tersuai | KAO-342"
+seoDescription: "Bingkai optik asetat Mazzucchelli dengan hadapan bunga hijau atau tortoiseshell hitam dan tangkai kontras. Sesuaikan reka bentuk bingkai untuk label peribadi; 300 pasang/model."
+seoKeywords: "pembuat bingkai optik asetat Mazzucchelli, bingkai asetat bunga dua tona OEM, kilang bingkai cermin mata asetat tersuai, bingkai optik asetat label peribadi, pembangunan bingkai asetat bunga, penyesuaian saiz bingkai optik asetat, pembekal cermin mata asetat Mazzucchelli"
 ---
 
 ## Ciri-ciri Utama

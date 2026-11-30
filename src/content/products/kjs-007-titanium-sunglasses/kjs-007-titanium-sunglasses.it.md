@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-007 Occhiali da Sole in Titanio di Lusso | Produttore OEM"
-seoDescription: "Eleva il tuo portafoglio di occhiali a marchio privato con i nostri occhiali da sole in titanio di lusso. Placcatura ionica e personalizzazione OEM/ODM completa con un MOQ di 300."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali private label di lusso, occhiali da sole OEM personalizzati, montature in titanio su misura, fabbrica occhiali premium cinese, fornitore occhiali da sole boutique moda, occhiali da sole in titanio ingrosso"
+seoTitle: "Fabbrica di occhiali da sole aviatore in titanio dal design deciso a doppio ponte | KJS-007"
+seoDescription: "Occhiali da sole aviatore squadrati a doppio ponte in titanio, prodotti su ordine a marchio privato o OEM/ODM, con minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole aviatore con doppio ponte, fabbrica di occhiali da sole aviatore squadrati, occhiali da sole aviatore personalizzati OEM, occhiali da sole aviatore a marchio privato, produttore di occhiali in titanio di lusso, produttore di occhiali da sole OEM/ODM"
 ---
 
 ## Caratteristiche

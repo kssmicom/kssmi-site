@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Frame Optik Asetat Klasik | Pabrik OEM"
-seoDescription: "Frame optik asetat Mazzucchelli 53-18-140 mm nganggo engsel keling 5 ruas lan bantalan irung nyawiji. Ukuran lan logo ukir OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat klasik, frame optik asetat OEM ukuran pesenan, produksi frame optik ing China, frame optik label pribadi kanggo desainer, grosir frame asetat bening lan abang, kacamata nganggo logo ukir pesenan, pangembangan frame optik nganggo engsel akeh ruas, pemasok kacamata asetat Mazzucchelli"
+seoTitle: "Produsen OEM/ODM Kacamata Asetat Bunder Pesenan | KAO-014"
+seoDescription: "Produksi OEM/ODM pesenan frame optik asetat bunder tipis. Temtokake bahan Mazzucchelli lan ukuran frame sing cocog karo desain sampeyan; 300 pasang/model."
+seoKeywords: "produsen kacamata pesenan, frame optik OEM ODM, kacamata asetat bunder, produsen frame asetat Mazzucchelli, frame kacamata merek dhewe, produksi frame asetat pesenan, frame kacamata bunder tipis, frame optik ukuran pesenan"
 ---
 
 ## Fitur

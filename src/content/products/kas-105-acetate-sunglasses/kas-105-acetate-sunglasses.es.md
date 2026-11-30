@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Gafas de Sol de Acetato Audaces Unisex Premium | Fábrica Custom"
-seoDescription: "Asóciese con una fábrica custom líder para las gafas de sol de acetato audaces unisex KAS-105. Monturas Mazzucchelli premium con bisagras 3+2. Servicio OEM/ODM completo con MOQ de 300."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas Mazzucchelli premium, gafas de sol unisex al por mayor, fábrica china de gafas de acetato, producción de gafas de moda a medida, gafas de sol de lujo de marca privada, monturas de acetato personalizables"
+seoTitle: "Fabricante OEM/ODM de gafas de sol de acetato grueso | KAS-105"
+seoDescription: "Gafas de sol de montura gruesa de acetato Mazzucchelli o JIMEI pulidas a mano; desarrollamos acabados mate o brillo para su marca. 300 pares/modelo."
+seoKeywords: "gafas de sol de acetato Mazzucchelli, fabricante de gafas de sol de acetato de montura gruesa, gafas de sol de acetato pulidas a mano OEM, fábrica de gafas de sol de acetato personalizadas, fabricante de marca privada de gafas de sol de acetato, desarrollo de gafas de sol de acetato mate, fabricación ODM de gafas de acetato"
 ---
 
 ## Características

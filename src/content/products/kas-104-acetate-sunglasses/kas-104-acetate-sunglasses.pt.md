@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Óculos de Sol de Acetato Premium Ousados | Fábrica Custom"
-seoDescription: "Seja parceiro de um fabricante líder de óculos de sol de acetato Mazzucchelli premium. O KAS-104 oferece personalização OEM/ODM completa com um MOQ de 300 peças."
-seoKeywords: "fabricante de óculos de acetato Mazzucchelli, óculos de sol OEM personalizados, fábrica de óculos private label China, fornecedor atacadista de óculos de sol fashion, produção de óculos de design personalizáveis, fabricante chinês de óculos premium, fornecedor de armações de acetato sob medida, óculos de sol OEM ODM"
+seoTitle: "Fabricante de óculos de sol cat-eye de acetato de marca própria | KAS-104"
+seoDescription: "Óculos de sol cat-eye finos em acetato Mazzucchelli com lentes de nylon; adaptamos o perfil e as cores para produção de marca própria. 300 pares/modelo."
+seoKeywords: "óculos de sol cat-eye de acetato Mazzucchelli, fabricante de óculos de sol cat-eye finos, óculos de sol cat-eye OEM de marca própria, fábrica de óculos de sol de acetato personalizados, desenvolvimento ODM de óculos de sol de acetato, fornecedor de óculos de sol com lentes de nylon, fornecimento de armações de acetato"
 ---
 
 ## Características

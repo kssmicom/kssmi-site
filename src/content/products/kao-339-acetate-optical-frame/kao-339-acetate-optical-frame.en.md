@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-339 Classic Retro Acetate Optical Frame | Custom Supplier"
-seoDescription: "Premium retro acetate optical frames built for custom branding. Engineered with Mazzucchelli acetate, 300 MOQ, and comprehensive B2B OEM/ODM production."
-seoKeywords: "acetate optical frames manufacturer, customizable acetate eyewear, wholesale retro optical frames, private label eyewear supplier, Chinese optical frame factory, Mazzucchelli acetate glasses, bespoke eyewear production, China custom glasses supplier"
+seoTitle: "Custom Soft Square Acetate Frames OEM Manufacturer | KAO-339"
+seoDescription: "Soft square acetate frames with thick outer rims and a rounded lower edge. Develop the rim proportions and acetate colour for ODM programs; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom soft square acetate frames, thick rim square frames OEM, private label acetate optical frames, havana soft square eyewear supplier, acetate frame dimension customization, square acetate eyewear development"
 ---
 
 ## Technical Features

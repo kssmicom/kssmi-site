@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-108 Cermin Mata Hitam Asetat Vintage Berani | Pengilang Tempahan"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat vintage KAS-108 yang boleh disesuaikan. Bingkai Mazzucchelli premium, MOQ 300, dan sokongan penuh OEM/ODM."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear label peribadi premium, bingkai asetat borong, kilang eyewear China, cermin mata hitam vintage OEM, eyewear asetat boleh disesuaikan, rakan pengeluaran eyewear mewah"
+seoTitle: "Pengilang Cermin Mata Hitam Asetat Segi Empat Label Peribadi | KAS-108"
+seoDescription: "Cermin mata hitam segi empat lebar daripada asetat Mazzucchelli dengan bucu luar bertingkat warna zaitun lutsinar; penyesuaian bingkai ODM dan pemilihan kanta nilon, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam segi empat asetat OEM, cermin mata hitam asetat label peribadi, pembekal cermin mata asetat lutsinar, kilang cermin mata hitam OEM, pengilang cermin mata asetat tersuai, pembangunan cermin mata hitam ODM"
 ---
 
 ## Ciri-ciri Utama

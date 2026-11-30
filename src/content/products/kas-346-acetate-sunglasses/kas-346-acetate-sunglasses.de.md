@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-346 Trendy Unisex Acetat-Sonnenbrille | Maßhersteller"
-seoDescription: "Arbeiten Sie mit einem erstklassigen Hersteller für KAS-346 Mazzucchelli Acetat-Sonnenbrillen zusammen. Volle OEM/ODM-Anpassung ab 300 Stück."
-seoKeywords: "acetat sonnenbrillen hersteller, custom OEM sonnenbrillen, luxus private label brillen, großhandel acetat rahmen, chinesische brillenfabrik, maßgeschneiderte sonnenbrillen OEM, premium brillen lieferant, china brillenproduktion"
+seoTitle: "Hersteller quadratischer Mazzucchelli-Acetat-Sonnenbrillen | KAS-346"
+seoDescription: "Massive quadratische Sonnenbrillen aus Mazzucchelli-, JIMEI- oder JINYU-Acetat; wir passen das gerade Frontprofil und die Farbgebung für Ihr Private Label an. 300 Paar/Modell."
+seoKeywords: "quadratische Mazzucchelli-Acetat-Sonnenbrillen, Hersteller kundenspezifischer quadratischer Acetat-Sonnenbrillen, quadratische Sonnenbrillen Private Label OEM, ODM-Entwicklung von Acetat-Sonnenbrillen, Sonnenbrillenfabrik mit Nylonlinsen, Lieferant von Acetat-Sonnenbrillenfassungen, kundenspezifische Acetat-Sonnenbrillenfertigung"
 ---
 
 ## Eigenschaften

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol KMS-118 de Lujo en Metal y Acetato | Fábrica"
-seoDescription: "Asóciese con un fabricante líder para gafas KMS-118 de metal y acetato. Bisagras de barril 2+1 y personalización OEM/ODM completa con 300 MOQ."
-seoKeywords: "gafas de sol metal acetato, gafas moda lujo, fabricante gafas OEM, fábrica gafas China, marcas gafas premium, gafas personalizadas al por mayor"
+seoTitle: "Fábrica de OEM gafas de sol rectangulares de acetato y metal a medida | KMS-118"
+seoDescription: "Frentes rectangulares de acetato con patillas finas de metal; adapta el tono del acetato, el color de las lentes y el ajuste de las patillas a tu marca. Desde 300 pares/modelo."
+seoKeywords: "gafas de sol rectangulares de acetato y metal, fabricante de gafas de sol de acetato personalizadas, gafas de sol de acetato y metal OEM, gafas de sol de acetato marca propia, fábrica de gafas de sol de acetato tortuga, gafas de sol de acetato con patillas de metal, producción OEM ODM de gafas de sol"
 ---
 
 ## Características

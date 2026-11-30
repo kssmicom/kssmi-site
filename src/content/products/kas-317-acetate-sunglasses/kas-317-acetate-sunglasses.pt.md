@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-317 Óculos de Sol Clássicos Únicos em Acetato | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de óculos de luxo com os óculos de sol em acetato personalizáveis KAS-317. Armações Mazzucchelli polidas à mão com dobradiças duráveis de 4+3 tambores. MOQ 300 OEM."
-seoKeywords: "óculos de sol em acetato Mazzucchelli, fabricante de óculos personalizados, produção de marcas de moda de luxo, óculos de sol em acetato fashion, fábrica de óculos chinesa, fornecedor de óculos por atacado, produção de óculos personalizáveis, armações de acetato sob medida"
+seoTitle: "Fábrica OEM de óculos de sol redondos compactos de acetato sob medida | KAS-317"
+seoDescription: "Óculos de sol redondos compactos em acetato com armação fina em chapa Mazzucchelli. Ajuste as proporções da frente e tom das lentes para produção OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol redondos compactos em acetato, óculos de sol redondos em acetato sob medida OEM, óculos de sol redondos em acetato Mazzucchelli, fábrica de óculos de sol redondos de marca própria, desenvolvimento OEM ODM de óculos de sol redondos, fabricante de óculos em acetato sob medida, fornecedor de óculos de sol redondos pequenos em acetato"
 ---
 
 ## Características

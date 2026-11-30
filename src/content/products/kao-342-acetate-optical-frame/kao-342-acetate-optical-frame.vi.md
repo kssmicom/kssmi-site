@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Axetat Sang Trọng KAO-342 | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Bạn đang tìm kiếm nhà sản xuất gọng kính cận axetat theo yêu cầu? Chúng tôi cung cấp các gọng kính Mazzucchelli, JIMEI, JINYU có thể tùy chỉnh với hỗ trợ B2B OEM/ODM toàn diện và MOQ thấp 300 cái."
-seoKeywords: "nhà sản xuất gọng kính axetat, gọng kính cận OEM tùy chỉnh, kính mắt nhãn hiệu riêng sang trọng, bán sỉ gọng kính axetat, nhà máy kính axetat Trung Quốc, nhà cung cấp kính có thể tùy chỉnh, sản xuất gọng kính theo yêu cầu, nhà sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà Sản Xuất Gọng Kính Hoa Văn Axetat Theo Yêu Cầu | KAO-342"
+seoDescription: "Gọng kính cận axetat Mazzucchelli, mặt trước hoa văn xanh hoặc đồi mồi đen với càng kính tương phản. Điều chỉnh thiết kế này cho nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng kính axetat hoa văn hai tông OEM, xưởng sản xuất gọng kính axetat theo yêu cầu, gọng kính axetat nhãn hiệu riêng, phát triển gọng kính axetat hoa văn, tùy chỉnh kích thước gọng kính axetat, nhà cung cấp kính axetat Mazzucchelli"
 ---
 
 ## Đặc điểm

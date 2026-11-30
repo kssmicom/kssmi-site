@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Óculos Audazes em Acetato | Fábrica Custom"
-seoDescription: "Eleve seu portfólio de marca própria com os audazes óculos de sol unissex KAS-128. Em acetato Mazzucchelli, MOQ 300 pçs. Personalização OEM/ODM completa."
-seoKeywords: "fabricante óculos acetato premium, óculos OEM personalizados KAS-128, óculos de sol marca própria luxo, armações acetato atacado China, produção óculos moda sob medida, fornecedor acetato Mazzucchelli, fábrica óculos China OEM, óculos unissex personalizáveis"
+seoTitle: "Fabricante de óculos de sol retangulares biselados de acetato sob medida | KAS-128"
+seoDescription: "Óculos de sol retangulares biselados em acetato Mazzucchelli com aros grossos e marcantes; combine cores da armação e tons de lentes de nylon em ODM. 300 pares/modelo."
+seoKeywords: "óculos de sol de acetato Mazzucchelli, óculos de sol retangulares biselados de acetato, fabricante de óculos de sol de acetato retangulares marcantes, fábrica de óculos de sol de acetato sob medida, óculos de sol de acetato marca própria ODM, combinação de cores de acetato e lentes de nylon, desenvolvimento ODM de óculos de sol de acetato"
 ---
 
 ## Características

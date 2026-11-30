@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Monturas de acetato azul degradado | Fábrica a medida"
-seoDescription: "Monturas de acetato Mazzucchelli azul y violeta degradados: bisagras de 3 segmentos y talla 50-19-145 mm. Medidas y logos metálicos OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato degradado, monturas ópticas OEM azules y violetas, gafas personalizadas de acetato Mazzucchelli en China, monturas de marca privada para diseñadores de moda, monturas ópticas violeta transparente al por mayor, gafas de acetato con logotipo metálico personalizado, monturas ópticas OEM con bisagras articuladas, proveedor de monturas ópticas de acetato para boutiques"
+seoTitle: "Fabricante OEM de monturas ópticas cuadradas de acetato | KAO-157"
+seoDescription: "Monturas ópticas cuadradas con línea superior recta y frontal de acetato degradado. Adapta el degradado y las medidas para producción OEM; 300 pares/modelo."
+seoKeywords: "monturas ópticas cuadradas de acetato, fabricante de gafas a medida, monturas ópticas OEM ODM, gafas de acetato de marca propia, monturas de acetato Mazzucchelli, fabricante de monturas cuadradas, monturas de acetato degradado"
 ---
 
 ## Características

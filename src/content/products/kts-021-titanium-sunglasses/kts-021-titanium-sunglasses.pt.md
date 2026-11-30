@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Óculos de Sol de Titânio Únicos | Parceiro de Produção"
-seoDescription: "Faça uma parceria com um fabricante líder em óculos de sol de titânio de luxo. Oferecemos personalização completa de OEM/ODM para marcas privadas com um MOQ de 300 peças."
-seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol OEM personalizados, óculos de luxo marca própria, armações de titânio por atacado, fábrica de óculos na China, fornecedor de óculos de sol premium"
+seoTitle: "Fábrica de óculos de sol redondos de titânio para marca própria | KTS-021"
+seoDescription: "Desenvolva óculos de sol redondos finos de titânio com sua marca e selecione lentes de nylon para seu design; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em titânio, óculos de sol redondos em titânio sob medida, óculos de sol redondos em titânio marca própria, produção OEM de óculos de sol em titânio, fábrica ODM de óculos em titânio, óculos de sol redondos em titânio personalizados, desenvolvimento de óculos em titânio sob medida"
 ---
 
 ## Características

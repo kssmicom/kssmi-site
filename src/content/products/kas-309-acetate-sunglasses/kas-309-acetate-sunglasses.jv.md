@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Retro Gaya KAS-309 | Produsen Pesanan"
-seoDescription: "Mitra karo produsen terkemuka kanggo kacamata hitam asetat premium KAS-309. Frame Mazzucchelli kualitas dhuwur kanthi 300 MOQ lan dhukungan kustom OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, produksi kacamata kustom China, kacamata hitam grosir KAS-309, frame asetat Mazzucchelli premium, private label kacamata hitam OEM, pabrik kacamata pesanan, supplier kacamata hitam China, kacamata asetat bisa dicocokake"
+seoTitle: "Pabrik Kacamata Hitam Asetat Mata Kucing OEM Mazzucchelli | KAS-309"
+seoDescription: "Kacamata hitam mata kucing sudut saka asetat Mazzucchelli, digawe minangka model label pribadi kanthi pinggiran ndhuwur munggah lan pojok landhep, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat mata kucing, kacamata hitam mata kucing kustom OEM, pabrik kacamata hitam asetat Mazzucchelli, kacamata hitam mata kucing label pribadi, pemasok kacamata hitam asetat mata kucing sudut, pangembangan kacamata hitam mata kucing ODM, produsen kacamata hitam asetat kustom"
 ---
 
 ## Fitur

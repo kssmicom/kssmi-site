@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate Classiques et Élégantes KAS-319 | Usine sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec les lunettes de soleil en acétate personnalisables KAS-319. Construction premium Mazzucchelli, MOQ 300 et fabrication complète OEM/ODM."
-seoKeywords: "fabricant de lunettes de soleil en acétate haut de gamme, production de lunettes OEM sur mesure, lunettes de soleil de marque propre de luxe, usine de lunettes en acétate en Chine, lunettes de soleil en acétate Mazzucchelli en gros, fournisseur de lunettes de mode sur mesure, lunettes de soleil unisexe personnalisables Chine, fabrication de lunettes de boutique haut de gamme"
+seoTitle: "Usine OEM de lunettes de soleil rondes en acétate Mazzucchelli sur mesure | KAS-319"
+seoDescription: "Lunettes de soleil rondes en acétate Mazzucchelli à monture fine et teintes transparente, rose ou écaille, produites en séries marque privée OEM/ODM. MOQ 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate sur mesure, lunettes de soleil rondes en acétate Mazzucchelli, usine de lunettes de soleil rondes en acétate, lunettes de soleil rondes marque privée, production de lunettes en acétate OEM ODM, lunettes de soleil en acétate Mazzucchelli sur mesure, partenaire de développement de lunettes de soleil en acétate"
 ---
 
 ## Caractéristiques Techniques

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-020 Kacamata Hitam Asetat & Titanium Mewah | Produsen OEM"
-seoDescription: "Tingkatake merek sampeyan nganggo asetat premium lan kacamata hitam titanium kelas aerospace. Kita nawakake kustomisasi OEM/ODM lengkap lan lensa nilon ing MOQ sithik 300."
-seoKeywords: "produsen kacamata hitam asetat lan titanium, kacamata mewah OEM khusus, kacamata hitam titanium label pribadi, pemasok bingkai premium grosir, pabrik kacamata khusus china, produksi kacamata hitam sing disesuaikan, OEM kacamata omah mode mewah"
+seoTitle: "Produsen OEM Kacamata Hitam Ukuran Gedhe Asetat lan Titanium | KJS-020"
+seoDescription: "Kacamata hitam asetat kotak ukuran gedhe karo gagang titanium, siap dicocogake ambane rim lan kecocokane kanggo label pribadi. Produksi OEM/ODM wiwit 300 pasang/model."
+seoKeywords: "kacamata hitam asetat kotak ukuran gedhe, produsen kacamata hitam ukuran gedhe kustom, kacamata hitam asetat titanium OEM, kacamata hitam ukuran gedhe label pribadi, pabrik kacamata hitam ukuran gedhe, produksi kacamata hitam ukuran gedhe OEM ODM, panyedhiya kacamata hitam asetat mewah"
 ---
 
 ## Fitur

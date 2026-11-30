@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Logam Wong Lanang Mewah KMS-134 | Mitra Produksi"
-seoDescription: "Partner karo produsen kustom terkemuka kanggo kacamata hitam logam mewah KMS-134. Desain jembatan ganda struktural, MOQ 300, lan layanan OEM/ODM lengkap kasedhiya."
-seoKeywords: "produsen kacamata hitam logam, kacamata logam kustom OEM, kacamata hitam label pribadi mewah, grosir bingkai logam China, pabrik kacamata hitam wong lanang premium, produksi kacamata logam pesenan, pemasok kacamata hitam China, kacamata hitam jembatan ganda sing bisa dikustomisasi"
+seoTitle: "Produsen kacamata hitam aviator persegi logam kustom | KMS-134"
+seoDescription: "Lensa aviator persegi ing rangka logam kreteg dobel amba; cocogake jembar, finish logam lan werna lensa kanggo label pribadi. MOQ 300 pasang/model."
+seoKeywords: "kacamata hitam aviator persegi logam, produsen kacamata hitam aviator kustom, kacamata hitam aviator kreteg dobel OEM, kacamata hitam aviator logam label pribadi, pabrik kacamata hitam aviator logam, produsen kacamata hitam lensa nilon, produksi kacamata hitam OEM ODM"
 ---
 
 ## Fitur

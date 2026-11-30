@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Óculos de Sol em Titânio de Luxo Únicos | Fábrica Custom"
-seoDescription: "Seja parceiro de uma fábrica líder KSSMI para óculos de sol em titânio premium KTS-020. Personalização OEM/ODM completa para marcas de luxo com MOQ de 300."
-seoKeywords: "fabricante de óculos de sol em titânio, óculos de sol OEM personalizados, óculos de marca própria de luxo, fábrica chinesa de óculos de titânio, fornecedor de óculos de sol premium, armações de titânio sob medida, produção de óculos na China, atacado de óculos de sol de luxo"
+seoTitle: "Fabricante OEM de Óculos de Sol Redondos em Titânio sob medida | KTS-020"
+seoDescription: "Óculos de sol redondos em titânio, com aro e haste finos e unissexo em titânio premium, produzidos segundo especificação OEM com seleção de lentes de nylon; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em titânio, óculos de sol redondos em titânio sob medida, óculos de sol em titânio marca própria, fábrica OEM de óculos de sol em titânio, produção ODM de óculos em titânio, óculos de sol redondos em titânio personalizados, fabricante de óculos em titânio"
 ---
 
 ## Características

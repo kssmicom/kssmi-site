@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Bingkai Optik Mewah Asetat dan Logam | Pengilang"
-seoDescription: "Bingkai optik premium asetat dan logam dengan penyesuaian penuh. Perkakasan penyaduran ion dan MOQ 300 unit setiap model untuk jenama mewah."
-seoKeywords: "pengilang bingkai optik asetat logam, bingkai optik OEM tersuai, pengeluaran kacamata mewah label peribadi, bingkai logam hibrid borong, kilang kacamata premium China, bingkai optik boleh suai China, pengeluaran kacamata pereka tempahan, pembekal bingkai optik mewah"
+seoTitle: "Pengeluar Bingkai Optik Bulat Asetat dan Logam Tersuai | KMO-228"
+seoDescription: "Bahagian hadapan bulat daripada asetat dengan tangkai logam emas nipis dan kemasan saduran ion. Kembangkan julat warna dan dimensi pada model ini; 300 pasang/model."
+seoKeywords: "bingkai optik bulat asetat dan logam, pengeluar bingkai asetat tersuai, bingkai optik label peribadi, bingkai optik OEM ODM, bingkai hadapan asetat tangkai logam, pengeluar cermin mata tersuai, kilang bingkai optik bersadur ion"
 ---
 
 ## Ciri-ciri Teknikal

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Einzigartige Luxus-Acetat-Sonnenbrille | Maßhersteller"
-seoDescription: "Partnern Sie mit einem führenden Maßhersteller für die KAS-017 Luxus-Acetat-Sonnenbrille. Wir bieten vollständige OEM/ODM-Individualisierung für High-End-Marken mit einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Luxus-Acetat-Sonnenbrillen, Hersteller von individuellen Brillen, maßgeschneiderte Acetat-Rahmen, Sonnenbrillen-Fabrik China, Private-Label-Brillen, Premium-Sonnenbrillen OEM, anpassbare Unisex-Sonnenbrillen, chinesische Acetat-Brillenproduktion"
+seoTitle: "OEM-Fabrik für Oversize-Sonnenbrillen aus Mazzucchelli-Acetat | KAS-017"
+seoDescription: "Oversize-Sonnenbrillen mit dickem Rahmen aus Mazzucchelli-Acetat: breites Vorderteil für Private Label in Ihrer Acetatfarbe und Glastönung entwickeln. 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Mazzucchelli-Acetat, Oversize-Acetat-Sonnenbrillen OEM, Fabrik für breite Acetat-Sonnenbrillen, Oversize-Sonnenbrillen Private Label ODM, Lieferant maßgefertigter Oversize-Sonnenbrillen, Entwicklung von Oversize-Sonnenbrillen, Fertigung von Acetat-Sonnenbrillen mit dickem Rahmen"
 ---
 
 ## Eigenschaften

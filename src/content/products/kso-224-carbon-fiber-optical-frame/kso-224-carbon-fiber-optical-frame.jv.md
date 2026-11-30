@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Serat Karbon Mewah KSO-224 | Produsen OEM"
-seoDescription: "KSO-224: Frame optik serat karbon mewah kanthi gagang titanium lan finishing mahogani unik. MOQ 200. Kustomisasi OEM/ODM premium kanggo merek kacamata global."
-seoKeywords: "frame optik serat karbon, kacamata titanium kustom, produsen kacamata mewah China, grosir frame karbon, pabrik kacamata OEM"
+seoTitle: "Pabrik OEM frame optik serat karbon mahoni label pribadi | KSO-224"
+seoDescription: "Frame optik persegi panjang saka serat karbon kanthi rupa mahoni serat gunung lan tangkai titanium, digawa menyang produksi label pribadi ing 200 pasang/model."
+seoKeywords: "frame optik serat karbon mahoni, frame persegi panjang serat karbon, kacamata serat karbon serat kayu, frame optik label pribadi kustom, pabrikan frame serat karbon OEM, pangembangan frame kacamata ODM, frame optik tangkai titanium"
 ---
 
 ## Fitur

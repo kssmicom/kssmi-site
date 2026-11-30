@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Frame Optik Asetat Kembang Desain Kendel | OEM/ODM"
-seoDescription: "Frame optik asetat Mazzucchelli corak kembang kuning utawa biru ijo nganggo engsel 3 ruas lan ukuran 51-18-140 mm. Ukuran lan logo laser OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat corak kembang desain kendel, frame optik OEM corak kembang kuning, frame asetat Mazzucchelli biru ijo pesenan ing China, frame optik label pribadi kanggo desainer, grosir kacamata asetat corak kembang, produksi frame optik nganggo logo laser pesenan, frame asetat nganggo engsel akeh ruas, pemasok kacamata asetat kanggo jaringan optik"
+seoTitle: "Produsen Frame Kacamata Cat-Eye Asetat Mazzucchelli | KAO-155"
+seoDescription: "Bingkai optik cat-eye kanthi pojok njaba munggah lan ngarep asetat motif. Kembangake kombinasi warna lan ukuran bingkai kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame kacamata cat-eye asetat, produsen kacamata pesenan, frame optik cat-eye munggah, kacamata asetat merek dhewe, frame asetat Mazzucchelli, frame optik OEM ODM, bingkai asetat motif"
 ---
 
 ## Fitur

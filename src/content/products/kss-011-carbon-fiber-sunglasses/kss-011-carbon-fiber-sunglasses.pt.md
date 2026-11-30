@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Óculos de Sol de Fibra de Carbono Personalizados | Fornecedor OEM"
-seoDescription: "Óculos de sol de fibra de carbono premium de grau aeroespacial de um fabricante chinês com personalização completa OEM/ODM e marca própria a partir de 200 MOQ."
-seoKeywords: "fabricante de óculos em fibra de carbono, óculos OEM personalizados, marca própria óculos China, armações fibra de carbono atacado, fábrica de óculos CNC, óculos de sol OEM, fornecedor óculos de luxo, óculos qualidade exportação"
+seoTitle: "Fabricante de óculos de sol retangulares de fibra de carbono sob medida | KSS-011"
+seoDescription: "Óculos de sol retangulares de fibra de carbono com frente em tecido mate e lentes de náilon; escolha a cor da lente e o ajuste para pedidos OEM, 200 pares/modelo."
+seoKeywords: "óculos de sol retangulares de fibra de carbono, fabricante de óculos de sol de fibra de carbono sob medida, fábrica de óculos de sol com tecido de carbono mate, óculos de sol com lentes de náilon OEM, óculos de sol retangulares marca própria, desenvolvimento de óculos de sol de fibra de carbono OEM ODM, fornecedor de óculos de sol de fibra de carbono com armação completa"
 ---
 
 ## Características

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-234 Luxury Metal Optical Frames | Custom Eyewear Manufacturer"
-seoDescription: "Elevate your private label portfolio with KMO-234 luxury metal optical frames. Premium ion-plated finish with 2+1 barrel hinges. 300 MOQ with full OEM/ODM."
-seoKeywords: "metal optical frames, OEM eyewear manufacturer, China optical frame factory, luxury fashion designers, private label eyewear wholesale, customizable metal frames, eyewear production partner, bespoke optical frames"
+seoTitle: "Custom Browline Metal Eyeglass Frames Manufacturer | KMO-234"
+seoDescription: "Browline metal optical frames with a bold upper bar and a semi-matte ion-plated finish. Adapt the finish and sizing for OEM work from 300 pairs/model."
+seoKeywords: "browline metal optical frames, custom browline frames manufacturer, private label optical frames, OEM ODM optical frames, semi matte metal frames supplier, custom eyewear manufacturer, metal optical frames factory"
 ---
 
 ## Technical Features

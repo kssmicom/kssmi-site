@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica Lujo KSO-010 Fibra de Carbono | Fabricante OEM"
-seoDescription: "Adquiera monturas ópticas de lujo KSO-010 en fibra de carbono con varillas de titanio y detalles en madera de una prestigiosa fábrica OEM en China. MOQ 200 uds. ¡Contáctenos!"
-seoKeywords: "fabricante monturas ópticas fibra de carbono, gafas personalizadas titanio fibra de carbono, monturas ópticas lujo OEM China, mayorista gafas detalles madera, monturas fibra carbono marca propia, fábrica gafas Shenzhen"
+seoTitle: "Fabricante de monturas ópticas redondas de fibra de carbono a medida | KSO-010"
+seoDescription: "Monturas ópticas redondas de fibra de carbono con aros finos y patillas de titanio; el desarrollo ODM define tu dibujo y el ajuste desde 200 pares/modelo."
+seoKeywords: "monturas ópticas redondas de fibra de carbono personalizadas, fabricante de monturas redondas de fibra de carbono, fábrica de monturas de fibra de carbono con aros finos, monturas ópticas redondas marca propia, gafas con patillas de titanio OEM, proveedor de monturas ópticas de fibra de carbono, desarrollo ODM de gafas de fibra de carbono"
 ---
 
 ## Características

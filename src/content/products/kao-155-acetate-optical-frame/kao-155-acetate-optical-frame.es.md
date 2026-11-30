@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Monturas de acetato floral de diseño audaz | OEM/ODM"
-seoDescription: "Monturas de acetato Mazzucchelli floral amarillo o verde azulado: bisagras de 3 segmentos y talla 51-18-140 mm. Medidas y logos láser OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato floral de diseño audaz, monturas ópticas OEM florales amarillas, monturas personalizadas de acetato Mazzucchelli verde azulado en China, monturas ópticas de marca privada para diseñadores, gafas de acetato floral al por mayor, producción de monturas ópticas con logotipo láser personalizado, monturas de acetato con bisagras articuladas, proveedor de gafas de acetato para cadenas de ópticas"
+seoTitle: "Fabricante de monturas cat-eye de acetato Mazzucchelli | KAO-155"
+seoDescription: "Monturas ópticas cat-eye elevadas con frontal de acetato estampado. Desarrolla la combinación de colores y medidas para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de monturas cat-eye de acetato, fabricante de gafas a medida, monturas ópticas cat-eye elevadas, gafas de acetato de marca propia, monturas de acetato Mazzucchelli, monturas ópticas OEM ODM, monturas de acetato estampado"
 ---
 
 ## Características

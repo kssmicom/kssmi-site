@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Montures Optiques en Métal Classiques de Luxe | Usine"
-seoDescription: "Améliorez votre gamme de marque privée avec nos montures optiques en métal premium dotées de charnières 2+1. Personnalisation OEM/ODM complète avec un MOQ de 300."
-seoKeywords: "fabricant de montures optiques en métal, lunettes OEM personnalisées, lunettes de marque privée de luxe, montures en métal en gros, usine chinoise de lunettes sur mesure, fournisseur de marques premium, montures optiques personnalisables"
+seoTitle: "Fabricant de montures optiques pour marque propre | KMO-232"
+seoDescription: "Montures optiques à branches métalliques fines, fabriquées sous votre marque avec adaptation des dimensions et de l’ajustement ; minimum 300 paires/modèle."
+seoKeywords: "montures optiques, fabricant de montures sur mesure, montures optiques en marque propre, montures optiques OEM ODM, fournisseur de montures ovales, fabricant de lunettes sur mesure, usine de montures optiques"
 ---
 
 ## Caractéristiques

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-319 Klassische Retro-Acetat-Brillenfassungen | Custom Fabrik"
-seoDescription: "Hochwertige Mazzucchelli-Acetat-Brillenfassungen mit 4+3 Barrel Niet-Scharnieren. Volle OEM/ODM-Individualisierung für Luxusmodehäuser und Designer mit 300er MOQ."
-seoKeywords: "Mazzucchelli-Acetat-Brillenfassungen, individueller Brillenhersteller, Eigenmarken-Brillen, Brillenproduktion China, anpassbare Brillenfassungen, optische Fassungen OEM, unabhängige Brillendesigner, maßgeschneiderte Acetat-Brillen"
+seoTitle: "Hersteller individueller Panto-Acetatfassungen | KAO-319"
+seoDescription: "Runde Panto-Brillenfassungen aus Acetat von Mazzucchelli, JIMEI oder JINYU; Farben und Größen für die Eigenmarkenfertigung anpassen, 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat-Brillenfassungen, Hersteller von Panto-Acetatfassungen, individuelle Panto-Brillenfassungen OEM, Brillenfassungen als Eigenmarke, Panto-Acetatfassungen Fabrik, individuelle Maße für Acetatfassungen, ODM-Lieferant für Acetatbrillen"
 ---
 
 ## Eigenschaften

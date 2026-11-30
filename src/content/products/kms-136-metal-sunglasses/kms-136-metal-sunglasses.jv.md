@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Kacamata Hitam Logam Wanita Mewah | Pabrik Kustom"
-seoDescription: "Source KMS-136 kacamata hitam logam mewah kanggo wanita. Fitur desain jembatan ganda & engsel 2+1. Kustomisasi OEM/ODM lengkap kasedhiya kanthi MOQ 300 pcs."
-seoKeywords: "produsen kacamata hitam logam mewah, kustomisasi eyewear wanita OEM, pabrik frame logam jembatan ganda, kacamata hitam label pribadi China, produksi eyewear pesanan khusus, supplier kacamata fashion grosir, merek eyewear wanita premium, pabrik kacamata hitam logam kustom"
+seoTitle: "Produsen OEM kacamata hitam kupu ukuran gedhe logam | KMS-136"
+seoDescription: "Rangka kupu ukuran gedhe mlebar ing ngisor kreteg dobel; cocogake jembar rim lan werna lensa karo proporsi label sampeyan. Minimal 300 pasang/model."
+seoKeywords: "kacamata hitam kupu ukuran gedhe logam, produsen kacamata hitam ukuran gedhe kustom, Pabrik kacamata hitam kupu OEM, kacamata hitam ukuran gedhe label pribadi, kacamata hitam kupu kreteg dobel, produksi kacamata hitam ukuran gedhe OEM ODM, pemasok kacamata hitam kupu mewah"
 ---
 ## Fitur Teknikal
 - **Frame Logam Premium:** Konstruksi logam kelas dhuwur sing nyedhiyakake dhasar sing canggih lan awet kanggo koleksi kacamata mewah.

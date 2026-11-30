@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-318 复古经典板材光学镜架 | 定制工厂"
-seoDescription: "与领先制造商合作开发 KAO-318 复古经典板材光学镜架。采用优质马祖凯利板材和 4+3 铰链。支持 300 付起订量的 OEM/ODM 服务。"
-seoKeywords: "板材镜架制造商, 定制光学镜架, 精品眼镜设计师, 私有品牌眼镜, 中国眼镜工厂, 定制板材眼镜, 批发光学镜架, OEM ODM 眼镜供应商"
+seoTitle: "定制几何板材镜架OEM制造商 | KAO-318"
+seoDescription: "小巧几何板材光学镜架，采用马祖凯利（Mazzucchelli）、JIMEI或JINYU板材；按OEM或ODM开发调整尺寸与配色，每款300付起订。"
+seoKeywords: "马祖凯利板材光学镜架, 几何板材镜架制造商, 几何造型板材光学镜架OEM, 自有品牌小尺寸板材镜架, 中国板材光学镜架工厂, 定制几何眼镜架, 板材眼镜ODM开发"
 ---
 
 ## 特点

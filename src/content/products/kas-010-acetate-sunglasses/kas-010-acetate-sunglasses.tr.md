@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-010 Benzersiz Lüks Asetat Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "KAS-010 lüks asetat güneş gözlükleri için önde gelen bir özel üretici ile ortak olun. Özel markalı gözlükler için 300 MOQ ile tam OEM/ODM hizmetleri sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, Çin asetat çerçeve fabrikası, ısmarlama güneş gözlüğü üretimi, toptan lüks güneş gözlüğü, premium gözlük tasarımcısı tedarikçisi, özelleştirilebilir üniseks güneş gözlüğü"
+seoTitle: "Özel Belirgin Kare Asetat Güneş Gözlüğü OEM Fabrikası | KAS-010"
+seoDescription: "Kalın çerçeveli, geniş üst hatlı ve naylon lens seçimi sunan cesur kare asetat güneş gözlükleri. Asetat renklerini ve ölçüleri uyarlayın, 300 çift/model."
+seoKeywords: "özel güneş gözlüğü üreticisi, asetat güneş gözlükleri OEM ODM, özel etiket asetat güneş gözlükleri, Mazzucchelli asetat güneş gözlüğü üreticisi, kare kalın çerçeveli asetat güneş gözlükleri, özel kare güneş gözlüğü fabrikası, özel asetat güneş gözlükleri OEM"
 ---
 
 ## Özellikler

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Moda Metal Optik Çerçeveler | Üretim Ortağı"
-seoDescription: "Özelleştirilebilir KMO-251 metal optik çerçevelerle özel etiket portföyünüzü yükseltin. Üst düzey optik zincirleri için premium OEM/ODM üretimi sunuyoruz. 300 MOQ."
-seoKeywords: "metal optik çerçeve üreticisi, özel OEM gözlük, lüks özel marka çerçeveler, toptan optik gözlük, Çin gözlük fabrikası, ısmarlama metal çerçeveler, premium optik çerçeve tedarikçisi"
+seoTitle: "Özel Renk Bloklu Yuvarlak Metal Optik Çerçeve Üreticisi | KMO-251"
+seoDescription: "Renk bloklu yuvarlak metal çerçeveler; segmentli halkalar ve ince sap kolları. Segment renklerini kendi markanıza uyarlayın; 300 çift/model."
+seoKeywords: "renk bloklu yuvarlak metal optik çerçeveler, özel metal optik çerçeve üreticisi, özel etiket metal çerçeveler, OEM ODM metal gözlük, segmentli halkalı metal gözlük, özel gözlük üreticisi, renk bloklu metal çerçeve fabrikası"
 ---
 
 ## Özellikler

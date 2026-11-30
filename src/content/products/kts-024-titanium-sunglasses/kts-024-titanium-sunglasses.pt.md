@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-024 Óculos de Sol de Titânio Unissex Elegantes | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol de titânio personalizáveis KTS-024. Com dobradiças de tambor 2+1 e lentes de nylon premium com um MOQ de 300 unidades."
-seoKeywords: "fabricante óculos de sol titânio, atacado óculos de sol titânio, óculos de luxo marca própria, fábrica óculos oem personalizados, fornecedor armações titânio china, produção óculos boutique, óculos de sol unissex personalizáveis, fábrica óculos designer chinês"
+seoTitle: "Fábrica OEM de óculos de sol quadrados de cantos arredondados de titânio | KTS-024"
+seoDescription: "Óculos de sol quadrados arredondados em titânio com armação metálica de aro completo. A produção ODM e OEM adapta acabamento e tom da lente de náilon; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol quadrados de titânio personalizados, óculos de titânio de marca própria, fabricante de óculos de sol ODM, fábrica de óculos de sol metálicos com aro completo, desenvolvimento de óculos de sol personalizados, fornecedor de óculos de sol de titânio"
 ---
 
 ## Características

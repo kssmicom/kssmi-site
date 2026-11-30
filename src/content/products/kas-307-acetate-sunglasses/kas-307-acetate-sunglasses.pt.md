@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-307 Óculos de Sol de Acetato Retrô Estilosos | Fabricante Sob Medida"
-seoDescription: "Eleve sua marca com os óculos de sol de acetato premium KAS-307. Armações Mazzucchelli de alto padrão, personalização OEM/ODM completa e MOQ de 300 de um fabricante líder."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos personalizados OEM, atacado de óculos de sol de acetato Mazzucchelli, fábrica de óculos chinesa, fabricante de óculos de sol marca própria, produção de óculos sob medida, fornecedor de óculos de sol de acetato de designer, óculos premium personalizáveis"
+seoTitle: "Fabricante OEM de óculos de sol redondos de acetato sob medida | KAS-307"
+seoDescription: "Óculos de sol redondos em acetato Mazzucchelli, desenvolvidos como modelo ODM de marca própria com armação completa e hastes de acetato, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol redondos de acetato, óculos de sol redondos de acetato personalizados OEM, fábrica de óculos de sol de acetato Mazzucchelli, óculos de sol redondos de marca própria, fornecedor de óculos de sol redondos retrô de acetato, desenvolvimento de óculos de sol redondos ODM, fabricante de óculos de sol de acetato personalizados"
 ---
 
 ## Características

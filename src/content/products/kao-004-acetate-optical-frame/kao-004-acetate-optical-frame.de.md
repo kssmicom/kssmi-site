@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Unisex-Acetat-Fassungen in Schildpatt | B2B-Fabrik"
-seoDescription: "Für Optikboutiquen: Mazzucchelli-Acetatfassungen mit 7-teiligen Scharnieren und Demogläsern für Korrektionsgläser. OEM/ODM-Logos und -Farben; 300 Paar/Modell."
-seoKeywords: "Hersteller von Unisex-Acetat-Fassungen in Schildpatt, OEM-Acetat-Brillenfassungen zur Korrektionsverglasung, individuelle Brillenfassungen aus China, Eigenmarken-Brillen für Concept Stores, Großhandel für Brillenfassungen mit mehrteiligen Scharnieren, Brillenfassungen mit individuellem Laserlogo, Fassungsproduktion aus Mazzucchelli-Acetat, ODM-Brillenfassungen mit individuellen Farben"
+seoTitle: "Hersteller dünnrandiger runder Eigenmarken-Brillenfassungen | KAO-004"
+seoDescription: "Dünnrandige runde Fassungen aus Mazzucchelli-Acetat unter Ihrer Eigenmarke, deren Design an Ihr Markenbriefing angepasst wird; 300 Paar/Modell."
+seoKeywords: "Eigenmarken-Brillenhersteller, dünnrandige runde optische Fassungen, Mazzucchelli-Acetatbrillen, Hersteller maßgefertigter Brillenfassungen, runde OEM-Acetatfassungen, Fertigung von Eigenmarken-Fassungen, optische ODM-Fassungen, Lieferant maßgefertigter Brillenfassungen"
 ---
 
 ## Eigenschaften

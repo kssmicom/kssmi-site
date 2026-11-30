@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Klassische Geometrische Acetat-Sonnenbrillen | Custom Fabrik"
-seoDescription: "Erweitern Sie Ihre Brillenkollektion mit den Premium Mazzucchelli Acetat-Sonnenbrillen KAS-306. Professionelle OEM/ODM-Produktion mit 300er MOQ und umfassender Unterstützung bei individuellem Design."
-seoKeywords: "Premium Acetat Sonnenbrillen Hersteller, individuelle OEM Sonnenbrillen Fabrik, Mazzucchelli Acetat Brillen Großhandel, chinesischer Premium Brillenproduzent, Luxusmarke Private Label Sonnenbrillen, anpassbare Acetat-Rahmen Produktion, maßgeschneiderte Brillenfertigung China, unabhängiger Designer Sonnenbrillen Lieferant"
+seoTitle: "Hersteller geometrischer quadratischer Acetat-Sonnenbrillen nach Maß | KAS-306"
+seoDescription: "Kompakte geometrische quadratische Sonnenbrillen mit gerader Oberkante aus Mazzucchelli-Acetat. Rahmenpassform und Glastönung für OEM anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller geometrischer Acetat-Sonnenbrillen nach Maß, kompakte Acetat-Sonnenbrillen OEM ODM, Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Mazzucchelli-Acetat-Sonnenbrillen, Lieferant quadratischer Sonnenbrillen mit gerader Oberkante, kompakte eckige Acetat-Sonnenbrillen OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

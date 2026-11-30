@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Lüks Titanyum Güneş Gözlükleri | Premium Üretim Ortağı"
-seoDescription: "Ultra hafif titanyum güneş gözlükleri ve dayanıklı naylon lenslerle markanızı yükseltin. 300 MOQ ile tam OEM/ODM özelleştirmesi mevcuttur."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, premium özel etiket gözlük, toptan titanyum çerçeveler, Çin lüks gözlük fabrikası, özel güneş gözlüğü tedarikçisi, premium gözlük üretimi, özelleştirilebilir titanyum güneş gözlüğü"
+seoTitle: "Özel üretim Titanyum Ön Barlı Güneş Gözlüğü OEM Üreticisi | KJS-012"
+seoDescription: "Tabanca grisi veya gümüş renkli geniş dokulu ön barlı titanyum dikdörtgen güneş gözlükleri; bar genişliğini ve lens oranlarını OEM için geliştiriyoruz, 300 çift/modelden."
+seoKeywords: "dikdörtgen titanyum ön barlı güneş gözlüğü, ön barlı güneş gözlüğü üreticisi, özel etiket ön barlı güneş gözlüğü OEM, ön barlı güneş gözlüğü geliştirme, naylon lensli titanyum güneş gözlüğü fabrikası, titanyum ön bar çerçeve tedariki, OEM titanyum gözlük üretimi"
 ---
 
 ## Özellikler

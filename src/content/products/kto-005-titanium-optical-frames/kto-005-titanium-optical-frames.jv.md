@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-005 Frame Optik Titanium Mewah | Produsen Kustom"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan kanthi frame optik titanium lan asetat mewah sing bisa dikustomisasi. Nawarke dhukungan OEM/ODM lengkap kanthi 300 MOQ kanggo merek global."
-seoKeywords: "produsen frame optik titanium, kacamata asetat titanium kustom, frame optik label pribadi mewah, grosir kacamata mewah China, produksi frame optik kustom, pabrik kacamata OEM China, supplier frame optik premium, frame titanium kustom"
+seoTitle: "Produsen Frame Optik Kotak Ndhuwur Rata Asetat Titanium Pesenan OEM | KTO-005"
+seoDescription: "Frame optik kotak ndhuwur rata saka asetat lan titanium kanthi sisih ndhuwur pola; kembangkan geometri ngarep lan campuran werna kanggo produksi OEM wiwit 300 pasang/model."
+seoKeywords: "frame optik kotak ndhuwur rata titanium, produsen frame asetat titanium pesenan, frame optik kotak merek dhewe, pangembangan frame optik OEM ODM, supplier frame optik asetat titanium, produsen kacamata pesenan, pabrik frame optik asetat"
 ---
 
 ## Fitur

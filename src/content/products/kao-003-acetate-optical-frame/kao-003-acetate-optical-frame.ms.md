@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Bingkai Asetat Zebra/Corak Tortoiseshell | Kilang Tersuai"
-seoDescription: "Dapatkan bingkai optik asetat Mazzucchelli corak zebra atau corak tortoiseshell dengan engsel 7 ruas. Warna dan logo logam tersuai OEM/ODM bermula 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat corak zebra, bingkai optik OEM tersuai corak tortoiseshell, cermin mata asetat Mazzucchelli bercorak di China, bingkai optik pereka label peribadi, borong cermin mata asetat untuk butik, cermin mata optik dengan logo logam tersuai, bingkai optik dengan engsel rivet berbilang ruas, kilang bingkai optik asetat China"
+seoTitle: "Kilang OEM Bingkai Asetat Atas Rata Tersuai | KAO-003"
+seoDescription: "Pembuatan OEM tempahan khas bingkai cermin mata asetat Mazzucchelli berbingkai tebal dan atas rata, disesuaikan dengan keperluan reka bentuk serta penjenamaan; 300 pasang/model."
+seoKeywords: "pengeluar bingkai asetat tersuai, bingkai cermin mata atas rata, kilang OEM bingkai cermin mata, bingkai asetat Mazzucchelli, bingkai optik tebal, pembuatan bingkai jenama sendiri, pembuatan cermin mata tempahan khas, cermin mata asetat ODM"
 ---
 
 ## Ciri-ciri Utama

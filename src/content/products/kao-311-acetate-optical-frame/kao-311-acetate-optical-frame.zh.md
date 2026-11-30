@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-311 复古奢华板材光学镜架 | 专业代工厂商"
-seoDescription: "使用 KAO-311 复古奢华板材光学镜架提升您的私有品牌组合。采用 马祖凯利 板材和 4+3 桶状铰链。300件起订 OEM。"
-seoKeywords: "板材光学镜架制造商, 定制 OEM 眼镜, 奢华私有品牌镜架, 定制板材光学眼镜, 中国眼镜工厂, 优质眼镜供应商, 批发板材镜架, 中国光学生产"
+seoTitle: "定制猫眼板材光学镜架制造商 | KAO-311"
+seoDescription: "猫眼马祖凯利（Mazzucchelli）板材光学镜架，外眼角上扬。按OEM/ODM需求调整配色与镜框宽度；300付/款。"
+seoKeywords: "马祖凯利板材光学镜架, 猫眼板材眼镜架, 猫眼镜架定制制造商, 自有品牌板材镜架ODM, 板材眼镜工厂, 猫眼光学镜架OEM供应商, 猫眼镜架配色开发"
 ---
 
 ## 特点

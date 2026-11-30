@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-009 Luxury Acetate & Titanium Sunglasses | Custom Factory"
-seoDescription: "Elevate your eyewear portfolio with our luxury acetate and titanium sunglasses. Offering full OEM/ODM customization services and flexible 300 MOQ options."
-seoKeywords: "custom titanium sunglasses manufacturer, luxury acetate eyewear OEM, bespoke wholesale sunglasses, Chinese eyewear production factory, premium private label eyewear, customizable titanium frames, boutique fashion eyewear supplier"
+seoTitle: "Bold Square Acetate Titanium Sunglasses OEM Manufacturer | KJS-009"
+seoDescription: "Bold square sunglasses with an acetate front, titanium temples and nylon lenses. Tailor the thick-rim profile and black-gold finish for OEM; minimum 300 pairs/model."
+seoKeywords: "bold square acetate titanium sunglasses, square sunglasses manufacturer, private label acetate titanium sunglasses OEM, thick-rim square sunglass development, nylon lens acetate titanium sunglasses factory, acetate titanium frame sourcing, custom acetate titanium eyewear manufacturing"
 ---
 
 ## Technical Features

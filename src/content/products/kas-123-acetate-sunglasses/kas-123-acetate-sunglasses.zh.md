@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 活力时尚醋酸纤维太阳镜 | 中国定制工厂"
-seoDescription: "与领先的定制制造商合作，生产鲜艳的 KAS-123 醋酸纤维太阳镜。我们专注于奢侈品牌的 OEM/ODM 服务，起订量 300 付，支持全方位定制。"
-seoKeywords: "醋酸纤维太阳镜制造商, 定制 OEM 眼镜, 奢侈品自有品牌太阳镜, 批发醋酸纤维镜框, 中国眼镜工厂, 活力时尚太阳镜 OEM, 优质眼镜供应商, 中国太阳镜生产"
+seoTitle: "定制平顶方形板材太阳镜OEM工厂 | KAS-123"
+seoDescription: "平顶方形板材太阳镜，板材可指定Mazzucchelli（马祖凯利）、JIMEI或JINYU。按OEM需求开发方正的上框线条，并选择镜片色调；300付/款起订。"
+seoKeywords: "方形板材太阳镜制造商, 平顶板材太阳镜工厂, 板材太阳镜自有品牌OEM, 马祖凯利板材太阳镜供应商, 方形太阳镜OEM ODM, 定制板材太阳镜开发, 定制太阳镜制造商"
 ---
 
 ## 特点

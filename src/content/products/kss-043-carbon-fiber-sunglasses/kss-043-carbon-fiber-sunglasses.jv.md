@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-043 Kacamata Hitam Serat Karbon Mewah Klasik | Pabrik OEM"
-seoDescription: "Partner karo pabrik China sing unggul kanggo kacamata hitam serat karbon mewah KSS-043. Bingkai entheng kanthi kekuatan dhuwur kanthi 200 MOQ. Pakar OEM / ODM kanggo merek."
-seoKeywords: "produsen kacamata hitam serat karbon, grosir kacamata hitam KSS-043, kacamata serat karbon kustom China, pabrik kacamata hitam label pribadi, bingkai karbon mewah OEM, supplier kacamata hitam kelas atas, kacamata kelas aeroangkasa ODM, kacamata karbon kualitas ekspor"
+seoTitle: "Produsen kacamata hitam serat karbon kanthi ndhuwur kandel kustom | KSS-043"
+seoDescription: "Kacamata hitam saka serat karbon kanthi ndhuwur kandel lan rim ngisor tipis; cocogake proporsi ngarep lan finishing karbon kanggo label pribadi, wiwit 200 pasang/model."
+seoKeywords: "kacamata hitam ndhuwur kandel serat karbon khusus, produsen kacamata hitam ndhuwur kandel serat karbon, pabrik kacamata hitam serat karbon OEM, kacamata hitam serat karbon label pribadi, panyedhiya kacamata serat karbon OEM/ODM, pangembangan kacamata hitam serat karbon, produsen kacamata hitam ndhuwur kandel"
 ---
 
 ## Fitur

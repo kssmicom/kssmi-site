@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Armações Ópticas de Acetato de Lujo Retro | Parceiro de Produção"
-seoDescription: "Seja parceiro de um fabricante líder de armações ópticas de acetato de alta qualidade. Oferecemos OEM/ODM completo para marcas próprias de luxo com MOQ de 300 peças."
-seoKeywords: "fabricante de armações ópticas de acetato, armações ópticas OEM personalizadas, óculos de marca própria de luxo, fábrica de óculos de acetato chinesa, produção de designers de óculos independentes, fornecedor de armações de acetato sob medida, armações ópticas de moda por atacado, parceiro de produção de óculos na China"
+seoTitle: "Fabricante armações redondas bicolor de acetato sob medida | KAO-320"
+seoDescription: "Armações ópticas redondas bicolor de acetato Mazzucchelli, com borda superior escura e aros havana. Adapte a cor da borda superior e as dimensões para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato bicolor personalizadas, armações ópticas redondas de acetato OEM, armações ópticas de marca própria ODM, fornecedor de armações de grau de acetato havana, dimensões de armação de acetato personalizadas, fábrica de desenvolvimento de óculos de acetato"
 ---
 
 ## Características

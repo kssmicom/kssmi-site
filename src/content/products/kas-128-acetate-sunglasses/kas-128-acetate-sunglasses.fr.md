@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Lunettes Audacieuses en Acétate | Usine Personnalisée"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes audacieuses KAS-128. En acétate Mazzucchelli, MOQ 300 pcs. Personnalisation OEM/ODM complète."
-seoKeywords: "fabricant lunettes acétate premium, lunettes OEM personnalisées KAS-128, lunettes de soleil marque privée luxe, montures acétate gros Chine, production lunettes mode sur mesure, fournisseur acétate Mazzucchelli, usine lunettes Chine OEM, lunettes unisexe personnalisables"
+seoTitle: "Fabricant de lunettes de soleil rectangulaires biseautées en acétate sur mesure | KAS-128"
+seoDescription: "Lunettes de soleil rectangulaires biseautées en acétate Mazzucchelli aux cercles épais et marqués ; associez coloris de monture et teintes des verres nylon en ODM. 300 paires/modèle."
+seoKeywords: "lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rectangles biseautées en acétate, fabricant de lunettes de soleil en acétate rectangles affirmées, usine de lunettes de soleil en acétate sur mesure, lunettes de soleil en acétate marque privée ODM, association des coloris d'acétate et des verres nylon, développement ODM de lunettes de soleil en acétate"
 ---
 
 ## Caractéristiques

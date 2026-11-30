@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Armações ópticas de acetato oliva | Fornecedor atacadista"
-seoDescription: "Para marcas boutique: armações de acetato Mazzucchelli oliva com dobradiças de 7 segmentos. Medidas e logos impressos sob medida OEM/ODM de 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato oliva, armações ópticas OEM Havana, óculos com logotipo impresso personalizado, fornecedor de armações de acetato Mazzucchelli na China, armações de marca própria para marcas boutique, armações ópticas de acetato listrado no atacado, armações ópticas ODM com medidas personalizadas, óculos sob medida para redes de ópticas"
+seoTitle: "Fabricante OEM de armações cat-eye de acetato Mazzucchelli | KAO-305"
+seoDescription: "Armações ópticas cat-eye compactas em acetato Mazzucchelli oliva com linha superior fina. Adapte cores e dimensões para sua linha de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações cat-eye de acetato, fabricante de óculos sob medida, armações de acetato Mazzucchelli, armações ópticas de acetato oliva, óculos de acetato de marca própria, armações ópticas OEM ODM, óculos cat-eye compactos"
 ---
 
 ## Características

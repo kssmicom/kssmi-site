@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-019 Lüks Şık Asetat Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "KAS-019 lüks asetat güneş gözlüğü ile özel marka portföyünüzü yükseltin. Premium Mazzucchelli asetat ve tam OEM/ODM özelleştirme ile 300 MOQ özelliğine sahiptir."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, Çin asetat gözlük fabrikası, ısmarlama asetat çerçeveler, premium güneş gözlüğü tedarikçisi, özelleştirilebilir üniseks güneş gözlüğü, Çin gözlük üretimi"
+seoTitle: "Yuvarlak Mazzucchelli Asetat Güneş Gözlüğü OEM Fabrikası | KAS-019"
+seoDescription: "Kalın Mazzucchelli ön panele sahip yuvarlak asetat güneş gözlükleri, naylon lenslerle. OEM için asetat rengi ve lens tonu geliştirin; 300 çift/model."
+seoKeywords: "Mazzucchelli yuvarlak asetat güneş gözlüğü üreticisi, özel yuvarlak asetat güneş gözlüğü, yuvarlak asetat güneş gözlüğü OEM, özel markalı yuvarlak güneş gözlüğü tedarikçisi, kalın çerçeveli asetat güneş gözlüğü fabrikası, yuvarlak güneş gözlüğü ODM geliştirme, özel asetat gözlük üreticisi"
 ---
 
 ## Özellikler

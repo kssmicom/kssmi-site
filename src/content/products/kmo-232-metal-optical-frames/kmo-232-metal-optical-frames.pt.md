@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Armações Ópticas de Metal Clássicas de Luxo | Fábrica"
-seoDescription: "Eleve sua linha de marca própria com nossas armações ópticas de metal premium com dobradiças 2+1. Personalização OEM/ODM completa com MOQ de 300."
-seoKeywords: "fabricante de armações ópticas de metal, óculos OEM personalizados, óculos de marca própria de luxo, armações de metal no atacado, fábrica chinesa de óculos sob medida, fornecedor de marcas premium, armações ópticas personalizáveis"
+seoTitle: "Fabricante de armações ópticas para marca própria | KMO-232"
+seoDescription: "Armações ópticas com hastes finas de metal, produzidas com sua marca e adaptação de tamanho e ajuste; mínimo 300 pares/modelo."
+seoKeywords: "armações ópticas, fabricante de armações sob medida, armações ópticas de marca própria, armações ópticas OEM ODM, fornecedor de armações ovais, fabricante de óculos sob medida, fábrica de armações ópticas"
 ---
 
 ## Características

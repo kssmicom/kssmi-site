@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produsen Frame Optik Logam Tanpa Rim Mewah KRO-203 | OEM"
-seoDescription: "Pesen frame optik tanpa rim KRO-203 premium saka pabrik kacamata terkemuka ing China. Nampilake engsel pegas fleksibel lan 300 MOQ kanggo merek OEM/ODM."
-seoKeywords: "produsen frame optik tanpa rim, kacamata logam kustom OEM, grosir kacamata tanpa rim China, frame optik label pribadi, pabrik kacamata logam premium, pemasok frame KRO-203"
+seoTitle: "Pabrik OEM frame tanpa rim kotak lembut | KRO-203"
+seoDescription: "Frame optik logam tanpa rim kanthi lensa wangun kotak lembut lan ngarep mbukak. Setel wangun lensa lan lapisan kanggo label pribadi; paling sithik 300 pasang/model."
+seoKeywords: "frame optik logam tanpa rim, produsen frame optik pesenan, frame kacamata logam label pribadi, frame tanpa rim kotak lembut OEM, pemasok frame optik OEM ODM, pabrik frame optik pesenan, produsen frame kacamata tanpa rim"
 ---
 
 ## Fitur

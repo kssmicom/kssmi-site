@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche KMO-016 in Metallo e Acetato | Fabbrica Custom"
-seoDescription: "Migliora la tua collezione di occhiali con le montature ibride KMO-016 in metallo e acetato. Dotate di cerniere 4+3 e color-blocking. OEM/ODM personalizzato con 300 MOQ."
-seoKeywords: "montature ottiche metallo acetato, montature ottiche personalizzate, produttore OEM occhiali, fabbrica montature ottiche Cina, marchi occhiali private label, montature ottiche all'ingrosso, produzione occhiali personalizzabile, montature metallo ibride ingrosso"
+seoTitle: "Produttore ODM di Montature Ottiche Tonde in Metallo e Acetato | KMO-016"
+seoDescription: "Montature ottiche tonde in metallo con aste in acetato a blocchi di colore, realizzate secondo le specifiche OEM come design ibrido metallo-acetato, minimo 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in metallo e acetato, montature ottiche tonde su misura OEM, montature in metallo e acetato a marchio proprio, fabbrica di montature ottiche in metallo e acetato, fornitore di montature tonde in metallo, sviluppo di montature ottiche ibride, produttore di montature per occhiali su misura"
 ---
 ## Caratteristiche
 

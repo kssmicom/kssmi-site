@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Unisex Klasik KAS-324 | Produsen Pesanan"
-seoDescription: "Mitra karo produsen kustom utama kanggo kacamata hitam asetat KAS-324. Frame Mazzucchelli kanthi warna manteb kanthi MOQ 300 kanggo butik desainer independen."
-seoKeywords: "kacamata hitam asetat premium, gaya kacamata asetat fesyen, produsen kacamata OEM, pabrik kacamata China, merek kacamata mewah, frame asetat grosir, produksi kacamata hitam kustomisasi, produsen kacamata pesanan"
+seoTitle: "Pabrik OEM Kacamata Hitam Asetat Kotak Mazzucchelli | KAS-324"
+seoDescription: "Kacamata hitam kotak kandel saka asetat Mazzucchelli, siap kanggo produksi label pribadi kanthi warna rangka dicocogake karo panjaluk sampeyan; 300 pasang/model."
+seoKeywords: "kacamata hitam asetat kotak Mazzucchelli, kacamata hitam asetat kotak khusus, kacamata hitam asetat label pribadi, pabrik OEM kacamata hitam kotak, lensa kacamata hitam nilon khusus, pemasok kacamata asetat, warna asetat khusus"
 ---
 
 ## Fitur

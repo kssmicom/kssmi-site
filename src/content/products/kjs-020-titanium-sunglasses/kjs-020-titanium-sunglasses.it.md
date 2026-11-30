@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-020 Occhiali da Sole Lusso in Acetato e Titanio | Produttore OEM"
-seoDescription: "Eleva il tuo marchio con occhiali da sole premium in acetato e titanio aerospaziale. Offriamo personalizzazione OEM/ODM completa e lenti in nylon con basso MOQ di 300."
-seoKeywords: "produttore occhiali da sole in acetato e titanio, occhiali di lusso personalizzati OEM, occhiali da sole in titanio private label, fornitore di montature premium all'ingrosso, fabbrica cinese di occhiali personalizzati, produzione di occhiali da sole su misura, OEM di occhiali per case di moda di lusso"
+seoTitle: "Produttore OEM occhiali da sole oversize acetato e titanio | KJS-020"
+seoDescription: "Occhiali da sole oversize quadrati in acetato con aste in titanio, pronti per adattare larghezza del cerchio e calzata al tuo marchio. OEM/ODM da 300 paia/modello."
+seoKeywords: "occhiali da sole oversize quadrati in acetato, produttore di occhiali da sole oversize su richiesta, occhiali da sole acetato titanio OEM, occhiali da sole oversize private label, fabbrica di occhiali da sole oversize, produzione OEM ODM di occhiali da sole oversize, fornitore di occhiali da sole in acetato di lusso"
 ---
 
 ## Caratteristiche

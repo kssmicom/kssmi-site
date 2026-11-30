@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Óculos de Sol de Metal de Luxo Personalizados | Fabricante"
-seoDescription: "Procurando óculos de luxo sob medida? Faça parceria com nossa fábrica premium para óculos de sol de metal elegantes com eletrodeposição iônica. OEM/ODM desde 300."
-seoKeywords: "fabricante de óculos de sol de metal de luxo, óculos oem personalizados china, fábrica de armações de metal sob medida, fornecedor de óculos de sol de marca própria, produção de óculos de boutique por atacado"
+seoTitle: "Fábrica OEM de Óculos de Sol sem Armação de Marca Própria | KJS-024"
+seoDescription: "Óculos de sol de metal sem armação com hastes esculpidas em tom dourado, desenvolvidos via ODM para linhas de marca própria de design escultural, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de metal sem armação, óculos de sol sem armação OEM personalizados, fábrica de óculos de sol de metal de marca própria, fornecedor de óculos de sol sem armação, desenvolvimento do design de óculos de sol de metal, óculos de sol com hastes esculpidas OEM, fábrica de óculos de sol de metal personalizados"
 ---
 
 ## Características

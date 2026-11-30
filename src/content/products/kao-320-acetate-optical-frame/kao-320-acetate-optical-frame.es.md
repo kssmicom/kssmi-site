@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Monturas Ópticas de Acetato de Lujo Retro | Socio de Producción"
-seoDescription: "Asóciese con un fabricante líder de monturas ópticas de acetato de alta calidad. Ofrecemos OEM/ODM completo para marcas privadas de lujo con un MOQ de 300 unidades."
-seoKeywords: "fabricante de monturas ópticas de acetato, monturas ópticas OEM personalizadas, gafas de marca propia de lujo, fábrica de gafas de acetato de China, producción de diseñadores de gafas independientes, proveedor de monturas de acetato a medida, monturas ópticas de moda al por mayor, socio de producción de gafas en China"
+seoTitle: "Fabricante monturas redondas bicolor de acetato a medida | KAO-320"
+seoDescription: "Monturas ópticas redondas bicolor de acetato Mazzucchelli, borde superior oscuro y aros habana. Adapta el tono del borde superior y las medidas para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas de acetato bicolor personalizadas, monturas ópticas redondas de acetato OEM, monturas ópticas de marca privada ODM, proveedor de monturas de vista de acetato habana, dimensiones de montura de acetato personalizadas, fábrica de desarrollo de gafas de acetato"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-030 Luxury Carbon Fiber Optical Frame | OEM Manufacturer"
-seoDescription: "Order custom KSO-030 carbon fiber optical frames from a leading factory. Aerospace-grade strength with wood grain textures, 200 MOQ for private label OEM/ODM."
-seoKeywords: "carbon fiber optical frame manufacturer, custom carbon fiber eyewear China, private label optical frames OEM, wholesale luxury carbon fiber frames, KSO-030 carbon fiber frame factory, titanium carbon fiber eyewear supplier, premium optical frames ODM customization, export quality carbon fiber eyewear"
+seoTitle: "Custom Metal Brow Bar Carbon Fiber Optical Frames OEM Factory | KSO-030"
+seoDescription: "Rectangular carbon fiber optical frames with a metal brow bar and slim temples; refine the frame proportions and fit for ODM projects from 200 pairs/model."
+seoKeywords: "custom metal brow bar optical frames, rectangular carbon fiber frames manufacturer, carbon fiber optical frames factory, private label rectangular optical frames, titanium temple carbon fiber eyewear OEM, custom carbon fiber eyeglass frames, ODM carbon fiber optical frames development"
 ---
 
 ## Technical Features

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Kacamata Hitam Asetat Unisex Klasik | Produsen Kustom"
-seoDescription: "Mitra karo produsen utama kanggo kacamata hitam asetat KAS-311. Nampilake frame Mazzucchelli lan engsel 4+3 barrel. Dhukungan OEM/ODM lengkap kanthi 300 MOQ."
-seoKeywords: "produsen kacamata hitam asetat, kacamata unisex kustom, frame asetat Mazzucchelli, pabrik kacamata China, grosir kacamata hitam asetat, kacamata label pribadi mewah, produksi kacamata hitam kustom, supplier kacamata premium"
+seoTitle: "Pabrik Kacamata Hitam Asetat Persegi Mata Kucing Kustom | KAS-311"
+seoDescription: "Kacamata hitam persegi mata kucing saka asetat Mazzucchelli, diprodhuksi miturut label pribadi kanthi pinggiran ndhuwur rata amba lan lensa persegi, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat persegi mata kucing, kacamata hitam persegi mata kucing kustom OEM, pemasok kacamata hitam asetat Mazzucchelli, kacamata hitam mata kucing label pribadi, pemasok kacamata hitam asetat pinggiran ndhuwur rata, pangembangan kacamata hitam asetat ODM, produsen kacamata hitam asetat kustom"
 ---
 
 ## Fitur

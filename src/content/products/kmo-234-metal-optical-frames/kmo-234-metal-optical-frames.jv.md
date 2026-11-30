@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Mewah KMO-234 | Produsen Kacamata Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame optik logam mewah KMO-234. Finishing ion-plated premium nganggo engsel 2+1. MOQ 300 kanthi OEM/ODM lengkap."
-seoKeywords: "frame optik logam, produsen kacamata OEM, pabrik frame optik China, desainer busana mewah, grosir kacamata label pribadi, frame logam sing bisa dikustomisasi, mitra produksi kacamata, frame optik pesenan"
+seoTitle: "Produsen Frame Optik Logam Browline Pesenan | KMO-234"
+seoDescription: "Frame optik logam browline kanthi bar ndhuwur sing katon lan lapisan ion semi-matte. Setel lapisan lan ukuran kanggo proyek OEM; wiwit 300 pasang/model."
+seoKeywords: "frame optik logam browline, produsen frame browline kustom, frame optik label pribadi, frame optik OEM ODM, pemasok frame logam semi-matte, produsen kacamata pesenan, pabrik frame optik logam"
 ---
 
 ## Fitur

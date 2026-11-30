@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Cermin Mata Hitam Asetat Unisex Retro | Kilang Tersuai"
-seoDescription: "Rakan kongsi dengan kilang terkemuka China untuk cermin mata hitam asetat KAS-308. Bahan Mazzucchelli premium dengan penyesuaian OEM/ODM penuh dan MOQ 300 unit yang fleksibel."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, cermin mata label peribadi mewah, kilang bingkai asetat China, borong cermin mata hitam unisex retro, pembekal cermin mata hitam premium, pengeluaran kacamata boleh suai, pengeluaran kacamata China"
+seoTitle: "Pengilang Cermin Mata Hitam Asetat Segi Empat Label Peribadi | KAS-308"
+seoDescription: "Cermin mata hitam segi empat daripada asetat Mazzucchelli, dihasilkan mengikut spesifikasi OEM dengan rim atas lurus dan tangkai asetat, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat segi empat, cermin mata hitam asetat segi empat tersuai OEM, pengilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam segi empat label peribadi, pembekal cermin mata hitam asetat segi empat lebar, reka bentuk cermin mata hitam asetat ODM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 大胆中性醋酸纤维太阳镜 | 定制生产厂家"
-seoDescription: "使用 KAS-302 大胆中性醋酸纤维太阳镜提升您的自有品牌系列。选用优质 马祖凯利 板材，提供 OEM/ODM 定制，起订量 300 付。"
-seoKeywords: "醋酸纤维太阳镜, 中性太阳镜, 眼镜厂家, 中国眼镜工厂, 奢侈时尚品牌, 自有品牌眼镜, 定制眼镜生产, OEM 太阳镜供应商"
+seoTitle: "Mazzucchelli板材醒目椭圆太阳镜OEM工厂 | KAS-302"
+seoDescription: "造型醒目的椭圆板材太阳镜，上框线条隆起，采用Mazzucchelli（马祖凯利）板材。按自有品牌需求调整中性版型与尼龙镜片色调；300付/款起订。"
+seoKeywords: "椭圆板材太阳镜定制制造商, 中性板材太阳镜OEM ODM, 自有品牌板材太阳镜, 马祖凯利板材太阳镜工厂, 醒目椭圆板材太阳镜供应商, 宽版板材太阳镜OEM, 板材太阳镜定制制造商"
 ---
 
 ## 特点

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe en Fibre de Carbone KSS-031 | Usine OEM de Gros"
-seoDescription: "KSS-031 : Lunettes de soleil premium en fibre de carbone de qualité aérospatiale avec précision CNC et charnières à 2+1 barillet. Services OEM/ODM experts. MOQ 200."
-seoKeywords: "fabricant lunettes de soleil fibre de carbone, lunettes de soleil OEM personnalisées Chine, montures fibre de carbone en gros, fournisseur lunettes marque blanche, usine lunettes de soleil de luxe, lunettes fibre de carbone CNC, fabricant lunettes B2B, export lunettes OEM"
+seoTitle: "Usine de OEM Lunettes de soleil rondes à double pont en carbone sur mesure | KSS-031"
+seoDescription: "Lunettes de soleil arrondies en fibre de carbone à double pont ; développez la finition du tissage et l'ajustement pour des projets ODM, dès 200 paires/modèle."
+seoKeywords: "lunettes de soleil rondes à double pont en carbone sur mesure, lunettes de soleil arrondies à double pont en carbone, fabricant de lunettes de soleil en carbone, lunettes de soleil en carbone en marque privée, développement OEM/ODM de lunettes de soleil en carbone, usine OEM de lunettes de soleil à double pont, fournisseur de lunettes en carbone sur mesure"
 ---
 
 ## Caractéristiques

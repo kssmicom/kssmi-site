@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-004 Luxus-Titan & Acetat Brillenfassungen | Großhandelslieferant"
-seoDescription: "Luxuriöse Brillenfassungen aus Titan und Acetat mit Ionenbeschichtung und 3-Zylinder-Scharnieren. Vollständige OEM/ODM-Anpassung für Eigenmarken mit einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Titan Brillenfassungen, Brillenfassungs-Hersteller, chinesischer Brillenhersteller, Luxus-Brillenmarken, Eigenmarken-Brillenfassungen, maßgeschneiderte Brillenhersteller, Titan Brillenfabrik"
+seoTitle: "OEM-Hersteller runder Titan-Acetat-Brillenfassungen nach Maß | KTO-004"
+seoDescription: "Runde Brillenfassungen aus Titan und Acetat mit klassischer Acetatfront; passen Sie Fronttiefe, Passform und Farben für die Eigenmarkenfertigung an; 300 Paar/Modell."
+seoKeywords: "runde Brillenfassungen aus Titan und Acetat, Hersteller von Titan-Brillenfassungen nach Maß, Acetatbrillen für Eigenmarken, OEM ODM Brillenfassungsentwicklung, Lieferant von Titan-Brillenfassungen, Hersteller maßgefertigter Brillen, Fabrik für Acetat-Brillenfassungen"
 ---
 
 ## Eigenschaften

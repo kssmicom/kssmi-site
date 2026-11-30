@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-305 Classic Retro Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable KAS-305 classic retro acetate sunglasses. Premium Mazzucchelli acetate, 300 MOQ, and OEM/ODM support."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, Mazzucchelli acetate frames wholesale, China eyewear production, luxury private label sunglasses, customizable acetate eyewear, Chinese custom glasses factory, bespoke sunglasses manufacturer"
+seoTitle: "Private Label Cat-Eye Acetate Sunglasses OEM Factory | KAS-305"
+seoDescription: "Cat-eye acetate sunglasses with upswept outer corners in Mazzucchelli acetate. Develop the retro silhouette and lens tint for private label; 300 pairs/model."
+seoKeywords: "custom cat-eye acetate sunglasses manufacturer, OEM ODM cat-eye acetate sunglasses, private label cat-eye sunglasses, Mazzucchelli acetate sunglasses factory, upswept cat-eye acetate sunglass supplier, nylon lens cat-eye sunglasses OEM, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

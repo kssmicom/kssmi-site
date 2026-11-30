@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato de Luxo Retrô KAO-311 | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com as armações ópticas de acetato de luxo retrô KAO-311. Com acetato Mazzucchelli e dobradiças 4+3 barrel. MOQ 300 OEM."
-seoKeywords: "fabricante de armações ópticas de acetato, óculos OEM personalizados, armações de marca própria de luxo, óculos ópticos de acetato sob medida, fábrica de óculos na China, fornecedor de óculos premium, armações de acetato atacado, produção óptica chinesa"
+seoTitle: "Fabricante de armações cat-eye de acetato sob medida | KAO-311"
+seoDescription: "Armações ópticas gatinho em acetato Mazzucchelli com sobrancelha externa elevada. Adapte combinações de cor e larguras para OEM/ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas em acetato Mazzucchelli, armações gatinho em acetato, fabricante de armações gatinho personalizadas, armações em acetato marca própria ODM, fábrica de óculos em acetato, fornecedor OEM de armações gatinho, desenvolvimento de cor para armações gatinho"
 ---
 
 ## Características

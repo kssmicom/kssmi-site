@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Premium Unisex KAS-110 | Pabrik Kustom"
-seoDescription: "Kerja bareng karo pabrik China sing unggul kanggo kacamata asetat KAS-110. Produksi OEM/ODM kelas dhuwur kanggo merek fashion kanthi 300 MOQ. Dhukungan logo kustom lengkap."
-seoKeywords: "produsen kacamata asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, bingkai asetat grosir, pabrik kacamata China, kacamata hitam fashion ODM, supplier kacamata premium, produksi kacamata asetat pesanan"
+seoTitle: "Produsen Kacamata Hitam Oval Asetat Wangun Relief Pesenan | KAS-110"
+seoDescription: "Kacamata hitam oval wangun relief saka asetat Mazzucchelli kanthi pinggir njaba bergaris; pangembangan OEM miturut warna lan motif bulus jambon, 300 pasang/model."
+seoKeywords: "pabrikan kacamata hitam asetat Mazzucchelli, kacamata hitam oval asetat OEM, pabrik kacamata hitam asetat label pribadi, kacamata hitam asetat warna kustom, pemasok kacamata oval wangun reliefan, pabrikan kacamata OEM, kacamata hitam asetat kura-kura jambon"
 ---
 
 ## Fitur

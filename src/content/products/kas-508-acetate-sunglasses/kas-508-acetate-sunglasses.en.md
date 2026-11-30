@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 Stylish Unisex Acetate Sunglasses | Custom Factory"
-seoDescription: "Acetate sunglasses built on certified Mazzucchelli, JIMEI, JINYU material. Full OEM & ODM, eight logo methods, 300 MOQ. Ideal for private label and boutique brands."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM acetate sunglasses, private label acetate eyewear, wholesale acetate sunglasses China, Chinese acetate eyewear factory, boutique sunglasses ODM supplier, customizable acetate sunglasses, bespoke fashion sunglasses production"
+seoTitle: "Mazzucchelli Round Acetate Sunglasses OEM Factory | KAS-508"
+seoDescription: "Round acetate sunglasses in Mazzucchelli, JIMEI or JINYU acetate; develop the round rim and slim temple line for private label, 300 pairs/model minimum."
+seoKeywords: "Mazzucchelli round acetate sunglasses, round acetate sunglass manufacturer, private label acetate sunglasses OEM, custom round sunglasses development, nylon lens acetate sunglasses factory, ODM acetate eyewear manufacturing, round acetate sunglass frames sourcing"
 ---
 
 ## Technical Features

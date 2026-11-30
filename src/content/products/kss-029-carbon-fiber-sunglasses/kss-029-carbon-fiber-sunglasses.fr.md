@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Lunettes de Soleil de Luxe en Fibre de Carbone | Fabricant OEM"
-seoDescription: "Commandez des lunettes de soleil premium KSS-029 en fibre de carbone auprès d'un fabricant OEM leader en Chine. Montures légères et durables avec charnières 2+1 et MOQ de 200 unités."
-seoKeywords: "fabricant lunettes de soleil fibre de carbone, OEM lunettes de luxe, lunettes de soleil marque de distributeur Chine, montures fibre de carbone en gros, lunettes fibre de carbone personnalisées, lunettes qualité export, fournisseur lunettes OEM ODM, lunettes de soleil légères fibre de carbone"
+seoTitle: "Flat-Top Usine de OEM Lunettes de soleil rondes en carbone sur mesure | KSS-029"
+seoDescription: "Lunettes de soleil rondes en fibre de carbone à ligne supérieure plate ; choisissez la finition mate, le tissage coloré ou le carbone forgé pour l'OEM, 200 paires/modèle."
+seoKeywords: "Flat-Top lunettes de soleil rondes en carbone sur mesure, fabricant de lunettes de soleil rondes en carbone, usine OEM/ODM de lunettes de soleil en carbone, lunettes de soleil en carbone en marque privée, fournisseur OEM/ODM de lunettes de soleil en carbone, développement de lunettes en carbone, fabricant de lunettes de soleil à barre supérieure plate"
 ---
 
 ## Caractéristiques

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-224 Luxus-Carbonfaser-Brillenfassung | OEM-Hersteller"
-seoDescription: "KSO-224: Luxuriöse Carbonfaser-Brillenfassung mit Titanbügeln und einzigartigem Mahagoni-Finish. 200 MOQ. Premium-OEM/ODM-Anpassung für globale Brillenmarken."
-seoKeywords: "Carbonfaser-Brillenfassungen, maßgeschneiderte Titanbrillen, Luxusbrillenhersteller China, Großhandel Carbonrahmen, OEM Brillenfabrik"
+seoTitle: "OEM-Fabrik für Carbonfaser-Brillenfassungen in Mahagonioptik für Eigenmarken | KSO-224"
+seoDescription: "Rechteckige Brillenfassungen aus Carbonfaser mit Mahagoni-Bergmaserung und Titanbügeln, für Private-Label-Fertigung ab 200 Paar/Modell."
+seoKeywords: "Brillenfassungen aus Carbonfaser in Mahagonioptik, rechteckige Carbonfaser-Brillenfassungen, Carbonfaser-Brillenfassungen mit Holzmaserung, individuelle Brillenfassungen Private Label, Hersteller von Carbonfaser-Brillenfassungen OEM, ODM-Entwicklung von Brillenfassungen, Brillenfassungen mit Titanbügeln"
 ---
 
 ## Eigenschaften

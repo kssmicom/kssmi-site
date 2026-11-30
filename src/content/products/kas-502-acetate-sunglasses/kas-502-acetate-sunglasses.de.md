@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-502 Stilvolle & Trendy Acetat-Sonnenbrille | Custom Fabrik"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der anpassbaren stilvollen Acetat-Sonnenbrille KAS-502. Premium Mazzucchelli-Rahmen, 300 MOQ und voller OEM/ODM-Support."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, Custom OEM Sonnenbrillen, Luxus Private Label Brillen, Acetat-Rahmen Großhandel, chinesische Brillenfabrik, stilvolle Unisex-Sonnenbrille, Premium-Brillenproduktion, anpassbare Acetat-Brillen"
+seoTitle: "Private-Label-Fabrik für schmale ovale Acetat-Sonnenbrillen | KAS-502"
+seoDescription: "Schmale ovale Sonnenbrillen aus Mazzucchelli-Acetat mit Nylonlinsen; wir entwickeln kompakte Silhouette und Farben wie Rosé oder Havanna, ab 300 Paar/Modell."
+seoKeywords: "schmale ovale Sonnenbrillen aus Mazzucchelli-Acetat, kundenspezifische schmale ovale Acetat-Sonnenbrillen, Hersteller von Acetat-Sonnenbrillen für Private Label, OEM-Entwicklung von Acetat-Sonnenbrillen, Sonnenbrillenfabrik mit Nylonlinsen, Lieferant kompakter ovaler Sonnenbrillenfassungen, Beschaffung kundenspezifischer Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Gafas de Sol Unisex Clásicas de Metal | Fabricante a Medida"
-seoDescription: "Gafas de sol de metal premium con placado iónico, lentes de nylon personalizables y bisagras de barril 2+1. Diseñadas para marcas de lujo con servicio OEM/ODM completo y MOQ de 300 uds."
-seoKeywords: "gafas de sol de metal personalizables, fabricante de gafas de sol de metal, gafas de metal al por mayor, gafas de marca propia de lujo, fábrica de gafas de sol de metal en China, gafas de sol OEM personalizadas, producción de gafas a medida, proveedor de gafas de sol con placado iónico"
+seoTitle: "OEM/ODM Fabricante de Gafas de Sol Ovaladas de Metal a Medida | KMS-505"
+seoDescription: "Gafas de sol ovaladas clásicas de montura fina con recubrimiento iónico y lentes de nailon tintadas. Elige el color para OEM o marca propia; 300 pares/modelo."
+seoKeywords: "gafas de sol ovaladas de metal a medida, fabricante de gafas de sol de metal, gafas de sol ovaladas de marca propia, fábrica de gafas de sol de metal OEM ODM, proveedor de monturas metálicas con galvanoplastia por iones, fabricante de gafas a medida, fábrica de gafas de sol ovaladas OEM"
 ---
 
 ## Características

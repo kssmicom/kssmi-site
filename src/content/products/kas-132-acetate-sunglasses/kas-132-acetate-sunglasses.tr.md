@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-132 Flat-top Oversize Asetat Güneş Gözlüğü | Özel Tedarikçi"
-seoDescription: "Lüks gözlük hattınızı KAS-132 oversize flat-top asetat güneş gözlükleri ile genişletin. Premium Mazzucchelli çerçeveler, 300 MOQ. Tam OEM/ODM ısmarlama özelleştirme."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel flat-top gözlük, oversize güneş gözlüğü OEM, Mazzucchelli asetat çerçeveler, Çin gözlük fabrikası, lüks özel marka güneş gözlüğü, ısmarlama gözlük üretimi, toptan asetat güneş gözlüğü"
+seoTitle: "Özel üretim düz üstlü Mazzucchelli asetat güneş gözlüğü OEM fabrikası | KAS-132"
+seoDescription: "Büyük boy düz üstlü Mazzucchelli asetat güneş gözlükleri, OEM özel etiket projelerine uyarlanmış, naylon lens seçimi ve 300 çift/model ile."
+seoKeywords: "düz üstlü güneş gözlüğü üreticisi, büyük boy asetat güneş gözlüğü OEM, Mazzucchelli asetat güneş gözlüğü fabrikası, özel düz üstlü güneş gözlüğü, büyük boy özel etiket güneş gözlüğü, asetat güneş gözlüğü tedarikçisi, OEM güneş gözlüğü geliştirme"
 ---
 
 ## Özellikler

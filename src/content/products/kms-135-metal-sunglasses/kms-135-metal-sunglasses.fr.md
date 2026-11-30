@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Lunettes de Soleil en Métal Luxe Moderne | Fournisseur en Gros"
-seoDescription: "Partenaire fabricant professionnel pour lunettes de soleil en métal KMS-135 personnalisables. Design double pont de précision pour marques de luxe avec MOQ de 300 pièces."
-seoKeywords: "fabricant lunettes de soleil métal, vente en gros lunettes luxe, production lunettes personnalisables, usine lunettes chinoise, marques lunettes premium, usine lunettes OEM, fournisseur lunettes KMS-135"
+seoTitle: "Usine de OEM lunettes de soleil navigator en métal pour marque propre | KMS-135"
+seoDescription: "Monture navigator en métal aux angles carrés et double pont ; choisissez la teinte du nylon et la finition pour votre marque. Commandes dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil navigator en métal, fabricant de lunettes de soleil navigator sur mesure, lunettes de soleil navigator double pont, lunettes de soleil navigator marque privée OEM, usine de lunettes de soleil navigator en métal, production OEM ODM de lunettes de soleil en métal, lunettes de soleil navigator à verres nylon"
 ---
 
 ## Caractéristiques

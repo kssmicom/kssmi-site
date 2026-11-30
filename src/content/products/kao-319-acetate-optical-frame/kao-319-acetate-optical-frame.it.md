@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-319 Montature Ottiche in Acetato Classico Retrò | Fabbrica Custom"
-seoDescription: "Montature ottiche in acetato Mazzucchelli di alta qualità con cerniere a rivetto 4+3 barrel. Personalizzazione OEM/ODM completa per case di moda di lusso e designer con MOQ 300."
-seoKeywords: "montature ottiche in acetato Mazzucchelli, produttore di occhiali personalizzati, occhiali private label, produzione occhiali Cina, montature personalizzabili, montature ottiche OEM, designer di occhiali indipendenti, occhiali in acetato su misura"
+seoTitle: "Produttore di montature panto in acetato personalizzate | KAO-319"
+seoDescription: "Montature ottiche panto rotonde in acetato Mazzucchelli, JIMEI o JINYU; adattamento di colori e misure per la produzione a marchio privato, 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, produttore di montature panto in acetato, montature da vista panto personalizzate OEM, montature ottiche in acetato a marchio privato, fabbrica di montature panto in acetato, misure personalizzate per montature in acetato, fornitore ODM di occhiali in acetato"
 ---
 
 ## Caratteristiche

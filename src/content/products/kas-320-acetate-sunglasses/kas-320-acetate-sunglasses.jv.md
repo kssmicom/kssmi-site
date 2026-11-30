@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Kacamata Hitam Asetat Unisex Trendy | Produsen Kustom"
-seoDescription: "Partner karo pabrik utama kanggo kacamata hitam asetat KAS-320. Nganggo asetat Mazzucchelli premium lan engsel 4+3 barrel. Full OEM/ODM kanthi MOQ 300. Kustomisasi saiki!"
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, frame asetat Mazzucchelli, pabrik kacamata China, kacamata label pribadi mewah, supplier kacamata hitam fesyen unisex, produksi kacamata kustom, produsen kacamata premium China"
+seoTitle: "Produsen kacamata srengenge panto asetat miturut pesenan | KAS-320"
+seoDescription: "Kacamata srengenge panto bunder saka asetat Mazzucchelli kanthi jembatan dobel. Temtokake lensa nilon kanggo produksi OEM/ODM lan label pribadi; minimal 300 pasang/model."
+seoKeywords: "kacamata srengenge panto asetat, produsen kacamata srengenge asetat miturut pesenan, pabrik kacamata srengenge asetat Mazzucchelli, kacamata srengenge bunder OEM ODM, kacamata srengenge asetat label pribadi, pemasok kacamata srengenge panto miturut pesenan, produksi OEM kacamata asetat"
 ---
 
 ## Fitur

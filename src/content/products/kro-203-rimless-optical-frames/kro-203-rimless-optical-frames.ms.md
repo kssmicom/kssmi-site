@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Pengilang Bingkai Optik Logam Tanpa Rim Mewah KRO-203 | OEM"
-seoDescription: "Pesan bingkai optik tanpa rim KRO-203 premium dari kilang kacamata terkemuka di China. Menampilkan engsel spring fleksibel dan 300 MOQ untuk jenama OEM/ODM."
-seoKeywords: "pengilang bingkai optik tanpa rim, kacamata logam tersuai OEM, borong kacamata tanpa rim China, bingkai optik label peribadi, kilang kacamata logam premium, pembekal bingkai KRO-203"
+seoTitle: "Kilang OEM bingkai tanpa bingkai segi empat lembut | KRO-203"
+seoDescription: "Bingkai optik logam tanpa bingkai dengan kanta segi empat lembut dan hadapan terbuka yang ringan. Tetapkan bentuk kanta dan kemasan untuk label peribadi; 300 pasang/model."
+seoKeywords: "bingkai optik logam tanpa bingkai, pengeluar bingkai optik tersuai, bingkai cermin mata logam label peribadi, bingkai tanpa bingkai segi empat lembut OEM, pembekal bingkai optik OEM ODM, kilang bingkai optik tersuai, pengeluar bingkai cermin mata tanpa bingkai"
 ---
 
 ## Ciri-ciri Utama

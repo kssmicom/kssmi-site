@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-254 Einzigartige Mode-Metallbrillen | Produktionspartner"
-seoDescription: "Partner einer führenden Fabrik für KMO-254 Color-Blocked Metall-Brillenfassungen. Mit Federscharnieren und Metall-Nasenpads. 300 MOQ für vollen OEM-Support."
-seoKeywords: "Metallbrillenhersteller, kundenspezifische Brillenproduktion China, Luxus-Unisex-Brillen, Großhandel für Metallbrillen, chinesische Brillenfabrik, Private Label Brillenhersteller, maßgeschneiderte Metallfassungen OEM, anpassbare Brillenfassungen"
+seoTitle: "Hersteller Sechseckiger Metallfassungen nach Maß | KMO-254"
+seoDescription: "Facettierte sechseckige Metallfassungen mit Farbblock-Front. Passen Sie Front und Finish an Ihre Eigenmarke an; Mindestbestellmenge 300 Paar/Modell."
+seoKeywords: "sechseckige Metallfassungen, Hersteller individueller geometrischer Metallfassungen, sechseckige Brillen für Eigenmarken, metallene Brillenfassungen OEM ODM, Lieferant facettierter Metallfassungen, Hersteller individueller Brillen, Fabrik für kantige Metallfassungen"
 ---
 
 ## Eigenschaften

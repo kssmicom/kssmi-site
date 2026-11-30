@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Fashion em Acetato KAS-103 | Fábrica Custom China"
-seoDescription: "Faça uma parceria com nossa fábrica personalizada para os ousados óculos de sol em acetato KAS-103. Apresentando padrões Mazzucchelli premium e dobradiças 3+2. OEM/ODM profissional com MOQ 300."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol OEM personalizados, eyewear marca própria luxo, armações em acetato atacado, fábrica de óculos na China, óculos de sol fashion OEM, fornecedor de eyewear premium, produção de acetato sob medida"
+seoTitle: "Fabricante de óculos de sol de acetato xadrez sob medida | KAS-103"
+seoDescription: "Óculos de sol retangulares em acetato Mazzucchelli com padrão xadrez; desenvolvimento de cores ODM conforme a sua necessidade. 300 pares/modelo."
+seoKeywords: "óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol de acetato xadrez, óculos de sol retangulares de acetato OEM, fábrica de óculos de sol de acetato personalizados, óculos de sol de acetato marca própria ODM, fornecedor de desenvolvimento de cores em acetato, desenvolvimento de óculos de sol com lentes de nylon"
 ---
 
 ## Características

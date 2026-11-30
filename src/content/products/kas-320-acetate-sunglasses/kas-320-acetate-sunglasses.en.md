@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Trendy Unisex Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier factory for KAS-320 acetate sunglasses. Featuring premium Mazzucchelli acetate and 4+3 barrel hinges. Full OEM/ODM with 300 MOQ. Customize today!"
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, Mazzucchelli acetate frames, Chinese eyewear factory, luxury private label eyewear, unisex fashion sunglasses supplier, bespoke eyewear production, China premium eyewear manufacturer"
+seoTitle: "Custom Round Panto Acetate Sunglasses Manufacturer | KAS-320"
+seoDescription: "Round panto Mazzucchelli acetate sunglasses with a double bridge. Specify nylon lenses for OEM/ODM and private-label production; 300 pairs/model minimum."
+seoKeywords: "round panto acetate sunglasses, custom acetate sunglasses manufacturer, Mazzucchelli acetate sunglasses factory, OEM ODM round sunglasses, private label acetate sunglasses, custom panto sunglasses supplier, acetate eyewear OEM manufacturing"
 ---
 
 ## Technical Features

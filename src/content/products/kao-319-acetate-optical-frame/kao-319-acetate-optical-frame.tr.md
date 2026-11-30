@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-319 Klasik Retro Asetat Optik Çerçeveler | Özel Fabrika"
-seoDescription: "4+3 barrel perçin menteşeli yüksek kaliteli Mazzucchelli asetat optik çerçeveler. Lüks moda evleri ve tasarımcılar için 300 MOQ ile tam OEM/ODM özelleştirme."
-seoKeywords: "Mazzucchelli asetat optik çerçeveler, özel gözlük üreticisi, özel markalı gözlük, Çin gözlük üretimi, özelleştirilebilir çerçeveler, optik çerçeve OEM, bağımsız gözlük tasarımcıları, ısmarlama asetat gözlük"
+seoTitle: "Özel Panto Asetat Optik Çerçeve Üreticisi | KAO-319"
+seoDescription: "Yuvarlak panto asetat optik çerçeveler; Mazzucchelli, JIMEI veya JINYU asetatı ile renkleri ve ölçüleri özel etiket üretimi için uyarlayın, 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeveler, panto asetat çerçeve üreticisi, özel panto gözlük çerçeveleri OEM, özel etiket asetat optik çerçeveler, Çin panto asetat çerçeve fabrikası, özel asetat çerçeve ölçüleri, asetat gözlük ODM tedarikçisi"
 ---
 
 ## Özellikler

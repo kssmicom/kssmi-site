@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-030 Gafas de Sol de Lujo en Fibra de Carbono | Fabricante OEM & ODM"
-seoDescription: "El KSS-030 es un marco de fibra de carbono premium para marcas de gafas de lujo. Personalización OEM & ODM completa con 200 MOQ. Socio de una fábrica de exportación china líder."
-seoKeywords: "fabricante de gafas de sol de fibra de carbono, gafas de sol OEM personalizadas, gafas de marca propia China, marcos de fibra de carbono al por mayor, proveedor de gafas de sol de lujo"
+seoTitle: "Fabricante OEM de gafas de sol de fibra de carbono cuadradas de esquinas redondeadas para marca propia | KSS-030"
+seoDescription: "Gafas de sol cuadradas de líneas suaves en fibra de carbono con ceja elevada; ajusta el calce y el acabado para marca privada, 200 pares/modelo."
+seoKeywords: "gafas de sol cuadradas suaves de carbono personalizadas, fabricante de gafas de sol cuadradas de carbono, fábrica OEM de gafas de sol de carbono, gafas de sol cuadradas de marca privada, proveedor OEM/ODM de gafas de carbono, desarrollo de gafas de sol de carbono, fábrica de gafas de sol cuadradas de carbono personalizadas"
 ---
 
 ## Características

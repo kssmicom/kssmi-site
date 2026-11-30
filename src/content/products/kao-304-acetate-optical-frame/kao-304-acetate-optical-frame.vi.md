@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Gọng kính axetat sọc | Nhà sản xuất theo yêu cầu"
-seoDescription: "Đặt gọng kính quang học axetat Mazzucchelli sọc với bản lề 7 chấu và kích thước 48-22-145 mm. Tùy chỉnh kích thước và logo kim loại OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat sọc, kính quang học với logo kim loại tùy chỉnh, gọng axetat Mazzucchelli OEM tại Trung Quốc, bán buôn gọng kính quang học vân đồi mồi, gọng kính nhãn hiệu riêng cho nhà thời trang, kính axetat tùy chỉnh kích thước, nhà cung cấp gọng kính quang học bản lề đinh tán, gọng kính quang học ODM cho chuỗi bán lẻ"
+seoTitle: "Xưởng OEM gọng kính axetat chữ nhật nhãn hiệu riêng | KAO-304"
+seoDescription: "Gọng kính quang học chữ nhật mềm mại với tròng rộng và càng kính axetat sọc. Phát triển màu sắc và kích thước gọng theo nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học axetat chữ nhật, nhà sản xuất gọng kính axetat nhãn hiệu riêng, gọng kính quang học OEM ODM, gọng axetat Mazzucchelli, gọng chữ nhật tròng rộng, nhà sản xuất kính mắt theo yêu cầu, phát triển gọng kính axetat"
 ---
 
 ## Đặc điểm

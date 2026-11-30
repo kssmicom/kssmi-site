@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Einzigartige Trendige Luxus-Titanbrillen | Custom Fabrik"
-seoDescription: "Partnern Sie mit einer führenden KSSMI-Fabrik für Premium-Titan-Sonnenbrillen KTS-020. Volle OEM/ODM-Anpassung für High-End-Luxusmarken bei 300 MOQ."
-seoKeywords: "Titan-Sonnenbrillen Hersteller, Custom OEM Sonnenbrillen, Luxus Private Label Brillen, chinesische Titan-Brillenfabrik, Premium-Sonnenbrillen-Lieferant, maßgeschneiderte Titan-Fassungen, China-Brillenproduktion, Großhandel Luxus-Sonnenbrillen"
+seoTitle: "Hersteller von runden Titan-Sonnenbrillen OEM nach Maß | KTS-020"
+seoDescription: "Runde Titan-Sonnenbrillen mit schmalem, unisex Rahmen und Bügel aus Premium-Titan, produziert nach OEM-Spezifikation mit Auswahl an Nylon-Gläsern; 300 Paar/Modell."
+seoKeywords: "Hersteller von Titan-Sonnenbrillen, runde Titan-Sonnenbrillen nach Maß, Titan-Sonnenbrillen Private Label, Titan-Sonnenbrillen Fabrik OEM, ODM-Fertigung von Titan-Brillen, individuelle runde Titan-Sonnenbrillen, Hersteller von Titan-Brillen"
 ---
 
 ## Eigenschaften

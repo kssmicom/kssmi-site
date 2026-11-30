@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Bold Luxury Titanium Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label brand with bold titanium sunglasses. Featuring custom 3+2 barrel hinges and durable ion plating. Full OEM/ODM support with 300 MOQ."
-seoKeywords: "custom titanium sunglasses manufacturer, bespoke OEM eyewear factory, luxury private label sunglasses, wholesale titanium frames, Chinese premium eyewear production, boutique brand eyewear supplier, customizable titanium sunglasses"
+seoTitle: "Custom Flat-Top Titanium Sunglasses Manufacturer | KJS-023"
+seoDescription: "Flat-top titanium sunglasses with a thick gold-tone rim and titanium temples, manufactured to your OEM specification as a private label model, 300 pairs/model."
+seoKeywords: "custom titanium sunglasses manufacturer, flat-top titanium sunglasses OEM, private label titanium sunglasses factory, titanium sunglasses supplier, ODM titanium eyewear development, bold flat-top sunglasses manufacturer, custom metal sunglasses OEM factory"
 ---
 
 ## Technical Features

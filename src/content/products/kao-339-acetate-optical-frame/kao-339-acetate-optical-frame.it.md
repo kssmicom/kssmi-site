@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica in Acetato Classica Retrò KAO-339 | Fornitore Personalizzato"
-seoDescription: "Montature ottiche retro in acetato premium progettate per il branding personalizzato. Realizzate in acetato Mazzucchelli, MOQ di 300 pezzi e produzione B2B OEM/ODM."
-seoKeywords: "produttore montature ottiche in acetato, occhiali in acetato personalizzabili, montature ottiche retrò all'ingrosso, fornitore occhiali private label, fabbrica cinese montature ottiche, occhiali in acetato Mazzucchelli, produzione occhiali su misura, fornitore personalizzato di occhiali in Cina"
+seoTitle: "Produttore OEM di montature quadrate morbide in acetato su misura | KAO-339"
+seoDescription: "Montature quadrate morbide in acetato con frontali spessi e bordo inferiore arrotondato. Sviluppa proporzioni e colore per programmi ODM; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature in acetato quadrate morbide su misura, montature quadrate con frontali spessi OEM, montature in acetato per marchio privato, fornitore di occhiali havana dalla forma quadrata morbida, personalizzazione misure montature in acetato, sviluppo di occhiali in acetato quadrati"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 时尚板材太阳镜 | 定制生产厂家"
-seoDescription: "通过可定制的 KAS-142 奢华板材太阳镜提升您的自有品牌系列。采用马祖凯利板材，起订量 300 付，专为全球时尚品牌打造。"
-seoKeywords: "板材太阳镜, 时尚眼镜制造商, 中国眼镜工厂, 奢侈时尚品牌, 可定制板材镜框, 批发太阳镜, OEM ODM 太阳镜生产"
+seoTitle: "定制长方形板材太阳镜OEM工厂 | KAS-142"
+seoDescription: "长方形马祖凯利（Mazzucchelli）板材太阳镜，面向OEM与自有品牌生产开发，支持尼龙镜片选择，300付/款起订。"
+seoKeywords: "长方形板材太阳镜制造商, 定制板材太阳镜OEM, 马祖凯利板材太阳镜工厂, 自有品牌太阳镜制造商, OEM太阳镜生产, 板材镜框供应商, 定制太阳镜制造商"
 ---
 
 ## 特点

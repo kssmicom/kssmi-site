@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato de Lujo KAS-014 | Fábrica OEM Personalizada"
-seoDescription: "Asóciese con Kssmi, fabricante líder de gafas de sol de acetato de lujo KAS-014. Ofrecemos personalización completa OEM/ODM con un MOQ de 300 unidades para marcas de moda globales."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de lujo personalizadas OEM, fábrica de monturas de acetato china, venta al por mayor de gafas de sol de moda unisex, proveedor de gafas de acetato Mazzucchelli, producción de gafas de sol a medida, marca propia de gafas premium, gafas de sol de acetato personalizables"
+seoTitle: "Fábrica OEM de gafas de sol sin montura en acetato Mazzucchelli | KAS-014"
+seoDescription: "Gafas de sol sin montura con varillas de acetato Mazzucchelli para líneas de marca privada: elija la lámina de acetato y el tono de las lentes. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol sin montura con varillas de acetato OEM, fábrica de gafas de sol sin montura de marca privada, proveedor de gafas de sol sin montura a medida, desarrollo OEM de gafas de sol sin montura, gafas de sol sin montura de acetato ODM, producción de gafas de sol sin montura"
 ---
 
 ## Características

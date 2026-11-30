@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-033 Occhiali da Sole Lusso in Fibra di Carbonio | Produttore OEM"
-seoDescription: "Collabora con un produttore cinese leader per gli occhiali da sole di lusso KSS-033 in fibra di carbonio. Montature aerospaziali ad alta resistenza con MOQ 200 e servizi OEM/ODM completi."
-seoKeywords: "produttore occhiali da sole fibra di carbonio, occhiali da sole OEM personalizzati, occhiali private label Cina, montature fibra di carbonio all'ingrosso, fornitore occhiali da sole lusso, fabbrica occhiali alta resistenza, occhiali qualità export"
+seoTitle: "Fabbrica di Occhiali da sole quadrati a fronte piatta in carbonio su misura | KSS-033"
+seoDescription: "Occhiali da sole quadrati a fronte piatta in carbonio; scegli finitura opaca, lucida o carbonio forgiato e calzata per il private label, 200 paia/modello."
+seoKeywords: "occhiali da sole quadrati a fronte piatta in carbonio personalizzati, produttore di occhiali da sole quadrati a fronte piatta in carbonio, fabbrica di occhiali da sole in carbonio, occhiali da sole a fronte piatta private label, fornitore OEM/ODM di occhiali da sole in carbonio, sviluppo di occhiali da sole in carbonio forgiato, produttore di occhiali da sole in carbonio personalizzati"
 ---
 
 ## Caratteristiche

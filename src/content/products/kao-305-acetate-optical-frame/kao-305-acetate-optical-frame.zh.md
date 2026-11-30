@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 橄榄色板材光学镜架 | 批发供应商"
-seoDescription: "面向精品品牌的橄榄色马祖凯利（Mazzucchelli）板材光学镜架，搭载7牙铰链。OEM/ODM尺寸定制与印刷Logo，300付/款起订。"
-seoKeywords: "橄榄色板材光学镜架制造商, 哈瓦那色OEM光学镜架, 定制印刷Logo眼镜, 中国马祖凯利板材镜架供应商, 精品品牌私有品牌镜架, 条纹板材光学镜架批发, ODM定制尺寸光学镜架, 光学连锁定制眼镜"
+seoTitle: "马祖凯利猫眼板材镜架OEM制造商 | KAO-305"
+seoDescription: "橄榄色马祖凯利（Mazzucchelli）板材的小巧猫眼光学镜架，上框线纤细。可按自有品牌产品线调整配色与尺寸；300付/款。"
+seoKeywords: "猫眼板材镜架制造商, 定制眼镜制造商, 马祖凯利板材镜架, 橄榄色板材光学镜架, 自有品牌板材眼镜, OEM ODM光学镜架, 小巧猫眼眼镜"
 ---
 
 ## 特点

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Occhiali da Sole Lusso Acetato-Metallo | Produttore Su Misura"
-seoDescription: "Elevate il vostro portafoglio private label con occhiali da sole ibridi in acetato e metallo personalizzabili. Offriamo produzione completa OEM e ODM con MOQ 300."
-seoKeywords: "occhiali da sole lusso acetato metallo, produttore occhiali OEM personalizzati, occhiali da sole private label premium, montature moda boutique all'ingrosso, fabbrica occhiali su misura Cina, occhiali da sole ibridi personalizzabili, produzione occhiali da sole Cina"
+seoTitle: "Produttore OEM Occhiali da Sole Tondi Acetato Tartaruga | KMS-117"
+seoDescription: "Cerchi tondi in acetato tartaruga su un ponte e aste in metallo sottili; sviluppate lenti AC o nylon per il vostro private label, da 300 paia/modello."
+seoKeywords: "produttore occhiali da sole tondi in acetato su misura, occhiali da sole in acetato con ponte in metallo, fabbrica occhiali da sole in acetato tartaruga, fornitore occhiali da sole private label, occhiali da sole in metallo OEM ODM, produttore occhiali da sole con lenti in nylon, occhiali da sole in acetato e metallo su misura"
 ---
 
 ## Caratteristiche

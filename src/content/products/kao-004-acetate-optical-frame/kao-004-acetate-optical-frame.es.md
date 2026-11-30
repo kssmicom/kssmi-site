@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Monturas unisex de acetato carey | Fábrica B2B"
-seoDescription: "Para ópticas: monturas de acetato Mazzucchelli con bisagras de 7 segmentos y lentes demo para graduadas. Logos y colores a medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas unisex de acetato carey, monturas ópticas OEM de acetato aptas para lentes graduadas, monturas ópticas personalizadas en China, gafas de marca privada para tiendas concepto, monturas ópticas con bisagras al por mayor, monturas ópticas con logotipo láser personalizado, producción de monturas de acetato Mazzucchelli, monturas ópticas ODM con colores personalizados"
+seoTitle: "Fabricante de monturas ópticas redondas finas de marca propia | KAO-004"
+seoDescription: "Monturas ópticas redondas finas de acetato Mazzucchelli, fabricadas bajo su marca propia con el diseño adaptado a las indicaciones de su marca; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de marca propia, monturas ópticas redondas finas, gafas de acetato Mazzucchelli, fabricante de monturas de gafas a medida, monturas redondas de acetato OEM, fabricación de monturas de marca propia, monturas ópticas ODM, proveedor de monturas ópticas a medida"
 ---
 
 ## Características

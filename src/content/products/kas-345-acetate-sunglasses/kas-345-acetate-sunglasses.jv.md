@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Kacamata Hitam Asetat Unisex Trendi | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat unisex trendi KAS-345. Bahan Mazzucchelli premium, MOQ 300, lan kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, eyewear unisex premium, pabrik frame asetat Cina, kacamata hitam label pribadi mewah, eyewear asetat bisa dicocokake, mitra produksi eyewear Cina, kacamata hitam fesyen pesenan"
+seoTitle: "Produsen OEM kacamata hitam asetat persegi dawa miturut pesenan | KAS-345"
+seoDescription: "Kacamata hitam persegi panjang saka asetat Mazzucchelli, digawe kanthi OEM kanthi pas miturut ukuran panjaluk lan warna dipilih; pesenan minimal 300 pasang/model."
+seoKeywords: "kacamata hitam asetat persegi panjang Mazzucchelli, kacamata hitam asetat persegi panjang khusus, kacamata hitam asetat label pribadi OEM, pabrik kacamata hitam persegi panjang, lensa kacamata hitam nilon khusus, produsen kacamata asetat, pangembangan kacamata hitam asetat OEM"
 ---
 
 ## Fitur

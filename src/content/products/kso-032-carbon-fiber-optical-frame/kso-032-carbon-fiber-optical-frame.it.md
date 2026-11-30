@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica di Lusso KSO-032 in Fibra di Carbonio | Produttore OEM"
-seoDescription: "Collabora con un primario produttore cinese per montature ottiche di lusso KSO-032 in fibra di carbonio e titanio. Servizi OEM/ODM completi con MOQ 200 per marchi privati."
-seoKeywords: "produttore montature ottiche fibra di carbonio, occhiali personalizzati OEM Cina, montature fibra di carbonio private label, ingrosso occhiali ottici di lusso, fabbrica occhiali titanio fibra di carbonio, fornitore ingrosso occhiali ODM, montature ottiche qualità export, occhiali fibra di carbonio B2B Cina"
+seoTitle: "Produttore di Montature Ottiche Tonde in Fibra di Carbonio OEM | KSO-032"
+seoDescription: "Montature ottiche tonde in fibra di carbonio con aste in titanio. Calzata e finitura adattabili allo sviluppo private label, con OEM/ODM da 200 paia/modello."
+seoKeywords: "montature ottiche in fibra di carbonio, montature tonde in fibra di carbonio, montature ottiche tonde personalizzate, montature in carbonio private label, produttore OEM di occhialeria in carbonio, fabbrica ODM di montature ottiche, fornitore di occhiali in carbonio e titanio"
 ---
 
 ## Caratteristiche

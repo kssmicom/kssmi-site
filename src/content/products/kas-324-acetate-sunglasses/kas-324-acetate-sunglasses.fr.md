@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KAS-324 Acétate Unisexe | Fabricant sur Mesure"
-seoDescription: "Partenaire d'un fabricant leader de lunettes de soleil en acétate KAS-324. Montures Mazzucchelli haute brillance avec un MOQ de 300 pour les boutiques de créateurs."
-seoKeywords: "lunettes de soleil en acétate premium, lunettes tendance en acétate, fabricant OEM de lunettes, usine de lunettes en Chine, marques de lunettes de luxe, montures en acétate en gros, production de lunettes de soleil personnalisables, fabricant de lunettes sur mesure"
+seoTitle: "Usine OEM de lunettes de soleil carrées en acétate Mazzucchelli | KAS-324"
+seoDescription: "Lunettes de soleil carrées et épaisses en acétate Mazzucchelli, prêtes pour une production en marque privée avec votre coloris assorti; 300 paires/modèle."
+seoKeywords: "lunettes de soleil carrées en acétate Mazzucchelli, lunettes de soleil en acétate carrées sur mesure, lunettes de soleil en acétate marque privée, usine OEM de lunettes de soleil carrées, verres de soleil en nylon sur mesure, fournisseur de lunettes en acétate, coloris d'acétate sur mesure"
 ---
 
 ## Caractéristiques

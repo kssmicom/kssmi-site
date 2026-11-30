@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 Lunettes Soleil Acétate Unisexe | Usine Personnalisée"
-seoDescription: "Lunettes de soleil en acétate certifié Mazzucchelli, JIMEI, JINYU. OEM & ODM complet, huit méthodes de logo, MOQ 300 pcs. Idéal pour les marques private label et boutique."
-seoKeywords: "fabricant lunettes soleil acétate, OEM lunettes soleil acétate personnalisées, marque privée lunettes acétate, lunettes soleil acétate en gros Chine, usine lunettes acétate chinoise, fournisseur ODM lunettes boutique, lunettes soleil acétate personnalisables, production lunettes mode sur mesure"
+seoTitle: "Usine OEM de lunettes de soleil rondes en acétate Mazzucchelli | KAS-508"
+seoDescription: "Lunettes de soleil rondes en acétate Mazzucchelli, JIMEI ou JINYU ; nous développons monture ronde et branche fine pour marque privée, minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil rondes en acétate Mazzucchelli, fabricant de lunettes de soleil rondes en acétate, OEM de lunettes de soleil en acétate en marque privée, développement de lunettes de soleil rondes sur mesure, usine de lunettes de soleil en acétate à verres nylon, production ODM de lunettes de soleil en acétate, approvisionnement en montures rondes de soleil en acétate"
 ---
 
 ## Caractéristiques

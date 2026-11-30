@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Acétate Rétro Classiques KAO-318 | Usine Custom"
-seoDescription: "Associez-vous à un fabricant leader pour les montures optiques en acétate rétro classiques KAO-318. Avec acétate Mazzucchelli premium et charnières 4+3. OEM/ODM avec MOQ de 300 pcs."
-seoKeywords: "fabricant montures acétate, montures optiques personnalisées, designers lunettes boutique, lunettes marque de distributeur, usine lunettes Chine, montures acétate sur mesure, grossiste montures optiques, fournisseur lunettes OEM ODM"
+seoTitle: "Fabricant OEM de montures géométriques en acétate sur mesure | KAO-318"
+seoDescription: "Montures optiques géométriques compactes en acétate Mazzucchelli, JIMEI ou JINYU ; ajustement des dimensions et coloris pour OEM/ODM, 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, fabricant de montures géométriques en acétate, montures optiques géométriques en acétate OEM, petites montures en acétate en marque privée, usine de montures optiques en acétate, montures de vue géométriques personnalisées, développement ODM de lunettes en acétate"
 ---
 
 ## Caractéristiques

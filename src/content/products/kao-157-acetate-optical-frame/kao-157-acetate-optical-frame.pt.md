@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Armações de acetato azul degradê | Fábrica sob medida"
-seoDescription: "Armações de acetato Mazzucchelli azul e violeta degradê: dobradiças de 3 segmentos e 50-19-145 mm. Medidas e logos metálicos OEM/ODM; desde 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato degradê, armações ópticas OEM azuis e violetas, óculos personalizados de acetato Mazzucchelli na China, armações de marca própria para estilistas, armações ópticas violeta transparente no atacado, óculos de acetato com logotipo metálico personalizado, armações ópticas OEM com dobradiças articuladas, fornecedor de armações ópticas de acetato para boutiques"
+seoTitle: "Fabricante OEM de armações ópticas quadradas de acetato | KAO-157"
+seoDescription: "Armações ópticas quadradas com linha superior reta e frente de acetato em degradê. Adapte o degradê e as medidas para produção OEM; 300 pares/modelo."
+seoKeywords: "armações ópticas quadradas de acetato, fabricante de óculos sob medida, armações ópticas OEM ODM, óculos de acetato de marca própria, armações de acetato Mazzucchelli, fabricante de armações quadradas, armações de acetato com degradê"
 ---
 
 ## Características

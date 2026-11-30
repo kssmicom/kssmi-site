@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Óculos de Sol Unisex de Acetato | Fornecedor Custom"
-seoDescription: "Óculos de sol de acetato premium Mazzucchelli, JIMEI, JINYU disponíveis para personalização OEM/ODM completa. Silhuetas unisex para marcas de moda. A partir de 300 MOQ."
-seoKeywords: "fabricante óculos sol acetato personalizado, OEM óculos acetato, fornecedor marca própria óculos sol, óculos acetato atacado China, fábrica OEM óculos sol moda, óculos unisex personalizáveis, produção óculos acetato sob medida"
+seoTitle: "Fabricante de óculos de sol ovais finos de acetato Mazzucchelli | KAS-504"
+seoDescription: "Óculos de sol ovais slim em acetato Mazzucchelli, JIMEI ou JINYU com lentes de nylon; ajustamos armação e cores para marca própria. 300 pares/modelo."
+seoKeywords: "óculos de sol ovais slim em acetato Mazzucchelli, fabricante de óculos de sol ovais slim em acetato, fábrica OEM de óculos de sol em acetato sob medida, desenvolvimento de óculos de sol ovais de marca própria, fornecedor de óculos de sol em acetato com lentes de nylon, fabrico ODM de armações de sol em acetato, fornecimento de óculos de sol ovais em acetato"
 ---
 
 ## Características

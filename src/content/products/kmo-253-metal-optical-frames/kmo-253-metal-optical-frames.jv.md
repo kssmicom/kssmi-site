@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Unisex Mewah KMO-253 | Supplier Grosir"
-seoDescription: "Partner karo pabrik kacamata China sing unggul kanggo mroduksi frame optik logam mewah kustom. Kita nyediani kustomisasi OEM lan ODM lengkap mulai saka 300 MOQ."
-seoKeywords: "pabrik frame optik logam, kacamata OEM kustom, kacamata mewah pesenan, frame logam grosir, produsen kacamata China, kacamata label pribadi premium, produksi frame optik kustom"
+seoTitle: "Pabrik Frame Optik Logam Bunder Rong Warna kustom | KMO-253"
+seoDescription: "Frame optik logam bunder rong warna: ngarep navy, tangkai oranye lan rim rata kanthi tekstur. Kembangna finishing lan warna ing OEM kanthi minimal 300 pasang/model."
+seoKeywords: "frame optik logam bunder rong warna, produsen frame logam kustom, frame optik logam label pribadi, frame optik logam OEM ODM, kacamata bunder rim rata, pabrik frame optik kustom, supplier frame logam bunder"
 ---
 ## Fitur
 - **Rakitan Logam Premium:** Frame lan gagang logam kualitas dhuwur sing nyediani integritas struktural lan estetika mewah sing apik.

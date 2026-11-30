@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Mode Luxus Titan-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Werten Sie Ihre Marke mit der anpassbaren Titan-Sonnenbrille KTS-022 auf. Mit 2+1 Fassscharnieren und Nylongläsern bei einer MOQ von 300 für Private-Label-Brillenpartner."
-seoKeywords: "Titan-Sonnenbrillen Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Luxus Private Label Brillen, chinesische Titanbrillen Fabrik, anpassbare Nylonglas Sonnenbrillen, Premium Brillen Produktionspartner, Großhandel Titanrahmen China, maßgeschneiderte Designer-Sonnenbrillen OEM"
+seoTitle: "Abgerundet-quadratische Titan-Sonnenbrillen nach Maß vom Hersteller | KTS-022"
+seoDescription: "Eckige Titan-Sonnenbrillen mit leichtem, schmalem Rahmen und Bügel, begleitet durch ODM-Entwicklung mit Auswahl an Nylon-Gläsern; 300 Paar/Modell."
+seoKeywords: "Hersteller von Titan-Sonnenbrillen, eckige Titan-Sonnenbrillen nach Maß, Titan-Sonnenbrillen Private Label, Titan-Sonnenbrillen Fabrik OEM, ODM-Fertigung von Titan-Brillen, individuelle eckige Titan-Sonnenbrillen, Hersteller von Titan-Brillen"
 ---
 
 ## Eigenschaften

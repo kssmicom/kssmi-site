@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Classici KAS-501 | Fornitore all'Ingrosso"
-seoDescription: "Arricchisci la tua collezione private label con gli occhiali da sole in acetato classici KAS-501. Materiale Mazzucchelli premium, MOQ 300 e supporto completo OEM/ODM."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali luxury private label, fabbrica cinese occhiali acetato, occhiali da sole designer ingrosso, fornitore premium eyewear Cina, produzione montature acetato su misura, occhiali moda personalizzabili"
+seoTitle: "Produttore di occhiali da sole ovali sottili in acetato su misura | KAS-501"
+seoDescription: "Occhiali da sole ovali slim in acetato Mazzucchelli con lenti in nylon. Adattiamo la montatura ovale stretta e i toni crema o avana; 300 paia/modello."
+seoKeywords: "occhiali da sole ovali slim in acetato Mazzucchelli, produttore di occhiali da sole ovali slim, fabbrica di occhiali da sole in acetato su misura OEM, sviluppo di occhiali da sole ovali private label, fornitore di occhiali da sole in acetato con lenti in nylon, produzione ODM di occhiali da sole in acetato, approvvigionamento di montature ovali da sole in acetato"
 ---
 
 ## Caratteristiche

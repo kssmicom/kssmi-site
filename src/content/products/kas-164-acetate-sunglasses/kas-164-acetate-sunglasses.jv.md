@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-164 Kacamata Hitam Asetat Mewah Kendel Unik | Pabrik Kustom"
-seoDescription: "Partner karo pabrik kustom utama kanggo kacamata hitam asetat kendel KAS-164. Nganggo bahan Mazzucchelli, 300 MOQ, lan dhukungan OEM/ODM lengkap kanggo desainer."
-seoKeywords: "kacamata hitam asetat Mazzucchelli, produsen kacamata asetat kustom, pabrik kacamata China, kacamata hitam label pribadi mewah, kacamata fashion grosir, frame asetat sing bisa disesuaikan, kacamata desain kendel OEM, produksi kacamata asetat Cina"
+seoTitle: "Produsen OEM Kacamata Hitam Asetat Sudut Kustom | KAS-164"
+seoDescription: "Kacamata hitam sudut kendel saka asetat Mazzucchelli, diprodhuksi miturut panjaluk OEM panjenengan minangka gaya label pribadi kanthi pinggiran ndhuwur kothak; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat sudut, kacamata hitam asetat kendel OEM kustom, pabrik kacamata hitam asetat label pribadi, pemasok kacamata hitam asetat Mazzucchelli, pangembangan kacamata hitam asetat sudut, desain kacamata hitam asetat ODM, produsen kacamata hitam asetat kustom"
 ---
 
 ## Fitur

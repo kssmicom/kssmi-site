@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Gentian Karbon Mewah KSS-032 | Kilang OEM"
-seoDescription: "Bekerjasama dengan pengeluar eksport terkemuka China untuk cermin mata hitam gentian karbon mewah KSS-032. Menawarkan penyesuaian OEM/ODM penuh dengan 200 MOQ untuk jenama global."
-seoKeywords: "pengeluar cermin mata hitam gentian karbon, cermin mata hitam OEM tersuai, label peribadi eyewear China, bingkai gentian karbon borong, pembekal cermin mata hitam mewah, kilang eyewear CNC, cermin mata hitam kualiti eksport, penyesuaian eyewear B2B"
+seoTitle: "Pengeluar Cermin Mata Hitam Segi Empat Gentian Karbon OEM/ODM | KSS-032"
+seoDescription: "Cermin mata hitam segi empat gaya navigator daripada gentian karbon dengan jambatan berganda ; tentukan tenunan dan padanan untuk pengeluaran OEM/ODM dari 200 pasang/model."
+seoKeywords: "cermin mata hitam segi empat gentian karbon tersuai, cermin mata hitam segi empat jambatan berganda gentian karbon, pengeluar cermin mata hitam gentian karbon, cermin mata hitam segi empat label peribadi, cermin mata gentian karbon OEM/ODM, kilang OEM cermin mata hitam gentian karbon, Navigator pembekal cermin mata hitam segi empat tersuai"
 ---
 
 ## Ciri-ciri Utama

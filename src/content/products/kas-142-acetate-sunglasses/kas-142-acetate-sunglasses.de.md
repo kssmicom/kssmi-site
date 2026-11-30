@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Trendy Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der anpassbaren Luxus-Acetat-Sonnenbrille KAS-142. Mit Mazzucchelli-Acetat und 300 MOQ für globale Modemarken."
-seoKeywords: "Acetat-Sonnenbrille, Modebrillenhersteller, Brillenfabrik China, Luxusmodehäuser, anpassbare Acetatrahmen, Großhandel Sonnenbrillen, OEM ODM Brillenproduktion"
+seoTitle: "OEM-Fabrik für rechteckige Acetat-Sonnenbrillen nach Maß | KAS-142"
+seoDescription: "Rechteckige Sonnenbrillen aus Mazzucchelli-Acetat, entwickelt für OEM- und Eigenmarkenfertigung, mit Auswahl an Nylon-Gläsern und 300 Paar/Modell."
+seoKeywords: "Hersteller rechteckiger Acetat-Sonnenbrillen, individuelle Acetat-Sonnenbrillen OEM, Fabrik für Sonnenbrillen aus Mazzucchelli-Acetat, Hersteller von Eigenmarken-Sonnenbrillen, OEM-Produktion von Sonnenbrillen, Lieferant von Acetat-Fassungen, Hersteller individueller Sonnenbrillen"
 ---
 
 ## Eigenschaften

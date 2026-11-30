@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Sợi Carbon Vân Gỗ Gụ Xa Xỉ KSO-225 | OEM"
-seoDescription: "Hợp tác với nhà sản xuất Trung Quốc hàng đầu cho gọng kính cận sợi carbon vân gỗ gụ KSO-225. Dịch vụ OEM/ODM chuyên nghiệp với MOQ 200."
-seoKeywords: "nhà sản xuất gọng kính sợi carbon, kính vân gỗ gụ tùy chỉnh, nhà máy gọng kính OEM Trung Quốc, gọng kính sợi carbon xa xỉ bán sỉ"
+seoTitle: "Nhà máy OEM gọng kính quang học tròn sợi carbon vân gỗ theo yêu cầu | KSO-225"
+seoDescription: "Gọng kính quang học tròn bằng sợi carbon với mặt trước vân gỗ mahogany và càng titan; điều chỉnh lớp hoàn thiện và độ vừa cho nhãn riêng, từ 200 cặp/mẫu."
+seoKeywords: "gọng kính quang học tròn sợi carbon, nhà sản xuất gọng kính sợi carbon tùy chỉnh, gọng kính sợi carbon vân gỗ, xưởng gọng kính quang học càng titan, gọng kính quang học tròn nhãn riêng, phát triển kính sợi carbon OEM ODM, nhà cung cấp gọng kính sợi carbon mahogany"
 ---
 
 ## Đặc điểm

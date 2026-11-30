@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Flat-top Oversize KAS-132 | Fornecedor Custom"
-seoDescription: "Expanda sua linha de óculos de luxo com os óculos de sol em acetato oversize flat-top KAS-132. Armações premium Mazzucchelli, MOQ 300. Personalização OEM/ODM completa."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos flat-top personalizados, óculos de sol oversize OEM, armações de acetato Mazzucchelli, fábrica de óculos na China, óculos de sol luxo marca própria, produção de óculos sob medida, atacado de óculos de sol em acetato"
+seoTitle: "Fábrica OEM de óculos de sol de topo reto em acetato Mazzucchelli sob medida | KAS-132"
+seoDescription: "Óculos de sol grande formato de topo plano em acetato Mazzucchelli, adaptados a projetos OEM de marca própria, com seleção personalizada de lentes de nylon e 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de topo plano, óculos de sol grande formato de acetato OEM, fábrica de óculos de sol de acetato Mazzucchelli, óculos de sol de topo plano personalizados, óculos de sol grande formato de marca própria, fornecedor de óculos de sol de acetato, desenvolvimento de óculos de sol OEM"
 ---
 
 ## Características

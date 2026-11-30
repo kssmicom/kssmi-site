@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Cesur Vintage Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "KAS-111 cesur vintage asetat güneş gözlüğü için lider bir üretici ile ortaklık kurun. 3+2 menteşeli yüksek dereceli Mazzucchelli çerçeveler. 300 MOQ desteği ile tam OEM/ODM."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, cesur vintage gözlük toptan, Çin asetat gözlük fabrikası, özel marka güneş gözlüğü tedarikçisi, Mazzucchelli asetat çerçeveler Çin, özelleştirilebilir unisex güneş gözlüğü, ısmarlama gözlük üretimi"
+seoTitle: "Özel Kare Asetat Güneş Gözlüğü OEM Üreticisi | KAS-111"
+seoDescription: "Dış köşeleri heykelsi biçimli, belirgin kare Mazzucchelli asetat güneş gözlükleri; özel etiket için genişlik uyarlaması ve lens renklendirme, 300 çift/model."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü üreticisi, kare asetat güneş gözlüğü OEM, özel etiket asetat güneş gözlüğü fabrikası, özel asetat gözlük üreticisi, heykelsi asetat güneş gözlüğü tedarikçisi, ODM güneş gözlüğü geliştirme, iddialı kare güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

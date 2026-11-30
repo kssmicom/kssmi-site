@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Kacamata Asetat Mewah Wani | Pabrik Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat unisex sing wani KAS-128. Nganggo asetat Mazzucchelli lan 300 MOQ. Kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen kacamata asetat premium, kacamata OEM kustom KAS-128, kacamata hitam label pribadi mewah, frame asetat grosir China, produksi kacamata fashion pesenan, supplier asetat Mazzucchelli, pabrik kacamata China OEM, kacamata unisex bisa dicocokake"
+seoTitle: "Produsen kacamata hitam asetat persegi dawa berfaset miturut pesenan | KAS-128"
+seoDescription: "Kacamata hitam persegi panjang kanthi sudut miring saka asetat Mazzucchelli lan rim kandel; werna rangka dicocogake karo werna lensa nilon ing ODM. 300 pasang/model."
+seoKeywords: "kacamata hitam asetat Mazzucchelli, kacamata hitam asetat persegi panjang sudut miring, produsen kacamata hitam asetat persegi panjang gagah, pabrik kacamata hitam asetat miturut pesenan, kacamata hitam asetat label pribadi ODM, pencocokan werna asetat lan lensa nilon, pangembangan ODM kacamata hitam asetat"
 ---
 
 ## Fitur

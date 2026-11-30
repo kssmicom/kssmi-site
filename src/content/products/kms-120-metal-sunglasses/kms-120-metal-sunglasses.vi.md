@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Kính Mát Kim Loại Cầu Kép Xa Xỉ | Nhà Máy"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh cho dòng kính mát kim loại xa xỉ KMS-120. Thiết kế cầu kép và MOQ 300 chiếc. Hỗ trợ đầy đủ OEM/ODM."
-seoKeywords: "nhà sản xuất kính mát kim loại, kính mát tùy chỉnh OEM, nhà máy kính mắt Trung Quốc, nhà cung cấp kính mát Trung Quốc, thương hiệu kính mắt xa xỉ"
+seoTitle: "Nhà máy kính mát vuông cầu đôi kim loại theo yêu cầu | KMS-120"
+seoDescription: "Kính mát kim loại vuông cầu đôi. Điều chỉnh thanh ngang trên và độ vừa của càng để sản xuất nhãn hiệu riêng; tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát vuông cầu đôi kim loại, nhà sản xuất kính mát kim loại theo yêu cầu, kính mát cầu đôi OEM, kính mát kim loại nhãn riêng, xưởng kính mát vuông kim loại, phát triển kính mát OEM ODM, nhà cung cấp kính mát kim loại"
 ---
 
 ## Đặc điểm

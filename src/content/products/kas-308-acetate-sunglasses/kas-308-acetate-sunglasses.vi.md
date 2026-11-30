@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Kính mát Axetat Unisex Retro Cổ điển | Xưởng tùy chỉnh"
-seoDescription: "Hợp tác với xưởng sản xuất kính mắt hàng đầu Trung Quốc cho mẫu kính mát axetat KAS-308. Chất liệu Mazzucchelli cao cấp với tùy chỉnh OEM/ODM toàn diện và MOQ 300 cái linh hoạt."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, xưởng gọng kính axetat Trung Quốc, bán sỉ kính mát unisex retro, nhà cung cấp kính mát cao cấp, sản xuất kính mắt có thể tùy chỉnh, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát axetat vuông nhãn riêng | KAS-308"
+seoDescription: "Kính mát vuông bản rộng bằng axetat Mazzucchelli, sản xuất theo thông số OEM của bạn với đường chân mày thẳng và càng kính bằng axetat, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat vuông, kính mát axetat vuông tùy chỉnh OEM, nhà sản xuất kính mát axetat Mazzucchelli, kính mát vuông nhãn riêng, nhà cung cấp kính mát axetat vuông bản rộng, thiết kế kính mát axetat ODM, nhà sản xuất kính mát axetat tùy chỉnh"
 ---
 
 ## Đặc điểm

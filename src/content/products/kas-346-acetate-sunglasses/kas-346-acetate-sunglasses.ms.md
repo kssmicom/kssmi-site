@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Unisex KAS-346 | Pengilang Tempahan"
-seoDescription: "Rakan kongsi dengan pengilang tempahan utama untuk cermin mata hitam asetat Mazzucchelli berkualiti tinggi KAS-346. Menawarkan penyesuaian OEM/ODM penuh dengan 300 MOQ."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear label peribadi mewah, bingkai asetat borong, kilang eyewear China, cermin mata hitam tempahan OEM, pembekal cermin mata hitam premium, pengeluaran eyewear China"
+seoTitle: "Pengilang Cermin Mata Hitam Segi Empat asetat Mazzucchelli | KAS-346"
+seoDescription: "Cermin mata hitam segi empat daripada asetat Mazzucchelli, JIMEI atau JINYU; profil rim atas lurus dan warna disesuaikan untuk label peribadi. 300 pasang/model."
+seoKeywords: "cermin mata hitam segi empat asetat Mazzucchelli, pengilang cermin mata hitam asetat segi empat tersuai, cermin mata hitam segi empat label peribadi OEM, pembangunan ODM cermin mata hitam asetat, kilang cermin mata hitam kanta nilon, pembekal bingkai cermin mata hitam asetat, pembuatan cermin mata asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-122 Classic Vintage Acetate Sunglasses | Custom B2B Factory"
-seoDescription: "Partner with our custom factory for KAS-122 premium Mazzucchelli acetate sunglasses. Offering full OEM/ODM customization with 300 MOQ for luxury brands."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM eyewear, luxury private label sunglasses, China acetate frame factory, vintage eyewear supplier, custom acetate eyewear production, premium brand sunglasses manufacturer, wholesale acetate frames"
+seoTitle: "Private Label Cat-Eye Acetate Sunglasses OEM Factory | KAS-122"
+seoDescription: "Cat-eye acetate sunglasses with upswept rims in Mazzucchelli acetate. Adapt the silhouette and nylon lens tint for private label production; 300 pairs/model."
+seoKeywords: "cat-eye acetate sunglasses manufacturer, private label cat-eye sunglasses OEM, Mazzucchelli acetate cat-eye sunglasses, cat-eye sunglass factory, OEM ODM acetate sunglasses, custom cat-eye sunglass supplier, acetate sunglass design adaptation"
 ---
 
 ## Technical Features

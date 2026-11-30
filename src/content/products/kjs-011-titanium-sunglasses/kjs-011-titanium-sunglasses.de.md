@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Luxus-Titan-Sonnenbrillen | Maßgeschneiderter OEM-Hersteller"
-seoDescription: "Erweitern Sie Ihr Portfolio maßgeschneiderter Brillen mit Sonnenbrillen aus Luftfahrt-Titan mit zähen Nylonlinsen. Umfassende OEM/ODM-Funktionen ab 300 MOQ."
-seoKeywords: "Hersteller von Titan-Sonnenbrillen, maßgeschneiderte OEM-Brillen, luxuriöse Eigenmarken-Sonnenbrillen, Luftfahrt-Titanrahmen-Fabrik, chinesischer Lieferant für individuelle Sonnenbrillen, Premium-Brillenproduktion China, Großhandel Unisex-Titan-Sonnenbrillen"
+seoTitle: "Private-Label-Hersteller von Titan-Maskensonnenbrillen | KJS-011"
+seoDescription: "Rahmenlose Maskensonnenbrillen aus Titan mit einteiliger Nylonlinse und Gold- oder Silberoberfläche; wir passen das Visierprofil für OEM an, ab 300 Paar/Modell."
+seoKeywords: "rahmenlose Titan-Maskensonnenbrillen, Hersteller von Maskensonnenbrillen, Maskensonnenbrillen Private Label OEM, Entwicklung einteiliger Sonnenbrillenlinsen, Fabrik für Maskensonnenbrillen mit Nylonlinsen, Beschaffung von Titan-Maskenfassungen, kundenspezifische Maskensonnenbrillenfertigung"
 ---
 
 ## Eigenschaften

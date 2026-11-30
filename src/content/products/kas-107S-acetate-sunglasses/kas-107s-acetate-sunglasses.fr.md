@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate Vintage Audacieuses KAS-107s | Fabricant sur Mesure"
-seoDescription: "Élevez votre marque de lunettes avec les lunettes de soleil en acétate vintage audacieuses KAS-107s. Qualité Premium Mazzucchelli avec un MOQ de 300. Support complet de production sur mesure OEM/ODM."
-seoKeywords: "lunettes de soleil en acétate Mazzucchelli, lunettes de soleil en acétate personnalisées, fabricant OEM de lunettes, usine de lunettes en Chine, marques de lunettes de luxe, production de lunettes de marque de distributeur, fournisseur de lunettes personnalisables, montures en acétate sur mesure"
+seoTitle: "Usine OEM de lunettes de soleil rondes en acétate Mazzucchelli sur mesure | KAS-107S"
+seoDescription: "Lunettes de soleil rondes en acétate Mazzucchelli à monture épaisse et finition brillante; adaptation de monture en marque propre et teintes, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rondes en acétate OEM sur mesure, lunettes de soleil en acétate en marque propre, usine de lunettes de soleil OEM, fournisseur de lunettes rondes en acétate, Fabricant de lunettes de soleil en acétate sur mesure, lunettes de soleil à verres nylon personnalisées"
 ---
 
 ## Caractéristiques

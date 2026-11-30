@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Gafas de Sol de Acetato de Moda | Proveedor Mayorista"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato de moda personalizables KAS-318. Monturas Mazzucchelli premium, MOQ de 300 y total flexibilidad OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de lujo de marca propia, monturas de acetato al por mayor, fábrica de gafas china, gafas de sol de moda OEM, proveedor de gafas premium, producción de gafas personalizables"
+seoTitle: "Fábrica OEM de gafas de sol geométricas de acetato para marca propia | KAS-318"
+seoDescription: "Gafas de sol geométricas de acetato Mazzucchelli. Desarrolle el diseño de aros facetados y el color de lentes para producción de marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol geométricas de acetato, gafas de sol geométricas de acetato a medida OEM, gafas de sol geométricas de acetato Mazzucchelli, fábrica de gafas de sol geométricas de marca propia, desarrollo OEM ODM de gafas de sol de acetato, adaptación de diseño de gafas de sol de acetato, proveedor de gafas de acetato a medida"
 ---
 
 ## Características

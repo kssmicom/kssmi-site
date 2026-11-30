@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Klasik Unisex Asetat Güneş Gözlüğü | Özel Üretim Üreticisi"
-seoDescription: "KAS-311 asetat güneş gözlükleri için lider bir üretici ile ortaklık kurun. Mazzucchelli çerçeveler ve 4+3 menteşe yapısı. 300 MOQ ile tam OEM/ODM desteği."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel unisex gözlük, Mazzucchelli asetat çerçeveler, Çin gözlük fabrikası, toptan asetat güneş gözlüğü, lüks özel marka gözlük, butik güneş gözlüğü üretimi, premium gözlük tedarikçisi"
+seoTitle: "Özel Kare Kedi Gözü Asetat Güneş Gözlüğü Fabrikası | KAS-311"
+seoDescription: "Kare kedi gözü Mazzucchelli asetat güneş gözlükleri, özel etiketiniz altında geniş düz üst çerçeve ve kare lenslerle üretilir; 300 çift/model."
+seoKeywords: "kare kedi gözü asetat güneş gözlüğü üreticisi, özel kare kedi gözü güneş gözlüğü OEM, Mazzucchelli asetat güneş gözlüğü tedarikçisi, özel etiket kedi gözü güneş gözlüğü, düz kaş hatlı asetat güneş gözlüğü tedarikçisi, asetat güneş gözlüğü ODM geliştirme, özel asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

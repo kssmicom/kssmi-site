@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Metal KMO-256 | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las monturas híbridas de acetato y metal KMO-256. Galvanoplastia iónica premium, MOQ de 300 y personalización OEM/ODM completa."
-seoKeywords: "monturas híbridas metal acetato, fabricante monturas ópticas personalizadas, gafas de lujo marca propia, mayorista monturas de metal, fábrica de gafas en China"
+seoTitle: "Fabricante Monturas Ópticas Redondas de Acetato y Metal a medida | KMO-256"
+seoDescription: "Frontales redondos de acetato con varillas de metal de recubrimiento iónico; adaptamos ambos colores y el acabado metálico a su marca privada. 300 pares/modelo."
+seoKeywords: "monturas ópticas redondas de acetato a medida, fabricante de monturas de acetato con varillas metálicas, fábrica de monturas ópticas con recubrimiento iónico, monturas ópticas de marca privada, gafas híbridas de acetato y metal, proveedor de monturas ópticas OEM ODM, monturas ópticas metálicas a medida"
 ---
 
 ## Características Técnicas

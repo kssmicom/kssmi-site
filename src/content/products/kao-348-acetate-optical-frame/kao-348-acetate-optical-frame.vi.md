@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-348 Gọng Kính Cận Axetat Cổ Điển Retro | Nhà Cung Cấp"
-seoDescription: "Nâng tầm chuỗi kính mắt của bạn với gọng kính axetat cao cấp Mazzucchelli KAO-348. Chúng tôi cung cấp tùy chỉnh OEM/ODM toàn diện với MOQ 300."
-seoKeywords: "nhà sản xuất gọng kính axetat, kính mắt oem tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán buôn gọng kính axetat theo yêu cầu"
+seoTitle: "Nhà Sản Xuất OEM/ODM Gọng Kính Chữ Nhật Dày Axetat | KAO-348"
+seoDescription: "Gọng kính chữ nhật dày axetat Mazzucchelli với đường viền trên thẳng, màu đen hoặc đồi mồi. Điều chỉnh độ vừa và mặt trước cho OEM/ODM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng kính chữ nhật dày axetat OEM, xưởng gọng kính axetat viền dày theo yêu cầu, gọng kính axetat nhãn hiệu riêng ODM, phát triển gọng kính axetat viền trên thẳng, tùy chỉnh độ vừa gọng kính axetat bản rộng, nhà cung cấp kính axetat Mazzucchelli"
 ---
 
 ## Đặc điểm

@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Cermin Mata Hitam Logam Wanita Mewah | Kilang Custom"
-seoDescription: "Dapatkan KMS-136 cermin mata hitam logam mewah untuk wanita. Menampilkan reka bentuk jambatan berganda & engsel 2+1. Penyesuaian OEM/ODM penuh tersedia dengan MOQ 300 unit."
-seoKeywords: "pengilang cermin mata hitam logam mewah, penyesuaian kacamata wanita OEM, kilang bingkai logam jambatan berganda, cermin mata hitam label peribadi China, pengeluaran kacamata pesanan khas, pembekal kacamata fesyen borong, jenama kacamata wanita premium, kilang cermin mata hitam logam boleh suai"
+seoTitle: "Pengilang OEM cermin mata hitam rama-rama bersaiz besar logam | KMS-136"
+seoDescription: "Bingkai rama-rama bersaiz besar terbentang di bawah jambatan berganda; sesuaikan lebar rim dan warna kanta mengikut perkadaran label anda. Minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam rama-rama bersaiz besar logam, pengilang cermin mata hitam bersaiz besar tersuai, Kilang cermin mata hitam rama-rama OEM, cermin mata hitam bersaiz besar label peribadi, cermin mata hitam rama-rama jambatan berganda, pengeluaran cermin mata hitam bersaiz besar OEM ODM, pembekal cermin mata hitam rama-rama mewah"
 ---
 ## Ciri-ciri Teknikal
 - **Bingkai Logam Premium:** Pembinaan logam gred tinggi menyediakan asas yang canggih dan tahan lama untuk koleksi kacamata mewah.

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-231 Klasik Lüks Metal Optik Çerçeveler | Özel Fabrika"
-seoDescription: "KMO-231 metal optik çerçeveler için lider bir fabrika ile ortak olun. 2+1 menteşeli premium iyon kaplama metal. Tam kapsamlı OEM/ODM üretimi için 300 MOQ!"
-seoKeywords: "metal optik çerçeve üreticisi, özel OEM optik çerçeveler, Çin gözlük fabrikası, lüks ısmarlama gözlük üretimi, özel markalı metal çerçeve toptan satış, özelleştirilebilir metal gözlük tedarikçisi, Çin metal optik çerçeve tedarikçisi, bağımsız tasarımcı gözlük OEM"
+seoTitle: "Özel üretim çerçevesiz metal optik çerçeve OEM fabrikası | KMO-231"
+seoDescription: "Parlak altın renkli çerçevesiz metal optik çerçeveler; saplar düz ve hafif. Lens formunu ve finişi OEM veya ODM için uyarlayın; en az 300 çift/model."
+seoKeywords: "çerçevesiz metal optik çerçeve, çerçevesiz optik çerçeve üreticisi Özel üretim, özel markalı optik çerçeveler, OEM ODM optik çerçeveler, çerçevesiz gözlük çerçevesi tedarikçisi, siparişe özel gözlük üreticisi, altın renkli metal optik çerçeve fabrikası"
 ---
 
 ## Özellikler

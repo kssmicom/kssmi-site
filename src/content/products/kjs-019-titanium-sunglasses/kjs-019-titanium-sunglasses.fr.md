@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-019 Lunettes de Soleil de Luxe en Acétate et Titane | Fabricant OEM"
-seoDescription: "Améliorez votre marque de distributeur avec des lunettes de soleil de luxe personnalisables en acétate et titane. Placage ionique de précision et capacités OEM/ODM avec MOQ de 300."
-seoKeywords: "lunettes de soleil acétate titane OEM, lunettes de marque de distributeur de luxe, fabricant de montures en acétate sur mesure, usine chinoise de lunettes de soleil en titane, fournisseur de lunettes de soleil sur mesure, production de lunettes premium en Chine"
+seoTitle: "Fabricant de lunettes de soleil cat-eye en acétate et titane sur mesure | KJS-019"
+seoDescription: "Face cat eye anguleuse en acétate et branches en titane pour éditions en marque privée ; ton d'acétate et verre au choix. Commandes dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil cat eye acétate et titane, fabricant de lunettes de soleil cat eye sur mesure, lunettes de soleil cat eye acétate OEM, lunettes de soleil cat eye marque privée, usine de lunettes de soleil à branches titane, développement de lunettes de soleil OEM ODM, fournisseur de lunettes de soleil cat eye de luxe"
 ---
 
 ## Caractéristiques

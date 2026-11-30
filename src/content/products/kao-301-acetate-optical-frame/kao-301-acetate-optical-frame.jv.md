@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Frame Optik Asetat Ungu Asap | Pabrik OEM"
-seoDescription: "Frame optik asetat Mazzucchelli ungu asap nganggo engsel keling 7 ruas. Ukuran lan logo laser pesenan liwat OEM/ODM; 300 pasang/model, 100 pasang/werna."
-seoKeywords: "produsen frame optik asetat ungu asap, kacamata asetat Mazzucchelli OEM, frame optik nganggo logo laser pesenan, pabrik frame optik asetat China, frame label pribadi kanggo merek butik, grosir kacamata asetat unisex, produksi frame optik nganggo engsel keling, frame optik ODM kanthi ukuran pesenan"
+seoTitle: "Produsen Frame Kacamata Asetat Persegi Panjang Pesenan | KAO-301"
+seoDescription: "Frame optik persegi panjang klasik saka asetat Mazzucchelli belang kanthi garis ndhuwur sing cetha. Warna lan ukuran bisa dicocogake kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame kacamata asetat persegi panjang pesenan, frame asetat belang, frame optik label pribadi, frame asetat Mazzucchelli, frame asetat OEM ODM, kacamata persegi panjang klasik, produsen kacamata pesenan"
 ---
 
 ## Fitur

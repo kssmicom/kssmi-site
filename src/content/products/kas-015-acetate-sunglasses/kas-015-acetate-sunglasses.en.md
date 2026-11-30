@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-015 Luxury Unisex Acetate Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier custom manufacturer for luxury acetate sunglasses. We provide full OEM/ODM services for premium fashion brands with a flexible 300 MOQ."
-seoKeywords: "luxury acetate sunglasses manufacturer, custom OEM sunglasses factory, Mazzucchelli acetate eyewear OEM, Chinese premium eyewear supplier, private label sunglasses production, customizable acetate frames, wholesale luxury eyewear China, bespoke sunglasses manufacturer"
+seoTitle: "Private Label Round Acetate Sunglasses Manufacturer | KAS-015"
+seoDescription: "Round tortoise Mazzucchelli acetate sunglasses for private-label ranges: order the round front in your own acetate color and lens tint. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, round acetate sunglasses OEM, private label round sunglasses factory, tortoise acetate sunglass supplier, custom round acetate sunglasses ODM, round sunglass OEM development, round sunglass manufacturing"
 ---
 
 

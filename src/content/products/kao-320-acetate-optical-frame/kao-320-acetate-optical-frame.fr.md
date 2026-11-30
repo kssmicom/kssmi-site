@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Montures Optiques de Luxe en Acétate Rétro | Partenaire de Production"
-seoDescription: "Associez-vous à un fabricant leader de montures optiques en acétate de haute qualité. Offrant un service OEM/ODM complet pour les marques privées de luxe avec un MOQ de 300 pièces."
-seoKeywords: "fabricant de montures optiques en acétate, montures optiques OEM personnalisées, lunettes de marque de distributeur de luxe, usine de lunettes en acétate en Chine, production de designers de lunettes indépendants, fournisseur de montures en acétate sur mesure, montures optiques de mode en gros, partenaire de production de lunettes en Chine"
+seoTitle: "Fabricant montures rondes bicolores en acétate sur mesure | KAO-320"
+seoDescription: "Montures optiques rondes bicolores en acétate Mazzucchelli, bord supérieur sombre et cercles havane. Ajustez la teinte du bord supérieur et les mesures pour OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate bicolores personnalisées, montures optiques rondes en acétate OEM, montures optiques en marque privée ODM, fournisseur de montures de vue en acétate havane, dimensions de monture en acétate personnalisées, usine de développement de lunettes en acétate"
 ---
 
 ## Caractéristiques

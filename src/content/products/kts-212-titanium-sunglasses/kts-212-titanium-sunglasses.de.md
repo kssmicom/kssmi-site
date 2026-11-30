@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Einzigartige Luxus-Titan-Sonnenbrillen | Produktionspartner"
-seoDescription: "Werten Sie Ihre Brillenmarke mit den Premium-Titan-Sonnenbrillen KTS-212 auf. Mit langlebigen 2+1 Fassscharnieren und Nylongläsern mit voller OEM/ODM 300 MOQ Unterstützung."
-seoKeywords: "Titan-Sonnenbrillen Hersteller, kundenspezifischer OEM Brillenlieferant, Luxus-Titanrahmen Großhandel, chinesische Titanbrillen Fabrik, anpassbare Luxus-Sonnenbrillen, Premium-Brillenproduktion China, maßgeschneiderte Designer-Sonnenbrillen OEM, Private Label Titanbrillen"
+seoTitle: "Hersteller von Titan-Sonnenbrillen mit umlaufendem Visier nach Maß | KTS-212"
+seoDescription: "Visier-Sonnenbrillen mit Titanbügeln und einteiligem umlaufendem Nylonglas. Visierkontur und Glastönung durch ODM entwickeln; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, individuelle Sonnenbrillen mit durchgehendem Glas, Sonnenbrillen aus Titan Private Label, ODM-Hersteller von Visier-Sonnenbrillen, OEM-Fabrik für Sonnenbrillen aus Titan, Entwicklung individueller Sonnenbrillen aus Titan, Lieferant von Sonnenbrillen aus Titan"
 ---
 
 ## Eigenschaften

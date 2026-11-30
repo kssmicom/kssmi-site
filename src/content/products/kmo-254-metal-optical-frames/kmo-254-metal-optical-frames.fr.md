@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal Mode Unique KMO-254 | Partenaire de Production"
-seoDescription: "Associez-vous à une usine de premier plan pour les montures optiques en métal color-blocked KMO-254. Dotées de charnières à ressort et de plaquettes en métal. MOQ de 300 pour un support OEM complet."
-seoKeywords: "fabricant de montures optiques en métal, production de lunettes personnalisées Chine, montures optiques unisexes de luxe, fournisseur de lunettes en métal en gros, usine chinoise de montures optiques, fabricant de lunettes de marque propre, montures en métal sur mesure OEM, montures optiques personnalisables"
+seoTitle: "Fabricant de Montures Optiques Métalliques Hexagonales sur mesure | KMO-254"
+seoDescription: "Montures métalliques hexagonales à facettes, faces multicolores. Adaptez la face angulaire et sa finition à votre marque ; commande minimum 300 paires/modèle."
+seoKeywords: "montures optiques métalliques hexagonales, fabricant de montures métalliques géométriques sur mesure, lunettes hexagonales en marque propre, montures optiques métalliques OEM ODM, fournisseur de montures métalliques à facettes, fabricant de lunettes sur mesure, usine de montures métalliques angulaires"
 ---
 
 ## Caractéristiques

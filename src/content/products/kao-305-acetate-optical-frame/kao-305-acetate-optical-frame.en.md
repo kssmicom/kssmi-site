@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Olive Acetate Optical Frames | Wholesale Supplier"
-seoDescription: "For boutique labels, olive Mazzucchelli acetate optical frames offer 7-barrel hinges. OEM/ODM custom sizes and printed logos start at 300 pairs/model."
-seoKeywords: "olive acetate optical frames manufacturer, OEM Havana optical frames, custom printed logo eyewear, China Mazzucchelli acetate frame supplier, private label frames for boutique labels, wholesale striped acetate optical frames, ODM custom size optical frames, bespoke eyewear for optical chains"
+seoTitle: "Mazzucchelli Cat-Eye Acetate Frames OEM Manufacturer | KAO-305"
+seoDescription: "Petite cat-eye optical frames in olive Mazzucchelli acetate with a slim browline. Adapt colours and dimensions for your own private label line; 300 pairs/model."
+seoKeywords: "cat eye acetate frames manufacturer, custom eyewear manufacturer, Mazzucchelli acetate frames, olive acetate optical frames, private label acetate eyewear, OEM ODM optical frames, petite cat eye eyeglasses"
 ---
 
 ## Technical Features

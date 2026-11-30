@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-502 Monturas Ópticas de Acetato Retro de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las monturas ópticas de acetato premium KAO-502. Personalización OEM/ODM completa para marcas de lujo con MOQ 300. ¡Consulte ahora!"
-seoKeywords: "fabricante monturas ópticas de acetato, producción gafas OEM personalizadas, monturas ópticas marca propia de lujo, venta al por mayor monturas acetato China, fábrica gafas china OEM, proveedor monturas ópticas a medida, fabricación gafas boutique premium, producción gafas de acetato personalizables"
+seoTitle: "Fábrica de Monturas ópticas ovaladas finas de acetato de marca propia OEM | KAO-502"
+seoDescription: "Monturas ópticas ovaladas finas en acetato Mazzucchelli, con contornos pulidos a mano y estructura ligera. Adapte colores y ajuste en ODM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas personalizadas, monturas ópticas OEM ODM, gafas de acetato de marca propia, monturas ópticas de acetato Mazzucchelli, monturas ovaladas finas de acetato, fabricante de monturas de acetato pulidas a mano, monturas de acetato personalizadas OEM"
 ---
 ## Características
 

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Bingkai Optik Asetat Retro Unisex | Pembekal Borong"
-seoDescription: "Bingkai optik asetat Mazzucchelli premium dengan engsel 3+2 tersuai. Manfaatkan perkhidmatan OEM/ODM borong kami untuk menyesuaikan jenama kacamata anda. MOQ 300 unit."
-seoKeywords: "pengeluar bingkai optik asetat, kilang cermin mata OEM tersuai, cermin mata label peribadi mewah, bingkai optik asetat borong, pengeluaran cermin mata tersuai China, pembekal bingkai optik premium, cermin mata asetat yang boleh disesuaikan, cermin mata pereka bebas OEM"
+seoTitle: "Pengilang OEM bingkai optik segi empat tepat asetat | KAO-328"
+seoDescription: "Bingkai optik segi empat tepat daripada asetat Mazzucchelli dengan garis atas lurus. Sesuaikan warna hitam dan biru serta lebar bingkai melalui OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik segi empat tepat asetat, pembekal bingkai asetat Mazzucchelli, pengilang bingkai segi empat tepat tersuai, bingkai asetat label peribadi ODM, bingkai asetat hitam dan biru, kilang bingkai optik asetat, pembangunan bingkai segi empat tepat"
 ---
 
 ## Ciri-ciri Utama

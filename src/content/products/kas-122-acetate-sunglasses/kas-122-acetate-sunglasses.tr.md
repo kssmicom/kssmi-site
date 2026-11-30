@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-122 Klasik Vintage Asetat Güneş Gözlüğü | Özel B2B Fabrikası"
-seoDescription: "KAS-122 premium Mazzucchelli asetat güneş gözlükleri için özel fabrikamızla ortaklık kurun. Lüks markalar için 300 MOQ ile tam OEM/ODM özelleştirme sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM gözlük, lüks özel etiketli güneş gözlüğü, Çin asetat çerçeve fabrikası, vintage gözlük tedarikçisi, özel asetat gözlük üretimi, premium marka güneş gözlüğü üreticisi, toptan asetat çerçeveler"
+seoTitle: "Özel etiket için kedi gözü asetat güneş gözlüğü OEM fabrikası | KAS-122"
+seoDescription: "Kalkık kenarlı Mazzucchelli asetat kedi gözü güneş gözlükleri. Silueti ve naylon cam tonunu özel etiket üretimi için uyarlayın; 300 çift/model."
+seoKeywords: "kedi gözü asetat güneş gözlüğü üreticisi, özel etiket kedi gözü güneş gözlüğü OEM, Mazzucchelli asetat kedi gözü güneş gözlüğü, kedi gözü güneş gözlüğü fabrikası, asetat güneş gözlüğü OEM ODM, özel üretim kedi gözü güneş gözlüğü tedarikçisi, asetat güneş gözlüğü tasarım uyarlaması"
 ---
 
 ## Özellikler

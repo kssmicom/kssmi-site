@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-122 Klassische Vintage-Acetat-Sonnenbrillen | B2B-Manufaktur"
-seoDescription: "Partner unserer Manufaktur für KAS-122 Premium-Mazzucchelli-Acetat-Sonnenbrillen. Vollständige OEM/ODM-Individualisierung mit 300 MOQ für Luxusmarken."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelle OEM-Brillen, Luxus-Private-Label-Sonnenbrillen, China Acetat-Rahmen-Fabrik, Vintage-Brillen-Lieferant, Produktion individueller Acetat-Brillen, Premium-Markenbrillen-Hersteller, Acetat-Rahmen Großhandel"
+seoTitle: "OEM-Fabrik für Cat-Eye-Acetat-Sonnenbrillen für Eigenmarken | KAS-122"
+seoDescription: "Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat mit geschwungenen Rändern. Passen Sie Silhouette und Nylonglas-Tönung für Eigenmarken an; 300 Paar/Modell."
+seoKeywords: "Hersteller von Cat-Eye-Acetat-Sonnenbrillen, Cat-Eye-Sonnenbrillen für Eigenmarken OEM, Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat, Fabrik für Cat-Eye-Sonnenbrillen, Acetat-Sonnenbrillen OEM ODM, Lieferant von Cat-Eye-Sonnenbrillen nach Maß, Designanpassung von Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

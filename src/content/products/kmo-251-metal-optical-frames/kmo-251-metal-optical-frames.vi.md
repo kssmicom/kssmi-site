@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận kim loại thời trang KMO-251 | Đối tác sản xuất"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận kim loại KMO-251 có thể tùy chỉnh. Chúng tôi cung cấp dịch vụ sản xuất OEM/ODM cao cấp cho các chuỗi kính mắt sang trọng. MOQ 300."
-seoKeywords: "nhà sản xuất gọng kính kim loại, kính mắt OEM tùy chỉnh, gọng kính nhãn hiệu riêng sang trọng, bán buôn kính mắt, xưởng kính mắt Trung Quốc, gọng kim loại đặt làm, nhà cung cấp gọng kính cao cấp"
+seoTitle: "Nhà Sản Xuất Gọng Kính Kim Loại Tròn Phối Màu Đặt Riêng | KMO-251"
+seoDescription: "Gọng kính cận kim loại tròn phối màu với viền chia đoạn và càng kính mảnh. Thiết kế lại màu từng đoạn cho nhãn hiệu riêng của bạn; 300 cặp/mẫu."
+seoKeywords: "gọng kính kim loại tròn phối màu, nhà sản xuất gọng kính kim loại theo yêu cầu, gọng kính kim loại nhãn hiệu riêng, kính kim loại OEM ODM, gọng kính viền chia đoạn, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính kim loại phối màu"
 ---
 
 ## Đặc điểm

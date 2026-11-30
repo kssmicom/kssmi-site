@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Armações Ópticas Retrô de Luxo em Titânio | Fábrica Custom"
-seoDescription: "Eleve seu portfólio de marca própria com as armações ópticas retrô de luxo KTO-006 em titânio. Frontais de acetato premium, MOQ 300 e personalização OEM/ODM completa."
-seoKeywords: "fabricante de armações ópticas de titânio, óculos retrô personalizados OEM, atacado de armações de luxo acetato titânio, fábrica de óculos premium china, fornecedor de armações ópticas marca própria, produção de óculos de titânio personalizáveis, fabricante de óculos de designer sob medida, fábrica de armações de titânio china"
+seoTitle: "OEM Fábrica de Armações redondas retrô em acetato e titânio de marca própria | KTO-006"
+seoDescription: "Armações redondas retrô com frente em acetato, ponte de fechadura e hastes em titânio; adapte a profundidade e as cores sob a sua marca a partir de 300 pares/modelo."
+seoKeywords: "armações ópticas redondas retrô em acetato e titânio, fabricante de armações ópticas retrô sob medida, óculos de acetato de marca própria, desenvolvimento de armações ópticas OEM ODM, fornecedor de armações com hastes em titânio, fabricante de óculos sob medida, fábrica de armações ópticas com ponte de fechadura"
 ---
 
 ## Características

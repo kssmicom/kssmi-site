@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-125 Gafas de Sol de Acetato de Lujo | Proveedor Mayorista"
-seoDescription: "Asóciese con un fabricante premium para gafas de sol de acetato personalizadas KAS-125. Con acetato Mazzucchelli, 300 MOQ y servicios completos de branding OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas personalizadas OEM, gafas de sol de marca privada de lujo, monturas de acetato al por mayor, fábrica de gafas de China, producción de gafas personalizadas, proveedor de gafas premium, producción de monturas de acetato en China"
+seoTitle: "Fabricante de gafas de sol geométricas de acetato a medida | KAS-125"
+seoDescription: "Gafas de sol geométricas de acetato Mazzucchelli con frente biselado y montura gruesa; desarrollo ODM de coloraciones para marca propia. 300 pares/modelo."
+seoKeywords: "gafas de sol geométricas de acetato Mazzucchelli, gafas de sol geométricas de acetato, fabricante de gafas de sol de acetato geométricas, gafas de sol de acetato a medida OEM, gafas de sol de acetato de marca propia ODM, desarrollo de coloraciones de acetato, proveedor de gafas de sol con lentes de nailon"
 ---
 ## Características
 

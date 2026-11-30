@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Armação Óptica Retrô de Acetato Mazzucchelli | Fábrica Custom"
-seoDescription: "Eleve seu portfólio de marca própria con as armações retrô KAO-344 em acetato Mazzucchelli. Com dobradiças robustas de 4+3 barris e suporte OEM/ODM completo com MOQ de 300."
-seoKeywords: "armações de acetato Mazzucchelli, atacado de armações ópticas, fabricante de óculos China, fábrica de óculos China, marcas de óculos de luxo, óculos de acetato marca própria, armações ópticas personalizáveis, produção de óculos sob medida"
+seoTitle: "Fábrica ODM de armações ópticas aviador de acetato sob medida | KAO-344"
+seoDescription: "Armações ópticas aviador de ponte dupla em acetato Mazzucchelli. Adapte formato da frente, ponte e ajuste por desenvolvimento ODM; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações aviador de acetato tartaruga OEM, fábrica de armações aviador sob medida, armações aviador de acetato de marca própria ODM, desenvolvimento de armações aviador retrô de acetato, personalização do ajuste de armações aviador de acetato, fornecedor de armações aviador Mazzucchelli"
 ---
 
 ## Características

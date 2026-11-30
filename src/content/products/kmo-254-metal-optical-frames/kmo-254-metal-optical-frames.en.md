@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-254 Unique Fashion Metal Optical Frames | Production Partner"
-seoDescription: "Partner with a premier custom factory for KMO-254 color-blocked metal optical frames. Features spring hinges and metal nose pads. 300 MOQ for full OEM support."
-seoKeywords: "metal optical frames manufacturer, custom eyewear production China, luxury unisex optical frames, wholesale metal eyewear supplier, Chinese optical frame factory, private label eyewear manufacturer, bespoke metal frames OEM, customizable optical frames"
+seoTitle: "Custom Hexagon Metal Optical Frames Manufacturer | KMO-254"
+seoDescription: "Faceted hexagon metal optical frames with color-blocked front segments. Adapt the angular front and its finish for a private label run at MOQ 300 pairs/model."
+seoKeywords: "hexagon metal optical frames, custom geometric metal frames manufacturer, private label hexagon eyewear, OEM ODM metal optical frames, faceted metal eyeglass frames supplier, custom eyewear manufacturer, angular metal optical frames factory"
 ---
 
 ## Technical Features

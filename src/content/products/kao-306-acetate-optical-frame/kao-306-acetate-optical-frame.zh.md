@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 灰色中性板材光学镜架 | OEM/ODM"
-seoDescription: "46-23-145mm马祖凯利（Mazzucchelli）板材光学镜架，搭载7牙铰链与一体式鼻托。支持OEM/ODM尺寸定制与镭射Logo，300付/款起订。"
-seoKeywords: "灰色中性板材光学镜架制造商, OEM马祖凯利板材光学镜架, 中国定制光学镜架工厂, 时装设计师私有品牌镜架, 橄榄色板材眼镜批发, 定制镭射Logo光学镜架, ODM板材镜架尺寸定制, 铆钉铰链眼镜供应商"
+seoTitle: "定制透明板材长方形镜架制造商 | KAO-306"
+seoDescription: "透明长方形板材光学镜架的OEM/ODM定制生产。可按您的镜架设计调整前框比例与配色；300付/款起订。"
+seoKeywords: "透明板材光学镜架, 定制板材镜架制造商, OEM ODM光学镜架, 自有品牌板材眼镜, 马祖凯利板材镜架, 长方形眼镜架OEM, 定制眼镜制造商"
 ---
 
 ## 技术特点

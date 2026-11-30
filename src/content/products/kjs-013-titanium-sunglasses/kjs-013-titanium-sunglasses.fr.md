@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Lunettes de Soleil en Titane de Luxe | Fabricant OEM"
-seoDescription: "Vous cherchez des lunettes de luxe sur mesure ? Nos lunettes de soleil en titane premium offrent un placage ionique et des verres en nylon. Personnalisation OEM/ODM complète avec 300 MOQ."
-seoKeywords: "fabricant lunettes de soleil titane, lunettes de soleil de luxe OEM personnalisées, usine de lunettes titane sur mesure, fournisseur de lunettes premium, montures en titane de marque privée, production de lunettes personnalisables, vente en gros de lunettes haut de gamme"
+seoTitle: "Fabricant de Lunettes de Soleil Titane Double Pont sur Mesure | KJS-013"
+seoDescription: "Monture carrée en titane à double pont, finition ionique. Adaptez le design ou la finition en OEM/ODM, y compris marque privée, dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil personnalisées à double pont, lunettes de soleil en titane en marque privée, usine de lunettes de soleil OEM/ODM, montures carrées en titane, développement de lunettes de soleil de luxe personnalisées, production de lunettes en titane"
 ---
 
 ## Caractéristiques

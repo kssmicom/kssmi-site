@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Cermin Mata Hitam Asetat Vintage Berani | Pengilang Khas"
-seoDescription: "Bekerjasama dengan pengilang utama untuk cermin mata hitam asetat vintage berani KAS-111. Bingkai Mazzucchelli gred tinggi dengan engsel 3+2. OEM/ODM lengkap dengan sokongan MOQ 300."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, borong cermin mata vintage berani, kilang cermin mata asetat China, pembekal cermin mata label peribadi, bingkai asetat Mazzucchelli China, cermin mata hitam unisex boleh suai, pengeluaran cermin mata khas"
+seoTitle: "Pengilang OEM Cermin Mata Hitam Asetat Segi Empat Tersuai | KAS-111"
+seoDescription: "Cermin mata hitam segi empat menonjol daripada asetat Mazzucchelli dengan bucu luar berkontur; pembangunan label peribadi dengan lebar disesuaikan dan pewarnaan kanta, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam segi empat asetat OEM, kilang cermin mata hitam asetat label peribadi, pengilang cermin mata asetat tersuai, pembekal cermin mata hitam asetat berkontur, pembangunan cermin mata hitam ODM, pengilang cermin mata hitam segi empat berani"
 ---
 
 ## Ciri-ciri Utama

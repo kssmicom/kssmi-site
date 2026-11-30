@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-020 Lunettes de Soleil Luxe Acétate et Titane | Fabricant OEM"
-seoDescription: "Élevez votre marque avec des lunettes de soleil premium en acétate et titane aérospatial. Nous offrons une personnalisation OEM/ODM complète et des verres en nylon à un faible MOQ de 300."
-seoKeywords: "fabricant de lunettes de soleil en acétate et titane, lunettes de luxe personnalisées OEM, lunettes de soleil en titane de marque privée, fournisseur en gros de montures premium, usine chinoise de lunettes sur mesure, production de lunettes de soleil sur mesure, OEM de lunettes pour maisons de mode de luxe"
+seoTitle: "Fabricant OEM de lunettes de soleil oversize acétate et titane | KJS-020"
+seoDescription: "Lunettes de soleil oversize carrées en acétate et branches en titane, largeur du cerclage et tombé adaptables à votre marque. Fabrication OEM/ODM dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil oversize carrées en acétate, fabricant de lunettes de soleil oversize sur mesure, lunettes de soleil acétate titane OEM, lunettes de soleil oversize marque privée, usine de lunettes de soleil oversize, production OEM ODM de lunettes de soleil oversize, fournisseur de lunettes de soleil acétate de luxe"
 ---
 
 ## Caractéristiques

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Kim Loại Không Gọng Xa Xỉ KRS-210 | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát kim loại không gọng KRS-210 có thể tùy chỉnh. Dịch vụ OEM/ODM đầy đủ, tròng kính nylon cao cấp và MOQ thấp 300 chiếc mỗi mẫu."
-seoKeywords: "nhà sản xuất kính mát kim loại không gọng, bán sỉ kính không gọng, sản xuất kính mát tùy chỉnh, xưởng kính mắt Trung Quốc, kính mắt nhãn hiệu riêng xa xỉ, nhà cung cấp gọng kim loại thiết kế riêng, kính mát không gọng OEM, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà máy kính mát kim loại không viền vuông nhãn hiệu riêng | KRS-210"
+seoDescription: "Kính mát kim loại không viền dạng vuông với càng kim loại mảnh và tròng nylon chuyển sắc; phát triển màu tròng và độ vừa vặn cho nhãn hiệu riêng từ 300 cặp/mẫu."
+seoKeywords: "kính mát không viền vuông theo yêu cầu, nhà máy kính mát kim loại không viền vuông, kính mát vuông nhãn hiệu riêng, kính mắt càng kim loại mảnh, kính mát tròng nylon chuyển sắc, nhà sản xuất kính mát OEM/ODM, nhà cung cấp kính mát kim loại không viền vuông theo yêu cầu"
 ---
 
 ## Đặc điểm

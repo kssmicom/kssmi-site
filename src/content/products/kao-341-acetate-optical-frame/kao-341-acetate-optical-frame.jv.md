@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Retro Mewah KAO-341 | Produsen Kustom"
-seoDescription: "Tingkatake merek sampeyan nganggo frame optik asetat premium KAO-341. Nawakake kustomisasi OEM/ODM lengkap nganggo asetat Mazzucchelli, MOQ 300, lan logo kustom."
-seoKeywords: "frame optik asetat kustom, produsen kacamata asetat, grosir frame optik asetat, pabrik kacamata China, frame optik label pribadi, supplier kacamata mewah China, frame optik kustom, produsen kacamata kustom"
+seoTitle: "Pabrik OEM bingkai asetat trapesium bening miturut pesenan | KAO-341"
+seoDescription: "Bingkai asetat Mazzucchelli trapesium kanthi ngarep biru lan zaitun bening. Iyolah warna lan pas kanggo OEM utawa label pribadi; 300 pasang/model."
+seoKeywords: "pabrikan bingkai optik asetat Mazzucchelli, bingkai asetat trapesium manut pesenan, pabrikan bingkai asetat bening, bingkai ODM bening label pribadi, panyedhiya bingkai asetat semi bening, kustomisasi ukuran bingkai asetat, pabrik pangembangan kacamata trapesium"
 ---
 
 ## Fitur

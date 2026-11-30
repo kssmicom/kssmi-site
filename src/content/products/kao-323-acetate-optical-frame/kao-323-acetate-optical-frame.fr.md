@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Montures Optiques en Acétate Rétro Élégantes | Partenaire de Production"
-seoDescription: "Partenaire d'une usine chinoise de premier plan pour les montures optiques en acétate rétro élégantes KAO-323. Personnalisation complète OEM/ODM sur mesure avec un MOQ de 300 pour les marques de mode de luxe."
-seoKeywords: "montures optiques en acétate, fabricant de montures en acétate personnalisées, usine de lunettes chinoise, lunettes pour marques de mode de luxe, production de montures en acétate sur mesure, montures optiques de marque de distributeur, lunettes rétro élégantes en gros, fournisseur de lunettes en Chine"
+seoTitle: "Usine de montures en acétate rectangle arrondi sur mesure | KAO-323"
+seoDescription: "Montures optiques rectangle arrondi rouge translucide en acétate Mazzucchelli. Ajustez la teinte et les proportions pour un développement ODM ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate rectangle arrondi personnalisées, montures en acétate rouge translucide OEM, usine de montures optiques en marque privée ODM, fournisseur de montures de vue en acétate personnalisées, personnalisation de teinte de monture en acétate, développement de lunettes en acétate arrondies"
 ---
 
 ## Caractéristiques

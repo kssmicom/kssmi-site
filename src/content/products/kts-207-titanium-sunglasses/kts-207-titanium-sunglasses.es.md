@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Titanio de Lujo KTS-207 | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con gafas de sol de titanio de grado aeroespacial personalizables. Monturas premium KTS-207 con lentes de nylon y MOQ de 300 para OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de titanio, fábrica de gafas de sol OEM personalizadas, gafas de lujo de marca propia, proveedor chino de monturas de titanio, producción de gafas a medida, venta al por mayor de gafas unisex China, gafas de sol premium personalizables, gafas para marcas de lujo"
+seoTitle: "Fábrica de Gafas de sol de titanio sin montura de marca privada | KTS-207"
+seoDescription: "Gafas de sol de titanio sin montura con lente geométrica de parte superior plana. El desarrollo de marca privada y OEM ajusta acabado y calce; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol de titanio sin montura, fabricante de gafas de sol geométricas a medida, fábrica de gafas de sol sin montura OEM, gafas de sol de titanio de marca privada, desarrollo de gafas ODM, proveedor de gafas de sol de titanio"
 ---
 
 ## Características

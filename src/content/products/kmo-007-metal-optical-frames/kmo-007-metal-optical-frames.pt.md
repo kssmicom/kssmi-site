@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Armações Ópticas de Metal de Luxo | Fornecedor Atacadista"
-seoDescription: "Eleve o seu portfólio de marca própria com as armações ópticas de metal personalizáveis KMO-007. Construção em metal premium com 300 MOQ e suporte total de fábrica OEM/ODM."
-seoKeywords: "armações ópticas de metal, fabricante de armações ópticas, fábrica de óculos personalizados, fornecedor de óculos chinês, marcas de óculos de luxo, armações de metal atacado, produção óptica sob medida, armações de metal personalizáveis"
+seoTitle: "Fabricante de Armações Ópticas Redondas de Metal Sob Medida | KMO-007"
+seoDescription: "Armações ópticas redondas com hastes finas de metal, produzidas com sua marca e adaptação de tamanho e ajuste; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas redondas, armações ópticas redondas OEM personalizadas, armações de marca própria, fábrica de armações ópticas, fornecedor de armações redondas, desenvolvimento de armações ópticas ODM, fabricante de armações personalizadas"
 ---
 
 ## Características

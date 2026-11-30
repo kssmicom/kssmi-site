@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Óculos de Sol em Metal de Luxo Moderno | Fornecedor de Atacado"
-seoDescription: "Parceria com fabricante profissional para óculos de sol em metal KMS-135 personalizáveis. Design de precisão com ponte dupla para marcas de óculos de luxo com MOQ de 300 peças."
-seoKeywords: "fabricante de óculos de sol em metal, atacado de óculos de luxo, produção de óculos de sol personalizáveis, fábrica de óculos chinesa, marcas de óculos premium, fábrica de óculos OEM, fornecedor de óculos KMS-135"
+seoTitle: "Fábrica de OEM óculos de sol navegador de metal para marca própria | KMS-135"
+seoDescription: "Armação navegador em metal com cantos quadrados e ponte dupla; escolha o tom do náilon e o acabamento para marca própria. Encomendas desde 300 pares/modelo."
+seoKeywords: "óculos de sol navegador de metal, fabricante de óculos de sol navegador personalizados, óculos de sol navegador com ponte dupla, óculos de sol navegador marca própria OEM, fábrica de óculos de sol navegador de metal, produção OEM ODM de óculos de sol de metal, óculos de sol navegador com lentes de náilon"
 ---
 
 ## Características

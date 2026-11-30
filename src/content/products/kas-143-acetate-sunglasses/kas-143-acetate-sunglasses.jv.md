@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Kacamata Hitam Asetat Mewah Vintage | Mitra Produksi"
-seoDescription: "Mitra karo pabrik terkemuka kanggo kacamata hitam asetat mewah vintage KAS-143. Kita nyedhiyakake kustomisasi OEM / ODM lengkap lan 300 MOQ kanggo merek fashion premium."
-seoKeywords: "produsen kacamata hitam asetat, kacamata OEM kustom, rumah mode mewah, pabrik kacamata China, produksi kacamata pesenan, frame asetat grosir, asetat Mazzucchelli premium, supplier kacamata fashion"
+seoTitle: "Produsen Kacamata Hitam Asetat Persegi Panjang Kustom | KAS-143"
+seoDescription: "Kacamata hitam persegi dawa gaya vintage saka asetat Mazzucchelli kanthi jembatan dobel. Atur proporsi ngarep lan warna kanggo produksi ODM label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat kustom, kacamata hitam asetat persegi panjang OEM, pabrik kacamata hitam asetat Mazzucchelli, kacamata hitam asetat label pribadi, pemasok kacamata hitam asetat vintage, pangembangan kacamata hitam asetat ODM, pabrik kacamata hitam asetat OEM"
 ---
 
 ## Fitur

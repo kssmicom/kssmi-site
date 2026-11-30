@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Kính Mát Kim Loại Thời Trang Cao Cấp | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát kim loại cao cấp KMS-228 với công nghệ mạ ion và tròng kính nylon. MOQ 300 với hỗ trợ OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất kính mát kim loại, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, gọng kính kim loại bán sỉ, xưởng kính mắt Trung Quốc, nhà sản xuất kính mát có thể tùy chỉnh, nhà cung cấp kính mắt cao cấp, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà máy kính mát kim loại hình học quá khổ ODM | KMS-228"
+seoDescription: "Kính mát kim loại hình học quá khổ với mặt trước rộng và tròng kính nylon chuyển màu. Chúng tôi phát triển hình dáng và lớp hoàn thiện theo dự án ODM. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát, nhà sản xuất kính mát tùy chỉnh, nhà sản xuất kính mát nhãn hiệu riêng, nhà sản xuất kính mát quá khổ, nhà máy kính mát kim loại hình học, nhà sản xuất kính mắt tùy chỉnh, sản xuất kính mắt OEM/ODM"
 ---
 
 ## Đặc điểm

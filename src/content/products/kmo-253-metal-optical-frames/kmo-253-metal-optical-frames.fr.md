@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal Unisexe de Luxe KMO-253 | Fournisseur en Gros"
-seoDescription: "Associez-vous à une usine de lunettes chinoise de premier plan pour produire des montures optiques en métal de luxe sur mesure. Nous proposons une personnalisation OEM et ODM complète à partir de 300 MOQ."
-seoKeywords: "usine de montures optiques en métal, lunettes OEM personnalisées, lunettes de luxe sur mesure, montures en métal en gros, fabricant de lunettes chinois, lunettes de marque propre premium, production de montures optiques personnalisées"
+seoTitle: "Usine de Montures Optiques Métalliques Rondes Bicolores sur mesure | KMO-253"
+seoDescription: "Montures métalliques rondes bicolores : façade bleu marine, branches orange, cerclage plat texturé. Développez finition et coloris en OEM à partir de 300 paires/modèle."
+seoKeywords: "montures optiques métalliques rondes bicolores, fabricant de montures métalliques sur mesure, montures optiques métalliques en marque propre, montures optiques métalliques OEM ODM, lunettes rondes à cerclage plat, usine de montures optiques sur mesure, fournisseur de montures métalliques rondes"
 ---
 ## Caractéristiques
 - **Fabrication en Métal Premium :** Monture et branches en métal de haute qualité offrant une intégrité structurelle et une esthétique de luxe raffinée.

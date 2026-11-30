@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Armações unissex de acetato tartaruga | Fábrica B2B"
-seoDescription: "Armações ópticas de acetato Mazzucchelli com dobradiças de 7 segmentos e lentes demo para trocar por lentes de grau. Logos e cores OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações unissex de acetato tartaruga, armações ópticas OEM de acetato prontas para lentes de grau, armações ópticas personalizadas na China, óculos de marca própria para lojas conceito, armações ópticas com dobradiças no atacado, armações ópticas com logotipo a laser personalizado, produção de armações de acetato Mazzucchelli, armações ópticas ODM com cores personalizadas"
+seoTitle: "Fabricante de armações ópticas redondas finas de marca própria | KAO-004"
+seoDescription: "Armações ópticas redondas finas em acetato Mazzucchelli, fabricadas sob sua marca própria com o desenho adaptado ao briefing da sua marca; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de marca própria, armações ópticas redondas finas, óculos em acetato Mazzucchelli, fabricante de armações de óculos sob medida, armações redondas de acetato OEM, fabricação de armações de marca própria, armações ópticas ODM, fornecedor de armações ópticas sob medida"
 ---
 
 ## Características

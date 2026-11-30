@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Titanium Mewah KJS-022 yang Berani | Pengilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam titanium gred aeroangkasa yang boleh disesuaikan. Menawarkan pengeluaran OEM/ODM premium penuh dengan MOQ 300 yang fleksibel."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata hitam OEM tersuai, cermin mata jenama peribadi mewah, bingkai titanium yang ditempah khas, kilang cermin mata cina, cermin mata hitam premium borong, pengeluaran cermin mata yang disesuaikan, pembekal cermin mata hitam butik"
+seoTitle: "Pengilang ODM Cermin Mata Hitam Titanium Jambatan Berganda | KJS-022"
+seoDescription: "Cermin mata hitam titanium jambatan berganda dengan tepi atas rata; sesuaikan palang atas dan padanan tangkai untuk label sendiri. Pengeluaran OEM dan ODM, minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam titanium jambatan berganda, pengilang cermin mata hitam titanium tersuai, cermin mata hitam titanium atas rata OEM, cermin mata hitam logam label peribadi, kilang cermin mata hitam titanium, pengeluaran cermin mata hitam jambatan berganda ODM, pembekal cermin mata hitam titanium mewah"
 ---
 
 ## Ciri-ciri Utama

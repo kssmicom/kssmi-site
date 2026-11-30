@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Metallo Classici Luxury KMS-507 | Produttore B2B"
-seoDescription: "Arricchisci la tua linea private label con gli occhiali da sole in metallo personalizzabili KMS-507. Offriamo servizi OEM/ODM completi, lenti in nylon di alta qualità e MOQ ridotto di 300 pezzi."
-seoKeywords: "produttore occhiali da sole in metallo, occhiali da sole in metallo su misura, occhiali da sole in metallo all'ingrosso, occhiali da sole metallici OEM, fabbrica occhiali Cina, marchio occhiali private label, occhiali personalizzabili B2B, fornitore occhiali da sole"
+seoTitle: "Produttore di occhiali da sole senza montatura sottili su misura | KMS-507"
+seoDescription: "Occhiali da sole in metallo senza montatura con ponte sottile. Sviluppate tinte sfumate delle lenti e finitura metallica tramite produzione ODM; minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in metallo senza montatura, occhiali da sole senza montatura su misura, occhiali da sole senza montatura sottili OEM, occhiali senza montatura a marchio proprio, fornitore di occhiali da sole in metallo OEM ODM, fabbrica di occhiali da sole su misura, sviluppo di occhiali in metallo senza montatura"
 ---
 
 ## Caratteristiche

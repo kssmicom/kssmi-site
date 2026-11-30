@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Lunettes de Soleil Luxe en Acétate | Partenaire de Production"
-seoDescription: "Associez-vous à une usine de premier plan pour les lunettes de soleil de luxe en acétate KAS-163. Acétate Mazzucchelli premium, charnières 3+2 et MOQ de 300 pour OEM/ODM sur mesure."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes personnalisées KAS-163, usine de lunettes en acétate en Chine, lunettes de soleil de marque propre de luxe, montures en acétate Mazzucchelli en gros, partenaire de production de lunettes sur mesure, fournisseur de lunettes pour marques premium, lunettes de soleil en acétate personnalisables Chine"
+seoTitle: "Usine OEM de lunettes de soleil œil-de-chat en acétate pour marque propre | KAS-163"
+seoDescription: "Lunettes de soleil œil de chat aux pointes relevées en acétate Mazzucchelli, développées en ODM pour des programmes de marque propre avec façade ailée, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil œil de chat en acétate, lunettes de soleil œil de chat en acétate sur mesure OEM, lunettes de soleil œil de chat de marque propre, usine de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil œil de chat, développement de lunettes de soleil en acétate ODM, fabricant de lunettes de soleil en acétate personnalisées"
 ---
 
 ## Caractéristiques

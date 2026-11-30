@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Fesyen Tren KAS-344 | Produsen Kustom"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat Mazzucchelli premium KAS-344 sing nampilake bantalan irung titanium. Kustomisasi OEM/ODM lengkap kanthi MOQ 300."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, frame asetat Mazzucchelli, pabrik kacamata China, grosir frame asetat, produksi kacamata sing bisa dikustomisasi, produsen kacamata China"
+seoTitle: "Produsen OEM kacamata hitam asetat aviator miturut pesenan | KAS-344"
+seoDescription: "Kacamata hitam aviator saka asetat Mazzucchelli kanthi jembatan dobel. Garap pas lan proporsi frame kanggo produksi label pribadi; 300 pasang/model."
+seoKeywords: "kacamata hitam asetat aviator Mazzucchelli, kacamata hitam asetat aviator khusus, pabrik kacamata hitam aviator label pribadi, produsen OEM kacamata hitam aviator, pemasok lensa kacamata hitam nilon khusus, pemasok kacamata asetat, pangembangan pas kacamata hitam asetat"
 ---
 
 ## Fitur

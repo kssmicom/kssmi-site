@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 Kühne Vintage Unisex Acetat-Sonnenbrillen | Custom Factory"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit den anpassbaren KAS-112 kühnen Vintage-Acetat-Sonnenbrillen. Premium Mazzucchelli-Rahmen, 300 MOQ. Erfahrene OEM/ODM-Fabrik."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, individuelle OEM Sonnenbrillen, Luxus Private Label Brillen, Acetat-Rahmen Großhandel, chinesische Brillenfabrik, anpassbare Acetat-Sonnenbrillen, Premium-Brillenlieferant, Brillenproduktion China"
+seoTitle: "OEM-Fabrik für gerundete Rechteck-Sonnenbrillen aus Acetat nach Maß | KAS-112"
+seoDescription: "Havanna-Acetat-Sonnenbrillen in gerundeter Rechteckform aus Mazzucchelli-, JIMEI- oder JINYU-Acetat. Rahmenmaße und Glastönung für OEM anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen nach Maß, Acetat-Sonnenbrillen OEM ODM, Acetat-Sonnenbrillen für Eigenmarken, Hersteller von Mazzucchelli-Acetat-Sonnenbrillen, Fabrik für rechteckige Acetat-Sonnenbrillen, Lieferant von Havanna-Acetat-Sonnenbrillen, Acetat-Sonnenbrillen OEM Sonderanfertigung"
 ---
 
 ## Eigenschaften

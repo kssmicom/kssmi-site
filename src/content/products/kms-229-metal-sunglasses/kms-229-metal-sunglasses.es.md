@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Gafas de Sol de Metal de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su cartera de gafas con las gafas de sol de metal premium KMS-229. Chapado iónico avanzado y diseño ergonómico. MOQ de 300 con servicios personalizados OEM/ODM completos."
-seoKeywords: "gafas de sol de metal premium, fabricante de gafas personalizadas, fábrica de gafas de sol en China, marcas de gafas de lujo, monturas de metal al por mayor, producción de gafas a medida, gafas de moda, diseñadores independientes"
+seoTitle: "ODM Fabricante de gafas de sol hexagonales de metal a medida | KMS-229"
+seoDescription: "Gafas de sol hexagonales de metal con montura angular y lentes de nailon; personalice frontal, acabado y lente para marca propia. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol, fabricante de gafas de sol personalizadas, fabricante de gafas de sol de marca propia, fabricante de gafas de sol hexagonales, gafas de sol de metal personalizadas, fabricante de gafas de sol de lujo, fabricación de gafas OEM/ODM"
 ---
 
 ## Características

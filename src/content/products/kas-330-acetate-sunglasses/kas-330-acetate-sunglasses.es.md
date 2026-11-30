@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Audaces Unisex de Acetato KAS-330 | Fábrica Custom"
-seoDescription: "Asóciese con un socio de producción líder para las gafas audaces de acetato KAS-330. Calidad Mazzucchelli premium, personalización completa OEM/ODM con MOQ de 300 unidades."
-seoKeywords: "fabricante gafas acetato, gafas custom OEM, eyewear luxury private label, monturas acetato al por mayor, fábrica gafas acetato China, gafas moda unisex OEM, producción eyewear a medida, proveedor premium gafas China"
+seoTitle: "Fabricante de gafas de sol cuadradas de acetato de diseño marcado a medida | KAS-330"
+seoDescription: "Gafas de sol cuadradas audaces de acetato Mazzucchelli, adaptadas mediante desarrollo ODM a su color y proporciones de montura, con 300 pares/modelo."
+seoKeywords: "gafas de sol audaces de acetato Mazzucchelli, gafas de sol cuadradas audaces personalizadas, fabricante de gafas de sol de acetato marca privada, fábrica ODM de gafas de sol audaces, lentes de sol de nailon personalizadas, proveedor OEM de gafas de acetato, desarrollo OEM de gafas de acetato"
 ---
 
 ## Características

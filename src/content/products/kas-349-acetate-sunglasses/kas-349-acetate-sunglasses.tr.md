@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-349 Klasik Unisex Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Özelleştirilebilir unisex asetat güneş gözlükleri ile marka portföyünüzü yükseltin. Premium OEM/ODM üretimi, naylon lensler ve 300 MOQ ile özel donanım sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, özel marka gözlük markaları, Çin güneş gözlüğü fabrikası, özelleştirilebilir asetat güneş gözlüğü, toptan moda gözlükleri, özel tasarım gözlük tedarikçisi"
+seoTitle: "Özel etiket için büyük boy kare asetat güneş gözlüğü OEM fabrikası | KAS-349"
+seoDescription: "Mazzucchelli asetat ve naylon lensli oversize kare güneş gözlükleri. Kalın kaş formunu ve yüzey bitişini geliştiriyoruz; minimum 300 çift/model."
+seoKeywords: "Mazzucchelli oversize asetat güneş gözlüğü, oversize kare güneş gözlüğü üreticisi, özel etiket asetat güneş gözlüğü OEM, özel üretim kalın kaşlı güneş gözlüğü fabrikası, asetat güneş gözlüğü ODM geliştirme, naylon lensli güneş gözlüğü tedarikçisi, asetat güneş gözlüğü çerçevesi tedariki"
 ---
 
 ## Özellikler

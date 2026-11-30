@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Kacamata Ireng Asetat Mewah Klasik | Produsen Custom"
-seoDescription: "Frame asetat premium Mazzucchelli kanthi engsel rivet 3+2 kanggo daya tahan mewah. Kustomisasi OEM/ODM lengkap kanthi 300 MOQ kanggo omah mode global."
-seoKeywords: "produsen kacamata ireng asetat, kacamata ireng OEM custom, kacamata label pribadi mewah, grosir frame asetat, pabrik kacamata Cina, produksi kacamata Cina, produksi kacamata custom, supplier kacamata premium"
+seoTitle: "Pabrik OEM kacamata hitam asetat bingkai kandel miturut pesenan | KAS-153"
+seoDescription: "Kacamata hitam persegi panjang bingkai kandel saka asetat Mazzucchelli, diprodhuksi miturut spesifikasi OEM kanthi ngarep lan gagang kandel, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat bingkai kandel, pabrik kacamata hitam asetat kustom, kacamata hitam asetat kandel OEM, kacamata hitam bingkai kandel label pribadi, pemasok kacamata hitam asetat Mazzucchelli, desain kacamata hitam asetat ODM, produsen kacamata hitam asetat miturut pesenan"
 ---
 
 ## Fitur

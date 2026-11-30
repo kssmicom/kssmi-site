@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate de Luxe Classiques KAS-153 | Fabricant sur Mesure"
-seoDescription: "Montures en acétate premium Mazzucchelli dotées de charnières à 3+2 rivets pour une durabilité de luxe. Personnalisation OEM/ODM complète avec un MOQ de 300 pour les maisons de mode mondiales."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de luxe de marque propre, montures en acétate en gros, usine de lunettes chinoise, production de lunettes en Chine, production de lunettes sur mesure, fournisseur de lunettes premium"
+seoTitle: "Usine OEM de lunettes de soleil en acétate à monture épaisse sur mesure | KAS-153"
+seoDescription: "Lunettes de soleil rectangulaires à monture épaisse en acétate Mazzucchelli, fabriquées selon vos spécifications OEM avec façade et branches épaisses, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate à monture épaisse, usine de lunettes de soleil en acétate sur mesure, lunettes de soleil en acétate épaisses OEM, lunettes de soleil à monture épaisse de marque propre, fournisseur de lunettes de soleil en acétate Mazzucchelli, conception de lunettes de soleil en acétate ODM, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

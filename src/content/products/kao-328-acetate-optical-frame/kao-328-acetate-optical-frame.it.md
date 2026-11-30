@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Montatura Ottica in Acetato Retrò Unisex | Fornitore all'Ingrosso"
-seoDescription: "Montature ottiche premium in acetato Mazzucchelli con cerniere personalizzate 3+2. Sfrutta il nostro servizio all'ingrosso OEM/ODM per personalizzare il tuo marchio di occhiali. MOQ di 300 pz."
-seoKeywords: "produttore di montature ottiche in acetato, fabbrica di occhiali OEM su misura, occhiali di lusso a marchio privato, montature ottiche in acetato all'ingrosso, produzione di occhiali su misura in Cina, fornitore di montature ottiche premium, occhiali in acetato personalizzabili, OEM per designer di occhiali indipendenti"
+seoTitle: "Produttore OEM di montature ottiche rettangolari in acetato | KAO-328"
+seoDescription: "Montature ottiche rettangolari in acetato Mazzucchelli con linea superiore dritta. Adatta le varianti nero e blu e la larghezza in OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche rettangolari in acetato, fornitore di montature in acetato Mazzucchelli, produttore di montature rettangolari su misura, montature in acetato a marchio privato ODM, montature in acetato nero e blu, fabbrica di montature ottiche in acetato, sviluppo montature rettangolari"
 ---
 
 ## Caratteristiche

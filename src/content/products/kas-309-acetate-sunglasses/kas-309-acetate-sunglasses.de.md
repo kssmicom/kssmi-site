@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-309 Stilvolle Retro-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Partner eines führenden Herstellers für die Premium-Acetat-Sonnenbrille KAS-309. Hochwertige Mazzucchelli-Rahmen mit 300er Mindestbestellmenge und vollem OEM/ODM-Support."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, individuelle Brillenproduktion China, KAS-309 Großhandel Sonnenbrillen, Premium Mazzucchelli Acetat-Rahmen, Private Label Sonnenbrillen OEM, maßgeschneiderte Brillenfabrik, China Sonnenbrillen Lieferant, anpassbare Acetat-Brillen"
+seoTitle: "OEM-Fabrik für Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat | KAS-309"
+seoDescription: "Winklige Katzenaugen-Acetat-Sonnenbrillen aus Mazzucchelli-Acetat, als Eigenmarkenmodell mit erhöhter Oberkante und spitzen Außenecken gefertigt, 300 Paar/Modell."
+seoKeywords: "Hersteller von Katzenaugen-Acetat-Sonnenbrillen, individuelle Katzenaugen-Sonnenbrillen OEM, Fabrik für Sonnenbrillen aus Mazzucchelli-Acetat, Katzenaugen-Acetat-Sonnenbrillen Eigenmarke, Lieferant winkliger Katzenaugen-Acetat-Sonnenbrillen, Katzenaugen-Sonnenbrillen ODM Entwicklung, Hersteller individueller Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

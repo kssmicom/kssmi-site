@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Occhiali da Sole in Acetato Unisex Trendy | Produttore Su Misura"
-seoDescription: "Collabora con una fabbrica leader per gli occhiali da sole in acetato KAS-320. Con acetato Mazzucchelli premium e cerniere a 4+3 barili. OEM/ODM completo con MOQ 300. Personalizza oggi!"
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, montature in acetato Mazzucchelli, fabbrica occhiali cinese, occhiali private label lusso, fornitore occhiali da sole moda unisex, produzione occhiali su misura, produttore occhiali premium Cina"
+seoTitle: "Produttore di occhiali da sole panto in acetato su misura | KAS-320"
+seoDescription: "Occhiali da sole panto tondi in acetato Mazzucchelli con doppio ponte. Specificate le lenti in nylon per produzione OEM/ODM e private label; minimo 300 paia/modello."
+seoKeywords: "occhiali da sole panto in acetato, produttore di occhiali da sole in acetato su misura, fabbrica di occhiali da sole in acetato Mazzucchelli, occhiali da sole tondi OEM ODM, occhiali da sole in acetato private label, fornitore di occhiali da sole panto su misura, produzione OEM di occhiali in acetato"
 ---
 
 ## Caratteristiche

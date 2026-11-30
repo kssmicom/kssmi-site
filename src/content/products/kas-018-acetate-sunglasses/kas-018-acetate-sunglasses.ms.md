@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Cermin Mata Hitam Asetat Unisex Mewah | Pengeluar Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat mewah KAS-018. Bingkai premium Mazzucchelli dengan engsel 3+2 tong. OEM/ODM penuh dengan MOQ 300 unit."
-seoKeywords: "pengeluar cermin mata hitam asetat, kacamata label peribadi mewah, cermin mata hitam tersuai China, bingkai asetat KAS-018, borong cermin mata pereka, kilang kacamata China, pengeluaran kacamata tempahan, kacamata boleh suai"
+seoTitle: "Pengeluar Cermin Mata Hitam Cat-Eye Mazzucchelli Tersuai | KAS-018"
+seoDescription: "Cermin mata hitam cat-eye asetat Mazzucchelli dengan kanta nilon. Bentuk hadapan dan ton kanta boleh disesuaikan untuk label peribadi anda; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat Mazzucchelli, cermin mata hitam cat-eye asetat tersuai, cermin mata hitam cat-eye OEM, kilang cermin mata hitam asetat label peribadi, pembekal cermin mata hitam cat-eye uniseks, pembangunan ODM cermin mata hitam cat-eye, pengeluar cermin mata asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

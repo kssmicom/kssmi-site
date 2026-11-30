@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Graue Unisex-Acetat-Brillenfassungen | OEM/ODM"
-seoDescription: "Mazzucchelli-Acetatfassungen 46-23-145 mm mit 7-teiligen Scharnieren und integrierten Nasenauflagen. OEM/ODM-Wunschmaße und eigene Laserlogos; 300 Paar/Modell."
-seoKeywords: "Hersteller grauer Unisex-Acetat-Brillenfassungen, OEM-Brillenfassungen aus Mazzucchelli-Acetat, Fabrik für individuelle Brillenfassungen in China, Eigenmarken-Fassungen für Modedesigner, Großhandel für olivfarbene Acetat-Brillen, Brillenfassungen mit individuellem Laserlogo, ODM-Größenanpassung von Acetat-Fassungen, Zulieferer von Brillen mit genieteten Scharnieren"
+seoTitle: "Hersteller transparenter rechteckiger Acetatfassungen nach Maß | KAO-306"
+seoDescription: "OEM/ODM-Maßfertigung klarer rechteckiger Acetat-Brillenfassungen. Passen Sie Frontproportionen und Farbgebung Ihrem Fassungsdesign an; 300 Paar/Modell."
+seoKeywords: "transparente Acetat-Brillenfassungen, Hersteller von Acetatfassungen nach Maß, optische Fassungen OEM ODM, Private-Label-Acetatbrillen, Mazzucchelli-Acetatfassungen, rechteckige Brillenfassungen OEM, Brillenhersteller nach Maß"
 ---
 
 ## Eigenschaften

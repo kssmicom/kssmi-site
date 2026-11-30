@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Occhiali da Sole in Acetato Unisex Retrò | Fabbrica Custom"
-seoDescription: "Collabora con una primaria fabbrica cinese per gli occhiali in acetato KAS-308. Materiale Mazzucchelli premium con personalizzazione OEM/ODM completa e MOQ flessibile di 300 pezzi."
-seoKeywords: "produttore occhiali acetato, occhiali OEM personalizzati, occhiali private label lusso, fabbrica montature acetato cina, occhiali unisex retrò ingrosso, fornitore occhiali premium, produzione eyewear personalizzabile, produzione occhiali cina"
+seoTitle: "Produttore di occhiali da sole quadrati in acetato private label | KAS-308"
+seoDescription: "Occhiali da sole quadrati ampi in acetato Mazzucchelli, realizzati sulle vostre specifiche OEM con linea superiore dritta e aste in acetato, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole quadrati in acetato, occhiali da sole quadrati in acetato personalizzati OEM, produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole quadrati a marchio proprio, fornitore di occhiali da sole quadrati ampi in acetato, design di occhiali da sole in acetato ODM, produttore di occhiali da sole in acetato personalizzati"
 ---
 
 ## Caratteristiche

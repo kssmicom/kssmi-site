@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat KAO-347 | Pembekal Borong Tersuai"
-seoDescription: "Bingkai optik asetat KAO-347 tersuai yang menampilkan engsel spring premium dan asetat Mazzucchelli. Penyesuaian jenama OEM/ODM sepenuhnya dengan MOQ 300 unit yang rendah."
-seoKeywords: "pengilang bingkai optik asetat, bingkai optik OEM tersuai, kacamata asetat tersuai, kilang kacamata cina, kacamata label peribadi mewah, kacamata tersuai borong, pembekal bingkai asetat premium, pengeluaran cermin mata boleh suai"
+seoTitle: "Pembuat Bingkai Optik Asetat Segi Empat Tersuai | KAO-347"
+seoDescription: "Bingkai segi empat asetat Mazzucchelli dalam hitam, havana dan kelabu jernih. Bangunkan profil sebagai gaya label peribadi; 300 pasang/model."
+seoKeywords: "pembuat bingkai optik asetat Mazzucchelli, bingkai asetat segi empat OEM, kilang bingkai segi empat tersuai, bingkai segi empat asetat label peribadi, pembangunan bingkai asetat kelabu jernih, penyesuaian saiz bingkai segi empat, pembekal bingkai asetat Mazzucchelli"
 ---
 
 ## Ciri-ciri Utama

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Óculos de Sol em Acetato Bold Fashion | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria de luxo com óculos de sol em acetato ousados e personalizáveis. Oferecemos produção OEM/ODM completa e branding sob medida com MOQ de 300 pçs."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol OEM personalizados, óculos de marca própria de luxo, armações em acetato atacado, fábrica de óculos chinesa, óculos de sol de moda OEM, fornecedor de óculos premium, produção em acetato sob medida"
+seoTitle: "Fábrica OEM de óculos de sol quadrados grossos em acetato sob medida | KAS-101"
+seoDescription: "Óculos de sol quadrados em acetato com frente transparente espessa e lentes de náilon. Adapte a silhueta robusta e a cor das lentes ao seu design; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol quadrados grossos em acetato, óculos de sol em acetato Mazzucchelli OEM, óculos de sol quadrados de armação espessa sob medida, fábrica de óculos de sol quadrados em acetato, fornecedor de óculos de sol em acetato de marca própria, desenvolvimento ODM de óculos de sol quadrados de moda, fabricante de óculos em acetato sob medida"
 ---
 
 ## Características

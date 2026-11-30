@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Luxo em Fibra de Carbono KSS-031 | Fábrica OEM Atacado"
-seoDescription: "KSS-031: Óculos de sol premium em fibra de carbono de grau aeroespacial com precisão CNC e dobradiças de 2+1 barril. Serviços OEM/ODM especialistas. MOQ 200."
-seoKeywords: "fabricante de óculos de sol de fibra de carbono, óculos de sol OEM personalizados China, armações de fibra de carbono atacado, fornecedor de óculos marca própria, fábrica de óculos de sol de luxo, óculos de fibra de carbono CNC, fabricante de óculos B2B, exportação de óculos OEM"
+seoTitle: "Fábrica de OEM Óculos de sol redondos com ponte dupla em carbono sob medida | KSS-031"
+seoDescription: "Óculos de sol arredondados em fibra de carbono com ponte dupla; desenvolva a trama e o ajuste para projetos ODM, com produção a partir de 200 pares/modelo."
+seoKeywords: "óculos de sol redondos com ponte dupla em carbono personalizados, óculos de sol arredondados com ponte dupla em carbono, fabricante de óculos de sol em carbono, óculos de sol em carbono de marca própria, desenvolvimento OEM/ODM de óculos de sol em carbono, fábrica OEM de óculos de sol com ponte dupla, fornecedor de óculos em carbono personalizados"
 ---
 
 ## Características

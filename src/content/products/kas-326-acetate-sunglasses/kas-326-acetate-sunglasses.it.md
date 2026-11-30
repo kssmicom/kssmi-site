@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato con Rivetti Classici KAS-326 | Fornitore all'Ingrosso"
-seoDescription: "Acquista occhiali da sole in acetato con rivetti classici su misura da una fabbrica leader OEM/ODM. Montature Mazzucchelli di alta qualità, MOQ 300 e supporto completo per la personalizzazione."
-seoKeywords: "occhiali da sole in acetato personalizzati, ingrosso occhiali in acetato, produttore occhiali da sole private label, fabbrica occhiali personalizzati Cina, OEM occhiali da sole premium, occhiali da sole con rivetti personalizzabili, produzione occhiali di design su misura"
+seoTitle: "Fabbrica Private Label di Occhiali da Sole Tondi in Acetato | KAS-326"
+seoDescription: "Occhiali da sole tondi in acetato Mazzucchelli, sviluppati per il private label con una tinta lenti in nylon scelta per la vostra palette, da 300 paia/modello."
+seoKeywords: "occhiali da sole tondi in acetato Mazzucchelli, occhiali da sole in acetato tondi su misura, occhiali da sole tondi private label, produttore OEM di occhiali da sole tondi, tinte lenti in nylon su misura, fabbrica di occhialeria in acetato, sviluppo di occhiali da sole private label"
 ---
 
 ## Caratteristiche

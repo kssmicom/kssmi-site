@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Armações Ópticas de Metal Fashion Únicas | Fornecedor Atacadista"
-seoDescription: "Eleve seu portfólio de marca própria com as armações ópticas de metal personalizáveis KMO-258. Frontais de acetato premium com hastes banhadas a íons para marcas de luxo. MOQ 300."
-seoKeywords: "armações de acetato e metal, armações ópticas de metal, fabricante de óculos, fábrica de óculos na China, marcas de óculos de marca própria, armações ópticas no atacado, produção de óculos personalizáveis, óculos banhados a íons"
+seoTitle: "Fábrica Armações Redondas Acetato com Ponte Metálica sob medida | KMO-258"
+seoDescription: "Produção para sua marca própria. Aros redondos em acetato azul-lago sobre ponte e hastes metálicas finas; escolha tons de acetato translúcido e o revestimento, a partir de 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas redondas sob medida, armações de acetato com ponte metálica, armações ópticas de acetato translúcido, fábrica de armações ópticas de marca própria, fornecedor de armações de acetato OEM ODM, armações redondas com ponte metálica, armações ópticas de acetato sob medida"
 ---
 
 ## Características

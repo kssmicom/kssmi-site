@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Gafas de Sol de Titanio de Lujo | Fabricante OEM"
-seoDescription: "¿Buscas gafas de lujo a medida? Nuestras gafas de sol de titanio premium cuentan con revestimiento iónico y lentes de nylon. Personalización OEM/ODM completa con 300 MOQ."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol de lujo OEM personalizadas, fábrica de gafas de titanio a medida, proveedor de gafas de sol premium, monturas de titanio de marca privada, producción de gafas de sol personalizables, venta al por mayor de gafas de alta gama"
+seoTitle: "Fabricante de Gafas de Sol de Titanio Doble Puente a Medida | KJS-013"
+seoDescription: "Montura cuadrada de titanio con doble puente y acabado iónico. Adapta el diseño o el acabado con OEM/ODM, incluida marca privada, desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol personalizadas de doble puente, gafas de sol de titanio de marca privada, fábrica de gafas de sol OEM/ODM, monturas cuadradas de titanio, desarrollo de gafas de sol de lujo personalizadas, producción de gafas de titanio"
 ---
 
 ## Características

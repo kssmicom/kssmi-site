@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận Titanium cao cấp KTO-017 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Gọng kính cận Titanium cao cấp KTO-017 mang lại độ bền chuẩn hàng không và sự thoải mái siêu nhẹ. Hợp tác với chúng tôi để tùy chỉnh OEM/ODM toàn diện với MOQ 300 cái."
-seoKeywords: "nhà sản xuất gọng kính titanium, gọng kính cận OEM tùy chỉnh, kính mắt thương hiệu riêng cao cấp, nhà cung cấp gọng titan theo yêu cầu, nhà máy kính titan Trung Quốc, gọng kính cận cao cấp OEM, kính titan có thể tùy chỉnh, đối tác sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất gọng kính quang học tròn titan theo yêu cầu OEM | KTO-017"
+seoDescription: "Gọng kính quang học tròn titan với mặt trước mảnh; tinh chỉnh biên dạng mặt trước, độ vừa vặn và màu sắc cho sản xuất thương hiệu riêng; tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học tròn titan, nhà sản xuất gọng kính titan theo yêu cầu, gọng kính titan thương hiệu riêng, nhà cung cấp gọng kính titan mảnh, phát triển gọng kính quang học OEM ODM, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính hoàn toàn bằng titan"
 ---
 
 ## Đặc điểm

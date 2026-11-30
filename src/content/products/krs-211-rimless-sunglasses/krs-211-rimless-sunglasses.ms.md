@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Titanium Rimless Mewah KRS-211 | Pengeluar Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam titanium rimless KRS-211 yang boleh disesuaikan. Lensa nilon premium dan 300 MOQ untuk jenama butik mewah."
-seoKeywords: "pengeluar cermin mata hitam titanium tanpa bingkai, pembekal kacamata OEM tersuai, cermin mata hitam label peribadi mewah, kilang kacamata titanium China, pengeluaran bingkai rimless tempahan, rakan kongsi jenama kacamata butik, kilang pengeluaran cermin mata hitam China"
+seoTitle: "Kilang OEM Cermin Mata Hitam Titanium Tanpa Bingkai Geometrik tersuai | KRS-211"
+seoDescription: "Cermin mata hitam titanium tanpa bingkai geometrik, kanta nilon bergradasi; warna kanta dan kemasan titanium boleh dipilih untuk ODM, 300 pasang/model."
+seoKeywords: "cermin mata hitam titanium tanpa bingkai tersuai, pengilang cermin mata hitam titanium geometrik, cermin mata hitam titanium label peribadi, kilang cermin mata titanium tanpa bingkai, cermin mata hitam kanta nilon bergradasi, cermin mata hitam titanium OEM/ODM, pembekal cermin mata hitam geometrik tersuai"
 ---
 
 ## Ciri-ciri Utama

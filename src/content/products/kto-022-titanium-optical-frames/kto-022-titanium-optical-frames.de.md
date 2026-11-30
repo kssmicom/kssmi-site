@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-022 Luxus-Titan-Brillengestelle | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihre Luxus-Brillenkollektion mit den anpassbaren Titan-Brillengestellen KTO-022. Spezialisierte OEM/ODM-Produktion für Premiummarken mit 300er MOQ."
-seoKeywords: "Titan-Brillengestelle, Luxus-Brillenherstellung, Brillen-OEM-Fabrik, China-Titanbrillen-Lieferant, Premium-Brillenmarkenproduktion, Eigenmarken-Brillengestelle, anpassbare Titangestelle, chinesischer Brillenhersteller"
+seoTitle: "Hersteller Abgerundet-quadratischer Titan-Brillenfassungen nach Maß | KTO-022"
+seoDescription: "Abgerundet-quadratische Fassungen aus Titan in Schildpatt-, Schwarz- und Silbertönen, ab 300 Paar/Modell; Größe und Farbvariante fürs Private Label anpassbar."
+seoKeywords: "individuelle eckige Brillenfassungen aus Titan, Hersteller abgerundet-quadratischer Titanfassungen, Brillenfassungen aus Titan als Private Label, Fabrik für Titanfassungen OEM/ODM, individuelle abgerundete Brillenfassungen, Lieferant für Brillenentwicklung aus Titan, Fertigung von Titanfassungen nach Maß"
 ---
 
 ## Eigenschaften

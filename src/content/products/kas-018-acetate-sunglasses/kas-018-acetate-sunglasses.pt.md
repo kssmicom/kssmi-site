@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Óculos de Sol de Acetato Unissex de Luxo | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol de luxo KAS-018. Armações premium Mazzucchelli com dobradiças de 3+2 barris. OEM/ODM completo com MOQ de 300 pçs."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de luxo marca própria, óculos de sol personalizados China, armações de acetato KAS-018, óculos de grife atacado, fábrica de óculos China, produção de óculos sob medida, óculos personalizáveis"
+seoTitle: "Fabricante de óculos de sol gatinho Mazzucchelli sob medida | KAS-018"
+seoDescription: "Óculos de sol gatinho de armação marcante em acetato Mazzucchelli com lentes de náilon. Adapte a forma da frente e o tom das lentes à sua marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol gatinho em acetato sob medida, óculos de sol gatinho OEM, fábrica de óculos de sol em acetato de marca própria, fornecedor de óculos de sol gatinho unissex, desenvolvimento ODM de óculos de sol gatinho, fabricante de óculos em acetato sob medida"
 ---
 
 ## Características

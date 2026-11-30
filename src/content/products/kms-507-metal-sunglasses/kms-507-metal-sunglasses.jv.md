@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-507 Kacamata Hitam Logam Klasik Mewah | Produsen B2B"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo kacamata logam KMS-507 sing bisa dikustomisasi. Kita nawakake layanan OEM/ODM lengkap, lensa nilon premium, lan MOQ minimal 300 unit."
-seoKeywords: "produsen kacamata hitam logam, kacamata hitam logam kustom, grosir kacamata hitam logam, kacamata hitam logam OEM, pabrik kacamata China, merek kacamata hitam label pribadi, kacamata hitam B2B, supplier kacamata hitam"
+seoTitle: "Produsen kacamata hitam tanpa rim lampis kustom | KMS-507"
+seoDescription: "Kacamata hitam logam tanpa rim kanthi kreteg tipis. Kembangna werna lensa gradasi lan finishing logam liwat produksi ODM; minimal 300 pasang/model."
+seoKeywords: "produsen kacamata hitam logam tanpa rim, kacamata hitam tanpa rim pesenan, kacamata hitam tanpa rim lampis OEM, kacamata tanpa rim label pribadi, pemasok kacamata hitam logam OEM ODM, pabrik kacamata hitam pesenan, pangembangan kacamata logam tanpa rim"
 ---
 
 ## Fitur

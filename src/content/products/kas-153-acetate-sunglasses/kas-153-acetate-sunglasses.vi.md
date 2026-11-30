@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat xa xỉ cổ điển KAS-153 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Gọng kính axetat Mazzucchelli cao cấp kết hợp bản lề đinh tán 3+2 cho độ bền xa xỉ. Tùy chỉnh OEM/ODM toàn diện với MOQ 300 cho các nhà mốt toàn cầu."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán sỉ gọng kính axetat, nhà máy kính mắt Trung Quốc, sản xuất kính mắt Trung Quốc, sản xuất kính mắt theo yêu cầu, nhà cung cấp kính mắt cao cấp"
+seoTitle: "Nhà máy OEM kính mát axetat gọng dày theo yêu cầu | KAS-153"
+seoDescription: "Kính mát axetat hình chữ nhật gọng dày bằng axetat Mazzucchelli, sản xuất theo đặc tả OEM của bạn với gọng trước và càng dày chắc, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat gọng dày, nhà máy kính mát axetat tùy chỉnh, kính mát axetat gọng dày OEM, kính mát gọng dày nhãn riêng, nhà cung cấp kính mát axetat Mazzucchelli, thiết kế kính mát axetat ODM, nhà sản xuất kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

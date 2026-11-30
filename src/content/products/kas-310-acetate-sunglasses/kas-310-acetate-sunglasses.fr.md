@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Lunettes de Soleil en Acétate Tendance Classic | Partenaire de Production"
-seoDescription: "Élevez votre marque avec les lunettes de soleil en acétate Mazzucchelli premium KAS-310. Nous offrons une personnalisation OEM/ODM complète pour les maisons de mode de luxe avec un MOQ de 300 unités."
-seoKeywords: "lunettes de soleil en acétate Mazzucchelli, lunettes de soleil en acétate personnalisées OEM, fabricant de lunettes en Chine, lunettes de mode marque de distributeur, lunettes de soleil de créateur personnalisables, lunettes premium en gros, usine de montures en acétate sur mesure"
+seoTitle: "Fabricant OEM de lunettes de soleil aviateur en acétate Mazzucchelli | KAS-310"
+seoDescription: "Lunettes de soleil aviateur en acétate Mazzucchelli à double pont et branches fines. Adaptez les proportions de monture pour la production OEM en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil aviateur en acétate, lunettes de soleil aviateur en acétate sur mesure OEM, fabricant de montures en acétate Mazzucchelli, lunettes de soleil aviateur pour marque propre, fournisseur de lunettes de soleil en acétate à double pont, conception de lunettes de soleil aviateur ODM, fabricant de lunettes de soleil en acétate personnalisées"
 ---
 
 ## Caractéristiques

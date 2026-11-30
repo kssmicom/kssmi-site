@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-202 Occhiali da Sole a Giorno in Metallo di Lusso | Fabbrica OEM"
-seoDescription: "Acquista occhiali da sole a giorno in metallo di lusso KRS-202 da un produttore OEM cinese leader. Lenti in nylon premium e cerniere resistenti con MOQ 300. Contattaci per ODM."
-seoKeywords: "produttore occhiali da sole a giorno in metallo, occhiali di lusso all'ingrosso, occhiali personalizzati OEM Cina, fornitore occhiali private label, fabbrica occhiali a giorno unisex, ODM occhiali di alta gamma, occhiali con montatura in metallo premium, ingrosso occhiali qualità export"
+seoTitle: "Flat-Top Produttore di occhiali da sole in metallo su misura senza montatura | KRS-202"
+seoDescription: "Occhiali da sole rettangolari senza montatura in metallo premium con lenti in nylon sfumate, adattati su richiesta in ODM private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole senza montatura rettangolari, occhiali da sole in metallo personalizzati OEM, fabbrica di occhiali da sole private label, fornitore ODM di occhiali senza montatura, produttore di occhiali da sole con lenti in nylon, sviluppo del design di occhiali da sole, produttore di occhiali da sole personalizzati"
 ---
 
 ## Caratteristiche Tecniche

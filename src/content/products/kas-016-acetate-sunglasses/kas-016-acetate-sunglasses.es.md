@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-016 Gafas de Sol de Lujo Modernas en Acetato | Fabricante a Medida"
-seoDescription: "Haga crecer su marca de gafas de lujo con las gafas de sol de acetato premium Mazzucchelli KAS-016. Ofrecemos personalización OEM/ODM completa con un MOQ de 300. Asóciese con nosotros hoy."
-seoKeywords: "gafas de sol de acetato Mazzucchelli, fabricante de gafas personalizadas, fábrica de gafas OEM, productor chino de gafas, proveedor de marcas de moda de lujo, producción de gafas de marca propia, monturas de acetato personalizables, producción de gafas de sol a medida"
+seoTitle: "Fabricante OEM de gafas de sol hexagonales de acetato a medida | KAS-016"
+seoDescription: "Gafas de sol hexagonales de acetato Mazzucchelli con borde marcado, producidas en la lámina de acetato y el tono de lente de nailon que elija. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol hexagonales de acetato OEM, fábrica de gafas de sol geométricas de acetato, gafas de sol hexagonales de marca privada ODM, proveedor de gafas de sol hexagonales a medida, desarrollo OEM de gafas de sol hexagonales, fabricante de gafas de sol de acetato de borde grueso"
 ---
 
 ## Características

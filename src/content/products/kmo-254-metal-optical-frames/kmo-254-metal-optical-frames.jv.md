@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Fesyen Unik KMO-254 | Mitra Produksi"
-seoDescription: "Mitra karo pabrik kustom utama kanggo frame optik logam color-blocked KMO-254. Fitur engsel pegas lan bantalan irung logam. 300 MOQ kanggo dhukungan OEM lengkap."
-seoKeywords: "produsen frame optik logam, produksi kacamata kustom China, frame optik unisex mewah, supplier kacamata logam grosir, pabrik frame optik China, produsen kacamata private label, frame logam pesenan khusus OEM, frame optik sing bisa dikustomisasi"
+seoTitle: "Produsen Frame Optik Logam Heksagon Kustom | KMO-254"
+seoDescription: "Frame optik logam heksagon faset kanthi bagéan ngarep warna blok. Sesuaiaké profil sudhut lan finishing kanggo label pribadi kanthi pesenan minimal 300 pasang/model."
+seoKeywords: "frame optik logam heksagon, produsen frame logam geometris kustom, kacamata heksagon label pribadi, frame optik logam OEM ODM, supplier frame logam faset, produsen kacamata kustom, pabrik frame logam sudhutan"
 ---
 
 ## Fitur

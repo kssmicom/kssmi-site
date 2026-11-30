@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Frame Optik Asetat Werna Zaitun | Pemasok Grosir"
-seoDescription: "Kanggo merek butik: frame optik asetat Mazzucchelli werna zaitun nganggo engsel 7 ruas. Ukuran lan logo cetak pesenan OEM/ODM wiwit 300 pasang/model."
-seoKeywords: "produsen frame optik asetat werna zaitun, frame optik OEM werna Havana, kacamata nganggo logo cetak pesenan, pemasok frame asetat Mazzucchelli China, frame label pribadi kanggo merek butik, grosir frame optik asetat corak garis, frame optik ODM kanthi ukuran pesenan, kacamata pesenan kanggo jaringan optik"
+seoTitle: "Produsen OEM Frame Kacamata Cat-Eye Asetat Mazzucchelli | KAO-305"
+seoDescription: "Frame optik cat-eye cilik saka asetat Mazzucchelli zaitun kanthi garis ndhuwur tipis. Warna lan ukuran bisa dicocogake kanggo lini label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame kacamata cat-eye asetat, produsen kacamata pesenan, frame asetat Mazzucchelli, frame optik asetat zaitun, kacamata asetat merek dhewe, frame optik OEM ODM, kacamata cat-eye cilik"
 ---
 
 ## Fitur

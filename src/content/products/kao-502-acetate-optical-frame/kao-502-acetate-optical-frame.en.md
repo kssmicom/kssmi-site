@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-502 Luxury Retro Acetate Optical Frames | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with KAO-502 premium acetate optical frames. Full OEM/ODM customization for luxury brands with 300 MOQ. Inquire now!"
-seoKeywords: "acetate optical frames manufacturer, custom OEM eyewear production, luxury private label optical frames, wholesale acetate frames China, Chinese eyewear factory OEM, bespoke optical frame supplier, premium boutique eyewear manufacturing, customizable acetate glasses production"
+seoTitle: "Private Label Slim Oval Acetate Optical Frames OEM Factory | KAO-502"
+seoDescription: "Slim oval optical frames in Mazzucchelli acetate with hand-polished contours and a lightweight build. Adapt colourways and frame fit under ODM; 300 pairs/model."
+seoKeywords: "custom eyewear manufacturer, OEM ODM optical frames, private label acetate eyewear, Mazzucchelli acetate optical frames, slim oval acetate eyeglass frames, hand polished acetate frames manufacturer, custom acetate frames OEM"
 ---
 ## Technical Features
 

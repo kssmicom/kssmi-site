@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol KAS-344 de Acetato na Moda | Fabricante Personalizado"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol premium KAS-344 em acetato Mazzucchelli com plaquetas de titânio. Personalização OEM/ODM completa com MOQ de 300."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de marca própria de luxo, armações de acetato Mazzucchelli, fábrica de óculos chinesa, armações de acetato no atacado, produção de óculos personalizáveis, fabricante de óculos da China"
+seoTitle: "Fabricante OEM de óculos de sol aviador de acetato sob medida | KAS-344"
+seoDescription: "Óculos de sol aviador em acetato Mazzucchelli com ponte dupla. Desenvolva o caimento e as proporções da armação para produção de marca própria; 300 pares/modelo."
+seoKeywords: "óculos de sol aviador de acetato Mazzucchelli, óculos de sol de acetato aviador personalizados, fábrica de óculos de sol aviador marca própria, fabricante OEM de óculos de sol aviador, fornecedor de lentes de sol de náilon personalizadas, fornecedor de óculos de acetato, desenvolvimento do ajuste de óculos de sol de acetato"
 ---
 
 ## Características

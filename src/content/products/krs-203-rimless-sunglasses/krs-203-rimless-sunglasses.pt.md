@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Metal Rimless de Luxo KRS-203 | Fabricante OEM e ODM"
-seoDescription: "Parceria com uma fábrica chinesa profissional para os óculos de sol sem aro em metal premium KRS-203. MOQ de 300 para marca própria OEM/ODM e lentes de nylon personalizadas."
-seoKeywords: "fabricante de óculos de sol em metal sem aro, produção de óculos premium KRS-203, óculos de marca própria China, atacado óculos de sol rimless, óculos de sol com lentes de nylon personalizadas, fornecedor de óculos dobradiça de mola, fábrica de óculos B2B China, fábrica de óculos de luxo para exportação"
+seoTitle: "Fábrica de OEM de óculos de sol de metal sem aro octogonais sob medida | KRS-203"
+seoDescription: "Óculos de sol octogonais sem aro com hastes de metal premium e lentes de nylon, tom de lente e materiais de marca própria em séries OEM, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol sem aro octogonais, óculos de sol de metal personalizados OEM, fábrica de óculos de sol de marca própria, fornecedor ODM de óculos sem aro, fabricante de óculos de sol com lentes de nylon, desenvolvimento de tons de lente personalizados, fabricante de óculos de sol personalizados"
 ---
 
 ## Características

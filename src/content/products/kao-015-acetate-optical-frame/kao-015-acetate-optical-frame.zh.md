@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 奢华透明板材光学镜架 | 定制供应商"
-seoDescription: "手工精修的马祖凯利板材光学镜架，搭载5牙铰链。支持通过OEM/ODM定制尺寸与金属Logo，300付/款起订。"
-seoKeywords: "奢华透明板材光学镜架制造商, 手工精修马祖凯利板材OEM镜架, 定制金属Logo光学眼镜, 中国板材光学镜架供应商, 时装品牌私有品牌镜架, 多牙铰链光学镜架批发, ODM定制尺寸光学镜架, 零售连锁定制光学镜架"
+seoTitle: "定制平顶板材眼镜架制造商 | KAO-015"
+seoDescription: "马祖凯利（Mazzucchelli）板材平顶长方形光学镜架。可为自有品牌定制前框与镜腿的配色对比；300付/款起订。"
+seoKeywords: "定制板材光学镜架制造商, 平顶板材镜架, 长方形眼镜架OEM, 自有品牌板材眼镜, 马祖凯利板材镜架, 定制眼镜制造商, OEM ODM光学镜架"
 ---
 
 ## 特点

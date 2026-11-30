@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Fesyen Logam & Asetat Mewah KMS-118 | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan pengeluar terkemuka untuk cermin mata hitam logam & asetat KMS-118. Menampilkan engsel tong 2+1 yang tahan lama dan penyesuaian OEM/ODM penuh dengan 300 MOQ."
-seoKeywords: "cermin mata hitam logam asetat, gaya kacamata fesyen mewah, pengeluar cermin mata hitam OEM, kilang kacamata China, jenama kacamata premium, cermin mata hitam tersuai borong"
+seoTitle: "Kilang OEM cermin mata hitam segi empat tepat asetat logam tersuai | KMS-118"
+seoDescription: "Bingkai hadapan segi empat tepat asetat dengan tangkai logam nipis; sesuaikan warna asetat, kanta dan padanan tangkai untuk label peribadi. Dari 300 pasang/model."
+seoKeywords: "cermin mata hitam segi empat tepat asetat logam, pengilang cermin mata hitam asetat tersuai, cermin mata hitam asetat logam OEM, cermin mata hitam asetat label peribadi, kilang cermin mata hitam asetat tortoiseshell, cermin mata hitam asetat tangkai logam, pengeluaran cermin mata hitam OEM ODM"
 ---
 
 ## Ciri-ciri Utama

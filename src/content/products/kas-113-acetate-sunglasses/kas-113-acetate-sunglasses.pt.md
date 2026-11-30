@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Óculos de Sol Unissex Ousados em Acetato Premium | Fábrica"
-seoDescription: "Eleve sua marca com os óculos de sol unissex ousados em acetato KAS-113. Construção Mazzucchelli premium com personalização OEM/ODM completa."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de marca própria de luxo, fábrica chinesa de óculos de acetato, fornecedor sob medida"
+seoTitle: "Fábrica OEM de óculos de sol gatinho suave de acetato para marca própria | KAS-113"
+seoDescription: "Óculos de sol gatinho em acetato Mazzucchelli com cantos elevados. Ajuste a silhueta e o tom da lente de nylon para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol gatinho sob medida, óculos de sol gatinho de acetato OEM ODM, óculos de sol gatinho de acetato marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol gatinho de acetato, óculos de sol gatinho com lente de nylon OEM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características Técnicas

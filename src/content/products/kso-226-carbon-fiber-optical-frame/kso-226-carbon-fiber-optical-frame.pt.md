@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Luxo em Fibra de Carbono KSO-226 | Fabricante OEM"
-seoDescription: "Adquira armações ópticas de luxo em fibra de carbono KSO-226 com grão de mogno exclusivo de um fabricante líder na China. Personalização OEM/ODM escalável com MOQ de 200."
-seoKeywords: "fabricante de armações ópticas de fibra de carbono, óculos de fibra de carbono personalizados KSO-226, atacado de armações ópticas China, óculos de fibra de carbono marca própria, fornecedor OEM de óculos de luxo, armações de fibra de carbono grão mogno, fábrica de armações ópticas B2B, óculos de fibra de carbono ODM"
+seoTitle: "Fábrica de OEM armações ópticas quadradas de fibra de carbono | KSO-226"
+seoDescription: "Armações ópticas quadradas de cantos arredondados em fibra de carbono, acabamento mogno e hastes de titânio; defina desenho e ajuste para ODM, mínimo 200 pares/modelo."
+seoKeywords: "armações ópticas quadradas de fibra de carbono, fabricante de armações quadradas de fibra de carbono, armações de fibra de carbono com veio de mogno, armações ópticas quadradas com hastes de titânio, armações ópticas quadradas marca própria, desenvolvimento de armações de fibra de carbono OEM ODM, armações quadradas de cantos arredondados sob medida"
 ---
 
 ## Características

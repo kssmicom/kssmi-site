@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Frame Optik Asetat Retro Unik | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame optik asetat premium KAO-315. Nampilake engsel 4+3 barrel lan MOQ 300 kanthi kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen frame optik asetat, kacamata OEM kustom, frame label pribadi mewah, grosir kacamata asetat, pabrik kacamata China, frame optik pesanan, supplier kacamata premium, produksi kacamata kustom"
+seoTitle: "Pabrik frame asetat kothak bunder label pribadi | KAO-315"
+seoDescription: "Frame optik asetat kothak bunder saka asetat Mazzucchelli, JIMEI utawa JINYU; ngembangake warna lan ukuran kanggo label pribadi utawa OEM/ODM, 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, produsen frame asetat kothak bunder, frame kacamata asetat label pribadi, frame optik asetat Havana OEM, ukuran frame asetat kustom, pabrik kacamata asetat ODM, pemasok frame asetat"
 ---
 
 ## Fitur

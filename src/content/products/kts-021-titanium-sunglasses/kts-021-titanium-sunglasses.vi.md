@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Kính Mát Titanium Thời Trang Độc Đáo | Đối Tác Sản Xuất"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu cho kính mát titanium xa xỉ. Cung cấp dịch vụ tùy chỉnh OEM/ODM đầy đủ cho các nhãn hiệu riêng với MOQ 300 cái."
-seoKeywords: "nhà sản xuất kính mát titanium, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán sỉ gọng kính titanium, nhà máy kính mắt Trung Quốc, nhà cung cấp kính mát cao cấp"
+seoTitle: "Nhà máy kính mát titan tròn nhãn hiệu riêng | KTS-021"
+seoDescription: "Phát triển kính mát titan tròn mảnh cho nhãn hiệu riêng và chọn tròng nylon phù hợp với thiết kế của bạn; tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan tròn đặt riêng, kính mát titan tròn nhãn hiệu riêng, sản xuất kính mát titan OEM, nhà máy kính titan ODM, kính mát titan tròn tùy chỉnh, phát triển kính titan đặt riêng"
 ---
 
 ## Đặc điểm

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Bingkai Optik Asetat Jernih Mewah | Pembekal Tersuai"
-seoDescription: "Bingkai optik asetat Mazzucchelli kemasan tangan menggunakan engsel 5 ruas. Sesuaikan saiz dan logo logam melalui OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat jernih mewah, bingkai asetat Mazzucchelli OEM kemasan tangan, cermin mata optik dengan logo logam tersuai, pembekal bingkai optik asetat China, bingkai label peribadi untuk rumah fesyen, borong bingkai optik dengan engsel berbilang ruas, bingkai optik ODM dengan dimensi tersuai, bingkai optik tempahan untuk rangkaian runcit"
+seoTitle: "Pengeluar Bingkai Cermin Mata Asetat Flat-Top Tersuai | KAO-015"
+seoDescription: "Bingkai optik segi empat tepat flat-top daripada asetat Mazzucchelli. Sesuaikan kontras antara hadapan dan tangkai untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar bingkai optik asetat tersuai, bingkai asetat flat-top, bingkai cermin mata segi empat OEM, cermin mata asetat jenama sendiri, bingkai asetat Mazzucchelli, pengeluar cermin mata tersuai, bingkai optik OEM ODM"
 ---
 
 ## Ciri-ciri Utama

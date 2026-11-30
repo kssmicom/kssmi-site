@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Luxo em Fibra de Carbono KSS-012 | Fabricante OEM"
-seoDescription: "Seja parceiro de um fabricante chinês líder para os óculos de sol de luxo em fibra de carbono KSS-012. Óculos em carbono de grau aeroespacial CNC com serviços OEM/ODM e MOQ de 200."
-seoKeywords: "fabricante de óculos de sol de fibra de carbono, armações de carbono personalizadas, OEM de óculos de luxo China, óculos de sol de fibra de carbono no atacado, óculos de carbonos usinados em CNC, óculos de sol de luxo de marca própria, armações de alta relação resistência-peso, óculos de carbono aeroespacial premium"
+seoTitle: "Fábrica de óculos de sol de frente plano de fibra de carbono para marca própria | KSS-012"
+seoDescription: "Óculos de sol de frente plano de fibra de carbono com aro superior espesso e lentes de náilon; desenvolva tecido e tom para marca própria; lote mínimo 200 pares/modelo."
+seoKeywords: "óculos de sol de frente plano de fibra de carbono, fabricante de óculos de sol de frente plano sob medida, fábrica de óculos de sol de fibra de carbono com aro superior, óculos de sol com lentes de náilon ODM, óculos de sol de frente plano marca própria, desenvolvimento de óculos de fibra de carbono OEM ODM, óculos de sol de fibra de carbono com aro superior espesso"
 ---
 
 ## Características

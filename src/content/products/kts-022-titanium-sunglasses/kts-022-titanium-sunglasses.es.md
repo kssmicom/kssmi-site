@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Gafas de Sol de Lujo de Titanio | Fabricante a Medida"
-seoDescription: "Eleve su marca con las gafas de sol de titanio personalizables KTS-022. Con bisagras de barril 2+1 y lentes de nylon con un MOQ de 300 para socios de gafas de marca propia."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol OEM personalizadas, gafas de lujo de marca propia, fábrica china de gafas de titanio, gafas de sol con lentes de nylon personalizables, socio de producción de gafas premium, monturas de titanio al por mayor China, gafas de sol de diseñador personalizadas OEM"
+seoTitle: "Fabricante de Gafas de Sol Cuadradas de Esquinas Redondeadas en Titanio a medida | KTS-022"
+seoDescription: "Gafas de sol cuadradas de titanio con aro y patilla ligeros y finos, llevadas a cabo con desarrollo ODM y selección de lentes de nylon; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol cuadradas de titanio a medida, gafas de sol de titanio de marca privada, fábrica OEM de gafas de sol de titanio, producción ODM de gafas de titanio, gafas de sol cuadradas de titanio personalizadas, fabricante de gafas de titanio"
 ---
 
 ## Características

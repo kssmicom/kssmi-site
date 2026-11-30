@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Occhiali da Sole in Titanio Audaci di Lusso | Produttore su Misura"
-seoDescription: "Migliora il tuo marchio private label con audaci occhiali da sole in titanio. Dotati di cerniere a 3+2 barilotti e resistente placcatura ionica. Pieno supporto OEM/ODM con MOQ di 300."
-seoKeywords: "produttore occhiali da sole in titanio su misura, fabbrica occhiali OEM, occhiali da sole di lusso private label, montature in titanio all'ingrosso, produzione cinese occhiali premium, fornitore occhiali brand boutique, occhiali in titanio personalizzabili"
+seoTitle: "Produttore di Occhiali da Sole in Titanio a Frontale Piatto su misura | KJS-023"
+seoDescription: "Occhiali da sole in titanio a frontale piatto con bordo spesso color oro e aste in titanio, prodotti su specifica OEM con il vostro marchio, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio su misura, occhiali da sole in titanio a frontale piatto OEM, fabbrica di occhiali da sole in titanio a marchio proprio, fornitore di occhiali da sole in titanio, sviluppo di occhiali da sole in titanio ODM, produttore di occhiali da sole audaci a frontale piatto, fabbrica di occhiali da sole in metallo su misura OEM"
 ---
 
 ## Caratteristiche

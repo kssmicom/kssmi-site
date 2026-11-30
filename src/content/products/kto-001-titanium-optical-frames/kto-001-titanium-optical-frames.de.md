@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-001 Luxus-Titan-Brillenfassungen | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit individualisierbaren KTO-001 Titan-Brillenfassungen. Luftfahrtqualität für Luxusmarken mit 300 Mindestbestellmenge und OEM-Support."
-seoKeywords: "Hersteller Titanbrillen, individuelle OEM-Brillen China, Luxus-Privatlabel-Fassungen, Großhandel Titanbrillen, chinesische Brillenfabrik, maßgeschneiderte Titanbrillen, Optikproduktion Premiummarken, individueller Brillenhersteller"
+seoTitle: "OEM Hersteller rahmenloser optischer Fassungen aus Titan nach Maß | KTO-001"
+seoDescription: "Rahmenlose optische Fassungen aus Titan mit kantigem Glas und offener Front; entwickeln Sie Glasform und Passform für Ihre Optiklinie, ab 300 Paar/Modell."
+seoKeywords: "individuelle rahmenlose optische Fassungen aus Titan, Hersteller rahmenloser optischer Fassungen aus Titan, Fabrik für optische Fassungen aus Titan OEM, optische Fassungen aus Titan Private Label, Lieferant von Titanbrillen OEM/ODM, Entwicklung rahmenloser Brillen, Hersteller geometrischer optischer Fassungen aus Titan"
 ---
 
 ## Eigenschaften

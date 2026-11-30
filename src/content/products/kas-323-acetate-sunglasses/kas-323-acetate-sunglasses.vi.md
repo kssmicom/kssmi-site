@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat cao cấp Unisex thời thượng KAS-323 | Xưởng sản xuất"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat unisex thời thượng KAS-323. Axetat Mazzucchelli cao cấp, MOQ 300 cái và hỗ trợ OEM/ODM đầy đủ từ Trung Quốc."
-seoKeywords: "nhà sản xuất kính mát axetat cao cấp, xưởng sản xuất kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ Trung Quốc, bán buôn kính mát axetat unisex, đối tác sản xuất kính mắt theo yêu cầu, nhà cung cấp gọng kính axetat Mazzucchelli, xưởng sản xuất kính mắt Trung Quốc cho các nhà thiết kế, kính mát thời thượng có thể tùy chỉnh"
+seoTitle: "Xưởng kính mát axetat chữ nhật bo góc theo yêu cầu | KAS-323"
+seoDescription: "Kính mát chữ nhật bo góc axetat Mazzucchelli với càng kính mỏng, sản xuất theo dòng nhãn hiệu riêng OEM/ODM với tông đỏ nổi bật hoặc havana. Đặt tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát axetat chữ nhật bo góc, xưởng kính mát axetat theo yêu cầu, nhà sản xuất kính mát axetat Mazzucchelli, kính mát bo góc nhãn hiệu riêng, sản xuất kính mát axetat OEM ODM, kính mát chữ nhật bo góc theo yêu cầu, phát triển kính mát axetat OEM"
 ---
 
 ## Đặc điểm

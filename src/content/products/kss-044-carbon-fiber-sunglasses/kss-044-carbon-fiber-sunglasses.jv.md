@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-044 Kacamata Hitam Serat Karbon Mewah | Produsen OEM Kustom"
-seoDescription: "Pesen kacamata hitam serat karbon KSS-044 premium saka produsen OEM terkemuka ing China. Kita nawakake kustomisasi ODM lengkap kanggo merek mewah kanthi MOQ 200 unit."
-seoKeywords: "produsen kacamata hitam serat karbon, kacamata hitam OEM kustom, kacamata label pribadi China, grosir frame serat karbon, supplier kacamata hitam mewah, kacamata serat karbon kustom, produsen kacamata hitam B2B, kacamata kualitas ekspor China"
+seoTitle: "Pabrik kacamata hitam persegi serat karbon label pribadi | KSS-044"
+seoDescription: "Kacamata hitam persegi saka serat karbon kanthi rim kebak lan pojok alus; tentokake finishing tenunan lan pas frame kanggo label pribadi, 200 pasang/model."
+seoKeywords: "kacamata hitam persegi serat karbon khusus, produsen kacamata hitam persegi serat karbon, pabrik kacamata hitam serat karbon OEM/ODM, kacamata hitam persegi label pribadi, panyedhiya kacamata serat karbon OEM/ODM, pangembangan kacamata serat karbon, produsen kacamata hitam persegi"
 ---
 
 ## Fitur

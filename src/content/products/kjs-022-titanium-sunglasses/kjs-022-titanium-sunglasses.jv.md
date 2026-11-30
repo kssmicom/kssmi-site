@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Titanium Mewah KJS-022 | Pabrikan Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam titanium kelas aerospace sing bisa dikustomisasi. Nawakake produksi OEM/ODM premium lengkap kanthi MOQ 300 sing fleksibel."
-seoKeywords: "produsen kacamata hitam titanium, kacamata hitam OEM kustom, kacamata merek pribadi mewah, bingkai titanium sing disesuaikan, pabrik kacamata cina, kacamata hitam premium grosir, produksi kacamata kustom, pemasok kacamata hitam butik"
+seoTitle: "Produsen ODM Kacamata Hitam Titanium Kreteg Dobel | KJS-022"
+seoDescription: "Kacamata hitam titanium kreteg dobel kanthi ndhuwur rata; atur palang ndhuwur lan pas gagang kanggo label sampeyan. Produksi OEM lan ODM, minimal 300 pasang/model."
+seoKeywords: "kacamata hitam titanium kreteg dobel, produsen kacamata hitam titanium kustom, kacamata hitam titanium ndhuwur rata OEM, kacamata hitam logam label pribadi, pabrik kacamata hitam titanium, produksi kacamata hitam kreteg dobel ODM, panyedhiya kacamata hitam titanium mewah"
 ---
 
 ## Fitur

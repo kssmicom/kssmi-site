@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Frame Optik Asetat Klawu Unisex | OEM/ODM"
-seoDescription: "Frame optik asetat Mazzucchelli 46-23-145 mm nganggo engsel 7 ruas lan bantalan irung nyawiji. Ukuran lan logo laser pesenan OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat klawu unisex, frame optik asetat Mazzucchelli OEM, pabrik frame optik pesenan ing China, frame label pribadi kanggo desainer mode, grosir kacamata asetat werna zaitun, frame optik nganggo logo laser pesenan, pangaturan ukuran frame asetat ODM, pemasok kacamata nganggo engsel keling"
+seoTitle: "Produsen Frame Asetat Persegi Panjang Bening Pesenan | KAO-306"
+seoDescription: "Produksi OEM/ODM pesenan bingkai optik asetat bening persegi dawa. Atur proporsi lan warna ngarep manut desain bingkai sampeyan; 300 pasang/model."
+seoKeywords: "frame optik asetat bening, produsen frame asetat pesenan, frame optik OEM ODM, kacamata asetat merek dhewe, frame asetat Mazzucchelli, frame persegi panjang OEM, produsen kacamata pesenan"
 ---
 
 ## Fitur

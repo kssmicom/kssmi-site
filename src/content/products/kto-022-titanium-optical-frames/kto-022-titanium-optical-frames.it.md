@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Titanio di Lusso KTO-022 | Produttore su Misura"
-seoDescription: "Eleva la tua collezione di occhiali di lusso con le montature ottiche in titanio personalizzabili KTO-022. Produzione specializzata OEM/ODM per marchi premium con MOQ 300."
-seoKeywords: "montature ottiche in titanio, produzione occhiali di lusso, fabbrica occhiali OEM, fornitore occhiali in titanio Cina, produzione marchi occhiali premium, montature ottiche private label, montature in titanio personalizzabili, produttore occhiali cinese"
+seoTitle: "Produttore Montature Quadrate con Angoli Arrotondati in Titanio su Misura | KTO-022"
+seoDescription: "Montature quadrate con angoli arrotondati in titanio, toni tartaruga, nero e argento, con minimo 300 paia/modello; misura e colorazione adattabili al private label."
+seoKeywords: "montature ottiche quadrate in titanio su misura, produttore montature quadrate con angoli arrotondati in titanio, montature per occhiali in titanio private label, fabbrica montature in titanio OEM/ODM, montature ottiche quadrate arrotondate su misura, fornitore sviluppo occhiali in titanio, produzione montature in titanio su misura"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Gafas de Sol de Acetato Trendy Unisex | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato trendy unisex KAS-345. Material Mazzucchelli premium, MOQ de 300 y personalización completa OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas unisex premium, fábrica de monturas de acetato china, gafas de sol de marca propia de lujo, gafas de acetato personalizables, socio de producción de gafas en China, gafas de moda a medida"
+seoTitle: "Fabricante OEM de gafas de sol rectangulares de acetato a medida | KAS-345"
+seoDescription: "Gafas de sol rectangulares de acetato Mazzucchelli, fabricadas en OEM con ajuste según especificaciones y color elegido; pedido mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol rectangulares de acetato Mazzucchelli, gafas de sol de acetato rectangulares personalizadas, gafas de sol de acetato marca privada OEM, fábrica de gafas de sol rectangulares, lentes de sol de nailon personalizadas, fabricante de gafas de acetato, desarrollo OEM de gafas de sol de acetato"
 ---
 
 ## Características

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato Modernos KAS-502 | Fábrica Custom"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol de acetato personalizáveis KAS-502. Armações Mazzucchelli premium, MOQ 300 e suporte OEM/ODM completo."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos OEM personalizados, óculos de luxo marca própria, armações de acetato atacado, fábrica de óculos chinesa, óculos unissex elegantes, produção de óculos premium, óculos de acetato personalizáveis"
+seoTitle: "Fábrica de óculos de sol ovais estreitos de acetato para marca própria | KAS-502"
+seoDescription: "Óculos de sol ovais estreitos em acetato Mazzucchelli com lentes de nylon; desenvolvemos a silhueta compacta e as cores rosa ou havana, mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol ovais estreitos de acetato Mazzucchelli, óculos de sol ovais estreitos em acetato personalizados, fabricante de óculos de sol em acetato de marca própria, desenvolvimento OEM de óculos de sol em acetato, fábrica de óculos de sol com lentes de nylon, fornecedor de armações ovais compactas de sol, fornecimento de óculos de sol em acetato personalizados"
 ---
 
 ## Características

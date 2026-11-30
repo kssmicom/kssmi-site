@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-019 Óculos de Sol de Luxo de Acetato e Titânio | Fabricante OEM"
-seoDescription: "Eleve sua marca própria com óculos de sol de luxo de acetato e titânio personalizáveis. Galvanização iônica de precisão e recursos OEM/ODM com MOQ de 300."
-seoKeywords: "óculos de sol acetato titânio OEM, óculos de luxo marca própria, fabricante armações acetato personalizadas, fábrica chinesa óculos de sol titânio, fornecedor óculos de sol sob medida, produção óculos premium China"
+seoTitle: "Fabricante de óculos de sol cat-eye de acetato e titânio sob medida | KJS-019"
+seoDescription: "Frente cat eye em acetato com hastes de titânio para edições de marca própria; tom do acetato e da lente à escolha. Pedidos a partir de 300 pares/modelo."
+seoKeywords: "óculos de sol cat eye acetato e titânio, fabricante de óculos de sol cat eye personalizados, óculos de sol cat eye acetato OEM, óculos de sol cat eye marca própria, fábrica de óculos de sol com hastes de titânio, desenvolvimento de óculos de sol OEM ODM, fornecedor de óculos de sol cat eye de luxo"
 ---
 
 ## Características

@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-023 Luxus-Sonnenbrillen aus Titan | Auftragshersteller"
-seoDescription: "Partner für hochwertige KTS-023 Titan-Sonnenbrillen. Spezialisiert auf High-End-OEM/ODM-Produktion für globale Marken mit 300 MOQ."
-seoKeywords: "Titan-Sonnenbrillen Hersteller, Custom OEM Brillen, Luxus-Eigenmarken-Rahmen, Designer-Titan-Sonnenbrillen, chinesische Brillenfabrik, Großhandel Titan-Sonnenbrillen, anpassbare Brillenproduktion, Premium-Brillenlieferant"
+seoTitle: "Hersteller geometrischer Sonnenbrillen aus Titan nach Maß | KTS-023"
+seoDescription: "Sechseckige Sonnenbrillen aus Titan auf schmalem Vollrandrahmen. OEM- und Private-Label-Entwicklung umfasst Metallfinish und Farbauswahl; 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, geometrische Sonnenbrillen aus Titan individuell, Lieferant für Private-Label-Sonnenbrillen, OEM-ODM-Sonnenbrillenfabrik, Titanbrillen mit Vollrand, individuelle Entwicklung von Metallsonnenbrillen, Lieferant von Sonnenbrillen aus Titan"
 ---
 
 ## Eigenschaften

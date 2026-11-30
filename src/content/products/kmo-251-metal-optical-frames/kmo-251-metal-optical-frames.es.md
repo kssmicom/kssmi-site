@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Monturas Ópticas de Metal de Moda | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con las monturas de metal personalizables KMO-251. Ofrecemos producción OEM/ODM premium para cadenas ópticas de alta gama. 300 MOQ."
-seoKeywords: "fabricante monturas ópticas metal, gafas OEM personalizadas, monturas marca propia lujo, mayorista gafas ópticas, fábrica gafas china, monturas metal a medida, proveedor monturas ópticas premium"
+seoTitle: "Fabricante de Monturas Metálicas Redondas Bloque de Color a medida | KMO-251"
+seoDescription: "Monturas metálicas redondas con bloque de color, aros segmentados y varillas finas. Adapta los colores de los segmentos a tu marca propia; 300 pares/modelo."
+seoKeywords: "monturas ópticas metálicas redondas con bloque de color, fabricante de monturas ópticas metálicas personalizadas, monturas metálicas de marca propia, gafas metálicas OEM ODM, gafas metálicas de aros segmentados, fabricante de gafas personalizadas, fábrica de monturas metálicas bloque de color"
 ---
 
 ## Características

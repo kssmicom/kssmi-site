@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-227 Armações Ópticas de Metal de Luxo Únicas | Fornecedor Atacadista"
-seoDescription: "Eleve o seu portfólio de marca própria com as armações ópticas KMO-227 personalizáveis em acetato e metal. Construção híbrida premium, MOQ de 300 e suporte OEM/ODM completo."
-seoKeywords: "armações ópticas de acetato e metal, fabricante de óculos personalizados, armações ópticas de metal no atacado, fábrica de óculos chinesa, armações ópticas OEM ODM, óculos de luxo de marca própria, produção de óculos boutique premium, armações unissex personalizáveis"
+seoTitle: "Fabricante de armações quadradas arredondadas de acetato e metal sob medida | KMO-227"
+seoDescription: "Armações ópticas quadradas arredondadas de acetato com hastes finas de metal, adaptadas aos seus requisitos de marca própria como modelo misto, 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato e metal, armações quadradas arredondadas OEM personalizadas, armações de acetato e metal de marca própria, fábrica de armações ópticas de acetato, fornecedor de armações com hastes de metal, desenvolvimento de armações de acetato ODM, fabricante de armações ópticas personalizadas"
 ---
 
 ## Características

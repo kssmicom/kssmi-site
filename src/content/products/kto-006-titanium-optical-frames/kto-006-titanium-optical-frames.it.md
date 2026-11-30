@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Montature Ottiche Retrò Lusso in Titanio | Fabbrica Custom"
-seoDescription: "Eleva il tuo portfolio private label con le montature ottiche retrò lusso KTO-006 in titanio. Frontali in acetato premium, MOQ 300 e personalizzazione OEM/ODM completa."
-seoKeywords: "produttore montature ottiche titanio, occhiali retrò personalizzati OEM, ingrosso montature lusso acetato titanio, fabbrica occhiali premium cina, fornitore montature ottiche private label, produzione occhiali titanio personalizzabili, produttore occhiali designer su misura, fabbrica montature titanio cina"
+seoTitle: "Fabbrica di Montature tonde retrò in acetato e titanio private label OEM | KTO-006"
+seoDescription: "Montature ottiche tonde retrò con frontale in acetato, ponte a chiave e aste in titanio; adatta profondità del frontale e colori con il tuo marchio da 300 paia/modello."
+seoKeywords: "montature ottiche tonde retrò in acetato e titanio, produttore di montature ottiche retrò su misura, occhiali in acetato a marchio privato, sviluppo di montature ottiche OEM ODM, fornitore di montature con aste in titanio, produttore di occhiali su misura, fabbrica di montature ottiche con ponte a chiave"
 ---
 
 ## Caratteristiche

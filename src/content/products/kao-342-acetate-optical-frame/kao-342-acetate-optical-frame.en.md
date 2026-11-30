@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-342 Luxury Acetate Optical Frames | Bespoke Manufacturer"
-seoDescription: "Looking for bespoke acetate optical frame production? We offer customizable Mazzucchelli, JIMEI, JINYU frames with full B2B OEM/ODM support and a low 300 MOQ."
-seoKeywords: "acetate optical frames manufacturer, custom OEM optical frames, luxury private label eyewear, wholesale acetate frames, Chinese acetate eyewear factory, customizable glasses supplier, bespoke optical frame production, China eyewear manufacturer"
+seoTitle: "Custom Floral Acetate Optical Frames Manufacturer | KAO-342"
+seoDescription: "Mazzucchelli acetate optical frames in green floral or black tortoise with contrasting temples. Adapt the frame design for private label; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, two-tone floral acetate frames OEM, custom acetate eyeglass frames factory, private label acetate optical frames, floral acetate frame development, acetate optical frame size customization, Mazzucchelli acetate eyewear supplier"
 ---
 
 ## Technical Features

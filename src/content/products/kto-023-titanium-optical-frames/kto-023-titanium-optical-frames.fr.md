@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-023 Montures Optiques de Luxe en Titane | OEM"
-seoDescription: "Montures optiques en titane de qualité supérieure conçues pour les marques de luxe. Personnalisation OEM/ODM complète, MOQ de 300 pièces et options de logo sur mesure pour les designers indépendants."
-seoKeywords: "fabricant de montures optiques en titane, montures optiques OEM personnalisées, lunettes de marque propre de luxe, vente en gros de montures en titane, usine de lunettes en Chine, fournisseur de lunettes haut de gamme, OEM lunettes titane, personnalisation montures sur mesure"
+seoTitle: "Fabricant de Montures Géométriques en Titane sur Mesure | KTO-023"
+seoDescription: "Montures optiques géométriques en titane à cercles géométriques fins; proportions et coloris développables pour projets OEM, minimum 300 paires/modèle."
+seoKeywords: "montures optiques géométriques en titane sur mesure, fabricant de montures géométriques en titane, montures géométriques marque privée, fournisseur de montures optiques en titane OEM/ODM, usine de lunettes géométriques en titane, montures en titane angulaires sur mesure, production de montures optiques en titane géométriques sur mesure"
 ---
 
 ## Caractéristiques Techniques

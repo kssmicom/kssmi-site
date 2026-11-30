@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Acétate Élégantes KAO-327 | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant sur mesure de premier plan pour des montures optiques en acétate haut de gamme. Nous proposons un marquage OEM/ODM complet, des charnières à rivet 3+2 et un MOQ flexible de 300 pcs."
-seoKeywords: "montures optiques en acétate élégantes, fabricant de montures optiques en acétate sur mesure, grossiste de montures optiques en acétate, usine de lunettes premium en Chine, fournisseur de lunettes en acétate sur mesure, production de montures optiques marque propre, lunettes unisexes personnalisables, fabrication sur mesure marque de lunettes"
+seoTitle: "Usine de Montures acétate carrées arrondies en marque propre OEM | KAO-327"
+seoDescription: "Montures optiques carrées arrondies en acétate Mazzucchelli façon écaille. Développez la profondeur de l'écaille et les dimensions en OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques carrées arrondies en acétate, montures optiques en acétate Mazzucchelli, fabricant de montures en acétate sur mesure, montures optiques en marque propre ODM, montures en acétate écaille, usine de lunettes en acétate, développement des nuances d'acétate"
 ---
 
 ## Caractéristiques

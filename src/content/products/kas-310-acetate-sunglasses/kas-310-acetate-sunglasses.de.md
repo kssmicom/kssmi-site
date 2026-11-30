@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Trendige Klassische Acetat-Sonnenbrille | Produktionspartner"
-seoDescription: "Werten Sie Ihre Marke mit der Premium-Acetat-Sonnenbrille KAS-310 von Mazzucchelli auf. Wir bieten vollständige OEM/ODM-Anpassung für Luxusmodehäuser mit einer Mindestbestellmenge von 300 Einheiten."
-seoKeywords: "Mazzucchelli Acetat-Sonnenbrille, individuelle Acetat-Sonnenbrille OEM, Brillenhersteller China, Eigenmarken-Modebrillen, anpassbare Designer-Sonnenbrille, Großhandel Premium-Brillen, Fabrik für maßgeschneiderte Acetat-Rahmen"
+seoTitle: "OEM-Hersteller für Piloten-Sonnenbrillen aus Mazzucchelli-Acetat | KAS-310"
+seoDescription: "Piloten-Sonnenbrillen aus Mazzucchelli-Acetat mit Doppelsteg und schlanken Bügeln. Rahmenproportionen für Private-Label-OEM anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller von Acetat-Piloten-Sonnenbrillen, Acetat-Piloten-Sonnenbrillen nach Maß OEM, Hersteller von Mazzucchelli-Acetat-Fassungen, Piloten-Sonnenbrillen für Eigenmarken, Lieferant von Acetat-Sonnenbrillen mit Doppelsteg, ODM-Design von Piloten-Sonnenbrillen, Hersteller individueller Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

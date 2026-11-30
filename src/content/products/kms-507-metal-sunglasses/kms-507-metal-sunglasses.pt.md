@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Metal Clássicos de Luxo KMS-507 | Fabricante B2B"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol de metal personalizáveis KMS-507. Oferecemos serviços OEM/ODM completos, lentes de nylon premium e baixo MOQ de 300 unidades."
-seoKeywords: "fabricante de óculos de sol de metal, óculos de sol de metal personalizados, atacado óculos de sol de metal, óculos de sol de metal OEM, fábrica de óculos na China, marca de óculos marca própria, óculos personalizáveis B2B, fornecedor óculos de sol"
+seoTitle: "Fabricante de óculos de sol finos sem armação sob medida | KMS-507"
+seoDescription: "Óculos de sol de metal sem armação com ponte fina. Desenvolva tons degradê das lentes e acabamento metálico por produção ODM; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de metal sem armação, óculos de sol sem armação sob medida, óculos de sol finos sem armação OEM, óculos sem armação de marca própria, fornecedor de óculos de sol de metal OEM ODM, fábrica de óculos de sol sob medida, desenvolvimento de óculos de metal sem armação"
 ---
 
 ## Características

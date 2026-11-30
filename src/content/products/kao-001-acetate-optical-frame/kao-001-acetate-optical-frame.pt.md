@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Armações de acetato com estilo arrojado | Fábrica OEM/ODM"
-seoDescription: "Sua marca: armações de acetato Mazzucchelli, dobradiças de 7 segmentos e logos sob medida. OEM/ODM do 2D à amostra; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato com estilo arrojado, armações ópticas OEM de acetato personalizadas, óculos de acetato Mazzucchelli no atacado, fábrica de óculos de acetato na China, armações ópticas de marca própria para boutiques, produção de armações ópticas com logotipo personalizado, óculos de acetato com dobradiças, amostras ODM de armações de acetato"
+seoTitle: "Fabricante de armações Mazzucchelli sob medida | KAO-001"
+seoDescription: "Armações redondas em acetato Mazzucchelli com ponte de fechadura. Envie seu desenho para aprovação CAD e amostragem antes da produção OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos sob medida, armações Mazzucchelli, fabricante de armações redondas de acetato, armações de óculos OEM, armações ópticas com ponte de fechadura, óculos de acetato de marca própria, desenvolvimento de armações ópticas sob medida, produção de amostras de armações de acetato"
 ---
 
 ## Características Técnicas

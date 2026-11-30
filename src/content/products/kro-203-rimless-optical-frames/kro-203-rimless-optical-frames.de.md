@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRO-203 Luxus Randlose Metall-Brillenfassung Hersteller | OEM"
-seoDescription: "Bestellen Sie hochwertige randlose KRO-203 Brillenfassungen von einer führenden chinesischen Brillenfabrik. Mit flexiblen Federscharnieren und 300 MOQ für OEM/ODM."
-seoKeywords: "randlose Brillenfassungen Hersteller, maßgeschneiderte Metallbrillen OEM, Großhandel randlose Brillen China, Private Label Brillenfassungen, Premium Metallbrillen Fabrik, KRO-203 Brillenfassungen Lieferant"
+seoTitle: "Fabrik für OEM weich quadratische randlose Fassungen | KRO-203"
+seoDescription: "Randlose Metall-Brillenfassungen, weich quadratisch, mit leichtem Vorderteil. Linsenform und Oberfläche für Ihre Eigenmarkenserie festlegen; 300 Paar/Modell."
+seoKeywords: "randlose Metall-Brillenfassungen, Hersteller von Brillenfassungen nach Maß, Brillenfassungen aus Metall für Eigenmarken, weich quadratische randlose Fassungen OEM, OEM ODM Brillenfassungen Lieferant, Brillenfassungen Fabrik nach Maß, Hersteller randloser Brillenfassungen"
 ---
 
 ## Eigenschaften

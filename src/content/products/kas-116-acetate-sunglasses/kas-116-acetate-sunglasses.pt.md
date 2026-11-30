@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Óculos de Sol de Acetato Unissex de Luxo | Fabricante Sob Medida"
-seoDescription: "Eleve sua coleção de óculos premium com nossos ousados óculos de sol de acetato Mazzucchelli. Oferecendo personalização completa OEM/ODM e um MOQ acessibile de 300 peças."
-seoKeywords: "fabricante de óculos de sol de acetato, fábrica de óculos OEM sob medida, óculos de sol de luxo de marca própria, armações unissex de acetato no atacado, fornecedor chinês de óculos sob medida, produção de óculos premium, OEM de óculos de sol da China, óculos de acetato personalizáveis"
+seoTitle: "Fabricante OEM de óculos de sol de acetato marmorizado verde sob medida | KAS-116"
+seoDescription: "Óculos de sol em acetato mármore verde com frente facetada e hastes largas. Desenvolva a cor do mármore e o tom da lente de nylon em OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato mármore sob medida, óculos de sol de acetato mármore verde OEM ODM, óculos de sol de acetato marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol de acetato mármore verde, óculos de sol de acetato mármore com lente de nylon OEM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características Técnicas

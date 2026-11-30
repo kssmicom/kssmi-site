@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Titanium Mewah KTO-002 | Pengilang Bespoke"
-seoDescription: "Rakan kongsi dengan kilang kacamata titanium terkemuka untuk bingkai KTO-002. Kualiti gred aeroangkasa dengan penyesuaian OEM/ODM penuh dan 300 MOQ untuk jenama global."
-seoKeywords: "pengilang bingkai optik titanium, kilang kacamata titanium tersuai, bingkai optik mewah OEM China, borong kacamata titanium aeroangkasa, pengeluaran kacamata label peribadi, pembekal bingkai titanium bespoke, koleksi pereka kacamata premium, kilang kacamata titanium Cina"
+seoTitle: "Pengilang bingkai optik bulat titanium OEM/ODM | KTO-002"
+seoDescription: "Bingkai optik bulat daripada titanium dengan rim penuh nipis dan kemasan saduran ion; laraskan padanan dan kemasan bingkai untuk label peribadi, 300 pasang/model."
+seoKeywords: "bingkai optik bulat titanium tersuai, pengilang bingkai optik bulat titanium, kilang bingkai cermin mata titanium OEM/ODM, bingkai optik bulat titanium label peribadi, pengeluaran cermin mata titanium OEM/ODM, pembangunan cermin mata bulat titanium, pembekal bingkai optik titanium"
 ---
 
 ## Ciri-ciri Utama

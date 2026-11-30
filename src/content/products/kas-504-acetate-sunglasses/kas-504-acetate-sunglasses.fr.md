@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Lunettes de Soleil Unisex Acétate | Fournisseur Custom"
-seoDescription: "Lunettes de soleil en acétate premium Mazzucchelli, JIMEI, JINYU pour personnalisation OEM/ODM complète. Silhouettes unisex pour marques de mode. Dès 300 MOQ."
-seoKeywords: "fabricant lunettes soleil acétate personnalisées, OEM lunettes acétate, fournisseur marque distributeur lunettes soleil, lunettes acétate gros Chine, usine OEM lunettes soleil mode, lunettes unisex personnalisables, production lunettes acétate sur mesure"
+seoTitle: "Fabricant de lunettes de soleil ovales fines en acétate Mazzucchelli | KAS-504"
+seoDescription: "Lunettes de soleil ovales slim en acétate Mazzucchelli, JIMEI ou JINYU à verres nylon ; nous adaptons monture et coloris pour marque privée. 300 paires/modèle."
+seoKeywords: "lunettes de soleil ovales slim en acétate Mazzucchelli, fabricant de lunettes de soleil ovales slim en acétate, usine OEM de lunettes de soleil en acétate sur mesure, développement de lunettes de soleil ovales en marque privée, fournisseur de lunettes de soleil en acétate à verres nylon, production ODM de montures de soleil en acétate, approvisionnement en lunettes de soleil ovales en acétate"
 ---
 
 ## Caractéristiques

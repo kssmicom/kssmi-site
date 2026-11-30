@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Acetato Retrò Classiche KAO-318 | Fabbrica Custom"
-seoDescription: "Collabora con un produttore leader per le montature ottiche in acetato retrò classiche KAO-318. Con acetato Mazzucchelli premium e cerniere 4+3. OEM/ODM con MOQ di 300 pz."
-seoKeywords: "produttore montature acetato, montature ottiche personalizzate, designer occhiali boutique, occhiali private label, fabbrica occhiali Cina, montature acetato su misura, ingrosso montature ottiche, fornitore occhiali OEM ODM"
+seoTitle: "Produttore OEM di montature geometriche in acetato su misura | KAO-318"
+seoDescription: "Montature ottiche geometriche compatte in acetato Mazzucchelli, JIMEI o JINYU; regolazione di misure e colori per sviluppo OEM o ODM, 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, produttore di montature geometriche in acetato, montature ottiche geometriche in acetato OEM, montature piccole in acetato a marchio privato, fabbrica di montature ottiche in acetato, montature da vista geometriche personalizzate, sviluppo ODM di occhiali in acetato"
 ---
 
 ## Caratteristiche

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Kacamata Hitam Logam Mewah | Produsen Kustom"
-seoDescription: "Tingkatkan koleksi kacamata sampeyan nganggo kacamata hitam logam premium KMS-229. Plating ion canggih lan desain ergonomis. 300 MOQ kanthi layanan kustom OEM/ODM lengkap."
-seoKeywords: "kacamata hitam logam premium, produsen kacamata kustom, pabrik kacamata China, merek kacamata mewah, bingkai logam grosir, produksi kacamata kustom, kacamata fesyen, pendesain independen"
+seoTitle: "Produsen kacamata hitam logam heksagonal ODM kustom | KMS-229"
+seoDescription: "Kacamata hitam logam heksagonal kanthi rim landhep lan lensa nilon. Kustomisasi ngarep heksagonal, finishing lan lensa kanggo label pribadi. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam, produsen kacamata hitam kustom, produsen kacamata hitam label pribadi, produsen kacamata hitam heksagonal, kacamata hitam logam kustom, produsen kacamata hitam mewah, produksi kacamata OEM/ODM"
 ---
 
 ## Fitur

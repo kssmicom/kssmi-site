@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 Premium Şık Asetat Güneş Gözlüğü | Toptan Satış Tedarikçisi"
-seoDescription: "KAS-322 premium Mazzucchelli asetat güneş gözlükleri ile gözlük markanızı yükseltin. 300 adet MOQ ve tam özelleştirme ile uzman OEM/ODM üretim desteği."
-seoKeywords: "Mazzucchelli asetat güneş gözlüğü, asetat güneş gözlüğü üreticisi, Çin gözlük fabrikası, özel marka gözlük markaları, toptan moda güneş gözlükleri, özelleştirilmiş asetat gözlük, OEM ODM güneş gözlüğü üretimi, ısmarlama moda gözlükler"
+seoTitle: "Dikdörtgen asetat güneş gözlüğü OEM/ODM üreticisi | KAS-322"
+seoDescription: "Derin ön ve geniş saplara sahip dikdörtgen güneş gözlükleri, Mazzucchelli asetat. OEM/ODM özel etiket üretimi için geliştirilir. 300 çift/model siparişle üretim başlar."
+seoKeywords: "dikdörtgen asetat güneş gözlüğü üreticisi, Mazzucchelli asetat güneş gözlüğü özel üretim, dikdörtgen güneş gözlüğü fabrikası, özel etiket asetat gözlük üretimi, özel üretim dikdörtgen güneş gözlüğü tedarikçisi, asetat güneş gözlüğü OEM geliştirme, Mazzucchelli asetat güneş gözlüğü fabrikası"
 ---
 
 ## Özellikler

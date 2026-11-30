@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-139 Luxury Fashion Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your brand with KMS-139 luxury metal sunglasses. Featuring aerospace-grade frames and 2+1 barrel hinges. 300 MOQ with full OEM/ODM customization support."
-seoKeywords: "metal sunglasses manufacturer, custom luxury eyewear OEM, aerospace grade sunglasses factory, private label metal sunglasses, China eyewear production partner, bespoke fashion sunglasses supplier, high-end metal frames designer, customizable metal eyewear wholesale"
+seoTitle: "Custom Rounded Square Metal Sunglasses Manufacturer | KMS-139"
+seoDescription: "Rounded square metal sunglasses with a twisted metal bridge and nylon lenses; the front and ion-plated finish can be adapted to your label. 300 pairs/model."
+seoKeywords: "sunglasses manufacturer, custom sunglasses manufacturer, private label sunglasses manufacturer, custom metal sunglasses, rounded square sunglasses factory, OEM/ODM eyewear manufacturing, custom eyewear manufacturer"
 ---
 
 ## Technical Features

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-009 Luxury Carbon Fiber Optical Frame | OEM Manufacturer"
-seoDescription: "KSO-009 Premium Carbon Fiber and Titanium Optical Frame Manufacturer. Offering high-end OEM/ODM customization for global eyewear brands. Contact for 200 MOQ."
-seoKeywords: "carbon fiber optical frames manufacturer, custom titanium eyewear China, private label carbon fiber frames, OEM optical frame supplier, wholesale luxury optical frames, high-end eyewear factory, adjustable metal nose pads frames, carbon fiber eyewear ODM"
+seoTitle: "Custom Rectangular Carbon Fiber Optical Frames Factory | KSO-009"
+seoDescription: "Rectangular carbon fiber optical frames with wood-grain fronts on slim titanium temples; adapt the pattern and fit for private label runs at 200 pairs/model."
+seoKeywords: "custom rectangular carbon fiber optical frames, wood grain carbon fiber frames manufacturer, titanium temple optical frames factory, private label carbon fiber eyeglass frames, carbon fiber optical frame OEM, rectangular eyeglass frames supplier, custom carbon fiber eyewear development"
 ---
 
 ## Technical Features

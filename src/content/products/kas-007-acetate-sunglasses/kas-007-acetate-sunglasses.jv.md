@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-007 Kacamata Hitam Asetat Mewah Kandel | Produsen Kustom"
-seoDescription: "Mitra karo produsen utama kanggo kacamata hitam asetat mewah kandel KAS-007. Nawakake kustomisasi OEM/ODM lengkap lan 300 MOQ kanggo merek kacamata premium."
-seoKeywords: "produsen kacamata hitam asetat, kacamata mewah kustom OEM, frame asetat kandel grosir, pabrik kacamata China, produksi kacamata hitam label pribadi, supplier kacamata hitam asetat kustom, kacamata unisex kustomisasi, produsen kacamata premium China"
+seoTitle: "Produsen kacamata hitam asetat oktagonal kustom | KAS-007"
+seoDescription: "Kacamata hitam oktagonal gagah saka asetat abang transparan kanthi lensa nilon. Pilih spesifikasi lensa lan setel werna asetat, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam kustom, kacamata hitam asetat OEM ODM, kacamata hitam asetat label pribadi, produsen kacamata hitam asetat Mazzucchelli, pabrik kacamata hitam asetat oktagonal, kacamata hitam lensa nilon kustom, kacamata hitam asetat kustom OEM"
 ---
 
 ## Fitur

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Unissex KAS-346 | Fabricante Sob Medida"
-seoDescription: "Seja parceiro de um fabricante líder para óculos de sol em acetato Mazzucchelli KAS-346. Oferecemos personalização OEM/ODM completa com MOQ de 300."
-seoKeywords: "fabricante óculos de sol acetato, óculos sol OEM personalizado, óculos marca própria luxo, armações acetato atacado, fábrica óculos china, óculos sol sob medida OEM, fornecedor óculos premium, produção eyewear china"
+seoTitle: "Fabricante de Óculos de Sol Quadrados em Acetato Mazzucchelli | KAS-346"
+seoDescription: "Óculos de sol quadrados e robustos em acetato Mazzucchelli, JIMEI ou JINYU; adaptamos o perfil de frente reta e a cor para a sua marca própria. 300 pares/modelo."
+seoKeywords: "óculos de sol quadrados em acetato Mazzucchelli, fabricante de óculos de sol de acetato quadrados personalizados, óculos de sol quadrados de marca própria OEM, desenvolvimento ODM de óculos de sol em acetato, fábrica de óculos de sol com lentes de nylon, fornecedor de armações de sol em acetato, fabrico de óculos de sol em acetato personalizados"
 ---
 
 ## Características

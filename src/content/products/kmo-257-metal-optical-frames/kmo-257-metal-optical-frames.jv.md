@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Fesyen Mewah KMO-257 | Mitra Produksi"
-seoDescription: "Frame hibrida asetat lan logam premium kanthi finishing ion plating. Kasedhiya kanggo kustomisasi lengkap OEM/ODM kanthi 300 MOQ kanggo merek kacamata."
-seoKeywords: "frame optik logam, frame hibrida asetat logam, produsen kacamata kustom, grosir frame optik China, produksi kacamata OEM ODM, supplier kacamata merek premium, frame logam sing bisa disesuaikan, pabrik kacamata China"
+seoTitle: "Produsen OEM Frame Optik Oval Asetat | KMO-257"
+seoDescription: "OEM: Frame oval nganggo pérangan ndhuwur asetat lan rim logam tipis; pilih warna bulus lan ijo utawa atur pasé, minimal 300 pasang/model."
+seoKeywords: "produsen frame optik oval asetat kustom, frame optik nganggo asetat ndhuwur, pabrik frame oval rim logam, frame oval label pribadi, pemasok frame kacamata OEM/ODM, frame optik asetat bulus, frame asetat logam kustom"
 ---
 
 ## Fitur

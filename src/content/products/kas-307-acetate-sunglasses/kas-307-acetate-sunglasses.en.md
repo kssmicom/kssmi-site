@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-307 Stylish Retro Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your brand with KAS-307 premium acetate sunglasses. High-end Mazzucchelli frames, full OEM/ODM customization, and 300 MOQ from a leading manufacturer."
-seoKeywords: "acetate sunglasses manufacturer, custom eyewear OEM, Mazzucchelli acetate sunglasses wholesale, Chinese eyewear factory, private label sunglasses manufacturer, bespoke eyewear production, designer acetate sunglasses supplier, customizable premium eyewear"
+seoTitle: "Custom Round Acetate Sunglasses OEM Manufacturer | KAS-307"
+seoDescription: "Round acetate sunglasses in Mazzucchelli acetate, developed as an ODM private label model with a classic full-rim front and acetate temples, 300 pairs/model."
+seoKeywords: "round acetate sunglasses manufacturer, custom round acetate sunglasses OEM, Mazzucchelli acetate sunglasses factory, private label round sunglasses, retro round acetate sunglasses supplier, ODM round sunglasses development, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

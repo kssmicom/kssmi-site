@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Kính Mát Axetat Unisex Thời Trang | Nhà Cung Cấp OEM"
-seoDescription: "Kính mát axetat cao cấp Mazzucchelli, JIMEI, JINYU cho tùy chỉnh OEM/ODM toàn diện. Kiểu dáng unisex cho thương hiệu thời trang. Từ 300 MOQ."
-seoKeywords: "nhà sản xuất kính mát axetat tùy chỉnh, OEM kính mát axetat, nhà cung cấp nhãn hiệu riêng kính mát, bán sỉ kính axetat Trung Quốc, nhà máy OEM kính mát thời trang, kính mát unisex có thể tùy chỉnh, sản xuất kính axetat theo yêu cầu"
+seoTitle: "Nhà sản xuất kính mát oval mảnh bằng axetat Mazzucchelli | KAS-504"
+seoDescription: "Kính mát oval mảnh bằng axetat Mazzucchelli, JIMEI hoặc JINYU với tròng nylon; chúng tôi chỉnh gọng hẹp và màu sắc cho nhãn riêng. 300 cặp/mẫu."
+seoKeywords: "kính mát oval mảnh axetat Mazzucchelli, nhà sản xuất kính mát oval mảnh axetat, nhà máy OEM kính mát axetat theo yêu cầu, phát triển kính mát oval nhãn riêng, nhà cung cấp kính mát axetat tròng nylon, sản xuất ODM gọng kính mát axetat, tìm nguồn kính mát oval axetat"
 ---
 
 ## Đặc điểm

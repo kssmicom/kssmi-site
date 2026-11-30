@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Klasik Vintage KAS-107 | Supplier Grosir"
-seoDescription: "Tingkatake koleksi label pribadi sampeyan nganggo kacamata hitam asetat klasik KAS-107 kita. Frame Mazzucchelli kelas dhuwur kanthi MOQ 300 lan kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, eyewear label pribadi mewah, frame asetat klasik, pabrik eyewear China, supplier eyewear premium, produksi kacamata hitam China, eyewear asetat sing bisa dikustomisasi"
+seoTitle: "Produsen kacamata hitam asetat bunder label pribadi | KAS-107"
+seoDescription: "Kacamata hitam bunder gaya vintage saka asetat Mazzucchelli utawa JIMEI kanthi lensa nilon; ngembangake wujud klasik ing warna sampeyan dhewe. 300 pasang/model."
+seoKeywords: "kacamata hitam asetat Mazzucchelli, produsen kacamata hitam asetat bunder, kacamata hitam asetat vintage OEM, pabrik kacamata hitam asetat kustom, pemasok kacamata hitam bunder label pribadi, pangembangan ODM kacamata hitam asetat, pangembangan model kacamata hitam lensa nilon"
 ---
 
 ## Fitur

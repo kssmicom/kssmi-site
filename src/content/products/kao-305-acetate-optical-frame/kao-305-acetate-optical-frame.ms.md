@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Bingkai Optik Asetat Zaitun | Pembekal Borong"
-seoDescription: "Untuk jenama butik: bingkai optik asetat Mazzucchelli warna zaitun dengan engsel 7 ruas. Saiz dan logo cetak tersuai OEM/ODM bermula 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat warna zaitun, bingkai optik OEM warna Havana, cermin mata dengan logo cetak tersuai, pembekal bingkai asetat Mazzucchelli China, bingkai label peribadi untuk jenama butik, borong bingkai optik asetat berjalur, bingkai optik ODM saiz tersuai, cermin mata tempahan untuk rangkaian optik"
+seoTitle: "Pengeluar OEM Bingkai Cat-Eye Asetat Mazzucchelli | KAO-305"
+seoDescription: "Bingkai optik cat-eye kecil daripada asetat Mazzucchelli zaitun dengan garis atas nipis. Laraskan warna dan dimensi untuk barisan label peribadi anda; 300 pasang/model."
+seoKeywords: "pengeluar bingkai cat-eye asetat, pengeluar cermin mata tersuai, bingkai asetat Mazzucchelli, bingkai optik asetat zaitun, cermin mata asetat jenama sendiri, bingkai optik OEM ODM, cermin mata cat-eye kecil"
 ---
 
 ## Ciri-ciri Utama

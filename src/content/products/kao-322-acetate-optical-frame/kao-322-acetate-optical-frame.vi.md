@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận Axetat Cổ điển Retro KAO-322 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm thương hiệu riêng của bạn với gọng kính cận axetat cao cấp KAO-322. Đặc trưng với bản lề đinh tán 4+3 chấu và chất liệu Mazzucchelli. Hỗ trợ OEM/ODM toàn diện & MOQ 300 cái."
-seoKeywords: "gọng kính cận axetat, kính mắt thời trang, nhà sản xuất kính mắt, xưởng sản xuất gọng axetat Trung Quốc, kính mắt nhãn hiệu riêng cao cấp, bán buôn gọng kính cận, sản xuất gọng axetat tùy chỉnh, nhà cung cấp kính mắt thiết kế"
+seoTitle: "Nhà máy OEM gọng kính axetat chữ nhật theo yêu cầu | KAO-322"
+seoDescription: "Gọng kính quang học chữ nhật màu ô liu với gọng ngang phẳng bằng axetat Mazzucchelli. Điều chỉnh kích thước và màu sắc cho chương trình OEM hoặc ODM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng axetat chữ nhật tùy chỉnh, gọng axetat gọng ngang phẳng OEM, nhà máy gọng kính nhãn hiệu riêng ODM, nhà cung cấp gọng kính axetat ô liu, kích thước gọng axetat tùy chỉnh, phát triển kính chữ nhật"
 ---
 
 ## Đặc điểm

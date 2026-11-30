@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Óculos de Sol de Metal de Luxo | Fabricante sob Medida"
-seoDescription: "Eleve seu portfólio de óculos com os óculos de sol de metal premium KMS-229. Revestimento iônico avançado e design ergonômico. MOQ de 300 com serviços personalizados OEM/ODM completos."
-seoKeywords: "óculos de sol de metal premium, fabricante de óculos personalizados, fábrica de óculos de sol na China, marcas de óculos de luxo, armações de metal no atacado, produção de óculos sob medida, óculos de moda, designers independentes"
+seoTitle: "ODM Fabricante de óculos de sol hexagonais em metal sob medida | KMS-229"
+seoDescription: "Óculos de sol hexagonais em metal com armação angular e lentes de náilon. Personalize frente hexagonal, acabamento e lente para marca própria. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol, fabricante de óculos de sol personalizados, fabricante de óculos de sol de marca própria, fabricante de óculos de sol hexagonais, óculos de sol de metal personalizados, fabricante de óculos de sol de luxo, fabricação de óculos OEM/ODM"
 ---
 
 ## Características

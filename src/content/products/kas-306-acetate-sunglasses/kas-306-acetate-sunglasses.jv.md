@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Kacamata Hitam Asetat Geometris Klasik | Pabrik Kustom"
-seoDescription: "Tingkatake koleksi kacamata sampeyan nganggo kacamata hitam asetat Mazzucchelli premium KAS-306. Produksi OEM/ODM ahli kanthi 300 MOQ lan dhukungan desain kustom lengkap."
-seoKeywords: "produsen kacamata hitam asetat premium, pabrik kacamata hitam OEM kustom, grosir kacamata asetat Mazzucchelli, produsen kacamata premium China, kacamata hitam label pribadi merek mewah, produksi frame asetat sing bisa disesuaikan, nggawe kacamata pesenan China, supplier kacamata desainer independen"
+seoTitle: "Produsen kacamata srengenge asetat kothak geometris miturut pesenan | KAS-306"
+seoDescription: "Kacamata srengenge asetat kothak geometris kompak saka Mazzucchelli kanthi pinggiran ndhuwur rata. Atur pas frame lan warna lensa kanggo produksi OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat geometris miturut pesenan, kacamata srengenge asetat kompak OEM ODM, kacamata srengenge asetat label pribadi, pabrik kacamata srengenge asetat Mazzucchelli, pemasok kacamata srengenge kothak pinggiran ndhuwur rata, kacamata srengenge asetat kotak kompak OEM, produsen kacamata srengenge asetat miturut pesenan"
 ---
 
 ## Fitur

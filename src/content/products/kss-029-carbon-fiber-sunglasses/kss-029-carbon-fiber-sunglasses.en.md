@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Classic Luxury Carbon Fiber Sunglasses | OEM Manufacturer"
-seoDescription: "Source premium KSS-029 carbon fiber sunglasses from a leading Chinese OEM manufacturer. Lightweight, durable frames with 2+1 barrel hinges and 200 unit MOQ."
-seoKeywords: "carbon fiber sunglasses manufacturer, luxury eyewear OEM, private label sunglasses China, wholesale carbon fiber frames, customized carbon fiber eyewear, export-quality sunglasses, OEM ODM sunglasses supplier, lightweight carbon fiber sunglasses"
+seoTitle: "Custom Flat-Top Round Carbon Fiber Sunglasses OEM Factory | KSS-029"
+seoDescription: "Round carbon fiber sunglasses with a flat upper frame line; adapt the matte black, colored weave or forged carbon finish for OEM runs, minimum 200 pairs/model."
+seoKeywords: "custom flat-top round carbon fiber sunglasses, round carbon fiber sunglasses manufacturer, carbon fiber sunglasses OEM/ODM factory, private label carbon fiber sunglasses, OEM/ODM carbon fiber sunglasses supplier, carbon fiber eyewear development, flat brow bar sunglasses manufacturer"
 ---
 
 ## Technical Features

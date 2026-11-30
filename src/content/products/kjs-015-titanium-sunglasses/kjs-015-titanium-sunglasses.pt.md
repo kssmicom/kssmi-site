@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Óculos de Sol Unissex de Titânio Ousados | Fabricante Sob Medida"
-seoDescription: "Procurando armações sob medida em titânio de grau aeroespacial? Faça parceria com nossa fábrica para personalização OEM/ODM premium com eletrodeposição iônica resiliente e um MOQ de 300."
-seoKeywords: "fabricante de óculos de sol de titânio, OEM de óculos personalizados, óculos de sol de titânio sob medida, óculos de marcas independentes premium, produção de óculos CNC na China, fábrica de óculos de sol personalizados, armações de titânio de luxo por atacado, óculos de sol de marca própria sob medida"
+seoTitle: "Fabricante OEM de Óculos de Sol Navigator em Titânio | KJS-015"
+seoDescription: "Silhueta navigator marcante em titânio com banho iônico. Leve o modelo do desenvolvimento ODM à produção com a sua marca, a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, fábrica de óculos de sol navigator OEM, óculos de sol de titânio em marca própria, desenvolvimento de óculos navigator personalizados, armações de titânio marcantes, fabricação de óculos de sol de titânio de luxo, produção de óculos de sol OEM/ODM"
 ---
 
 ## Características

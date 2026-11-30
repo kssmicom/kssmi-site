@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Titanium KTS-206 Thời Trang Độc Đáo | Nhà Sản Xuất Tùy Chỉnh"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với kính mát titanium KTS-206 gia công CNC. Gọng kính cao cấp cấp hàng không với sự hỗ trợ OEM/ODM đầy đủ ở mức 300 MOQ."
-seoKeywords: "nhà sản xuất kính mát titanium, kính mắt thương hiệu riêng xa xỉ, xưởng kính mát OEM tùy chỉnh, sản xuất kính mắt Trung Quốc, gọng kính titanium đặt làm, nhà cung cấp kính mát cao cấp, bán buôn kính mắt titanium, kính mát xa xỉ có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất Kính mát titan lục giác không viền tùy chỉnh OEM | KTS-206"
+seoDescription: "Kính mát titan lục giác không viền với cầu nối mảnh và tròng nylon. Phát triển lớp hoàn thiện gọng và lựa chọn tròng theo OEM/ODM, từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan không viền, nhà sản xuất kính mát không viền tùy chỉnh, kính lục giác không viền OEM, nhà máy kính mát nhãn hiệu riêng, phát triển kính không viền ODM, nhà cung cấp kính mát titan"
 ---
 ## Đặc điểm
 

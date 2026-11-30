@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Acétate Unisexe Vintage Audacieuses KAS-124 | Usine Custom"
-seoDescription: "Associez-vous à une usine de premier plan pour les lunettes de soleil en acétate vintage KAS-124. Nous offrons une personnalisation OEM/ODM complète avec un MOQ de 300 pièces pour les marques de mode de luxe."
-seoKeywords: "fabricant lunettes de soleil acétate, usine lunettes soleil OEM custom, lunettes private label luxe, montures acétate vintage en gros, fournisseur lunettes premium chinois, production lunettes acétate unisexe, fabricant lunettes sur mesure Chine, lunettes mode personnalisables"
+seoTitle: "Fabricant OEM de lunettes de soleil en acétate à monture épaisse sur mesure | KAS-124"
+seoDescription: "Lunettes de soleil rectangulaires en acétate Mazzucchelli à monture épaisse. Adaptez les proportions de la monture et la teinte des verres pour l'OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate à monture épaisse, usine de lunettes de soleil rectangulaires en acétate, lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rectangulaires marque propre OEM, lunettes de soleil en acétate OEM ODM, fournisseur de lunettes de soleil en acétate sur mesure, fabricant de lunettes de soleil sur mesure"
 ---
 
 ## Caractéristiques

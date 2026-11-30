@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Trendy Unisex Acetate Sunglasses | Production Partner"
-seoDescription: "Elevate your private label portfolio with KAS-345 trendy unisex acetate sunglasses. Premium Mazzucchelli material, 300 MOQ, and full OEM/ODM customization."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, premium unisex eyewear, Chinese acetate frame factory, luxury private label sunglasses, customizable acetate eyewear, China eyewear production partner, bespoke fashion sunglasses"
+seoTitle: "Custom Rectangle Acetate Sunglasses OEM Manufacturer | KAS-345"
+seoDescription: "Rectangular acetate sunglasses in Mazzucchelli material, made under OEM with frame fit developed to your sizing brief and colour chosen; MOQ 300 pairs/model."
+seoKeywords: "Mazzucchelli rectangle acetate sunglasses, custom rectangular acetate sunglasses, private label acetate sunglasses OEM, rectangle sunglasses factory, custom nylon sunglass lenses, acetate eyewear manufacturer, OEM acetate sunglass development"
 ---
 
 ## Technical Features

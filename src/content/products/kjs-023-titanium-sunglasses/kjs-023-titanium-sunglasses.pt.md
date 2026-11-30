@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Óculos de Sol de Titânio Ousados de Luxo | Fabricante Sob Medida"
-seoDescription: "Eleve sua marca própria com óculos de sol de titânio ousados. Com dobradiças personalizadas de 3+2 tambores e revestimento iônico durável. Suporte total OEM/ODM com 300 MOQ."
-seoKeywords: "fabricante de óculos de sol de titânio personalizados, fábrica de óculos OEM sob medida, óculos de sol de luxo marca própria, armações de titânio atacado, produção chinesa de óculos premium, fornecedor de óculos de marca boutique, óculos de titânio personalizáveis"
+seoTitle: "Fabricante de Óculos de Sol de Titânio com Frente Plana sob medida | KJS-023"
+seoDescription: "Óculos de sol de titânio com frente plana, aro espesso em tom dourado e hastes de titânio, produzidos por especificação OEM em marca própria, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio personalizados, óculos de sol de titânio com frente plana OEM, fábrica de óculos de sol de titânio de marca própria, fornecedor de óculos de sol de titânio, desenvolvimento de óculos de sol de titânio ODM, fabricante de óculos de sol ousados com frente plana, fábrica de óculos de sol de metal personalizados OEM"
 ---
 
 ## Características

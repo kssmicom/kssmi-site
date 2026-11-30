@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Trendige Unisex-Acetat-Sonnenbrillen | Maßhersteller"
-seoDescription: "Partnern Sie mit einer erstklassigen Fabrik für KAS-320 Acetat-Sonnenbrillen. Mit Premium-Mazzucchelli-Acetat und 4+3-Fass-Scharnieren. Volles OEM/ODM mit 300 MOQ. Individualisieren Sie noch heute!"
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelle OEM-Sonnenbrillen, Mazzucchelli-Acetat-Rahmen, chinesische Brillenfabrik, Luxus-Eigenmarken-Brillen, Unisex-Mode-Sonnenbrillen-Lieferant, maßgeschneiderte Brillenproduktion, China Premium-Brillenhersteller"
+seoTitle: "Hersteller von Panto-Acetat-Sonnenbrillen nach Maß | KAS-320"
+seoDescription: "Runde Panto-Sonnenbrillen aus Mazzucchelli-Acetat mit Doppelsteg. Nylon-Gläser für OEM/ODM- und Eigenmarkenproduktion spezifizieren; mindestens 300 Paar/Modell."
+seoKeywords: "Panto-Acetat-Sonnenbrillen, Hersteller von Acetat-Sonnenbrillen nach Maß, Fabrik für Acetat-Sonnenbrillen aus Mazzucchelli, runde Sonnenbrillen OEM ODM, Acetat-Sonnenbrillen für Eigenmarken, Lieferant von Panto-Sonnenbrillen nach Maß, OEM-Fertigung von Acetat-Brillen"
 ---
 
 ## Eigenschaften

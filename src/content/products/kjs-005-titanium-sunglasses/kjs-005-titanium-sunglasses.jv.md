@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Titanium Mewah KJS-005 | Pemasok Grosir OEM/ODM"
-seoDescription: "Tingkatake koleksi label pribadi sampeyan nganggo kacamata hitam titanium mewah kelas aerospace kita. Kita nyedhiyakake kustomisasi bespoke OEM/ODM lengkap kanthi MOQ murah 300."
-seoKeywords: "produsen kacamata hitam titanium, kacamata mewah oem khusus, pigura titanium grosir, pabrik kacamata premium cina, pemasok kacamata hitam dipesen khusus, kacamata hitam label pribadi, kacamata titanium sing bisa dikustomisasi"
+seoTitle: "Pabrik OEM kacamata srengenge titanium mata kucing tipis miturut pesenan | KJS-005"
+seoDescription: "Rangka mata kucing tipis saka titanium karo tangkai sing cocog, bisa dicocogake kanggo lini label pribadi liwat produksi OEM lan ODM saka 300 pasang/model."
+seoKeywords: "pabrikan kacamata srengenge titanium, pemasok kacamata srengenge mata kucing tipis, pabrik kacamata titanium kustom, kacamata srengenge mata kucing label pribadi, pabrikan kacamata srengenge OEM/ODM, kacamata srengenge rangka titanium kabeh, pabrikan kacamata srengenge logam mewah"
 ---
 
 ## Fitur

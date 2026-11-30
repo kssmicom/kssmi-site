@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Klassische Retro-Acetat-Brillenfassung KAO-340 | Produktionspartner"
-seoDescription: "Stärken Sie Ihre Marke mit der anpassbaren KAO-340 Acetat-Brillenfassung. Wir bieten erstklassige OEM/ODM-Dienstleistungen, maßgeschneiderte Größen und Logos bei einer flexiblen Mindestbestellmenge von 300 Stück."
-seoKeywords: "Acetat-Brillenfassungen, Brillen-OEM-Hersteller, chinesische Brillenfabrik, Eigenmarken-Brillen, Acetat-Brillen Großhandel, anpassbare Brillenfassungen, maßgeschneiderte Brillenherstellung, Lieferant für individuelle Acetat-Brillen"
+seoTitle: "Private-Label-Hersteller kompakter runder Acetatfassungen | KAO-340"
+seoDescription: "Kompakte runde Acetatfassungen mit erhöhtem Schlüssellochsteg und integrierten Nasenpads. Passen Sie Farbe und Passform an; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, kompakte runde Acetatfassungen nach Maß, Fassungen mit erhöhtem Schlüssellochsteg OEM, ODM-Acetatfassungen für Private Label, Lieferant für schwarze und Havana-Acetatfassungen, Anpassung der Passform von Acetatfassungen, Entwicklung kompakter runder Fassungen"
 ---
 
 ## Eigenschaften

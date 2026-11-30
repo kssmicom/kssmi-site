@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-326 Retro-Klassik-Acetat-Brille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihre Luxus-Eigenmarke mit maßgeschneiderten Retro-Acetat-Brillen. Volle OEM/ODM-Unterstützung, robuste 3+2-Nietscharniere, maßgeschneidertes Branding & 300 Modelle MOQ."
-seoKeywords: "Retro-Acetat-Brillen, kundenspezifischer Acetat-Brillenhersteller, Premium-Brillenfassungen Großhandel, Eigenmarken-Acetat-Brillen, chinesische OEM-Brillenfabrik, anpassbare Brillenfassungen Großhandel, unabhängige Designer-Brillenproduktion, maßgeschneiderter Acetat-Brillenlieferant"
+seoTitle: "Hersteller runder Acetat-Brillenfassungen nach Maß | KAO-326"
+seoDescription: "Kleine runde Brillenfassungen aus Mazzucchelli-Acetat mit petrolfarbener Front und Schildpatt-Bügeln. Den Zweifarben-Kontrast für Private Label anpassen; 300 Paar/Modell."
+seoKeywords: "runde Acetat-Brillenfassungen, Mazzucchelli-Acetat-Brillenfassungen, Hersteller von Acetatfassungen nach Maß, runde Private-Label-Fassungen OEM, Acetatfassungen in Petrol und Schildpatt, Acetat-Brillenfabrik, Farbentwicklung für Acetatfassungen"
 ---
 
 ## Eigenschaften

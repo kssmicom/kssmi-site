@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Klasik Lüks Asetat Güneş Gözlüğü | Özel Üretim"
-seoDescription: "Lüks dayanıklılık için 3+2 perçinli menteşelere sahip premium Mazzucchelli asetat çerçeveler. Küresel moda evleri için 300 MOQ ile tam OEM/ODM özelleştirme."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, Çin gözlük üretimi, özel gözlük üretimi, premium gözlük tedarikçisi"
+seoTitle: "Özel üretim kalın çerçeveli asetat güneş gözlüğü OEM fabrikası | KAS-153"
+seoDescription: "Mazzucchelli asetatlı kalın çerçeveli dikdörtgen güneş gözlükleri, OEM şartnamenize göre kalın ön ve saplarla üretilir, 300 çift/model."
+seoKeywords: "kalın çerçeveli asetat güneş gözlüğü üreticisi, özel asetat güneş gözlüğü fabrikası, kalın asetat güneş gözlüğü OEM, özel etiket kalın çerçeveli güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü tedarikçisi, asetat güneş gözlüğü ODM tasarımı, özel üretim asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

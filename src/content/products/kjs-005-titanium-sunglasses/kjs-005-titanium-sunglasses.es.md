@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Titanio KJS-005 | Proveedor Mayorista OEM/ODM"
-seoDescription: "Eleve su colección de marca privada con nuestras gafas de sol de titanio de lujo de grado aeroespacial. Ofrecemos personalización completa OEM/ODM a un bajo MOQ de 300."
-seoKeywords: "fabricante gafas de sol de titanio, gafas de lujo OEM personalizadas, marcos de titanio al por mayor, fábrica de gafas premium china, proveedor de gafas a medida, gafas de sol de marca privada, gafas de titanio personalizables"
+seoTitle: "Fábrica OEM de gafas de sol finas ojo de gato de titanio a medida | KJS-005"
+seoDescription: "Montura de ojo de gato fina de titanio con patillas a juego, adaptable a líneas de marca privada mediante producción OEM y ODM desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, proveedor de gafas de sol de ojo de gato finas, fábrica de gafas personalizadas de titanio, gafas de sol de ojo de gato de marca privada, fabricante de gafas de sol OEM/ODM, gafas de sol con montura totalmente de titanio, fabricante de gafas de sol de metal de lujo"
 ---
 
 ## Características

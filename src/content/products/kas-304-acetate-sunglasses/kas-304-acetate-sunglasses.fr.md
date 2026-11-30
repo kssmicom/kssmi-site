@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Lunettes de Soleil en Acétate Rétro Mode | Partenaire de Production"
-seoDescription: "Élevez votre portefeuille de marque propre avec les lunettes de soleil en acétate rétro KAS-304 personnalisables. Avec de l'acétate Mazzucchelli et un MOQ de 300 pour les marques de mode mondiales."
-seoKeywords: "fabricant lunettes acétate KAS-304, lunettes acétate personnalisées OEM, usine lunettes marque de distributeur luxe, montures acétate premium chinoises, fournisseur lunettes soleil mode rétro, production lunettes sur mesure Chine, lunettes soleil acétate unisexe en gros, partenaire lunettes mode personnalisables"
+seoTitle: "Fabricant OEM de lunettes de soleil carrées rétro en acétate sur mesure | KAS-304"
+seoDescription: "Lunettes de soleil en acétate carrées rétro aux angles doux en Mazzucchelli. Choisissez votre plaque d'acétate et adaptez les dimensions pour OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate carrées sur mesure, lunettes de soleil en acétate rétro OEM ODM, usine de lunettes de soleil en acétate pour marque propre, fournisseur de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil en acétate carrées rétro, lunettes de soleil en acétate aux angles doux OEM, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

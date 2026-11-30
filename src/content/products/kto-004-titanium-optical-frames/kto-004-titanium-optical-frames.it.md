@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche KTO-004 in Titanio e Acetato di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Montature ottiche di lusso in titanio e acetato con placcatura ionica e cerniere a 3 barilotti. Personalizzazione OEM/ODM completa per marchi private label con MOQ di 300 pezzi."
-seoKeywords: "montature ottiche in titanio, produttore di montature ottiche, produttore cinese di occhiali, marchi di occhiali di lusso, montature ottiche private label, produttore di occhiali personalizzati, fabbrica di occhiali in titanio"
+seoTitle: "Produttore di Montature ottiche tonde in titanio e acetato su misura OEM | KTO-004"
+seoDescription: "Montature ottiche tonde in titanio e acetato con frontale classico; adatta profondità del frontale, calzata e colori per la produzione private label; 300 paia/modello."
+seoKeywords: "montature ottiche tonde in titanio e acetato, produttore di montature ottiche in titanio su misura, occhiali in acetato a marchio privato, sviluppo di montature ottiche OEM ODM, fornitore di montature ottiche in titanio, produttore di occhiali su misura, fabbrica di montature ottiche in acetato"
 ---
 
 ## Caratteristiche

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-154 奢华经典板材太阳镜 | 生产合作伙伴"
-seoDescription: "通过可定制的 KAS-154 板材太阳镜提升您的私有品牌组合。优质 马祖凯利 材料，4+3 铆钉铰链，300 起订量。提供 OEM/ODM 支持。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢华私有品牌眼镜, 中国板材眼镜工厂, 定制太阳镜生产, 中国优质太阳镜供应商, 可定制中性太阳镜, 精品眼镜制造商"
+seoTitle: "Mazzucchelli板材圆形太阳镜OEM制造商 | KAS-154"
+seoDescription: "马祖凯利（Mazzucchelli）板材圆形太阳镜，以经典圆形前框和板材镜腿为您的自有品牌制造，300付/款。"
+seoKeywords: "圆形板材太阳镜制造商, 定制圆形板材太阳镜OEM, 自有品牌圆形太阳镜, 马祖凯利板材太阳镜工厂, 经典圆形板材太阳镜, 板材太阳镜设计开发, 定制太阳镜供应商"
 ---
 
 ## 特点

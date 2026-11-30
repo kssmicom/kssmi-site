@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Stylish Premium Acetate Sunglasses | OEM Manufacturer"
-seoDescription: "Elevate your private label portfolio with premium Mazzucchelli acetate sunglasses. Offering full OEM/ODM customization and dependable 300 MOQ for global brands."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, premium private label eyewear, wholesale acetate frames, Chinese eyewear factory, customized sunglasses supplier, boutique eyewear manufacturing, bespoke sunglasses production"
+seoTitle: "OEM Slim Cat-Eye Acetate Sunglasses Manufacturer | KAS-503"
+seoDescription: "Slim cat-eye acetate sunglasses in Mazzucchelli acetate with nylon lenses; customize the upswept profile and tortoise finish, 300 pairs/model MOQ."
+seoKeywords: "Mazzucchelli slim cat-eye acetate sunglasses, slim cat-eye sunglasses manufacturer, custom acetate cat-eye sunglasses OEM, private label cat-eye sunglasses development, nylon lens cat-eye sunglasses supplier, ODM acetate sunglass frames factory, cat-eye acetate eyewear sourcing"
 ---
 
 ## Technical Features

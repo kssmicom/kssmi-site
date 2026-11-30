@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Classic Geometric Acetate Sunglasses | Custom Factory"
-seoDescription: "Elevate your eyewear collection with KAS-306 premium Mazzucchelli acetate sunglasses. Expert OEM/ODM production with 300 MOQ and full custom design support."
-seoKeywords: "premium acetate sunglasses manufacturer, custom OEM sunglasses factory, Mazzucchelli acetate eyewear wholesale, Chinese premium eyewear producer, luxury brand private label sunglasses, customizable acetate frames production, bespoke eyewear manufacturing China, independent designer sunglasses supplier"
+seoTitle: "Custom Geometric Square Acetate Sunglasses Manufacturer | KAS-306"
+seoDescription: "Compact geometric square acetate sunglasses with a flat brow in Mazzucchelli acetate. Tailor frame fit and lens tint for OEM production; 300 pairs/model."
+seoKeywords: "custom geometric acetate sunglasses manufacturer, OEM ODM compact acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses factory, flat brow square sunglasses supplier, compact square acetate sunglass OEM, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-326 Retro Klasik Asetat Optik Çerçeve | Üretim Ortağı"
-seoDescription: "Özel retro asetat optik çerçevelerle lüks özel markanızı genişletin. Tam OEM/ODM desteği, sağlam 3+2 perçinli menteşeler, ısmarlama markalama ve 300 model MOQ."
-seoKeywords: "retro asetat optik çerçeveler, özel asetat gözlük üreticisi, toptan premium optik çerçeveler, özel marka asetat gözlükler, Çinli OEM gözlük fabrikası, özelleştirilebilir optik çerçeve toptan satışı, bağımsız tasarımcı gözlük üretimi, ısmarlama asetat çerçeve tedarikçisi"
+seoTitle: "Özel üretim yuvarlak asetat optik çerçeve üreticisi | KAO-326"
+seoDescription: "Küçük yuvarlak Mazzucchelli asetat optik çerçeveler; petrol ön yüz ve kaplumbağa desenli kollar. İki tonlu kontrastı özel etiket üretimine uyarlayın; 300 çift/model."
+seoKeywords: "yuvarlak asetat optik çerçeveler, Mazzucchelli asetat gözlük çerçeveleri, özel üretim asetat çerçeve üreticisi, özel etiket yuvarlak çerçeve OEM, petrol ve kaplumbağa asetat çerçeveler, asetat gözlük fabrikası, asetat çerçeve renk geliştirme"
 ---
 
 ## Özellikler

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Gọng Kính Cận Axetat Retro Unisex | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Gọng kính cận axetat Mazzucchelli cao cấp với bản lề 3+2 tùy chỉnh. Tận dụng dịch vụ bán sỉ OEM/ODM của chúng tôi để tùy chỉnh cho thương hiệu kính mắt của bạn. MOQ 300 cái."
-seoKeywords: "nhà sản xuất gọng kính cận axetat, nhà máy kính mắt OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, gọng kính cận axetat bán buôn, sản xuất kính mắt đặt làm tại Trung Quốc, nhà cung cấp gọng kính quang học cao cấp, kính axetat có thể tùy chỉnh, OEM cho nhà thiết kế kính mắt độc lập"
+seoTitle: "Nhà sản xuất OEM gọng kính quang học chữ nhật bằng axetat | KAO-328"
+seoDescription: "Gọng kính quang học chữ nhật bằng axetat Mazzucchelli với đường viền trên thẳng. Tùy chỉnh hai màu đen và xanh dương cùng chiều rộng gọng theo OEM/ODM; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học chữ nhật axetat, nhà cung cấp gọng axetat Mazzucchelli, nhà sản xuất gọng chữ nhật theo yêu cầu, gọng axetat nhãn hiệu riêng ODM, gọng axetat đen và xanh dương, xưởng gọng kính quang học axetat, phát triển gọng chữ nhật"
 ---
 
 ## Đặc điểm

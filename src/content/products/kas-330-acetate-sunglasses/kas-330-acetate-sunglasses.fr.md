@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Audacieuses Unisexe en Acétate KAS-330 | Usine Custom"
-seoDescription: "Associez-vous à un partenaire de production de premier plan pour les lunettes audacieuses en acétate KAS-330. Qualité Mazzucchelli premium, personnalisation OEM/ODM complète avec MOQ de 300 unités."
-seoKeywords: "fabricant lunettes acétate, lunettes custom OEM, lunettes de luxe private label, montures acétate en gros, usine lunettes acétate Chine, lunettes de mode unisexe OEM, production de lunettes sur mesure, fournisseur premium lunettes Chine"
+seoTitle: "Fabricant de lunettes de soleil carrées en acétate au style affirmé sur mesure | KAS-330"
+seoDescription: "Lunettes de soleil carrées audacieuses en acétate Mazzucchelli, adaptées par ODM à votre coloris et aux proportions de monture, avec 300 paires/modèle."
+seoKeywords: "lunettes de soleil audacieuses en acétate Mazzucchelli, lunettes de soleil carrées audacieuses sur mesure, fabricant de lunettes de soleil en acétate marque privée, usine ODM de lunettes de soleil audacieuses, verres de soleil en nylon sur mesure, fournisseur OEM de lunettes en acétate, développement OEM de lunettes en acétate"
 ---
 
 ## Caractéristiques

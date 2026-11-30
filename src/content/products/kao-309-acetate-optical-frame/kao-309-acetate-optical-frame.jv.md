@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-309 Frame Optik Asetat Klasik Retro | Pabrik Kustom"
-seoDescription: "Partner karo produsen kustom terkemuka kanggo frame optik asetat retro KAO-309. Fitur engsel 4+3 barrel lan asetat Mazzucchelli kanthi MOQ 300 pcs."
-seoKeywords: "produsen frame optik asetat, kacamata kustom OEM, kacamata label pribadi mewah, pabrik kacamata China, frame asetat pesenan, grosir frame optik, supplier frame optik premium, produksi kacamata asetat retro"
+seoTitle: "Produsen OEM Bingkai Optik Asetat Persegi Dawa Pesenan | KAO-309"
+seoDescription: "Frame optik persegi panjang saka asetat Mazzucchelli kanthi garis alis lurus. Nyesuaikake kombinasi warna lan ukuran kanggo OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, frame kacamata asetat persegi panjang, produsen frame optik kustom, frame asetat label pribadi ODM, pabrik kacamata asetat, supplier frame persegi panjang OEM, pangembangan desain frame persegi panjang"
 ---
 
 ## Fitur

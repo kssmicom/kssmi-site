@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-317 Luxus Retro Acetat Brillenrahmen | Individuelle Fabrik"
-seoDescription: "KAO-317 Premium-Acetat-Brillenrahmen mit Mazzucchelli-Materialien und robusten Nietenscharnieren. Vollständige OEM/ODM-Individualisierung mit 300 MOQ für globale Marken."
-seoKeywords: "Acetat Brillenrahmen Hersteller, individueller OEM Brillenlieferant, Luxus Private Label Brillenrahmen, chinesische Premium Brillenproduktion, maßgeschneiderte Brillenrahmenfabrik, Partner für unabhängige Brillendesigner, anpassbare Acetatbrillen China, High-End Brillenrahmen Großhandel"
+seoTitle: "OEM-Fabrik für runde Mazzucchelli-Acetatfassungen | KAO-317"
+seoDescription: "Schlanke runde Brillenfassungen aus Acetat von Mazzucchelli, JIMEI oder JINYU; Farbpalette und Maße für OEM/ODM überarbeiten, 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat-Brillenfassungen, Hersteller von runden Acetatfassungen, individuelle runde Acetat-Brillenfassungen, runde Brillenfassungen als Eigenmarke, OEM Acetat-Brillenfabrik, Lieferant für runde Acetatfassungen, individuelle Acetat-Farbpalette"
 ---
 
 ## Eigenschaften

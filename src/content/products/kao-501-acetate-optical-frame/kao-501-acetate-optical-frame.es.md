@@ -48,9 +48,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-501 Armazón Óptico de Acetato Retro de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con los armazones ópticos de acetato premium KAO-501. Con bisagras de 4+3 barriles y MOQ de 300 para producción OEM/ODM personalizada."
-seoKeywords: "fabricante armazones ópticos acetato, armazones ópticos OEM personalizados, gafas de marca propia de lujo, armazones de acetato al por mayor, fábrica de gafas china, proveedor de gafas boutique, producción de armazones ópticos a medida, fabricante de gafas China"
+seoTitle: "Fabricante de monturas ovaladas a medida de acetato Mazzucchelli | KAO-501"
+seoDescription: "Monturas ópticas ovaladas clásicas en acetato Mazzucchelli brillante, con patillas finas esculpidas. Adapte colores y medidas para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas personalizadas, monturas ópticas OEM ODM, gafas de acetato de marca propia, monturas ópticas de acetato Mazzucchelli, fabricante de monturas ovaladas de acetato, monturas de acetato con patillas finas esculpidas, monturas de acetato personalizadas OEM"
 ---
 
 ## Características

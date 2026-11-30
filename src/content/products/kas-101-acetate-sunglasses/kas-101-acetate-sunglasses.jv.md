@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Kacamata Hitam Asetat Bold Fashion | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi mewah sampeyan kanthi kacamata hitam asetat sing kandel lan bisa disesuaikan. Kita nawakake produksi OEM/ODM lengkap lan branding kustom kanthi 300 MOQ."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, frame asetat grosir, pabrik kacamata China, kacamata hitam fashion OEM, supplier kacamata premium, produksi asetat kustom"
+seoTitle: "Pabrik OEM Kacamata Hitam Kotak Kandel Asetat Pesenan | KAS-101"
+seoDescription: "Kacamata hitam kotak asetat kanthi ngarep bening kandel lan lensa nilon. Siluet kandel lan werna lensa bisa dicocogake karo desain sampeyan; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam kotak kandel asetat, kacamata hitam asetat Mazzucchelli OEM, kacamata hitam kotak rangka kandel pesenan, pabrik kacamata hitam kotak asetat, pemasok kacamata hitam asetat label pribadi, pangembangan ODM kacamata hitam kotak modis, produsen kacamata asetat pesenan"
 ---
 
 ## Fitur

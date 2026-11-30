@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Gọng Kính Cận Axetat Retro Độc Đáo | Đối Tác Sản Xuất"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với gọng kính cận axetat cao cấp KAO-315. Có bản lề 4+3 barrel và MOQ 300 với khả năng tùy chỉnh OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất gọng kính axetat, kính mắt OEM tùy chỉnh, gọng kính thương hiệu riêng xa xỉ, bán sỉ kính mắt axetat, xưởng kính mắt Trung Quốc, gọng kính cận đặt làm, nhà cung cấp kính mắt cao cấp, sản xuất kính mắt tùy chỉnh"
+seoTitle: "Nhà máy gọng kính acetate vuông bo tròn nhãn riêng | KAO-315"
+seoDescription: "Gọng kính quang học vuông bo tròn bằng acetate Mazzucchelli, JIMEI hoặc JINYU; phát triển màu sắc và kích thước cho nhãn hiệu riêng hoặc OEM/ODM, 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học acetate Mazzucchelli, nhà sản xuất gọng kính acetate vuông bo tròn, gọng kính acetate nhãn hiệu riêng, gọng kính quang học acetate Havana OEM, kích thước gọng kính acetate theo yêu cầu, nhà máy kính acetate ODM, nhà cung cấp gọng kính acetate"
 ---
 
 ## Đặc điểm

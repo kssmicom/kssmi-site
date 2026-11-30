@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Gọng Kính Cận Kim Loại Cổ Điển Xa Xỉ | Nhà Máy Tùy Chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận kim loại cao cấp nổi bật với bản lề 2+1 bền bỉ. Tùy chỉnh OEM/ODM toàn diện với MOQ 300."
-seoKeywords: "nhà sản xuất gọng kính cận kim loại, kính mắt OEM tùy chỉnh, kính nhãn hiệu riêng xa xỉ, bán buôn gọng kim loại, nhà máy kính mắt đặt làm riêng Trung Quốc, nhà cung cấp thương hiệu cao cấp"
+seoTitle: "Nhà sản xuất gọng kính nhãn hiệu riêng | KMO-232"
+seoDescription: "Gọng kính với càng kim loại mảnh, sản xuất dưới nhãn hiệu riêng với điều chỉnh kích thước và độ vừa; tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học kim loại, nhà sản xuất gọng kính theo yêu cầu, gọng kính quang học nhãn riêng, gọng kính quang học OEM ODM, nhà cung cấp gọng kính oval, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính"
 ---
 
 ## Đặc điểm

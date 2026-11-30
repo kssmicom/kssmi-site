@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol KAS-323 Unisex de Acetato Premium | Fábrica"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol unisex KAS-323. Acetato Mazzucchelli premium, MOQ de 300 uds y soporte OEM/ODM completo desde China."
-seoKeywords: "fabricante de gafas de sol de acetato premium, fábrica de gafas OEM personalizadas, gafas de marca propia de lujo China, venta al por mayor de gafas de sol de acetato unisex, socio de producción de gafas a medida, proveedor de monturas de acetato Mazzucchelli, fábrica de gafas china para diseñadores, gafas de sol modernas personalizables"
+seoTitle: "Fábrica de gafas de sol rectangulares redondeadas de acetato a medida | KAS-323"
+seoDescription: "Gafas de sol rectangulares redondeadas de acetato Mazzucchelli con patillas finas, líneas de marca privada OEM/ODM en rojo intenso o habana. Mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol rectangulares redondeadas de acetato, fábrica de gafas de sol de acetato a medida, fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol redondeadas marca privada, producción de gafas de sol de acetato OEM ODM, gafas de sol rectangulares redondeadas a medida, desarrollo OEM de gafas de sol de acetato"
 ---
 
 ## Características

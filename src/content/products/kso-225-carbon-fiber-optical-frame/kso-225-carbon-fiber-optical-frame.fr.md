@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Monture Optique Luxe Fibre Carbone Acajou | OEM"
-seoDescription: "Partenaire fabricant chinois de premier plan pour les montures optiques KSO-225 en fibre de carbone grain acajou. Services OEM/ODM experts avec MOQ 200."
-seoKeywords: "fabricant montures optiques fibre de carbone, lunettes grain acajou personnalisées, usine montures optiques OEM Chine, montures luxe fibre de carbone en gros"
+seoTitle: "Usine de OEM montures optiques rondes en fibre de carbone à motif bois sur mesure | KSO-225"
+seoDescription: "Montures optiques rondes en fibre de carbone à face veinée acajou et branches en titane ; adaptez la finition et l’ajustement pour votre marque, dès 200 paires/modèle."
+seoKeywords: "montures optiques rondes en fibre de carbone, fabricant de montures en fibre de carbone sur mesure, montures en fibre de carbone veinées acajou, usine de montures optiques à branches en titane, montures optiques rondes marque privée, développement de lunettes en fibre de carbone OEM ODM, fournisseur de montures en fibre de carbone acajou"
 ---
 
 ## Caractéristiques Techniques

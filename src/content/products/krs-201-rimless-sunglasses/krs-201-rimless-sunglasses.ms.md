@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Rimless Logam Mewah KRS-201 | Pembekal Borong"
-seoDescription: "Dapatkan cermin mata hitam rimless logam KRS-201 premium dari kilang eksport terkemuka China. Lensa nilon berprestasi tinggi, MOQ 300, dan sokongan jenama OEM/ODM penuh."
-seoKeywords: "pengilang cermin mata hitam rimless, borong cermin mata hitam logam, kacamata OEM kustom China, cermin mata rimless label peribadi, kilang cermin mata mewah, 300 MOQ cermin mata hitam, pembekal cermin mata B2B, kacamata lensa nilon OEM"
+seoTitle: "Pengilang OEM cermin mata hitam tanpa bingkai segi empat tepat tersuai | KRS-201"
+seoDescription: "Cermin mata hitam tanpa bingkai segi empat tepat dengan jambatan emas nipis dan kanta berperingkat empat tona. Bangunkan palet kanta sendiri untuk OEM, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam logam tanpa bingkai, cermin mata hitam tanpa bingkai segi empat tepat, cermin mata hitam tanpa bingkai tersuai OEM, cermin mata hitam berperingkat label peribadi, kilang cermin mata hitam OEM ODM, pembekal cermin mata hitam logam tersuai, pembangunan cermin mata logam tanpa bingkai"
 ---
 
 ## Ciri-ciri Utama

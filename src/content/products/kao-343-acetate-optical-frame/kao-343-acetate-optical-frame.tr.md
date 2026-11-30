@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-343 Moda Unisex Asetat Optik Çerçeve | Özel Üretici"
-seoDescription: "Özelleştirilebilir unisex asetat optik çerçevelerle markanızı yükseltin. 300 adet MOQ ve tam OEM/ODM fabrika desteği ile birinci sınıf Mazzucchelli asetattan üretilmiştir."
-seoKeywords: "asetat optik çerçeve üreticisi, özelleştirilebilir unisex gözlük, lüks özel marka gözlükler, çin optik çerçeve fabrikası, toptan asetat çerçeveler, butik gözlük üretimi, premium optik çerçeve tedarikçisi, özel oem gözlük çin"
+seoTitle: "Özel Markalı Pembe Kedi Gözü Asetat Çerçeve OEM Fabrikası | KAO-343"
+seoDescription: "Mazzucchelli asetattan kedi gözü optik çerçeveler. Bu pembe, haki veya siyah modeli özel marka üretimi için geliştirin; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, pembe kedi gözü asetat çerçeve OEM, özel kedi gözü gözlük çerçevesi fabrikası, özel etiket asetat optik çerçeve ODM, asetat kedi gözü çerçeve geliştirme, kedi gözü çerçeve ölçü özelleştirme, Mazzucchelli asetat çerçeve tedarikçisi"
 ---
 
 ## Özellikler

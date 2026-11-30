@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Occhiali da Sole in Titanio di Lusso | Partner di Produzione Premium"
-seoDescription: "Eleva il tuo marchio con occhiali da sole in titanio ultra leggeri e lenti in nylon tenace. Personalizzazione completa OEM/ODM disponibile con MOQ di 300."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali da sole OEM personalizzati, occhiali private label premium, montature in titanio all'ingrosso, fabbrica occhiali di lusso cinese, fornitore occhiali da sole su misura, produzione occhiali premium, occhiali da sole in titanio personalizzabili"
+seoTitle: "Produttore OEM Occhiali da Sole Titanio con Barra Frontale su misura | KJS-012"
+seoDescription: "Occhiali da sole rettangolari in titanio con ampia barra frontale testurizzata in canna di fucile o argento; sviluppiamo larghezza barra e proporzioni lenti per l'OEM, da 300 paia/modello."
+seoKeywords: "occhiali da sole rettangolari in titanio con barra frontale, produttore di occhiali da sole con barra frontale, occhiali da sole con barra frontale private label OEM, sviluppo di occhiali con barra frontale, fabbrica di occhiali da sole in titanio con lenti in nylon, fornitura di telai in titanio con barra frontale, produzione OEM di occhiali in titanio"
 ---
 
 ## Caratteristiche

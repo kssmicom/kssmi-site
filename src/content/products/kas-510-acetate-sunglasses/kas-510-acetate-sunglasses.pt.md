@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Óculos de Sol de Acetato Modernos | Fornecedor Personalizado"
-seoDescription: "Óculos de sol de acetato premium Mazzucchelli, JIMEI, JINYU disponíveis para personalização total OEM/ODM. Tamanhos de armação, cores e opções de logotipo sob medida. MOQ de 300 por modelo."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de acetato OEM personalizados, fornecedor de óculos de sol marca própria, armações de acetato no atacado China, fábrica ODM de óculos de sol fashion, personalização de óculos de sol sob medida, produtor chinês de óculos de acetato, óculos de sol premium para marcas boutique"
+seoTitle: "Fábrica OEM de óculos de sol retangulares de acetato Mazzucchelli sob medida | KAS-510"
+seoDescription: "Óculos de sol retangulares em acetato Mazzucchelli, JIMEI ou JINYU com lentes de nylon; ajustamos armação direita e tons havana. MOQ 300 pares/modelo."
+seoKeywords: "óculos de sol retangulares em acetato Mazzucchelli, fabricante de óculos de sol retangulares em acetato, OEM de óculos de sol em acetato sob medida, desenvolvimento de óculos de sol retangulares de marca própria, fornecedor de óculos de sol em acetato com lentes de nylon, fabrico ODM de óculos de sol em acetato, fornecimento de óculos de sol retangulares em acetato"
 ---
 
 ## Características

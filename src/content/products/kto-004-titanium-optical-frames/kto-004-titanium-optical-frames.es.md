@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas KTO-004 de Lujo en Titanio y Acetato | Proveedor Mayorista"
-seoDescription: "Monturas ópticas de lujo en titanio y acetato con galvanoplastia iónica y bisagras de 3 barriles. Personalización OEM/ODM completa para marcas de etiqueta privada con un MOQ de 300 piezas."
-seoKeywords: "monturas ópticas de titanio, fabricante de monturas ópticas, fabricante chino de gafas, marcas de gafas de lujo, monturas ópticas de marca propia, fabricante de gafas personalizadas, fábrica de gafas de titanio"
+seoTitle: "Fabricante de Monturas ópticas redondas de titanio y acetato a medida OEM | KTO-004"
+seoDescription: "Monturas ópticas redondas de titanio y acetato con frente de acetato clásico; adapte la profundidad del frente, el ajuste y los colores a su marca propia; 300 pares/modelo."
+seoKeywords: "monturas ópticas redondas de titanio y acetato, fabricante de monturas ópticas de titanio a medida, gafas de acetato de marca propia, desarrollo de monturas ópticas OEM ODM, proveedor de monturas ópticas de titanio, fabricante de gafas a medida, fábrica de monturas ópticas de acetato"
 ---
 
 ## Características

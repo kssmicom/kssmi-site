@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal Clássicas e Elegantes KMO-233 | Fábrica Personalizada"
-seoDescription: "Eleve o seu portfólio de marca própria com as nossas armações ópticas de metal personalizáveis KMO-233. Acetato premium Mazzucchelli, MOQ de 300 e produção completa B2B OEM/ODM."
-seoKeywords: "fabricante de armações ópticas de metal, fábrica de óculos de acetato personalizados, armações ópticas de marca própria de luxo, atacado de óculos de metal na China, produção de óculos sob medida, fornecedor de armações ópticas na China, OEM de óculos de grife premium, armações ópticas personalizáveis"
+seoTitle: "Fabricante de armações redondas de acetato Mazzucchelli | KMO-233"
+seoDescription: "Frente redonda em acetato Mazzucchelli com hastes finas em metal dourado e duas cores. Escolha cores de acetato e dimensões para marca própria; 300 pares/modelo."
+seoKeywords: "armações redondas de acetato Mazzucchelli, fabricante de armações de acetato sob medida, armações ópticas de marca própria, armações ópticas OEM ODM, fornecedor de armações de acetato Mazzucchelli, fabricante de óculos sob medida, fábrica de armações ópticas de acetato e metal"
 ---
 
 ## Características

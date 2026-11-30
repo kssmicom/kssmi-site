@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Cermin Mata Hitam Asetat Trendi Fesyen | Pembekal Tersuai"
-seoDescription: "Cermin mata hitam asetat premium Mazzucchelli, JIMEI, JINYU tersedia untuk penyesuaian OEM/ODM penuh. Saiz bingkai, warna, dan pilihan logo yang ditempah khas. 300 MOQ setiap model."
-seoKeywords: "pengeluar cermin mata hitam asetat, kacamata asetat OEM tersuai, pembekal cermin mata hitam label peribadi, borong bingkai asetat China, kilang ODM cermin mata hitam fesyen, penyesuaian cermin mata hitam tempahan, pengeluar kacamata asetat China, cermin mata hitam premium untuk jenama butik"
+seoTitle: "Kilang OEM cermin mata hitam asetat Mazzucchelli segi empat tepat tersuai | KAS-510"
+seoDescription: "Cermin mata hitam segi empat tepat daripada asetat Mazzucchelli, JIMEI atau JINYU dengan kanta nilon; bingkai lurus dan tona havana disesuaikan. MOQ 300 pasang/model."
+seoKeywords: "cermin mata hitam segi empat tepat asetat Mazzucchelli, pengilang cermin mata hitam segi empat tepat asetat, OEM cermin mata hitam asetat tersuai, pembangunan cermin mata hitam segi empat tepat label peribadi, pembekal cermin mata hitam asetat kanta nilon, pembuatan ODM cermin mata hitam asetat, perolehan cermin mata hitam segi empat tepat asetat"
 ---
 
 ## Ciri-ciri Utama

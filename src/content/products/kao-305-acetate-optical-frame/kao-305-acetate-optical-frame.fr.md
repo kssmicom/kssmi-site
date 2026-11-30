@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Montures optiques en acétate olive | Fournisseur en gros"
-seoDescription: "Pour marques boutique : montures acétate Mazzucchelli olive avec charnières à 7 charnons. Tailles et logos imprimés sur mesure OEM/ODM dès 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate olive, montures optiques OEM Havana, lunettes avec logo imprimé personnalisé, fournisseur de montures en acétate Mazzucchelli en Chine, montures en marque propre pour marques boutique, montures optiques en acétate rayé en gros, montures optiques ODM aux dimensions sur mesure, lunettes sur mesure pour chaînes optiques"
+seoTitle: "Fabricant OEM de montures cat-eye en acétate Mazzucchelli | KAO-305"
+seoDescription: "Petites montures optiques cat-eye en acétate Mazzucchelli olive, à ligne supérieure fine. Adaptez couleurs et dimensions pour votre ligne en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de montures cat-eye en acétate, fabricant de lunettes sur mesure, montures en acétate Mazzucchelli, montures optiques en acétate olive, lunettes en acétate en marque propre, montures optiques OEM ODM, lunettes cat-eye fines"
 ---
 
 ## Caractéristiques

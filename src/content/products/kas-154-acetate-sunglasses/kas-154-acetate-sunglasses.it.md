@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole KAS-154 in Acetato Classico di Lusso | Partner di Produzione"
-seoDescription: "Valorizza il tuo portfolio private label con gli occhiali da sole personalizzabili KAS-154. Materiale Mazzucchelli premium, cerniere a 4+3 rivetti, MOQ 300. Supporto OEM/ODM."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali private label lusso, fabbrica occhiali acetato Cina, produzione occhiali da sole su misura, fornitore occhiali premium Cina, occhiali unisex personalizzabili, produttore occhiali boutique"
+seoTitle: "Produttore OEM di occhiali da sole rotondi in acetato Mazzucchelli | KAS-154"
+seoDescription: "Occhiali da sole rotondi in acetato Mazzucchelli, prodotti con il vostro marchio proprio con fronte rotondo classico e aste in acetato, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole rotondi in acetato, occhiali da sole rotondi in acetato su misura OEM, occhiali da sole rotondi a marchio proprio, fabbrica occhiali da sole in acetato Mazzucchelli, occhiali da sole rotondi classici in acetato, sviluppo progettazione occhiali da sole in acetato, fornitore occhiali da sole personalizzati"
 ---
 
 ## Caratteristiche

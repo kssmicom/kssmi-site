@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Mewah KAS-007 | Pengilang Tersuai"
-seoDescription: "Bekerjasama dengan pengilang utama untuk cermin mata hitam asetat mewah KAS-007 yang berani. Menawarkan penyesuaian OEM/ODM penuh dan MOQ 300 untuk jenama kacamata premium."
-seoKeywords: "pengilang cermin mata hitam asetat, kacamata mewah tersuai OEM, bingkai asetat berani borong, kilang kacamata China, pengeluaran cermin mata hitam label peribadi, pembekal cermin mata hitam asetat tersuai, kacamata unisex boleh suai, pengilang cermin mata premium China"
+seoTitle: "Pengeluar cermin mata hitam asetat oktagon tersuai | KAS-007"
+seoDescription: "Cermin mata hitam oktagon berani daripada asetat merah lut sinar dengan kanta nilon. Pilih spesifikasi kanta dan sesuaikan warna asetat, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam tersuai, cermin mata hitam asetat OEM ODM, cermin mata hitam asetat label peribadi, pengeluar cermin mata hitam asetat Mazzucchelli, kilang cermin mata hitam asetat oktagon, cermin mata hitam kanta nilon tersuai, cermin mata hitam asetat tersuai OEM"
 ---
 
 ## Ciri-ciri Utama

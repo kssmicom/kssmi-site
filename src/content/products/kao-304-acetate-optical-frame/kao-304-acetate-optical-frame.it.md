@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Montature in acetato a righe | Produttore su misura"
-seoDescription: "Montature ottiche in acetato Mazzucchelli a righe con cerniere a 7 snodi e misure 48-22-145 mm. Taglie e loghi metallici su misura OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature ottiche in acetato a righe, occhiali ottici con logo metallico personalizzato, montature OEM in acetato Mazzucchelli in Cina, ingrosso montature ottiche tartarugate, montature private label per case di moda, occhiali in acetato con dimensioni personalizzate, fornitore di montature ottiche con cerniere rivettate, montature ottiche ODM per catene di negozi"
+seoTitle: "Fabbrica OEM di montature rettangolari in acetato private label | KAO-304"
+seoDescription: "Montature ottiche rettangolari morbide con lente ampia e aste in acetato a righe. Sviluppa colori e dimensioni del telaio per il private label; 300 paia/modello."
+seoKeywords: "montature ottiche rettangolari in acetato, produttore di montature in acetato private label, montature ottiche OEM ODM, montature in acetato Mazzucchelli, montature rettangolari con lente ampia, produttore di occhiali su misura, sviluppo di montature in acetato"
 ---
 
 ## Caratteristiche

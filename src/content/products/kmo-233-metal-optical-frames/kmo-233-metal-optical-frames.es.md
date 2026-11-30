@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Metal Clásicas y Elegantes KMO-233 | Fábrica Personalizada"
-seoDescription: "Eleve su cartera de marca blanca con nuestras monturas ópticas de metal personalizables KMO-233. Acetato premium Mazzucchelli, MOQ de 300 y producción completa B2B OEM/ODM."
-seoKeywords: "fabricante de monturas ópticas de metal, fábrica de gafas de acetato personalizadas, monturas ópticas de marca blanca de lujo, venta al por mayor de gafas de metal en China, producción de gafas a medida, proveedor de monturas ópticas en China, OEM de gafas de diseño premium, monturas ópticas personalizables"
+seoTitle: "Fabricante de monturas redondas de acetato Mazzucchelli | KMO-233"
+seoDescription: "Frontal redondo de acetato Mazzucchelli, varillas finas de metal dorado y dos colores. Elige colores de acetato y dimensiones para marca propia; 300 pares/modelo."
+seoKeywords: "monturas redondas de acetato Mazzucchelli, fabricante de monturas de acetato a medida, monturas ópticas de marca propia, monturas ópticas OEM ODM, proveedor de monturas de acetato Mazzucchelli, fabricante de gafas a medida, fábrica de monturas ópticas de acetato y metal"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-005 Armação Óptica de Luxo em Fibra de Carbono | Fabricante OEM"
-seoDescription: "Armações ópticas de fibra de carbono premium KSO-005 para marcas globais de óculos. Construção híbrida de alta resistência com hastes de metal. MOQ 200 para personalização OEM/ODM."
-seoKeywords: "fabricante armação óptica fibra de carbono, armações ópticas OEM personalizadas, óculos marca própria China, atacado armações fibra de carbono, fábrica armação óptica luxo, óculos gama alta OEM, armações ópticas qualidade exportação, fornecedor óculos fibra de carbono"
+seoTitle: "Fabricante de Armações Ópticas Redondas de Fibra de Carbono sob medida | KSO-005"
+seoDescription: "Armações ópticas redondas de fibra de carbono com acabamento efeito madeira e hastes metálicas finas; padrão e ajuste adaptáveis à marca própria, 200 pares/modelo."
+seoKeywords: "armações ópticas de fibra de carbono sob medida, fabricante de armações redondas de fibra de carbono, fábrica de armações de fibra de carbono efeito madeira, armações ópticas de marca própria, óculos de fibra de carbono com hastes metálicas, fornecedor de armações ópticas OEM ODM, armações redondas de fibra de carbono sob medida"
 ---
 
 ## Características

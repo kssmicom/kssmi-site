@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Classic Luxury Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Premium Mazzucchelli acetate frames featuring 3+2 rivet hinges for luxury durability. Full OEM/ODM customization with 300 MOQ for global fashion houses."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, China eyewear production, bespoke eyewear production, premium eyewear supplier"
+seoTitle: "Custom Thick-Rim Acetate Sunglasses OEM Factory | KAS-153"
+seoDescription: "Thick-rim rectangular acetate sunglasses in Mazzucchelli acetate, produced to your OEM specification with a chunky front and temples, 300 pairs/model."
+seoKeywords: "thick rim acetate sunglasses manufacturer, custom acetate sunglasses factory, chunky acetate sunglasses OEM, private label thick rim sunglasses, Mazzucchelli acetate sunglasses supplier, ODM acetate sunglasses design, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

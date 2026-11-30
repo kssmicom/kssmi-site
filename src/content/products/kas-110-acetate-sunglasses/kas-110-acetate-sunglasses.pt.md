@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Premium Unisex KAS-110 | Fábrica Custom"
-seoDescription: "Faça parceria com uma fábrica chinesa líder para os óculos de acetato KAS-110. Produção OEM/ODM de alto padrão para marcas de moda com MOQ 300. Suporte total a logotipo personalizado."
-seoKeywords: "fabricante de óculos de acetato, óculos OEM personalizados, óculos de luxo marca própria, armações de acetato atacado, fábrica de óculos chinesa, óculos de sol moda ODM, fornecedor de óculos premium, produção de óculos de acetato sob medida"
+seoTitle: "Fabricante de Óculos de Sol Ovais Esculpidos em Acetato sob medida | KAS-110"
+seoDescription: "Óculos de sol ovais esculpidos em acetato Mazzucchelli com bordo exterior estriado; desenvolvimento OEM com cores a medida e tartaruga rosa, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol ovais em acetato OEM, fábrica de óculos de sol de acetato para marca própria, óculos de sol em acetato em cores a medida, fornecedor de óculos ovais esculpidos, fabricante de óculos OEM, óculos de sol em acetato tartaruga rosa"
 ---
 
 ## Características Técnicas

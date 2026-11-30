@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Luxury Titanium Sunglasses | OEM Custom Manufacturer"
-seoDescription: "Elevate your bespoke collections with our ultra-lightweight titanium sunglasses. Featuring premium nylon lenses, ion plating, and OEM customization at 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM sunglasses, luxury fashion eyewear, wholesale titanium frames, Chinese premium eyewear factory, customizable sunglasses supplier, China eyewear production"
+seoTitle: "Custom Flat-Top Aviator Titanium Sunglasses Manufacturer | KJS-008"
+seoDescription: "Flat-top aviator sunglasses in titanium with nylon lenses and a gold or silver ion-plated finish; adapt the bold brow bar for private label; 300 pairs/model."
+seoKeywords: "flat-top aviator titanium sunglasses, custom titanium sunglasses manufacturer, private label titanium sunglasses OEM, flat-top aviator sunglass development, nylon lens titanium sunglasses factory, titanium aviator frame sourcing, custom titanium eyewear manufacturing"
 ---
 
 ## Technical Features

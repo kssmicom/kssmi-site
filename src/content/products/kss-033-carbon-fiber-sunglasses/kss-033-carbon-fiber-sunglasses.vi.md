@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát sợi carbon cổ điển sang trọng KSS-033 | Nhà sản xuất OEM"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu Trung Quốc cho kính mát sợi carbon sang trọng KSS-033. Gọng kính hàng không độ bền cao với MOQ 200 và dịch vụ OEM/ODM toàn cầu đầy đủ."
-seoKeywords: "nhà sản xuất kính mát sợi carbon, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng Trung Quốc, gọng kính sợi carbon bán sỉ, nhà cung cấp kính mát sang trọng"
+seoTitle: "Nhà máy Xưởng kính mát gọng vuông đỉnh phẳng sợi carbon theo yêu cầu | KSS-033"
+seoDescription: "Kính mát gọng vuông đỉnh phẳng bằng sợi carbon; chỉ định lớp hoàn thiện mờ, bóng hoặc carbon forged và độ vừa vặn cho nhãn hiệu riêng, 200 cặp/mẫu."
+seoKeywords: "kính mát gọng vuông đỉnh phẳng sợi carbon theo yêu cầu, nhà sản xuất kính mát gọng vuông đỉnh phẳng sợi carbon, nhà máy kính mát sợi carbon, kính mát đỉnh phẳng nhãn hiệu riêng, nhà cung cấp kính mát sợi carbon OEM/ODM, phát triển kính mát carbon forged, nhà sản xuất kính mát sợi carbon theo yêu cầu"
 ---
 
 ## Đặc điểm

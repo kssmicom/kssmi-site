@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận sợi carbon xa xỉ KSO-226 | Nhà sản xuất OEM"
-seoDescription: "Nhập khẩu gọng kính cận sợi carbon xa xỉ KSO-226 với vân gỗ gụ độc đáo từ nhà sản xuất hàng đầu Trung Quốc. Tùy chỉnh OEM/ODM linh hoạt với MOQ 200."
-seoKeywords: "nhà sản xuất gọng kính sợi carbon, kính sợi carbon tùy chỉnh KSO-226, bán sỉ gọng kính cận Trung Quốc, kính sợi carbon nhãn hiệu riêng, nhà cung cấp OEM kính mắt xa xỉ, gọng kính sợi carbon vân gỗ gụ, nhà máy gọng kính cận B2B, kính sợi carbon ODM"
+seoTitle: "Nhà máy OEM gọng kính quang học vuông sợi carbon | KSO-226"
+seoDescription: "Gọng kính quang học vuông bo góc bằng sợi carbon, bề mặt mahogany và càng titan; thiết lập vân và độ vừa cho ODM, tối thiểu 200 cặp/mẫu."
+seoKeywords: "gọng kính quang học vuông sợi carbon, nhà sản xuất gọng kính vuông sợi carbon, gọng kính sợi carbon vân gỗ, gọng kính quang học vuông càng titan, gọng kính quang học vuông nhãn riêng, phát triển gọng kính sợi carbon OEM ODM, gọng kính vuông bo góc theo yêu cầu"
 ---
 
 ## Đặc điểm

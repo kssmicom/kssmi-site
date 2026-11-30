@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole di Lusso in Acetato e Titanio KJS-001 | Partner di Produzione"
-seoDescription: "Eleva il tuo marchio con occhiali da sole personalizzati in acetato e titanio di qualità premium. Offriamo personalizzazione completa OEM/ODM e branding su misura con un MOQ basso di 300 pezzi per modello."
-seoKeywords: "occhiali da sole in titanio personalizzati, produttore occhiali da sole acetato titanio, occhiali luxury private label, fabbrica occhiali cinese, occhiali da sole di lusso all'ingrosso, occhiali da sole personalizzabili OEM, montature in titanio su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole cat-eye in acetato e titanio private label | KJS-001"
+seoDescription: "Occhiali da sole a gatto con frontale in acetato, aste in titanio e finitura ionica; adattiamo profilo alto e lenti in nylon per OEM, minimo 300 paia/modello."
+seoKeywords: "occhiali da sole a gatto in acetato e titanio, produttore di occhiali da sole a gatto su misura, OEM di occhiali da sole private label con aste in titanio, sviluppo ODM di occhiali da sole a gatto, fornitore di occhiali da sole in acetato e titanio con lenti in nylon, approvvigionamento di montature a gatto con aste in titanio, produzione di occhiali in acetato e titanio su misura"
 ---
 
 ## Caratteristiche

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Lüks Titanyum Güneş Gözlükleri | Özel OEM Üreticisi"
-seoDescription: "Özel lüks gözlük mü arıyorsunuz? Premium titanyum güneş gözlüklerimiz iyon kaplama ve naylon lenslere sahiptir. 300 MOQ ile tam OEM/ODM özelleştirmesi."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM lüks güneş gözlüğü, özel titanyum gözlük fabrikası, premium güneş gözlüğü tedarikçisi, özel marka titanyum çerçeveler, özelleştirilebilir güneş gözlüğü üretimi, üst düzey gözlük toptan satışı"
+seoTitle: "Özel Çift Köprü Titanyum Güneş Gözlüğü Üreticisi | KJS-013"
+seoDescription: "Kare çift köprü titanyum çerçeve, iyon kaplamalı yüzey. Tasarımı veya finişi OEM/ODM üretimiyle uyarlayın; özel etiket dahil, 300 çift/model."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, çift köprü özel güneş gözlüğü, özel etiket titanyum güneş gözlüğü, OEM/ODM güneş gözlüğü fabrikası, kare titanyum çerçeve, özel lüks güneş gözlüğü geliştirme, titanyum gözlük üretimi"
 ---
 
 ## Özellikler

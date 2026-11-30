@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate Audacieuses de Luxe KAS-164 | Usine Personnalisée"
-seoDescription: "Associez-vous à une usine de personnalisation de premier plan pour les lunettes de soleil en acétate audacieuses KAS-164. Matériau Mazzucchelli, MOQ de 300 et support OEM/ODM complet."
-seoKeywords: "lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes en acétate sur mesure, usine de lunettes en Chine, lunettes de soleil de luxe de marque privée, lunettes de mode en gros, montures en acétate personnalisables, lunettes au design audacieux OEM, production de lunettes en acétate chinoise"
+seoTitle: "Fabricant OEM de lunettes de soleil angulaires en acétate sur mesure | KAS-164"
+seoDescription: "Lunettes de soleil angulaires et audacieuses en acétate Mazzucchelli, fabriquées selon vos indications OEM sous votre marque propre avec un dessus carré, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil angulaires en acétate, lunettes de soleil audacieuses en acétate sur mesure OEM, usine de lunettes de soleil en acétate de marque propre, fournisseur de lunettes de soleil en acétate Mazzucchelli, développement de lunettes de soleil angulaires en acétate, conception de lunettes de soleil en acétate ODM, fabricant de lunettes de soleil en acétate personnalisées"
 ---
 
 ## Caractéristiques

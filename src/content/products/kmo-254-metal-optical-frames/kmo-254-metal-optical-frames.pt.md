@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal KMO-254 de Moda Única | Parceiro de Produção"
-seoDescription: "Seja parceiro de uma fábrica líder para armações ópticas de metal KMO-254 com design color-blocked. Com dobradiças de mola e plaquetas de metal. MOQ de 300 para suporte OEM completo."
-seoKeywords: "fabricante de armações ópticas de metal, produção de óculos personalizados China, armações ópticas unisex de luxo, fornecedor atacadista de óculos de metal, fábrica chinesa de armações ópticas, fabricante de óculos de marca própria, armações de metal sob medida OEM, armações ópticas personalizáveis"
+seoTitle: "Fabricante de Armações Ópticas Metálicas Hexagonais sob medida | KMO-254"
+seoDescription: "Armações metálicas hexagonais facetadas com frentes em bloco de cor. Adapte a frente angular e o acabamento à sua marca; pedido mínimo 300 pares/modelo."
+seoKeywords: "armações ópticas metálicas hexagonais, fabricante de armações metálicas geométricas personalizadas, óculos hexagonais de marca própria, armações ópticas metálicas OEM ODM, fornecedor de armações metálicas facetadas, fabricante de óculos personalizados, fábrica de armações metálicas angulares"
 ---
 
 ## Características

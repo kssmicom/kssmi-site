@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-001 Montures Optiques de Luxe en Titane | Fabricant sur Mesure"
-seoDescription: "Valorisez votre portefeuille de marque propre avec les montures en titane KTO-001 personnalisables. Qualité aérospatiale pour marques de luxe, MOQ 300 et support OEM."
-seoKeywords: "fabricant montures optiques titane, lunettes OEM Chine, montures marque propre luxe, grossiste lunettes titane, usine montures optiques Chine, lunettes titane sur mesure, production optique marques premium, fabricant lunettes personnalisées"
+seoTitle: "OEM Fabricant de montures optiques sans cerclage en titane sur mesure | KTO-001"
+seoDescription: "Montures optiques sans cerclage en titane à verre anguleux ; développez forme du verre et ajustement pour votre gamme optique, minimum 300 paires/modèle."
+seoKeywords: "montures optiques sans cerclage en titane personnalisées, fabricant de montures optiques sans cerclage en titane, usine de montures optiques en titane OEM, montures de vue en titane marque privée, fournisseur de lunettes en titane OEM/ODM, développement de lunettes sans cerclage, fabricant de montures optiques géométriques en titane"
 ---
 
 ## Caractéristiques

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 经典复古板材太阳镜 | 定制供应商"
-seoDescription: "采用优质复古风格的马祖凯利板材太阳镜，提升您的奢侈私人品牌。我们提供全面的 OEM/ODM 定制服务，起订量为 300 付。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢侈私人品牌眼镜, 批发板材镜架, 中国板材眼镜工厂, 定制太阳镜 OEM, 独立设计师眼镜供应商, 中国太阳镜生产"
+seoTitle: "Mazzucchelli板材圆形太阳镜OEM制造商 | KAS-121"
+seoDescription: "圆形板材太阳镜，采用马祖凯利（Mazzucchelli）板材，镜片紧凑、鼻梁较宽。可按自有品牌调整复古前幅与镜片色调；每型号300付起。"
+seoKeywords: "圆形板材太阳镜制造商, 复古圆形太阳镜OEM, 圆形板材太阳镜自有品牌, 马祖凯利圆形板材太阳镜, 定制板材太阳镜工厂, 圆形太阳镜OEM ODM开发, 定制太阳镜制造商"
 ---
 
 ## 特点

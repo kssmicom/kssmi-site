@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Occhiali da Sole Geometrici Classici in Acetato | Fabbrica Custom"
-seoDescription: "Eleva la tua collezione di occhiali con gli occhiali da sole in acetato Mazzucchelli premium KAS-306. Produzione esperta OEM/ODM con MOQ di 300 pezzi e supporto completo al design personalizzato."
-seoKeywords: "produttore occhiali da sole acetato premium, fabbrica occhiali da sole OEM personalizzati, ingrosso occhiali acetato Mazzucchelli, produttore occhiali premium cinese, occhiali da sole private label marchi lusso, produzione montature acetato personalizzabili, produzione occhiali su misura Cina, fornitore occhiali designer indipendenti"
+seoTitle: "Produttore di occhiali da sole quadrati geometrici in acetato su misura | KAS-306"
+seoDescription: "Occhiali da sole quadrati geometrici compatti in acetato Mazzucchelli con bordo superiore dritto. Adattate calzata e tinta delle lenti per produzione OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato geometrici su misura, occhiali da sole in acetato compatti OEM ODM, occhiali da sole in acetato private label, fabbrica di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole quadrati con bordo superiore dritto, occhiali da sole in acetato quadrati compatti OEM, produttore di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche

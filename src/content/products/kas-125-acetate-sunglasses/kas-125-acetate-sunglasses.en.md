@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-125 Luxury Custom Acetate Sunglasses | Wholesale Supplier"
-seoDescription: "Partner with a premium manufacturer for KAS-125 custom acetate sunglasses. Featuring Mazzucchelli acetate, 300 MOQ, and full OEM/ODM branding services."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM eyewear, luxury private label sunglasses, wholesale acetate frames, Chinese eyewear factory, custom eyewear production, premium sunglasses supplier, China acetate frames production"
+seoTitle: "Custom Geometric Acetate Sunglasses Manufacturer | KAS-125"
+seoDescription: "Geometric acetate sunglasses in Mazzucchelli acetate with chamfered thick rims; ODM colorway development for private-label production. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses, geometric acetate sunglasses, geometric acetate sunglasses manufacturer, custom acetate sunglasses OEM, private label acetate sunglasses ODM, acetate colorway development, nylon lens sunglasses supplier"
 ---
 ## Technical Features
 

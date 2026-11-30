@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante de Monturas Ópticas KRO-203 de Metal al Aire | OEM"
-seoDescription: "Pida monturas ópticas premium KRO-203 al aire en una fábrica de gafas líder en China. Con bisagras de resorte flexibles y MOQ 300 para marcas OEM/ODM."
-seoKeywords: "fabricante monturas ópticas al aire, gafas de metal personalizadas OEM, mayorista gafas al aire China, monturas ópticas marca propia, fábrica gafas metal premium, proveedor monturas KRO-203, fabricante gafas OEM China"
+seoTitle: "Fábrica de OEM monturas sin aro cuadradas suaves | KRO-203"
+seoDescription: "Monturas ópticas sin aro de metal, con lentes cuadradas suaves y frontal abierto. Define forma y acabado de lente para tu marca propia; 300 pares/modelo."
+seoKeywords: "monturas ópticas de metal sin aro, fabricante de monturas ópticas a medida, monturas ópticas de metal de marca propia, monturas sin aro cuadradas suaves OEM, proveedor de monturas ópticas OEM ODM, fábrica de monturas ópticas a medida, fabricante de monturas sin aro"
 ---
 
 ## Características

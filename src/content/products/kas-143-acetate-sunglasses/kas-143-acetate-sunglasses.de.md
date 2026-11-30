@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Vintage Luxus-Acetat-Sonnenbrillen | Produktionspartner"
-seoDescription: "Partnern Sie mit einer führenden Fabrik für KAS-143 Vintage-Luxus-Acetat-Sonnenbrillen. Wir bieten volle OEM/ODM-Anpassung und 300 MOQ für Premium-Modemarken."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, kundenspezifische OEM-Brillen, Luxusmodehäuser, China Sonnenbrillenfabrik, maßgeschneiderte Brillenproduktion, Großhandel Acetat-Rahmen, Premium-Mazzucchelli-Acetat, Modebrillen-Lieferant"
+seoTitle: "Hersteller individueller rechteckiger Acetat-Sonnenbrillen | KAS-143"
+seoDescription: "Rechteckige Vintage-Sonnenbrillen aus Mazzucchelli-Acetat mit Doppelsteg. Frontproportionen und Farben für Private-Label-ODM anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller individueller Acetat-Sonnenbrillen, rechteckige Acetat-Sonnenbrillen OEM, Fabrik für Sonnenbrillen aus Mazzucchelli-Acetat, Acetat-Sonnenbrillen Eigenmarke, Vintage Acetat-Sonnenbrillen Lieferant, Acetat-Sonnenbrillen ODM Entwicklung, Acetat-Sonnenbrillen OEM Fabrik"
 ---
 
 ## Eigenschaften

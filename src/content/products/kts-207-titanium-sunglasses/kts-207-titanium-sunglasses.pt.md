@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Titânio de Luxo KTS-207 | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria com óculos de sol em titânio de grau aeroespacial personalizáveis. Armações premium KTS-207 com lentes de nylon e MOQ de 300 para OEM/ODM."
-seoKeywords: "fabricante de óculos de sol em titânio, fábrica de óculos de sol OEM personalizados, óculos de luxo marca própria, fornecedor chinês de armações de titânio, produção de óculos sob medida, atacado de óculos unissex China, óculos de sol premium personalizáveis, óculos para marcas de luxo"
+seoTitle: "Fábrica de Óculos de sol em titânio sem aro de marca própria | KTS-207"
+seoDescription: "Óculos de sol em titânio sem aro com lente geométrica de topo plano. O desenvolvimento de marca própria e OEM ajusta acabamento e caimento; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol de titânio sem aro, fabricante de óculos geométricos personalizados, fábrica de óculos de sol sem aro OEM, óculos de sol de titânio de marca própria, desenvolvimento de óculos ODM, fornecedor de óculos de sol de titânio"
 ---
 
 ## Características

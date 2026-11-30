@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Luxury Fashion Metal Optical Frames | Wholesale Supplier"
-seoDescription: "Elevate your private label portfolio with customizable KMO-007 metal optical frames. Premium metal construction with 300 MOQ and full OEM/ODM factory support."
-seoKeywords: "metal optical frames, optical frames manufacturer, custom eyewear factory, Chinese eyewear supplier, luxury eyewear brands, wholesale metal frames, bespoke optical production, customizable metal frames"
+seoTitle: "Custom Round Optical Frames Manufacturer | KMO-007"
+seoDescription: "Round optical frames with slim metal temples, manufactured under your private label with size and fit adaptation; MOQ 300 pairs/model."
+seoKeywords: "round optical frames manufacturer, custom round optical frames OEM, private label eyeglass frames, optical frames factory, round eyeglass frames supplier, ODM optical frames development, custom frames manufacturer"
 ---
 
 ## Technical Features

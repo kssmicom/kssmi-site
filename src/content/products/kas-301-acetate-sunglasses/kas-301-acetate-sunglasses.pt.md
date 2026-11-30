@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Óculos de Sol de Acetato Ousados e de Luxo | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com os ousados óculos de sol de acetato KAS-301 personalizáveis. Material Mazzucchelli premium, dobradiças 4+3 e MOQ de 300 para OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de luxo de marca própria, fábrica de armações de acetato chinesa, produção de óculos de sol sob medida, fornecedor de óculos de acetato Mazzucchelli, parceiro de marcas de óculos premium, fabricação de óculos na China"
+seoTitle: "Fabricante de óculos de sol retangulares de acetato de design marcante sob medida | KAS-301"
+seoDescription: "Óculos de sol retangulares de design marcante com aros grossos em acetato Mazzucchelli, JIMEI ou JINYU. Ajuste a frente robusta e o tom das lentes para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato retangulares sob medida, óculos de sol de acetato ousados OEM ODM, óculos de sol de acetato marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol de acetato com aro espesso, óculos de sol retangulares robustos OEM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características

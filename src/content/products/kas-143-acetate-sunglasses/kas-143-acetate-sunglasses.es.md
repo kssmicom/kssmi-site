@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Gafas de Sol de Acetato Vintage de Lujo | Socio de Producción"
-seoDescription: "Asóciese con una fábrica líder para gafas de sol de acetato vintage de lujo KAS-143. Ofrecemos personalización completa OEM/ODM y MOQ de 300 unidades para marcas de moda premium."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas OEM personalizadas, casas de moda de lujo, fábrica de gafas de sol en China, producción de gafas a medida, monturas de acetato al por mayor, acetato Mazzucchelli premium, proveedor de gafas de moda"
+seoTitle: "Fabricante de gafas de sol rectangulares de acetato a medida | KAS-143"
+seoDescription: "Gafas de sol rectangulares vintage de acetato Mazzucchelli con doble puente. Adapte proporciones y colores del frontal para producción ODM de marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato a medida, gafas de sol rectangulares de acetato OEM, fábrica de gafas de sol de acetato Mazzucchelli, gafas de sol de acetato de marca propia, proveedor de gafas de sol vintage de acetato, desarrollo de gafas de sol de acetato ODM, fábrica de gafas de sol de acetato OEM"
 ---
 
 ## Características

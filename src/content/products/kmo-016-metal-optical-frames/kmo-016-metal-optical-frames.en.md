@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-016 Luxury Metal & Acetate Optical Frames | Custom Factory"
-seoDescription: "Enhance your eyewear collection with KMO-016 hybrid metal & acetate frames. Featuring 4+3 barrel hinges and color-blocking. Custom OEM/ODM with 300 MOQ."
-seoKeywords: "metal acetate optical frames, custom optical frames, eyewear OEM manufacturer, China optical frame factory, private label eyewear brands, wholesale optical frames, customizable eyewear production, hybrid metal frames wholesale"
+seoTitle: "Round Metal & Acetate Optical Frames ODM Manufacturer | KMO-016"
+seoDescription: "Round metal optical frames with color-blocking acetate temples, built to your OEM brief as a hybrid metal and acetate design, 300 pairs/model minimum."
+seoKeywords: "metal acetate optical frames manufacturer, custom round optical frames OEM, private label metal acetate frames, metal acetate optical frames factory, round metal frames supplier, hybrid optical frames development, custom eyeglass frames manufacturer"
 ---
 ## Technical Features
 

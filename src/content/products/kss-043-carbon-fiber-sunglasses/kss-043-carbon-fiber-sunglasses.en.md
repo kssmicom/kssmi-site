@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-043 Luxury Classic Carbon Fiber Sunglasses | OEM Factory"
-seoDescription: "Partner with a leading Chinese factory for KSS-043 luxury carbon fiber sunglasses. High-strength, lightweight frames with 200 MOQ. Expert OEM/ODM for brands."
-seoKeywords: "carbon fiber sunglasses manufacturer, KSS-043 wholesale sunglasses, custom carbon fiber eyewear China, private label sunglasses factory, luxury carbon fiber frames OEM, high-end sunglasses supplier, aerospace-grade eyewear ODM, export quality carbon fiber glasses"
+seoTitle: "Custom Browline Carbon Fiber Sunglasses Manufacturer | KSS-043"
+seoDescription: "Carbon fiber browline sunglasses with a defined top brow and slim rim; adapt the front proportions and carbon finish for private label runs, 200 pairs/model."
+seoKeywords: "custom browline carbon fiber sunglasses, browline carbon fiber sunglasses manufacturer, carbon fiber sunglasses OEM factory, private label carbon fiber sunglasses, OEM/ODM carbon fiber eyewear supplier, carbon fiber sunglasses development, browline sunglasses manufacturer"
 ---
 
 ## Technical Features

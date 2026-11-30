@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-005 Luxury Titanium Sunglasses | OEM/ODM Wholesale Supplier"
-seoDescription: "Elevate your private label collection with our aerospace-grade luxury titanium sunglasses. We provide full OEM/ODM bespoke customization at a low 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM luxury eyewear, wholesale titanium frames, Chinese premium eyewear factory, bespoke sunglasses supplier, private label sunglasses, customizable titanium eyewear"
+seoTitle: "Custom Slim Titanium Cat-Eye Sunglasses OEM Factory | KJS-005"
+seoDescription: "Slim titanium cat-eye frame with matching temples, adapted for private label sunglasses ranges through both OEM and ODM production at 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, slim cat-eye sunglasses supplier, custom titanium eyewear factory, private label cat-eye sunglasses, OEM/ODM sunglasses manufacturer, all-titanium frame sunglasses, luxury metal sunglasses manufacturer"
 ---
 
 ## Technical Features

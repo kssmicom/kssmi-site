@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Lujo de Fibra de Carbono KSS-012 | Fabricante OEM"
-seoDescription: "Asóciese con un fabricante chino líder para las gafas de sol de lujo de fibra de carbono KSS-012. Gafas de carbono de grado aeroespacial CNC con servicios OEM/ODM y MOQ de 200."
-seoKeywords: "fabricante de gafas de sol de fibra de carbono, monturas de carbono personalizadas, OEM de gafas de lujo China, gafas de sol de fibra de carbono al por mayor, gafas de carbono mecanizadas por CNC, gafas de sol de lujo de marca propia, monturas de alta relación resistencia-peso, gafas de carbono aeroespacial premium"
+seoTitle: "Fábrica de gafas de sol de frente plano de fibra de carbono para marca propia | KSS-012"
+seoDescription: "Gafas de sol de frente plano de fibra de carbono con borde superior marcado y lentes de nailon; desarrolla tejido y tinte para marca propia; lote mínimo 200 pares/modelo."
+seoKeywords: "gafas de sol de frente plano de fibra de carbono, fabricante de gafas de sol de frente plano a medida, fábrica de gafas de sol de fibra de carbono con borde superior, gafas de sol con lentes de nailon ODM, gafas de sol de frente plano marca propia, desarrollo de gafas de fibra de carbono OEM ODM, gafas de sol de fibra de carbono con borde superior marcado"
 ---
 
 ## Características

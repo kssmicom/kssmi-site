@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-024 Gafas de Sol de Titanio Unisex Elegantes | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca blanca con las gafas de sol de titanio personalizables KTS-024. Con bisagras de barril 2+1 y lentes de nylon premium con un MOQ de 300 unidades."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol de titanio al por mayor, gafas de sol de lujo de marca privada, fábrica de gafas OEM personalizadas, proveedor de monturas de titanio en China, producción de gafas boutique, gafas de sol unisex personalizables, fábrica de gafas de diseño chino"
+seoTitle: "Fábrica OEM de gafas de sol cuadradas redondeadas de titanio | KTS-024"
+seoDescription: "Gafas de sol cuadradas redondeadas de titanio con montura metálica de cerco completo. La producción ODM y OEM adapta acabado y tono de lente de nailon; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol cuadradas de titanio a medida, gafas de titanio de marca privada, fabricante de gafas de sol ODM, fábrica de gafas de sol metálicas de cerco completo, desarrollo de gafas de sol a medida, proveedor de gafas de sol de titanio"
 ---
 
 ## Características

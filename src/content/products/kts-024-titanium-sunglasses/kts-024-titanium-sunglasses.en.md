@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-024 Stylish Unisex Titanium Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with KTS-024 customizable titanium sunglasses. Featuring 2+1 barrel hinges and premium nylon lenses with a 300 unit MOQ."
-seoKeywords: "titanium sunglasses manufacturer, wholesale titanium sunglasses, luxury private label sunglasses, custom OEM eyewear factory, China titanium frames supplier, boutique eyewear production, customizable unisex sunglasses, Chinese designer eyewear factory"
+seoTitle: "OEM Rounded Square Titanium Sunglasses Factory | KTS-024"
+seoDescription: "Rounded square titanium sunglasses built on a full-rim metal frame. ODM and OEM production adapts the finish and nylon lens tint to your brief; 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, custom square titanium sunglasses, private label titanium eyewear, ODM sunglasses manufacturer, full rim metal sunglasses factory, custom sunglasses development, titanium sunglasses supplier"
 ---
 
 ## Technical Features

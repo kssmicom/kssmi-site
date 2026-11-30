@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Lunettes en Acétate Audacieuses Vintage | Fabricant Sur Mesure"
-seoDescription: "Associez-vous à un fabricant de premier plan pour les lunettes de soleil en acétate audacieuses et vintage KAS-111. Montures Mazzucchelli de haute qualité avec charnières 3+2. OEM/ODM complet avec support MOQ 300."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées, vente en gros lunettes vintage audacieuses, usine chinoise lunettes acétate, fournisseur lunettes marque de distributeur, montures acétate Mazzucchelli Chine, lunettes de soleil unisexe personnalisables, production lunettes sur mesure"
+seoTitle: "Fabricant OEM de lunettes de soleil carrées en acétate sur mesure | KAS-111"
+seoDescription: "Lunettes de soleil carrées affirmées en acétate Mazzucchelli à angles extérieurs sculptés; développement en marque propre avec largeurs adaptées et teinte des verres, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil carrées en acétate OEM, usine de lunettes de soleil en acétate pour marque propre, fabricant de lunettes en acétate sur mesure, fournisseur de lunettes de soleil en acétate sculpté, développement ODM de lunettes de soleil, fabricant de lunettes de soleil carrées affirmées"
 ---
 
 ## Caractéristiques

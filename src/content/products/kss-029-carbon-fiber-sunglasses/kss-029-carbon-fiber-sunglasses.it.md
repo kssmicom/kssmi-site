@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Occhiali da Sole di Lusso in Fibra di Carbonio | Produttore OEM"
-seoDescription: "Acquista occhiali da sole premium KSS-029 in fibra di carbonio da un produttore OEM leader in Cina. Montature leggere e resistenti con cerniere 2+1 e MOQ di 200 unità."
-seoKeywords: "produttore occhiali da sole fibra di carbonio, OEM occhiali lusso, occhiali da sole private label Cina, montature fibra di carbonio all'ingrosso, occhiali fibra di carbonio personalizzati, occhiali qualità export, fornitore occhiali OEM ODM, occhiali da sole leggeri fibra di carbonio"
+seoTitle: "Flat-Top Fabbrica di OEM Occhiali da sole rotondi in carbonio su misura | KSS-029"
+seoDescription: "Occhiali da sole rotondi in fibra di carbonio con linea superiore piatta; scegli finitura opaca, trama colorata o carbonio forgiato per l'OEM, 200 paia/modello."
+seoKeywords: "Flat-Top occhiali da sole rotondi in carbonio personalizzati, produttore di occhiali da sole rotondi in carbonio, fabbrica OEM/ODM di occhiali da sole in carbonio, occhiali da sole in carbonio private label, fornitore OEM/ODM di occhiali da sole in carbonio, sviluppo di occhiali in carbonio, produttore di occhiali da sole con barra piatta"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Klassische Retro Unisex Acetat-Sonnenbrille | Custom Fabrik"
-seoDescription: "Arbeiten Sie mit einer führenden China-Fabrik für die Acetat-Sonnenbrille KAS-308 zusammen. Premium Mazzucchelli-Material mit voller OEM/ODM-Anpassung und einem flexiblen 300er MOQ."
-seoKeywords: "acetat-sonnenbrillen hersteller, individuelle OEM sonnenbrillen, luxus private label brillen, chinesische acetat-rahmen fabrik, retro unisex sonnenbrillen großhandel, premium sonnenbrillen lieferant, anpassbare brillenproduktion, china brillenproduktion"
+seoTitle: "Eigenmarken-Hersteller eckiger Acetat-Sonnenbrillen | KAS-308"
+seoDescription: "Breite eckige Acetat-Sonnenbrillen aus Mazzucchelli-Acetat, nach Ihrer OEM-Spezifikation mit gerader Oberkante und Acetatbügeln gefertigt, 300 Paar/Modell."
+seoKeywords: "Hersteller eckiger Acetat-Sonnenbrillen, individuelle eckige Acetat-Sonnenbrillen OEM, Hersteller von Mazzucchelli-Acetat-Sonnenbrillen, eckige Acetat-Sonnenbrillen Eigenmarke, Lieferant breiter eckiger Acetat-Sonnenbrillen, Acetat-Sonnenbrillen ODM-Design, Hersteller individueller Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

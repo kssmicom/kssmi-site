@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Kacamata Hitam Asetat Kendel Vintage | Produsen Kustom"
-seoDescription: "Partner karo produsen utama kanggo kacamata hitam asetat kendel vintage KAS-111. Frame Mazzucchelli kualitas dhuwur karo engsel 3+2. OEM/ODM lengkap karo dhukungan MOQ 300."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, grosir kacamata kendel vintage, pabrik kacamata asetat China, supplier kacamata merek pribadi, frame asetat Mazzucchelli China, kacamata hitam unisex kustom, produksi kacamata kustom"
+seoTitle: "Produsen OEM Kacamata Hitam Asetat Kothak Pesenan | KAS-111"
+seoDescription: "Kacamata hitam kothak wujud tegas saka asetat Mazzucchelli kanthi pojok njaba wangun relief; pangembangan label pribadi kanthi jembar diatur lan pewarnaan lensa, 300 pasang/model."
+seoKeywords: "pabrikan kacamata hitam asetat Mazzucchelli, kacamata hitam kotak asetat OEM, pabrik kacamata hitam asetat label pribadi, pabrikan kacamata asetat kustom, panyedhiya kacamata hitam asetat wangun relief, pangembangan kacamata hitam ODM, pabrikan kacamata hitam kotak gagah"
 ---
 
 ## Fitur

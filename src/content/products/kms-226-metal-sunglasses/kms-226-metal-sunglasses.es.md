@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Gafas de Sol Metálicas de Lujo | Fabricante OEM"
-seoDescription: "Colabora con fabricante chino premier para gafas KMS-226 con galvanizado iónico y bisagras de precisión. Personalización OEM/ODM completa con MOQ 300 uds."
-seoKeywords: "fabricante gafas de sol metal, OEM gafas personalizadas, marca propia gafas lujo, marcos metálicos mayorista, fábrica gafas China, gafas de sol personalizables, producción a medida, proveedor gafas China"
+seoTitle: "OEM Fábrica de gafas de sol de metal redondas de marca propia | KMS-226"
+seoDescription: "Gafas de sol redondas de metal con montura fina de chapado iónico y lentes de nailon; en marca propia puede elegir color y lente en cada pedido. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol, gafas de sol de metal personalizadas, fabricante de gafas de sol de marca propia, fabricante de gafas de sol personalizadas, fábrica de gafas de sol redondas de metal, fabricante de gafas de marca propia, fabricación de gafas OEM/ODM"
 ---
 
 ## Características

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Gọng Kính Cận Titanium Cổ Điển Xa Xỉ | Nhà Máy Tùy Chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận titanium cổ điển xa xỉ KTO-006. Mặt trước axetat cao cấp, MOQ 300 và tùy chỉnh OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất gọng kính titanium, kính mắt cổ điển tùy chỉnh OEM, bán sỉ gọng kính titanium axetat xa xỉ, nhà máy kính mắt cao cấp Trung Quốc, nhà cung cấp gọng kính cận nhãn hiệu riêng, sản xuất kính titanium tùy chỉnh, nhà sản xuất kính mắt thiết kế riêng, nhà máy gọng kính titanium Trung Quốc"
+seoTitle: "Nhà máy Gọng kính tròn retro axetat titan thương hiệu riêng OEM | KTO-006"
+seoDescription: "Gọng kính quang học tròn retro với mặt trước axetat, cầu mũi lỗ khóa và càng kính titan; điều chỉnh độ sâu mặt trước và màu sắc dưới thương hiệu của bạn từ 300 cặp/mẫu."
+seoKeywords: "gọng kính tròn retro axetat titan, nhà sản xuất gọng kính retro theo yêu cầu, kính axetat thương hiệu riêng, phát triển gọng kính quang học OEM ODM, nhà cung cấp gọng kính càng titan, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính cầu mũi lỗ khóa"
 ---
 
 ## Đặc điểm

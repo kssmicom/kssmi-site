@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Montature lusso in acetato floreale | Fabbrica OEM"
-seoDescription: "Per i marchi boutique: montature in acetato Mazzucchelli floreale blu e magenta con cerniere a 3 snodi e loghi su misura. Ordini OEM/ODM da 300 paia/modello."
-seoKeywords: "produttore di montature ottiche di lusso in acetato floreale, montature OEM in acetato blu e magenta, fabbrica di montature ottiche personalizzate in Cina, occhiali private label per marchi boutique, ingrosso acetato Mazzucchelli lucidato a mano, montature ottiche floreali con logo personalizzato, occhiali ottici ODM con cerniere articolate, fornitore di montature ottiche floreali predisposte per lenti graduate"
+seoTitle: "Fabbrica OEM di montature acetato color-block su misura | KAO-156"
+seoDescription: "Montature ottiche in acetato quadrate arrotondate, frontale decorato e bordo superiore a contrasto. Adatta il design color-block in OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato color-block, produttore di montature in acetato su misura, montature ottiche OEM ODM, occhiali in acetato private label, montature in acetato Mazzucchelli, montature per occhiali arrotondate in acetato, produttore di occhiali su misura"
 ---
 
 ## Caratteristiche

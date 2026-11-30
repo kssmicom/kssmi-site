@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-326 Classic Rivet Acetate Sunglasses | Wholesale Supplier"
-seoDescription: "Source bespoke classic rivet acetate sunglasses from a premier OEM/ODM factory. High-quality Mazzucchelli frames with 300 MOQ & full customization support."
-seoKeywords: "custom acetate sunglasses, wholesale acetate eyewear, private label sunglasses manufacturer, Chinese custom eyewear factory, premium sunglasses OEM, customizable rivet sunglasses, bespoke designer eyewear production"
+seoTitle: "Private Label Round Acetate Sunglasses Factory | KAS-326"
+seoDescription: "Round acetate sunglasses in Mazzucchelli material, developed for private label work with a nylon lens tint chosen for your palette, from 300 pairs/model."
+seoKeywords: "Mazzucchelli round acetate sunglasses, custom round acetate sunglasses, private label round sunglasses, round sunglasses OEM manufacturer, custom nylon sunglass lens tints, acetate eyewear factory, private label sunglass development"
 ---
 
 ## Technical Features

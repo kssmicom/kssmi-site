@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Unisex Klasik KAS-311 | Pengilang Tempahan"
-seoDescription: "Bekerjasama dengan pengilang utama untuk cermin mata hitam asetat KAS-311. Menampilkan bingkai Mazzucchelli dan engsel 4+3 tong. Sokongan OEM/ODM penuh dengan 300 MOQ."
-seoKeywords: "pengilang cermin mata hitam asetat, kacamata unisex tersuai, bingkai asetat Mazzucchelli, kilang kacamata China, borong cermin mata hitam asetat, kacamata label peribadi mewah, pengeluaran kacamata hitam tempahan, pembekal kacamata premium"
+seoTitle: "Kilang Cermin Mata Hitam Asetat Segi Empat Mata Kucing Tersuai | KAS-311"
+seoDescription: "Cermin mata hitam mata kucing daripada asetat Mazzucchelli, dihasilkan di bawah label peribadi dengan rim atas rata dan kanta segi empat, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat segi empat mata kucing, cermin mata hitam segi empat mata kucing tersuai OEM, pembekal cermin mata hitam asetat Mazzucchelli, cermin mata hitam mata kucing label peribadi, pembekal cermin mata hitam asetat rim atas rata, pembangunan cermin mata hitam asetat ODM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

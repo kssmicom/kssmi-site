@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Fashion Luxury Titanium Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your brand with KTS-022 customizable titanium sunglasses. Features 2+1 barrel hinges and nylon lenses with 300 MOQ for private label eyewear partners."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Chinese titanium eyewear factory, customizable nylon lens sunglasses, premium eyewear production partner, wholesale titanium frames China, bespoke designer sunglasses OEM"
+seoTitle: "Custom Rounded-Square Titanium Sunglasses Manufacturer | KTS-022"
+seoDescription: "Rounded-square titanium sunglasses in a lightweight, slim rim and temple, taken through ODM development with nylon lens selection; 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, custom rounded square titanium sunglasses, private label titanium sunglasses, OEM titanium sunglasses factory, ODM titanium eyewear production, bespoke rounded square titanium sunglasses, titanium eyewear manufacturer"
 ---
 
 ## Technical Features

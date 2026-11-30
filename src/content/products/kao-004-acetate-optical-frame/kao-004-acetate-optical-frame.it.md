@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Montature unisex in acetato tartarugato | Fabbrica B2B"
-seoDescription: "Per boutique: montature in acetato Mazzucchelli con cerniere a 7 snodi e lenti demo per lenti graduate. Loghi e colori su misura OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature unisex in acetato tartarugato, montature ottiche OEM in acetato predisposte per lenti graduate, montature ottiche personalizzate in Cina, occhiali private label per concept store, ingrosso montature ottiche con cerniere, montature ottiche con logo laser personalizzato, produzione di montature in acetato Mazzucchelli, montature ottiche ODM con colori personalizzati"
+seoTitle: "Produttore montature ottiche tonde sottili private label | KAO-004"
+seoDescription: "Montature ottiche tonde sottili in acetato Mazzucchelli, prodotte con il tuo marchio privato e con il design adattato al brief del tuo marchio; 300 paia/modello."
+seoKeywords: "produttore di occhiali a marchio privato, montature ottiche tonde sottili, occhiali in acetato Mazzucchelli, produttore di montature per occhiali su misura, montature tonde in acetato OEM, produzione di montature a marchio privato, montature ottiche ODM, fornitore di montature ottiche su misura"
 ---
 
 ## Caratteristiche

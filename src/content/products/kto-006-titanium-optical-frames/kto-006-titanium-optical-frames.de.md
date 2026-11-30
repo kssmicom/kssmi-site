@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Luxus-Retro-Titan-Brillenfassungen | Custom-Fabrik"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den KTO-006 Luxus-Retro-Titan-Brillenfassungen. Premium-Acetat-Fronten, 300er MOQ und volle OEM/ODM-Anpassung."
-seoKeywords: "Hersteller Titan-Brillenfassungen, maßgeschneiderte Retro-Brillen OEM, Luxus-Acetat-Titan-Fassungen Großhandel, Premium-Brillenfabrik China, Eigenmarken-Brillenlieferant, anpassbare Titan-Brillenproduktion, maßgeschneiderter Designer-Brillenhersteller, China Titan-Brillenfabrik"
+seoTitle: "Fabrik für Retro-Fassungen aus Acetat und Titan für Eigenmarken OEM | KTO-006"
+seoDescription: "Runde Retro-Fassungen mit Acetatfront, Schlüssellochsteg und Titanbügeln; passen Sie Fronttiefe und Farben unter Ihrer Marke an, ab 300 Paar/Modell."
+seoKeywords: "runde Retro-Brillenfassungen aus Acetat und Titan, Hersteller von Retro-Brillenfassungen nach Maß, Acetatbrillen für Eigenmarken, OEM ODM Brillenfassungsentwicklung, Lieferant von Brillenfassungen mit Titanbügeln, Hersteller maßgefertigter Brillen, Fabrik für Brillenfassungen mit Schlüssellochsteg"
 ---
 
 ## Eigenschaften

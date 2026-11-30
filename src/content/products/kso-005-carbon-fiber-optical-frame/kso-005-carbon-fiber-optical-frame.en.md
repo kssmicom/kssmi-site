@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-005 Luxury Carbon Fiber Optical Frame | OEM Manufacturer"
-seoDescription: "Premium KSO-005 carbon fiber optical frames for global eyewear brands. High-strength hybrid construction with metal temples. 200 MOQ for OEM/ODM customization."
-seoKeywords: "carbon fiber optical frame manufacturer, custom OEM optical frames, private label eyewear China, wholesale carbon fiber frames, luxury optical frame factory, high-end eyewear OEM, export-quality optical frames, carbon fiber eyewear supplier"
+seoTitle: "Custom Round Carbon Fiber Optical Frames Manufacturer | KSO-005"
+seoDescription: "Round carbon fiber optical frames finished in wood-grain tones on slim metal temples; adapt the pattern and fit for private label runs at 200 pairs/model."
+seoKeywords: "custom carbon fiber optical frames, round carbon fiber eyeglass frames manufacturer, wood grain carbon fiber frames factory, private label optical frames, metal temple carbon fiber eyewear, OEM ODM optical frames supplier, custom round carbon fiber frames"
 ---
 
 ## Technical Features

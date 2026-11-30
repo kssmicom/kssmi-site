@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-252 Luxury Unisex Metal Optical Frames | Bespoke Manufacturer"
-seoDescription: "High-performance KMO-252 luxury metal optical frames featuring spring hinges and nylon lenses. Full OEM/ODM customization for premium brands with 300 MOQ."
-seoKeywords: "metal optical frames manufacturer, custom OEM eyewear, luxury private label frames, Chinese metal eyewear factory, unisex optical frames wholesale, premium eyewear supplier, customizable metal glasses, bespoke eyewear production"
+seoTitle: "Private Label Slim Round Metal Optical Frames OEM Factory | KMO-252"
+seoDescription: "Slim round metal optical frames with a light, narrow rim and pared-back temples. Take this minimal shape into OEM or ODM production from 300 pairs/model."
+seoKeywords: "slim round metal optical frames, custom metal optical frames manufacturer, private label optical frames, OEM ODM eyeglass frames, minimal round metal spectacles supplier, custom eyewear factory, thin rim metal frames supplier"
 ---
 
 ## Technical Features

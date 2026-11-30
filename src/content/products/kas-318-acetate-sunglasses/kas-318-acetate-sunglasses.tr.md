@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Trend Moda Asetat Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "KAS-318 özelleştirilebilir moda asetat güneş gözlükleri ile özel marka portföyünüzü yükseltin. Premium Mazzucchelli çerçeveler, 300 MOQ ve tam OEM/ODM esnekliği."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, moda güneş gözlüğü OEM, premium gözlük tedarikçisi, özelleştirilebilir gözlük üretimi"
+seoTitle: "Özel etiket için geometrik asetat güneş gözlüğü OEM fabrikası | KAS-318"
+seoDescription: "Mazzucchelli asetattan geometrik güneş gözlükleri. Özel etiket üretimi için fasetli çerçeve tasarımını ve lens rengini geliştirin; 300 çift/model."
+seoKeywords: "geometrik asetat güneş gözlüğü üreticisi, geometrik asetat güneş gözlüğü özel üretim OEM, Mazzucchelli asetat geometrik güneş gözlüğü, özel markalı geometrik güneş gözlüğü fabrikası, OEM ODM asetat güneş gözlüğü geliştirme, asetat güneş gözlüğü tasarım uyarlaması, özel asetat gözlük tedarikçisi"
 ---
 
 ## Özellikler

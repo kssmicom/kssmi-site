@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-344 Trendy Fashion Acetate Sunglasses | Custom Manufacturer"
-seoDescription: "Elevate your private label portfolio with KAS-344 premium Mazzucchelli acetate sunglasses featuring titanium nose pads. Full OEM/ODM customization with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Mazzucchelli acetate frames, Chinese eyewear factory, wholesale acetate frames, customizable eyewear production, China eyewear manufacturer"
+seoTitle: "Custom Aviator Acetate Sunglasses OEM Manufacturer | KAS-344"
+seoDescription: "Mazzucchelli acetate aviator sunglasses with a double bridge. Develop frame fit and proportions for private-label production; 300 pairs/model."
+seoKeywords: "Mazzucchelli aviator acetate sunglasses, custom aviator acetate sunglasses, private label aviator sunglasses factory, aviator sunglasses OEM manufacturer, custom nylon sunglass lenses supplier, acetate eyewear supplier, acetate sunglasses fit development"
 ---
 
 ## Technical Features

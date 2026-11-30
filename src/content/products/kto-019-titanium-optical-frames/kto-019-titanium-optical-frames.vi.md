@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Gọng kính cận Titanium Unisex xa xỉ | Xưởng sản xuất tùy chỉnh"
-seoDescription: "Gọng kính cận titanium unisex cao cấp được thiết kế để bền bỉ và thoải mái. Xưởng của chúng tôi cung cấp dịch vụ tùy chỉnh OEM/ODM đầy đủ với MOQ 300 cái cho các thương hiệu xa xỉ."
-seoKeywords: "gọng kính cận titanium, nhà sản xuất kính mắt tùy chỉnh, kính mắt thương hiệu riêng xa xỉ, xưởng gọng titanium OEM, sản xuất kính mắt Trung Quốc, bán buôn gọng kính cận, tùy chỉnh kính mắt theo yêu cầu, nhà cung cấp kính mắt thương hiệu cao cấp"
+seoTitle: "Nhà sản xuất gọng kính cận tròn titan cầu đôi theo yêu cầu | KTO-019"
+seoDescription: "Gọng kính cận tròn bằng titan với cầu đôi và điểm nhấn màu ở thanh trên; màu điểm nhấn và bề mặt có thể điều chỉnh cho nhãn hiệu riêng, từ 300 cặp/mẫu."
+seoKeywords: "gọng kính cận titan theo yêu cầu, nhà sản xuất gọng kính tròn titan, nhà máy gọng kính titan cầu đôi, gọng kính cận titan nhãn hiệu riêng, nhà cung cấp gọng kính titan OEM/ODM, gọng kính cận tròn theo yêu cầu, sản xuất kính titan theo yêu cầu"
 ---
 
 ## Đặc điểm

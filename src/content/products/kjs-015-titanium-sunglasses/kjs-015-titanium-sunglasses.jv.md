@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Kacamata Hitam Titanium Unisex Wani | Produsen Khusus"
-seoDescription: "Nggolek pigura titanium kelas aerospace khusus? Kerja bareng karo pabrik kita kanggo kustomisasi OEM/ODM premium kanthi plating ion sing tahan banting lan 300 MOQ."
-seoKeywords: "produsen kacamata hitam titanium, OEM kacamata khusus, kacamata hitam titanium khusus, kacamata merek independen premium, produksi kacamata CNC China, pabrik kacamata hitam khusus, bingkai titanium mewah grosir, kacamata hitam label pribadi khusus"
+seoTitle: "Pabrikan OEM Kacamata Hitam Navigator Titanium | KJS-015"
+seoDescription: "Siluet navigator gagah saka titanium kanthi lapisan ion. Gawé model saka pangembangan ODM nganti produksi nganggo label dhewe, wiwit 300 pasang/model."
+seoKeywords: "pabrikan kacamata hitam titanium, pabrik kacamata hitam navigator OEM, kacamata hitam titanium label pribadi, pangembangan kacamata navigator khusus, pigura titanium gagah, produksi kacamata hitam titanium mewah, produksi kacamata hitam OEM/ODM"
 ---
 
 ## Fitur

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-211 Luxus Randlose Titan-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der anpassbaren randlosen Titan-Sonnenbrille KRS-211. Premium-Nylongläser und 300 Mindestbestellmenge für hochwertige Boutique-Marken."
-seoKeywords: "randlose Titan-Sonnenbrillen Hersteller, kundenspezifischer OEM Brillen-Lieferant, Luxus-Eigenmarken-Sonnenbrillen, chinesische Titan-Brillenfabrik, maßgeschneiderte randlose Fassungen Produktion, Boutique-Brillenmarken-Partner, China Sonnenbrillen-Produktionsfabrik"
+seoTitle: "OEM-Fabrik für geometrische randlose Titan-Sonnenbrillen nach Maß | KRS-211"
+seoDescription: "Geometrische Titan-Sonnenbrillen ohne Rahmen mit Nylon-Gläsern im Verlauf; Tönung und Titanoberfläche wählen Sie für ODM-Programme ab 300 Paar/Modell."
+seoKeywords: "individuelle Titan-Sonnenbrillen ohne Rahmen, Hersteller geometrischer Titan-Sonnenbrillen, Titan-Sonnenbrillen als Private Label, Fabrik für Titanbrillen ohne Rahmen, Sonnenbrillen mit Nylon-Gläsern im Verlauf, Titan-Sonnenbrillen OEM ODM, Lieferant für individuelle geometrische Sonnenbrillen"
 ---
 
 ## Eigenschaften

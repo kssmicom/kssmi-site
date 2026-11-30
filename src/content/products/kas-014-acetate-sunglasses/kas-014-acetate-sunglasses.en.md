@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-014 Unique Luxury Acetate Sunglasses | Custom OEM Factory"
-seoDescription: "Partner with Kssmi, a premier manufacturer for KAS-014 luxury acetate sunglasses. We offer full OEM/ODM customization with 300 MOQ for global fashion brands."
-seoKeywords: "acetate sunglasses manufacturer, custom luxury eyewear OEM, Chinese acetate frames factory, unisex fashion sunglasses wholesale, Mazzucchelli acetate eyewear supplier, bespoke sunglasses production, premium eyewear private label, customizable acetate sunglasses"
+seoTitle: "Rimless Mazzucchelli Acetate Sunglasses OEM Factory | KAS-014"
+seoDescription: "Rimless construction with Mazzucchelli acetate temples, developed for private-label sunglass lines: select your acetate sheet and lens tint. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, rimless acetate temple sunglasses OEM, private label rimless sunglasses factory, custom rimless sunglass supplier, rimless sunglass OEM development, rimless acetate sunglasses ODM, rimless sunglass manufacturing"
 ---
 
 ## Technical Features

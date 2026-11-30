@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Premium Unisex Trendi KAS-323 | Kilang"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat unisex trendi KAS-323. Asetat Mazzucchelli premium, MOQ 300 unit, dan sokongan OEM/ODM penuh dari China."
-seoKeywords: "pengilang cermin mata hitam asetat premium, kilang cermin mata hitam OEM tersuai, cermin mata label peribadi mewah China, borong cermin mata hitam asetat unisex, rakan pengeluaran cermin mata tempahan, pembekal bingkai asetat Mazzucchelli, kilang cermin mata China untuk pereka, cermin mata hitam trendi boleh disesuaikan"
+seoTitle: "Kilang cermin mata hitam asetat segi empat berpenjuru bulat tersuai | KAS-323"
+seoDescription: "Cermin mata hitam segi empat tepat bulat asetat Mazzucchelli, tangkai nipis, sebagai barisan Label Peribadi OEM/ODM dalam merah terang atau havana. MOQ 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat segi empat bulat, kilang cermin mata hitam asetat tersuai, pengilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam berpenjuru bulat label peribadi, pengeluaran cermin mata hitam asetat OEM ODM, cermin mata segi empat bulat tersuai, pembangunan OEM cermin mata hitam asetat"
 ---
 
 ## Ciri-ciri Utama

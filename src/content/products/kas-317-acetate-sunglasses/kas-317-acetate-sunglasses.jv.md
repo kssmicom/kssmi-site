@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-317 Kacamata Hitam Asetat Klasik Unik | Produsen Pesanan"
-seoDescription: "Tingkatake portofolio kacamata mewah sampeyan nganggo kacamata hitam asetat KAS-317 sing bisa disesuaikan. Frame Mazzucchelli polesan tangan kanthi engsel 4+3 barrel sing awet. 300 MOQ OEM."
-seoKeywords: "kacamata hitam asetat Mazzucchelli, produsen kacamata kustom, produksi merek fesyen mewah, kacamata hitam asetat fesyen, pabrik kacamata China, pemasok kacamata grosir, produksi kacamata kustomisasi, frame asetat pesanan"
+seoTitle: "Pabrik OEM kacamata hitam asetat bunder kompak miturut pesenan | KAS-317"
+seoDescription: "Kacamata hitam bunder kompak kanthi frame tipis saka lembaran Mazzucchelli. Proporsi ngarep lan ton lensa bisa diatur kanggo produksi OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam bunder kompak asetat, kacamata hitam bunder asetat OEM pesenan, kacamata hitam bunder asetat Mazzucchelli, pabrik kacamata hitam bunder label pribadi, pangembangan kacamata hitam bunder OEM ODM, produsen kacamata asetat pesenan, pemasok kacamata hitam bunder cilik asetat"
 ---
 
 ## Fitur

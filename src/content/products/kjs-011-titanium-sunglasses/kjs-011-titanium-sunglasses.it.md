@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Occhiali da Sole in Titanio di Lusso | Produttore OEM su Misura"
-seoDescription: "Eleva il tuo portafoglio di occhiali su misura con occhiali da sole in titanio aerospaziale dotati di tenaci lenti in nylon. Capacità OEM/ODM complete da 300 MOQ."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali OEM su misura, occhiali da sole di lusso private label, fabbrica montature in titanio aerospaziale, fornitore cinese occhiali da sole personalizzati, produzione occhiali premium Cina, occhiali da sole in titanio unisex all'ingrosso"
+seoTitle: "Produttore Occhiali da Sole a Maschera Titanio Private Label | KJS-011"
+seoDescription: "Occhiali da sole a maschera senza montatura in titanio con lente unica in nylon e finitura oro o argento; adattiamo il profilo a visiera per l'OEM, 300 paia/modello."
+seoKeywords: "occhiali da sole a maschera senza montatura in titanio, produttore di occhiali da sole a maschera, occhiali da sole a maschera private label OEM, sviluppo di occhiali con lente unica, fabbrica di occhiali da sole a maschera con lenti in nylon, fornitura di telai a maschera in titanio, produzione di occhiali a maschera su misura"
 ---
 
 ## Caratteristiche

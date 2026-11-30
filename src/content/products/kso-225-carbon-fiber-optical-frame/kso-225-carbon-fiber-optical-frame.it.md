@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Montatura Ottica in Fibra di Carbonio Mogano | OEM"
-seoDescription: "Collabora con un produttore cinese leader per montature ottiche KSO-225 in fibra di carbonio con venature mogano. Servizi OEM/ODM professionali con MOQ 200."
-seoKeywords: "produttore montature ottiche in fibra di carbonio, occhiali personalizzati in mogano, fabbrica montature ottiche OEM Cina, montature di lusso in fibra di carbonio all'ingrosso, occhiali in titanio private label, fornitore B2B montature ottiche"
+seoTitle: "Fabbrica di OEM montature ottiche rotonde in fibra di carbonio con venatura effetto legno su misura | KSO-225"
+seoDescription: "Montature ottiche rotonde in fibra di carbonio con frontale in venatura mogano e aste in titanio; adatta finitura e vestibilità per private label, da 200 paia/modello."
+seoKeywords: "montature ottiche rotonde in fibra di carbonio, produttore di montature in fibra di carbonio su misura, montature in fibra di carbonio venatura mogano, fabbrica di montature ottiche con aste in titanio, montature ottiche rotonde private label, sviluppo di occhiali in fibra di carbonio OEM ODM, fornitore di montature in fibra di carbonio mogano"
 ---
 
 ## Caratteristiche Tecniche

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 时尚中性板材太阳镜 | 定制工厂"
-seoDescription: "采用马祖凯利、集美、金余认证板材打造，支持全OEM & ODM定制，八种Logo工艺，起订量300件，是私标与精品品牌的理想之选。"
-seoKeywords: "板材太阳镜制造商, 定制OEM板材太阳镜, 私标板材眼镜, 批发板材太阳镜中国, 中国板材眼镜工厂, 精品太阳镜ODM供应商, 可定制板材太阳镜, 时尚太阳镜生产"
+seoTitle: "马祖凯利圆形板材太阳镜OEM工厂 | KAS-508"
+seoDescription: "采用马祖凯利（Mazzucchelli）、JIMEI或JINYU板材的圆形太阳镜。可为自有品牌开发圆框与细镜腿，300付/款起订。"
+seoKeywords: "马祖凯利圆形板材太阳镜, 圆形板材太阳镜制造商, 自有品牌板材太阳镜OEM, 定制圆形太阳镜开发, 尼龙镜片板材太阳镜工厂, 板材太阳镜ODM制造, 圆形板材太阳镜框采购"
 ---
 
 ## 特点

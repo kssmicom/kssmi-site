@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato Retro Elegante KAO-511 | Fabricante a Medida"
-seoDescription: "Adquiera monturas ópticas de acetato Mazzucchelli personalizadas directamente del principal fabricante de China. Opciones de marca a medida OEM/ODM con MOQ de 300."
-seoKeywords: "fabricante de monturas ópticas de acetato, monturas ópticas OEM personalizadas, gafas de acetato al por mayor, fábrica de gafas de China, gafas de marca propia premium, monturas unisex personalizables, proveedor de monturas a medida, producción de monturas en China"
+seoTitle: "Fabricante de monturas de acetato rosa transparente a medida | KAO-511"
+seoDescription: "Monturas ópticas en acetato rosa transparente, con patillas finas y estructura ligera. Adapte colores y tallas para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas personalizadas, monturas ópticas OEM ODM, gafas de acetato de marca propia, monturas ópticas de acetato Mazzucchelli, fabricante de monturas de acetato translúcido, proveedor de monturas de acetato rosa, monturas de acetato personalizadas OEM"
 ---
 
 ## Características

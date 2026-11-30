@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal de Luxo KMO-234 | Fabricante de Óculos"
-seoDescription: "Eleve seu portfólio de marca própria com as armações ópticas de metal de luxo KMO-234. Acabamento iônico premium com dobradiças 2+1. MOQ de 300 com OEM/ODM completo."
-seoKeywords: "armações ópticas de metal, fabricante de óculos OEM, fábrica de armações ópticas na China, designers de moda de luxo, atacado de óculos de marca própria, armações de metal personalizáveis, parceiro de produção de óculos, armações ópticas sob medida"
+seoTitle: "Fabricante de armações browline de metal sob medida | KMO-234"
+seoDescription: "Armações ópticas browline de metal com barra superior marcada e acabamento ionizado semifosco. Adapte acabamento e dimensões para OEM; desde 300 pares/modelo."
+seoKeywords: "armações ópticas browline de metal, fabricante de armações browline sob medida, armações ópticas de marca própria, armações ópticas OEM ODM, fornecedor de armações de metal fosco, fabricante de óculos sob medida, fábrica de armações ópticas de metal"
 ---
 
 ## Características

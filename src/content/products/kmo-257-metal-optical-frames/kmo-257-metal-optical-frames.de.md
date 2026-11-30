@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-257 Luxus-Mode Metall-Optikfassungen | Produktionspartner"
-seoDescription: "Premium-Hybridfassungen aus Acetat und Metall mit Ionenplattierung. Verfügbar für vollständige OEM/ODM-Individualisierung mit einer Mindestbestellmenge von 300 für Brillenmarken."
-seoKeywords: "Metall-Optikfassungen, Hybrid-Acetat-Metall-Fassungen, Brillenhersteller nach Maß, Großhandel Optikfassungen China, OEM ODM Brillenproduktion, Premium-Brillenlieferant, anpassbare Metallfassungen, Brillenfabrik China"
+seoTitle: "OEM-Hersteller Ovaler Acetat-Metall-Brillenfassungen | KMO-257"
+seoDescription: "OEM: Ovale Fassungen mit Acetat-Oberteil und feinem Metallrand; wählen Sie Schildpatt- und Grüntöne oder passen Sie die Passform an, ab 300 Paar/Modell."
+seoKeywords: "Hersteller für ovale optische Brillenfassungen nach Maß, Brillenfassungen mit Acetat-Oberteil, Fabrik für ovale Fassungen mit Metallrand, ovale Brillenfassungen als Private Label, Lieferant für Brillenfassungen OEM ODM, optische Fassungen aus Schildpatt-Acetat, Acetat-Metall-Fassungen nach Maß"
 ---
 
 ## Eigenschaften

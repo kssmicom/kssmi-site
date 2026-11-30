@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-017 Lunettes de Soleil de Luxe en Titane | Fabricant OEM Premium"
-seoDescription: "Améliorez votre portefeuille de marque de distributeur avec des lunettes en titane de qualité aérospatiale. Verres en nylon, personnalisation OEM/ODM, MOQ 300."
-seoKeywords: "fabricant lunettes de soleil titane, lunettes OEM personnalisées, lunettes de luxe marque privée, montures titane sur mesure, usine lunettes chine premium"
+seoTitle: "Fabricant de lunettes de soleil géométriques en titane pour marque propre | KJS-017"
+seoDescription: "Lunettes de soleil en titane à verres rectangulaires angulaires. Produisez sous votre marque et adaptez porté et finition de monture pour OEM ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane géométriques, lunettes de soleil géométriques personnalisées OEM, lunettes géométriques en marque privée, usine de montures en titane géométriques, développement de lunettes rectangulaires en titane, production de lunettes de soleil géométriques OEM/ODM, fournisseur de lunettes de soleil géométriques de luxe"
 ---
 
 ## Caractéristiques

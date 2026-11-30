@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Acetato Classiche Retro KAO-348 | Fornitore"
-seoDescription: "Migliora la tua catena ottica con le montature in acetato premium Mazzucchelli KAO-348. Offriamo personalizzazione OEM/ODM completa con un basso MOQ di 300."
-seoKeywords: "produttore di montature ottiche in acetato, occhiali OEM personalizzati, occhiali di lusso private label, montature in acetato su misura all'ingrosso, fabbrica ottica premium cinese"
+seoTitle: "Produttore OEM/ODM di montature rettangolari spesse in acetato | KAO-348"
+seoDescription: "Montature in acetato Mazzucchelli con frontale rettangolare massiccio e piatto, nero o tartaruga. Adatta la calzata e il profilo frontale per OEM/ODM; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature rettangolari massicce in acetato OEM, fabbrica di montature da vista a bordo spesso su misura, montature ottiche in acetato private label ODM, sviluppo di montature in acetato con frontale piatto, personalizzazione della calzata di montature larghe, fornitore di occhiali in acetato Mazzucchelli"
 ---
 
 ## Caratteristiche

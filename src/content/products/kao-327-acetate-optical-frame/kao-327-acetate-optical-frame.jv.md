@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Keren KAO-327 | Produsen Kustom"
-seoDescription: "Kemitraan karo produsen kustom sing unggul kanggo frame optik asetat premium. Kita nyengkuyung branding OEM/ODM lengkap, engsel paku keling 3+2, lan MOQ 300 pcs sing fleksibel."
-seoKeywords: "frame optik asetat keren, produsen frame optik asetat kustom, grosir frame optik asetat, pabrik kacamata premium China, supplier kacamata asetat kustom, produksi frame optik label pribadi, kacamata unisex kustom, produksi kustom merek kacamata"
+seoTitle: "Pabrik Bingkai Asetat Kothak Pojok Bunder Label Pribadi OEM | KAO-327"
+seoDescription: "Frame optik kotak bunder saka asetat Mazzucchelli warna bulus. Ngembangake jerone warna bulus lan ukuran frame liwat OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik kotak bunder asetat, frame optik asetat Mazzucchelli, produsen frame asetat miturut pesenan, frame optik label pribadi ODM, frame asetat bulus, pabrik kacamata asetat, pangembangan warna asetat"
 ---
 
 ## Fitur

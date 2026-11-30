@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Metal Unisex de Lujo KMO-252 | Fabricante a Medida"
-seoDescription: "Monturas ópticas de metal de lujo KMO-252 de alto rendimiento con bisagras de resorte y lentes de nylon. Personalización completa OEM/ODM para marcas premium con MOQ de 300."
-seoKeywords: "fabricante monturas ópticas metal, gafas OEM personalizadas, monturas lujo marca propia, fábrica china gafas metal, mayorista monturas ópticas unisex, proveedor gafas premium, gafas metal personalizables, producción gafas a medida"
+seoTitle: "Fábrica OEM de monturas metálicas redondas finas para marca propia | KMO-252"
+seoDescription: "Monturas metálicas redondas y finas, con aro ligero y varillas sobrias. Lleva esta forma minimalista a producción OEM u ODM desde 300 pares/modelo."
+seoKeywords: "monturas ópticas metálicas redondas finas, fabricante de monturas ópticas metálicas personalizadas, monturas ópticas de marca propia, monturas de vista OEM ODM, proveedor de gafas metálicas redondas minimalistas, fábrica de gafas personalizadas, proveedor de monturas metálicas de aro fino"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Óculos de Sol Luxo Acetato-Metal | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com óculos de sol híbridos personalizáveis em acetato e metal. Oferecemos produção completa OEM e ODM com MOQ 300."
-seoKeywords: "óculos de sol luxo acetato metal, fabricante óculos OEM personalizado, óculos de sol marca própria premium, armações moda boutique atacado, fábrica óculos sob medida China, óculos de sol híbridos personalizáveis, produção óculos de sol China"
+seoTitle: "Fabricante OEM Óculos de Sol Redondos Acetato Tartaruga | KMS-117"
+seoDescription: "Aros redondos em acetato tartaruga sobre ponte e hastes metálicas finas; desenvolva lentes AC ou de nylon para sua marca própria, a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol redondos de acetato sob medida, óculos de sol de acetato com ponte metálica, fábrica de óculos de sol de acetato tartaruga, fornecedor de óculos de sol de marca própria, óculos de sol metálicos OEM ODM, fabricante de óculos de sol com lentes de nylon, óculos de sol de acetato e metal sob medida"
 ---
 
 ## Características

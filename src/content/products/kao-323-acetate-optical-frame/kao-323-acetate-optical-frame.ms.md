@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Bingkai Optik Asetat Retro Bergaya | Rakan Pengeluaran"
-seoDescription: "Rakan kongsi dengan kilang terkemuka China untuk bingkai optik asetat retro bergaya KAO-323. Penyesuaian penuh OEM/ODM dengan MOQ 300 untuk label fesyen mewah."
-seoKeywords: "bingkai optik asetat, pengeluar bingkai asetat tersuai, kilang kacamata China, kacamata label fesyen mewah, pengeluaran bingkai asetat ditempah khas, bingkai optik label peribadi, borong kacamata retro bergaya, pembekal kacamata China"
+seoTitle: "Kilang bingkai asetat segi empat bulat tersuai | KAO-323"
+seoDescription: "Bingkai optik asetat Mazzucchelli segi empat bulat merah lutsinar. Sesuaikan warna dan perkadaran untuk pembangunan ODM; 300 pasang/model."
+seoKeywords: "pengilang bingkai optik asetat Mazzucchelli, bingkai asetat segi empat bulat tersuai, bingkai asetat merah lutsinar OEM, kilang bingkai optik label peribadi ODM, pembekal bingkai cermin mata asetat tersuai, penyesuaian warna bingkai asetat, pembangunan cermin mata asetat bulat"
 ---
 
 ## Ciri-ciri Utama

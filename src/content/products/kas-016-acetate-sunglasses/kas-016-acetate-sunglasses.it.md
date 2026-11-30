@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-016 Occhiali da Sole in Acetato di Lusso Trendy | Produttore su Misura"
-seoDescription: "Fai crescere il tuo marchio di occhiali di lusso con gli occhiali in acetato premium Mazzucchelli KAS-016. Offriamo personalizzazione OEM/ODM completa con 300 MOQ. Diventa nostro partner oggi."
-seoKeywords: "occhiali da sole in acetato Mazzucchelli, produttore di occhiali personalizzati, fabbrica di occhiali OEM, produttore cinese di occhiali, fornitore di marchi di moda di lusso, produzione di occhiali private label, montature in acetato personalizzabili, produzione di occhiali da sole su misura"
+seoTitle: "Produttore OEM di occhiali da sole esagonali in acetato su misura | KAS-016"
+seoDescription: "Occhiali da sole esagonali in acetato Mazzucchelli con bordo marcato, realizzati nella lastra di acetato e nella tonalità delle lenti in nylon che scegli. 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole esagonali in acetato OEM, fabbrica di occhiali da sole in acetato geometrici, occhiali da sole esagonali private label ODM, fornitore di occhiali da sole esagonali su misura, sviluppo OEM di occhiali da sole esagonali, produttore di occhiali da sole in acetato con bordo spesso"
 ---
 
 ## Caratteristiche

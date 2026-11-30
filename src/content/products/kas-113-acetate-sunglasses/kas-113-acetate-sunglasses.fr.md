@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Lunettes de Soleil Unisexes Audacieuses en Acétate Premium"
-seoDescription: "Élevez votre marque avec les lunettes de soleil unisexes audacieuses en acétate KAS-113. Construction Mazzucchelli premium avec personnalisation OEM/ODM complète et un MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de marque privée de luxe, usine chinoise de lunettes en acétate, vente en gros de lunettes de soleil mode unisexes, fournisseur sur mesure"
+seoTitle: "Usine OEM de lunettes de soleil œil-de-chat doux en acétate pour marque propre | KAS-113"
+seoDescription: "Lunettes de soleil œil-de-chat doux en acétate Mazzucchelli aux bords relevés. Adaptez la silhouette et la teinte des verres en nylon pour votre marque ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil œil-de-chat sur mesure, lunettes de soleil œil-de-chat en acétate OEM ODM, lunettes de soleil œil-de-chat en acétate marque privée, usine de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil œil-de-chat en acétate, lunettes de soleil œil-de-chat à verres nylon OEM, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques Techniques

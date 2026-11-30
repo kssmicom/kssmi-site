@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole di Lusso in Acetato e Titanio KJS-002 | Partner di Produzione"
-seoDescription: "Eleva il tuo portafoglio private label con occhiali da sole personalizzabili in acetato di lusso e titanio. Design ibrido di alta qualità, opzioni lenti su misura e MOQ di 300 pezzi."
-seoKeywords: "produttore occhiali sole acetato titanio, fornitore occhiali sole OEM personalizzati, occhiali private label lusso, fabbrica cinese occhiali sole premium, occhiali acetato personalizzabili, occhiali sole titanio lusso ingrosso, produzione occhiali misura Cina"
+seoTitle: "Produttore di occhiali da sole quadrati in acetato e titanio su misura | KJS-002"
+seoDescription: "Occhiali da sole quadrati con frontale in acetato, aste in titanio e lenti in nylon; perfezioniamo profilo e colori per private label, da 300 paia/modello."
+seoKeywords: "occhiali da sole quadrati in acetato e titanio, produttore di occhiali da sole quadrati su misura, OEM di occhiali da sole private label con aste in titanio, sviluppo ODM di occhiali da sole quadrati, fabbrica di occhiali da sole in acetato e titanio con lenti in nylon, approvvigionamento di montature quadrate in acetato e titanio, produzione di occhiali ibridi su misura"
 ---
 
 ## Caratteristiche

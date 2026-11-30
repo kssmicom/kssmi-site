@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Lunettes de Soleil en Titane Audacieuses | Fabricant Sur Mesure"
-seoDescription: "Élevez votre marque privée avec des lunettes en titane audacieuses. Avec charnières 3+2 barillets et placage ionique durable. Support OEM/ODM avec MOQ de 300."
-seoKeywords: "fabricant lunettes de soleil titane personnalisées, usine lunettes OEM sur mesure, lunettes de soleil luxe marque privée, montures titane en gros, production lunettes haut de gamme chinoise, fournisseur lunettes marque boutique, lunettes titane personnalisables"
+seoTitle: "Fabricant de Lunettes de Soleil en Titane à Front Plat sur mesure | KJS-023"
+seoDescription: "Lunettes de soleil en titane à front plat, bord épais ton doré et branches en titane, fabriquées selon vos spécifications OEM en marque propre, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane sur mesure, lunettes de soleil en titane à front plat OEM, usine de lunettes de soleil en titane de marque propre, fournisseur de lunettes de soleil en titane, développement de lunettes de soleil en titane ODM, fabricant de lunettes de soleil audacieuses à front plat, usine de lunettes de soleil en métal sur mesure OEM"
 ---
 
 ## Caractéristiques

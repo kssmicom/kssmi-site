@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato de Luxo KAS-133 | Fabricante sob Medida"
-seoDescription: "Parceria com uma importante fábrica de acetato na China para os óculos de sol de luxo KAS-133. Oferecemos personalização completa OEM/ODM com MOQ de 300 para designers globais."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de luxo private label, armações de acetato atacado, fábrica de óculos chinesa, fornecedor de óculos de sol unissex modernos, produção de óculos sob medida, fabricação de óculos na China"
+seoTitle: "Fábrica de óculos de sol retangulares finos de acetato para marca própria | KAS-133"
+seoDescription: "Óculos de sol retangulares finos de acetato Mazzucchelli, desenvolvidos para linhas OEM de marca própria, com seleção personalizada de lentes de nylon e 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol finos de acetato, óculos de sol retangulares personalizados OEM, óculos de sol de acetato de marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol finos, produção OEM de óculos de sol de acetato, fabricante de óculos de sol personalizados"
 ---
 
 ## Características

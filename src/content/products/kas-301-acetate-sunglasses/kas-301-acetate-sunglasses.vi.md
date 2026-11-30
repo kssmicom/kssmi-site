@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Kính Mát Axetat Sang Trọng Táo Bạo | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với kính mát axetat táo bạo KAS-301 có thể tùy chỉnh. Chất liệu Mazzucchelli cao cấp, bản lề 4+3 và MOQ 300 cho OEM/ODM."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt thương hiệu riêng sang trọng, nhà máy gọng kính axetat Trung Quốc, sản xuất kính mát theo yêu cầu, nhà cung cấp kính mắt axetat Mazzucchelli, đối tác thương hiệu kính mắt cao cấp, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát axetat chữ nhật đậm cá tính theo yêu cầu | KAS-301"
+seoDescription: "Kính mát axetat chữ nhật kiểu dáng nổi bật với viền dày bằng Mazzucchelli, JIMEI hoặc JINYU. Điều chỉnh mặt trước dày và màu tròng cho OEM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat chữ nhật theo yêu cầu, kính mát axetat đậm cá tính OEM ODM, kính mát axetat nhãn hiệu riêng, xưởng kính mát axetat Mazzucchelli, nhà cung cấp kính mát axetat gọng dày, kính mát chữ nhật dày OEM, nhà sản xuất kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

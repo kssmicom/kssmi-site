@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Nhà sản xuất gọng kính kim loại không viền KRO-203 | OEM"
-seoDescription: "Đặt hàng gọng kính cận không viền KRO-203 cao cấp từ nhà máy kính mắt hàng đầu Trung Quốc. Bản lề lò xo linh hoạt và MOQ 300 cho các thương hiệu OEM/ODM."
-seoKeywords: "nhà sản xuất gọng kính không viền, gọng kính kim loại tùy chỉnh OEM, bán sỉ kính không viền Trung Quốc, gọng kính thương hiệu riêng, nhà máy kính kim loại cao cấp, nhà cung cấp gọng kính KRO-203"
+seoTitle: "Nhà máy OEM gọng không viền vuông mềm | KRO-203"
+seoDescription: "Gọng kính quang học kim loại không viền với tròng dạng vuông mềm và phần mặt trước mở, nhẹ. Thiết lập hình dạng tròng và lớp hoàn thiện cho nhãn riêng; tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học kim loại không viền, nhà sản xuất gọng kính quang học tùy chỉnh, gọng kính kim loại nhãn riêng, gọng không viền vuông mềm OEM, nhà cung cấp gọng kính quang học OEM ODM, nhà máy gọng kính quang học tùy chỉnh, nhà sản xuất gọng kính không viền"
 ---
 
 ## Đặc điểm

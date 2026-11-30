@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 高端时尚板材太阳镜 | 批发供应商"
-seoDescription: "通过 KAS-322 优质 马祖凯利 板材太阳镜提升您的眼镜品牌。专业的 OEM/ODM 制造支持，300 件起订量并提供全面定制。"
-seoKeywords: "马祖凯利 板材太阳镜, 板材太阳镜制造商, 中国眼镜工厂, 私有品牌眼镜品牌, 批发时尚太阳镜, 定制板材眼镜, OEM ODM 太阳镜生产, 定制时尚眼镜"
+seoTitle: "长方形板材太阳镜OEM/ODM制造商 | KAS-322"
+seoDescription: "深框前脸与宽镜腿的长方形太阳镜，采用马祖凯利（Mazzucchelli）板材，面向OEM/ODM自有品牌生产开发。起订300付/款。"
+seoKeywords: "长方形板材太阳镜制造商, 马祖凯利板材太阳镜定制, 长方形太阳镜工厂, 板材眼镜自有品牌生产, 长方形太阳镜定制供应商, 板材太阳镜OEM开发, 马祖凯利板材太阳镜工厂"
 ---
 
 ## 特点

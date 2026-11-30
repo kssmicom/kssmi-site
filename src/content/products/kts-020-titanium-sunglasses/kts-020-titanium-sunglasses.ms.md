@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Cermin Mata Hitam Titanium Mewah Trendi Unik | Kilang Tersuai"
-seoDescription: "Rakan kongsi dengan kilang KSSMI terkemuka untuk cermin mata hitam titanium premium KTS-020. Penyesuaian OEM/ODM penuh disokong untuk jenama mewah pada 300 MOQ."
-seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam OEM tersuai, kacamata label peribadi mewah, kilang kacamata titanium China, pembekal cermin mata hitam premium, bingkai titanium tempahan, pengeluaran kacamata China, borong cermin mata hitam mewah"
+seoTitle: "Pengilang Cermin Mata Hitam Titanium Bulat OEM tersuai | KTS-020"
+seoDescription: "Cermin mata hitam titanium bulat dengan rim dan tangkai nipis, dihasilkan mengikut spesifikasi OEM dengan pilihan kanta nilon; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam titanium bulat tersuai, cermin mata hitam titanium label peribadi, kilang cermin mata hitam titanium OEM, pengeluaran cermin mata titanium ODM, cermin mata hitam titanium bulat tempahan, pengilang cermin mata titanium"
 ---
 
 ## Ciri-ciri Utama

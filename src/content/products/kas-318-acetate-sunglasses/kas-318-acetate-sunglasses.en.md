@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Trendy Fashion Acetate Sunglasses | Wholesale Supplier"
-seoDescription: "Elevate your private label portfolio with KAS-318 customizable fashion acetate sunglasses. Premium Mazzucchelli frames, 300 MOQ, and full OEM/ODM flexibility."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, fashion sunglasses OEM, premium sunglasses supplier, customizable eyewear production"
+seoTitle: "Private Label Geometric Acetate Sunglasses OEM Factory | KAS-318"
+seoDescription: "Geometric acetate sunglasses in Mazzucchelli acetate. Develop the faceted rim design and lens colour for private-label production; 300 pairs/model."
+seoKeywords: "geometric acetate sunglasses manufacturer, custom geometric acetate sunglasses OEM, Mazzucchelli acetate geometric sunglasses, private label geometric sunglasses factory, OEM ODM acetate sunglasses development, acetate sunglass design adaptation, custom acetate eyewear supplier"
 ---
 
 ## Technical Features

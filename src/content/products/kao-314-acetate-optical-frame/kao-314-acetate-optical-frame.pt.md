@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato Retrô Ousadas KAO-314 | Fabricante Sob Medida"
-seoDescription: "Parceria com uma fábrica de elite para armações ópticas de acetato retrô ousadas KAO-314. Possui acetato Mazzucchelli e dobradiças de 4+3 barris. OEM/ODM completo com 300 MOQ."
-seoKeywords: "armações ópticas de acetato, óculos ópticos personalizados, fabricante de armações ópticas OEM, fábrica de óculos na China, marcas de óculos de luxo, armações de acetato no atacado, produção de óculos sob medida, fornecedor ODM de óculos"
+seoTitle: "Fabricante de armações marcantes de acetato de ponte dupla sob medida | KAO-314"
+seoDescription: "Armações ópticas de ponte dupla em acetato Mazzucchelli, JIMEI ou JINYU; adaptação de cores e medidas em OEM/ODM, 300 pares/modelo."
+seoKeywords: "armações ópticas de acetato Mazzucchelli, fabricante de armações de acetato de ponte dupla, armações de grau de acetato personalizadas, armações ópticas de acetato de marca própria, fábrica OEM de óculos de acetato, cores personalizadas para armações de acetato, fornecedor de armações ópticas de acetato"
 ---
 
 ## Características

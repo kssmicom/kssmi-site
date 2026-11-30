@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Stylische Unisex Acetat-Sonnenbrille | Custom Anbieter"
-seoDescription: "Premium Acetat-Sonnenbrillen Mazzucchelli, JIMEI, JINYU für vollständige OEM/ODM-Individualisierung. Stilvolle Unisex-Silhouetten für Modemarken. Ab 300 MOQ."
-seoKeywords: "Hersteller individuelle Acetat-Sonnenbrille, OEM Acetat Sonnenbrille, Private Label Sonnenbrille Lieferant, Großhandel Acetat Brillen China, OEM Fabrik Modesonnenbrille, anpassbare Unisex-Sonnenbrille, maßgeschneiderte Acetat-Brillen Produktion"
+seoTitle: "Hersteller schlanker ovaler Sonnenbrillen aus Mazzucchelli-Acetat | KAS-504"
+seoDescription: "Schmale ovale Sonnenbrillen aus Mazzucchelli-, JIMEI- oder JINYU-Acetat mit Nylonlinsen; wir passen Fassung und Farben für Private Label an. 300 Paar/Modell."
+seoKeywords: "schmale ovale Mazzucchelli-Acetat-Sonnenbrillen, Hersteller schmaler ovaler Acetat-Sonnenbrillen, OEM-Fabrik für Acetat-Sonnenbrillen nach Maß, Entwicklung ovaler Sonnenbrillen für Private Label, Lieferant von Acetat-Sonnenbrillen mit Nylonlinsen, ODM-Fertigung von Acetat-Sonnenbrillenfassungen, Beschaffung ovaler Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

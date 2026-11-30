@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Exquisite Luxus-Damen-Metallsonnenbrille | Custom Factory"
-seoDescription: "Beziehen Sie KMS-136 Luxus-Metallsonnenbrillen für Damen. Mit Doppelsteg-Design & 2+1 Scharnieren. Vollständige OEM/ODM-Anpassung verfügbar bei einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "hersteller von luxus-metallsonnenbrillen, individuelle damenbrillen OEM, doppelsteg-metallrahmen fabrik, private label sonnenbrillen china, maßgeschneiderte brillenproduktion, großhandel mode-sonnenbrillen lieferant, premium damenbrillenmarken, anpassbare metallsonnenbrillen fabrik"
+seoTitle: "Hersteller von OEM Oversize-Schmetterlings-Sonnenbrillen aus Metall | KMS-136"
+seoDescription: "Oversize-Schmetterlingsfassungen unter einem Doppelsteg; passen Sie Randbreite und Glasfarbe an die Proportionen Ihrer Marke an. Minimum 300 Paar/Modell."
+seoKeywords: "Oversize-Schmetterlings-Sonnenbrillen aus Metall, Hersteller individueller Oversize-Sonnenbrillen, Fabrik für Schmetterlings-Sonnenbrillen OEM, Oversize-Sonnenbrillen Private Label, Schmetterlings-Sonnenbrillen mit Doppelsteg, OEM ODM Produktion von Oversize-Sonnenbrillen, Lieferant für Schmetterlings-Sonnenbrillen"
 ---
 ## Technische Eigenschaften
 - **Premium-Metallrahmen:** Hochwertige Metallkonstruktion, die eine anspruchsvolle, langlebige Basis für Luxusbrillenkollektionen bietet.

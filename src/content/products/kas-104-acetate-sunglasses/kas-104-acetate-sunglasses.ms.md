@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Cermin Mata Hitam Asetat Premium Fesyen Berani | Kilang"
-seoDescription: "Bekerjasama dengan pengeluar tersuai terkemuka untuk cermin mata hitam asetat Mazzucchelli premium. KAS-104 menawarkan penyesuaian OEM/ODM sepenuhnya dengan MOQ 300 unit."
-seoKeywords: "pengeluar kacamata asetat Mazzucchelli, cermin mata hitam OEM tersuai, kilang kacamata label peribadi China, pembekal fesyen cermin mata hitam borong, pengeluaran kacamata pereka boleh suai, pengeluar kacamata premium China, pembekal bingkai asetat tempahan, cermin mata hitam OEM ODM"
+seoTitle: "Pengeluar cermin mata hitam asetat mata kucing label peribadi | KAS-104"
+seoDescription: "Cermin mata hitam mata kucing nipis daripada asetat Mazzucchelli dengan kanta nilon; bentuk dan warna disesuaikan untuk pengeluaran label peribadi. 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat mata kucing Mazzucchelli, pengeluar cermin mata hitam mata kucing nipis, cermin mata hitam mata kucing OEM label peribadi, kilang cermin mata hitam asetat tersuai, pembangunan ODM cermin mata hitam asetat, pembekal cermin mata hitam kanta nilon, perolehan bingkai cermin mata asetat"
 ---
 
 ## Ciri-ciri Utama

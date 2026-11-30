@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Vintage Luxury Acetate Sunglasses | Production Partner"
-seoDescription: "Partner with a premier factory for KAS-143 vintage luxury acetate sunglasses. We provide full OEM/ODM customization and 300 MOQ for premium fashion brands."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM eyewear, luxury fashion houses, China sunglasses factory, bespoke eyewear production, wholesale acetate frames, premium Mazzucchelli acetate, fashion eyewear supplier"
+seoTitle: "Custom Rectangular Acetate Sunglasses Manufacturer | KAS-143"
+seoDescription: "Vintage rectangular Mazzucchelli acetate sunglasses with a double bridge. Adapt front proportions and colours for private-label ODM production; 300 pairs/model."
+seoKeywords: "custom acetate sunglasses manufacturer, rectangular acetate sunglasses OEM, Mazzucchelli acetate sunglasses factory, private label acetate sunglasses, vintage acetate sunglasses supplier, ODM acetate sunglasses development, acetate sunglasses OEM factory"
 ---
 
 ## Technical Features

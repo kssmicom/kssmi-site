@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat KAS-330 Wani Unik Unisex | Pabrik Kustom"
-seoDescription: "Mitra karo produsen terkemuka kanggo kacamata asetat KAS-330 sing wani. Kualitas Mazzucchelli premium, kustomisasi OEM/ODM lengkap kanthi MOQ 300 unit."
-seoKeywords: "produsen kacamata asetat, kacamata OEM kustom, kacamata mewah private label, frame asetat grosir, pabrik kacamata asetat China, kacamata fashion unisex OEM, produksi kacamata pesenan, supplier kacamata premium China"
+seoTitle: "Produsen Kacamata Hitam Asetat Kotak Gagah Khusus | KAS-330"
+seoDescription: "Kacamata hitam kotak gagah saka asetat Mazzucchelli, diadaptasi liwat pangembangan ODM miturut warna merek lan proporsi rangka sampeyan, kanthi 300 pasang/model."
+seoKeywords: "kacamata hitam asetat gagah Mazzucchelli, kacamata hitam asetat kotak gagah khusus, produsen kacamata hitam asetat label pribadi, pabrik ODM kacamata hitam gagah, lensa kacamata hitam nilon khusus, pemasok OEM kacamata asetat, pangembangan kacamata asetat OEM"
 ---
 
 ## Fitur

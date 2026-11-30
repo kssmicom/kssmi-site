@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Logam Tanpa Bingkai Mewah KRS-209 | Pembekal Borong"
-seoDescription: "Rakan kongsi dengan pengeluar tersuai terkemuka untuk cermin mata hitam logam tanpa bingkai premium KRS-209. Perkhidmatan OEM/ODM profesional untuk jenama label peribadi mewah dengan 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam tanpa bingkai, cermin mata hitam logam tersuai, eyewear label peribadi mewah, bingkai tanpa bingkai borong, cermin mata hitam China OEM, kilang eyewear 300 MOQ, pembekal China premium, pengeluaran eyewear butik"
+seoTitle: "Pengilang Cermin Mata Hitam Logam Tanpa Bingkai Berfaset tersuai | KRS-209"
+seoDescription: "Cermin mata hitam logam tanpa bingkai berfaset, tangkai logam bersalut ion dan kanta nilon bergradasi; tona dan warna kanta boleh dilaraskan untuk OEM, 300 pasang/model."
+seoKeywords: "Pengilang cermin mata hitam tanpa bingkai tersuai, cermin mata hitam logam tanpa bingkai berfaset, kilang cermin mata hitam bersalut ion, cermin mata hitam tanpa bingkai label peribadi, cermin mata hitam kanta nilon bergradasi, pembekal cermin mata hitam OEM/ODM, cermin mata hitam logam tersuai"
 ---
 
 ## Ciri-ciri Utama

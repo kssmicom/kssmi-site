@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-206 Kacamata Titanium Unik & Modis | Produsen Kustom"
-seoDescription: "Ningkatake portofolio merek pribadi sampeyan nganggo kacamata hitam titanium KTS-206 sing dimesin CNC. Frame premium mutu aeroangkasa kanthi dhukungan OEM/ODM lengkap ing 300 MOQ."
-seoKeywords: "produsen kacamata hitam titanium, kacamata mewah merek pribadi, pabrik kacamata kustom OEM, produksi kacamata China, frame titanium pesanan kusus, supplier kacamata premium, grosir kacamata titanium, kacamata mewah sing bisa dicocokake"
+seoTitle: "Produsen Kacamata Hitam Titanium Heksagonal Tanpa Bingkai OEM kustom | KTS-206"
+seoDescription: "Kacamata hitam titanium heksagonal tanpa bingkai kanthi kreteg tipis lan lensa nilon. Kembangake finishing rangka lan pilihan lensa ing OEM/ODM, wiwit 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium tanpa bingkai, produsen kacamata hitam tanpa bingkai kustom, kacamata heksagonal tanpa bingkai OEM, pabrik kacamata hitam label pribadi, pangembangan kacamata tanpa bingkai ODM, pemasok kacamata hitam titanium"
 ---
 ## Fitur
 

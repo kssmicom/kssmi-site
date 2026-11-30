@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Klasik Retro KAO-322 | Produsen Kustom"
-seoDescription: "Ningkatake label pribadi sampeyan nganggo frame optik asetat premium KAO-322. Fitur engsel rivet 4+3 barrel lan bahan Mazzucchelli. OEM/ODM lengkap & 300 MOQ."
-seoKeywords: "frame optik asetat, kacamata fesyen, produsen kacamata, pabrik frame asetat Cina, kacamata label pribadi mewah, grosir frame optik, produksi frame asetat kustom, supplier kacamata bespoke"
+seoTitle: "Pabrik OEM bingkai optik asetat persegi manut pesenan | KAO-322"
+seoDescription: "Bingkai optik asetat Mazzucchelli persegi werna zaitun kanthi alis rata. Iyolah ukuran lan warna kanggo program OEM utawa ODM; 300 pasang/model."
+seoKeywords: "produsen bingkai optik asetat Mazzucchelli, bingkai asetat persegi manut pesenan, bingkai asetat alis rata OEM, pabrik bingkai kacamata label pribadi ODM, supplier bingkai optik asetat zaitun, ukuran bingkai asetat manut pesenan, pangembangan kacamata persegi"
 ---
 
 ## Fitur

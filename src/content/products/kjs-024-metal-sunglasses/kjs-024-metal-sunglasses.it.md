@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Occhiali da Sole in Metallo Personalizzati di Lusso | Produttore"
-seoDescription: "Cerchi occhiali di lusso su misura? Collabora con la nostra fabbrica premium per eleganti occhiali da sole in metallo con placcatura ionica avanzata. OEM/ODM a partire da 300 pz."
-seoKeywords: "produttore occhiali da sole metallo lusso, occhiali OEM personalizzati Cina, fabbrica montature metallo su misura, fornitore occhiali da sole private label, produzione occhiali boutique ingrosso, produttore cinese occhiali da sole personalizzati, OEM occhiali metallo premium"
+seoTitle: "Fabbrica OEM di occhiali da sole senza montatura in metallo a marchio proprio | KJS-024"
+seoDescription: "Occhiali da sole in metallo senza montatura con aste scolpite color oro, sviluppati tramite ODM per linee a marchio proprio dal design scultoreo, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in metallo senza montatura, occhiali da sole senza montatura su misura OEM, fabbrica di occhiali da sole in metallo a marchio proprio, fornitore di occhiali da sole senza montatura, sviluppo del design di occhiali da sole in metallo, occhiali da sole con aste scolpite OEM, fabbrica di occhiali da sole in metallo su misura"
 ---
 
 ## Caratteristiche

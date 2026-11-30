@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Kacamata Hitam Asetat Fesyen Retro | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat retro KAS-304 sing bisa dikustomisasi. Nganggo asetat Mazzucchelli lan MOQ 300 kanggo merek fesyen global."
-seoKeywords: "produsen kacamata asetat KAS-304, kacamata asetat OEM kustom, pabrik kacamata label pribadi mewah, frame asetat premium Cina, supplier kacamata hitam fesyen retro, produksi kacamata pesenan khusus Cina, grosir kacamata hitam asetat unisex, mitra kacamata fesyen sing bisa dikustomisasi"
+seoTitle: "Produsen OEM kacamata srengenge asetat kothak retro miturut pesenan | KAS-304"
+seoDescription: "Kacamata srengenge asetat kotak retro kanthi pojok alus saka asetat Mazzucchelli. Pilih lembaran asetat lan atur ukuran frame kanggo OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat kotak miturut pesenan, kacamata srengenge asetat retro OEM ODM, pabrik kacamata srengenge asetat label pribadi, pemasok kacamata hitam asetat Mazzucchelli, pemasok kacamata srengenge asetat kotak retro, kacamata srengenge asetat pojok alus OEM, produsen kacamata srengenge asetat miturut pesenan"
 ---
 
 ## Fitur

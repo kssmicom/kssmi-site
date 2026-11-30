@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát kim loại không gọng cao cấp KRS-201 | Nhà cung cấp bán buôn"
-seoDescription: "Nhập khẩu kính mát kim loại không gọng KRS-201 cao cấp từ nhà máy xuất khẩu hàng đầu Trung Quốc. Tròng kính nylon hiệu suất cao, MOQ 300 và hỗ trợ thương hiệu OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất kính mát không gọng, bán buôn kính mát kim loại, kính mắt OEM tùy chỉnh Trung Quốc, kính mát không gọng nhãn hiệu riêng, xưởng kính mát xa xỉ, kính mát MOQ 300, nhà cung cấp kính mắt B2B, kính mát tròng nylon OEM"
+seoTitle: "Nhà sản xuất OEM kính mát không viền dáng chữ nhật theo yêu cầu | KRS-201"
+seoDescription: "Kính mát không viền dáng chữ nhật với cầu nối vàng mảnh và tròng chuyển màu bốn tông. Phát triển bảng màu tròng riêng cho sản xuất OEM, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát kim loại không viền, kính mát không viền dáng chữ nhật, kính mát không viền tùy chỉnh OEM, kính mát chuyển màu nhãn riêng, nhà máy kính mát OEM ODM, nhà cung cấp kính mát kim loại tùy chỉnh, phát triển kính mắt kim loại không viền"
 ---
 
 ## Đặc điểm

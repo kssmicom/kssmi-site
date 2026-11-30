@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Óculos de Sol de Acetato Premium Ousados Unisex | Fábrica Custom"
-seoDescription: "Parceria com uma fábrica custom líder para os óculos de sol ousados unisex em acetato KAS-105. Armações Mazzucchelli premium com dobradiças 3+2. Serviço OEM/ODM completo com MOQ de 300."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos Mazzucchelli premium, atacado de óculos de sol unisex, fábrica chinesa de óculos de acetato, produção de óculos de moda sob medida, óculos de sol de luxo de marca própria, armações de acetato personalizáveis"
+seoTitle: "Fabricante OEM/ODM de óculos de sol de acetato grosso | KAS-105"
+seoDescription: "Óculos de sol com armação grossa em acetato Mazzucchelli ou JIMEI, polidos à mão; acabamentos foscos ou brilhantes para a sua marca. 300 pares/modelo."
+seoKeywords: "óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol de acetato com armação grossa, óculos de sol de acetato polidos à mão OEM, fábrica de óculos de sol de acetato personalizados, fabricante de marca própria de óculos de sol de acetato, desenvolvimento de óculos de sol de acetato fosco, fabricação ODM de óculos de acetato"
 ---
 
 ## Características

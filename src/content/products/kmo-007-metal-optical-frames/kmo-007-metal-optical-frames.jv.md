@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Frame Optik Logam Fesyen Mewah | Supplier Grosir"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame optik logam KMO-007 sing bisa dikustomisasi. Konstruksi logam premium kanthi 300 MOQ lan dhukungan pabrik OEM/ODM lengkap."
-seoKeywords: "frame optik logam, produsen frame optik, pabrik kacamata kustom, supplier kacamata China, merek kacamata mewah, grosir frame logam, produksi optik bespoke, frame logam bisa dikustomisasi"
+seoTitle: "Produsen Frame Optik Logam Bunder Kustom | KMO-007"
+seoDescription: "Frame optik bunder kanthi gagang logam tipis, diprodhuksi nganggo label pribadi kanthi ukuran lan pas sing dicocogake; minimal 300 pasang/model."
+seoKeywords: "produsen frame optik bunder, frame optik bunder OEM kustom, frame kacamata label pribadi, pabrik frame optik logam, pemasok frame kacamata bunder, pangembangan frame optik ODM, produsen frame kustom"
 ---
 
 ## Fitur

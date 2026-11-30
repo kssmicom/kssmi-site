@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Lunettes de Soleil Unisexe en Acétate de Luxe | Fabricant sur Mesure"
-seoDescription: "Élargissez votre gamme de lunettes de luxe avec des lunettes de soleil unisexes sur mesure fabriquées en acétate Mazzucchelli de qualité supérieure. Personnalisation OEM/ODM complète à 300 MOQ."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil unisexes OEM personnalisées, lunettes de luxe de marque privée, montures en acétate premium en gros, usine de lunettes sur mesure en Chine, lunettes de soleil mode personnalisables, fournisseur indépendant de lunettes, production de lunettes de luxe en Chine"
+seoTitle: "Fabricant OEM de lunettes de soleil en acétate à dessus droit sur mesure | KAS-114"
+seoDescription: "Lunettes de soleil rectangulaires en acétate au dessus épais et droit. Développez la face marquée dans l’acétate choisi et précisez la teinte des verres ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sur mesure, lunettes de soleil en acétate à front plat OEM ODM, usine de lunettes de soleil en acétate marque privée, fabricant de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil rectangulaires à front plat, lunettes de soleil en acétate à dessus droit OEM, usine de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques Techniques

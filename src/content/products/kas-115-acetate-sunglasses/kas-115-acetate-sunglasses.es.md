@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Gafas de Sol de Acetato de Lujo | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante a medida líder para gafas de sol de acetato vibrante Mazzucchelli. Ofrecemos personalización completa OEM/ODM con MOQ de 300 para marcas de lujo."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de lujo marca privada, monturas de acetato al por mayor, fábrica china de gafas a medida, proveedor de gafas de sol premium, producción de gafas personalizadas, OEM gafas China"
+seoTitle: "Fabricante de gafas de sol octogonales de acetato a medida | KAS-115"
+seoDescription: "Gafas de sol octogonales con frente facetado en acetato Mazzucchelli. Elija su lámina de acetato y adapte las medidas de la montura; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol octogonales a medida, gafas de sol octogonales de acetato OEM ODM, gafas de sol octogonales de acetato de marca propia, fabricante de gafas de sol de acetato Mazzucchelli, fábrica de gafas de sol octogonales facetadas de acetato, proveedor de gafas de sol octogonales con lente de nailon, gafas de sol de acetato a medida OEM"
 ---
 
 ## Características Técnicas

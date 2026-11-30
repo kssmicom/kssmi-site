@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Hombre Metal KMS-134 Lujo | Socio de Producción"
-seoDescription: "Asóciese con un fabricante líder de gafas de sol de metal KMS-134. Diseño de doble puente, MOQ 300 y servicio completo OEM/ODM."
-seoKeywords: "fabricante gafas de sol metal, gafas metal personalizadas OEM, gafas de sol marca propia lujo, mayorista monturas metal China, fábrica gafas de sol hombre premium, producción gafas metal a medida, proveedor chino gafas de sol, gafas sol doble puente personalizables"
+seoTitle: "Fabricante de gafas de sol aviador cuadradas de metal a medida | KMS-134"
+seoDescription: "Lentes aviador cuadradas en una montura de metal con doble puente; adapta anchura, acabado y color de lentes para marca propia. MOQ 300 pares/modelo."
+seoKeywords: "gafas de sol aviador cuadradas de metal, fabricante de gafas de sol aviador personalizadas, gafas de sol aviador con doble puente OEM, gafas de sol aviador de metal marca propia, fábrica de gafas de sol aviador de metal, fabricante de gafas de sol con lentes de nailon, producción OEM ODM de gafas de sol"
 ---
 
 ## Características

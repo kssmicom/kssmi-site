@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-502 Lüks Retro Asetat Optik Çerçeveler | Özel Tasarım Üreticisi"
-seoDescription: "KAO-502 premium asetat optik çerçevelerle özel markalı portföyünüzü yükseltin. Lüks markalar için 300 MOQ ile tam OEM/ODM özelleştirme. Şimdi bilgi alın!"
-seoKeywords: "asetat optik çerçeve üreticisi, özel OEM gözlük üretimi, lüks özel marka optik çerçeveler, toptan asetat çerçeveler Çin, Çin gözlük fabrikası OEM, özel tasarım optik çerçeve tedarikçisi, premium butik gözlük üretimi, özelleştirilebilir asetat gözlük üretimi"
+seoTitle: "Özel Markalı İnce Oval Asetat Optik Çerçeveler OEM fabrikası | KAO-502"
+seoDescription: "El işçiliğiyle parlatılmış hatlara ve hafif yapıya sahip ince oval Mazzucchelli asetat optik çerçeveler. Renkleri ve oturuşu ODM kapsamında uyarlayın, 300 çift/model."
+seoKeywords: "özel gözlük üreticisi, optik çerçeveler OEM ODM, özel etiket asetat gözlükler, Mazzucchelli asetat optik çerçeveler, ince oval asetat gözlük çerçeveleri, el işçiliği asetat çerçeve üreticisi, özel asetat çerçeveler OEM"
 ---
 ## Özellikler
 

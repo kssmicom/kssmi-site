@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Acetate Retro Thanh Lịch KAO-511 | Nhà Sản Xuất Tùy Chỉnh"
-seoDescription: "Mua gọng kính cận bằng acetate Mazzucchelli tùy chỉnh trực tiếp từ nhà sản xuất hàng đầu Trung Quốc. Tùy chọn dán nhãn riêng OEM/ODM đầy đủ với MOQ 300 chiếc."
-seoKeywords: "nhà sản xuất gọng kính acetate, gọng kính cận OEM tùy chỉnh, bán buôn kính acetate, nhà máy sản xuất kính Trung Quốc, kính mắt thương hiệu riêng cao cấp, gọng kính unisex tùy chỉnh, nhà cung cấp gọng kính cận tùy chỉnh, sản xuất gọng kính tại Trung Quốc"
+seoTitle: "Nhà sản xuất gọng kính quang học axetat hồng trong theo yêu cầu | KAO-511"
+seoDescription: "Gọng kính quang học bằng axetat hồng trong suốt, càng kính mảnh và kết cấu nhẹ. Điều chỉnh màu sắc và kích cỡ cho nhãn hiệu riêng, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mắt theo yêu cầu, gọng kính quang học OEM ODM, kính axetat nhãn hiệu riêng, gọng kính quang học axetat Mazzucchelli, nhà sản xuất gọng kính axetat trong suốt, nhà cung cấp gọng axetat hồng, gọng kính axetat theo yêu cầu OEM"
 ---
 
 ## Đặc điểm nổi bật

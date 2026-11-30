@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Frame Optik Asetat Retro Mewah | Supplier Grosir"
-seoDescription: "Ningkatake merek sampeyan nganggo frame optik asetat mewah KAO-321 sing bisa dikustomisasi. Fitur engsel rivet 4+3 barrel, MOQ 300, lan produksi OEM/ODM profesional."
-seoKeywords: "produsen frame optik asetat, pabrik kacamata kustom China, grosir frame mewah, supplier frame optik OEM, kacamata asetat kustom, produksi kacamata China, supplier merek fashion butik, frame optik label pribadi"
+seoTitle: "Pabrik Bingkai kacamata asetat bunder label pribadi OEM | KAO-321"
+seoDescription: "Bingkai bunder asetat Mazzucchelli ijo peteng kanthi rim luwih kandel. Iyolah werna lan ukuran pas kanggo pesenan label pribadi; 300 pasang/model."
+seoKeywords: "produsen bingkai optik asetat Mazzucchelli, bingkai asetat bunder manut pesenan OEM, pabrik kacamata asetat ijo peteng, bingkai kacamata label pribadi ODM, supplier bingkai optik asetat rim kandel, pangembangan werna asetat manut pesenan, produksi bingkai optik asetat"
 ---
 
 ## Fitur

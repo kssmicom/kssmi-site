@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Titanio di Lusso KTO-002 | Produttore Bespoke"
-seoDescription: "Collabora con una fabbrica di occhiali in titanio premium per le montature KTO-002. Qualità aerospaziale con personalizzazione OEM/ODM completa e MOQ di 300 per marchi globali."
-seoKeywords: "produttore montature ottiche titanio, fabbrica occhiali titanio personalizzati, OEM occhiali lusso Cina, ingrosso occhiali titanio aerospaziale, produzione occhiali private label, fornitore occhiali bespoke titanio, collezione designer occhiali premium, fabbrica cinese occhiali titanio"
+seoTitle: "Produttore di montature ottiche rotonde in titanio OEM/ODM | KTO-002"
+seoDescription: "Montature ottiche rotonde in titanio con cerchio completo sottile e finitura placcata a ioni; adatta vestibilità e finitura per il private label, 300 paia/modello."
+seoKeywords: "montature ottiche rotonde in titanio personalizzate, produttore di montature ottiche rotonde in titanio, fabbrica di montature da vista in titanio OEM/ODM, montature ottiche rotonde in titanio private label, produzione di occhiali in titanio OEM/ODM, sviluppo di occhiali rotondi in titanio, fornitore di montature ottiche in titanio"
 ---
 
 ## Caratteristiche

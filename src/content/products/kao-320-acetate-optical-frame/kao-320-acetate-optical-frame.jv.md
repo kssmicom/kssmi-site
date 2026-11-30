@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Frame Optik Asetat Mewah Retro | Mitra Produksi"
-seoDescription: "Mitra karo produsen kustom terkemuka kanggo frame optik asetat berkualitas tinggi. Nawakake OEM/ODM lengkap kanggo label pribadi mewah kanthi MOQ 300 pcs."
-seoKeywords: "produsen frame optik asetat, frame optik OEM kustom, kacamata label pribadi mewah, pabrik kacamata asetat China, produksi desainer kacamata independen, supplier frame asetat pesenan, frame optik fesyen grosir, mitra produksi kacamata China"
+seoTitle: "Produsen bingkai asetat bunder rong rupa manut pesenan | KAO-320"
+seoDescription: "Bingkai optik asetat Mazzucchelli bunder rong rupa kanthi pinggir ndhuwur peteng lan rim havana. Iyolah warna pinggir ndhuwur lan ukuran kanggo OEM; 300 pasang/model."
+seoKeywords: "produsen bingkai optik asetat Mazzucchelli, bingkai asetat rong rupa manut pesenan, bingkai optik asetat bunder OEM, bingkai optik label pribadi ODM, supplier bingkai kacamata asetat havana, ukuran bingkai asetat manut pesenan, pabrik pangembangan kacamata asetat"
 ---
 
 ## Fitur

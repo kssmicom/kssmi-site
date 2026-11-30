@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Cermin Mata Hitam Asetat Mewah Vintaj | Rakan Produksi"
-seoDescription: "Bekerjasama dengan kilang terkemuka untuk cermin mata hitam asetat mewah vintaj KAS-143. Kami menyediakan penyesuaian OEM/ODM penuh dan 300 MOQ untuk jenama fesyen premium."
-seoKeywords: "pengilang cermin mata hitam asetat, kacamata OEM tersuai, rumah fesyen mewah, kilang cermin mata China, pengeluaran kacamata tempahan, bingkai asetat borong, asetat Mazzucchelli premium, pembekal kacamata fesyen"
+seoTitle: "Pengilang Cermin Mata Hitam Asetat Segi Empat Tersuai | KAS-143"
+seoDescription: "Cermin mata hitam segi empat tepat vintaj daripada asetat Mazzucchelli dengan jambatan berganda. Sesuaikan perkadaran hadapan dan warna untuk ODM label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat tersuai, cermin mata hitam asetat segi empat OEM, kilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam asetat label peribadi, pembekal cermin mata hitam asetat vintaj, pembangunan cermin mata hitam asetat ODM, kilang cermin mata hitam asetat OEM"
 ---
 
 ## Ciri-ciri Utama

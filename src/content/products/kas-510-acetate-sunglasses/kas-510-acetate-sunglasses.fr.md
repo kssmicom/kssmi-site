@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Lunettes de Soleil en Acétate Tendance | Fournisseur Personnalisé"
-seoDescription: "Lunettes de soleil en acétate premium Mazzucchelli, JIMEI, JINYU disponibles pour une personnalisation OEM/ODM complète. Tailles de montures, coloris et options de logo sur mesure. MOQ de 300 par modèle."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes en acétate OEM personnalisées, fournisseur de lunettes de soleil marque de distributeur, montures en acétate en gros Chine, usine ODM lunettes de soleil de mode, personnalisation de lunettes de soleil sur mesure, producteur chinois de lunettes en acétate, lunettes de soleil premium pour marques boutique"
+seoTitle: "Usine OEM de lunettes de soleil rectangulaires en acétate Mazzucchelli sur mesure | KAS-510"
+seoDescription: "Lunettes de soleil rectangulaires en acétate Mazzucchelli, JIMEI ou JINYU à verres nylon ; nous adaptons monture droite et tons havane. MOQ 300 paires/modèle."
+seoKeywords: "lunettes de soleil rectangulaires en acétate Mazzucchelli, fabricant de lunettes de soleil rectangulaires en acétate, OEM de lunettes de soleil en acétate sur mesure, développement de lunettes de soleil rectangulaires en marque privée, fournisseur de lunettes de soleil en acétate à verres nylon, production ODM de lunettes de soleil en acétate, approvisionnement en lunettes de soleil rectangulaires en acétate"
 ---
 
 ## Caractéristiques

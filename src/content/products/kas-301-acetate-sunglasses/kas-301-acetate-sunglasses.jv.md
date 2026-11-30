@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Kacamata Hitam Asetat Mewah Wani | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat wani KAS-301 sing bisa dikustomisasi. Bahan Mazzucchelli premium, engsel 4+3, lan MOQ 300 kanggo OEM/ODM."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, pabrik frame asetat China, produksi kacamata hitam kustom, supplier kacamata asetat Mazzucchelli, mitra merek kacamata premium, manufaktur kacamata China"
+seoTitle: "Produsen kacamata srengenge asetat persegi dawa desain kandel miturut pesenan | KAS-301"
+seoDescription: "Kacamata srengenge asetat persegi dawa desain kandel kanthi rim kandel saka Mazzucchelli, JIMEI utawa JINYU. Atur ngarep kandel lan warna lensa kanggo OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat persegi dowo miturut pesenan, kacamata srengenge asetat gagah OEM ODM, kacamata srengenge asetat label pribadi, pabrik kacamata srengenge asetat Mazzucchelli, pemasok kacamata srengenge asetat rim kandel, kacamata srengenge persegi dowo kandel OEM, produsen kacamata srengenge asetat miturut pesenan"
 ---
 
 ## Fitur

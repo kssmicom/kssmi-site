@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato Retrô de Luxo KAO-502 | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com as armações ópticas de acetato premium KAO-502. Personalização OEM/ODM completa para marcas de luxo com MOQ 300. Consulte agora!"
-seoKeywords: "fabricante de armações ópticas de acetato, produção de óculos OEM personalizados, armações ópticas de marca própria de luxo, atacado de armações de acetato China, fábrica de óculos chinesa OEM, fornecedor de armação óptica sob medida, fabricação de óculos boutique premium, produção de óculos de acetato personalizáveis"
+seoTitle: "Fábrica de Armações ópticas ovais finas de acetato de marca própria OEM | KAO-502"
+seoDescription: "Armações ópticas ovais finas em acetato Mazzucchelli, com contornos polidos à mão e estrutura leve. Adapte cores e ajuste em ODM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos personalizados, armações ópticas OEM ODM, óculos de acetato de marca própria, armações ópticas de acetato Mazzucchelli, armações ovais finas de acetato, fabricante de armações de acetato polidas à mão, armações de acetato personalizadas OEM"
 ---
 ## Características
 

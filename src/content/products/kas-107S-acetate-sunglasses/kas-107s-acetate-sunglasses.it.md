@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Vintage Audace KAS-107s | Produttore su Misura"
-seoDescription: "Eleva il tuo marchio di occhiali con gli occhiali da sole in acetato vintage audace KAS-107s. Qualità Premium Mazzucchelli con MOQ 300. Supporto completo alla produzione OEM/ODM."
-seoKeywords: "occhiali da sole in acetato Mazzucchelli, occhiali da sole in acetato personalizzati, produttore OEM occhiali, fabbrica occhiali Cina, marchi occhiali lusso, produzione occhiali private label, fornitore occhiali personalizzabili, montature in acetato su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole tondi in acetato Mazzucchelli su misura | KAS-107S"
+seoDescription: "Occhiali da sole tondi in acetato Mazzucchelli con bordo spesso e finitura lucida; adattamento del telaio in private label e colori, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole tondi in acetato OEM su misura, occhiali da sole in acetato private label, fabbrica di occhiali da sole OEM, fornitore di occhiali tondi in acetato, Produttore di occhiali da sole in acetato su misura, occhiali da sole con lenti in nylon su misura"
 ---
 
 ## Caratteristiche

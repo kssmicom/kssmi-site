@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Titane KJS-005 | Fournisseur en Gros OEM/ODM"
-seoDescription: "Élevez votre collection de marque de distributeur avec nos lunettes de soleil en titane de luxe de qualité aérospatiale. Nous offrons une personnalisation OEM/ODM complète avec un MOQ de 300."
-seoKeywords: "fabricant lunettes de soleil en titane, lunettes de luxe OEM personnalisées, montures en titane en gros, usine de lunettes premium chinoise, fournisseur de lunettes de soleil sur mesure, lunettes de soleil de marque privée, lunettes en titane personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil œil-de-chat fines en titane sur mesure | KJS-005"
+seoDescription: "Monture œil de chat fine en titane avec branches assorties, adaptable à des gammes de marque privée via une production OEM et ODM à 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, fournisseur de lunettes de soleil œil de chat fines, usine de lunettes personnalisées en titane, lunettes de soleil œil de chat de marque privée, fabricant de lunettes de soleil OEM/ODM, lunettes de soleil à monture entièrement en titane, fabricant de lunettes de soleil en métal de luxe"
 ---
 
 ## Caractéristiques

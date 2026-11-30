@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Lunettes de Soleil Unisexe en Acétate de Luxe | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec les lunettes de soleil de luxe KAS-018. Montures premium Mazzucchelli avec charnières 3+2 barillets. OEM/ODM complet avec MOQ de 300 pcs."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de luxe marque blanche, lunettes de soleil personnalisées Chine, montures acétate KAS-018, lunettes de créateur en gros, usine lunettes Chine, production lunettes sur mesure, lunettes personnalisables"
+seoTitle: "Fabricant de lunettes de soleil œil de chat Mazzucchelli sur mesure | KAS-018"
+seoDescription: "Lunettes de soleil œil de chat à monture épaisse en acétate Mazzucchelli à verres en nylon. Adaptez la forme et la teinte des verres pour votre marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil œil de chat en acétate sur mesure, lunettes de soleil œil de chat OEM, usine de lunettes de soleil en acétate en marque propre, fournisseur de lunettes de soleil œil de chat unisex, développement ODM de lunettes de soleil œil de chat, fabricant de lunettes en acétate sur mesure"
 ---
 
 ## Caractéristiques

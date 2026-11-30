@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Kính Mát Kim Loại Cổ Điển Sang Trọng | Nhà Sản Xuất Tùy Chỉnh"
-seoDescription: "Nâng tầm thương hiệu riêng của bạn với kính mát kim loại mạ ion tùy chỉnh của chúng tôi. Bản lề chốt 2+1 cao cấp, đệm mũi silicon và đầy đủ tùy chọn OEM/ODM với MOQ từ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát kim loại tùy chỉnh, bán buôn kính mát kim loại mạ ion, nhà máy sản xuất kính mắt gọng kim loại cao cấp, nhà cung cấp kính mát kim loại thương hiệu riêng, nhà máy sản xuất kính mát OEM ODM Trung Quốc, kính mát thời trang unisex tùy chỉnh, sản xuất kính gọng kim loại theo yêu cầu, nhà cung cấp kính mát cao cấp Trung Quốc"
+seoTitle: "Nhà máy OEM kính mát kim loại oval mảnh nhãn hiệu riêng | KMS-506"
+seoDescription: "Kính mát kim loại oval mảnh với lớp hoàn thiện gunmetal bóng, vàng hồng hoặc vàng nhạt. Chọn tông tròng và màu sắc cho dòng nhãn riêng của bạn; tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát kim loại oval mảnh, nhà sản xuất kính mát kim loại tùy chỉnh, nhà máy kính mát nhãn riêng, kính mát kim loại vàng hồng OEM, nhà cung cấp kính mát OEM ODM, phát triển kính mắt kim loại, nhà sản xuất kính mát kim loại bóng"
 ---
 
 ## Đặc điểm

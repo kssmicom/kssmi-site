@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-202 Gafas de Sol de Lujo al Aire | Fábrica OEM"
-seoDescription: "Adquiera gafas de sol de lujo al aire KRS-202 de un fabricante OEM líder en China. Lentes de nylon premium y bisagras duraderas con 300 MOQ. Contáctenos para ODM."
-seoKeywords: "fabricante gafas de sol al aire metal, gafas de lujo al por mayor, gafas personalizadas OEM China, proveedor gafas marca propia, fábrica gafas al aire unisex, ODM gafas alta gama, gafas montura metal premium, venta al por mayor gafas calidad exportación"
+seoTitle: "Flat-Top Fabricante de gafas de sol de metal sin montura personalizadas | KRS-202"
+seoDescription: "Gafas de sol rectangulares sin montura en metal premium con lentes de nailon degradadas, adaptadas a marca privada mediante diseño ODM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol sin montura rectangulares, gafas de sol de metal personalizadas OEM, fábrica de gafas de sol de marca privada, proveedor ODM de gafas sin montura, fabricante de gafas de sol con lentes de nailon, desarrollo de diseño de gafas de sol, fabricante de gafas de sol personalizadas"
 ---
 
 ## Características

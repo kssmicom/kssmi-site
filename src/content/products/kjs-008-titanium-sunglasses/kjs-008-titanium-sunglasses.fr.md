@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Lunettes de Soleil en Titane de Luxe | Fabricant OEM Personnalisé"
-seoDescription: "Élevez vos collections sur mesure avec nos lunettes de soleil en titane ultra-légères. Dotées de verres en nylon premium, de placage ionique et d'une personnalisation OEM à partir de 300 MOQ."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil OEM personnalisées, lunettes de mode de luxe, montures en titane en gros, usine de lunettes premium chinoise, fournisseur de lunettes de soleil personnalisables, production de lunettes en Chine"
+seoTitle: "Fabricant de lunettes de soleil aviateur en titane à dessus droit sur mesure | KJS-008"
+seoDescription: "Lunettes de soleil aviateur à front plat en titane avec verres nylon et finition par placage ionique dorée ou argentée ; nous adaptons la barre frontale pour votre marque privée. 300 paires/modèle."
+seoKeywords: "lunettes de soleil aviateur en titane à front plat, fabricant de lunettes de soleil en titane sur mesure, lunettes de soleil en titane en marque privée OEM, développement de lunettes aviateur à front plat, usine de lunettes de soleil en titane à verres nylon, approvisionnement en montures aviateur en titane, fabrication de lunettes de soleil en titane sur mesure"
 ---
 
 ## Caractéristiques

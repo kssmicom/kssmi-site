@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Montures acétate zèbre et écaille | Fabricant sur mesure"
-seoDescription: "Montures optiques en acétate Mazzucchelli zèbre ou écaille, charnières à 7 charnons. Coloris et logos métalliques sur mesure OEM/ODM dès 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate zèbre, montures optiques OEM écaille sur mesure, lunettes en acétate Mazzucchelli à motifs en Chine, montures optiques de créateur en marque propre, lunettes en acétate en gros pour boutiques, lunettes optiques avec logo métallique personnalisé, montures optiques avec charnières rivetées, usine chinoise de montures optiques en acétate"
+seoTitle: "Usine OEM de montures flat-top en acétate sur mesure | KAO-003"
+seoDescription: "Fabrication OEM sur mesure de montures flat-top à cerclage épais en acétate Mazzucchelli, adaptées à vos exigences de design et de marque ; 300 paires/modèle."
+seoKeywords: "fabricant de montures en acétate sur mesure, montures de lunettes flat-top, usine OEM de montures de lunettes, montures en acétate Mazzucchelli, montures optiques à cerclage épais, fabrication de montures en marque propre, fabrication de lunettes sur mesure, lunettes en acétate ODM"
 ---
 
 ## Caractéristiques

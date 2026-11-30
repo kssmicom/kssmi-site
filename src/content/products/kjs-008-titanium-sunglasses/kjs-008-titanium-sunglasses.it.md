@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Occhiali da Sole in Titanio di Lusso | Produttore OEM Personalizzato"
-seoDescription: "Eleva le tue collezioni su misura con i nostri occhiali da sole in titanio ultra-leggeri. Dotati di lenti in nylon premium, placcatura ionica e personalizzazione OEM con MOQ di 300."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali da sole OEM personalizzati, occhiali di lusso, montature in titanio all'ingrosso, fabbrica occhiali premium cinese, fornitore occhiali da sole personalizzabili, produzione occhiali Cina"
+seoTitle: "Produttore di occhiali da sole aviatore in titanio con bordo superiore piatto su misura | KJS-008"
+seoDescription: "Occhiali da sole aviator in titanio a fronte piatta con lenti in nylon e finitura ionica dorata o argentata; adattiamo la barra frontale per il private label. 300 paia/modello."
+seoKeywords: "occhiali da sole aviator in titanio a fronte piatta, produttore di occhiali da sole in titanio su misura, occhiali da sole in titanio private label OEM, sviluppo di occhiali aviator a fronte piatta, fabbrica di occhiali da sole in titanio con lenti in nylon, fornitura di montature aviator in titanio, produzione di occhiali in titanio su misura"
 ---
 
 ## Caratteristiche

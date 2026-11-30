@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato KAO-347 | Proveedor al por Mayor"
-seoDescription: "Monturas ópticas de acetato KAO-347 a medida con bisagras de resorte premium y acetato Mazzucchelli. Personalización de marca OEM/ODM completa con un bajo MOQ de 300 uds."
-seoKeywords: "fabricante de monturas ópticas de acetato, monturas ópticas OEM personalizadas, gafas de acetato a medida, fábrica china de gafas, gafas de marca propia de lujo, gafas personalizadas al por mayor, proveedor de monturas de acetato premium, producción de gafas personalizables"
+seoTitle: "Fabricante de Monturas Ópticas Rectangulares en Acetato a medida | KAO-347"
+seoDescription: "Monturas rectangulares de acetato Mazzucchelli en negro, habana y gris transparente. Desarrolla el perfil como estilo de marca privada; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas rectangulares de acetato OEM, fábrica de monturas rectangulares personalizadas, monturas rectangulares de acetato marca privada, desarrollo de monturas de acetato gris transparente, personalización de tallas de monturas rectangulares, proveedor de monturas de acetato Mazzucchelli"
 ---
 
 ## Características

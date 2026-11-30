@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Özel Karbon Fiber Güneş Gözlüğü | OEM Tedarikçisi"
-seoDescription: "Çinli bir ihracat üreticisinden, 200 MOQ'dan başlayan tam OEM/ODM ve özel marka özelleştirmesi ile premium havacılık sınıfı karbon fiber güneş gözlüğü."
-seoKeywords: "karbon fiber gözlük üreticisi, özel OEM güneş gözlüğü, özel marka gözlük Çin, toptan karbon fiber çerçeveler, CNC gözlük fabrikası, spor güneş gözlüğü OEM, lüks güneş gözlüğü tedarikçisi, ihracat kalitesinde güneş gözlüğü"
+seoTitle: "Özel üretim Dikdörtgen Karbon Elyaf Güneş Gözlüğü Üreticisi | KSS-011"
+seoDescription: "Mat karbon dokulu ön yüze ve naylon camlara sahip dikdörtgen karbon elyaf güneş gözlükleri; OEM siparişleri için cam rengi ve uyum seçin, 200 çift/model."
+seoKeywords: "dikdörtgen karbon elyaf güneş gözlükleri, özel üretim karbon elyaf güneş gözlüğü üreticisi, mat karbon dokulu güneş gözlüğü fabrikası, naylon camlı güneş gözlüğü OEM, özel etiket dikdörtgen güneş gözlükleri, karbon elyaf güneş gözlüğü geliştirme OEM ODM, tam çerçeveli karbon elyaf güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

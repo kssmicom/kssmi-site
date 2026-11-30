@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal KMO-256 | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les montures hybrides acétate-métal KMO-256. Placage ionique premium, MOQ 300 et personnalisation OEM/ODM complète."
-seoKeywords: "montures hybrides métal acétate, fabricant montures optiques personnalisées, lunettes de luxe marque privée, grossiste montures métal, usine de lunettes en Chine"
+seoTitle: "Fabricant Montures Rondes Acétate et Métal sur Mesure | KMO-256"
+seoDescription: "Devants ronds en acétate et branches métalliques à placage ionique; les deux coloris et la finition métallique s'adaptent à votre marque. 300 paires/modèle."
+seoKeywords: "montures optiques rondes en acétate sur mesure, fabricant de montures acétate à branches métalliques, usine de montures optiques à placage ionique, montures optiques en marque privée, lunettes hybrides acétate et métal, fournisseur de montures optiques OEM ODM, montures optiques métalliques sur mesure"
 ---
 
 ## Caractéristiques Techniques

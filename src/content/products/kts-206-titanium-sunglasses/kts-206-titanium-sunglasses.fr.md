@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Titane KTS-206 Uniques | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil en titane KTS-206 usinées par CNC. Montures premium de qualité aérospatiale avec support complet OEM/ODM à 300 MOQ."
-seoKeywords: "fabricant lunettes de soleil titane, lunettes luxe marque de distributeur, usine lunettes personnalisées OEM, production lunettes chinoise, montures titane sur mesure, fournisseur lunettes premium, vente en gros lunettes titane, lunettes de luxe personnalisables"
+seoTitle: "Fabricant de Lunettes de soleil hexagonales en titane sans monture OEM sur mesure | KTS-206"
+seoDescription: "Lunettes de soleil hexagonales en titane sans monture, avec pont fin et verres en nylon. Développez la finition et le choix des verres en OEM/ODM, dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil en titane sans monture, fabricant de lunettes de soleil sans monture sur mesure, lunettes hexagonales sans monture OEM, usine de lunettes de soleil marque privée, développement de lunettes sans monture ODM, fournisseur de lunettes de soleil en titane"
 ---
 ## Caractéristiques
 

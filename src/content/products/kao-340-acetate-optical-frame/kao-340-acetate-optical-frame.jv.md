@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Retro Klasik KAO-340 | Mitra Produksi"
-seoDescription: "Tingkatake merek sampeyan nganggo frame optik asetat KAO-340 sing bisa disesuaikan. Nawarke layanan premium OEM/ODM, ukuran lan logo kustom kanthi MOQ 300 pcs sing fleksibel."
-seoKeywords: "frame optik asetat, produsen OEM kacamata, pabrik kacamata Cina, merek kacamata label pribadi, grosir kacamata asetat, frame optik bisa disesuaikan, produksi kacamata kustom, supplier kacamata asetat kustom"
+seoTitle: "Pabrikan bingkai asetat bunder kompak label pribadi | KAO-340"
+seoDescription: "Bingkai asetat bunder kompak kanthi kreteg wangun kunci mumbul lan bantalan irung nyawiji. Iyolah warna lan pas kanggo label pribadi; 300 pasang/model."
+seoKeywords: "pabrikan bingkai optik asetat Mazzucchelli, bingkai asetat bunder kompak manut pesenan, bingkai kreteg kunci mumbul OEM, bingkai ODM asetat label pribadi, panyedhiya bingkai asetat ireng lan hawana, pangembangan pas bingkai asetat kustom, pabrik pangembangan kacamata bunder kompak"
 ---
 
 ## Fitur

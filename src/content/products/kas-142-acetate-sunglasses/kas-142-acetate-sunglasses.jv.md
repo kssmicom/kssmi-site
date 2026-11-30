@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Kacamata Hitam Asetat Tren & Gaya | Produsen Kustom"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan kanthi kacamata hitam asetat mewah KAS-142 sing bisa dikustomisasi. Nganggo asetat Mazzucchelli lan 300 MOQ kanggo merek fashion global."
-seoKeywords: "kacamata hitam asetat, produsen kacamata fashion, pabrik kacamata China, omah fashion mewah, frame asetat bisa dikustomisasi, grosir kacamata hitam, produksi kacamata hitam OEM ODM"
+seoTitle: "Pabrik OEM kacamata hitam asetat persegi dawa miturut pesenan | KAS-142"
+seoDescription: "Kacamata hitam asetat Mazzucchelli persegi panjang, dikembangake kanggo produksi OEM lan label pribadi, kanthi pilihan lensa nilon lan 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat persegi panjang, kacamata hitam asetat kustom OEM, pabrik kacamata hitam asetat Mazzucchelli, produsen kacamata hitam label pribadi, produksi kacamata hitam OEM, pemasok rangka asetat, produsen kacamata hitam kustom"
 ---
 
 ## Fitur

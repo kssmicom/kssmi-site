@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 醒目风格板材光学镜架 | OEM/ODM 工厂"
-seoDescription: "采用马祖凯利（Mazzucchelli）板材光学镜架打造自有品牌，搭载7牙铰链并支持定制Logo。提供从二维图纸到样品的OEM/ODM支持，300付/款起订。"
-seoKeywords: "醒目风格板材光学镜架制造商, 定制OEM板材光学镜架, 马祖凯利板材眼镜批发, 中国板材眼镜工厂, 精品店私有品牌光学镜架, 定制Logo光学镜架生产, 多牙铰链板材眼镜, ODM板材镜架打样"
+seoTitle: "马祖凯利定制眼镜架制造商 | KAO-001"
+seoDescription: "带钥匙孔鼻梁的马祖凯利（Mazzucchelli）板材圆形眼镜架。请发送您的图纸，以便在OEM生产前进行CAD图确认和打样；300付/款起订。"
+seoKeywords: "定制眼镜制造商, 马祖凯利眼镜架, 圆形板材镜架制造商, OEM眼镜架, 钥匙孔鼻梁光学镜架, 自有品牌板材眼镜, 定制光学镜架开发, 板材镜架打样"
 ---
 
 ## 技术特点

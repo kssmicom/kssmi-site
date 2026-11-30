@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-003 Özel Lüks Titanyum Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "Özel KJS-003 lüks titanyum güneş gözlüğünüzle özel markanızı yükseltin. İyon kaplamalı, gelişmiş lens kaplamalı ve esnek 300 adet MOQ ile tam OEM/ODM."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM güneş gözlüğü Çin, lüks özel marka güneş gözlüğü, toptan titanyum gözlük tedarikçisi, asetat titanyum çerçeve güneş gözlüğü, Çin güneş gözlüğü fabrikası, lüks markalar için OEM güneş gözlüğü, özelleştirilebilir premium gözlük"
+seoTitle: "Özel üretim düz üstlü asetat titanyum güneş gözlüğü üreticisi | KJS-003"
+seoDescription: "Titanyum saplı düz üstlü kare asetat ön yüz, özel marka güneş gözlüğü üretimi için OEM ve ODM siparişleriyle 300 çift/modelden başlar."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, asetat titanyum özel güneş gözlüğü, düz üstlü kare güneş gözlüğü tedarikçisi, özel marka güneş gözlüğü üreticisi, OEM/ODM güneş gözlüğü fabrikası, asetat titanyum çerçeve güneş gözlüğü, lüks özel güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

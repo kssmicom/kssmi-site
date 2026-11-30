@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-317 Cermin Mata Hitam Asetat Klasik Unik | Pengilang Tempahan"
-seoDescription: "Tingkatkan portfolio cermin mata mewah anda dengan cermin mata hitam asetat KAS-317 yang boleh disesuaikan. Bingkai Mazzucchelli digilap tangan dengan engsel 4+3 barrel yang tahan lama. 300 MOQ OEM."
-seoKeywords: "cermin mata hitam asetat Mazzucchelli, pengilang cermin mata tersuai, pembuatan jenama fesyen mewah, cermin mata hitam asetat fesyen, kilang cermin mata China, pembekal cermin mata borong, pembuatan cermin mata boleh suai, bingkai asetat tempahan"
+seoTitle: "Kilang OEM cermin mata hitam asetat bulat kompak tersuai | KAS-317"
+seoDescription: "Cermin mata hitam bulat padat dengan bingkai nipis daripada kepingan Mazzucchelli. Perkadaran hadapan dan ton kanta boleh dilaraskan untuk pengeluaran OEM; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam bulat padat asetat, cermin mata hitam bulat asetat OEM tersuai, cermin mata hitam bulat asetat Mazzucchelli, kilang cermin mata hitam bulat label peribadi, pembangunan cermin mata hitam bulat OEM ODM, pengeluar cermin mata asetat tersuai, pembekal cermin mata hitam bulat kecil asetat"
 ---
 
 ## Ciri-ciri Utama

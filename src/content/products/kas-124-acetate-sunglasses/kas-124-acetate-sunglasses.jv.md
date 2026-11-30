@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-124 Kacamata Hitam Asetat Unisex Vintage Kendel | Pabrik Kustom"
-seoDescription: "Partner karo pabrik utama kanggo kacamata hitam asetat vintage KAS-124. Kita nawakake kustomisasi OEM/ODM lengkap kanti MOQ 300 PCS kanggo merek fashion mewah."
-seoKeywords: "produsen kacamata hitam asetat, pabrik kacamata hitam OEM kustom, kacamata private label mewah, grosir frame asetat vintage, supplier kacamata premium Cina, produksi kacamata hitam asetat unisex, produsen kacamata pesenan khusus Cina, kacamata hitam fashion sing bisa dikustomisasi"
+seoTitle: "Produsen OEM kacamata srengenge asetat pigura kandel miturut pesenan | KAS-124"
+seoDescription: "Kacamata srengenge persegi dawa gagah saka asetat Mazzucchelli kanthi pigura kandel. Atur proporsi pigura lan warna lensa kanggo produksi OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat pigura kandel, pabrik kacamata srengenge persegi dawa asetat, kacamata srengenge asetat Mazzucchelli, kacamata srengenge persegi dawa label pribadi OEM, kacamata srengenge asetat OEM ODM, pemasok kacamata srengenge asetat miturut pesenan, produsen kacamata srengenge miturut pesenan"
 ---
 
 ## Fitur

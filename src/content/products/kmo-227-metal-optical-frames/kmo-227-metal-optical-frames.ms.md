@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Mewah Unik KMO-227 | Pembekal Borong"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik asetat dan logam KMO-227 yang boleh disesuaikan. Konstruksi hibrid premium, MOQ 300, dan sokongan OEM/ODM penuh."
-seoKeywords: "bingkai optik logam asetat, pengeluar kacamata tersuai, bingkai optik logam borong, kilang kacamata China, bingkai optik OEM ODM, kacamata label peribadi mewah, pengeluaran kacamata butik premium, bingkai unisex boleh disesuaikan"
+seoTitle: "Pengilang Bingkai Optik Asetat Logam Segi Empat Bulat Tersuai | KMO-227"
+seoDescription: "Bingkai optik asetat segi empat bulat dengan tangkai logam nipis, disesuaikan dengan keperluan label peribadi anda sebagai model bahan campuran, 300 pasang/model."
+seoKeywords: "pengilang bingkai optik asetat logam, bingkai optik segi empat bulat OEM tersuai, bingkai asetat logam label peribadi, kilang bingkai optik asetat, pembekal bingkai tangkai logam, pembangunan bingkai asetat ODM, pengilang bingkai optik tersuai"
 ---
 
 ## Ciri-ciri Utama

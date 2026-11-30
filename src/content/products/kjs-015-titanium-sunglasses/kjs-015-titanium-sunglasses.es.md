@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Gafas de Sol Unisex de Titanio Audaces | Fabricante a Medida"
-seoDescription: "¿Buscas monturas a medida de titanio de grado aeroespacial? Asóciate con nuestra fábrica para una personalización OEM/ODM premium con placas iónicas resilientes y un MOQ de 300."
-seoKeywords: "fabricante de gafas de sol de titanio, OEM de gafas personalizadas, gafas de sol de titanio a medida, gafas de marcas independientes premium, producción de gafas CNC en China, fábrica de gafas de sol personalizadas, monturas de titanio de lujo al por mayor, gafas de sol de marca propia a medida"
+seoTitle: "Fabricante OEM de Gafas de Sol Navigator de Titanio | KJS-015"
+seoDescription: "Silueta navigator audaz en titanio con baño iónico. Lleva el modelo del desarrollo ODM a la producción con tu propia marca, desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, fábrica de gafas de sol navigator OEM, gafas de sol de titanio de marca privada, desarrollo de gafas navigator personalizadas, monturas de titanio audaces, fabricación de gafas de sol de titanio de lujo, producción de gafas de sol OEM/ODM"
 ---
 
 ## Características

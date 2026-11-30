@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Montature Ottiche in Metallo Classiche di Lusso | Fabbrica"
-seoDescription: "Migliora la tua linea a marchio privato con le nostre montature ottiche in metallo premium con cerniere 2+1. Personalizzazione OEM/ODM completa con MOQ di 300."
-seoKeywords: "produttore di montature ottiche in metallo, occhiali OEM personalizzati, occhiali private label di lusso, montature in metallo all'ingrosso, fabbrica cinese di occhiali su misura, fornitore di marchi premium, montature ottiche personalizzabili"
+seoTitle: "Produttore di montature ottiche private label | KMO-232"
+seoDescription: "Montature ottiche con aste sottili in metallo, prodotte per il vostro marchio con adattamento di dimensioni e calzata; minimo 300 paia/modello."
+seoKeywords: "montature ottiche, produttore di montature su misura, montature ottiche private label, montature ottiche OEM ODM, fornitore di montature ovali, produttore di occhiali su misura, fabbrica di montature ottiche"
 ---
 
 ## Caratteristiche

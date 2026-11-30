@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Monture Optique Rétro Acétate Mazzucchelli | Usine Custom"
-seoDescription: "Améliorez votre portefeuille de marque de distributeur avec les montures rétro KAO-344 en acétate Mazzucchelli. Dotées de charnières robustes 4+3 et d'un support OEM/ODM complet avec MOQ 300."
-seoKeywords: "montures en acétate Mazzucchelli, vente en gros montures optiques, fabricant de lunettes Chine, usine de lunettes Chine, marques de lunettes de luxe, lunettes en acétate marque propre, montures optiques personnalisables, production de lunettes sur mesure"
+seoTitle: "Usine ODM de montures optiques aviateur en acétate sur mesure | KAO-344"
+seoDescription: "Montures optiques aviateur à double pont en acétate Mazzucchelli. Adaptez forme de la face, pont et chaussant par développement ODM ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures aviateur en acétate écaille OEM, usine de montures aviateur sur mesure, montures aviateur en acétate en marque propre ODM, développement de montures aviateur rétro en acétate, personnalisation du chaussant des montures aviateur en acétate, fournisseur de montures aviateur Mazzucchelli"
 ---
 
 ## Caractéristiques

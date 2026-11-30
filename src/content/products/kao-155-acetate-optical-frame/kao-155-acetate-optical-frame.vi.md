@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Gọng kính axetat hoa văn cá tính | OEM/ODM"
-seoDescription: "Gọng kính quang học axetat Mazzucchelli hoa văn vàng hoặc xanh mòng két có bản lề 3 chấu và kích thước 51-18-140 mm. Tùy chỉnh kích thước và logo laser OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat hoa văn cá tính, gọng kính quang học OEM hoa văn vàng, gọng axetat Mazzucchelli xanh mòng két tùy chỉnh tại Trung Quốc, gọng kính quang học nhãn hiệu riêng cho nhà thiết kế, bán buôn kính axetat hoa văn, sản xuất gọng kính quang học với logo laser tùy chỉnh, gọng axetat bản lề nhiều chấu, nhà cung cấp kính axetat cho chuỗi cửa hàng kính"
+seoTitle: "Nhà sản xuất gọng kính cat-eye axetat Mazzucchelli | KAO-155"
+seoDescription: "Gọng kính quang học mắt mèo hếch với mặt trước axetat có hoa văn. Phát triển tổ hợp màu và kích thước gọng cho nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính cat-eye axetat, nhà sản xuất kính mắt theo yêu cầu, gọng kính cat-eye hếch góc, kính axetat nhãn hiệu riêng, gọng axetat Mazzucchelli, gọng kính quang học OEM ODM, gọng kính axetat có hoa văn"
 ---
 
 ## Đặc điểm

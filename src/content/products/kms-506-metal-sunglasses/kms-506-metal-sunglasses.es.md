@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Gafas de Sol Clásicas de Lujo de Metal | Fabricante a Medida"
-seoDescription: "Eleve su marca de distribuidor con nuestras gafas de sol de metal personalizadas con placcatura ionica. Bisagras de barrilete 2+1 premium, almohadillas de silicona y opciones de OEM/ODM con MOQ de 300 unidades."
-seoKeywords: "fabricante de gafas de sol de metal personalizadas, gafas de sol de metal con galvanoplastia iónica al por mayor, fábrica de gafas de montura de metal premium, proveedor de gafas de sol de metal de marca propia, fábrica de gafas de sol OEM ODM en China, gafas de sol de moda unisex personalizables, producción de gafas de montura de metal a medida, proveedor de gafas de sol premium de China"
+seoTitle: "Fábrica de OEM gafas de sol ovaladas finas de metal para marca propia | KMS-506"
+seoDescription: "Gafas de sol ovaladas finas en gunmetal brillante, oro rosa u oro claro. Elige el tinte de la lente y el color de tu línea de marca propia; 300 pares/modelo."
+seoKeywords: "gafas de sol ovaladas finas de metal, fabricante de gafas de sol de metal a medida, fábrica de gafas de sol de marca propia, gafas de sol de metal en oro rosa OEM, proveedor de gafas de sol OEM ODM, desarrollo de gafas de metal, fabricante de gafas de sol de metal brillante"
 ---
 
 ## Características

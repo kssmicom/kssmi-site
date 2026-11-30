@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Unisex Klasik KAS-349 | Produsen Kustom"
-seoDescription: "Tingkatake portofolio merek sampeyan nganggo kacamata hitam asetat unisex sing bisa disesuaikan. Kita nawarake produksi OEM/ODM premium, lensa nilon, lan hardware kustom kanthi MOQ 300."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, merek kacamata label pribadi, pabrik kacamata hitam China, kacamata hitam asetat bisa disesuaikan, grosir kacamata fesyen, pemasok kacamata khusus"
+seoTitle: "Pabrik OEM kacamata hitam asetat kothak oversize kanggo label pribadi | KAS-349"
+seoDescription: "Kacamata hitam kothak oversize saka asetat Mazzucchelli kanthi lensa nilon. Sampurnakake wangun pinggiran ndhuwur sing kandel lan finishing frame; minimal 300 pasang/model."
+seoKeywords: "kacamata hitam oversize asetat Mazzucchelli, produsen kacamata hitam kotak oversize, kacamata hitam asetat label pribadi OEM, pabrik kacamata hitam pinggiran ndhuwur kandel miturut pesenan, pengembangan ODM kacamata hitam asetat, supplier kacamata hitam lensa nilon, pengadaan frame kacamata hitam asetat"
 ---
 
 ## Fitur

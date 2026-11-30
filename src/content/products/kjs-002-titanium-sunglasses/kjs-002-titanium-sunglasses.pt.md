@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Luxo em Acetato e Titânio KJS-002 | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria com óculos de sol personalizados de acetato de luxo e titânio. Design híbrido premium, opções de lentes sob medida e MOQ de 300 peças."
-seoKeywords: "fabricante de óculos de sol de acetato e titânio, fornecedor de óculos de sol OEM personalizados, óculos de luxo marca própria, fábrica chinesa de óculos de sol premium, óculos de acetato personalizáveis, óculos de sol de titânio de luxo no atacado, produção de óculos sob medida na China"
+seoTitle: "Fabricante de óculos de sol quadrados de acetato e titânio sob medida | KJS-002"
+seoDescription: "Óculos de sol quadrados com frente em acetato, hastes em titânio e lentes de nylon; aperfeiçoamos perfil e cores para marca própria, desde 300 pares/modelo."
+seoKeywords: "óculos de sol quadrados de acetato e titânio, fabricante de óculos de sol quadrados sob medida, OEM de óculos de sol de marca própria com hastes em titânio, desenvolvimento ODM de óculos de sol quadrados, fábrica de óculos de sol de acetato e titânio com lentes de nylon, fornecimento de armações quadradas de acetato e titânio, fabrico de óculos híbridos sob medida"
 ---
 
 ## Características

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Cermin Mata Hitam Logam Klasik Mewah | Pengeluar Bespoke"
-seoDescription: "Rakan kongsi dengan pengeluar tersuai terkemuka untuk cermin mata hitam logam bersalut ion premium. Kami menawarkan penyesuaian OEM/ODM penuh untuk jenama mewah dengan MOQ 300 unit."
-seoKeywords: "pengeluar cermin mata hitam logam, cermin mata hitam OEM tersuai, label peribadi mewah eyewear, bingkai logam borong, kilang cermin mata China, pembekal cermin mata hitam logam premium, pengeluaran eyewear bespoke, pembuatan cermin mata China"
+seoTitle: "OEM Pengeluar cermin mata hitam logam aviator jambatan berganda tersuai | KMS-227"
+seoDescription: "Cermin mata hitam logam aviator jambatan berganda dengan kanta nilon. Pasukan ODM kami membawa depan aviator ini ke pengeluaran OEM untuk jenama anda. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam aviator, pengeluar cermin mata hitam, pengeluar cermin mata hitam tersuai, pengeluar cermin mata hitam label peribadi, cermin mata hitam logam tersuai, kilang cermin mata aviator jambatan berganda, pembuatan cermin mata OEM/ODM"
 ---
 
 ## Ciri-ciri Utama

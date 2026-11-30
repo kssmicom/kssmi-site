@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KJS-004 en Titane de Luxe | Fournisseur Premium"
-seoDescription: "Élevez le portefeuille de votre marque de distributeur avec des lunettes de soleil en titane de luxe personnalisables. Avec charnières 3+2 et placage ionique. MOQ 300."
-seoKeywords: "fabricant lunettes de soleil en titane, usine lunettes de luxe personnalisées, OEM lunettes titane Chine, fournisseur lunettes de soleil sur mesure, montures en titane marque de distributeur, vente en gros lunettes de soleil luxe Chine, production lunettes personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil géométriques en acétate et titane pour marque propre | KJS-004"
+seoDescription: "Lunettes de soleil géométriques à face marquée en acétate et branches en titane. Production selon vos spécifications pour marque propre ou OEM/ODM ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, fabricant de lunettes de soleil géométriques en acétate, lunettes de soleil personnalisées en acétate et titane, usine de lunettes au design géométrique, lunettes de soleil de marque privée OEM, fabricant de lunettes OEM/ODM, fournisseur de lunettes de soleil en acétate de luxe"
 ---
 
 ## Caractéristiques

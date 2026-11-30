@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Cermin Mata Hitam Asetat Fesyen Retro | Rakan Kongsi Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat retro KAS-304 yang boleh disesuaikan. Menampilkan asetat Mazzucchelli dan 300 MOQ untuk jenama fesyen global."
-seoKeywords: "pengilang cermin mata hitam asetat KAS-304, kacamata asetat OEM tersuai, kilang cermin mata hitam label peribadi mewah, bingkai asetat premium China, pembekal cermin mata hitam fesyen retro, pengeluaran kacamata tempahan China, borong cermin mata hitam asetat unisex, rakan kongsi kacamata fesyen boleh disesuaikan"
+seoTitle: "Pengilang OEM cermin mata hitam asetat segi empat sama retro tersuai | KAS-304"
+seoDescription: "Cermin mata hitam asetat segi empat retro dengan penjuru lembut daripada asetat Mazzucchelli. Pilih kepingan asetat dan sesuaikan saiz bingkai untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat segi empat tersuai, cermin mata hitam asetat retro OEM ODM, kilang cermin mata hitam asetat label peribadi, pembekal cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam asetat segi empat retro, cermin mata hitam asetat penjuru lembut OEM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

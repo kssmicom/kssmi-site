@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato Unissex Vintage Ousado KAS-124 | Fábrica Custom"
-seoDescription: "Seja parceiro de uma fábrica líder em óculos de sol de acetato vintage KAS-124. Oferecemos personalização OEM/ODM completa com um MOQ de 300 peças para marcas de moda de luxo."
-seoKeywords: "fabricante de óculos de sol de acetato, fábrica de óculos de sol OEM personalizada, óculos private label de luxo, armações de acetato vintage atacado, fornecedor chinês de óculos premium, produção de óculos de sol de acetato unissex, fabricante de óculos sob medida China, óculos de moda personalizáveis"
+seoTitle: "Fabricante OEM de óculos de sol de acetato com armação grossa sob medida | KAS-124"
+seoDescription: "Óculos de sol retangulares em acetato Mazzucchelli com armação profunda. Adapte as proporções da armação e o tom da lente para produção OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato com armação grossa, fábrica de óculos de sol retangulares de acetato, óculos de sol de acetato Mazzucchelli, óculos de sol retangulares marca própria OEM, óculos de sol de acetato OEM ODM, fornecedor de óculos de sol de acetato sob medida, fabricante de óculos de sol sob medida"
 ---
 
 ## Características

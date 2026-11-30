@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Klasik Retro KAS-305 | Produsen Kustom"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat klasik retro KAS-305 sing bisa dikustomisasi. Asetat Mazzucchelli premium, MOQ 300, lan dhukungan OEM/ODM."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, frame asetat Mazzucchelli grosir, produksi kacamata China, kacamata hitam label pribadi mewah, kacamata asetat sing bisa disesuaikan, pabrik kacamata kustom China, produsen kacamata hitam bespoke"
+seoTitle: "Pabrik OEM kacamata srengenge asetat mata kucing kanggo label pribadi | KAS-305"
+seoDescription: "Kacamata srengenge asetat mata kucing kanthi pojok njaba munggah saka Mazzucchelli. Wangun retro lan warna lensa bisa dikembangake kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat mata kucing miturut pesenan, kacamata srengenge asetat mata kucing OEM ODM, kacamata srengenge asetat mata kucing label pribadi, pabrik kacamata srengenge asetat Mazzucchelli, pemasok kacamata srengenge asetat mata kucing, kacamata srengenge mata kucing lensa nilon OEM, produsen kacamata srengenge asetat miturut pesenan"
 ---
 
 ## Fitur

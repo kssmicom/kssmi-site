@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-511 Sleek Retro Acetate Optical Frame | Bespoke Manufacturer"
-seoDescription: "Source custom Mazzucchelli acetate optical frames directly from China's premier manufacturer. Full OEM/ODM bespoke branding options supported with a 300 MOQ."
-seoKeywords: "acetate optical frames manufacturer, custom OEM optical frames, wholesale acetate eyewear, Chinese eyewear factory, premium private label eyewear, customizable unisex frames, bespoke optical frames supplier, China optical frame production"
+seoTitle: "Custom Clear Pink Acetate Optical Frames Manufacturer | KAO-511"
+seoDescription: "Translucent clear pink acetate optical frames with slim tapered temples and a lightweight build. Adapt colours and sizing for private label; 300 pairs/model."
+seoKeywords: "custom eyewear manufacturer, OEM ODM optical frames, private label acetate eyewear, Mazzucchelli acetate optical frames, translucent acetate optical frames manufacturer, clear pink acetate frame supplier, custom acetate frames OEM"
 ---
 
 ## Technical Features

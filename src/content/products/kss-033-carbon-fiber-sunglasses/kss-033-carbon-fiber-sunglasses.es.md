@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-033 Gafas de Sol de Lujo en Fibra de Carbono | Fabricante OEM"
-seoDescription: "Asóciese con un fabricante chino líder para las gafas de sol de lujo KSS-033 en fibra de carbono. Monturas aeroespaciales de alta resistencia con 200 MOQ y servicios OEM/ODM completos."
-seoKeywords: "fabricante de gafas de sol de fibra de carbono, gafas de sol OEM personalizadas, gafas de marca propia China, monturas de fibra de carbono al por mayor, proveedor de gafas de sol de lujo, fábrica de gafas de alta resistencia"
+seoTitle: "Fábrica de Gafas de sol cuadradas de frente plana en carbono a medida | KSS-033"
+seoDescription: "Gafas de sol cuadradas de frente plana en fibra de carbono; elige acabados mate, brillante o carbono forjado y el calce para marca privada, 200 pares/modelo."
+seoKeywords: "gafas de sol cuadradas de frente plana en carbono personalizadas, fabricante de gafas de sol cuadradas de frente plana en carbono, fábrica de gafas de sol de carbono, gafas de sol de frente plana de marca privada, proveedor OEM/ODM de gafas de sol de carbono, desarrollo de gafas de sol de carbono forjado, fabricante de gafas de sol de carbono personalizadas"
 ---
 
 ## Características

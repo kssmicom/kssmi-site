@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-018 Trendy Luxury Titanium Optical Frames | Custom Factory"
-seoDescription: "Elevate your private label portfolio with customizable KTO-018 titanium optical frames. Featuring 4+3 hinges and aerospace-grade titanium for 300 MOQ OEM."
-seoKeywords: "titanium optical frames manufacturer, custom titanium eyewear OEM, luxury private label optical frames, Chinese titanium eyewear factory, customizable titanium frames wholesale, bespoke eyewear production China, premium optical frames supplier, luxury eyewear brand partner"
+seoTitle: "Private Label Round Titanium Eyeglass Frames OEM Manufacturer | KTO-018"
+seoDescription: "Round titanium optical frames in two-tone colorways; adapt the rim width and color mix for OEM and private label production, 300 pairs/model minimum."
+seoKeywords: "round titanium optical frames, custom titanium optical frames manufacturer, private label titanium eyeglass frames, two-tone titanium spectacle frames, OEM ODM optical frame development, custom eyewear manufacturer, titanium optical frames factory"
 ---
 
 ## Technical Features

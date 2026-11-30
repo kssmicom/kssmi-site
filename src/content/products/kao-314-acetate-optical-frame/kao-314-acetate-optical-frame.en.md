@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-314 Bold Retro Acetate Optical Frames | Bespoke Manufacturer"
-seoDescription: "Partner with a premier factory for KAO-314 Bold Retro Acetate Optical Frames. Features Mazzucchelli acetate and 4+3 barrel hinges. Full OEM/ODM with 300 MOQ."
-seoKeywords: "acetate optical frames, custom optical eyewear, OEM optical frame manufacturer, China eyewear factory, luxury eyewear brands, wholesale acetate frames, bespoke eyewear production, eyewear ODM supplier"
+seoTitle: "Custom Bold Double-Bridge Acetate Frames Manufacturer | KAO-314"
+seoDescription: "Bold double-bridge acetate optical frames in Mazzucchelli, JIMEI or JINYU acetate; adapt colourways and frame sizing under OEM/ODM at 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, double-bridge acetate frames manufacturer, custom bold acetate eyeglass frames, private label acetate optical frames, acetate eyewear OEM factory, custom acetate colourways, China acetate optical frames supplier"
 ---
 
 ## Technical Features

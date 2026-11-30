@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Armações ópticas de acetato roxo-fumê | Fábrica OEM"
-seoDescription: "Armações de acetato Mazzucchelli roxo-fumê com dobradiças rebitadas de 7 segmentos. Medidas e logos a laser sob medida OEM/ODM; 100 pares/cor, 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato roxo-fumê, óculos OEM de acetato Mazzucchelli, armações ópticas com logotipo a laser personalizado, fábrica de armações ópticas de acetato na China, armações de marca própria para marcas boutique, óculos unissex de acetato no atacado, produção de armações ópticas com dobradiças rebitadas, armações ópticas ODM com medidas personalizadas"
+seoTitle: "Fabricante de armações retangulares de acetato sob medida | KAO-301"
+seoDescription: "Armações ópticas retangulares clássicas em acetato Mazzucchelli listrado com linha superior marcada. Adapte cores e dimensões para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações retangulares de acetato sob medida, armações de acetato listrado, armações ópticas de marca própria, armações de acetato Mazzucchelli, armações de acetato OEM ODM, óculos retangulares clássicos, fabricante de óculos sob medida"
 ---
 
 ## Características

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Cermin Mata Hitam Logam Tersuai Mewah | Pengeluar"
-seoDescription: "Mencari cermin mata mewah yang ditempah khas? Bekerjasama dengan kilang premium kami untuk cermin mata hitam logam yang anggun dengan penyaduran ion lanjutan. OEM/ODM bermula dari 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam logam mewah, cermin mata oem tersuai china, kilang bingkai logam tersuai, pembekal cermin mata hitam label peribadi, pengeluaran cermin mata butik borong"
+seoTitle: "Kilang OEM cermin mata hitam logam tanpa bingkai label peribadi | KJS-024"
+seoDescription: "Cermin mata hitam logam tanpa bingkai dengan tangkai berbentuk arca keemasan, dibangunkan melalui ODM untuk label peribadi yang mahukan reka bentuk arca, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam logam tanpa bingkai, cermin mata hitam tanpa bingkai OEM tersuai, kilang cermin mata hitam logam label peribadi, pembekal cermin mata hitam tanpa bingkai, pembangunan reka bentuk cermin mata hitam logam, cermin mata hitam tangkai berbentuk arca OEM, kilang cermin mata hitam logam tersuai"
 ---
 
 ## Ciri-ciri Utama

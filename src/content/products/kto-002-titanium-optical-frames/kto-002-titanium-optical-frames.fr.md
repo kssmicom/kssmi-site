@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Titane de Luxe KTO-002 | Fabricant Sur Mesure"
-seoDescription: "Associez-vous à une usine leader de lunettes en titane premium pour les montures KTO-002. Qualité de qualité aérospatiale avec personnalisation complète OEM/ODM et MOQ de 300 pour les marques mondiales."
-seoKeywords: "fabricant montures optiques titane, usine lunettes titane personnalisées, OEM montures optiques luxe Chine, vente en gros lunettes titane aérospatiale, production lunettes marque distributeur, fournisseur montures titane sur mesure, collection designer lunettes premium, usine de lunettes en titane en Chine"
+seoTitle: "Fabricant de montures optiques rondes en titane OEM/ODM | KTO-002"
+seoDescription: "Montures optiques rondes en titane à cerclage complet fin et finition ionique ; ajustez ajustement et finition pour votre marque, 300 paires/modèle."
+seoKeywords: "montures optiques rondes en titane personnalisées, fabricant de montures optiques rondes en titane, usine de montures de vue en titane OEM/ODM, montures optiques rondes en titane marque privée, production de lunettes en titane OEM/ODM, développement de lunettes rondes en titane, fournisseur de montures optiques en titane"
 ---
 
 ## Caractéristiques

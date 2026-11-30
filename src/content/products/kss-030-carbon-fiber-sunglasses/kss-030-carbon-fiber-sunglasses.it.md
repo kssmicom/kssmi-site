@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-030 Occhiali da Sole di Lusso in Fibra di Carbonio | Produttore OEM & ODM"
-seoDescription: "Il KSS-030 è una montatura in fibra di carbonio premium per marchi di occhiali di lusso. Personalizzazione OEM & ODM completa con 200 MOQ. Partner di una delle principali fabbriche di esportazione cinesi."
-seoKeywords: "produttore occhiali da sole in fibra di carbonio, occhiali da sole OEM personalizzati, occhiali private label Cina, montature in fibra di carbonio all'ingrosso, fornitore occhiali da sole di lusso, fabbrica montature in fibra di carbonio"
+seoTitle: "Produttore OEM di occhiali da sole quadrati con angoli arrotondati in fibra di carbonio private label | KSS-030"
+seoDescription: "Occhiali da sole quadrati dalle linee morbide in carbonio, fronte leggermente rialzata; adatta calzata e finitura al private label, 200 paia/modello."
+seoKeywords: "occhiali da sole quadrati morbidi in carbonio personalizzati, produttore di occhiali da sole quadrati in carbonio, fabbrica OEM di occhiali da sole in carbonio, occhiali da sole quadrati private label, fornitore OEM/ODM di occhiali in carbonio, sviluppo di occhiali da sole in carbonio, fabbrica di occhiali da sole quadrati in carbonio personalizzati"
 ---
 
 ## Caratteristiche

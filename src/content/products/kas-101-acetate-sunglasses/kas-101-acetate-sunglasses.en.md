@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Bold Fashion Acetate Sunglasses | Production Partner"
-seoDescription: "Elevate your luxury private label portfolio with customizable bold acetate sunglasses. We offer full OEM/ODM production and bespoke branding with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, fashion sunglasses OEM, premium eyewear supplier, bespoke acetate production"
+seoTitle: "Custom Bold Square Acetate Sunglasses OEM Factory | KAS-101"
+seoDescription: "Bold square acetate sunglasses with a thick clear front and nylon lenses. Adapt the chunky silhouette and lens colour to your design; 300 pairs/model."
+seoKeywords: "bold square acetate sunglasses manufacturer, Mazzucchelli acetate sunglasses OEM, custom thick rim square sunglasses, square acetate sunglasses factory, private label acetate sunglasses supplier, fashion square sunglasses ODM, custom acetate eyewear manufacturer"
 ---
 
 ## Technical Features

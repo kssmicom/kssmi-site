@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Logam Lelaki Mewah KMS-134 | Rakan Pengeluaran"
-seoDescription: "Bekerjasama dengan pengeluar tersuai utama untuk kacamata hitam logam mewah KMS-134. Reka bentuk jambatan berkembar struktur, MOQ 300, dan perkhidmatan OEM/ODM penuh tersedia."
-seoKeywords: "pengeluar kacamata hitam logam, kacamata logam tersuai OEM, kacamata hitam label peribadi mewah, borong bingkai logam China, kilang kacamata hitam lelaki premium, pengeluaran kacamata logam tempahan, pembekal kacamata hitam China, kacamata hitam jambatan berkembar boleh suai"
+seoTitle: "Pengilang cermin mata hitam aviator segi empat sama logam tersuai | KMS-134"
+seoDescription: "Kanta aviator segi empat sama dalam bingkai logam jambatan berganda lebar; sesuaikan lebar, kemasan logam dan warna kanta untuk label peribadi. MOQ 300 pasang/model."
+seoKeywords: "cermin mata hitam aviator segi empat sama logam, pengilang cermin mata hitam aviator tersuai, cermin mata hitam aviator jambatan berganda OEM, cermin mata hitam aviator logam label peribadi, kilang cermin mata hitam aviator logam, pengilang cermin mata hitam kanta nilon, pengeluaran cermin mata hitam OEM ODM"
 ---
 
 ## Ciri-ciri Utama

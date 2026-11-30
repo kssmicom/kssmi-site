@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Titanium Xa Xỉ KTO-023 | OEM"
-seoDescription: "Gọng kính cận titanium cao cấp được thiết kế cho các thương hiệu xa xỉ. Tùy chỉnh OEM/ODM đầy đủ, MOQ 300 chiếc và các tùy chọn logo theo yêu cầu cho các nhà thiết kế độc lập."
-seoKeywords: "nhà sản xuất gọng kính titanium, gọng kính cận OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán buôn gọng kính titanium, nhà máy kính mắt Trung Quốc, nhà cung cấp kính mắt cao cấp, OEM kính mắt titanium, tùy chỉnh gọng kính theo yêu cầu"
+seoTitle: "Nhà sản xuất gọng kính hình học titan theo yêu cầu | KTO-023"
+seoDescription: "Gọng kính cận hình học bằng titan với vành mảnh hình học; tỷ lệ vành và tông màu có thể phát triển cho dự án OEM, tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính cận hình học titan theo yêu cầu, nhà sản xuất gọng kính titan hình học, gọng kính hình học nhãn hiệu riêng, nhà cung cấp gọng kính cận titan OEM/ODM, nhà máy kính titan hình học, gọng kính titan góc cạnh theo yêu cầu, sản xuất gọng kính cận titan hình học theo yêu cầu"
 ---
 
 ## Đặc điểm

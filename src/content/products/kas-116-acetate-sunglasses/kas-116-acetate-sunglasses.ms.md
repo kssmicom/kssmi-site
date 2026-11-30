@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Uniseks Mewah KAS-116 | Pengilang Tersuai"
-seoDescription: "Tingkatkan koleksi cermin mata premium anda dengan cermin mata hitam asetat Mazzucchelli kami yang berani. Menawarkan penyesuaian OEM/ODM penuh yang dipesan lebih dahulu dan 300 MOQ yang boleh diakses."
-seoKeywords: "pengilang cermin mata hitam asetat, kilang cermin mata OEM tersuai, cermin mata hitam label peribadi mewah, bingkai asetat uniseks borong, pembekal cermin mata buatan khas China, pengeluaran cermin mata premium, OEM cermin mata hitam China, cermin mata asetat yang boleh disesuaikan"
+seoTitle: "Pengilang OEM cermin mata hitam asetat corak marmar hijau tersuai | KAS-116"
+seoDescription: "Cermin mata hitam asetat marmar hijau dengan bahagian hadapan berfaset dan tangkai lebar. Bangunkan warna marmar dan tona kanta nilon untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat marmar tersuai, cermin mata hitam asetat marmar hijau OEM ODM, cermin mata hitam asetat label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam asetat marmar hijau, cermin mata hitam asetat marmar kanta nilon OEM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

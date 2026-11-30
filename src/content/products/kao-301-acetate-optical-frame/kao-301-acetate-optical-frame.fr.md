@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Montures optiques en acétate violet fumé | Usine OEM"
-seoDescription: "Montures acétate Mazzucchelli violet fumé, charnières rivetées à 7 charnons. Tailles et logos laser sur mesure OEM/ODM ; 100 paires/coloris, 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate violet fumé, lunettes OEM en acétate Mazzucchelli, montures optiques avec logo laser personnalisé, usine de montures optiques en acétate en Chine, montures en marque propre pour marques boutique, lunettes unisexes en acétate en gros, production de montures optiques avec charnières rivetées, montures optiques ODM aux dimensions sur mesure"
+seoTitle: "Fabricant de montures rectangulaires en acétate sur mesure | KAO-301"
+seoDescription: "Montures optiques rectangulaires classiques en acétate Mazzucchelli rayé, ligne supérieure marquée. Adaptez couleurs et dimensions en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de montures rectangulaires en acétate sur mesure, montures en acétate rayé, montures optiques en marque propre, montures en acétate Mazzucchelli, montures en acétate OEM ODM, lunettes rectangulaires classiques, fabricant de lunettes sur mesure"
 ---
 
 ## Caractéristiques

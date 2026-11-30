@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Metal de Luxo KMS-139 | Fabricante sob Encomenda"
-seoDescription: "Eleve sua marca com os óculos de sol de metal de luxo KMS-139. Apresentando armações de grau aeroespacial e dobradiças de barril 2+1. MOQ de 300 com suporte total à personalização OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de metal, óculos de luxo personalizados OEM, fábrica de óculos de grau aeroespacial, óculos de metal de marca própria, parceiro de produção de óculos na China, fornecedor de óculos de moda sob medida, designer de armações de metal de alta qualidade, atacado de óculos de metal personalizáveis"
+seoTitle: "Fabricante de óculos de sol quadrados arredondados em metal sob medida | KMS-139"
+seoDescription: "Óculos de sol quadrados arredondados em metal, ponte torcida e lentes de náilon; a frente e o banho iônico podem ser adaptados à sua marca. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol, fabricante de óculos de sol personalizados, fabricante de óculos de sol de marca própria, óculos de sol de metal personalizados, fábrica de óculos de sol quadrados arredondados, fabricação de óculos OEM/ODM, fabricante de óculos personalizados"
 ---
 
 ## Características

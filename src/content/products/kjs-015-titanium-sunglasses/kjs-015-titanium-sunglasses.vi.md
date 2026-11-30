@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Kính mát Titanium Unisex táo bạo | Nhà sản xuất theo yêu cầu"
-seoDescription: "Tìm kiếm gọng kính titanium cấp hàng không vũ trụ tùy chỉnh? Hợp tác với nhà máy của chúng tôi để tùy chỉnh OEM/ODM cao cấp với lớp mạ ion đàn hồi và MOQ 300."
-seoKeywords: "nhà sản xuất kính mát titanium, kính mắt tùy chỉnh OEM, kính mát titanium tùy chỉnh, kính mắt thương hiệu độc lập cao cấp, sản xuất kính mắt CNC Trung Quốc, nhà máy kính mát tùy chỉnh, gọng titanium cao cấp bán buôn, kính mát nhãn hiệu riêng tùy chỉnh"
+seoTitle: "Nhà sản xuất OEM kính mát navigator titan | KJS-015"
+seoDescription: "Phom dáng navigator mạnh mẽ bằng titan với lớp mạ ion. Đưa mẫu từ phát triển ODM đến sản xuất dưới thương hiệu riêng, từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, nhà máy kính mát navigator OEM, kính mát titan nhãn hiệu riêng, phát triển kính navigator tùy chỉnh, gọng titan mạnh mẽ, sản xuất kính mát titan cao cấp, sản xuất kính mát OEM/ODM"
 ---
 
 ## Đặc điểm

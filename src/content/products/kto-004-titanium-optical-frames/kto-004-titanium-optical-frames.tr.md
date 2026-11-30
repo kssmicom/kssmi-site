@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-004 Lüks Titanyum ve Asetat Optik Çerçeveler | Toptan Tedarikçi"
-seoDescription: "İyon kaplama ve 3 varilli menteşelere sahip lüks titanyum ve asetate optik çerçeveler. Özel markalar için 300 adet MOQ ile tam OEM/ODM özelleştirme."
-seoKeywords: "titanyum optik çerçeveler, optik çerçeve üreticisi, Çinli gözlük üreticisi, lüks gözlük markaları, özel marka optik çerçeveler, özel gözlük üreticisi, titanyum gözlük fabrikası"
+seoTitle: "Siparişe Özel Yuvarlak Titanyum Asetat Optik Çerçeve OEM üreticisi | KTO-004"
+seoDescription: "Klasik asetat ön yüzlü, titanyum ve asetat yuvarlak optik çerçeveler; ön derinliği, uyumu ve renkleri özel markalı üretim için uyarlayın; model başına 300 çift."
+seoKeywords: "yuvarlak titanyum asetat optik çerçeveler, siparişe özel titanyum optik çerçeve üreticisi, özel markalı asetat gözlükler, OEM ODM optik çerçeve geliştirme, titanyum optik çerçeve tedarikçisi, siparişe özel gözlük üreticisi, asetat optik çerçeve fabrikası"
 ---
 
 ## Özellikler

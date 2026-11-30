@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques KTO-004 de Luxe en Titane et Acétate | Fournisseur en Gros"
-seoDescription: "Montures optiques de luxe en titane et acétate avec électroplacage ionique et charnières à 3 barillets. Personnalisation OEM/ODM complète pour les marques de distributeur avec un MOQ de 300 pièces."
-seoKeywords: "montures optiques titane, fabricant montures optiques, fabricant lunettes chinois, marques lunettes luxe, montures optiques marque distributeur, fabricant lunettes sur mesure, usine lunettes titane"
+seoTitle: "Fabricant de Montures optiques rondes en titane et acétate sur mesure OEM | KTO-004"
+seoDescription: "Montures optiques rondes en titane et acétate à face classique ; adaptez la profondeur de face, le chaussant et les coloris pour votre marque propre ; 300 paires/modèle."
+seoKeywords: "montures optiques rondes en titane et acétate, fabricant de montures optiques en titane sur mesure, lunettes en acétate en marque propre, développement de montures optiques OEM ODM, fournisseur de montures optiques en titane, fabricant de lunettes sur mesure, usine de montures optiques en acétate"
 ---
 
 ## Caractéristiques

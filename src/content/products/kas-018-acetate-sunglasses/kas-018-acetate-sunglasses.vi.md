@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat Unisex sang trọng KAS-018 | Nhà sản xuất tùy chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat sang trọng KAS-018. Gọng Mazzucchelli cao cấp với bản lề 3+2 chấu. OEM/ODM toàn diện với MOQ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt nhãn hiệu riêng sang trọng, kính mát tùy chỉnh Trung Quốc, gọng axetat KAS-018, bán sỉ kính mát thiết kế, xưởng kính mắt Trung Quốc, sản xuất kính mắt theo yêu cầu, kính mát có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất kính mát mắt mèo Mazzucchelli theo yêu cầu | KAS-018"
+seoDescription: "Kính mát mắt mèo bằng axetat Mazzucchelli dày, tròng nylon. Điều chỉnh hình dáng mặt trước và tông màu tròng theo nhãn riêng của bạn; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat Mazzucchelli, kính mát mắt mèo axetat theo yêu cầu, kính mát mắt mèo OEM, xưởng kính mát axetat nhãn riêng, nhà cung cấp kính mát mắt mèo unisex, phát triển ODM kính mát mắt mèo, nhà sản xuất kính axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

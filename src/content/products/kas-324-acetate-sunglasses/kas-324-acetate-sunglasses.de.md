@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-324 Klassische Unisex Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Partner eines führenden Herstellers für KAS-324 Acetat-Sonnenbrillen. Hochwertige Mazzucchelli-Rahmen mit 300er MOQ für unabhängige Designer-Boutiquen."
-seoKeywords: "Premium-Acetat-Sonnenbrillen, modische Acetat-Brillen, Brillen-OEM-Hersteller, Brillenfabrik China, Luxusbrillenmarken, Acetat-Rahmen Großhandel, anpassbare Sonnenbrillenproduktion, maßgeschneiderter Brillenhersteller"
+seoTitle: "OEM-Fabrik für quadratische Sonnenbrillen aus Mazzucchelli-Acetat | KAS-324"
+seoDescription: "Eckige, kräftige Sonnenbrillen aus Mazzucchelli-Acetat, bereit für die Private-Label-Produktion mit Ihrer abgestimmten Farbgebung; 300 Paar/Modell."
+seoKeywords: "eckige Sonnenbrillen aus Mazzucchelli-Acetat, individuelle eckige Acetat-Sonnenbrillen, Private-Label-Acetat-Sonnenbrillen, OEM-Fabrik für eckige Sonnenbrillen, individuelle Nylon-Sonnenbrillengläser, Acetat-Brillenlieferant, individuelle Acetat-Farbgebungen"
 ---
 
 ## Eigenschaften

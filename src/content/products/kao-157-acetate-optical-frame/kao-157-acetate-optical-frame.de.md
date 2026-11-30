@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Acetat-Fassungen mit Blauverlauf | Sonderfertigung"
-seoDescription: "Mazzucchelli-Acetatfassungen mit Blau-Violett-Verlauf, 3-teiligen Scharnieren und Maß 50-19-145 mm. OEM/ODM-Wunschmaße und Metalllogos; ab je 300 Paar/Modell."
-seoKeywords: "Hersteller von Acetat-Brillenfassungen mit Farbverlauf, blaue und violette OEM-Brillenfassungen, individuelle Mazzucchelli-Acetat-Brillen aus China, Eigenmarken-Fassungen für Modedesigner, Großhandel für transparent-violette Brillenfassungen, Acetat-Brillen mit individuellem Metalllogo, OEM-Brillenfassungen mit mehrteiligen Scharnieren, Acetat-Brillenfassungszulieferer für Boutiquen"
+seoTitle: "OEM-Hersteller quadratischer Acetatfassungen | KAO-157"
+seoDescription: "Quadratische Brillenfassungen mit gerader Oberlinie und Acetatfront mit Farbverlauf. Passen Sie Farbverlauf und Maße für die OEM-Produktion an; 300 Paar/Modell."
+seoKeywords: "quadratische Acetat-Brillenfassungen, Brillenhersteller nach Maß, optische Fassungen OEM ODM, Private-Label-Acetatbrillen, Mazzucchelli-Acetatfassungen, Hersteller quadratischer Brillenfassungen, Acetatfassungen im Farbverlauf"
 ---
 
 ## Eigenschaften

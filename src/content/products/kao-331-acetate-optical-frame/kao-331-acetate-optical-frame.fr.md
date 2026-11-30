@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Monture Optique Rétro Élégante en Acétate | Fournisseur Custom"
-seoDescription: "Vous recherchez des lunettes sur mesure ? Nos montures en acétate KAO-331 intègrent de l'acétate Mazzucchelli, JIMEI, JINYU, des charnières robustes et une personnalisation OEM/ODM complète. MOQ 300 pcs."
-seoKeywords: "montures optiques en acétate personnalisées, lunettes personnalisées en gros, fabricant de lunettes en acétate premium, montures optiques de marque propre, usine de lunettes en acétate en Chine, lunettes rétro personnalisables, montures optiques de créateur boutique, fournisseur de montures en acétate en Chine"
+seoTitle: "Fabricant de montures affirmées rectangulaires en acétate sur mesure | KAO-331"
+seoDescription: "Montures optiques rectangulaires épaisses en acétate Mazzucchelli, noires et miel. Développez proportions et teinte miel en OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques rectangulaires épaisses en acétate, montures de vue en acétate Mazzucchelli, fabricant de montures en acétate sur mesure, montures optiques en marque propre OEM, montures en acétate noires et miel, usine de lunettes en acétate, développement de montures épaisses"
 ---
 
 ## Caractéristiques

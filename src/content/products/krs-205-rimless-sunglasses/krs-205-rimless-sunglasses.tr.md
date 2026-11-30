@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-205 Lüks Çerçevesiz Metal Güneş Gözlüğü Toptan Tedarikçi | OEM"
-seoDescription: "Yüksek kaliteli KRS-205 lüks çerçevesiz metal güneş gözlükleri için lider bir Çinli ihracat üreticisiyle ortak olun. 300 MOQ ile OEM/ODM konusunda uzmanlaşmıştır. Şimdi sorgulayın!"
-seoKeywords: "çerçevesiz metal güneş gözlüğü üreticisi, toptan lüks gözlük Çin, özel çerçevesiz güneş gözlüğü OEM, özel marka güneş gözlüğü fabrikası, KRS-205 güneş gözlüğü tedarikçisi, ihracat kalitesinde çerçevesiz gözlük, ODM moda güneş gözlüğü Çin"
+seoTitle: "Özel Etiket Çerçevesiz Metal Güneş Gözlüğü Üreticisi | KRS-205"
+seoDescription: "Özel etiketiniz için üretim. Zincir bakla metal köprü ve premium metal saplı çerçevesiz güneş gözlükleri; OEM/ODM siparişlerde oturma ve naylon lens tonu uyarlanır, 300 çift/model."
+seoKeywords: "metal çerçevesiz güneş gözlüğü üreticisi, özel güneş gözlüğü OEM, özel etiket güneş gözlüğü fabrikası, çerçevesiz gözlük ODM tedarikçisi, naylon lensli güneş gözlüğü üreticisi, güneş gözlüğü oturma geliştirme, özel metal güneş gözlüğü üreticisi"
 ---
 ## Özellikler
 

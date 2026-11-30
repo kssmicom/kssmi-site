@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-005 Luxus-Carbon-Optikfassung | OEM-Hersteller"
-seoDescription: "Premium KSO-005 Carbon-Optikfassungen für globale Brillenmarken. Hochfeste Hybridkonstruktion mit Metallbügeln. 200 MOQ für OEM/ODM-Anpassung."
-seoKeywords: "Hersteller Carbon-Optikfassung, kundenspezifische OEM-Optikfassungen, Eigenmarken-Brillen China, Großhandel Carbonfassungen, Luxus-Optikfassungsfabrik, High-End-Brillen-OEM, Exportqualität Optikfassungen, Anbieter Carbonbrillen"
+seoTitle: "Hersteller Runder Brillenfassungen aus Kohlefaser nach Maß | KSO-005"
+seoDescription: "Runde Brillenfassungen aus Kohlefaser in Holzimitat-Optik mit schlanken Metallbügeln; Maserung und Passform passen wir Ihrem Private Label ab 200 Paar/Modell an."
+seoKeywords: "individuelle Brillenfassungen aus Kohlefaser, Hersteller runder Fassungen aus Kohlefaser, Fabrik für Kohlefaserfassungen in Holzimitat-Optik, Brillenfassungen als Private Label, Brillen aus Kohlefaser mit Metallbügeln, Lieferant für Brillenfassungen OEM ODM, individuelle runde Kohlefaserfassungen"
 ---
 
 ## Eigenschaften

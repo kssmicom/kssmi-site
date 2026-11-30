@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-015 Óculos de Sol Unissex de Luxo em Acetato | Fábrica Sob Medida"
-seoDescription: "Seja parceiro de um fabricante líder de óculos de sol de luxo em acetato. Oferecemos serviços OEM/ODM completos para marcas de moda premium com um MOQ flexível de 300 unidades."
-seoKeywords: "fabricante óculos de sol luxo acetato, fábrica óculos personalizados OEM, produção óculos acetato Mazzucchelli, fornecedor óculos premium China, produção óculos marca própria, armações acetato personalizáveis, atacado óculos luxo China, fabricante óculos sob medida"
+seoTitle: "Fabricante de óculos de sol redondos de acetato de marca própria | KAS-015"
+seoDescription: "Óculos de sol redondos tartaruga em acetato Mazzucchelli para coleções de marca própria: encomende a frente redonda na sua cor de acetato e tom de lente. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol redondos em acetato OEM, fábrica de óculos de sol redondos marca própria, fornecedor de óculos de sol tartaruga em acetato, óculos de sol redondos em acetato sob medida ODM, desenvolvimento OEM de óculos de sol redondos, produção de óculos de sol redondos"
 ---
 
 

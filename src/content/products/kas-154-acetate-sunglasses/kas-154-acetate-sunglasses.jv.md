@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-154 Kacamata Hitam Asetat Klasik Mewah | Mitra Produksi"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat KAS-154 sing bisa dikustomisasi. Bahan Mazzucchelli premium, engsel rivet 4+3, MOQ 300. Dhukungan OEM/ODM."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, pabrik kacamata asetat China, produksi kacamata hitam pesenan, pemasok kacamata premium China, kacamata hitam unisex bisa dikustomisasi, produsen kacamata butik"
+seoTitle: "Produsen OEM kacamata srengenge bunder saka asetat Mazzucchelli | KAS-154"
+seoDescription: "Kacamata hitam asetat bunder saka asetat Mazzucchelli, digawe kanggo label pribadi panjenengan kanthi ngarep bunder klasik lan gagang asetat, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat bunder, kacamata hitam asetat bunder OEM kustom, kacamata hitam bunder label pribadi, pabrik kacamata hitam asetat Mazzucchelli, kacamata hitam asetat bunder klasik, pangembangan desain kacamata hitam asetat, pemasok kacamata hitam kustom"
 ---
 
 ## Fitur

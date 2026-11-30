@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 Kính Mát Axetat Unisex Thời Thượng | Nhà Máy Tùy Chỉnh"
-seoDescription: "Kính mát axetat được chứng nhận Mazzucchelli, JIMEI, JINYU. OEM & ODM đầy đủ, tám phương pháp logo, MOQ 300 cái. Lý tưởng cho nhãn hiệu riêng và thương hiệu boutique."
-seoKeywords: "nhà sản xuất kính mát axetat, OEM kính mát axetat tùy chỉnh, nhãn hiệu riêng kính axetat, bán buôn kính mát axetat Trung Quốc, nhà máy kính axetat Trung Quốc, nhà cung cấp ODM kính boutique, kính mát axetat có thể tùy chỉnh, sản xuất kính mát thời trang theo yêu cầu"
+seoTitle: "Nhà máy OEM kính mát tròn bằng axetat Mazzucchelli | KAS-508"
+seoDescription: "Kính mát tròn bằng axetat Mazzucchelli, JIMEI hoặc JINYU; chúng tôi phát triển gọng tròn và càng mảnh cho nhãn riêng, tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát tròn axetat Mazzucchelli, nhà sản xuất kính mát tròn axetat, OEM kính mát axetat nhãn riêng, phát triển kính mát tròn theo yêu cầu, nhà máy kính mát axetat tròng nylon, sản xuất ODM kính mát axetat, tìm nguồn gọng kính mát tròn axetat"
 ---
 
 ## Đặc điểm

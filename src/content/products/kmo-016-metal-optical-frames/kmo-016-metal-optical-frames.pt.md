@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas KMO-016 de Metal e Acetato | Fábrica Custom"
-seoDescription: "Melhore a sua coleção de óculos com as armações híbridas KMO-016 de metal e acetato. Com dobradiças 4+3 e color-blocking. OEM/ODM personalizado com 300 MOQ."
-seoKeywords: "armações ópticas de metal e acetato, armações ópticas personalizadas, fabricante OEM de óculos, fábrica de armações ópticas da China, marcas de óculos de marca própria, armações ópticas por atacado, produção de óculos personalizável, armações de metal híbridas por atacado"
+seoTitle: "Fabricante ODM de Armações Ópticas Redondas de Metal e Acetato | KMO-016"
+seoDescription: "Armações ópticas redondas de metal com hastes em acetato em blocos de cor, produzidas segundo o seu briefing OEM em design híbrido, mínimo 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de metal e acetato, armações ópticas redondas OEM personalizadas, armações de metal e acetato de marca própria, fábrica de armações ópticas de metal e acetato, fornecedor de armações redondas de metal, desenvolvimento de armações ópticas híbridas, fabricante de armações de óculos personalizadas"
 ---
 ## Características
 

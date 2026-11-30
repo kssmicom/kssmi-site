@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Kính Mát Sợi Carbon Tùy Chỉnh | Nhà Cung Cấp OEM"
-seoDescription: "Kính mát sợi carbon cấp độ hàng không vũ trụ cao cấp từ nhà sản xuất xuất khẩu Trung Quốc với đầy đủ tùy chỉnh OEM/ODM và nhãn hiệu riêng bắt đầu từ 200 MOQ."
-seoKeywords: "nhà sản xuất kính mát sợi carbon, kính mát OEM tùy chỉnh, nhãn hiệu riêng kính mắt Trung Quốc, gọng sợi carbon bán buôn, xưởng kính mắt CNC, kính mát thể thao OEM, nhà cung cấp kính mát xa xỉ, kính mát chất lượng xuất khẩu"
+seoTitle: "Nhà sản xuất kính mát chữ nhật sợi carbon tùy chỉnh | KSS-011"
+seoDescription: "Kính mát chữ nhật sợi carbon với mặt trước dệt carbon mờ và tròng nylon; chọn màu tròng và độ vừa cho đơn OEM, với số lượng 200 cặp/mẫu."
+seoKeywords: "kính mát chữ nhật sợi carbon, nhà sản xuất kính mát sợi carbon tùy chỉnh, xưởng kính mát dệt carbon mờ, kính mát tròng nylon OEM, kính mát chữ nhật nhãn riêng, phát triển kính mát sợi carbon OEM ODM, nhà cung cấp kính mát sợi carbon gọng đầy đủ"
 ---
 
 ## Đặc điểm

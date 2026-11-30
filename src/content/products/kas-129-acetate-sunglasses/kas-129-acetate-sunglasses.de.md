@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Kühne Luxus-Acetat-Sonnenbrille | Custom-Lieferant"
-seoDescription: "Partner eines führenden Herstellers für kühne Acetat-Sonnenbrillen. Spezialisiert auf Luxus-OEM/ODM für Eigenmarken mit 300 MOQ. Eigene Logos."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, Custom OEM Sonnenbrillen, Luxus Eigenmarken-Brillen, Acetat-Rahmen Großhandel, China Premium Brillenfabrik, anpassbare Unisex Sonnenbrillen, maßgeschneiderte Brillenproduktion, China Brillenlieferant"
+seoTitle: "OEM-Hersteller spitzer Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat | KAS-129"
+seoDescription: "Spitze Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat mit ansteigender Brauenlinie; die skulptierte Front wird für Private Label angepasst. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Cat-Eye-Acetat-Sonnenbrillen, Hersteller spitzer Cat-Eye-Sonnenbrillen, spitze Cat-Eye-Sonnenbrillen aus Acetat OEM, Fabrik für Acetat-Sonnenbrillen nach Maß, Cat-Eye-Sonnenbrillen Private Label ODM, Anpassung der Acetat-Front, Lieferant von Sonnenbrillen mit Nylonlinsen"
 ---
 
 ## Eigenschaften

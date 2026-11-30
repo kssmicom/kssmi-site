@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Unique Trendy Luxury Titanium Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier KSSMI factory for premium KTS-020 titanium sunglasses. Full OEM/ODM customization supported for high-end luxury brands at 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Chinese titanium eyewear factory, premium sunglasses supplier, bespoke titanium frames, China eyewear production, wholesale luxury sunglasses"
+seoTitle: "Custom Round Titanium Sunglasses OEM Manufacturer | KTS-020"
+seoDescription: "Round titanium sunglasses with a slim, unisex rim and temple in premium titanium, produced to OEM specification with nylon lens selection; 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, custom round titanium sunglasses, private label titanium sunglasses, OEM titanium sunglasses factory, ODM titanium eyewear production, bespoke round titanium sunglasses, titanium eyewear manufacturer"
 ---
 
 ## Technical Features

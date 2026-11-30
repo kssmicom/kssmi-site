@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-126 Bold Fashion Acetate Sunglasses | Custom Manufacturer"
-seoDescription: "Partner with a premier custom manufacturer for bold acetate sunglasses. Featuring Mazzucchelli acetate and 3+2 hinges, we offer OEM/ODM with a low 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Chinese acetate frames supplier, bespoke sunglasses factory, wholesale fashion eyewear, premium brand production partner, customizable unisex sunglasses"
+seoTitle: "Custom Soft Rectangle Acetate Sunglasses OEM Factory | KAS-126"
+seoDescription: "Soft rectangular thick-rim acetate sunglasses in Mazzucchelli or JIMEI acetate; adapt the deep rim profile for private-label OEM production. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses, soft rectangle acetate sunglasses, thick-rim acetate sunglasses manufacturer, custom acetate sunglasses OEM factory, private label acetate sunglasses manufacturer, acetate frame profile development, nylon lens sunglasses OEM"
 ---
 
 ## Technical Features

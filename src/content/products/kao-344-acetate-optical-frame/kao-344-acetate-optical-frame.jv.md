@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Frame Optik Asetat Mazzucchelli Retro | Pabrik Kustom"
-seoDescription: "Unggahake portofolio label pribadi sampeyan nganggo frame asetat Mazzucchelli retro KAO-344. Fitur engsel 4+3 barel sing kuat lan dhukungan OEM/ODM lengkap kanthi MOQ 300."
-seoKeywords: "frame asetat Mazzucchelli, grosir frame optik, produsen kacamata China, pabrik kacamata China, merek kacamata mewah, kacamata asetat label pribadi, frame optik bisa dikustomisasi, produksi kacamata kustom"
+seoTitle: "Pabrik ODM Bingkai Optik Asetat Aviator Pesenan | KAO-344"
+seoDescription: "Bingkai optik aviator kreteg dobel saka asetat Mazzucchelli. Atur wangun ngarep, kreteg lan pas liwat pangembangan ODM; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, bingkai aviator asetat motif bulus OEM, pabrik bingkai kacamata aviator pesenan, bingkai aviator asetat label pribadi ODM, pangembangan bingkai aviator asetat retro, kustomisasi pas bingkai aviator asetat, panyedhiya bingkai aviator Mazzucchelli"
 ---
 
 ## Fitur

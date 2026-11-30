@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-327 Şık Asetat Optik Çerçeveler | Özel Tasarım Üreticisi"
-seoDescription: "Birinci sınıf asetat optik çerçeveler için lider bir özel tasarım üreticisiyle ortak olun. Tam OEM/ODM markalama, 3+2 perçinli menteşeler ve esnek 300 adet MOQ destekliyoruz."
-seoKeywords: "şık asetat optik çerçeveler, özel asetat optik çerçeve üreticisi, toptan asetat optik çerçeveler, Çin premium gözlük fabrikası, kişiye özel asetat gözlük tedarikçisi, özel marka optik çerçeve üretimi, özelleştirilebilir unisex gözlükler, gözlük markası özel üretimi"
+seoTitle: "Özel Markalı Yuvarlatılmış Kare Asetat Çerçeveler OEM fabrikası | KAO-327"
+seoDescription: "Kaplumbağa desenli yuvarlatılmış kare Mazzucchelli asetat optik çerçeveler. Kaplumbağa renginin derinliğini ve ölçüleri OEM/ODM kapsamında geliştirin; 300 çift/model."
+seoKeywords: "yuvarlatılmış kare asetat optik çerçeveler, Mazzucchelli asetat optik çerçeveler, özel üretim asetat çerçeve üreticisi, özel etiket optik çerçeve ODM, kaplumbağa desenli asetat çerçeveler, asetat gözlük fabrikası, asetat renk tonu geliştirme"
 ---
 
 ## Özellikler

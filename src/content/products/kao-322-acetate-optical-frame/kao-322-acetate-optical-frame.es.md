@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato Clásica Retro KAO-322 | Fabricante a Medida"
-seoDescription: "Eleve su marca propia con las monturas ópticas de acetato premium KAO-322. Cuenta con bisagras de 4+3 barriles y materiales Mazzucchelli. OEM/ODM completo y MOQ de 300."
-seoKeywords: "monturas ópticas de acetato, gafas de moda, fabricante de gafas, fábrica china de monturas de acetato, gafas de marca propia de lujo, monturas ópticas al por mayor, producción de monturas de acetato personalizadas, proveedor de gafas a medida"
+seoTitle: "Fábrica OEM de monturas rectangulares de acetato a medida | KAO-322"
+seoDescription: "Monturas ópticas rectangulares oliva con frente plana de acetato Mazzucchelli. Adapta dimensiones y coloraciones para programas OEM u ODM; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas rectangulares de acetato personalizadas, monturas de acetato con frente plana OEM, fábrica de monturas de vista de marca privada ODM, proveedor de monturas ópticas de acetato oliva, dimensiones de montura de acetato personalizadas, desarrollo de gafas rectangulares"
 ---
 
 ## Características

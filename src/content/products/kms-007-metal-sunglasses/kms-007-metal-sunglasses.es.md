@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Híbridas de Metal KMS-007 | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con gafas de sol híbridas de metal personalizables. Acabados de acetato de alta calidad, bisagras de resorte y MOQ de 300 para marcas premium."
-seoKeywords: "fabricante gafas de sol metal híbrido, producción gafas personalizadas China, gafas de sol marca propia lujo, proveedor gafas metal al por mayor, monturas metal acetato a medida, gafas de sol personalizables OEM, fábrica gafas premium China, gafas de sol metal alta gama"
+seoTitle: "Fábrica OEM Gafas de Sol Redondas Acetato Marca Privada | KMS-007"
+seoDescription: "Gafas de sol redondas de acetato con varillas metálicas finas y lentes AC o de nailon; 300 pares/modelo, con color y calce desarrollados para su marca."
+seoKeywords: "fabricante de gafas de sol redondas de acetato a medida, gafas de sol de acetato con varillas metálicas, fábrica de gafas de sol de marca privada, proveedor de gafas de sol OEM ODM, fabricante de gafas de sol con lentes AC, gafas de sol de acetato a medida, gafas de sol redondas de acetato blanco"
 ---
 
 ## Características

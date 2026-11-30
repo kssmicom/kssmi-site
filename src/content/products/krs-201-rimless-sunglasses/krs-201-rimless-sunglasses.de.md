@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-201 Luxus Rimless Metall-Sonnenbrille | Großhandel Lieferant"
-seoDescription: "Beziehen Sie hochwertige KRS-201 Rimless Metall-Sonnenbrillen von einer führenden chinesischen Exportfabrik. Hochleistungs-Nylongläser, 300 MOQ und voller OEM/ODM-Markensupport."
-seoKeywords: "Rimless-Sonnenbrille Hersteller, Großhandel Metall-Sonnenbrillen, individuelle OEM-Brillen China, Eigenmarken Rimless-Sonnenbrillen, Luxusbrillen-Fabrik, 300 MOQ Sonnenbrillen, B2B-Brillenlieferant, Nylonglas-Sonnenbrille OEM"
+seoTitle: "Hersteller von OEM rechteckige rahmenlose Sonnenbrillen nach Maß | KRS-201"
+seoDescription: "Rechteckige rahmenlose Sonnenbrillen mit schmalem Goldsteg und Verlaufsgläsern in vier Tönen. Entwickeln Sie Ihre Glaspalette für die OEM-Produktion, 300 Paar/Modell."
+seoKeywords: "Hersteller rahmenloser Metall-Sonnenbrillen, rechteckige rahmenlose Sonnenbrillen, rahmenlose Sonnenbrillen individuell OEM, Verlaufsgläser-Sonnenbrillen für Eigenmarken, Sonnenbrillen-Fabrik OEM ODM, Lieferant individueller Metall-Sonnenbrillen, Entwicklung rahmenloser Metallbrillen"
 ---
 
 ## Eigenschaften

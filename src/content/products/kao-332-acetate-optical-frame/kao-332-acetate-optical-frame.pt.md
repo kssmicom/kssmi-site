@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato Retrô Clássica KAO-332 | Fornecedor Atacadista"
-seoDescription: "Eleve sua coleção de marca própria com as armações ópticas de acetato premium KAO-332. Acetato Mazzucchelli personalizado, dobradiças de rebite 3+2, suporte OEM/ODM e MOQ de 300 pçs."
-seoKeywords: "armações ópticas de acetato, fabricante de óculos personalizados, armações ópticas de marca própria, óculos de acetato Mazzucchelli, fábrica de óculos chinesa, armações unissex por atacado, fornecedor de armação óptica sob medida"
+seoTitle: "Fabricante de armações ópticas quadradas de acetato sob medida | KAO-332"
+seoDescription: "Armações ópticas quadradas e espessas de acetato Mazzucchelli, e chapas bicolores, produzidas no seu tamanho sob marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações ópticas quadradas de acetato OEM, armações oftálmicas de acetato de marca própria, desenvolvimento de armações de acetato bicolor, fábrica de armações ópticas de acetato sob medida, personalização de tamanho de armação de acetato, fornecedor de armações ópticas de acetato OEM"
 ---
 
 ## Características

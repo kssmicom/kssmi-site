@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Fesyen Berani KAS-103 | Kilang Custom China"
-seoDescription: "Rakan kongsi dengan kilang tersuai kami untuk cermin mata hitam asetat berani KAS-103. Menampilkan corak Mazzucchelli premium dan engsel 3+2. OEM/ODM profesional dengan 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear label peribadi mewah, bingkai asetat borong, kilang eyewear China, cermin mata hitam fesyen berani OEM, pembekal eyewear premium, pengeluaran asetat tempahan"
+seoTitle: "Pengeluar cermin mata hitam asetat kotak tersuai | KAS-103"
+seoDescription: "Cermin mata hitam segi empat tepat daripada asetat Mazzucchelli dengan corak kotak-kotak; pembangunan warna ODM mengikut keperluan anda. 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat Mazzucchelli, pengeluar cermin mata hitam asetat bercorak kotak, cermin mata hitam asetat segi empat OEM, kilang cermin mata hitam asetat tersuai, cermin mata hitam asetat label peribadi ODM, pembekal pembangunan warna asetat, pembangunan cermin mata hitam kanta nilon"
 ---
 
 ## Ciri-ciri Utama

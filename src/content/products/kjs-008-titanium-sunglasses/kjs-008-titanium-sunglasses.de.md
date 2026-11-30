@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Luxus-Titan-Sonnenbrillen | OEM Custom Hersteller"
-seoDescription: "Werten Sie Ihre maßgeschneiderten Kollektionen mit unseren ultraleichten Titan-Sonnenbrillen auf. Mit Premium-Nylon-Linsen, Ionenplattierung und OEM-Individualisierung ab 300 MOQ."
-seoKeywords: "Titan-Sonnenbrillen Hersteller, individuelle OEM-Sonnenbrillen, Luxus-Modebrillen, Großhandel Titanrahmen, chinesische Premium-Brillenfabrik, anpassbarer Sonnenbrillen-Lieferant, China Brillenproduktion"
+seoTitle: "Hersteller für Titan-Piloten-Sonnenbrillen mit gerader Oberkante nach Maß | KJS-008"
+seoDescription: "Aviator-Sonnenbrillen mit gerader Front aus Titan, Nylonlinsen und Ionenplattierung in Gold oder Silber; wir passen die Frontleiste fürs Private Label an. 300 Paar/Modell."
+seoKeywords: "Titan-Aviator-Sonnenbrillen mit gerader Front, Hersteller kundenspezifischer Titan-Sonnenbrillen, Titan-Sonnenbrillen Private Label OEM, Entwicklung von Aviator-Sonnenbrillen mit gerader Front, Sonnenbrillenfabrik aus Titan mit Nylonlinsen, Beschaffung von Aviator-Titanfassungen, kundenspezifische Titan-Sonnenbrillenfertigung"
 ---
 
 ## Eigenschaften

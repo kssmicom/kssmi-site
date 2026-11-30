@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Occhiali da Sole Classici di Lusso in Metallo | Produttore su Misura"
-seoDescription: "Collabora con un produttore leader di occhiali personalizzati per occhiali da sole in metallo con placcatura ionica premium. Offriamo personalizzazione OEM/ODM completa per marchi di lusso con un MOQ di 300 pezzi."
-seoKeywords: "produttore occhiali da sole in metallo, occhiali da sole OEM personalizzati, occhiali private label di lusso, montature in metallo all'ingrosso, fabbrica occhiali cinese, fornitore occhiali da sole in metallo premium, produzione occhiali su misura, produzione occhiali Cina"
+seoTitle: "OEM Produttore occhiali da sole aviator in metallo, doppio ponte su misura | KMS-227"
+seoDescription: "Occhiali da sole aviator in metallo con doppio ponte e lenti in nylon; la squadra ODM li porta in produzione OEM per il vostro marchio. 300 paia/modello."
+seoKeywords: "produttore occhiali da sole aviator, produttore di occhiali da sole, produttore occhiali da sole su ordinazione, produttore occhiali da sole private label, occhiali da sole in metallo personalizzati, fabbrica occhiali aviator doppio ponte, produzione occhiali OEM/ODM"
 ---
 
 ## Caratteristiche

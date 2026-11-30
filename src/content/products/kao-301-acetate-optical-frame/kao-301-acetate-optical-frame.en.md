@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Smoky Purple Acetate Optical Frames | OEM Factory"
-seoDescription: "Smoky-purple Mazzucchelli acetate optical frames feature 7-barrel rivet hinges. OEM/ODM custom sizing and laser logos; 300 pairs/model, 100 pairs/color."
-seoKeywords: "smoky purple acetate optical frames manufacturer, OEM Mazzucchelli acetate eyewear, custom laser logo optical frames, China acetate optical frame factory, private label frames for boutique brands, wholesale unisex acetate eyewear, rivet hinge optical frame production, ODM custom size optical frames"
+seoTitle: "Custom Rectangular Acetate Eyeglass Frames Manufacturer | KAO-301"
+seoDescription: "Classic rectangular optical frames in striped Mazzucchelli acetate with a defined browline. Adapt the colourway and dimensions for private label; 300 pairs/model."
+seoKeywords: "custom rectangular acetate frames manufacturer, striped acetate eyeglass frames, private label optical frames, Mazzucchelli acetate frames, OEM ODM acetate frames, classic rectangular eyeglasses, custom eyewear manufacturer"
 ---
 
 ## Technical Features

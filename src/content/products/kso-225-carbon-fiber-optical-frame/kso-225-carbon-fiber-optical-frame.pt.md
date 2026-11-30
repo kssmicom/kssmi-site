@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Armação Óptica Fibra de Carbono Mogno Luxo | OEM"
-seoDescription: "Parceria com um fabricante chinês líder para armações ópticas KSO-225 de fibra de carbono com grão de mogno. Serviços OEM/ODM especialistas com MOQ 200."
-seoKeywords: "fabricante de armações ópticas de fibra de carbono, óculos de mogno personalizados, fábrica de armações ópticas OEM China, atacado de armações de luxo"
+seoTitle: "Fábrica de OEM armações ópticas redondas de fibra de carbono com efeito madeira sob medida | KSO-225"
+seoDescription: "Armações ópticas redondas de fibra de carbono com frente em veio de mogno e hastes de titânio; adapte acabamento e ajuste para marca própria, desde 200 pares/modelo."
+seoKeywords: "armações ópticas redondas de fibra de carbono, fabricante de armações de fibra de carbono sob medida, armações de fibra de carbono com veio de mogno, fábrica de armações ópticas com hastes de titânio, armações ópticas redondas marca própria, desenvolvimento de óculos de fibra de carbono OEM ODM, fornecedor de armações de fibra de carbono mogno"
 ---
 
 ## Características Técnicas

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Lujo de Acetato y Titanio KJS-001 | Socio de Producción"
-seoDescription: "Eleve su marca con gafas de sol personalizadas de acetato y titanio premium. Ofrecemos personalización completa OEM/ODM y branding a la medida con un MOQ bajo de 300 unidades por modelo."
-seoKeywords: "gafas de sol de titanio personalizadas, fabricante de gafas de sol de acetato y titanio, gafas de marca propia de lujo, fábrica de gafas china, gafas de sol de lujo al por mayor, gafas de sol personalizables OEM, monturas de titanio a medida"
+seoTitle: "Fábrica OEM de gafas de sol ojo de gato de acetato y titanio para marca propia | KJS-001"
+seoDescription: "Gafas de sol ojo de gato con frontal de acetato, patillas de titanio y acabado iónico; adaptamos perfil alto y lentes de nailon para OEM, mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol ojo de gato de acetato y titanio, fabricante de gafas de sol ojo de gato a medida, OEM de gafas de sol de marca privada con patillas de titanio, desarrollo ODM de gafas de sol ojo de gato, proveedor de gafas de sol de acetato y titanio con lentes de nailon, abastecimiento de monturas ojo de gato con patillas de titanio, fabricación de gafas de acetato y titanio a medida"
 ---
 
 ## Características

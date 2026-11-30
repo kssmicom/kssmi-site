@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-347 Stylish Retro Acetate Optical Frame | Wholesale Supplier"
-seoDescription: "Bespoke KAO-347 acetate optical frames featuring premium spring hinges and Mazzucchelli acetate. Full OEM/ODM branding customization with a low 300 PCS MOQ."
-seoKeywords: "acetate optical frames manufacturer, custom OEM optical frames, bespoke acetate eyewear, Chinese eyewear factory, luxury private label eyewear, wholesale custom eyeglasses, premium acetate frames supplier, customizable glasses production"
+seoTitle: "Custom Rectangular Acetate Optical Frames Manufacturer | KAO-347"
+seoDescription: "Rectangular Mazzucchelli acetate frames in Black, Havana and Clear Grey. Develop the profile as a private-label style; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, rectangular acetate frames OEM, custom rectangular eyeglass frames factory, private label rectangular acetate frames, clear grey acetate frame development, rectangular frame size customization, Mazzucchelli acetate frames supplier"
 ---
 
 ## Technical Features

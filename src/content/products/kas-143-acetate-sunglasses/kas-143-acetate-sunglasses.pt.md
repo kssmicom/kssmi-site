@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Óculos de Sol de Acetato Vintage de Luxo | Parceiro de Produção"
-seoDescription: "Seja parceiro de uma fábrica de excelência para óculos de sol de acetato vintage de luxo KAS-143. Oferecemos personalização completa OEM/ODM e MOQ de 300 peças para marcas de moda premium."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos OEM personalizados, casas de moda de luxo, fábrica de óculos de sol na China, produção de óculos sob medida, armações de acetato no atacado, acetato Mazzucchelli premium, fornecedor de óculos de moda"
+seoTitle: "Fabricante de óculos de sol retangulares de acetato sob medida | KAS-143"
+seoDescription: "Óculos de sol retangulares vintage em acetato Mazzucchelli com ponte dupla. Adapte proporções e cores da frente para produção ODM de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato personalizados, óculos de sol retangulares de acetato OEM, fábrica de óculos de sol de acetato Mazzucchelli, óculos de sol de acetato de marca própria, fornecedor de óculos de sol vintage de acetato, desenvolvimento de óculos de sol de acetato ODM, fábrica de óculos de sol de acetato OEM"
 ---
 
 ## Características

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Bingkai Optik Asetat Retro Bergaya | Pembekal Kustom"
-seoDescription: "Mencari kacamata kustom? Bingkai optik asetat KAO-331 kami menggunakan asetat Mazzucchelli, JIMEI, JINYU, engsel kukuh dan penyesuaian OEM/ODM penuh. MOQ 300 unit."
-seoKeywords: "bingkai optik asetat kustom, cermin mata kustom borong, pengeluar kacamata asetat premium, bingkai optik label peribadi, kilang kacamata asetat China, cermin mata retro kustom, bingkai optik pereka butik, pembekal bingkai asetat China"
+seoTitle: "Pengilang bingkai optik segi empat tepat tebal asetat tersuai | KAO-331"
+seoDescription: "Bingkai optik segi empat tepat tebal daripada asetat Mazzucchelli dalam warna hitam dan madu. Bangunkan perkadaran dan warna madu melalui OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik segi empat tepat tebal asetat, bingkai cermin mata asetat Mazzucchelli, pengilang bingkai asetat tersuai, bingkai optik label peribadi OEM, bingkai asetat hitam dan madu, kilang cermin mata asetat, pembangunan bingkai tebal"
 ---
 
 ## Ciri-ciri Utama

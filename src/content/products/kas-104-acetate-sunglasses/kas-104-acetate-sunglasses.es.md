@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Gafas de Sol de Acetato Premium Audaces | Fábrica Custom"
-seoDescription: "Asóciese con un fabricante líder para gafas de sol premium de acetato Mazzucchelli. KAS-104 ofrece personalización completa OEM/ODM con un MOQ profesional de 300 unidades."
-seoKeywords: "fabricante de gafas de acetato Mazzucchelli, gafas de sol OEM personalizadas, fábrica de gafas de marca propia China, proveedor mayorista de gafas de sol de moda, producción de gafas de diseño personalizables, fabricante chino de gafas premium, proveedor de monturas de acetato a medida, gafas de sol OEM ODM"
+seoTitle: "Fabricante de gafas de sol cat-eye de acetato de marca propia | KAS-104"
+seoDescription: "Gafas de sol cat-eye finas de acetato Mazzucchelli con lentes de nylon; adaptamos el perfil y el color para producción de marca privada. 300 pares/modelo."
+seoKeywords: "gafas de sol cat-eye de acetato Mazzucchelli, fabricante de gafas de sol cat-eye finas, gafas de sol cat-eye OEM de marca privada, fábrica de gafas de sol de acetato personalizadas, desarrollo ODM de gafas de sol de acetato, proveedor de gafas de sol con lentes de nylon, búsqueda de monturas de acetato"
 ---
 
 ## Características

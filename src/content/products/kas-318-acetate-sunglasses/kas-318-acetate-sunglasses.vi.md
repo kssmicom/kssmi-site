@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat thời trang xu hướng KAS-318 | Nhà cung cấp bán sỉ"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat thời trang tùy chỉnh KAS-318. Gọng Mazzucchelli cao cấp, MOQ 300 và sự linh hoạt OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, gọng axetat bán sỉ, nhà máy kính mắt Trung Quốc, kính mát thời trang OEM, nhà cung cấp kính mắt cao cấp, sản xuất kính mắt tùy chỉnh"
+seoTitle: "Xưởng OEM kính mát axetat hình học nhãn hiệu riêng | KAS-318"
+seoDescription: "Kính mát hình học bằng axetat Mazzucchelli. Phát triển thiết kế viền vát cạnh và màu tròng cho sản xuất nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát hình học axetat, kính mát hình học axetat theo yêu cầu OEM, kính mát hình học axetat Mazzucchelli, xưởng kính mát hình học nhãn riêng, phát triển kính mát axetat OEM ODM, điều chỉnh thiết kế kính mát axetat, nhà cung cấp kính axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

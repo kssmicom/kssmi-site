@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures de Lunettes en Acétate de Luxe KAO-342 | Fabricant sur Mesure"
-seoDescription: "Vous cherchez une fabrication sur mesure de montures optiques en acétate ? Nous proposons des montures personnalisables en acétate Mazzucchelli, JIMEI, JINYU avec support B2B OEM/ODM complet et un faible MOQ de 300 pièces."
-seoKeywords: "fabricant de montures optiques en acétate, montures optiques OEM personnalisées, lunettes de marque privée de luxe, montures en acétate en gros, usine chinoise de lunettes en acétate, fournisseur de lunettes personnalisables, fabrication de montures optiques sur mesure, fabricant de lunettes en Chine"
+seoTitle: "Fabricant de Montures Optiques Fleuries en Acétate sur mesure | KAO-342"
+seoDescription: "Montures en acétate Mazzucchelli, floral vert ou écaille noire, à branches contrastées. Adaptez le modèle en marque privée ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures fleuries bicolores en acétate OEM, usine de montures en acétate personnalisées, montures optiques en acétate marque privée, développement de montures fleuries en acétate, personnalisation des tailles de montures en acétate, fournisseur de lunettes en acétate Mazzucchelli"
 ---
 
 ## Caractéristiques

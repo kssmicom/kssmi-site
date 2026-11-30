@@ -48,9 +48,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-501 Frame Optik Asetat Retro Mewah | Produsen Kustom"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo frame optik asetat premium KAO-501. Nampilake engsel rivet 4+3 barrel lan 300 MOQ kanggo produksi OEM/ODM kustom."
-seoKeywords: "produsen frame optik asetat, frame optik OEM kustom, kacamata label pribadi mewah, grosir frame asetat, pabrik kacamata Cina, supplier kacamata butik, produksi frame optik kustom, produsen kacamata Cina"
+seoTitle: "Produsen Bingkai Kacamata Oval Asetat Mazzucchelli Pesenan | KAO-501"
+seoDescription: "Frame optik oval klasik saka asetat Mazzucchelli mengkilap, kanthi gagang tipis sing dipahat. Setel warna lan ukuran rangka kanggo OEM, 300 pasang/model."
+seoKeywords: "produsen kacamata kustom, frame optik OEM ODM, kacamata asetat label pribadi, frame optik asetat Mazzucchelli, produsen frame oval asetat, frame asetat gagang tipis dipahat, frame asetat kustom OEM"
 ---
 
 ## Fitur

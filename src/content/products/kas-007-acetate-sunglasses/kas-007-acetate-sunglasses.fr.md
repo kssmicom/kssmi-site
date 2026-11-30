@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe en Acétate KAS-007 | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant de premier plan pour les lunettes de soleil de luxe en acétate KAS-007. Personnalisation OEM/ODM complète et MOQ de 300 pièces pour marques premium."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes luxe sur mesure OEM, montures acétate audacieuses en gros, usine lunettes Chine, production lunettes de soleil marque de distributeur, fournisseur lunettes acétate sur mesure, lunettes unisexe personnalisables, fabricant lunettes premium Chine"
+seoTitle: "Fabricant de lunettes de soleil octogonales en acétate sur mesure | KAS-007"
+seoDescription: "Lunettes de soleil octogonales audacieuses en acétate rouge translucide, verres en nylon. Sélectionnez les spécifications des verres et adaptez les coloris d'acétate ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sur mesure, lunettes de soleil en acétate OEM ODM, lunettes de soleil en acétate en marque privée, fabricant de lunettes de soleil en acétate Mazzucchelli, usine de lunettes de soleil octogonales en acétate, lunettes de soleil en nylon personnalisées, lunettes de soleil en acétate personnalisées OEM"
 ---
 
 ## Caractéristiques

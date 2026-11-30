@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Occhiali da Sole in Acetato Vintage Lusso | Partner di Produzione"
-seoDescription: "Collabora con una fabbrica leader per occhiali da sole in acetato vintage di lusso KAS-143. Offriamo personalizzazione completa OEM/ODM e MOQ di 300 pezzi per marchi di moda premium."
-seoKeywords: "produttore occhiali da sole acetato, occhiali OEM personalizzati, case di moda lusso, fabbrica occhiali Cina, produzione occhiali su misura, montature acetato ingrosso, acetato Mazzucchelli premium, fornitore occhiali moda"
+seoTitle: "Produttore di occhiali da sole rettangolari in acetato su misura | KAS-143"
+seoDescription: "Occhiali da sole rettangolari vintage in acetato Mazzucchelli con doppio ponte. Adattate proporzioni e colori del frontale per produzione ODM private label; 300 paia/modello."
+seoKeywords: "produttore occhiali da sole acetato su misura, occhiali da sole rettangolari in acetato OEM, fabbrica occhiali da sole in acetato Mazzucchelli, occhiali da sole in acetato a marchio proprio, fornitore occhiali da sole vintage in acetato, sviluppo occhiali da sole in acetato ODM, fabbrica occhiali da sole in acetato OEM"
 ---
 
 ## Caratteristiche

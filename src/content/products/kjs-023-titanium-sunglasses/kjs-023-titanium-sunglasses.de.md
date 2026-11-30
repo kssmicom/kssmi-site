@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Mutige Luxus-Titan-Sonnenbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Werten Sie Ihre Eigenmarke mit mutigen Titan-Sonnenbrillen auf. Mit maßgeschneiderten 3+2 Barrel-Scharnieren und langlebiger Ionenplattierung. Voller OEM/ODM-Support ab 300 MOQ."
-seoKeywords: "hersteller maßgeschneiderter titan-sonnenbrillen, oem-brillenfabrik, luxus-eigenmarken-sonnenbrillen, titan-rahmen großhandel, chinesische premium-brillenproduktion, boutique-marken-brillenlieferant, individualisierbare titan-sonnenbrillen"
+seoTitle: "Hersteller individueller Titan-Sonnenbrillen mit flacher Front | KJS-023"
+seoDescription: "Titan-Sonnenbrillen mit flacher Front, breitem goldfarbenem Rahmen und Titanbügeln, nach Ihrer OEM-Spezifikation als Eigenmarkenmodell gefertigt, 300 Paar/Modell."
+seoKeywords: "Hersteller individueller Titan-Sonnenbrillen, Titan-Sonnenbrillen mit flacher Front OEM, Titan-Sonnenbrillen Eigenmarke Fabrik, Titan-Sonnenbrillen Lieferant, ODM-Entwicklung von Titan-Sonnenbrillen, Hersteller auffälliger Sonnenbrillen mit flacher Front, individuelle Metall-Sonnenbrillen Fabrik OEM"
 ---
 
 ## Eigenschaften

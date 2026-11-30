@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Stylish Retro Acetate Optical Frames | Production Partner"
-seoDescription: "Partner with a premier Chinese factory for KAO-323 stylish retro acetate optical frames. Full OEM/ODM bespoke customization with 300 MOQ for luxury fashion labels."
-seoKeywords: "acetate optical frames, custom acetate frames manufacturer, Chinese eyewear factory, luxury fashion label eyewear, bespoke acetate frame production, private label optical frames, wholesale stylish retro eyewear, China eyewear supplier"
+seoTitle: "Custom Rounded Rectangle Acetate Frames Factory | KAO-323"
+seoDescription: "Translucent red rounded rectangle acetate optical frames in Mazzucchelli acetate. Adjust the colourway and proportions for ODM development; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom rounded rectangle acetate frames, translucent red acetate frames OEM, private label optical frames ODM factory, custom acetate spectacle frames supplier, acetate frame colourway customization, rounded acetate eyewear development"
 ---
 
 ## Technical Features

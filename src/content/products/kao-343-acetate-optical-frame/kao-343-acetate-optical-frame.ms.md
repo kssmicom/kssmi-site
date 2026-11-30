@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Unisex KAO-343 | Pembekal Tersuai"
-seoDescription: "Tingkatkan jenama anda dengan bingkai optik asetat unisex yang boleh disesuaikan. Diharsipkan daripada asetat Mazzucchelli premium dengan MOQ 300 unit dan sokongan kilang OEM/ODM yang lengkap."
-seoKeywords: "pengilang bingkai optik asetat, kacamata unisex boleh suai, kacamata label peribadi mewah, kilang bingkai optik cina, bingkai asetat borong, pembuatan kacamata tersuai, pembekal bingkai optik premium, kacamata OEM tersuai China"
+seoTitle: "Kilang OEM Bingkai Asetat Mata Kucing Merah Jambu Label Peribadi | KAO-343"
+seoDescription: "Bingkai optik mata kucing daripada asetat Mazzucchelli. Bangunkan model merah jambu, khaki atau hitam ini untuk pengeluaran label peribadi; 300 pasang/model."
+seoKeywords: "pembuat bingkai optik asetat Mazzucchelli, bingkai asetat mata kucing merah jambu OEM, kilang bingkai mata kucing tersuai, bingkai optik asetat label peribadi ODM, pembangunan bingkai asetat mata kucing, penyesuaian saiz bingkai mata kucing, pembekal bingkai asetat Mazzucchelli"
 ---
 
 ## Ciri-ciri Utama

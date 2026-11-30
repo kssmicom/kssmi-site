@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 Cermin Mata Hitam Asetat Unisex Bergaya | Kilang Tersuai"
-seoDescription: "Cermin mata hitam asetat bertauliah Mazzucchelli, JIMEI, JINYU. OEM & ODM penuh, lapan kaedah logo, MOQ 300 unit. Sesuai untuk label peribadi dan jenama butik."
-seoKeywords: "pengeluar cermin mata hitam asetat, OEM cermin mata asetat tersuai, label peribadi cermin mata asetat, borong cermin mata asetat China, kilang cermin mata asetat China, pembekal ODM cermin mata butik, cermin mata asetat boleh disesuaikan, pengeluaran cermin mata fesyen tersuai"
+seoTitle: "Kilang OEM Cermin Mata Hitam Bulat asetat Mazzucchelli | KAS-508"
+seoDescription: "Cermin mata hitam bulat daripada asetat Mazzucchelli, JIMEI atau JINYU; bingkai bulat dan tangkai nipis dibangunkan untuk label peribadi, minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam bulat asetat Mazzucchelli, pengilang cermin mata hitam bulat asetat, OEM cermin mata hitam asetat label peribadi, pembangunan cermin mata hitam bulat tersuai, kilang cermin mata hitam asetat kanta nilon, pembuatan ODM cermin mata hitam asetat, perolehan bingkai cermin mata hitam bulat asetat"
 ---
 
 ## Ciri-ciri Utama

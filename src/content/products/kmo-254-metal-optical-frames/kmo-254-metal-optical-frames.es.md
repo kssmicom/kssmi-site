@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armazones Ópticos de Metal KMO-254 de Moda Única | Socio de Producción"
-seoDescription: "Asóciese con una fábrica líder para armazones ópticos de metal KMO-254 con diseño de bloques de color. Con bisagras de resorte y almohadillas de metal. MOQ de 300 para soporte OEM completo."
-seoKeywords: "fabricante de armazones ópticos de metal, producción de gafas personalizadas China, armazones ópticos unisex de lujo, proveedor mayorista de gafas de metal, fábrica china de armazones ópticos, fabricante de gafas de marca propia, armazones de metal a medida OEM, armazones ópticos personalizables"
+seoTitle: "Fabricante de Monturas Ópticas Metálicas Hexagonales a medida | KMO-254"
+seoDescription: "Monturas metálicas hexagonales facetadas con frentes en bloque de color. Adapta el frente angular y su acabado a tu marca; pedido mínimo 300 pares/modelo."
+seoKeywords: "monturas ópticas metálicas hexagonales, fabricante de monturas metálicas geométricas personalizadas, gafas hexagonales de marca propia, monturas ópticas metálicas OEM ODM, proveedor de monturas metálicas facetadas, fabricante de gafas personalizadas, fábrica de monturas metálicas angulares"
 ---
 
 ## Características

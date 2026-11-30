@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Gafas de Sol de Lujo de Acetato | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante personalizado de primer nivel para las gafas de sol de lujo de acetato KAS-017. Ofrecemos personalización completa OEM/ODM para marcas de alta gama con un MOQ de 300."
-seoKeywords: "gafas de sol de lujo de acetato, fabricante de gafas personalizadas, monturas de acetato a medida, fábrica de gafas de sol en China, gafas de marca propia, OEM de gafas de sol premium, gafas de sol unisex personalizables, producción china de gafas de acetato"
+seoTitle: "Fábrica OEM de gafas de sol oversize de acetato Mazzucchelli | KAS-017"
+seoDescription: "Gafas de sol oversize de montura gruesa en acetato Mazzucchelli: desarrolle un frontal ancho en su color de acetato y tono de lente para marca privada. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol oversize de acetato OEM, fábrica de gafas de sol anchas de acetato, gafas de sol oversize de marca privada ODM, proveedor de gafas de sol oversize a medida, desarrollo de gafas de sol oversize, producción de gafas de sol de acetato de borde grueso"
 ---
 
 ## Características

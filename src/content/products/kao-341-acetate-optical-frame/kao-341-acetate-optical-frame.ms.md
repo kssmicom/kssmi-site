@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Mewah KAO-341 | Pengilang Tempahan"
-seoDescription: "Tingkatkan jenama anda dengan bingkai optik asetat premium KAO-341. Menawarkan penyesuaian penuh OEM/ODM dengan asetat Mazzucchelli, MOQ 300, dan logo tersuai."
-seoKeywords: "bingkai optik asetat tersuai, pengilang kacamata asetat, borong bingkai optik asetat, kilang kacamata China, bingkai optik label peribadi, pembekal kacamata mewah China, bingkai optik tempahan, pengilang kacamata tersuai"
+seoTitle: "Kilang OEM bingkai asetat trapezoid jernih tersuai | KAO-341"
+seoDescription: "Bingkai asetat Mazzucchelli trapezoid dengan hadapan biru dan zaitun jernih. Sesuaikan warna dan padanan untuk OEM atau label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar bingkai optik asetat Mazzucchelli, bingkai asetat trapezoid atas pesanan, pengeluar bingkai asetat jernih, bingkai ODM jernih label peribadi, pembekal bingkai asetat separa jernih, penyesuaian ukuran bingkai asetat, kilang pembangunan cermin mata trapezoid"
 ---
 
 ## Ciri-ciri Utama

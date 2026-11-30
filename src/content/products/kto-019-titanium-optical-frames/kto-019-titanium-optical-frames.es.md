@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Monturas Ópticas de Titanio Unisex de Lujo | Fábrica Personalizada"
-seoDescription: "Monturas ópticas de titanio unisex de primera calidad diseñadas para durabilidad y comodidad. Nuestra fábrica ofrece personalización OEM/ODM completa con un MOQ de 300 unidades para marcas de lujo."
-seoKeywords: "monturas ópticas de titanio, fabricante de gafas personalizadas, gafas de lujo de marca propia, fábrica de monturas de titanio OEM, producción de gafas en China, monturas ópticas al por mayor, personalización de gafas a medida, proveedor de gafas de marca premium"
+seoTitle: "Fabricante de monturas redondas de titanio de doble puente a medida | KTO-019"
+seoDescription: "Monturas ópticas redondas de titanio con doble puente e insertos en la barra superior; insertos y acabado adaptables a marca privada, desde 300 pares/modelo."
+seoKeywords: "monturas ópticas de titanio a medida, fabricante de monturas redondas de titanio, fábrica de monturas de titanio con doble puente, monturas ópticas de titanio marca privada, proveedor de monturas de titanio OEM/ODM, monturas ópticas redondas a medida, fabricación de gafas de titanio a medida"
 ---
 
 ## Características

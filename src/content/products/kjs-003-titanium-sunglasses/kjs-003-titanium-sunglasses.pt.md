@@ -32,9 +32,9 @@ gallery:
 customizable: true
 featured: true
 
-seoTitle: "KJS-003 Óculos de Sol de Titânio de Luxo Personalizados | Fornecedor Atacadista"
-seoDescription: "Eleve sua marca própria com óculos de sol KJS-003 de titânio de luxo personalizados. OEM/ODM completo com acabamentos revestidos ionicamente, revestimentos avançados de lentes e MOQ flexível de 300."
-seoKeywords: "fabricante de óculos de sol em titânio, óculos OEM personalizados China, óculos de sol de marca própria de luxo, fornecedor atacadista de óculos de titânio, armação de óculos de acetato e titânio, fábrica de óculos chinesa, óculos OEM para marcas de luxo, óculos premium personalizáveis"
+seoTitle: "Fabricante de óculos de sol de acetato e titânio com topo reto sob medida | KJS-003"
+seoDescription: "Frente quadrada em acetato com topo reto com hastes em titânio, produzidos como óculos de sol de marca própria via produção OEM e ODM a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol personalizados de acetato e titânio, fornecedor de óculos de sol quadrados com topo reto, fabricante de óculos de sol de marca própria, fábrica de óculos de sol OEM/ODM, óculos de sol com armação de acetato e titânio, fabricante de óculos de sol de luxo personalizados"
 ---
 
 ## Características

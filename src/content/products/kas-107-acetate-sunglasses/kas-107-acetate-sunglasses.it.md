@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Classici Vintage KAS-107 | Fornitore all'Ingrosso"
-seoDescription: "Eleva la tua collezione private label con i nostri occhiali da sole classici in acetato KAS-107. Montature Mazzucchelli di fascia alta con MOQ 300 e personalizzazione OEM/ODM completa."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali private label lusso, montature classiche acetato, fabbrica occhiali cinese, fornitore occhiali premium, produzione occhiali da sole Cina, occhiali acetato personalizzabili"
+seoTitle: "Produttore private label di occhiali da sole tondi in acetato | KAS-107"
+seoDescription: "Occhiali da sole tondi in stile vintage in acetato Mazzucchelli o JIMEI con lenti in nylon; sviluppiamo la silhouette classica nella vostra colorazione. 300 paia/modello."
+seoKeywords: "occhiali da sole in acetato Mazzucchelli, produttore di occhiali da sole tondi in acetato, occhiali da sole vintage in acetato OEM, fabbrica di occhiali da sole in acetato su misura, fornitore private label di occhiali da sole tondi, sviluppo ODM di occhiali da sole in acetato, sviluppo di modelli con lenti in nylon"
 ---
 
 ## Caratteristiche

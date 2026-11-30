@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Gafas de Sol de Acetato Unisex de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca blanca con las gafas de sol de lujo KAS-018. Monturas premium de Mazzucchelli con bisagras de 3+2 barriletes. OEM/ODM completo con MOQ de 300 uds."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de marca propia de lujo, gafas de sol personalizadas China, monturas de acetato KAS-018, gafas de diseñador al por mayor, fábrica de gafas en China, producción de gafas a medida, gafas personalizables"
+seoTitle: "Fabricante de gafas de sol ojo de gato Mazzucchelli a medida | KAS-018"
+seoDescription: "Gafas de sol ojo de gato de montura gruesa en acetato Mazzucchelli con lentes de nailon. Adapta forma del frontal y tono de lentes a tu marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol ojo de gato de acetato a medida, gafas de sol ojo de gato OEM, fábrica de gafas de sol de acetato de marca propia, proveedor de gafas de sol ojo de gato unisex, desarrollo ODM de gafas de sol ojo de gato, fabricante de gafas de acetato a medida"
 ---
 
 ## Características

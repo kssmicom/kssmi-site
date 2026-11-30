@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe en Fibre de Carbone KSS-043 | Usine OEM"
-seoDescription: "Associez-vous à une usine chinoise de premier plan pour les lunettes de soleil de luxe en fibre de carbone KSS-043. Montures légères à haute résistance avec un MOQ de 200. Expert OEM/ODM pour les marques."
-seoKeywords: "fabricant de lunettes de soleil en fibre de carbone, vente en gros de lunettes de soleil KSS-043, lunettes en fibre de carbone personnalisées Chine, usine de lunettes de marque privée, montures en carbone de luxe OEM, fournisseur de lunettes haut de gamme, lunettes de qualité aérospatiale ODM, lunettes en carbone qualité export"
+seoTitle: "Fabricant de lunettes de soleil browline en fibre de carbone sur mesure | KSS-043"
+seoDescription: "Lunettes de soleil à bord supérieur marqué et cerclage fin en fibre de carbone ; adaptez proportions du devant et finition pour votre marque, dès 200 paires/modèle."
+seoKeywords: "lunettes de soleil browline en fibre de carbone personnalisées, fabricant de lunettes de soleil browline en fibre de carbone, usine de lunettes de soleil en fibre de carbone OEM, lunettes de soleil en fibre de carbone marque privée, fournisseur de lunettes de soleil en fibre de carbone OEM/ODM, développement de lunettes de soleil en fibre de carbone, fabricant de lunettes de soleil browline"
 ---
 
 ## Caractéristiques

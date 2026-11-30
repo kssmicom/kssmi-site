@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Gafas de Sol de Acetato Geométricas Clásicas | Fábrica Custom"
-seoDescription: "Eleve su colección de gafas con las gafas de sol de acetato Mazzucchelli premium KAS-306. Producción experta OEM/ODM con MOQ de 300 unidades y soporte completo de diseño personalizado."
-seoKeywords: "fabricante de gafas de sol de acetato premium, fábrica de gafas de sol OEM personalizadas, venta al por mayor de gafas de acetato Mazzucchelli, productor de gafas premium chino, gafas de sol de marca propia de lujo, producción de monturas de acetato personalizables, fabricación de gafas a medida China, proveedor de gafas de diseñador independiente"
+seoTitle: "Fabricante de gafas de sol cuadradas geométricas de acetato a medida | KAS-306"
+seoDescription: "Gafas de sol cuadradas geométricas compactas de acetato Mazzucchelli con borde superior recto. Adapte ajuste de montura y tono de lentes para producción OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato geométricas a medida, gafas de sol de acetato compactas OEM ODM, gafas de sol de acetato marca propia, fábrica de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol cuadradas con borde superior recto, gafas de sol de acetato cuadradas compactas OEM, fabricante de gafas de sol de acetato a medida"
 ---
 
 ## Características

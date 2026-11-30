@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-319 Classic Retro Acetate Optical Frames | Custom Factory"
-seoDescription: "High-grade Mazzucchelli acetate optical frames with 4+3 barrel rivet hinges. Full OEM/ODM customization for luxury fashion houses and designers with 300 MOQ."
-seoKeywords: "Mazzucchelli acetate optical frames, custom eyewear manufacturer, private label eyewear, China eyewear production, customizable frames, optical frames OEM, independent eyewear designers, bespoke acetate eyewear"
+seoTitle: "Custom Panto Acetate Optical Frames Manufacturer | KAO-319"
+seoDescription: "Round panto acetate optical frames in Mazzucchelli, JIMEI or JINYU acetate; adapt the colourways and sizing for private label manufacturing at 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, panto acetate frames manufacturer, custom panto eyeglass frames OEM, private label acetate optical frames, China panto acetate frames factory, custom acetate frame sizing, acetate eyewear ODM supplier"
 ---
 
 ## Technical Features

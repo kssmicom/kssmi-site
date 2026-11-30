@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận sợi carbon cao cấp KSO-224 | Nhà sản xuất OEM"
-seoDescription: "KSO-224: Gọng kính cận sợi carbon sang trọng với càng kính titan và lớp hoàn thiện gỗ gụ độc đáo. MOQ 200 cái. Tùy chỉnh OEM/ODM cao cấp cho các thương hiệu kính mắt toàn cầu."
-seoKeywords: "gọng kính sợi carbon, kính titan tùy chỉnh, nhà sản xuất kính cao cấp Trung Quốc, bán buôn gọng kính carbon, xưởng kính OEM"
+seoTitle: "Nhà máy OEM gọng kính cận sợi carbon vân gỗ gụ nhãn hiệu riêng | KSO-224"
+seoDescription: "Gọng kính cận chữ nhật bằng sợi carbon với bề mặt gỗ gụ vân núi và càng kính titan, được đưa vào sản xuất nhãn hiệu riêng ở 200 cặp/mẫu."
+seoKeywords: "gọng kính cận sợi carbon vân gỗ gụ, gọng kính chữ nhật sợi carbon, kính sợi carbon vân gỗ, gọng kính nhãn hiệu riêng tùy chỉnh, nhà sản xuất gọng kính sợi carbon OEM, phát triển gọng kính ODM, gọng kính cận càng titan"
 ---
 
 ## Đặc điểm

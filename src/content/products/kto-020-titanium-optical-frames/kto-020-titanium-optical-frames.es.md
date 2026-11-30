@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-020 Monturas Ópticas de Titanio Elegantes de Lujo | Fábrica Custom"
-seoDescription: "Asóciese con Kssmi para las monturas ópticas de titanio de lujo KTO-020. Cuenta con bisagras de 3 barriles y almohadillas nasales de una sola pieza. Listo para OEM/ODM con 300 MOQ. Fábrica de personalización completa."
-seoKeywords: "fabricante de monturas ópticas de titanio, fábrica de gafas de lujo personalizadas, monturas de titanio a medida China, OEM de monturas ópticas de marca propia, socio de producción de gafas chino, gafas de titanio personalizables, venta al por mayor de monturas ópticas premium, proveedor de diseñadores de gafas de lujo"
+seoTitle: "Fábrica de Monturas Ópticas Redondas de Titanio Marca Privada | KTO-020"
+seoDescription: "Monturas redondas de titanio con varillas decoradas y terminales carey; patrón de las varillas y calce adaptables a producción OEM, desde 300 pares/modelo."
+seoKeywords: "monturas de gafas de titanio a medida, fabricante de monturas ópticas redondas de titanio, fábrica de monturas de titanio con varillas decoradas, monturas ópticas redondas marca privada, proveedor de gafas de titanio OEM/ODM, monturas de titanio carey a medida, socio de fabricación de monturas de titanio"
 ---
 
 ## Características

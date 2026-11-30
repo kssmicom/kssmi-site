@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Cermin Mata Hitam Asetat Mewah Berani | Pembekal Tersuai"
-seoDescription: "Bekerjasama dengan pengeluar tersuai terkemuka untuk cermin mata hitam asetat yang berani. Pakar dalam OEM/ODM mewah untuk jenama label peribadi dengan MOQ 300. Logo tersuai."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, kacamata label peribadi mewah, bingkai asetat borong, kilang kacamata premium China, cermin mata hitam unisex boleh suai, pengeluaran kacamata tempahan, pembekal kacamata China"
+seoTitle: "Pengilang OEM cermin mata hitam mata kucing tajam daripada asetat Mazzucchelli | KAS-129"
+seoDescription: "Cermin mata hitam mata kucing tajam daripada asetat Mazzucchelli dengan garis kening menaik; bahagian hadapan berbentuk arca disesuaikan untuk label peribadi. 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat mata kucing Mazzucchelli, pengilang cermin mata hitam mata kucing tajam, cermin mata hitam mata kucing asetat OEM, kilang cermin mata hitam asetat tersuai, cermin mata hitam mata kucing label peribadi ODM, penyesuaian reka bentuk hadapan asetat, pembekal cermin mata hitam kanta nilon"
 ---
 
 ## Ciri-ciri Utama

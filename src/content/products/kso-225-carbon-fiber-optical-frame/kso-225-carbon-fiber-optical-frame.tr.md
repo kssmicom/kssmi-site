@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Lüks Maun Desenli Karbon Fiber Optik Çerçeve | OEM"
-seoDescription: "KSO-225 maun desenli karbon fiber optik çerçeveler için önde gelen Çinli üreticiyle ortaklık kurun. 200 MOQ ile uzman OEM/ODM hizmetleri."
-seoKeywords: "karbon fiber optik çerçeve üreticisi, özel maun desenli gözlük, OEM optik çerçeve fabrikası Çin, toptan lüks karbon fiber çerçeveler"
+seoTitle: "OEM Özel üretim Ahşap desenli yuvarlak karbon elyaf optik çerçeveler fabrikası | KSO-225"
+seoDescription: "Maun ahşap desenli ön yüze ve titanyum saplara sahip yuvarlak karbon elyaf optik çerçeveler; kaplama ve uyumu özel etiket için uyarlayın, en az 200 çift/model."
+seoKeywords: "yuvarlak karbon elyaf optik çerçeveler, özel üretim karbon elyaf gözlük çerçevesi üreticisi, maun desenli karbon elyaf çerçeveler, titanyum saplı optik çerçeve fabrikası, özel etiket yuvarlak optik çerçeveler, karbon elyaf gözlük geliştirme OEM ODM, maun karbon elyaf çerçeve tedarikçisi"
 ---
 
 ## Özellikler

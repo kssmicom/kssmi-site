@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Kính mát Titan sang trọng | Nhà sản xuất OEM"
-seoDescription: "Tìm kiếm kính mắt sang trọng theo yêu cầu? Kính mát titan cao cấp của chúng tôi nổi bật với mạ ion và tròng kính nylon. Tùy chỉnh OEM/ODM toàn diện với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát titan, kính mát sang trọng OEM tùy chỉnh, nhà máy kính mắt titan theo yêu cầu, nhà cung cấp kính mát cao cấp, gọng titan nhãn hiệu riêng, sản xuất kính mát có thể tùy chỉnh, bán buôn kính mắt cao cấp"
+seoTitle: "Nhà sản xuất kính mát titan vuông cầu đôi tùy chỉnh | KJS-013"
+seoDescription: "Gọng titan vuông cầu đôi với lớp mạ ion. Tùy chỉnh thiết kế hoặc bề mặt qua OEM/ODM, gồm nhãn hiệu riêng, từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát cầu đôi tùy chỉnh, kính mát titan nhãn hiệu riêng, nhà máy kính mát OEM/ODM, gọng titan vuông, phát triển kính mát cao cấp tùy chỉnh, sản xuất kính titan"
 ---
 
 ## Đặc điểm

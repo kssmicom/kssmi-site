@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Luxury Unisex Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Expand your luxury eyewear portfolio with bespoke unisex sunglasses crafted from premium Mazzucchelli acetate. We offer full OEM/ODM customization at 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM unisex sunglasses, luxury private label eyewear, wholesale premium acetate frames, Chinese bespoke eyewear factory, customizable fashion sunglasses, independent eyewear supplier, China luxury eyewear production"
+seoTitle: "Custom Flat-Top Acetate Sunglasses OEM Manufacturer | KAS-114"
+seoDescription: "Flat-top rectangular acetate sunglasses with a thick straight browline. Develop the bold front in your chosen acetate and specify lens tint; 300 pairs/model."
+seoKeywords: "custom sunglasses manufacturer, OEM ODM flat-top acetate sunglasses, private label acetate sunglasses factory, Mazzucchelli acetate sunglasses manufacturer, flat-top rectangular sunglass supplier, flat browline acetate sunglass OEM, custom acetate sunglasses factory"
 ---
 
 ## Technical Features

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Acetat-Fassungen Zebra & Schildpatt | Maßanfertigung"
-seoDescription: "Mazzucchelli-Acetatfassungen in Zebra oder Schildpatt mit 7-teiligen Scharnieren. Wunschfarben und eigene Metalllogos per OEM/ODM; Mindestmenge 300 Paar/Modell."
-seoKeywords: "Hersteller von Acetat-Brillenfassungen mit Zebramuster, individuelle OEM-Brillenfassungen in Schildpatt, gemusterte Mazzucchelli-Acetat-Brillen aus China, Designer-Brillenfassungen für Eigenmarken, Acetat-Brillengroßhandel für Boutiquen, Korrektionsfassungen mit individuellem Metalllogo, Brillenfassungen mit genieteten mehrteiligen Scharnieren, chinesische Fabrik für Acetat-Brillenfassungen"
+seoTitle: "OEM-Fabrik für maßgefertigte Flat-Top-Acetatfassungen | KAO-003"
+seoDescription: "OEM-Maßfertigung dickrandiger Flat-Top-Brillenfassungen aus Mazzucchelli-Acetat, angepasst an Ihre Design- und Markenanforderungen; 300 Paar/Modell."
+seoKeywords: "Hersteller maßgefertigter Acetatfassungen, Flat-Top-Brillenfassungen, OEM-Fabrik für Brillenfassungen, Mazzucchelli-Acetatfassungen, dickrandige optische Fassungen, Fertigung von Eigenmarken-Fassungen, maßgefertigte Brillenproduktion, ODM-Acetatbrillen"
 ---
 
 ## Eigenschaften

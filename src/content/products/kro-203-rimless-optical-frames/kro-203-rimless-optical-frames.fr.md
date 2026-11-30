@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricant de Montures Optiques KRO-203 en Métal Percé | OEM"
-seoDescription: "Commandez des montures optiques KRO-203 percées de qualité supérieure auprès d'une usine de lunettes leader en Chine. Charnières à ressort et MOQ 300 pour marques OEM/ODM."
-seoKeywords: "fabricant de montures optiques percées, lunettes en métal personnalisées OEM, vente en gros lunettes percées Chine, montures optiques marque de distributeur, usine lunettes métal premium, fournisseur montures KRO-203, fabricant lunettes OEM Chine"
+seoTitle: "Usine de OEM montures sans cerclage carrées douces | KRO-203"
+seoDescription: "Montures optiques sans cerclage, verres carrés adoucis et façade ouverte. Définissez forme des verres et finition pour votre marque propre ; 300 paires/modèle."
+seoKeywords: "montures optiques en métal sans cerclage, fabricant de montures optiques sur mesure, montures optiques en métal en marque propre, montures sans cerclage carrées douces OEM, fournisseur de montures optiques OEM ODM, usine de montures optiques sur mesure, fabricant de montures sans cerclage"
 ---
 
 ## Caractéristiques

@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-020 Montature Ottiche in Titanio Eleganti di Lusso | Fabbrica Custom"
-seoDescription: "Collabora con Kssmi per le montature ottiche in titanio di lusso KTO-020. Dispone di cerniere a 3 bariletti e naselli monoblocco. Pronto per OEM/ODM con MOQ 300. Fabbrica specializzata."
-seoKeywords: "produttore montature ottiche titanio, fabbrica occhiali lusso personalizzati, montature titanio su misura Cina, OEM montature ottiche private label, partner produzione occhiali cinese, occhiali titanio personalizzabili, vendita all'ingrosso montature ottiche premium, fornitore designer occhiali lusso"
+seoTitle: "Fabbrica Montature Ottiche Tonde in Titanio Private Label | KTO-020"
+seoDescription: "Montature tonde in titanio con aste decorate e terminali tartaruga; motivo delle aste e calzata adattabili alla produzione OEM, da 300 paia/modello."
+seoKeywords: "montature per occhiali in titanio su misura, produttore montature ottiche tonde in titanio, fabbrica montature in titanio con aste decorate, montature ottiche tonde private label, fornitore occhiali in titanio OEM/ODM, montature in titanio tartaruga su misura, partner di produzione montature in titanio"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Kính mát Axetat thời thượng | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat cao cấp KAS-142 có thể tùy chỉnh. Sử dụng axetat Mazzucchelli và MOQ 300 cho các thương hiệu thời trang toàn cầu."
-seoKeywords: "kính mát axetat, nhà sản xuất kính thời trang, nhà máy kính mắt Trung Quốc, nhà thời trang xa xỉ, gọng kính axetat tùy chỉnh, bán buôn kính mát, sản xuất kính mát OEM ODM"
+seoTitle: "Nhà máy OEM kính mát axetat chữ nhật theo yêu cầu | KAS-142"
+seoDescription: "Kính mát axetat Mazzucchelli hình chữ nhật, phát triển cho sản xuất OEM và nhãn hiệu riêng, với lựa chọn tròng nylon và 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat hình chữ nhật, kính mát axetat đặt riêng OEM, nhà máy kính mát axetat Mazzucchelli, nhà sản xuất kính mát nhãn hiệu riêng, sản xuất kính mát OEM, nhà cung cấp gọng axetat, nhà sản xuất kính mát đặt riêng"
 ---
 
 ## Đặc điểm

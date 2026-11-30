@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Métal de Luxe KMS-507 | Fabricant OEM/ODM"
-seoDescription: "Enrichissez votre gamme private label avec les lunettes de soleil en métal personnalisables KMS-507. Nous offrons des services OEM/ODM complets, des verres en nylon premium et un faible MOQ de 300 pièces."
-seoKeywords: "fabricant lunettes de soleil métal, lunettes de soleil métal sur mesure, grossiste lunettes de soleil métal, lunettes en métal OEM, usine de lunettes en Chine, marque de lunettes marque blanche, lunettes personnalisables B2B, fournisseur lunettes de soleil"
+seoTitle: "Fabricant de lunettes de soleil fines sans monture sur mesure | KMS-507"
+seoDescription: "Lunettes de soleil sans monture en métal à pont fin. Développez les teintes dégradées des verres et la finition métallique en production ODM ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sans monture en métal, lunettes de soleil sans monture sur mesure, lunettes de soleil fines sans monture OEM, lunettes sans monture en marque propre, fournisseur de lunettes de soleil en métal OEM ODM, usine de lunettes de soleil sur mesure, développement de lunettes en métal sans monture"
 ---
 
 ## Caractéristiques

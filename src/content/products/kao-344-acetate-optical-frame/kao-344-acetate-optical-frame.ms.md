@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Bingkai Optik Asetat Mazzucchelli Retro | Kilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai asetat Mazzucchelli retro KAO-344. Menampilkan engsel 4+3 barel yang teguh dan sokongan OEM/ODM penuh dengan MOQ 300."
-seoKeywords: "bingkai asetat Mazzucchelli, borong bingkai optik, pengeluar kacamata China, kilang kacamata China, jenama kacamata mewah, kacamata asetat label peribadi, bingkai optik boleh suai, pengeluaran kacamata tempahan"
+seoTitle: "Kilang ODM Bingkai Optik Asetat Aviator Tersuai | KAO-344"
+seoDescription: "Bingkai optik aviator berjambatan berganda daripada asetat Mazzucchelli. Sesuaikan bentuk hadapan, jambatan dan padanan melalui pembangunan ODM; 300 pasang/model."
+seoKeywords: "pembuat bingkai optik asetat Mazzucchelli, bingkai aviator asetat corak tortoiseshell OEM, kilang bingkai aviator tersuai, bingkai aviator asetat label peribadi ODM, pembangunan bingkai aviator asetat retro, penyesuaian padanan bingkai aviator asetat, pembekal bingkai aviator Mazzucchelli"
 ---
 
 ## Ciri-ciri Utama

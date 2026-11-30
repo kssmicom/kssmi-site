@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Bold Fashion Premium Acetate Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier custom manufacturer for premium Mazzucchelli acetate sunglasses. KAS-104 offers full OEM/ODM customization with a professional 300 MOQ."
-seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, custom OEM acetate sunglasses, private label eyewear factory China, wholesale fashion sunglasses supplier, customizable designer eyewear production, Chinese premium eyewear manufacturer, bespoke acetate frame supplier, tailored sunglasses OEM ODM"
+seoTitle: "Private Label Cat-Eye Acetate Sunglasses Manufacturer | KAS-104"
+seoDescription: "Slim cat-eye acetate sunglasses in Mazzucchelli acetate with nylon lenses; adapt the profile and colorway for private-label production. 300 pairs/model."
+seoKeywords: "Mazzucchelli cat-eye acetate sunglasses, slim cat-eye sunglasses manufacturer, private label cat-eye sunglasses OEM, custom acetate sunglasses factory, ODM acetate sunglasses development, nylon lens sunglasses supplier, acetate sunglass frames sourcing"
 ---
 
 ## Technical Features

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Fashion KAS-103 | Fabbrica Custom Cina"
-seoDescription: "Collabora con la nostra fabbrica per gli occhiali da sole audaci in acetato KAS-103. Con motivi Mazzucchelli premium e cerniere 3+2. OEM/ODM professionale con MOQ 300."
-seoKeywords: "produttore occhiali da sole acetato, occhiali sole OEM personalizzati, eyewear private label lusso, montature acetato ingrosso, fabbrica occhiali Cina, occhiali sole fashion OEM, fornitore eyewear premium, produzione acetato su misura"
+seoTitle: "Produttore di occhiali da sole in acetato a scacchi su misura | KAS-103"
+seoDescription: "Occhiali da sole rettangolari in acetato Mazzucchelli con motivo a scacchi; sviluppo della colorazione ODM secondo le vostre esigenze. 300 paia/modello."
+seoKeywords: "occhiali da sole in acetato Mazzucchelli, produttore di occhiali da sole in acetato a scacchi, occhiali da sole rettangolari in acetato OEM, fabbrica di occhiali da sole in acetato su misura, occhiali da sole in acetato private label ODM, fornitore per lo sviluppo di colorazioni in acetato, sviluppo di occhiali da sole con lenti in nylon"
 ---
 
 ## Caratteristiche

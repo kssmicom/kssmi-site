@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Cermin Mata Hitam Asetat Klasik Mewah | Rakan Pengeluaran"
-seoDescription: "Bekerjasama dengan kilang terkemuka untuk cermin mata hitam asetat mewah KAS-163. Menampilkan asetat Mazzucchelli premium, engsel rivet 3+2, dan MOQ 300 untuk OEM/ODM tempahan."
-seoKeywords: "pengeluar cermin mata hitam asetat, kacamata tersuai KAS-163, kilang cermin mata asetat China, cermin mata hitam label peribadi mewah, bingkai asetat Mazzucchelli borong, rakan pengeluaran kacamata tempahan, pembekal kacamata jenama premium, cermin mata hitam asetat boleh suai China"
+seoTitle: "Kilang OEM cermin mata hitam asetat mata kucing label peribadi | KAS-163"
+seoDescription: "Cermin mata hitam mata kucing berhujung terangkat daripada asetat Mazzucchelli, dibangunkan melalui ODM untuk label peribadi dengan hadapan bersayap, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat mata kucing, cermin mata hitam asetat mata kucing OEM tersuai, cermin mata hitam mata kucing label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam mata kucing, pembangunan cermin mata hitam asetat ODM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

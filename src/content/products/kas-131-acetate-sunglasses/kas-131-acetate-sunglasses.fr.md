@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Lunettes de Soleil Luxe Sportives en Acétate | Partenaire de Production"
-seoDescription: "Associez-vous à un fabricant leader pour des lunettes de soleil de luxe sportives en acétate. Montures Mazzucchelli de haute qualité avec un MOQ de 300 et un support OEM/ODM complet."
-seoKeywords: "fabricant lunettes de soleil acétate, fabricant lunettes personnalisées, lunettes de marque privée luxe, usine montures acétate Chine, vente en gros lunettes designer, production lunettes de soleil sur mesure, fournisseur lunettes Chine"
+seoTitle: "Fabricant de lunettes de soleil rectangulaires en acétate au style affirmé sur mesure | KAS-131"
+seoDescription: "Lunettes de soleil rectangulaires en acétate Mazzucchelli, conçues pour les marques privées, avec sélection de verres en nylon et minimum 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil rectangulaires personnalisées, lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes de soleil en marque privée, usine OEM de lunettes de soleil en acétate, fournisseur de lunettes de soleil rectangulaires en acétate, développement de lunettes de soleil personnalisées"
 ---
 
 ## Caractéristiques Techniques

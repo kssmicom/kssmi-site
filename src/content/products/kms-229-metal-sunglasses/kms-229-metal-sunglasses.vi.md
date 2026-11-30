@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Kính Mát Kim Loại Thời Trang Xa Xỉ | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Nâng tầm danh mục kính mắt của bạn với kính mát kim loại cao cấp KMS-229. Công nghệ mạ ion tiên tiến và thiết kế công thái học. MOQ 300 với đầy đủ dịch vụ tùy chỉnh OEM/ODM."
-seoKeywords: "kính mát kim loại cao cấp, nhà sản xuất kính mắt theo yêu cầu, xưởng sản xuất kính mát Trung Quốc, thương hiệu kính mắt xa xỉ, bán buôn gọng kim loại, sản xuất kính mắt tùy chỉnh, kính mắt thời trang, nhà thiết kế độc lập"
+seoTitle: "Nhà sản xuất kính mát kim loại lục giác ODM theo yêu cầu | KMS-229"
+seoDescription: "Kính mát kim loại lục giác với gọng góc cạnh và tròng kính nylon. Tùy chỉnh mặt trước lục giác, lớp hoàn thiện và tròng cho nhãn hiệu riêng. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát, nhà sản xuất kính mát tùy chỉnh, nhà sản xuất kính mát nhãn hiệu riêng, nhà sản xuất kính mát lục giác, kính mát kim loại tùy chỉnh, nhà sản xuất kính mát cao cấp, sản xuất kính mắt OEM/ODM"
 ---
 
 ## Đặc điểm

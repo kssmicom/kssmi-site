@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica Acetato Retrò KAO-334 | Partner Produttivo"
-seoDescription: "Amplia il tuo portfolio private label con montature ottiche in acetato retrò personalizzabili. Acetato premium Mazzucchelli, cerniere a rivetto 3+2 e MOQ flessibile di 300 pz."
-seoKeywords: "montature ottiche in acetato, montature in acetato personalizzabili, produttore occhiali Cina, ingrosso montature ottiche, marchi occhiali lusso, montature ottiche OEM personalizzate, fabbrica occhiali acetato"
+seoTitle: "Produttore OEM di montature rotonde in acetato su misura | KAO-334"
+seoDescription: "Montature rotonde compatte in acetato Mazzucchelli, azzurro cristallo e tartaruga, su misura per il vostro private label; 300 paia/modello."
+seoKeywords: "produttore montature ottiche in acetato Mazzucchelli, montature ottiche rotonde compatte in acetato OEM, sviluppo montature in acetato private label, fabbrica montature rotonde da vista su misura, calibratura montature in acetato OEM, fornitore montature ottiche in acetato, produzione montature tonde Mazzucchelli"
 ---
 
 ## Caratteristiche

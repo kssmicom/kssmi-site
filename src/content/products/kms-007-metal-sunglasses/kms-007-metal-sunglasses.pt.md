@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Hybrid Metal KMS-007 | Fabricante Sob Medida"
-seoDescription: "Eleve o seu portfólio de marca própria com óculos de sol de metal híbrido personalizáveis. Acabamentos em acetato de alta qualidade, dobradiças de mola e MOQ de 300 para marcas premium."
-seoKeywords: "fabricante óculos de sol metal híbrido, produção óculos personalizados China, óculos de sol marca própria luxo, fornecedor óculos metal atacado, armações metal acetato sob medida, óculos de sol personalizáveis OEM, fábrica óculos premium China, óculos de sol metal alta gama"
+seoTitle: "Fábrica OEM de Óculos de Sol Redondos Acetato Marca Própria | KMS-007"
+seoDescription: "Óculos de sol redondos de acetato com hastes metálicas finas e lentes AC ou de nylon; 300 pares/modelo, com cores e ajuste desenvolvidos para sua marca."
+seoKeywords: "fabricante de óculos de sol redondos de acetato sob medida, óculos de sol de acetato com hastes metálicas, fábrica de óculos de sol de marca própria, fornecedor de óculos de sol OEM ODM, fabricante de óculos de sol com lentes AC, óculos de sol de acetato sob medida, óculos de sol redondos de acetato branco"
 ---
 
 ## Características

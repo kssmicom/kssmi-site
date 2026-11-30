@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Frame Optik Asetat Bening | Pabrik B2B"
-seoDescription: "Luncurake frame optik asetat Mazzucchelli bening nganggo gagang dipoles tangan lan engsel keling 7 ruas. Logo lan werna pesenan OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat bening, gagang asetat OEM dipoles tangan, frame asetat Mazzucchelli pesenan ing China, frame optik label pribadi kanggo butik, grosir kacamata asetat corak bulus, frame optik nganggo logo timbul pesenan, frame optik ODM kanthi werna pesenan, produksi kacamata desainer"
+seoTitle: "Produsen OEM Frame Optik Bunder Asetat | KAO-307"
+seoDescription: "Frame optik bunder cilik saka asetat Mazzucchelli motif bulus kanthi rim tipis. Warna lan ukuran bisa dicocogake kanggo lini label pribadi sampeyan; 300 pasang/model."
+seoKeywords: "frame optik bunder asetat, produsen kacamata pesenan, frame optik OEM ODM, kacamata asetat merek dhewe, frame asetat Mazzucchelli, frame bunder cilik, produsen frame asetat pesenan"
 ---
 
 ## Fitur

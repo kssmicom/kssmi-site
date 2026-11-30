@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Lunettes de Soleil en Métal Personnalisées de Luxe | Fabricant"
-seoDescription: "Vous recherchez des lunettes de luxe sur mesure ? Associez-vous à notre usine premium pour des lunettes de soleil en métal élégantes avec placage ionique. OEM/ODM à partir de 300 pcs."
-seoKeywords: "fabricant lunettes de soleil métal luxe, lunettes OEM sur mesure Chine, usine montures métal personnalisées, fournisseur lunettes de soleil marque de distributeur, production lunettes boutique gros, fabricant chinois de lunettes de soleil personnalisées, OEM lunettes de métal premium"
+seoTitle: "Usine OEM de lunettes de soleil sans monture en métal pour marque propre | KJS-024"
+seoDescription: "Lunettes de soleil sans monture en métal à branches sculptées ton doré, développées via ODM pour des lignes de marque propre au design sculptural, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sans monture en métal, lunettes de soleil sans monture sur mesure OEM, usine de lunettes de soleil en métal de marque propre, fournisseur de lunettes de soleil sans monture, développement du design de lunettes de soleil en métal, lunettes de soleil à branches sculptées OEM, usine de lunettes de soleil en métal sur mesure"
 ---
 
 ## Caractéristiques

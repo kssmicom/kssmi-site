@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Bingkai Optik Asetat Bunga Mewah | Kilang OEM"
-seoDescription: "Lengkapkan jenama butik dengan bingkai asetat Mazzucchelli bercorak bunga biru dan magenta, engsel 3 ruas serta logo tersuai. Pesanan OEM/ODM bermula 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat corak bunga mewah, bingkai asetat OEM biru dan magenta, kilang bingkai optik tersuai di China, cermin mata label peribadi untuk jenama butik, borong asetat Mazzucchelli digilap tangan, bingkai optik corak bunga dengan logo tersuai, cermin mata optik ODM dengan engsel berbilang ruas, pembekal bingkai optik corak bunga sedia untuk kanta preskripsi"
+seoTitle: "Kilang OEM Bingkai Optik Asetat Blok Warna Tersuai | KAO-156"
+seoDescription: "Bingkai optik asetat segi empat berpenjuru bulat, hadapan bercorak dan rim atas kontras. Sesuaikan reka bentuk blok warna melalui OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik asetat blok warna, pengeluar bingkai asetat tersuai, bingkai optik OEM ODM, cermin mata asetat jenama sendiri, bingkai asetat Mazzucchelli, bingkai cermin mata bulat asetat, pengeluar cermin mata tersuai"
 ---
 
 ## Ciri-ciri Utama

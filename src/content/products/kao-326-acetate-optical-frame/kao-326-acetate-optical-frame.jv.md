@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Klasik Retro KAO-326 | Mitra Produksi"
-seoDescription: "Kembangake label pribadi mewah sampeyan kanthi frame optik asetat retro kustom. Dhukungan OEM/ODM lengkap, engsel keling 3+2 sing kokoh, branding kustom & MOQ 300 unit saben model."
-seoKeywords: "frame optik asetat retro, produsen kacamata asetat kustom, frame optik premium grosir, kacamata asetat label pribadi, pabrik kacamata OEM China, frame optik bisa disesuaikan grosir, produksi kacamata desainer independen, pemasok frame asetat pesanan khusus"
+seoTitle: "Produsen frame optik bunder asetat miturut pesenan | KAO-326"
+seoDescription: "Frame optik bunder cilik saka asetat Mazzucchelli kanthi ngarep ijo kebiruan lan gagang bulus. Selarasake kontras rong warna kanggo label pribadi; 300 pasang/model."
+seoKeywords: "frame optik bunder asetat, frame kacamata asetat Mazzucchelli, produsen frame asetat miturut pesenan, frame bunder label pribadi OEM, frame asetat ijo kebiruan lan bulus, pabrik kacamata asetat, pangembangan warna frame asetat"
 ---
 
 ## Fitur Utama

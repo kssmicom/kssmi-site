@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Monturas ópticas clásicas de acetato | Fábrica OEM"
-seoDescription: "Monturas de acetato Mazzucchelli 53-18-140 mm con bisagras remachadas de 5 segmentos y plaquetas integradas. Medidas y logos grabados OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas clásicas de acetato, monturas ópticas OEM de acetato con medidas personalizadas, producción de monturas ópticas en China, monturas ópticas de marca privada para diseñadores, monturas de acetato transparentes y rojas al por mayor, gafas con logotipo grabado personalizado, desarrollo de monturas ópticas con bisagras, proveedor de gafas de acetato Mazzucchelli"
+seoTitle: "Fabricante OEM/ODM de gafas redondas de acetato a medida | KAO-014"
+seoDescription: "Producción OEM/ODM a medida de monturas ópticas redondas finas de acetato. Especifique material Mazzucchelli y dimensiones según su diseño; 300 pares/modelo."
+seoKeywords: "fabricante de gafas a medida, monturas ópticas OEM ODM, gafas redondas de acetato, fabricante de monturas de acetato Mazzucchelli, monturas de gafas de marca propia, fabricación de monturas de acetato a medida, monturas de gafas redondas finas, monturas ópticas con dimensiones a medida"
 ---
 
 ## Características

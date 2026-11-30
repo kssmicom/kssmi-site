@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Serat Karbon Mewah KSO-006 | Produsen OEM & ODM"
-seoDescription: "Frame optik serat karbon mewah KSO-006 kanthi gagang logam premium. Produsen kacamata OEM/ODM China terkemuka kanggo pesenan 200 MOQ siap ekspor global."
-seoKeywords: "produsen frame optik serat karbon, kacamata kustom OEM China, frame serat karbon label pribadi, pabrik frame optik mewah, grosir kacamata serat karbon, frame optik kualitas ekspor, layanan kacamata OEM ODM China, pemasok frame optik B2B"
+seoTitle: "Pabrik Frame Optik Bunder Serat Karbon Label Pribadi | KSO-006"
+seoDescription: "Frame optik bunder serat karbon warna eboni kanthi tangkai logam biru; finish, werna lan pasé dikembangaké kanggo program ODM wiwit 200 pasang/model."
+seoKeywords: "frame optik serat karbon kustom, pabrikan frame bunder serat karbon, pabrik kacamata tangkai logam biru, frame serat karbon label pribadi, pemasok frame gagang logam, kacamata serat karbon OEM/ODM, frame optik bunder kustom"
 ---
 
 ## Fitur

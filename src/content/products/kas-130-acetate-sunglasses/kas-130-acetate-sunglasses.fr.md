@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Audacieuses KAS-130 | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil en acétate personnalisables KAS-130. Matériau Mazzucchelli et charnières 4+3. Support OEM/ODM avec 300 MOQ."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées Chine, lunettes de luxe marque privée, usine lunettes acétate Mazzucchelli, production lunettes sur mesure, fournisseur lunettes de créateur en gros, usine de lunettes chinoise premium, montures acétate personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil rondes compactes en acétate pour marque propre | KAS-130"
+seoDescription: "Lunettes de soleil rondes compactes en acétate Mazzucchelli. Adaptez dimensions de monture et associations de verres pour les commandes en marque propre ; minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rondes compactes en acétate, fabricant de lunettes de soleil en acétate rondes, lunettes de soleil en acétate sur mesure OEM, lunettes de soleil rondes marque privée ODM, développement du design de lunettes de soleil en acétate, fournisseur de lunettes de soleil à verres nylon"
 ---
 
 ## Caractéristiques

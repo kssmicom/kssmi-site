@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Acetato Retro Clásicas KAO-318 | Fábrica Custom"
-seoDescription: "Asóciese con un fabricante líder para monturas ópticas de acetato retro clásicas KAO-318. Con acetato Mazzucchelli premium y bisagras 4+3. OEM/ODM con MOQ de 300 uds."
-seoKeywords: "fabricante monturas acetato, monturas ópticas personalizadas, diseñadores gafas boutique, gafas private label, fábrica gafas China, monturas acetato a medida, mayorista monturas ópticas, proveedor gafas OEM ODM"
+seoTitle: "Fabricante OEM de monturas geométricas de acetato a medida | KAO-318"
+seoDescription: "Monturas ópticas geométricas compactas en acetato Mazzucchelli, JIMEI o JINYU; ajuste de medidas y colores para desarrollo OEM u ODM, 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, fabricante de monturas geométricas de acetato, monturas ópticas geométricas de acetato OEM, monturas pequeñas de acetato de marca propia, fábrica de monturas ópticas de acetato, monturas oftálmicas geométricas personalizadas, desarrollo ODM de gafas de acetato"
 ---
 
 ## Características

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Lunettes de Soleil en Métal de Luxe | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de lunettes avec les lunettes de soleil en métal premium KMS-229. Placage ionique avancé et design ergonomique. MOQ de 300 avec services personnalisés OEM/ODM complets."
-seoKeywords: "lunettes de soleil en métal haut de gamme, fabricant de lunettes personnalisées, usine de lunettes de soleil en Chine, marques de lunettes de luxe, montures en métal en gros, production de lunettes sur mesure, lunettes de mode, designers indépendants"
+seoTitle: "ODM Fabricant de lunettes de soleil hexagonales en métal sur mesure | KMS-229"
+seoDescription: "Lunettes de soleil hexagonales en métal, monture angulaire et verres en nylon ; personnalisez face, finition et verre en marque propre. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil, fabricant de lunettes de soleil sur mesure, fabricant de lunettes de soleil en marque propre, fabricant de lunettes de soleil hexagonales, lunettes de soleil en métal sur mesure, fabricant de lunettes de soleil de luxe, fabrication de lunettes OEM/ODM"
 ---
 
 ## Caractéristiques

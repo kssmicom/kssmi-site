@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Stilvolle Retro Acetat-Brillenfassungen | Produktionspartner"
-seoDescription: "Partner mit einer führenden chinesischen Fabrik für stilvolle KAO-323 Retro Acetat-Brillenfassungen. Vollständige OEM/ODM-Anpassung mit 300 MOQ für Luxusmodemarken."
-seoKeywords: "Acetat-Brillenfassungen, maßgeschneiderte Acetatfassungen Hersteller, chinesische Brillenfabrik, Luxusmodemarken-Brillen, maßgeschneiderte Acetatfassungs-Produktion, Eigenmarken-Brillenfassungen, Großhandel stilvolle Retro-Brillen, China Brillenlieferant"
+seoTitle: "Fabrik individueller Acetatfassungen im abgerundeten Rechteck | KAO-323"
+seoDescription: "Transluzente rote Fassungen im abgerundeten Rechteck aus Mazzucchelli-Acetat. Farbgebung und Proportionen für ODM-Entwicklung anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, individuelle Acetatfassungen im abgerundeten Rechteck, transluzente rote Acetatfassungen OEM, Fabrik für optische Fassungen Private Label ODM, Lieferant individueller Acetat-Brillenfassungen, individuelle Acetat-Farbgestaltung, Entwicklung abgerundeter Acetatbrillen"
 ---
 
 ## Eigenschaften

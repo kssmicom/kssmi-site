@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica in Acetato Luxury Retrò KAO-311 | Produttore Su Misura"
-seoDescription: "Eleva il tuo portfolio private label con le montature ottiche in acetato luxury retrò KAO-311. Con acetato Mazzucchelli e cerniere 4+3 barrel. MOQ 300 OEM."
-seoKeywords: "produttore montature ottiche acetato, occhiali OEM personalizzati, montature private label lusso, occhiali ottici acetato su misura, fabbrica occhiali Cina, fornitore occhiali premium, montature acetato ingrosso, produzione ottica cinese"
+seoTitle: "Produttore di montature cat-eye in acetato su misura | KAO-311"
+seoDescription: "Montature ottiche a occhio di gatto in acetato Mazzucchelli con sopracciglio esterno rialzato. Adattate colori e larghezze per OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, montature a occhio di gatto in acetato, produttore di montature a occhio di gatto personalizzate, montature in acetato private label ODM, fabbrica di occhiali in acetato, fornitore OEM di montature a occhio di gatto, sviluppo colori per montature a occhio di gatto"
 ---
 
 ## Caratteristiche

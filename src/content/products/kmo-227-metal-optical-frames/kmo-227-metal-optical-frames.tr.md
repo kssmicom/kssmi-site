@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-227 Benzersiz Lüks Metal Optik Çerçeveler | Toptan Tedarikçi"
-seoDescription: "Özelleştirilebilir KMO-227 asetat ve metal optik çerçevelerle özel marka portföyünüzü yükseltin. Premium hibrit yapı, 300 MOQ ve tam OEM/ODM desteği."
-seoKeywords: "asetat metal optik çerçeveler, özel gözlük üreticisi, toptan metal optik çerçeveler, Çin gözlük fabrikası, OEM ODM optik çerçeveler, lüks özel marka gözlük, premium butik gözlük üretimi, özelleştirilebilir unisex çerçeveler"
+seoTitle: "Özel Üretim Yuvarlak Köşeli Asetat Metal Çerçeve Üreticisi | KMO-227"
+seoDescription: "İnce metal saplara sahip yuvarlak köşeli asetat optik çerçeveler, özel etiket gereksinimlerinize karma malzeme modeli olarak uyarlanır, 300 çift/model."
+seoKeywords: "asetat metal optik çerçeve üreticisi, özel yuvarlak köşeli optik çerçeve OEM, özel etiket asetat metal çerçeve, asetat optik çerçeve fabrikası, metal saplı çerçeve tedarikçisi, asetat çerçeve ODM geliştirme, özel optik çerçeve üreticisi"
 ---
 
 ## Özellikler

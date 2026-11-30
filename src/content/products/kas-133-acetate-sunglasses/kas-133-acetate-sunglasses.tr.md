@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-133 Lüks Trend Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "KAS-133 Lüks Trend Güneş Gözlüğü için Çin'in önde gelen asetat fabrikasıyla ortaklık kurun. Küresel tasarımcılar için 300 MOQ ile tam OEM/ODM özelleştirme sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, trend unisex güneş gözlüğü tedarikçisi, özel gözlük üretimi, Çin gözlük imalatı"
+seoTitle: "Özel etiket için ince dikdörtgen asetat güneş gözlüğü fabrikası | KAS-133"
+seoDescription: "İnce dikdörtgen Mazzucchelli asetat güneş gözlükleri, OEM özel etiket serileri için geliştirildi; naylon lens seçimi ve 300 çift/model minimum."
+seoKeywords: "ince asetat güneş gözlüğü üreticisi, özel dikdörtgen güneş gözlüğü OEM, özel etiket asetat güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü fabrikası, ince güneş gözlüğü tedarikçisi, OEM asetat güneş gözlüğü üretimi, özel güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

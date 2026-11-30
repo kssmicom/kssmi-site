@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Lüks Unisex Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Birinci sınıf Mazzucchelli asetatından üretilmiş özel yapım unisex güneş gözlükleriyle lüks gözlük portföyünüzü genişletin. 300 MOQ'da tam OEM/ODM özelleştirmesi sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM unisex güneş gözlüğü, lüks özel etiket gözlük, toptan premium asetat çerçeveler, çin özel gözlük fabrikası, özelleştirilebilir moda güneş gözlüğü, bağımsız gözlük tedarikçisi, çin lüks gözlük üretimi"
+seoTitle: "Özel üretim düz üst asetat güneş gözlüğü OEM üreticisi | KAS-114"
+seoDescription: "Kalın ve düz üst çerçeveli, düz üstlü dikdörtgen asetat güneş gözlükleri. Belirgin ön gövdeyi seçtiğiniz asetattan geliştirin ve cam tonunu belirleyin; 300 çift/model."
+seoKeywords: "özel üretim güneş gözlüğü üreticisi, düz üst asetat güneş gözlüğü OEM ODM, asetat güneş gözlüğü özel etiket fabrikası, Mazzucchelli asetat güneş gözlüğü üreticisi, düz üst dikdörtgen güneş gözlüğü tedarikçisi, düz kaş hatlı asetat güneş gözlüğü OEM, özel üretim asetat güneş gözlüğü fabrikası"
 ---
 
 ## Teknik Özellikler

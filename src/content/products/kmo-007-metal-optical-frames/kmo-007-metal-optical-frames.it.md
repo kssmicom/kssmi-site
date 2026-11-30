@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Montature Ottiche in Metallo di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Eleva il tuo portafoglio private label con le montature ottiche in metallo personalizzabili KMO-007. Costruzione in metallo premium con 300 MOQ e supporto completo OEM/ODM."
-seoKeywords: "montature ottiche in metallo, produttore montature ottiche, fabbrica occhiali personalizzati, fornitore occhiali cinese, marchi occhiali lusso, montature metallo ingrosso, produzione ottica su misura, montature metallo personalizzabili"
+seoTitle: "Produttore di Montature Ottiche Rotonde in Metallo su Misura | KMO-007"
+seoDescription: "Montature ottiche rotonde con aste sottili in metallo, prodotte per il vostro marchio con adattamento di dimensioni e calzata; minimo 300 paia/modello."
+seoKeywords: "produttore di montature ottiche rotonde, montature ottiche rotonde su misura OEM, montature per occhiali a marchio proprio, fabbrica di montature ottiche, fornitore di montature rotonde, sviluppo di montature ottiche ODM, produttore di montature su misura"
 ---
 
 ## Caratteristiche

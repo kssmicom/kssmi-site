@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Occhiali da Sole in Acetato Eleganti di Lusso | Produttore Su Misura"
-seoDescription: "Eleva il tuo marchio con gli occhiali da sole in acetato di lusso KAS-138. Montature premium Mazzucchelli con MOQ 300. Supporto completo per personalizzazione OEM/ODM in Cina ora."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali private label lusso, fabbrica acetato Mazzucchelli Cina, fornitore occhiali da sole moda unisex, produzione occhiali su misura, montature acetato lusso all'ingrosso, occhiali da sole personalizzabili Cina"
+seoTitle: "Produttore di occhiali da sole ovali sottili su misura | KAS-138"
+seoDescription: "Occhiali da sole ovali sottili con frontale multimateriale e aste in acetato Mazzucchelli. Personalizzate la scelta delle lenti in nylon per ordini private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole ovali, occhiali da sole sottili personalizzati OEM, fabbrica di occhiali da sole con aste in acetato Mazzucchelli, occhiali da sole ovali a marchio privato, fornitore di occhiali da sole, produttore OEM di occhiali da sole, occhiali da sole ovali personalizzati"
 ---
 
 ## Caratteristiche

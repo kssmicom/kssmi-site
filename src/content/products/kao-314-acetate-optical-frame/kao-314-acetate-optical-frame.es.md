@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Acetato Retro Atrevidas KAO-314 | Fabricante a Medida"
-seoDescription: "Asóciese con una fábrica de primer nivel para las monturas ópticas de acetato retro atrevidas KAO-314. Cuenta con acetato Mazzucchelli y bisagras de 4+3 barriles. OEM/ODM completo con 300 MOQ."
-seoKeywords: "monturas ópticas de acetato, gafas ópticas personalizadas, fabricante de monturas ópticas OEM, fábrica de gafas en China, marcas de gafas de lujo, monturas de acetato al por mayor, producción de gafas a medida, proveedor de gafas ODM"
+seoTitle: "Fabricante de monturas marcadas de acetato de doble puente a medida | KAO-314"
+seoDescription: "Monturas ópticas de doble puente en acetato Mazzucchelli, JIMEI o JINYU; adaptación de colores y medidas bajo OEM/ODM, 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, fabricante de monturas de acetato de doble puente, monturas oftálmicas de acetato personalizadas, monturas ópticas de acetato de marca propia, fábrica OEM de gafas de acetato, colores personalizados para monturas de acetato, proveedor de monturas ópticas de acetato"
 ---
 
 ## Características

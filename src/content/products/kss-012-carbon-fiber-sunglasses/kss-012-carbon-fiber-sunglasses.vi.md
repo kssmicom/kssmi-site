@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát sợi carbon xa xỉ cổ điển KSS-012 | Nhà sản xuất OEM"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu Trung Quốc cho kính mát sợi carbon xa xỉ KSS-012. Kính mắt sợi carbon cấp hàng không CNC với dịch vụ OEM/ODM và MOQ 200."
-seoKeywords: "nhà sản xuất kính mát sợi carbon, gọng carbon tùy chỉnh, OEM kính mắt xa xỉ Trung Quốc, bán sỉ kính mát sợi carbon, kính mắt carbon gia công CNC, kính mát xa xỉ nhãn hiệu riêng, gọng kính tỷ lệ độ bền trên trọng lượng cao, kính mắt carbon hàng không cao cấp"
+seoTitle: "Nhà máy kính mát phẳng đỉnh sợi carbon nhãn hiệu riêng | KSS-012"
+seoDescription: "Kính mát phẳng đỉnh sợi carbon với phần trên dày và tròng nylon; phát triển vân carbon và màu tròng cho nhãn riêng; lô tối thiểu 200 cặp/mẫu."
+seoKeywords: "kính mát phẳng đỉnh sợi carbon, nhà sản xuất kính mát phẳng đỉnh tùy chỉnh, xưởng kính mát sợi carbon có phần trên dày, kính mát tròng nylon ODM, kính mát phẳng đỉnh nhãn riêng, phát triển kính sợi carbon OEM ODM, kính mát sợi carbon phần trên dày"
 ---
 
 ## Đặc điểm

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-012 Klasik Lüks Karbon Elyaf Güneş Gözlüğü | OEM Üreticisi"
-seoDescription: "KSS-012 lüks karbon elyaf güneş gözlükleri için önde gelen bir Çinli üreticiyle ortaklık kurun. OEM/ODM hizmetleri ve 200 MOQ ile CNC işlenmiş havacılık sınıfı karbon gözlükler."
-seoKeywords: "karbon elyaf güneş gözlüğü üreticisi, özel karbon çerçeveler, lüks gözlük OEM Çin, toptan karbon elyaf güneş gözlüğü, CNC işlenmiş karbon gözlük, özel marka lüks güneş gözlüğü, yüksek mukavemet-ağırlık oranlı çerçeveler, premium havacılık karbon gözlükleri"
+seoTitle: "Özel etiket düz üstlü karbon elyaf güneş gözlükleri fabrikası | KSS-012"
+seoDescription: "Kalın üst kenar ve naylon camlarla düz üstlü karbon elyaf güneş gözlükleri; özel etiket için karbon dokusu ve cam rengi geliştirin; minimum parti 200 çift/model."
+seoKeywords: "düz üstlü karbon elyaf güneş gözlükleri, özel üretim düz üstlü güneş gözlüğü üreticisi, üst kenarlı karbon elyaf güneş gözlüğü fabrikası, naylon camlı güneş gözlüğü ODM, özel etiket düz üstlü güneş gözlükleri, karbon elyaf güneş gözlüğü geliştirme OEM ODM, kalın üst kenarlı karbon elyaf güneş gözlükleri"
 ---
 
 ## Özellikler

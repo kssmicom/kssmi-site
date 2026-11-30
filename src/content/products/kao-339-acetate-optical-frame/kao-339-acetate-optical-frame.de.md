@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-339 Klassische Retro-Acetat-Brille | Individueller Lieferant"
-seoDescription: "Premium-Retro-Acetat-Brillenrahmen für individuelles Branding. Hergestellt aus Mazzucchelli-Acetat, MOQ 300 Stück, und umfassender B2B-OEM/ODM-Produktion."
-seoKeywords: "Acetat Brillenfassungen Hersteller, anpassbare Acetat Brillen, Retro Brillenfassungen Großhandel, Private Label Brillen Lieferant, Brillenfabrik China, Mazzucchelli Acetat Brillen, maßgeschneiderte Brillenproduktion, China Brillen Lieferant individuell"
+seoTitle: "OEM-Hersteller weicher quadratischer Acetatfassungen nach Maß | KAO-339"
+seoDescription: "Weiche quadratische Acetatfassungen mit dicken Rändern und gerundeter Unterkante. Entwickeln Sie Proportionen und Farbe für ODM-Programme; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, weiche quadratische Acetatfassungen nach Maß, quadratische Fassungen mit dicken Rändern OEM, Acetatfassungen für Private Label, Lieferant für Havana-Brillen in weicher Quadratform, Anpassung der Fassungsmaße aus Acetat, Entwicklung quadratischer Acetatbrillen"
 ---
 
 ## Eigenschaften

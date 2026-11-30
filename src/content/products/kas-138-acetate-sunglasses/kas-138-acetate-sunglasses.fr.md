@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Lunettes de Soleil en Acétate Élégantes Luxe | Fabricant Sur Mesure"
-seoDescription: "Élevez votre marque avec les lunettes de soleil en acétate de luxe KAS-138. Montures Mazzucchelli premium avec MOQ 300. Support complet de personnalisation OEM/ODM en Chine maintenant."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées, lunettes marque propre luxe, usine acétate Mazzucchelli Chine, fournisseur lunettes de soleil mode unisexe, production lunettes sur mesure, montures acétate luxe en gros, lunettes de soleil personnalisables Chine"
+seoTitle: "Fabricant de lunettes de soleil ovales fines sur mesure | KAS-138"
+seoDescription: "Lunettes de soleil ovales fines à face multimatériau et branches en acétate Mazzucchelli. Personnalisez le choix des verres nylon pour les commandes en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil ovales, lunettes de soleil fines personnalisées OEM, usine de lunettes de soleil à branches en acétate Mazzucchelli, lunettes de soleil ovales pour marque privée, fournisseur de lunettes de soleil, fabricant OEM de lunettes de soleil, lunettes de soleil ovales personnalisées"
 ---
 
 ## Caractéristiques

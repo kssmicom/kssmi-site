@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Klassische Unisex-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Partnern Sie mit einem führenden Hersteller für KAS-311 Acetat-Sonnenbrillen. Mit Mazzucchelli-Rahmen und 4+3 Barrel-Scharnieren. Voller OEM/ODM-Support mit 300 MOQ."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelle Unisex-Brillen, Mazzucchelli-Acetat-Rahmen, China Brillenfabrik, Großhandel Acetat-Sonnenbrillen, Luxus Private Label Brillen, maßgeschneiderte Sonnenbrillenproduktion, Premium Brillenlieferant"
+seoTitle: "Fabrik für quadratische Cat-Eye-Acetat-Sonnenbrillen nach Maß | KAS-311"
+seoDescription: "Quadratische Katzenaugen-Sonnenbrillen aus Mazzucchelli-Acetat, unter Ihrer Eigenmarke mit breiter Braue und eckigen Gläsern produziert, 300 Paar/Modell."
+seoKeywords: "Hersteller quadratischer Katzenaugen-Acetat-Sonnenbrillen, individuelle quadratische Katzenaugen-Sonnenbrillen OEM, Lieferant von Mazzucchelli-Acetat-Sonnenbrillen, Katzenaugen-Acetat-Sonnenbrillen Eigenmarke, Lieferant von Acetat-Sonnenbrillen mit gerader Oberkante, Acetat-Sonnenbrillen ODM Entwicklung, Hersteller individueller Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

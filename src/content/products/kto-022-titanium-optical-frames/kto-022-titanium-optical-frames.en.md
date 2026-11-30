@@ -45,9 +45,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-022 Luxury Titanium Optical Frames | Bespoke Manufacturer"
-seoDescription: "Elevate your luxury eyewear collection with KTO-022 customizable titanium optical frames. Specialist OEM/ODM production for premium brands with 300 MOQ."
-seoKeywords: "titanium optical frames, luxury eyewear manufacturing, eyewear OEM factory, China titanium glasses supplier, premium eyewear brand production, private label optical frames, customizable titanium frames, Chinese eyewear manufacturer"
+seoTitle: "Custom Soft Square Titanium Optical Frames Manufacturer | KTO-022"
+seoDescription: "Soft square titanium frames in tortoiseshell, black and silver tones, with a 300 pairs/model minimum; adapt the frame size and colourway for private label runs."
+seoKeywords: "custom square titanium optical frames, soft square titanium frames manufacturer, private label titanium eyeglass frames, OEM/ODM titanium frame factory, custom rounded square optical frames, titanium eyewear development supplier, bespoke titanium frame production"
 ---
 
 ## Technical Features

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Ireng Asetat Keling Klasik KAS-326 | Supplier Grosir"
-seoDescription: "Tuku kacamata ireng asetat keling klasik kustom saka pabrik OEM/ODM sing misuwur. Pigura Mazzucchelli berkualitas tinggi kanthi MOQ 300 lan dhukungan kustomisasi lengkap."
-seoKeywords: "kacamata ireng asetat kustom, kacamata asetat grosir, produsen kacamata ireng merek dhewe, pabrik kacamata kustom China, OEM kacamata ireng premium, kacamata ireng keling bisa disesuaikan, produksi kacamata desainer khusus"
+seoTitle: "Pabrik Kacamata Hitam Asetat Bunder Label Pribadi | KAS-326"
+seoDescription: "Kacamata hitam bunder saka asetat Mazzucchelli, dikembangake kanggo label pribadi kanthi warna lensa nilon sing dipilih miturut palet sampeyan, wiwit 300 pasang/model."
+seoKeywords: "kacamata hitam asetat bunder Mazzucchelli, kacamata hitam asetat bunder khusus, kacamata hitam bunder label pribadi, produsen OEM kacamata hitam bunder, warna lensa nilon khusus, pabrik kacamata asetat, pangembangan kacamata hitam label pribadi"
 ---
 
 ## Fitur

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Gọng kính axetat trong suốt | Nhà máy B2B"
-seoDescription: "Ra mắt gọng kính quang học axetat Mazzucchelli trong suốt với càng đánh bóng thủ công và bản lề đinh tán 7 chấu. Tùy chỉnh logo và màu OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat trong suốt, càng kính axetat OEM đánh bóng thủ công, gọng axetat Mazzucchelli tùy chỉnh tại Trung Quốc, gọng kính quang học nhãn hiệu riêng cho cửa hàng boutique, bán buôn kính axetat vân đồi mồi, gọng kính quang học với logo dập nổi tùy chỉnh, gọng kính quang học ODM tùy chỉnh màu, sản xuất kính thiết kế"
+seoTitle: "Nhà sản xuất OEM gọng kính quang học tròn bằng axetat | KAO-307"
+seoDescription: "Gọng kính quang học tròn nhỏ bằng axetat Mazzucchelli vân đồi mồi với viền mảnh. Điều chỉnh màu sắc và kích thước cho dòng nhãn riêng của bạn; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học tròn bằng axetat, nhà sản xuất kính mắt theo yêu cầu, gọng kính quang học OEM ODM, kính axetat nhãn hiệu riêng, gọng axetat Mazzucchelli, gọng kính tròn nhỏ, nhà sản xuất gọng kính axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

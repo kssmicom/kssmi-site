@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-312 Trendige Acetat-Sonnenbrille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Brillenportfolio mit der trendigen Acetat-Sonnenbrille KAS-312. Premium-Mazzucchelli-Material, 300er MOQ und vollständige OEM/ODM-Anpassung."
-seoKeywords: "Acetatbrillen-Hersteller, individuelle Modabrillen, Acetatfassungen-Fabrik China, unabhängige Brillendesigner, Sonnenbrillen-Großhändler, anpassbare Acetat-Sonnenbrillen, OEM ODM Sonnenbrillenproduktion, Premium-Brillenfabrik China"
+seoTitle: "Hersteller markanter Wayfarer-Acetat-Sonnenbrillen nach Maß | KAS-312"
+seoDescription: "Wayfarer-Sonnenbrillen aus Acetat mit dicker Fassung aus Mazzucchelli-, JIMEI- oder JINYU-Acetat. Passen Sie die Frontproportionen für Ihr Private Label an; 300 Paar/Modell."
+seoKeywords: "Hersteller markanter Wayfarer-Acetat-Sonnenbrillen, Sonnenbrillen aus Acetat mit dicker Fassung nach Maß, Mazzucchelli-Acetat-Sonnenbrillen OEM, Wayfarer-Sonnenbrillen-Fabrik für Private Label, OEM-ODM-Entwicklung von Acetat-Sonnenbrillen, Hersteller von Acetatbrillen nach Maß, Lieferant von Wayfarer-Sonnenbrillen aus Acetat"
 ---
 
 ## Eigenschaften

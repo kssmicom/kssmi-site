@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Luxury Acetate & Metal Optical Frames | Manufacturer"
-seoDescription: "Premium acetate and metal optical frames available for full bespoke customization. Supporting luxury brands with ion-plated hardware and 300 MOQ per model."
-seoKeywords: "acetate metal optical frames manufacturer, custom OEM optical frames, luxury private label eyewear production, wholesale hybrid metal frames, Chinese premium eyewear factory, customizable optical frames China, bespoke designer eyewear production, high-end optical frame supplier"
+seoTitle: "Custom Round Acetate & Metal Optical Frames Manufacturer | KMO-228"
+seoDescription: "Round acetate front with slim gold-tone metal temples and an ion-plated finish. Develop the colour range and sizing around this frame; 300 pairs/model."
+seoKeywords: "round acetate metal optical frames, custom acetate frames manufacturer, private label optical frames, OEM ODM optical frames, acetate front metal temple frames, custom eyewear manufacturer, ion plated optical frames factory"
 ---
 
 ## Technical Features

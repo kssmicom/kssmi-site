@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-023 Lüks Titanyum Optik Çerçeveler | OEM"
-seoDescription: "Lüks markalar için tasarlanmış premium titanyum optik çerçeveler. Tam OEM/ODM özelleştirme, 300 adet MOQ ve bağımsız tasarımcılar için ısmarlama logo seçenekleri."
-seoKeywords: "titanyum optik çerçeve üreticisi, özel OEM optik çerçeveler, lüks özel etiketli gözlük, toptan titanyum çerçeveler, Çin gözlük fabrikası, premium güneş gözlüğü tedarikçisi, titanyum gözlük OEM, ısmarlama çerçeve özelleştirme"
+seoTitle: "Özel Üretim Geometrik Titanyum Optik Çerçeve Üreticisi | KTO-023"
+seoDescription: "İnce geometrik halkalı geometrik titanyum optik çerçeve; halka oranları ve renk seçenekleri OEM projeleri için geliştirilebilir, minimum 300 çift/model."
+seoKeywords: "özel üretim geometrik titanyum optik çerçeve, geometrik titanyum çerçeve üreticisi, özel etiket geometrik gözlük çerçevesi, OEM/ODM titanyum optik çerçeve tedarikçisi, geometrik titanyum gözlük fabrikası, özel üretim köşeli titanyum çerçeve, geometrik titanyum optik çerçeve üretimi Özel üretim"
 ---
 
 ## Özellikler

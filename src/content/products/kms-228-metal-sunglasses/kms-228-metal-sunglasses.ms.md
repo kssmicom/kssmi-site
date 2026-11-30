@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Cermin Mata Hitam Logam Fesyen Mewah | Pembekal Borong"
-seoDescription: "Rakan kongsi dengan pengeluar tersuai terkemuka untuk cermin mata hitam logam mewah KMS-228 yang menampilkan penyaduran ion dan lensa nilon. MOQ 300 dengan sokongan OEM/ODM penuh."
-seoKeywords: "pengeluar cermin mata hitam logam, cermin mata hitam OEM tersuai, kacamata label peribadi mewah, bingkai logam borong, kilang kacamata China, pengeluar cermin mata hitam boleh suai, pembekal kacamata premium, pengeluaran kacamata China"
+seoTitle: "Kilang cermin mata hitam logam geometri besar ODM | KMS-228"
+seoDescription: "Cermin mata hitam logam geometri besar dengan bahagian depan lebar dan kanta nilon gradien. Kami membangunkan bentuk dan kemasan melalui projek ODM. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam, pengeluar cermin mata hitam tersuai, pengeluar cermin mata hitam label peribadi, pengeluar cermin mata hitam saiz besar, kilang cermin mata hitam logam geometri, pengeluar cermin mata tersuai, pembuatan cermin mata OEM/ODM"
 ---
 
 ## Ciri-ciri Utama

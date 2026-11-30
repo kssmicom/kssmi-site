@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-502 时尚潮流板材太阳镜 | 定制工厂"
-seoDescription: "通过可定制的 KAS-502 时尚板材太阳镜提升您的私有品牌组合。优质马祖凯利镜框，300 付起订，提供全面的 OEM/ODM 支持。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢华私有品牌眼镜, 批发板材镜框, 中国眼镜工厂, 时尚中性太阳镜, 高端眼镜生产, 可定制板材眼镜"
+seoTitle: "自有品牌窄椭圆板材太阳镜工厂 | KAS-502"
+seoDescription: "采用马祖凯利（Mazzucchelli）板材与尼龙镜片的窄椭圆太阳镜；可开发紧凑框型与玫瑰色或哈瓦那配色，300付/款起。"
+seoKeywords: "Mazzucchelli板材窄椭圆太阳镜, 定制窄椭圆板材太阳镜, 自有品牌板材太阳镜制造商, 板材太阳镜OEM开发, 尼龙镜片太阳镜工厂, 紧凑椭圆太阳镜框供应商, 定制板材眼镜采购"
 ---
 
 ## 特点

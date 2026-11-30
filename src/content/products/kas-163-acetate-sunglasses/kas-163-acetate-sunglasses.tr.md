@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Lüks Klasik Asetat Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "KAS-163 lüks asetat güneş gözlükleri için önde gelen bir fabrika ile ortaklık kurun. Premium Mazzucchelli asetat, 3+2 perçinli menteşeler ve ısmarlama OEM/ODM için 300 MOQ içerir."
-seoKeywords: "asetat güneş gözlüğü üreticisi, KAS-163 özel gözlük, Çin asetat gözlük fabrikası, lüks özel marka güneş gözlüğü, toptan Mazzucchelli asetat çerçeveler, ısmarlama gözlük üretim ortağı, premium marka gözlük tedarikçisi, özelleştirilebilir asetat güneş gözlüğü Çin"
+seoTitle: "Özel etiket için kedi gözü asetat güneş gözlüğü OEM fabrikası | KAS-163"
+seoDescription: "Mazzucchelli asetatlı, yukarı kıvrık kedi gözü güneş gözlükleri, özel etiket programları için ODM ile kanatlı ön yapıda geliştirilir, 300 çift/model."
+seoKeywords: "kedi gözü asetat güneş gözlüğü üreticisi, özel kedi gözü asetat güneş gözlüğü OEM, özel etiket kedi gözü güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü fabrikası, kedi gözü güneş gözlüğü tedarikçisi, asetat güneş gözlüğü ODM geliştirme, özel asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

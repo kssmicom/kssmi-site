@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Montatura Ottica in Acetato Luxury Retrò | Partner di Produzione"
-seoDescription: "Eleva il tuo portfolio private label con la montatura ottica in acetato KAO-312. Acetato Mazzucchelli personalizzato, MOQ 300 e supporto branding OEM/ODM completo."
-seoKeywords: "acetato Mazzucchelli, montature ottiche in acetato, produttore di occhiali, fabbrica di occhiali Cina, case di moda lusso, occhiali private label, montature ottiche personalizzabili, occhiali in acetato retrò"
+seoTitle: "Produttore di Private Label: Montature Ottiche Spesse in Acetato | KAO-312"
+seoDescription: "Montature ottiche quadrate in acetato Mazzucchelli con sopracciglio marcato. Sviluppate colori Havana e neon e misure per OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, montature spesse quadrate in acetato, produttore di montature in acetato su misura, montature private label ODM, fabbrica di occhiali in acetato OEM, fornitore di montature in acetato avana, sviluppo di montature in acetato dal design deciso"
 ---
 
 ## Caratteristiche

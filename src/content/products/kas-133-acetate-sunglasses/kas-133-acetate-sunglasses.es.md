@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato de Lujo KAS-133 | Fabricante a Medida"
-seoDescription: "Asóciese con una fábrica de acetato líder en China para las gafas de sol de lujo KAS-133. Ofrecemos personalización OEM/ODM completa con 300 MOQ para diseñadores globales."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de lujo de marca privada, monturas de acetato al por mayor, fábrica de gafas china, proveedor de gafas de sol unisex de tendencia, producción de gafas a medida, fabricación de gafas en China"
+seoTitle: "Fábrica de gafas de sol rectangulares finas de acetato para marca propia | KAS-133"
+seoDescription: "Gafas de sol rectangulares finas de acetato Mazzucchelli, desarrolladas para líneas OEM de marca propia, con selección personalizada de lentes de nailon y mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol finas de acetato, gafas de sol rectangulares personalizadas OEM, gafas de sol de acetato de marca propia, fábrica de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol finas, producción OEM de gafas de sol de acetato, fabricante de gafas de sol personalizadas"
 ---
 
 ## Características

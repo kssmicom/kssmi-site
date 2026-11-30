@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-202 Luxus-Fashion Randlose Metall-Sonnenbrille | OEM-Fabrik"
-seoDescription: "Beziehen Sie die KRS-202 Luxus-Randlos-Metall-Sonnenbrille von einem führenden chinesischen OEM-Hersteller. Premium-Nylongläser und langlebige Scharniere mit 300 MOQ. Kontaktieren Sie uns für ODM."
-seoKeywords: "Hersteller randlose Metall-Sonnenbrillen, Luxus-Modebrillen Großhandel, maßgeschneiderte OEM-Sonnenbrillen China, Eigenmarken-Sonnenbrillen-Lieferant, Unisex-Randlosbrillen-Fabrik, High-End-Sonnenbrillen ODM, Premium-Metallrahmen-Sonnenbrillen, Export-Qualitätsbrillen Großhandel"
+seoTitle: "Flat-Top Hersteller randloser Metall-Sonnenbrillen nach Maß | KRS-202"
+seoDescription: "Randlose rechteckige Sonnenbrillen aus Premium-Metall mit Nylon-Gläsern im Verlauf, im Private-Label-ODM an Ihr Design angepasst; 300 Paar/Modell."
+seoKeywords: "Hersteller randloser rechteckiger Sonnenbrillen, individuelle Sonnenbrillen aus Metall OEM, Private-Label-Sonnenbrillen Fabrik, ODM-Lieferant randloser Brillen, Hersteller von Sonnenbrillen mit Nylongläsern, Designentwicklung für Sonnenbrillen, Hersteller individueller Sonnenbrillen"
 ---
 
 ## Eigenschaften

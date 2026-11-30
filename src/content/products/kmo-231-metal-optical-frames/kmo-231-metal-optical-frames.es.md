@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-231 Monturas Ópticas de Metal de Lujo Clásico | Fábrica Personalizada"
-seoDescription: "Asóciese con una fábrica líder para monturas ópticas de metal KMO-231. Metal premium con galvanoplastia iónica y bisagras 2+1. ¡MOQ de 300 para producción OEM/ODM a medida!"
-seoKeywords: "fabricante de monturas ópticas de metal, monturas ópticas OEM personalizadas, fábrica de gafas china, producción de gafas de lujo a medida, venta al por mayor de monturas de metal de marca propia, proveedor de gafas de metal personalizables, proveedor de monturas ópticas de metal de China, OEM de gafas de diseñador independiente"
+seoTitle: "Fábrica OEM de monturas ópticas sin aro de metal a medida | KMO-231"
+seoDescription: "Monturas ópticas sin aro en metal dorado brillante, con varillas planas y ligeras. Adapta la forma de la lente y el acabado para OEM u ODM; 300 pares/modelo."
+seoKeywords: "monturas ópticas sin aro de metal, fabricante de monturas sin aro a medida, monturas ópticas de marca propia, monturas ópticas OEM ODM, proveedor de monturas sin aro, fabricante de gafas a medida, fábrica de monturas ópticas de metal dorado"
 ---
 
 ## Características

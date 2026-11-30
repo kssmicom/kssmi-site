@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-044 Lüks Karbon Fiber Güneş Gözlüğü | Özel OEM Üreticisi"
-seoDescription: "Lider bir Çinli OEM üreticisinden premium KSS-044 karbon fiber güneş gözlüğü temin edin. Lüks markalar için 200 adet MOQ ile tam ODM özelleştirme sunuyoruz."
-seoKeywords: "karbon fiber güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, özel marka gözlük Çin, toptan karbon fiber çerçeveler, lüks güneş gözlüğü tedarikçisi, özelleştirilmiş karbon fiber gözlük, B2B güneş gözlüğü üreticisi, ihracat kalitesinde gözlük Çin"
+seoTitle: "Kare Karbon Elyaf Güneş Gözlüğü Özel Etiket Fabrikası | KSS-044"
+seoDescription: "Yumuşak köşeli tam halkalı kare karbon elyaf güneş gözlükleri; dokuma bitişini ve çerçeve uyumunu özel etiket için belirleyin, 200 çift/model."
+seoKeywords: "özel üretim kare karbon elyaf güneş gözlükleri, kare karbon elyaf güneş gözlüğü üreticisi, karbon elyaf güneş gözlüğü OEM/ODM fabrikası, özel etiket kare güneş gözlükleri, karbon elyaf güneş gözlüğü OEM/ODM tedarikçisi, karbon elyaf gözlük geliştirme, kare güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 Premium Stilvolle Acetat-Sonnenbrille | Großhandel Lieferant"
-seoDescription: "Werten Sie Ihre Brillenmarke mit der KAS-322 Premium Mazzucchelli Acetat-Sonnenbrille auf. Kompetente OEM/ODM-Fertigungsunterstützung mit 300 Stück MOQ und vollständiger Individualisierung."
-seoKeywords: "Mazzucchelli Acetat Sonnenbrillen, Acetat Sonnenbrillen Hersteller, China Brillenfabrik, Private Label Brillenmarken, Großhandel Mode Sonnenbrillen, kundenspezifische Acetat Brillen, OEM ODM Sonnenbrillen Produktion, maßgeschneiderte Modebrillen"
+seoTitle: "Hersteller rechteckiger Acetat-Sonnenbrillen OEM/ODM | KAS-322"
+seoDescription: "Rechteckige Sonnenbrillen aus Mazzucchelli-Acetat mit tiefer Front und breiten Bügeln, entwickelt für Private-Label-Produktion OEM/ODM. Bestellung ab 300 Paar/Modell."
+seoKeywords: "Hersteller rechteckiger Acetat-Sonnenbrillen, Acetat-Sonnenbrillen aus Mazzucchelli nach Maß, Fabrik für rechteckige Sonnenbrillen, Private-Label-Produktion von Acetat-Brillen, Lieferant rechteckiger Sonnenbrillen nach Maß, OEM-Entwicklung von Acetat-Sonnenbrillen, Fabrik für Acetat-Sonnenbrillen aus Mazzucchelli"
 ---
 
 ## Eigenschaften

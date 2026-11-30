@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Bingkai Optik Gentian Karbon Bijian Mahogani Mewah | OEM"
-seoDescription: "Rakan kongsi dengan pengeluar terkemuka China untuk bingkai optik gentian karbon bijian mahogani KSO-225. Perkhidmatan OEM/ODM pakar dengan 200 MOQ."
-seoKeywords: "pengeluar bingkai optik gentian karbon, kacamata bijian mahogani tersuai, kilang bingkai optik OEM China, bingkai gentian karbon mewah borong"
+seoTitle: "Kilang OEM bingkai optik bulat gentian karbon corak kayu tersuai | KSO-225"
+seoDescription: "Bingkai optik bulat gentian karbon dengan hadapan urat kayu mahogani dan tangkai titanium; sesuaikan kemasan dan padanan untuk label peribadi, dari 200 pasang/model."
+seoKeywords: "bingkai optik bulat gentian karbon, pengilang bingkai gentian karbon tersuai, bingkai gentian karbon urat kayu, kilang bingkai optik tangkai titanium, bingkai optik bulat label peribadi, pembangunan cermin mata gentian karbon OEM ODM, pembekal bingkai gentian karbon mahogani"
 ---
 
 ## Ciri-ciri Utama

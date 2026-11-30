@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Óculos de Sol Unissex em Acetato de Luxo | Fabricante Sob Medida"
-seoDescription: "Expanda seu portfólio de óculos de luxo com óculos de sol unissex sob medida feitos em acetato Mazzucchelli premium. Oferecemos personalização total OEM/ODM a 300 MOQ."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol unissex OEM personalizados, óculos de luxo de marca própria, armações de acetato premium no atacado, fábrica de óculos sob medida da China, óculos de sol de moda personalizáveis, fornecedor independente de óculos, produção de óculos de luxo da China"
+seoTitle: "Fabricante OEM de óculos de sol de acetato com topo reto sob medida | KAS-114"
+seoDescription: "Óculos de sol retangulares de acetato com borda superior reta e espessa. Desenvolva a frente marcante no acetato escolhido e defina o tom das lentes; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol sob medida, óculos de sol de acetato de frente reta OEM ODM, fábrica de óculos de sol de acetato marca própria, fabricante de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol retangulares de frente reta, óculos de sol de acetato com borda superior reta OEM, fábrica de óculos de sol de acetato sob medida"
 ---
 
 ## Características Técnicas

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRO-203 Lüks Çerçevesiz Metal Optik Çerçeve Üreticisi | OEM"
-seoDescription: "Çin'in önde gelen gözlük fabrikasından birinci sınıf KRO-203 çerçevesiz optik gözlük çerçeveleri sipariş edin. Özel OEM/ODM markaları için yaylı menteşe ve 300 MOQ."
-seoKeywords: "çerçevesiz optik çerçeve üreticisi, özel metal gözlük OEM, toptan çerçevesiz gözlük Çin, özel marka optik çerçeveler, premium metal gözlük fabrikası, KRO-203 gözlük çerçevesi tedarikçisi"
+seoTitle: "OEM yumuşak kare çerçevesiz çerçeve fabrikası | KRO-203"
+seoDescription: "Yumuşak kare lens formlu, açık ve hafif ön yapıya sahip çerçevesiz metal optik çerçeveler. Özel etiket üretiminiz için lens formunu ve finişi belirleyin; 300 çift/model."
+seoKeywords: "çerçevesiz metal optik çerçeve, özel üretim optik çerçeve üreticisi, özel etiket metal gözlük çerçevesi, yumuşak kare çerçevesiz çerçeve OEM, OEM ODM optik çerçeve tedarikçisi, özel optik çerçeve fabrikası, çerçevesiz gözlük çerçevesi üreticisi"
 ---
 
 ## Özellikler

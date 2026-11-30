@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Unisex KAS-346 | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder para gafas de sol de acetato Mazzucchelli KAS-346. Ofrecemos personalización OEM/ODM completa con MOQ de 300."
-seoKeywords: "fabricante gafas de sol acetato, gafas sol OEM personalizadas, gafas marca propia lujo, monturas acetato al por mayor, fábrica gafas china, gafas sol a medida OEM, proveedor gafas premium, producción eyewear china"
+seoTitle: "Fabricante de Gafas de Sol Cuadradas de Acetato Mazzucchelli | KAS-346"
+seoDescription: "Gafas de sol cuadradas y robustas en acetato Mazzucchelli, JIMEI o JINYU; adaptamos el perfil del borde superior recto y el color a su marca privada. 300 pares/modelo."
+seoKeywords: "gafas de sol cuadradas de acetato Mazzucchelli, fabricante de gafas de sol de acetato cuadradas personalizadas, gafas de sol cuadradas de marca privada OEM, desarrollo ODM de gafas de sol de acetato, fábrica de gafas de sol con lentes de nailon, proveedor de monturas de sol de acetato, fabricación de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

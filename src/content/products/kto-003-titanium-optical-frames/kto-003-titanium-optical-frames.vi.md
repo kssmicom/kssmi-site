@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-003 Gọng kính cận Titanium cổ điển xa xỉ | Xưởng tùy chỉnh"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu cho gọng kính cận titanium xa xỉ KTO-003. Titan cấp hàng không mạ ion cao cấp với MOQ 300 và OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất gọng kính titanium, kính mắt titanium tùy chỉnh OEM, gọng kính cận nhãn hiệu riêng xa xỉ, bán buôn gọng kính titanium, xưởng kính mắt titanium Trung Quốc, nhà cung cấp gọng titanium tùy chỉnh, sản xuất kính mắt titanium cao cấp, xưởng gọng kính cận titanium Trung Quốc"
+seoTitle: "Xưởng gọng kính quang học hình học titan OEM theo yêu cầu | KTO-003"
+seoDescription: "Gọng kính quang học hình học bằng titan với thanh ngang trên trang trí; thiết lập chi tiết mặt trước và độ vừa qua phát triển ODM, tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học hình học titan tùy chỉnh, nhà sản xuất gọng kính quang học hình học titan, xưởng gọng kính quang học titan OEM, gọng kính quang học titan nhãn riêng, nhà cung cấp kính titan OEM/ODM, phát triển kính titan thanh ngang trên, nhà sản xuất gọng kính quang học vuông titan"
 ---
 
 ## Đặc điểm

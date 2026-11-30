@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Şık Retro Asetat Optik Çerçeveler | Üretim Ortağı"
-seoDescription: "KAO-323 şık retro asetat optik çerçeveler için lider bir Çin fabrikasıyla ortaklık kurun. Lüks moda markaları için 300 MOQ ile tam OEM/ODM özel kişiselleştirme."
-seoKeywords: "asetat optik çerçeveler, özel asetat çerçeve üreticisi, Çin gözlük fabrikası, lüks moda markası gözlükleri, ısmarlama asetat çerçeve üretimi, özel marka optik çerçeveler, toptan şık retro gözlükler, Çin gözlük tedarikçisi"
+seoTitle: "Özel yuvarlatılmış dikdörtgen asetat çerçeve fabrikası | KAO-323"
+seoDescription: "Yarı saydam kırmızı yuvarlatılmış dikdörtgen Mazzucchelli asetat optik çerçeveler. Rengi ve oranları ODM geliştirmesi için ayarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, özel yuvarlatılmış dikdörtgen asetat çerçeveler, yarı saydam kırmızı asetat çerçeve OEM, özel etiket optik çerçeve ODM fabrikası, özel asetat gözlük çerçevesi tedarikçisi, asetat çerçeve renk kişiselleştirme, yuvarlatılmış asetat gözlük geliştirme"
 ---
 
 ## Özellikler

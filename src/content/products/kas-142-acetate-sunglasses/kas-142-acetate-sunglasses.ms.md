@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Cermin Mata Hitam Asetat Trend & Bergaya | Pengilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat mewah KAS-142 yang boleh disesuaikan. Memaparkan asetat Mazzucchelli dan 300 MOQ untuk jenama fesyen global."
-seoKeywords: "cermin mata hitam asetat, pengilang fesyen cermin mata, kilang cermin mata China, rumah fesyen mewah, bingkai asetat boleh suai, borong cermin mata hitam, pengeluaran cermin mata hitam OEM ODM"
+seoTitle: "Kilang OEM cermin mata hitam asetat segi empat tepat tersuai | KAS-142"
+seoDescription: "Cermin mata hitam asetat Mazzucchelli segi empat, dibangunkan untuk pengeluaran OEM dan label peribadi, dengan pemilihan kanta nilon dan 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat segi empat, cermin mata hitam asetat tersuai OEM, kilang cermin mata hitam asetat Mazzucchelli, pengeluar cermin mata hitam label peribadi, pengeluaran cermin mata hitam OEM, pembekal bingkai asetat, pengeluar cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

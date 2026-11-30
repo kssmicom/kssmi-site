@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Gafas de Sol de Acetato de Lujo Únicas | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato KAS-020 personalizables. Con monturas Mazzucchelli premium y MOQ de 300 para marcas de gafas de lujo."
-seoKeywords: "fabricante de gafas de sol de acetato, OEM de gafas de lujo personalizadas, monturas Mazzucchelli premium, venta al por mayor de gafas de sol unisex, fábrica de producción de gafas en China, gafas de moda personalizables, proveedor de gafas de acetato a medida, gafas de marca propia China"
+seoTitle: "Fabricante de gafas de sol cuadradas de acetato de marca propia | KAS-020"
+seoDescription: "Gafas de sol cuadradas de acetato Mazzucchelli con frontal compacto y lentes de nailon. Ajusta el tamaño y el tono de las lentes para un proyecto OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol cuadradas de acetato Mazzucchelli, gafas de sol cuadradas de acetato a medida, fábrica OEM de gafas de sol cuadradas, gafas de sol cuadradas de acetato de marca propia, proveedor de gafas de sol de acetato compactas, desarrollo ODM de gafas de sol cuadradas, fabricante de gafas de sol de acetato de marca propia"
 ---
 
 ## Características

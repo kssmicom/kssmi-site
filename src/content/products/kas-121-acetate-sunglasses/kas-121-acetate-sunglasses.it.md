@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Occhiali da Sole in Acetato Vintage Classici | Fornitore Personalizzato"
-seoDescription: "Eleva il tuo marchio privato di lusso con i nostri occhiali da sole in acetato Mazzucchelli premium d'ispirazione vintage. Offriamo personalizzazione completa OEM/ODM con un MOQ di 300 pezzi."
-seoKeywords: "produttore di occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali di lusso private label, montature in acetato all'ingrosso, fabbrica cinese di occhiali in acetato, occhiali da sole bespoke OEM, fornitore di occhiali per designer indipendenti, produzione occhiali da sole Cina"
+seoTitle: "Produttore OEM di occhiali da sole rotondi in acetato Mazzucchelli | KAS-121"
+seoDescription: "Occhiali da sole rotondi in acetato Mazzucchelli con lente compatta e ponte largo. Adattate il frontale vintage e il colore lenti per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole rotondi in acetato, occhiali da sole rotondi vintage OEM, occhiali da sole rotondi in acetato private label, occhiali da sole rotondi in acetato Mazzucchelli, fabbrica di occhiali da sole in acetato su misura, sviluppo di occhiali da sole rotondi OEM ODM, produttore di occhiali da sole su misura"
 ---
 
 ## Caratteristiche

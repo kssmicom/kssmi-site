@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Titanium Fesyen Mewah KTS-207 | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam titanium gred aeroangkasa yang boleh disesuaikan. Bingkai premium KTS-207 dengan kanta nilon dan 300 MOQ untuk OEM/ODM."
-seoKeywords: "pengilang cermin mata hitam titanium, kilang cermin mata hitam OEM tersuai, label peribadi cermin mata mewah, pembekal bingkai titanium China, pengeluaran cermin mata tempahan, borong cermin mata uniseks China, cermin mata hitam premium boleh disesuaikan, cermin mata untuk jenama mewah"
+seoTitle: "Kilang Cermin Mata Hitam Titanium Tanpa Bingkai Label Peribadi | KTS-207"
+seoDescription: "Cermin mata hitam titanium tanpa bingkai dengan kanta geometri atas rata. Pembangunan label peribadi dan OEM menyesuaikan kemasan logam dan padanan; minimum 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam titanium tanpa bingkai, pengilang cermin mata hitam geometri tersuai, kilang cermin mata hitam tanpa bingkai OEM, cermin mata hitam titanium label peribadi, pembangunan cermin mata ODM, pembekal cermin mata hitam titanium"
 ---
 
 ## Ciri-ciri Utama

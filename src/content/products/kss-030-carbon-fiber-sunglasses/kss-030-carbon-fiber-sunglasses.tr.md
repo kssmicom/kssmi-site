@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-030 Lüks Karbon Elyaf Güneş Gözlüğü | OEM & ODM Üreticisi"
-seoDescription: "KSS-030, lüks gözlük markaları için birinci sınıf bir karbon elyaf çerçevedir. 200 MOQ ile tam OEM & ODM özelleştirme. Önde gelen bir Çinli ihracat fabrikasıyla ortaklık kurun."
-seoKeywords: "karbon elyaf güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, özel marka gözlük Çin, toptan karbon elyaf çerçeveler, lüks güneş gözlüğü tedarikçisi"
+seoTitle: "Özel etiket yuvarlak köşeli kare karbon elyaf güneş gözlüğü OEM üreticisi | KSS-030"
+seoDescription: "Hafif yukarı kıvrılan tepeli yumuşak kare karbon elyaf güneş gözlüğü; oturuş ve karbon yüzeyi özel etiket üretimi için uyarlayın, 200 çift/model."
+seoKeywords: "özel üretim yumuşak kare karbon elyaf güneş gözlüğü, yumuşak kare karbon elyaf güneş gözlüğü üreticisi, karbon elyaf güneş gözlüğü OEM fabrikası, özel etiket kare güneş gözlüğü, OEM/ODM karbon elyaf gözlük tedarikçisi, karbon elyaf güneş gözlüğü geliştirme, özel üretim kare karbon elyaf güneş gözlüğü fabrikası"
 ---
 
 ## Özellikler

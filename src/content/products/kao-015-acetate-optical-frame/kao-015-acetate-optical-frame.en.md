@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Luxury Clear Acetate Optical Frames | Custom Supplier"
-seoDescription: "Hand-finished Mazzucchelli acetate optical frames use 5-barrel hinges and clear/yellow styling. Tailor sizing and metal logos via OEM/ODM; 300 pairs/model."
-seoKeywords: "luxury clear acetate optical frames manufacturer, OEM hand finished Mazzucchelli frames, custom metal logo optical eyewear, China acetate optical frame supplier, private label frames for fashion houses, wholesale 5-barrel hinge optical frames, ODM custom dimension optical frames, bespoke optical frames for retail chains"
+seoTitle: "Custom Flat-Top Acetate Eyeglass Frames Manufacturer | KAO-015"
+seoDescription: "Flat-top rectangular optical frames in Mazzucchelli acetate. Customize the contrast between the front and temples for private label; 300 pairs/model."
+seoKeywords: "custom acetate optical frames manufacturer, flat top acetate frames, rectangular eyeglass frames OEM, private label acetate eyewear, Mazzucchelli acetate frames, custom eyewear manufacturer, OEM ODM optical frames"
 ---
 
 ## Technical Features

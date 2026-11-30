@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Lunettes de Soleil en Titane de Luxe Uniques | Usine Custom"
-seoDescription: "Associez-vous à une usine KSSMI de premier plan pour des lunettes de soleil en titane premium KTS-020. Personnalisation OEM/ODM complète pour les marques de luxe à 300 MOQ."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil OEM personnalisées, lunettes de marque propre de luxe, usine chinoise de lunettes en titane, fournisseur de lunettes de soleil premium, montures en titane sur mesure, production de lunettes en Chine, vente en gros de lunettes de soleil de luxe"
+seoTitle: "Fabricant OEM de Lunettes de Soleil Rondes en Titane sur mesure | KTS-020"
+seoDescription: "Lunettes de soleil rondes en titane, cercle et branche fins et unisexes, produites selon spécification OEM avec sélection de verres en nylon ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil rondes en titane sur mesure, lunettes de soleil en titane marque privée, usine OEM de lunettes de soleil en titane, production ODM de lunettes en titane, lunettes de soleil rondes en titane personnalisées, fabricant de lunettes en titane"
 ---
 
 ## Caractéristiques

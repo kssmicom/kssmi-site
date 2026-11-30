@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Occhiali da Sole in Fibra di Carbonio Personalizzati | Fornitore OEM"
-seoDescription: "Occhiali da sole premium in fibra di carbonio di grado aerospaziale da un produttore cinese con personalizzazione completa OEM/ODM e private label a partire da 200 pezzi."
-seoKeywords: "produttore occhiali fibra di carbonio, occhiali OEM personalizzati, private label occhiali Cina, montature fibra carbonio all'ingrosso, fabbrica occhiali CNC, occhiali sportivi OEM, fornitore occhiali lusso, occhiali qualità export"
+seoTitle: "Produttore occhiali da sole rettangolari in fibra di carbonio su misura | KSS-011"
+seoDescription: "Occhiali da sole rettangolari in fibra di carbonio con frontale a trama opaca e lenti in nylon; scegli tinta lenti e vestibilità per ordini OEM, 200 paia/modello."
+seoKeywords: "occhiali da sole rettangolari in fibra di carbonio, produttore di occhiali da sole in fibra di carbonio su misura, fabbrica di occhiali da sole con trama in carbonio opaca, occhiali da sole con lenti in nylon OEM, occhiali da sole rettangolari private label, sviluppo di occhiali da sole in fibra di carbonio OEM ODM, fornitore di occhiali da sole in fibra di carbonio a montatura completa"
 ---
 
 ## Caratteristiche

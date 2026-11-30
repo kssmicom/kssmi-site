@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Frame Optik Logam Fesyen Unik | Supplier Grosir"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame optik logam KMO-258 sing bisa disesuaikan. Ngarep asetat premium kanthi gagang dilapisi ion kanggo merek mewah. MOQ 300."
-seoKeywords: "frame logam asetat, frame optik logam, produsen kacamata, pabrik kacamata China, merek kacamata label pribadi, frame optik grosir, produksi kacamata kustom, kacamata lapis ion"
+seoTitle: "Pabrik Frame Optik Bunder Asetat Kanthi Kreteg Logam kustom | KMO-258"
+seoDescription: "Produksi kanggo label pribadi sampeyan. Rim bunder asetat biru tlaga ing kreteg logam tipis lan tangkai; pilih warna asetat bening lan lapisan, saka 300 pasang/model."
+seoKeywords: "produsen frame optik bunder asetat kustom, frame asetat kreteg logam, frame optik asetat bening, pabrik frame optik label pribadi, pemasok frame asetat OEM/ODM, frame bunder kreteg logam, frame optik asetat kustom"
 ---
 
 ## Fitur

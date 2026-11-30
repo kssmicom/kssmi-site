@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Lüks Şık Asetat Güneş Gözlüğü | Özel Üretim Üreticisi"
-seoDescription: "KAS-138 lüks asetat güneş gözlükleri ile markanızı yükseltin. 300 MOQ ile premium Mazzucchelli çerçeveler. Şimdi Çin'de tam OEM/ODM özel üretim desteği."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel etiketli gözlük, Çin Mazzucchelli asetat fabrikası, unisex moda güneş gözlüğü tedarikçisi, ısmarlama gözlük üretimi, toptan lüks asetat çerçeveler, özelleştirilebilir güneş gözlüğü Çin"
+seoTitle: "Özel üretim ince oval güneş gözlüğü üreticisi | KAS-138"
+seoDescription: "Karma malzemeli ön yüze ve Mazzucchelli asetat saplara sahip ince oval güneş gözlükleri. Özel etiket siparişleri için naylon lens seçimini özelleştirin; 300 çift/model."
+seoKeywords: "oval güneş gözlüğü üreticisi, özel ince güneş gözlüğü OEM, Mazzucchelli asetat saplı güneş gözlüğü fabrikası, özel etiket oval güneş gözlüğü, güneş gözlüğü tedarikçisi, OEM güneş gözlüğü üreticisi, özel oval güneş gözlüğü"
 ---
 
 ## Özellikler

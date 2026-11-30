@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Gọng kính axetat xanh chuyển sắc | Nhà máy theo yêu cầu"
-seoDescription: "Gọng kính quang học axetat Mazzucchelli xanh dương và tím chuyển sắc có bản lề 3 chấu cùng kích thước 50-19-145 mm. Tùy chỉnh kích thước và logo kim loại OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat chuyển sắc, gọng kính quang học OEM xanh dương và tím, kính axetat Mazzucchelli tùy chỉnh tại Trung Quốc, gọng kính nhãn hiệu riêng cho nhà thiết kế thời trang, bán buôn gọng kính quang học tím trong suốt, kính axetat với logo kim loại tùy chỉnh, gọng kính quang học OEM bản lề nhiều chấu, nhà cung cấp gọng kính quang học axetat cho cửa hàng boutique"
+seoTitle: "Nhà sản xuất OEM gọng kính quang học vuông bằng axetat | KAO-157"
+seoDescription: "Gọng kính quang học vuông có viền trên thẳng và mặt trước axetat chuyển màu. Điều chỉnh dải màu và kích thước cho sản xuất OEM; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học vuông bằng axetat, nhà sản xuất kính mắt theo yêu cầu, gọng kính quang học OEM ODM, kính axetat nhãn hiệu riêng, gọng axetat Mazzucchelli, nhà sản xuất gọng kính vuông, gọng kính axetat chuyển màu"
 ---
 
 ## Đặc điểm

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Thời Trang Cao Cấp KMO-257 | Đối Tác Sản Xuất"
-seoDescription: "Gọng kính hỗn hợp axetat và kim loại cao cấp với lớp hoàn thiện mạ ion. Có sẵn để tùy chỉnh hoàn toàn OEM/ODM với MOQ 300 cho các thương hiệu kính mắt."
-seoKeywords: "gọng kính cận kim loại, gọng kính hỗn hợp axetat kim loại, nhà sản xuất kính mắt tùy chỉnh, bán sỉ gọng kính cận Trung Quốc, sản xuất kính mắt OEM ODM, nhà cung cấp kính thương hiệu cao cấp, gọng kim loại có thể tùy chỉnh, nhà máy kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất OEM gọng kính cận oval bằng axetat | KMO-257"
+seoDescription: "OEM: Gọng oval có phần trên bằng axetat và viền kim loại mảnh; chọn tông đồi mồi và xanh lá hoặc điều chỉnh độ vừa, tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính cận oval axetat theo yêu cầu, gọng kính có phần trên axetat, nhà máy gọng oval viền kim loại, gọng oval nhãn hiệu riêng, nhà cung cấp gọng kính OEM/ODM, gọng kính axetat đồi mồi, gọng kính axetat kim loại theo yêu cầu"
 ---
 
 ## Đặc điểm

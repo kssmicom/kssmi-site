@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Armações ópticas clássicas de acetato | Fábrica OEM"
-seoDescription: "Armações de acetato Mazzucchelli 53-18-140 mm com dobradiças rebitadas de 5 segmentos e plaquetas. Medidas e logos gravados OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas clássicas de acetato, armações ópticas OEM de acetato com medidas personalizadas, produção de armações ópticas na China, armações ópticas de marca própria para designers, armações de acetato transparentes e vermelhas no atacado, óculos com logotipo gravado personalizado, desenvolvimento de armações ópticas com dobradiças, fornecedor de óculos de acetato Mazzucchelli"
+seoTitle: "Fabricante OEM/ODM de óculos redondos de acetato sob medida | KAO-014"
+seoDescription: "Produção OEM/ODM sob medida de armações ópticas redondas finas de acetato. Especifique material Mazzucchelli e dimensões conforme seu design; 300 pares/modelo."
+seoKeywords: "fabricante de óculos sob medida, armações ópticas OEM ODM, óculos redondos de acetato, fabricante de armações de acetato Mazzucchelli, armações de óculos de marca própria, fabricação de armações de acetato sob medida, armações de óculos redondas finas, armações ópticas em tamanhos sob medida"
 ---
 
 ## Características

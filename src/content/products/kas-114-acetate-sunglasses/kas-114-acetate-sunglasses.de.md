@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Luxus Unisex Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Luxus-Brillenportfolio mit maßgeschneiderten Unisex-Sonnenbrillen aus hochwertigem Mazzucchelli-Acetat. Wir bieten vollständige OEM/ODM-Anpassung ab 300 MOQ."
-seoKeywords: "acetat sonnenbrillen hersteller, maßgeschneiderte OEM unisex sonnenbrillen, luxus private label brillen, großhandel premium acetat rahmen, chinesische brillenfabrik, anpassbare mode sonnenbrillen, unabhängiger brillenlieferant, china luxus brillenproduktion"
+seoTitle: "Hersteller für Acetat-Sonnenbrillen mit gerader Oberkante nach Maß OEM | KAS-114"
+seoDescription: "Rechteckige Acetat-Sonnenbrillen mit gerader, kräftiger Oberkante. Entwickeln Sie die markante Front aus gewähltem Acetat und bestimmen Sie die Glastönung; 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen nach Maß, Acetat-Sonnenbrillen mit gerader Oberkante OEM ODM, Fabrik für Acetat-Sonnenbrillen für Eigenmarken, Hersteller von Mazzucchelli-Acetat-Sonnenbrillen, Lieferant von rechteckigen Acetat-Sonnenbrillen mit gerader Oberkante, Acetat-Sonnenbrillen mit gerader Oberkante OEM, Fabrik für Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Technische Eigenschaften

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol KAS-324 de Acetato Unisex | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder para gafas de sol de acetato KAS-324. Monturas Mazzucchelli de alta vibrancia con MOQ de 300 para boutiques de diseñadores independientes."
-seoKeywords: "gafas de sol de acetato premium, gafas de moda de acetato, fabricante OEM de gafas, fábrica de gafas en China, marcas de gafas de lujo, monturas de acetato al por mayor, producción de gafas de sol personalizables, fabricante de gafas a medida"
+seoTitle: "Fábrica OEM de gafas de sol cuadradas de acetato Mazzucchelli | KAS-324"
+seoDescription: "Gafas de sol cuadradas y gruesas de acetato Mazzucchelli, listas para producción de marca privada con su color combinado en la montura; 300 pares/modelo."
+seoKeywords: "gafas de sol cuadradas de acetato Mazzucchelli, gafas de sol de acetato cuadradas personalizadas, gafas de sol de acetato marca privada, fábrica OEM de gafas de sol cuadradas, lentes de sol de nailon personalizadas, proveedor de gafas de acetato, colores de acetato personalizados"
 ---
 
 ## Características

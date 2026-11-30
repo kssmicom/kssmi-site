@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Luxury Classic Metal Optical Frames | Custom Factory"
-seoDescription: "Elevate your private label portfolio with our premium metal optical frames featuring durable 2+1 barrel hinges. Full OEM/ODM bespoke customization at 300 MOQ."
-seoKeywords: "metal optical frames manufacturer, custom OEM eyewear, luxury private label glasses, wholesale metal frames, Chinese bespoke eyewear factory, premium brand supplier, customizable optical frames, China eyewear production"
+seoTitle: "Private Label Optical Frames Manufacturer | KMO-232"
+seoDescription: "optical frames with slim metal temples, manufactured under your private label with size and fit adaptation; MOQ 300 pairs/model."
+seoKeywords: "optical frames, custom frames manufacturer, private label optical frames, OEM ODM optical frames, eyeglass frames supplier, custom eyewear manufacturer, optical frames factory"
 ---
 
 ## Technical Features

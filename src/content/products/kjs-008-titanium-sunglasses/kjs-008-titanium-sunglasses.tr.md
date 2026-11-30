@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Lüks Titanyum Güneş Gözlükleri | Özel OEM Üreticisi"
-seoDescription: "Ultra hafif titanyum güneş gözlüklerimizle özel koleksiyonlarınızı geliştirin. Premium naylon lensler, iyon kaplama ve 300 MOQ ile OEM özelleştirme."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM güneş gözlükleri, lüks moda gözlükleri, toptan titanyum çerçeveler, Çin premium gözlük fabrikası, özelleştirilebilir güneş gözlüğü tedarikçisi, Çin gözlük üretimi"
+seoTitle: "Özel üretim Düz Ön Çizgili Titanyum Aviator Güneş Gözlüğü Üreticisi | KJS-008"
+seoDescription: "Naylon lensli, altın ya da gümüş iyon kaplamalı düz ön çizgili titanyum aviator güneş gözlükleri; ön çubuğu özel etiket üretimi için uyarlıyoruz. 300 çift/model."
+seoKeywords: "düz ön çizgili titanyum aviator güneş gözlüğü, özel üretim titanyum güneş gözlüğü üreticisi, özel etiket titanyum güneş gözlüğü OEM, düz ön çizgili aviator gözlük geliştirme, naylon lensli titanyum güneş gözlüğü fabrikası, titanyum aviator çerçeve tedariki, özel titanyum gözlük üretimi"
 ---
 
 ## Özellikler

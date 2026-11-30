@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Kacamata Hitam Asetat Unisex Kendel | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat unisex kendel KAS-302. Bahan Mazzucchelli premium lan kustomisasi OEM/ODM kanthi 300 MOQ."
-seoKeywords: "kacamata hitam asetat, kacamata hitam unisex, produsen kacamata, pabrik kacamata China, merek fesyen mewah, kacamata label pribadi, produksi kacamata kustom, pemasok kacamata hitam OEM"
+seoTitle: "Pabrik OEM kacamata srengenge lonjong desain kandel saka asetat Mazzucchelli | KAS-302"
+seoDescription: "Kacamata srengenge lonjong desain kandel saka asetat Mazzucchelli kanthi pinggiran ndhuwur munggah. Atur pas kanggo unisex lan warna lensa nilon kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat lonjong miturut pesenan, kacamata srengenge asetat unisex OEM ODM, kacamata srengenge asetat label pribadi, pabrik kacamata srengenge asetat Mazzucchelli, pemasok kacamata srengenge asetat lonjong gagah, kacamata srengenge asetat amba OEM, produsen kacamata srengenge asetat miturut pesenan"
 ---
 
 ## Fitur

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 Óculos de Sol Acetato Unissex Elegantes | Fábrica Custom"
-seoDescription: "Óculos de sol em acetato certificado Mazzucchelli, JIMEI, JINYU. OEM & ODM completo, oito métodos de logo, MOQ 300 pçs. Ideal para marcas de marca própria e boutique."
-seoKeywords: "fabricante óculos sol acetato, OEM óculos sol acetato personalizados, marca própria óculos acetato, óculos sol acetato atacado China, fábrica óculos acetato chinesa, fornecedor ODM óculos boutique, óculos sol acetato personalizáveis, produção óculos moda sob medida"
+seoTitle: "Fábrica OEM de Óculos de Sol Redondos Acetato Mazzucchelli | KAS-508"
+seoDescription: "Óculos de sol redondos em acetato Mazzucchelli, JIMEI ou JINYU; desenvolvemos armação redonda e haste fina para marca própria, mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol redondos em acetato Mazzucchelli, fabricante de óculos de sol redondos em acetato, OEM de óculos de sol em acetato de marca própria, desenvolvimento de óculos de sol redondos sob medida, fábrica de óculos de sol em acetato com lentes de nylon, fabrico ODM de óculos de sol em acetato, fornecimento de armações redondas de sol em acetato"
 ---
 
 ## Características

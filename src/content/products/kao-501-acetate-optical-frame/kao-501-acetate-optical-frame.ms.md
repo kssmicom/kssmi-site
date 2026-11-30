@@ -48,9 +48,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-501 Bingkai Optik Asetat Retro Mewah | Pengilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik asetat premium KAO-501. Menampilkan engsel rivet 4+3 barrel dan 300 MOQ untuk pengeluaran OEM/ODM tersuai."
-seoKeywords: "pengilang bingkai optik asetat, bingkai optik OEM tersuai, cermin mata label peribadi mewah, borong bingkai asetat, kilang cermin mata China, pembekal cermin mata butik, pengeluaran bingkai optik tersuai, pengilang cermin mata China"
+seoTitle: "Pengeluar Bingkai Bujur Asetat Mazzucchelli Tersuai | KAO-501"
+seoDescription: "Bingkai optik bujur klasik daripada asetat Mazzucchelli berkilat, dengan tangkai nipis berukir. Sesuaikan warna dan saiz bingkai untuk OEM, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata tersuai, bingkai optik OEM ODM, cermin mata asetat label peribadi, bingkai optik asetat Mazzucchelli, pengeluar bingkai bujur asetat, bingkai asetat tangkai nipis berukir, bingkai asetat tersuai OEM"
 ---
 
 ## Ciri-ciri Utama

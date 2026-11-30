@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Cermin Mata Hitam Asetat Unisex Trendi | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat unisex trendi KAS-345. Bahan Mazzucchelli premium, 300 MOQ, dan penyesuaian OEM/ODM penuh."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear unisex premium, kilang bingkai asetat China, cermin mata hitam label peribadi mewah, eyewear asetat boleh suai, rakan pengeluaran eyewear China, cermin mata hitam fesyen tempahan"
+seoTitle: "Pengilang OEM cermin mata hitam asetat segi empat tepat tersuai | KAS-345"
+seoDescription: "Cermin mata hitam segi empat panjang daripada asetat Mazzucchelli, dikilangkan OEM dengan padanan mengikut saiz dan warna pilihan; pesanan minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat segi empat panjang Mazzucchelli, cermin mata hitam asetat segi empat panjang tersuai, cermin mata hitam asetat label peribadi OEM, kilang cermin mata hitam segi empat panjang, kanta cermin mata hitam nilon tersuai, pengeluar cermin mata asetat, pembangunan cermin mata hitam asetat OEM"
 ---
 
 ## Ciri-ciri Utama

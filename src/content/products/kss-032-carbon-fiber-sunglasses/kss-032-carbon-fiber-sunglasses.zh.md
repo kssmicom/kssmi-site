@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-032 豪华经典碳纤维太阳镜 | OEM 工厂"
-seoDescription: "与中国领先的出口制造商合作，采购 KSS-032 豪华碳纤维太阳镜。为全球品牌提供全方位的 OEM/ODM 定制服务，起订量 200 付。"
-seoKeywords: "碳纤维太阳镜制造商, 定制 OEM 太阳镜, 中国私有品牌眼镜, 批发碳纤维镜框, 奢侈太阳镜供应商, CNC 眼镜工厂, 出口品质太阳镜, B2B 眼镜定制"
+seoTitle: "OEM/ODM 方框碳纤维太阳镜制造商 | KSS-032"
+seoDescription: "带双梁的导航员风格方框碳纤维太阳镜；可指定编织纹理与配戴贴合，进行 OEM/ODM 生产，200 付/款起。"
+seoKeywords: "定制方框碳纤维太阳镜, 方框双梁碳纤维太阳镜, 碳纤维太阳镜制造商, 自有品牌方框太阳镜, 碳纤维眼镜 OEM/ODM, 碳纤维太阳镜 OEM 工厂, Navigator 定制方框太阳镜供应商"
 ---
 
 ## 特点

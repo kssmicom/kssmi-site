@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Retro Luxury Acetate Optical Frames | Production Partner"
-seoDescription: "Partner with a premier custom manufacturer for high-quality acetate optical frames. Offering full OEM/ODM for luxury private labels with a 300-piece MOQ."
-seoKeywords: "acetate optical frames manufacturer, custom OEM optical frames, luxury private label eyewear, Chinese acetate eyewear factory, independent eyewear designer production, bespoke acetate frame supplier, wholesale fashion optical frames, China eyewear production partner"
+seoTitle: "Custom Two-Tone Round Acetate Frames Manufacturer | KAO-320"
+seoDescription: "Round two-tone Mazzucchelli acetate optical frames with a dark brow over havana rims. Adapt the brow colour and frame dimensions for OEM work; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom two-tone acetate frames, round acetate optical frames OEM, private label optical frames ODM, havana acetate spectacle frames supplier, custom acetate frame dimensions, acetate eyewear development factory"
 ---
 
 ## Technical Features

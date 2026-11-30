@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Lunettes de Soleil en Titane de Luxe | Fabricant OEM sur Mesure"
-seoDescription: "Élevez votre portefeuille de lunettes sur mesure avec des lunettes de soleil en titane aérospatial dotées de verres en nylon tenaces. Capacités OEM/ODM complètes dès 300 MOQ."
-seoKeywords: "fabricant lunettes de soleil en titane, lunettes OEM sur mesure, lunettes de soleil marque privée de luxe, usine montures titane aérospatial, fournisseur chinois lunettes personnalisées, production lunettes premium Chine, lunettes de soleil en titane unisexes en gros"
+seoTitle: "Fabricant de Lunettes de Soleil Masque Titane Marque Privée | KJS-011"
+seoDescription: "Lunettes de soleil masque sans monture en titane avec verre unique en nylon et finition or ou argent ; nous adaptons le profil visière pour l'OEM, 300 paires/modèle."
+seoKeywords: "lunettes de soleil masque sans monture en titane, fabricant de lunettes de soleil masque, lunettes de soleil masque en marque privée OEM, développement de lunettes à verre unique, usine de lunettes masque à verres nylon, approvisionnement en montures masque en titane, fabrication de lunettes masque sur mesure"
 ---
 
 ## Caractéristiques

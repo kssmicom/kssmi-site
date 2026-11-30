@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-329 Klassische Retro-Acetatbrillen | Eigene Manufaktur"
-seoDescription: "Ihr Partner für maßgeschneiderte Acetat-Brillenfassungen. Hochwertiges Mazzucchelli-Acetat, 3+2-Scharniere und komplette OEM/ODM-Individualisierung. 300 Mindestbestellmenge."
-seoKeywords: "individuelle acetat-brillen, acetatbrillen großhandel, oem brillausstatter, private label brillenfassungen, premium brille hersteller china, anpassbare acetatfassungen, designerbrillen maßanfertigung, china acetatbrillen lieferant"
+seoTitle: "OEM-Hersteller von Cat-Eye-Fassungen aus Mazzucchelli-Acetat | KAO-329"
+seoDescription: "Breite Cat-Eye-Brillenfassungen aus Mazzucchelli-Acetat mit angehobener Oberlinie. Die geschwungene Silhouette und Farbe für Private Label anpassen; 300 Paar/Modell."
+seoKeywords: "Cat-Eye-Acetatfassungen, Hersteller von Mazzucchelli-Acetatbrillen, Hersteller von Cat-Eye-Fassungen nach Maß, Private-Label-Acetatbrillen ODM, Acetatfassungen in Oliv und Schildpatt, Cat-Eye-Brillenfabrik, Entwicklung von Cat-Eye-Fassungen"
 ---
 
 ## Eigenschaften

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Rimless de Metal de Lujo KRS-209 | Proveedor Mayorista"
-seoDescription: "Asóciese con un fabricante personalizado de primer nivel para gafas de sol rimless de metal premium KRS-209. Servicios profesionales OEM/ODM para marcas de marca privada de lujo con 300 MOQ."
-seoKeywords: "fabricante de gafas de sol rimless, gafas de sol de metal personalizadas, gafas de marca privada de lujo, monturas rimless al por mayor, gafas de sol China OEM, fábrica de gafas 300 MOQ, proveedor chino premium, producción de gafas boutique"
+seoTitle: "Fabricante de Gafas de Sol de Metal Facetadas sin Montura a medida | KRS-209"
+seoDescription: "Gafas de sol facetadas sin montura, varillas de metal de recubrimiento iónico y lentes de nailon degradadas; tono y tinte adaptables para OEM, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol sin montura a medida, gafas de sol metálicas sin montura con facetas, fábrica de gafas de sol con recubrimiento iónico, gafas de sol sin montura de marca privada, gafas de sol con lentes de nailon degradadas, proveedor de gafas de sol OEM ODM, gafas de sol metálicas a medida"
 ---
 
 ## Características

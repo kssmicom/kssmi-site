@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Kacamata Ireng Serat Karbon Mewah Klasik | Produsen OEM"
-seoDescription: "Pesen kacamata ireng serat karbon KSS-029 premium saka produsen OEM terkemuka ing China. Frame entheng lan kuwat kanti engsel tong 2+1 lan MOQ 200 unit."
-seoKeywords: "produsen kacamata ireng serat karbon, OEM eyewear mewah, kacamata ireng label pribadi China, grosir frame serat karbon, eyewear serat karbon kustom, kacamata kualitas ekspor, pemasok eyewear OEM ODM, kacamata ireng serat karbon entheng"
+seoTitle: "Flat-Top Pabrik OEM Kacamata Hitam Bunder Serat Karbon Kustom | KSS-029"
+seoDescription: "Kacamata hitam bunder saka serat karbon kanthi bar ndhuwur rata; atur finish ireng doff, tenun warna utawa karbon tempa kanggo produksi OEM, wiwit 200 pasang/model."
+seoKeywords: "Flat-Top kacamata hitam bunder serat karbon kustom, produsen kacamata hitam bunder serat karbon, pabrik OEM/ODM kacamata hitam serat karbon, kacamata hitam serat karbon label pribadi, pemasok kacamata hitam serat karbon OEM/ODM, pangembangan kacamata serat karbon, produsen kacamata hitam bar ndhuwur rata"
 ---
 
 ## Fitur

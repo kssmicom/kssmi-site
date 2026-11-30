@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-023 Luxury Titanium Optical Frames | OEM"
-seoDescription: "Premium titanium optical frames engineered for luxury brands. Full OEM/ODM customization, 300-piece MOQ, and bespoke logo options for independent designers."
-seoKeywords: "titanium optical frames manufacturer, custom OEM optical frames, luxury private label eyewear, wholesale titanium frames, Chinese eyewear factory, premium sunglasses supplier, titanium eyewear OEM, bespoke frames customization"
+seoTitle: "Custom Geometric Titanium Eyeglass Frames Manufacturer | KTO-023"
+seoDescription: "Geometric titanium optical frames with slim geometric rims; develop the rim proportions and colourway for OEM projects at a 300 pairs/model minimum."
+seoKeywords: "custom geometric titanium optical frames, geometric titanium frames manufacturer, private label geometric eyeglass frames, OEM/ODM titanium optical frame supplier, geometric titanium eyewear factory, custom angular titanium frames, bespoke titanium optical frame manufacturing"
 ---
 
 ## Technical Features

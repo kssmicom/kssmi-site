@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-109 Kühne Vintage-Acetat-Sonnenbrille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihre Luxuskollektion mit der kühnen Vintage-Acetat-Sonnenbrille KAS-109. Premium-Mazzucchelli-Rahmen mit 3+2-Scharnieren, 300 MOQ und vollem OEM/ODM-Service."
-seoKeywords: "Premium Acetat Sonnenbrillen Hersteller, individuelle OEM Brillenfabrik, chinesischer Acetat Brillenlieferant, Luxus Private Label Sonnenbrillen, kühne Vintage Sonnenbrillen Großhandel, anpassbare Modebrillenproduktion, Mazzucchelli Acetat Brillen China, maßgeschneiderte Sonnenbrillen für Luxusmarken"
+seoTitle: "OEM/ODM-Fabrik für runde Acetat-Sonnenbrillen nach Maß | KAS-109"
+seoDescription: "Runde Sonnenbrillen aus Mazzucchelli-Acetat mit dickem Rahmen und ausgestellten Außenecken; individuelle Nylon-Glaseinfärbung für Private Label, 300 Paar/Modell."
+seoKeywords: "Mazzucchelli-Acetat Sonnenbrillen Hersteller, runde Acetat-Sonnenbrillen OEM, runde Acetat Sonnenbrillen Private Label, Sonnenbrillen mit Nylongläsern in individuell abgestimmter Tönung, OEM Sonnenbrillen Fabrik, Acetat Brillen mit dickem Rahmen Lieferant, individuelle Acetat Sonnenbrillen Hersteller"
 ---
 
 ## Eigenschaften

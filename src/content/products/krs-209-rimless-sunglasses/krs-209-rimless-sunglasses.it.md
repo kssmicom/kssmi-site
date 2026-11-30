@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Rimless in Metallo di Lusso KRS-209 | Fornitore all'Ingrosso"
-seoDescription: "Partner di un produttore personalizzato di prim'ordine per occhiali da sole rimless in metallo premium KRS-209. Servizi professionali OEM/ODM per marchi private label di lusso con MOQ di 300."
-seoKeywords: "produttore occhiali da sole rimless, occhiali da sole in metallo personalizzati, occhiali private label di lusso, montature rimless all'ingrosso, occhiali da sole Cina OEM, fabbrica occhiali MOQ 300, fornitore cinese premium, produzione occhiali boutique"
+seoTitle: "Produttore Occhiali da Sole in Metallo Sfaccettati Senza Montatura su misura | KRS-209"
+seoDescription: "Occhiali da sole sfaccettati senza montatura, aste in metallo placcato a ioni e lenti in nylon sfumate; tonalità e tinta adattabili per OEM, 300 paia/modello."
+seoKeywords: "produttore occhiali da sole senza montatura su misura, occhiali da sole sfaccettati in metallo senza montatura, fabbrica occhiali da sole placcati a ioni, occhiali da sole senza montatura private label, occhiali da sole con lenti in nylon sfumate, fornitore occhiali da sole OEM ODM, occhiali da sole in metallo su misura"
 ---
 
 ## Caratteristiche

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Berani KAO-314 | Pengilang Bespoke"
-seoDescription: "Rakan kongsi dengan kilang terkemuka untuk Bingkai Optik Asetat Retro Berani KAO-314. Memaparkan asetat Mazzucchelli dan engsel 4+3 tong. OEM/ODM penuh dengan 300 MOQ."
-seoKeywords: "bingkai optik asetat, kacamata optik tersuai, pengilang bingkai optik OEM, kilang kacamata China, jenama kacamata mewah, bingkai asetat borong, pengeluaran kacamata bespoke, pembekal ODM kacamata"
+seoTitle: "Pengeluar Bingkai Asetat Jambatan Berganda Menonjol Tersuai | KAO-314"
+seoDescription: "Bingkai optik asetat jambatan berganda daripada asetat Mazzucchelli, JIMEI atau JINYU; sesuaikan warna dan saiz bingkai untuk OEM/ODM, 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli, pengeluar bingkai asetat jambatan berganda, bingkai cermin mata asetat tersuai, bingkai optik asetat label peribadi, kilang cermin mata asetat OEM, warna asetat tersuai, pembekal bingkai optik asetat"
 ---
 
 ## Ciri-ciri Utama

@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Unisex Vintage Audace KAS-124 | Fabbrica Custom"
-seoDescription: "Collabora con una fabbrica leader per gli occhiali da sole in acetato vintage KAS-124. Offriamo personalizzazione OEM/ODM completa con un MOQ di 300 pezzi per marchi di moda di lusso."
-seoKeywords: "produttore occhiali da sole acetato, fabbrica occhiali sole OEM custom, occhiali private label lusso, montature acetato vintage ingrosso, fornitore occhiali premium cinese, produzione occhiali acetato unisex, produttore occhiali su misura Cina, occhiali moda personalizzabili"
+seoTitle: "Produttore OEM di occhiali da sole in acetato con montatura spessa su misura | KAS-124"
+seoDescription: "Occhiali da sole rettangolari in acetato Mazzucchelli con montatura profonda. Adattate le proporzioni della montatura e il colore lenti per l'OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato con montatura spessa, fabbrica di occhiali da sole rettangolari in acetato, occhiali da sole in acetato Mazzucchelli, occhiali da sole rettangolari private label OEM, occhiali da sole in acetato OEM ODM, fornitore di occhiali da sole in acetato su misura, produttore di occhiali da sole su misura"
 ---
 
 ## Caratteristiche

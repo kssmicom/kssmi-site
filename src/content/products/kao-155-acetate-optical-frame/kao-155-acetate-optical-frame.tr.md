@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 İddialı Çiçek Desenli Asetat Optik Çerçeveler | OEM/ODM"
-seoDescription: "Çiçek desenli sarı veya petrol yeşili Mazzucchelli asetat optik çerçeveler 3 boğumlu menteşelere ve 51-18-140 mm ölçülere sahiptir. OEM/ODM ölçüler ve lazer logolar; 300 çift/model."
-seoKeywords: "iddialı çiçek desenli asetat optik çerçeve üreticisi, sarı çiçek desenli OEM optik çerçeveler, Çin özel petrol yeşili Mazzucchelli asetat çerçeveler, tasarımcılar için özel markalı optik çerçeveler, çiçek desenli asetat gözlük toptan satışı, özel lazer logolu optik çerçeve üretimi, çok boğumlu menteşeli asetat çerçeveler, optik zincirleri için asetat gözlük tedarikçisi"
+seoTitle: "Cat-Eye Mazzucchelli Asetat Çerçeve Üreticisi | KAO-155"
+seoDescription: "Desenli asetat ön çerçeveli, dış köşeleri yukarı kıvrık cat-eye optik çerçeveler. Özel marka için renk kombinasyonunu ve çerçeve ölçülerini geliştirin; 300 çift/model."
+seoKeywords: "cat-eye asetat çerçeve üreticisi, siparişe özel gözlük üreticisi, yukarı kıvrık cat-eye optik çerçeveler, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, OEM ODM optik çerçeveler, desenli asetat çerçeveler"
 ---
 
 ## Özellikler

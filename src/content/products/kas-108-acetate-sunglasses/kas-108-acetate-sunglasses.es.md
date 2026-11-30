@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-108 Gafas de Sol de Acetato Vintage Audaces | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato vintage KAS-108 personalizables. Monturas Mazzucchelli premium, MOQ 300 y soporte OEM/ODM completo."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca propia premium, monturas de acetato al por mayor, fábrica de gafas china, gafas de sol vintage OEM, gafas de acetato personalizables, socio de producción de gafas de lujo"
+seoTitle: "Fabricante de gafas de sol cuadradas de acetato de marca propia | KAS-108"
+seoDescription: "Gafas de sol cuadradas anchas de acetato Mazzucchelli con esquinas escalonadas en oliva translúcido; adaptación de montura ODM y elección de lentes de nylon, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol cuadradas de acetato OEM, gafas de sol de acetato de marca propia, proveedor de gafas de acetato translúcido, fábrica de gafas de sol OEM, fabricante de gafas de acetato personalizadas, desarrollo ODM de gafas de sol"
 ---
 
 ## Características

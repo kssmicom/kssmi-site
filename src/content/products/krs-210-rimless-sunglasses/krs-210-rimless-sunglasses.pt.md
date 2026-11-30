@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol KRS-210 Luxo Rimless em Metal | Fornecedor Atacadista"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol KRS-210 em metal rimless personalizáveis. Serviço OEM/ODM completo, ótica em nylon premium e baixo MOQ de 300 peças por modelo."
-seoKeywords: "fabricante de óculos de sol de metal rimless, óculos rimless no atacado, produção de óculos personalizados, fábrica de óculos na China, óculos de luxo marca própria, fornecedor de armações de metal sob medida, óculos de sol rimless OEM, produção de óculos na China"
+seoTitle: "Fábrica de Óculos de Sol de Metal Quadrados sem Armação Marca Própria | KRS-210"
+seoDescription: "Óculos de sol quadrados sem armação, hastes metálicas finas e lentes de náilon degradê; desenvolvemos tom e ajuste para sua marca própria, 300 pares/modelo."
+seoKeywords: "óculos de sol quadrados sem armação sob medida, fábrica de óculos de sol quadrados metálicos, óculos de sol quadrados de marca própria, óculos com hastes metálicas finas, óculos de sol com lentes de náilon degradê, fabricante de óculos de sol OEM ODM, fornecedor de óculos de sol quadrados metálicos sob medida"
 ---
 
 ## Características

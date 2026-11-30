@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Montures affirmées en acétate floral | OEM/ODM"
-seoDescription: "Montures acétate Mazzucchelli floral jaune ou bleu canard, charnières à 3 charnons et taille 51-18-140 mm. Tailles et logos laser OEM/ODM; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate floral au style affirmé, montures optiques OEM à motif floral jaune, montures sur mesure en acétate Mazzucchelli bleu canard en Chine, montures optiques en marque propre pour créateurs, lunettes en acétate floral en gros, production de montures optiques avec logo laser personnalisé, montures en acétate avec charnières articulées, fournisseur de lunettes en acétate pour chaînes optiques"
+seoTitle: "Fabricant de montures cat-eye en acétate Mazzucchelli | KAO-155"
+seoDescription: "Montures optiques cat-eye relevées à face en acétate à motifs. Développez les associations de couleurs et les dimensions en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de montures cat-eye en acétate, fabricant de lunettes sur mesure, montures optiques cat-eye relevées, lunettes en acétate en marque propre, montures en acétate Mazzucchelli, montures optiques OEM ODM, montures en acétate à motifs"
 ---
 
 ## Caractéristiques

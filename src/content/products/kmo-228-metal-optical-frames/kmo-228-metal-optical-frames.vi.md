@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Gọng Kính Quang Học Xa Xỉ Axetat & Kim Loại | Nhà Sản Xuất"
-seoDescription: "Gọng kính quang học cao cấp bằng axetat và kim loại với tùy chỉnh hoàn toàn. Phụ kiện mạ ion và MOQ 300 chiếc mỗi mẫu cho thương hiệu xa xỉ."
-seoKeywords: "nhà sản xuất gọng kính axetat kim loại, gọng kính quang học OEM tùy chỉnh, sản xuất kính xa xỉ nhãn riêng, gọng kim loại hybrid bán buôn, nhà máy kính cao cấp Trung Quốc, gọng kính quang học tùy chỉnh Trung Quốc, sản xuất kính thiết kế theo yêu cầu, nhà cung cấp gọng kính quang học cao cấp"
+seoTitle: "Nhà sản xuất gọng kính quang học tròn bằng axetat và kim loại theo yêu cầu | KMO-228"
+seoDescription: "Mặt trước tròn bằng axetat với càng kính kim loại vàng mảnh và lớp hoàn thiện mạ ion. Phát triển dải màu và kích thước trên mẫu này; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học tròn axetat và kim loại, nhà sản xuất gọng kính axetat theo yêu cầu, gọng kính quang học nhãn riêng, gọng kính quang học OEM ODM, gọng kính mặt axetat càng kim loại, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính mạ ion"
 ---
 
 ## Đặc Điểm Kỹ Thuật

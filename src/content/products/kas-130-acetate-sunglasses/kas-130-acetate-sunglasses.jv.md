@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat KAS-130 Mewah & Kendel | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat KAS-130 sing bisa disesuaikan. Nampilake bahan Mazzucchelli lan engsel 4+3. Dhukungan OEM/ODM kanti 300 MOQ."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom China, kacamata mewah label pribadi, pabrik kacamata asetat Mazzucchelli, produksi kacamata kustom, supplier kacamata desainer grosir, pabrik kacamata China premium, frame asetat sing bisa disesuaikan"
+seoTitle: "Pabrik OEM kacamata hitam asetat bunder kompak kanggo label pribadi | KAS-130"
+seoDescription: "Kacamata hitam bunder kompak saka asetat Mazzucchelli. Atur ukuran frame lan pasangan lensa kanggo pesenan label pribadi; minimal 300 pasang saben model."
+seoKeywords: "kacamata hitam asetat Mazzucchelli, kacamata hitam asetat bunder kompak, produsen kacamata hitam asetat bunder, kacamata hitam asetat miturut pesenan OEM, kacamata hitam bunder label pribadi ODM, pangembangan desain kacamata hitam asetat, pemasok kacamata hitam lensa nilon"
 ---
 
 ## Fitur

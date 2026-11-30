@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Modern Lüks Metal Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "Özelleştirilebilir KMS-135 metal güneş gözlükleri için profesyonel üretici ile ortak olun. Lüks gözlük markaları için 300 adet MOQ ile hassas çift köprü tasarımı."
-seoKeywords: "metal güneş gözlüğü üreticisi, toptan lüks gözlük, özelleştirilebilir güneş gözlüğü üretimi, Çin gözlük fabrikası, premium gözlük markaları, OEM gözlük fabrikası, KMS-135 gözlük tedarikçisi"
+seoTitle: "OEM Özel etiket navigator metal güneş gözlüğü fabrikası | KMS-135"
+seoDescription: "Köşeli lensler ve çift köprüye sahip navigator metal çerçeve; naylon tonunu ve metal kaplamayı özel etiket için seçin. Siparişler 300 çift/modelden itibaren."
+seoKeywords: "navigator metal güneş gözlüğü, özel üretim navigator güneş gözlüğü üreticisi, çift köprü navigator güneş gözlüğü, navigator güneş gözlüğü özel etiket OEM, metal navigator güneş gözlüğü fabrikası, OEM ODM metal güneş gözlüğü üretimi, naylon lensli navigator güneş gözlüğü"
 ---
 
 ## Özellikler

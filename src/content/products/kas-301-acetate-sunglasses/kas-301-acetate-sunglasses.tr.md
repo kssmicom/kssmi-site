@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Cesur Lüks Asetat Güneş Gözlüğü | Özel Tasarım Üreticisi"
-seoDescription: "Özelleştirilebilir KAS-301 cesur asetat güneş gözlükleri ile özel marka portföyünüzü yükseltin. Premium Mazzucchelli malzeme, 4+3 menteşeler ve OEM/ODM için 300 MOQ."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, Çin asetat çerçeve fabrikası, özel tasarım güneş gözlüğü üretimi, Mazzucchelli asetat gözlük tedarikçisi, premium gözlük markaları ortağı, Çin gözlük üretimi"
+seoTitle: "Özel üretim belirgin tasarımlı dikdörtgen asetat güneş gözlüğü üreticisi | KAS-301"
+seoDescription: "Mazzucchelli, JIMEI veya JINYU asetattan kalın çerçeveli, belirgin tasarımlı dikdörtgen güneş gözlükleri. Kalın ön gövdeyi ve cam tonunu OEM için uyarlayın; 300 çift/model."
+seoKeywords: "özel üretim dikdörtgen asetat güneş gözlüğü üreticisi, cesur asetat güneş gözlüğü OEM ODM, özel etiket asetat güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü fabrikası, kalın çerçeveli asetat güneş gözlüğü tedarikçisi, kalın dikdörtgen güneş gözlüğü OEM, asetat güneş gözlüğü özel üretim üreticisi"
 ---
 
 ## Özellikler

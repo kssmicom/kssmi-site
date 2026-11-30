@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-031 Kacamata Hitam Serat Karbon Mewah | Pabrik OEM Grosir"
-seoDescription: "KSS-031: Kacamata hitam serat karbon kelas aerospace premium kanthi presisi CNC & engsel 2+1 baril. Layanan OEM/ODM ahli kanggo merek kacamata global. MOQ 200."
-seoKeywords: "produsen kacamata hitam serat karbon, kacamata hitam OEM kustom China, frame serat karbon grosir, pemasok kacamata label pribadi, pabrik kacamata hitam mewah grosir, kacamata serat karbon CNC, produsen kacamata hitam B2B, OEM kacamata kualitas ekspor"
+seoTitle: "Pabrik OEM Kacamata Hitam Bunder Jembatan Ganda Serat Karbon kustom | KSS-031"
+seoDescription: "Kacamata hitam bunder saka serat karbon kanthi jembatan ganda; kembangaké finish tenun lan pasé kanggo proyek ODM, produksi wiwit 200 pasang/model."
+seoKeywords: "kacamata hitam bunder jembatan ganda serat karbon kustom, kacamata hitam bunder jembatan ganda serat karbon, produsen kacamata hitam serat karbon, kacamata hitam serat karbon label pribadi, pangembangan kacamata hitam serat karbon OEM/ODM, pabrik OEM kacamata hitam jembatan ganda, pemasok kacamata serat karbon kustom"
 ---
 
 ## Fitur

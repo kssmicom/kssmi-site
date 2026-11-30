@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Óculos de Sol de Titânio de Luxo | Parceiro de Produção Premium"
-seoDescription: "Eleve a sua marca com óculos de sol de titânio ultraleves e lentes de nylon tenazes. Personalização OEM/ODM completa disponível com MOQ de 300."
-seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol OEM personalizados, óculos de marca própria premium, armações de titânio no atacado, fábrica de óculos de luxo chinesa, fornecedor de óculos de sol sob medida, produção de óculos premium, óculos de sol de titânio personalizáveis"
+seoTitle: "Fabricante OEM de Óculos de Sol Titânio com Barra Frontal sob medida | KJS-012"
+seoDescription: "Óculos de sol retangulares de titânio com barra frontal larga e texturada; desenvolvemos largura da barra e proporções das lentes para OEM, a partir de 300 pares/modelo."
+seoKeywords: "óculos de sol retangulares de titânio com barra frontal, fabricante de óculos de sol com barra frontal, óculos de sol com barra frontal de marca própria OEM, desenvolvimento de óculos com barra frontal, fábrica de óculos de sol de titânio com lentes de nylon, fornecimento de armações de titânio com barra frontal, fabrico OEM de óculos de titânio"
 ---
 
 ## Características

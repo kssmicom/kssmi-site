@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Montature in acetato oliva | Fornitore all'ingrosso"
-seoDescription: "Per marchi boutique: montature ottiche in acetato Mazzucchelli oliva con cerniere a 7 snodi. Misure e loghi stampati su misura OEM/ODM da 300 paia/modello."
-seoKeywords: "produttore di montature ottiche in acetato oliva, montature ottiche OEM Havana, occhiali con logo stampato personalizzato, fornitore di montature in acetato Mazzucchelli in Cina, montature private label per marchi boutique, ingrosso montature ottiche in acetato a righe, montature ottiche ODM con misure personalizzate, occhiali su misura per catene ottiche"
+seoTitle: "Produttore OEM di montature cat-eye in acetato Mazzucchelli | KAO-305"
+seoDescription: "Montature ottiche cat-eye piccole in acetato Mazzucchelli oliva con linea superiore sottile. Adatta colori e dimensioni per la tua linea private label; 300 paia/modello."
+seoKeywords: "produttore di montature cat-eye in acetato, produttore di occhiali su misura, montature in acetato Mazzucchelli, montature ottiche in acetato oliva, occhiali in acetato private label, montature ottiche OEM ODM, occhiali cat-eye piccoli"
 ---
 
 ## Caratteristiche

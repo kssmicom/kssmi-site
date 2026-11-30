@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Titane Élégantes de Luxe KTO-020 | Usine Custom"
-seoDescription: "Associez-vous à Kssmi pour les montures optiques en titane de luxe KTO-020. Comprend des charnières à 3 barillets et des plaquettes de nez monobloc. Prêt pour OEM/ODM avec 300 MOQ. Usine de personnalisation complète."
-seoKeywords: "fabricant de montures optiques en titane, usine de lunettes de luxe personnalisées, montures en titane sur mesure Chine, OEM de montures optiques de marque propre, partenaire de production de lunettes chinois, lunettes en titane personnalisables, vente en gros de montures optiques premium, fournisseur de créateurs de lunettes de luxe"
+seoTitle: "Usine de Montures Optiques Rondes en Titane Marque Privée | KTO-020"
+seoDescription: "Montures rondes en titane à branches décorées et embouts écaille; motif des branches et chaussant adaptables à la production OEM, dès 300 paires/modèle."
+seoKeywords: "montures de lunettes en titane sur mesure, fabricant de montures optiques rondes en titane, usine de montures en titane à branches décorées, montures optiques rondes marque privée, fournisseur de lunettes en titane OEM/ODM, montures en titane écaille sur mesure, partenaire de fabrication de montures en titane"
 ---
 
 ## Caractéristiques

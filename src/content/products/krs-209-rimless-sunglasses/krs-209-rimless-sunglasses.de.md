@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-209 Luxus Randlose Metall-Sonnenbrillen | Großhandel Lieferant"
-seoDescription: "Partner eines erstklassigen Herstellers für individuelle KRS-209 randlose Metall-Sonnenbrillen. Professionelle OEM/ODM-Dienstleistungen für Luxus-Eigenmarken mit 300er MOQ."
-seoKeywords: "Hersteller von randlosen Sonnenbrillen, individuelle Metall-Sonnenbrillen, Luxus-Eigenmarken-Brillen, randlose Fassungen Großhandel, Sonnenbrillen China OEM, Brillenfabrik 300 MOQ, erstklassiger chinesischer Lieferant, Boutique-Brillenproduktion"
+seoTitle: "Hersteller Facettierter Metall-Sonnenbrillen ohne Rahmen nach Maß | KRS-209"
+seoDescription: "Facettierte Sonnenbrillen ohne Rahmen mit ionenplattierten Bügeln und Nylon-Gläsern im Verlauf; Metallton und Tönung für OEM anpassbar, 300 Paar/Modell."
+seoKeywords: "Hersteller von individuelle facettierte Sonnenbrillen ohne Rahmen, Hersteller facettierter Metall-Sonnenbrillen ohne Rahmen, Fabrik für ionenplattierte Sonnenbrillen, Sonnenbrillen ohne Rahmen als Private Label, Sonnenbrillen mit Nylon-Gläsern im Verlauf, Lieferant für Sonnenbrillen OEM ODM, individuelle Metall-Sonnenbrillen"
 ---
 
 ## Eigenschaften

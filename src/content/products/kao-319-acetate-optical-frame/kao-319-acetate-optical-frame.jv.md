@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-319 Frame Optik Asetat Retro Klasik | Pabrik Kustom"
-seoDescription: "Frame optik asetat Mazzucchelli kualitas dhuwur kanthi engsel rivet 4+3 barrel. Kustomisasi OEM/ODM lengkap kanggo rumah mode mewah lan desainer kanthi MOQ 300."
-seoKeywords: "frame optik asetat Mazzucchelli, produsen kacamata kustom, kacamata private label, produksi kacamata China, frame sing bisa dicocokake, frame optik OEM, desainer kacamata independen, kacamata asetat pesenan"
+seoTitle: "Produsen frame optik asetat panto kustom | KAO-319"
+seoDescription: "Frame optik asetat panto bunder saka asetat Mazzucchelli, JIMEI utawa JINYU; setel warna lan ukuran kanggo produksi label pribadi, 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, produsen frame asetat panto, frame kacamata panto kustom OEM, frame optik asetat label pribadi, pabrik frame asetat panto, ukuran frame asetat kustom, pemasok kacamata asetat ODM"
 ---
 
 ## Fitur

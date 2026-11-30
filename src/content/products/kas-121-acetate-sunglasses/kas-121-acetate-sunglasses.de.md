@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Klassische Vintage-Acetat-Sonnenbrille | Individueller Anbieter"
-seoDescription: "Werten Sie Ihr Luxus-Eigenlabel mit unseren hochwertigen, vintage-inspirierten Mazzucchelli-Acetat-Sonnenbrillen auf. Wir bieten vollständige OEM/ODM-Anpassungen ab einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Hersteller von Acetat-Sonnenbrillen, maßgeschneiderte OEM-Sonnenbrillen, Luxus-Eigenlabel-Brillen, Acetat-Fassungen Großhandel, chinesische Acetat-Brillenfabrik, maßgeschneiderte Sonnenbrillen OEM, Brillenlieferant für unabhängige Designer, Sonnenbrillenproduktion China"
+seoTitle: "OEM-Hersteller runder Sonnenbrillen aus Mazzucchelli-Acetat | KAS-121"
+seoDescription: "Runde Sonnenbrillen aus Mazzucchelli-Acetat mit kompakten Gläsern und breitem Steg. Entwickeln Sie die Vintage-Front und Glastönung für Eigenmarken; 300 Paar/Modell."
+seoKeywords: "Hersteller runder Acetat-Sonnenbrillen, Vintage-Sonnenbrillen OEM, runde Acetat-Sonnenbrillen für Eigenmarken, runde Sonnenbrillen aus Mazzucchelli-Acetat, Fabrik für Acetat-Sonnenbrillen nach Maß, OEM-ODM-Entwicklung runder Sonnenbrillen, Hersteller von Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

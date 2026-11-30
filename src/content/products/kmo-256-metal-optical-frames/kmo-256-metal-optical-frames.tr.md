@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-256 Lüks Moda Metal Optik Çerçeveler | Özel Üretici"
-seoDescription: "KMO-256 hibrit asetat-metal çerçevelerle özel marka portföyünüzü yükseltin. Premium iyon kaplama, 300 MOQ ve tam OEM/ODM özelleştirme."
-seoKeywords: "hibrit metal asetat çerçeveler, özel optik çerçeve üreticisi, lüks özel marka gözlük, toptan metal gözlük çerçeveleri, Çin gözlük fabrikası"
+seoTitle: "Özel Üretim Yuvarlak Asetat Metal Optik Çerçeve Üreticisi | KMO-256"
+seoDescription: "Yuvarlak asetat ön yüzler iyon kaplama metal saplarle birleşiyor; iki renk ve metal yüzey özel etiketiniz için uyarlanabilir. 300 çift/model."
+seoKeywords: "özel üretim yuvarlak asetat optik çerçeve, metal saplı asetat çerçeve üreticisi, iyon kaplama optik çerçeve fabrikası, özel etiket optik çerçeve, asetat metal hibrit gözlük, OEM ODM optik çerçeve tedarikçisi, özel üretim metal optik çerçeve"
 ---
 
 ## Özellikler

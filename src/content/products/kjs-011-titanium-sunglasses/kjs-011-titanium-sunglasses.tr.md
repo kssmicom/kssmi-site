@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Lüks Titanyum Güneş Gözlüğü | Özel OEM Üreticisi"
-seoDescription: "Özel tasarım gözlük portföyünüzü, dayanıklı naylon lenslere sahip havacılık sınıfı titanyum güneş gözlükleriyle yükseltin. 300 MOQ'dan başlayan tam OEM/ODM yetenekleri."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM gözlükler, lüks özel etiketli güneş gözlükleri, havacılık titanyum çerçeve fabrikası, Çin özel güneş gözlüğü tedarikçisi, premium gözlük üretimi Çin, toptan unisex titanyum güneş gözlükleri"
+seoTitle: "Özel Etiket Mask Tipi Titanyum Güneş Gözlüğü Üreticisi | KJS-011"
+seoDescription: "Tek parça naylon lensli, altın veya gümüş kaplamalı çerçevesiz mask tipi titanyum güneş gözlükleri; mask profilini OEM üretimi için uyarlıyoruz, 300 çift/model."
+seoKeywords: "çerçevesiz mask tipi titanyum güneş gözlüğü, mask tipi güneş gözlüğü üreticisi, özel etiket mask tipi güneş gözlüğü OEM, tek parça lensli gözlük geliştirme, naylon lensli mask tipi güneş gözlüğü fabrikası, mask tipi titanyum çerçeve tedariki, özel mask tipi gözlük üretimi"
 ---
 
 ## Özellikler

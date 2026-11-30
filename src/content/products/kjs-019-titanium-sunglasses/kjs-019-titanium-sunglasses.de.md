@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-019 Luxus-Acetat-Titan-Sonnenbrillen | OEM-Hersteller"
-seoDescription: "Werten Sie Ihre Eigenmarke mit anpassbaren Luxus-Sonnenbrillen aus Acetat und Titan auf. Präzise Ionenbeschichtung und OEM/ODM-Fähigkeiten bei einem MOQ von 300."
-seoKeywords: "Acetat Titan Sonnenbrillen OEM, Luxus Eigenmarke Brillen, individueller Acetat-Rahmen-Hersteller, chinesische Titan-Sonnenbrillen Fabrik, maßgeschneiderte Sonnenbrillen Lieferant, China Premium Brillenproduktion"
+seoTitle: "Hersteller von Acetat-Cat-Eye-Sonnenbrillen mit Titan nach Maß | KJS-019"
+seoDescription: "Kantige Cat-Eye-Front aus Acetat mit Titanbügeln für Private-Label-Editionen; Acetatton und Glasfarbe frei wählbar. Aufträge ab 300 Paar/Modell."
+seoKeywords: "Cat-Eye-Sonnenbrille aus Acetat und Titan, Hersteller von Cat-Eye-Sonnenbrillen nach Maß, Cat-Eye-Sonnenbrille aus Acetat OEM, Private-Label-Cat-Eye-Sonnenbrille, Titanbügel-Sonnenbrillen-Fabrik, OEM-ODM-Sonnenbrillenentwicklung, Luxus-Cat-Eye-Sonnenbrillen-Lieferant"
 ---
 
 ## Eigenschaften

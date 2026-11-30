@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Kính mát Axetat cao cấp độc đáo | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát axetat cao cấp KAS-017. Chúng tôi cung cấp dịch vụ tùy chỉnh OEM/ODM đầy đủ cho các thương hiệu cao cấp với MOQ 300."
-seoKeywords: "kính mát axetat cao cấp, nhà sản xuất kính mắt tùy chỉnh, gọng kính axetat đặt làm, xưởng kính mát Trung Quốc, kính mắt nhãn hiệu riêng, OEM kính mát cao cấp, kính mát unisex tùy chỉnh, sản xuất kính mắt axetat Trung Quốc"
+seoTitle: "Xưởng OEM kính mát oversize axetat Mazzucchelli | KAS-017"
+seoDescription: "Kính mát oversize gọng dày bằng axetat Mazzucchelli: phát triển phần trước rộng theo màu axetat và màu tròng kính của bạn để ra mắt nhãn hiệu riêng. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat Mazzucchelli, kính mát oversize axetat OEM, xưởng kính mát axetat bản rộng, kính mát oversize nhãn hiệu riêng ODM, nhà cung cấp kính mát oversize theo yêu cầu, phát triển kính mát oversize, sản xuất kính mát axetat gọng dày"
 ---
 
 ## Thông số kỹ thuật

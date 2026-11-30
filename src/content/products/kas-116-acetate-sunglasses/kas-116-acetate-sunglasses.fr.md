@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Lunettes de Soleil en Acétate Unisexe de Luxe | Fabricant sur Mesure"
-seoDescription: "Rehaussez votre collection de lunettes premium avec nos lunettes de soleil audacieuses en acétate Mazzucchelli. Offrant une personnalisation OEM/ODM complète et un MOQ accessible de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en acétate, usine de lunettes OEM sur mesure, lunettes de soleil de luxe de marque de distributeur, montures unisexes en acétate en gros, fournisseur chinois de lunettes sur mesure, production de lunettes premium, OEM de lunettes de soleil en Chine, lunettes en acétate personnalisables"
+seoTitle: "Fabricant OEM de lunettes de soleil en acétate marbré vert sur mesure | KAS-116"
+seoDescription: "Lunettes de soleil en acétate marbre vert au devant facetté et branches larges. Développez la teinte du marbre et des verres nylon pour l'OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate marbre sur mesure, lunettes de soleil en acétate marbre vert OEM ODM, lunettes de soleil en acétate marque privée, usine de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil en acétate marbre vert, lunettes de soleil en acétate marbre à verres nylon OEM, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques Techniques

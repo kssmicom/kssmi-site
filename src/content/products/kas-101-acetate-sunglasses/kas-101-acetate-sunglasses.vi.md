@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat thời trang Bold Fashion KAS-101 | Đối tác sản xuất"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng xa xỉ của bạn với kính mát axetat táo bạo và có thể tùy chỉnh. Chúng tôi cung cấp sản xuất OEM/ODM đầy đủ và gắn thương hiệu riêng với MOQ 300 cái."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán buôn gọng axetat, nhà máy kính mắt Trung Quốc, kính mát thời trang OEM, nhà cung cấp kính mắt cao cấp, sản xuất axetat theo yêu cầu"
+seoTitle: "Xưởng OEM kính mát vuông dày axetat theo yêu cầu | KAS-101"
+seoDescription: "Kính mát vuông bằng axetat với mặt trước trong suốt dày, tròng nylon. Điều chỉnh phom dáng đậm và màu tròng theo thiết kế của bạn; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát vuông dày axetat, kính mát axetat Mazzucchelli OEM, kính mát vuông gọng dày theo yêu cầu, xưởng kính mát vuông axetat, nhà cung cấp kính mát axetat nhãn riêng, phát triển ODM kính mát vuông thời trang, nhà sản xuất kính axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

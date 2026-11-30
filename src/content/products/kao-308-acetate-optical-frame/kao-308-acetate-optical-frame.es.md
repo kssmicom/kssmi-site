@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Acetato Clásico Retro KAO-308 | Fábrica a Medida"
-seoDescription: "Asóciese con un socio de producción líder para las monturas ópticas de acetato retro KAO-308. Acabados pulidos a mano, MOQ 300 y soporte completo para personalización OEM/ODM."
-seoKeywords: "fabricante monturas ópticas acetato, gafas OEM personalizadas China, monturas luxury private label, fábrica gafas acetato retro, producción monturas ópticas a medida, gafas pulidas a mano al por mayor, proveedor gafas de diseño premium, fábrica china monturas de acetato"
+seoTitle: "Fabricante de monturas cuadradas de acetato a medida | KAO-308"
+seoDescription: "Monturas ópticas cuadradas de acetato Mazzucchelli con esquinas superiores biseladas. Adapte colores y dimensiones para OEM/ODM; 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, monturas cuadradas de acetato, fabricante de monturas ópticas personalizadas, monturas de acetato marca privada ODM, fábrica de gafas de acetato, proveedor OEM de monturas cuadradas, desarrollo de monturas ópticas de acetato retro"
 ---
 
 ## Características

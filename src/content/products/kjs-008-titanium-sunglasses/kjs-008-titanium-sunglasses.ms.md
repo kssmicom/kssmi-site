@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Cermin Mata Hitam Titanium Mewah | Pengeluar Tersuai OEM"
-seoDescription: "Tingkatkan koleksi tersuai anda dengan cermin mata hitam titanium ultra ringan kami. Menampilkan lensa nilon premium, penyaduran ion, dan penyesuaian OEM pada 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata hitam OEM tersuai, cermin mata fesyen mewah, bingkai titanium borong, kilang cermin mata premium China, pembekal cermin mata hitam boleh disesuaikan, pengeluaran cermin mata China"
+seoTitle: "Pengilang cermin mata hitam titanium aviator atas rata tersuai | KJS-008"
+seoDescription: "Cermin mata hitam aviator atas rata daripada titanium dengan kanta nilon dan salutan ion emas atau perak; bar atas disesuaikan untuk label peribadi. 300 pasang/model."
+seoKeywords: "cermin mata hitam aviator titanium atas rata, pengilang cermin mata hitam titanium tersuai, cermin mata hitam titanium label peribadi OEM, pembangunan cermin mata hitam aviator atas rata, kilang cermin mata hitam titanium kanta nilon, perolehan bingkai aviator titanium, pembuatan cermin mata titanium tersuai"
 ---
 
 ## Ciri-ciri Utama

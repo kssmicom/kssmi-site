@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica in Acetato di Lusso Retrò KAO-341 | Produttore su Misura"
-seoDescription: "Valorizza il tuo marchio con le montature ottiche in acetato premium KAO-341. Personalizzazione OEM/ODM completa con acetato Mazzucchelli, MOQ di 300 pezzi e loghi personalizzati."
-seoKeywords: "montature ottiche in acetato personalizzate, produttore di occhiali in acetato, montature ottiche in acetato all'ingrosso, fabbrica di occhiali in Cina, montature ottiche private label, fornitore di occhiali di lusso in Cina, montature ottiche su misura, produttore di occhiali personalizzati"
+seoTitle: "Fabbrica OEM di montature trapezoidali in acetato trasparente su misura | KAO-341"
+seoDescription: "Montature trapezoidali in acetato Mazzucchelli con frontali blu e oliva traslucidi. Adatta colori e calzata per OEM o marchio privato; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature in acetato trapezoidali su misura, produttore di montature in acetato trasparente, montature ODM per marchio privato trasparenti, fornitore di montature in acetato traslucide, personalizzazione misure montature in acetato, fabbrica per lo sviluppo di occhiali trapezoidali"
 ---
 
 ## Caratteristiche

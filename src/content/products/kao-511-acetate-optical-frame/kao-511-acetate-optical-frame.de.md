@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-511 Schlanke Retro-Acetat-Brillenfassung | Maßgeschneiderter Hersteller"
-seoDescription: "Beziehen Sie maßgeschneiderte Mazzucchelli-Acetat-Brillenfassungen direkt vom führenden Hersteller in China. Volle OEM/ODM-Optionen mit einer Mindestbestellmenge von 300 Stk."
-seoKeywords: "Hersteller von Acetat-Brillenfassungen, kundenspezifische OEM-Brillenfassungen, Acetat-Brillen Großhandel, chinesische Brillenfabrik, Premium-Private-Label-Brillen, anpassbare Unisex-Fassungen, Lieferant maßgeschneiderter Brillen, Brillenproduktion in China"
+seoTitle: "Hersteller transparenter Acetatfassungen in Klarrosa nach Maß | KAO-511"
+seoDescription: "Transparente optische Fassungen aus Acetat in Klarrosa, mit schlanken verjüngten Bügeln und leichtem Aufbau. Farben und Größen als Eigenmarke anpassen, 300 Paar/Modell."
+seoKeywords: "Hersteller individueller Brillen, optische Brillenfassungen OEM ODM, Acetat-Brillen als Eigenmarke, optische Fassungen aus Mazzucchelli Acetat, Hersteller transparenter Acetatfassungen, Lieferant für Acetatfassungen in Klarrosa, individuelle Acetatfassungen OEM"
 ---
 
 ## Eigenschaften

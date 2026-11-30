@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Vibrant Fashion Acetate Sunglasses | Custom Factory China"
-seoDescription: "Partner with a premier custom manufacturer for vibrant KAS-123 acetate sunglasses. We specialize in OEM/ODM for luxury brands with 300 MOQ and full customization."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM eyewear, luxury private label sunglasses, wholesale acetate frames, Chinese eyewear factory, vibrant fashion sunglasses OEM, premium eyewear supplier, China sunglasses production"
+seoTitle: "Custom Flat-Brow Square Acetate Sunglasses OEM Factory | KAS-123"
+seoDescription: "Flat-brow square acetate sunglasses in Mazzucchelli, JIMEI or JINYU acetate. Develop the square browline and choose the lens tint for OEM; 300 pairs/model."
+seoKeywords: "square acetate sunglass manufacturer, flat-brow acetate sunglasses factory, private label acetate sunglasses OEM, Mazzucchelli acetate sunglasses supplier, OEM ODM square sunglasses, custom acetate sunglass development, custom sunglasses manufacturer"
 ---
 
 ## Technical Features

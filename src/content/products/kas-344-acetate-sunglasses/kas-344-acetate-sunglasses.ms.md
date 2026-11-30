@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Fesyen Trendi KAS-344 | Pengilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat Mazzucchelli premium KAS-344 yang menampilkan alas hidung titanium. Penyesuaian OEM/ODM penuh dengan MOQ 300."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, kacamata label peribadi mewah, bingkai asetat Mazzucchelli, kilang kacamata China, bingkai asetat borong, pengeluaran kacamata boleh suai, pengilang kacamata China"
+seoTitle: "Pengilang OEM cermin mata hitam asetat aviator tersuai | KAS-344"
+seoDescription: "Cermin mata hitam aviator daripada asetat Mazzucchelli dengan jambatan berganda. Bangunkan kesesuaian dan perkadaran bingkai untuk label peribadi; 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat aviator Mazzucchelli, cermin mata hitam asetat aviator tersuai, kilang cermin mata hitam aviator label peribadi, pengeluar OEM cermin mata hitam aviator, pembekal kanta cermin mata hitam nilon tersuai, pembekal cermin mata asetat, pembangunan padanan cermin mata hitam asetat"
 ---
 
 ## Ciri-ciri Utama

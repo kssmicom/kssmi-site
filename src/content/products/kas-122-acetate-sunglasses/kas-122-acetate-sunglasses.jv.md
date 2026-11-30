@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Vintage Klasik KAS-122 | Pabrik B2B Kustom"
-seoDescription: "Mitra karo pabrik kustom kita kanggo kacamata hitam asetat Mazzucchelli premium KAS-122. Nawakake kustomisasi OEM/ODM lengkap kanthi 300 MOQ kanggo merek mewah."
-seoKeywords: "produsen kacamata hitam asetat, eyewear OEM kustom, kacamata hitam label pribadi mewah, pabrik frame asetat China, supplier eyewear vintage, produksi eyewear asetat kustom, produsen kacamata hitam merek premium, frame asetat grosir"
+seoTitle: "Pabrik OEM kacamata srengenge asetat mata kucing kanggo label pribadi | KAS-122"
+seoDescription: "Kacamata srengenge mata kucing saka asetat Mazzucchelli kanthi pinggir munggah. Atur siluet lan warna lensa nilon kanggo produksi label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge mata kucing asetat, kacamata srengenge mata kucing label pribadi OEM, kacamata srengenge mata kucing asetat Mazzucchelli, pabrik kacamata srengenge mata kucing, kacamata srengenge asetat OEM ODM, pemasok kacamata srengenge mata kucing miturut pesenan, penyesuaian desain kacamata srengenge asetat"
 ---
 
 ## Fitur

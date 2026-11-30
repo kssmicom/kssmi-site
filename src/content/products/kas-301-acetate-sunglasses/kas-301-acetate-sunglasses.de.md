@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Kühne Luxus-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der anpassbaren KAS-301 kühnen Acetat-Sonnenbrille. Premium-Mazzucchelli-Material, 4+3 Scharniere und 300er MOQ für OEM/ODM."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, kundenspezifische OEM-Sonnenbrillen, Luxus-Eigenmarken-Eyewear, chinesische Acetat-Rahmen-Fabrik, maßgeschneiderte Sonnenbrillenproduktion, Mazzucchelli-Acetat-Eyewear-Lieferant, Partner für Premium-Brillenmarken, Brillenherstellung China"
+seoTitle: "Hersteller markanter rechteckiger Acetat-Sonnenbrillen nach Maß | KAS-301"
+seoDescription: "Markante rechteckige Sonnenbrillen mit dicken Rändern aus Mazzucchelli-, JIMEI- oder JINYU-Acetat. Kräftige Front und Glastönung für OEM anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller rechteckiger Acetat-Sonnenbrillen nach Maß, auffällige Acetat-Sonnenbrillen OEM ODM, Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Mazzucchelli-Acetat-Sonnenbrillen, Lieferant von Acetat-Sonnenbrillen mit dicker Fassung, massive rechteckige Sonnenbrillen OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-020 Cermin Mata Hitam Asetat & Titanium Mewah | Pengeluar OEM"
-seoDescription: "Tingkatkan jenama anda dengan cermin mata hitam asetat premium dan titanium gred aeroangkasa. Kami menawarkan penyesuaian OEM/ODM penuh dan lensa nilon pada MOQ serendah 300."
-seoKeywords: "pengeluar cermin mata hitam asetat dan titanium, cermin mata mewah OEM tersuai, cermin mata hitam titanium label peribadi, pembekal bingkai premium borong, kilang cermin mata tersuai china, pengeluaran cermin mata hitam yang disesuaikan, OEM cermin mata rumah fesyen mewah"
+seoTitle: "Pengilang OEM Cermin Mata Hitam Asetat Titanium Bersaiz Besar | KJS-020"
+seoDescription: "Cermin mata hitam asetat bersaiz besar dengan tangkai titanium; lebar rim dan padanan boleh disesuaikan pada label peribadi. OEM/ODM dari 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat segi empat bersaiz besar, pengilang cermin mata hitam bersaiz besar tersuai, cermin mata hitam asetat titanium OEM, cermin mata hitam bersaiz besar label peribadi, kilang cermin mata hitam bersaiz besar, pengeluaran cermin mata hitam bersaiz besar OEM ODM, pembekal cermin mata hitam asetat mewah"
 ---
 
 ## Ciri-ciri Utama

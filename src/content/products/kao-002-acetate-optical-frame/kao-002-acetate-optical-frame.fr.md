@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Montures en acétate écaille | Fournisseur en gros"
-seoDescription: "Montures acétate Mazzucchelli, charnières rivetées à 7 charnons et plaquettes intégrées. Âmes cuivre et logos laser sur mesure OEM/ODM; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate écaille, montures optiques OEM avec charnières, lunettes en acétate Mazzucchelli sur mesure en Chine, montures optiques prêtes pour verres correcteurs en gros, montures en marque propre pour maisons de mode, montures optiques avec âmes en fil de cuivre sur mesure, fournisseur de lunettes en acétate pour boutiques, production ODM de montures optiques en acétate"
+seoTitle: "Montures optiques cat-eye Mazzucchelli en marque propre | KAO-002"
+seoDescription: "Montures optiques cat-eye en acétate Mazzucchelli en marque propre. Adaptez la forme relevée et l’ajustage à votre marque via la fabrication OEM/ODM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes en marque propre, montures optiques cat-eye sur mesure, lunettes en acétate Mazzucchelli, montures cat-eye OEM, développement de montures optiques ODM, montures de lunettes en marque propre, fabricant de lunettes en acétate sur mesure, usine de montures cat-eye"
 ---
 
 ## Caractéristiques

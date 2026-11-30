@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-502 Stylish & Trendy Acetate Sunglasses | Custom Factory"
-seoDescription: "Elevate your private label portfolio with customizable KAS-502 stylish acetate sunglasses. Premium Mazzucchelli frames, 300 MOQ, and full OEM/ODM support."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, stylish unisex sunglasses, premium eyewear production, customizable acetate eyewear"
+seoTitle: "Private Label Narrow Oval Acetate Sunglasses Factory | KAS-502"
+seoDescription: "Narrow oval acetate sunglasses in Mazzucchelli acetate with nylon lenses; develop the compact silhouette and rose or havana colorways, minimum 300 pairs/model."
+seoKeywords: "Mazzucchelli narrow oval acetate sunglasses, custom narrow oval acetate sunglasses, private label acetate sunglasses manufacturer, OEM acetate sunglasses development, nylon lens sunglasses factory, compact oval sunglass frames supplier, custom acetate eyewear sourcing"
 ---
 
 ## Technical Features

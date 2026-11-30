@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal de Luxe KMO-257 | Partenaire de Production"
-seoDescription: "Montures hybrides en acétate et métal premium avec finition en placage ionique. Disponible pour une personnalisation complète OEM/ODM avec un MOQ de 300 pour les marques de lunettes."
-seoKeywords: "montures optiques en métal, montures hybrides acétate métal, fabricant de lunettes personnalisées, vente en gros de montures optiques Chine, production de lunettes OEM ODM, fournisseur de lunettes de marque premium, montures en métal personnalisables, usine de lunettes Chine"
+seoTitle: "Fabricant OEM de Montures Optiques Ovales en Acétate | KMO-257"
+seoDescription: "OEM: Montures ovales à devant en acétate et fine bordure métallique; choisissez des tons écaille et vert ou adaptez le chaussant, à partir de 300 paires/modèle."
+seoKeywords: "fabricant de fabricant de montures optiques ovales sur mesure, montures optiques à devant en acétate, usine de montures ovales à bordure métallique, montures ovales en marque privée, fournisseur de montures optiques OEM ODM, montures optiques en acétate écaille, montures acétate et métal sur mesure"
 ---
 
 ## Caractéristiques

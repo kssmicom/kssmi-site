@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-124 Bold Vintage Unisex Acetate Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier factory for KAS-124 vintage acetate sunglasses. We offer full OEM/ODM customization with a 300 PCS MOQ for luxury fashion brands."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses factory, luxury private label eyewear, vintage acetate frames wholesale, Chinese premium eyewear supplier, unisex acetate sunglasses production, bespoke eyewear manufacturer China, customizable fashion sunglasses"
+seoTitle: "Custom Thick-Rim Acetate Sunglasses OEM Manufacturer | KAS-124"
+seoDescription: "Bold rectangular acetate sunglasses with deep rims in Mazzucchelli sheet. Adapt the frame proportions and lens tint for OEM production; 300 pairs/model."
+seoKeywords: "thick-rim acetate sunglasses manufacturer, bold rectangular acetate sunglass factory, Mazzucchelli acetate sunglasses, private label rectangular sunglasses OEM, OEM ODM acetate sunglasses, custom acetate sunglass supplier, custom sunglasses manufacturer"
 ---
 
 ## Technical Features

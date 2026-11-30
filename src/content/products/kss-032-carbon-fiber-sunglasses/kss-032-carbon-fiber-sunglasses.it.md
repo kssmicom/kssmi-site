@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Luxury KSS-032 in Fibra di Carbonio | Fabbrica OEM"
-seoDescription: "Collabora con un primario produttore cinese per gli occhiali da sole di lusso KSS-032 in fibra di carbonio. Offriamo personalizzazione OEM/ODM completa con MOQ 200 per brand globali."
-seoKeywords: "produttore occhiali da sole fibra di carbonio, occhiali da sole OEM personalizzati, occhiali private label Cina, montature fibra di carbonio all'ingrosso, fornitore occhiali lusso, fabbrica occhiali CNC, occhiali qualità export, personalizzazione occhiali B2B"
+seoTitle: "Produttore occhiali da sole quadrati in carbonio OEM/ODM | KSS-032"
+seoDescription: "Occhiali da sole quadrati in stile navigator in fibra di carbonio con doppio ponte ; definisci trama e calzata per la produzione OEM/ODM da 200 paia/modello."
+seoKeywords: "occhiali da sole quadrati in carbonio personalizzati, occhiali da sole quadrati con doppio ponte in carbonio, produttore di occhiali da sole in carbonio, occhiali da sole quadrati private label, occhiali in carbonio OEM/ODM, fabbrica OEM di occhiali da sole in carbonio, Navigator fornitore di occhiali da sole quadrati su misura"
 ---
 
 ## Caratteristiche

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Klassische Luxus-Kohlefaser-Sonnenbrille | OEM-Hersteller"
-seoDescription: "Beziehen Sie hochwertige KSS-029 Kohlefaser-Sonnenbrillen von einem führenden chinesischen OEM-Hersteller. Leichte, langlebige Rahmen mit 2+1 Fassscharnieren und 200 Einheiten MOQ."
-seoKeywords: "Kohlefaser-Sonnenbrillen Hersteller, Luxusbrillen OEM, Private Label Sonnenbrillen China, Großhandel Kohlefaserrrahmen, maßgeschneiderte Kohlefaserbrillen, Brillen in Exportqualität, OEM ODM Brillenlieferant, leichte Kohlefaser-Sonnenbrillen"
+seoTitle: "Flat-Top Fabrik für OEM Runde Carbonfaser-Sonnenbrillen nach Maß | KSS-029"
+seoDescription: "Runde Sonnenbrillen aus Carbonfaser mit flacher oberer Rahmenlinie; mattes Schwarz, farbige Webung oder geschmiedetes Carbon für OEM-Fertigung, ab 200 Paar/Modell."
+seoKeywords: "Flat-Top runde Sonnenbrillen aus Carbonfaser nach Maß, Hersteller runder Sonnenbrillen aus Carbonfaser, OEM/ODM-Fabrik für Sonnenbrillen aus Carbonfaser, Private-Label-Sonnenbrillen aus Carbonfaser, OEM/ODM-Lieferant für Sonnenbrillen aus Carbonfaser, Entwicklung von Carbonbrillen, Hersteller von Sonnenbrillen mit flachem Obersteg"
 ---
 
 ## Eigenschaften

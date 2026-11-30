@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-347 Şık Retro Asetat Optik Çerçeve | Toptan Satış"
-seoDescription: "Premium yaylı menteşeler ve Mazzucchelli asetat özellikli özel KAO-347 asetat optik çerçeveleri. 300 adetlik düşük MOQ ile tam OEM/ODM marka özelleştirmesi."
-seoKeywords: "asetat optik çerçeve üreticisi, özel OEM optik çerçeveler, ısmarlama asetat gözlük, Çin gözlük fabrikası, lüks özel marka gözlük, toptan özel gözlükler, premium asetat çerçeve tedarikçisi, özelleştirilebilir gözlük üretimi"
+seoTitle: "Özel Dikdörtgen Asetat Optik Çerçeve Üreticisi | KAO-347"
+seoDescription: "Siyah, havana ve şeffaf gri renklerde dikdörtgen Mazzucchelli asetat çerçeveler. profilini özel etiket stili olarak geliştirin; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, dikdörtgen asetat çerçeve OEM, özel dikdörtgen gözlük çerçevesi fabrikası, dikdörtgen asetat çerçeve özel etiket, şeffaf gri asetat çerçeve geliştirme, dikdörtgen çerçeve ölçü özelleştirme, Mazzucchelli asetat çerçeve tedarikçisi"
 ---
 
 ## Özellikler

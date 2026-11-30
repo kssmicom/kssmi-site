@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Occhiali da Sole in Acetato di Lusso Classici | Produttore su Misura"
-seoDescription: "Montature in acetato premium Mazzucchelli con cerniere a 3+2 rivetti per una durata di lusso. Personalizzazione completa OEM/ODM con MOQ di 300 per case di moda globali."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali lusso private label, montature in acetato all'ingrosso, fabbrica occhiali cinese, produzione occhiali Cina, produzione occhiali su misura, fornitore occhiali premium"
+seoTitle: "Fabbrica OEM di occhiali da sole in acetato a montatura spessa su misura | KAS-153"
+seoDescription: "Occhiali da sole rettangolari con montatura spessa in acetato Mazzucchelli, prodotti secondo le vostre specifiche OEM con fronte e aste robusti, 300 paia/modello."
+seoKeywords: "produttore occhiali da sole in acetato montatura spessa, fabbrica occhiali da sole in acetato su misura, occhiali da sole in acetato spessi OEM, occhiali da sole montatura spessa a marchio proprio, fornitore occhiali da sole in acetato Mazzucchelli, progettazione occhiali da sole in acetato ODM, produttore occhiali da sole in acetato personalizzati"
 ---
 
 ## Caratteristiche

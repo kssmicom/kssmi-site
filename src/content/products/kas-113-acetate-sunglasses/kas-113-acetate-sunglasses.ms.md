@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Cermin Mata Hitam Asetat Premium Unisex Berani | Kilang"
-seoDescription: "Tingkatkan jenama anda dengan cermin mata hitam asetat unisex KAS-113 yang berani. Pembinaan Mazzucchelli premium dengan penyesuaian OEM/ODM penuh."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, cermin mata jenama peribadi mewah, kilang cermin mata asetat China"
+seoTitle: "Kilang OEM cermin mata hitam asetat mata kucing lembut label peribadi | KAS-113"
+seoDescription: "Cermin mata hitam asetat mata kucing dengan penjuru menaik daripada asetat Mazzucchelli. Sesuaikan bentuk dan tona kanta nilon untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam mata kucing tersuai, cermin mata hitam mata kucing asetat OEM ODM, cermin mata hitam mata kucing asetat label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam mata kucing asetat, cermin mata hitam mata kucing kanta nilon OEM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

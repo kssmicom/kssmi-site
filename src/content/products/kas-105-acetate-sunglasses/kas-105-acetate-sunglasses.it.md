@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Occhiali da Sole Premium in Acetato Audace Unisex | Fabbrica Custom"
-seoDescription: "Collabora con una fabbrica custom leader per gli occhiali da sole audaci unisex in acetato KAS-105. Montature Mazzucchelli premium con cerniere 3+2. Servizio OEM/ODM completo con MOQ 300."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali Mazzucchelli premium, occhiali da sole unisex all'ingrosso, fabbrica cinese di occhiali in acetato, produzione occhiali moda su misura, occhiali da sole di lusso private label, montature in acetato personalizzabili"
+seoTitle: "Produttore OEM/ODM di occhiali da sole in acetato spesso | KAS-105"
+seoDescription: "Occhiali da sole con montatura spessa in acetato Mazzucchelli o JIMEI, lucidati a mano; finiture opache o lucide per il vostro marchio. 300 paia/modello."
+seoKeywords: "occhiali da sole in acetato Mazzucchelli, produttore di occhiali da sole in acetato con montatura spessa, occhiali da sole in acetato lucidati a mano OEM, fabbrica di occhiali da sole in acetato su misura, produttore private label di occhiali da sole in acetato, sviluppo di occhiali da sole in acetato opaco, produzione ODM di occhiali in acetato"
 ---
 
 ## Caratteristiche

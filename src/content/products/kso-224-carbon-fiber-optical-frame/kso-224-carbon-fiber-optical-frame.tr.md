@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-224 Lüks Karbon Elyaf Optik Çerçeve | OEM Üretici"
-seoDescription: "KSO-224: Titanyum saplara ve benzersiz maun kaplamaya sahip lüks karbon elyaf optik çerçeve. 200 MOQ. Küresel gözlük markaları için premium OEM/ODM özelleştirme."
-seoKeywords: "karbon elyaf optik çerçeveler, özel titanyum gözlükler, lüks gözlük üreticisi Çin, toptan karbon çerçeveler, OEM gözlük fabrikası"
+seoTitle: "OEM Özel etiket maun karbon elyaf optik çerçeveler fabrikası | KSO-224"
+seoDescription: "Maun dağ damarlı yüzey ve titanyum saplı dikdörtgen karbon elyaf optik çerçeveler, 200 çift/model ile özel etiket üretimine taşınır."
+seoKeywords: "maun karbon elyaf optik çerçeveler, dikdörtgen karbon elyaf çerçeveler, ahşap desenli karbon gözlükler, özel etiket için özel üretim optik çerçeveler, karbon çerçeve üreticisi OEM, ODM gözlük çerçevesi geliştirme, titanyum saplı optik çerçeveler"
 ---
 
 ## Özellikler

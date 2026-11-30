@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Titane de Luxe KTS-207 | Partenaire de Production"
-seoDescription: "Élevez votre portefeuille de marque propre avec des lunettes de soleil en titane de qualité aérospatiale personnalisables. Montures premium KTS-207 avec verres en nylon et MOQ de 300 pour OEM/ODM."
-seoKeywords: "fabricant de lunettes de soleil en titane, usine de lunettes de soleil OEM personnalisées, lunettes de luxe marque de distributeur, fournisseur chinois de montures en titane, production de lunettes sur mesure, vente en gros de lunettes unisexe Chine, lunettes de soleil premium personnalisables, lunettes pour marques de luxe"
+seoTitle: "Usine de Lunettes de soleil en titane sans monture marque privée | KTS-207"
+seoDescription: "Lunettes de soleil en titane sans monture au verre géométrique à dessus plat. Le développement marque privée et OEM ajuste finition et chaussant ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil en titane sans monture, fabricant de lunettes de soleil géométriques sur mesure, usine de lunettes de soleil sans monture OEM, lunettes de soleil en titane marque privée, développement de lunettes ODM, fournisseur de lunettes de soleil en titane"
 ---
 
 ## Caractéristiques

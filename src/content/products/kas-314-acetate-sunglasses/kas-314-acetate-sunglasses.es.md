@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Fashion KAS-314 | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato personalizables KAS-314. Construcción de acetato Mazzucchelli premium con MOQ de 300 y soporte completo de OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca propia de lujo, monturas de acetato al por mayor, fábrica de gafas china, proveedor de gafas de sol premium, producción de gafas personalizables, fabricante de gafas de China"
+seoTitle: "Fabricante OEM de gafas de sol aviador de acetato a medida | KAS-314"
+seoDescription: "Gafas de sol aviador de acetato con doble puente en lámina Mazzucchelli. Desarrolla la barra superior y el tono de lentes para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol aviador de acetato, gafas de sol de doble puente a medida OEM, gafas de sol aviador de acetato Mazzucchelli, fábrica de gafas de sol aviador de marca propia, desarrollo OEM ODM de gafas de sol aviador, fabricante de gafas de acetato a medida, adaptación de diseño de gafas de sol de acetato"
 ---
 
 ## Características

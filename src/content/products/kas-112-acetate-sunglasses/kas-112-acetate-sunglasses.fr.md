@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 Lunettes de Soleil Acétate Audacieuses Vintage | Usine"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil en acétate audacieuses et vintage KAS-112. Montures Mazzucchelli premium, MOQ 300. Usine experte OEM/ODM."
-seoKeywords: "fabricant lunettes acétate, lunettes soleil OEM personnalisées, lunettes de luxe marque privée, montures acétate en gros, usine de lunettes chinoise, lunettes acétate personnalisables, fournisseur eyewear premium, production lunettes Chine"
+seoTitle: "Usine OEM de lunettes de soleil rectangulaires arrondies en acétate sur mesure | KAS-112"
+seoDescription: "Lunettes de soleil rectangulaires arrondies havana en acétate Mazzucchelli, JIMEI ou JINYU. Adaptez dimensions et teinte des verres pour OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sur mesure, lunettes de soleil en acétate OEM ODM, lunettes de soleil en acétate marque privée, fabricant de lunettes de soleil en acétate Mazzucchelli, usine de lunettes de soleil rectangulaires en acétate, fournisseur de lunettes de soleil en acétate havana, lunettes de soleil en acétate sur mesure OEM"
 ---
 
 ## Caractéristiques

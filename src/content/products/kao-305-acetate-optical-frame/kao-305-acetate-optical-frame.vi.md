@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Gọng kính axetat màu ô liu | Nhà cung cấp bán buôn"
-seoDescription: "Dành cho thương hiệu boutique: gọng kính quang học axetat Mazzucchelli màu ô liu có bản lề 7 chấu. Tùy chỉnh kích thước và logo in OEM/ODM từ 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat màu ô liu, gọng kính quang học OEM màu Havana, kính với logo in tùy chỉnh, nhà cung cấp gọng axetat Mazzucchelli Trung Quốc, gọng kính nhãn hiệu riêng cho thương hiệu boutique, bán buôn gọng kính quang học axetat sọc, gọng kính quang học ODM tùy chỉnh kích thước, kính theo yêu cầu cho chuỗi cửa hàng kính"
+seoTitle: "Nhà sản xuất OEM gọng kính cat-eye axetat Mazzucchelli | KAO-305"
+seoDescription: "Gọng kính quang học cat-eye nhỏ bằng axetat Mazzucchelli màu ô liu với đường viền trên mảnh. Điều chỉnh màu sắc và kích thước cho dòng nhãn riêng của bạn; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính cat-eye axetat, nhà sản xuất kính mắt theo yêu cầu, gọng axetat Mazzucchelli, gọng kính quang học axetat ô liu, kính axetat nhãn hiệu riêng, gọng kính quang học OEM ODM, kính cat-eye nhỏ"
 ---
 
 ## Đặc điểm

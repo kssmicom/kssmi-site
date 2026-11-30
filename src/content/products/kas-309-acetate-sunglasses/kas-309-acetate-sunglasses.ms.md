@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Retro Bergaya KAS-309 | Pengilang Tempahan"
-seoDescription: "Bekerjasama dengan pengilang terkemuka untuk cermin mata hitam asetat premium KAS-309. Bingkai Mazzucchelli gred tinggi dengan 300 MOQ dan sokongan tersuai OEM/ODM penuh."
-seoKeywords: "pengilang cermin mata hitam asetat, pengeluaran kacamata tersuai China, cermin mata hitam borong KAS-309, bingkai asetat Mazzucchelli premium, label peribadi cermin mata hitam OEM, kilang kacamata tempahan, pembekal cermin mata hitam China, kacamata asetat boleh suai"
+seoTitle: "Kilang Cermin Mata Hitam Asetat Mata Kucing OEM Mazzucchelli | KAS-309"
+seoDescription: "Cermin mata hitam mata kucing bersudut daripada asetat Mazzucchelli, dihasilkan sebagai label peribadi dengan rim atas naik dan sudut tajam, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat mata kucing, cermin mata hitam mata kucing tersuai OEM, kilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam mata kucing label peribadi, pembekal cermin mata hitam asetat mata kucing bersudut, pembangunan cermin mata hitam mata kucing ODM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

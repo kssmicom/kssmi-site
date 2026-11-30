@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-323 Kacamata Hitam Asetat Premium Unisex Trendi | Pabrik"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat unisex trendi KAS-323. Asetat Mazzucchelli premium, MOQ 300 pcs, lan dhukungan OEM/ODM lengkap saka China."
-seoKeywords: "produsen kacamata hitam asetat premium, pabrik kacamata hitam OEM kustom, eyewear label pribadi mewah China, grosir kacamata hitam asetat unisex, mitra produksi eyewear pesenan, pemasok bingkai asetat Mazzucchelli, pabrik eyewear China kanggo desainer, kacamata hitam trendi sing bisa dikustomisasi"
+seoTitle: "Pabrik kacamata srengenge asetat persegi dawa pojok bunder miturut pesenan | KAS-323"
+seoDescription: "Kacamata srengenge persegi panjang bunder asetat Mazzucchelli, gagang tipis, minangka lini Label Pribadi OEM/ODM warna abang kandel utawa havana. MOQ 300 pasang/model."
+seoKeywords: "kacamata srengenge asetat persegi panjang bunder, pabrik kacamata srengenge asetat miturut pesenan, produsen kacamata srengenge asetat Mazzucchelli, kacamata srengenge pojok bunder label pribadi, produksi kacamata srengenge asetat OEM ODM, kacamata persegi panjang bunder miturut pesenan, pangembangan OEM kacamata srengenge asetat"
 ---
 
 ## Fitur

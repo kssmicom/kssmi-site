@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-231 Montature Ottiche in Metallo di Lusso Classico | Fabbrica Personalizzata"
-seoDescription: "Collabora con una fabbrica leader per le montature ottiche in metallo KMO-231. Metallo premium con placcatura ionica e cerniere 2+1. MOQ 300 per produzione OEM/ODM su misura!"
-seoKeywords: "produttore montature ottiche in metallo, montature ottiche OEM personalizzate, fabbrica occhiali cinese, produzione occhiali di lusso su misura, vendita all'ingrosso montature metallo private label, fornitore occhiali metallo personalizzabili, fornitore montature ottiche metallo Cina, OEM occhiali designer indipendenti"
+seoTitle: "Fabbrica OEM di montature ottiche in metallo senza cerchi su misura | KMO-231"
+seoDescription: "Montature ottiche senza cerchi in metallo dorato lucido, aste piatte e leggere. Adatta la forma delle lenti e la finitura per OEM o ODM; 300 paia/modello."
+seoKeywords: "montature ottiche in metallo senza cerchi, produttore di montature senza cerchi su misura, montature ottiche private label, montature ottiche OEM ODM, fornitore di montature senza cerchi, produttore di occhiali su misura, fabbrica di montature ottiche in metallo dorato"
 ---
 
 ## Caratteristiche

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-109 Bold Vintage Acetate Sunglasses | Production Partner"
-seoDescription: "Scale your luxury collection with KAS-109 bold vintage acetate sunglasses. Premium Mazzucchelli frames with 3+2 hinges, 300 MOQ, and full OEM/ODM services."
-seoKeywords: "premium acetate sunglasses manufacturer, custom OEM eyewear factory, Chinese acetate glasses supplier, luxury private label sunglasses, bold vintage sunglasses wholesale, customizable fashion eyewear production, Mazzucchelli acetate eyewear China, bespoke sunglasses for luxury brands"
+seoTitle: "Custom Round Acetate Sunglasses OEM/ODM Factory | KAS-109"
+seoDescription: "Round Mazzucchelli acetate sunglasses with a thick rim and flared outer corners; custom nylon lens tinting for private-label work, 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, round acetate sunglasses OEM, private label round acetate sunglasses, custom tinted nylon lens sunglasses, OEM sunglasses factory, thick rim acetate eyewear supplier, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

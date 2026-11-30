@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Cermin Mata Hitam Gentian Karbon Klasik Mewah | Pengilang OEM"
-seoDescription: "Bekerjasama dengan pengilang eksport China yang terkemuka untuk cermin mata hitam gentian karbon gred aeroangkasa KSS-028. Pakar dalam OEM/ODM untuk penskalaan jenama label peribadi. MOQ 200."
-seoKeywords: "pengilang cermin mata hitam gentian karbon, cermin mata hitam OEM tersuai, cermin mata label peribadi China, bingkai gentian karbon borong, pembekal cermin mata hitam mewah, cermin mata hitam kualiti eksport, penyesuaian cermin mata hitam OEM ODM, kilang cermin mata KSS-028"
+seoTitle: "OEM Pengilang cermin mata hitam bulat gentian karbon tersuai tersuai | KSS-028"
+seoDescription: "Cermin mata hitam bulat gentian karbon dengan anyaman karbon halus dan kanta nilon; bawa kemasan tempa atau matte ke pengeluaran ODM. Pesanan dari 200 pasang/model."
+seoKeywords: "cermin mata hitam bulat gentian karbon, pengilang cermin mata hitam bulat tersuai, cermin mata hitam anyaman karbon halus, cermin mata hitam karbon tempa OEM, cermin mata hitam bulat label peribadi, pembangunan cermin mata hitam gentian karbon OEM ODM, pembekal cermin mata hitam gentian karbon ringan"
 ---
 
 ## Ciri-ciri Utama

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-030 Lunettes de Soleil de Luxe en Fibre de Carbone | Fabricant OEM & ODM"
-seoDescription: "Le KSS-030 est une monture en fibre de carbone premium pour les marques de lunettes de luxe. Personnalisation OEM & ODM complète avec un MOQ de 200. Partenaire d'une usine d'exportation chinoise de premier plan."
-seoKeywords: "fabricant de lunettes de soleil en fibre de carbone, lunettes de soleil OEM personnalisées, lunettes de marque propre Chine, montures en fibre de carbone en gros, fournisseur de lunettes de soleil de luxe"
+seoTitle: "Fabricant OEM de lunettes de soleil en fibre de carbone carrées aux angles arrondis pour marque propre | KSS-030"
+seoDescription: "Lunettes de soleil carrées aux lignes douces en fibre de carbone, dessus relevé ; adaptez l'ajustement et la finition pour la marque privée, 200 paires/modèle."
+seoKeywords: "lunettes de soleil carrées douces en carbone sur mesure, fabricant de lunettes de soleil carrées en carbone, usine OEM de lunettes de soleil en carbone, lunettes de soleil carrées en marque privée, fournisseur OEM/ODM de lunettes en carbone, développement de lunettes de soleil en carbone, usine de lunettes de soleil carrées en carbone sur mesure"
 ---
 
 ## Caractéristiques

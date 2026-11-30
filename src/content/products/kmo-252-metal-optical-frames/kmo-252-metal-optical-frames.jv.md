@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Unisex Mewah KMO-252 | Produsen Kustom"
-seoDescription: "Frame optik logam mewah KMO-252 performa dhuwur kanthi engsel pegas lan lensa nylon. Kustomisasi OEM/ODM lengkap kanggo merek premium kanthi MOQ 300."
-seoKeywords: "produsen frame optik logam, kacamata OEM kustom, frame label pribadi mewah, pabrik kacamata logam Cina, grosir frame optik unisex, pemasok kacamata premium, kacamata logam sing bisa dikustomisasi, produksi kacamata kustom"
+seoTitle: "Pabrik OEM frame optik logam bunder tipis label pribadi | KMO-252"
+seoDescription: "Frame optik logam bunder tipis kanthi rim ènthèng lan tangkai prasaja. Gawa wangun minimal iki menyang produksi OEM utawa ODM wiwit 300 pasang/model."
+seoKeywords: "frame optik logam bunder tipis, produsen frame optik logam kustom, frame optik label pribadi, frame kacamata OEM ODM, supplier kacamata logam bunder minimal, pabrik kacamata kustom, supplier frame logam rim tipis"
 ---
 
 ## Fitur

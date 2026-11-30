@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Sợi Carbon Xa Xỉ KSO-033 | Nhà Cung Cấp Bán Buôn"
-seoDescription: "Gọng kính cận sợi carbon xa xỉ KSO-033 với càng kính titan cho các thương hiệu kính mắt. Sản xuất OEM/ODM hiệu suất cao với MOQ 200 và độ chính xác CNC."
-seoKeywords: "nhà sản xuất gọng kính sợi carbon, kính titan tùy chỉnh Trung Quốc, bán buôn gọng kính xa xỉ, gọng kính sợi carbon nhãn hiệu riêng, nhà máy kính OEM, nhà sản xuất gọng kính CNC, nhà cung cấp kính mắt chất lượng xuất khẩu, OEM kính mắt chuyên nghiệp"
+seoTitle: "Gọng Kính Cận Tròn Mảnh Sợi Carbon OEM Nhà Máy | KSO-033"
+seoDescription: "Gọng kính cận tròn mảnh bằng sợi carbon với càng kính titan. Việc điều chỉnh ODM vành và bề mặt hỗ trợ sản xuất nhãn hiệu riêng; tối thiểu 200 cặp/mẫu."
+seoKeywords: "gọng kính tròn mảnh sợi carbon, nhà sản xuất gọng kính cận sợi carbon, gọng kính mảnh tùy chỉnh, gọng kính nhãn hiệu riêng, phát triển kính sợi carbon ODM, nhà máy gọng kính OEM, gọng kính sợi carbon càng titan"
 ---
 
 ## Đặc điểm

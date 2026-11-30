@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-319 Stilvolle Klassische Acetat-Sonnenbrille | Custom Factory"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den individualisierbaren KAS-319 Acetat-Sonnenbrillen. Premium-Mazzucchelli-Konstruktion, 300er MOQ und vollständige OEM/ODM-Fertigung."
-seoKeywords: "Premium-Acetat-Sonnenbrillenhersteller, kundenspezifische OEM-Brillenproduktion, Luxus-Eigenmarken-Sonnenbrillen, chinesische Acetat-Brillenfabrik, Mazzucchelli-Acetat-Sonnenbrillen Großhandel, maßgeschneiderter Modebrillenlieferant, individualisierbare Unisex-Sonnenbrillen China, hochwertige Boutique-Brillenherstellung"
+seoTitle: "OEM-Fabrik für runde Mazzucchelli-Acetat-Sonnenbrillen nach Maß | KAS-319"
+seoDescription: "Runde Sonnenbrillen aus Mazzucchelli-Acetat mit dünner Fassung in Transparent, Rosa oder Havanna, gefertigt für Private Label OEM/ODM. MOQ 300 Paar/Modell."
+seoKeywords: "Hersteller von Acetat-Sonnenbrillen nach Maß, runde Acetat-Sonnenbrillen aus Mazzucchelli, Fabrik für runde Acetat-Sonnenbrillen, runde Sonnenbrillen Private Label, Acetat-Brillen-Produktion OEM ODM, Sonnenbrillen aus Mazzucchelli-Acetat nach Maß, Entwicklungspartner für Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

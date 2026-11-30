@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-017 Kacamata Hitam Titanium Mewah | Pabrikan OEM Premium"
-seoDescription: "Tingkatkan portofolio label pribadi Anda dengan kacamata hitam titanium tingkat kedirgantaraan. Lensa nilon lan kustomisasi OEM/ODM lengkap (300 MOQ)."
-seoKeywords: "pabrikan kacamata hitam titanium, kacamata OEM khusus, kacamata label pribadi mewah, frame titanium khusus, pabrik kacamata premium china"
+seoTitle: "Produsen kacamata hitam titanium geometris kanggo label pribadi | KJS-017"
+seoDescription: "Kacamata hitam titanium kanthi lensa persegi dawa bersudut. Produksi model nganggo label pribadi lan atur pas lan finishing frame kanggo OEM; minimal 300 pasang/model."
+seoKeywords: "pabrikan kacamata hitam titanium geometris, kacamata hitam geometris khusus OEM, kacamata geometris label pribadi, pabrik pigura titanium geometris, pangembangan kacamata hitam titanium persegi dawa, produksi kacamata hitam geometris OEM/ODM, supplier kacamata hitam geometris mewah"
 ---
 
 ## Fitur

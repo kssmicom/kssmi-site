@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Retro Mazzucchelli Acetat Brillenfassung | Custom Fabrik"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der KAO-344 Retro Mazzucchelli Acetat-Fassung. Mit robusten 4+3 Barrel-Scharnieren und vollem OEM/ODM-Support ab 300 Stück MOQ."
-seoKeywords: "Mazzucchelli Acetat-Fassungen, Brillenfassungen Großhandel, Brillenhersteller China, Brillenfabrik China, Luxusbrillenmarken, Eigenmarken-Acetatbrillen, anpassbare Brillenfassungen, maßgeschneiderte Brillenproduktion"
+seoTitle: "ODM-Fabrik für Acetat-Brillenfassungen im Pilotenstil nach Maß | KAO-344"
+seoDescription: "Piloten-Brillenfassungen mit Doppelsteg aus Mazzucchelli-Acetat. Passen Sie Frontform, Steg und Passform durch ODM-Entwicklung an; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Brillen aus Mazzucchelli-Acetat, Piloten-Acetatfassungen in Schildpatt OEM, Fabrik für Piloten-Brillenfassungen nach Maß, Piloten-Acetatfassungen für Private Label ODM, Entwicklung von Retro-Piloten-Acetatfassungen, individuelle Passform für Piloten-Acetatfassungen, Lieferant von Mazzucchelli-Pilotenfassungen"
 ---
 
 ## Eigenschaften

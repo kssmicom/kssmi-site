@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Armações Ópticas de Acetato Retrô de Luxo | Fornecedor Atacadista"
-seoDescription: "Eleve sua marca com as armações ópticas de acetato de luxo personalizáveis KAO-321. Apresenta dobradiças de rebite de 4+3 tambores, MOQ de 300 e produção profissional OEM/ODM."
-seoKeywords: "fabricante de armações ópticas de acetato, fábrica de óculos personalizados China, atacado de armações de luxo, fornecedor de armações ópticas OEM, óculos de acetato personalizáveis, produção de óculos na China, fornecedor de marcas de moda boutique, armações ópticas de marca própria"
+seoTitle: "Fábrica de Armações de grau redondas de acetato marca própria OEM | KAO-321"
+seoDescription: "Armações redondas verde escuro de acetato Mazzucchelli com aros mais grossos. Adapte a coloração e as dimensões de ajuste para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações redondas de acetato personalizadas OEM, fábrica de óculos de acetato verde escuro, armações de grau de marca própria ODM, fornecedor de armações ópticas de acetato com aro grosso, desenvolvimento de coloração de acetato personalizada, fabricação de armações ópticas de acetato"
 ---
 
 ## Características

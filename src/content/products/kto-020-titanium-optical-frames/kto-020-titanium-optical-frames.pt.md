@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-020 Armações Ópticas de Titânio Elegantes de Luxo | Fábrica Custom"
-seoDescription: "Seja parceiro da Kssmi para as armações ópticas de titânio de luxo KTO-020. Possui dobradiças de 3 barris e ponteiras nasicas de peça única. Pronto para OEM/ODM com 300 MOQ. Fábrica de personalização completa."
-seoKeywords: "fabricante de armações ópticas de titânio, fábrica de óculos de luxo personalizados, armações de titânio sob medida China, OEM de armações ópticas de marca própria, parceiro de produção de óculos chinês, óculos de titânio personalizáveis, atacado de armações ópticas premium, fornecedor de designers de óculos de luxo"
+seoTitle: "Fábrica de Armações Ópticas Redondas de Titânio Marca Própria | KTO-020"
+seoDescription: "Armações redondas de titânio com hastes decoradas e ponteiras tartaruga; padrão das hastes e ajuste adaptáveis à produção OEM, a partir de 300 pares/modelo."
+seoKeywords: "armações de óculos de titânio sob medida, fabricante de armações ópticas redondas de titânio, fábrica de armações de titânio com hastes decoradas, armações ópticas redondas marca própria, fornecedor de óculos de titânio OEM/ODM, armações de titânio tartaruga sob medida, parceiro de fabricação de armações de titânio"
 ---
 
 ## Características

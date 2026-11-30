@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Occhiali da Sole Unisex in Acetato di Lusso | Produttore su Misura"
-seoDescription: "Espandi il tuo portfolio di occhiali di lusso con occhiali da sole unisex su misura realizzati in pregiato acetato Mazzucchelli. Offriamo personalizzazione completa OEM/ODM con MOQ di 300."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole unisex OEM personalizzati, occhiali di lusso a marchio privato, montature in acetato premium all'ingrosso, fabbrica occhiali su misura in Cina, occhiali da sole moda personalizzabili, fornitore indipendente occhiali, produzione occhiali lusso Cina"
+seoTitle: "Produttore OEM di occhiali da sole in acetato con bordo superiore piatto su misura | KAS-114"
+seoDescription: "Occhiali da sole rettangolari in acetato con bordo superiore spesso e dritto. Sviluppate il frontale deciso nell’acetato scelto e definite la tinta delle lenti; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole su misura, occhiali da sole a fronte piatta in acetato OEM ODM, fabbrica di occhiali da sole in acetato private label, produttore di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole rettangolari a fronte piatta, occhiali da sole in acetato con bordo superiore dritto OEM, fabbrica di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche Tecniche

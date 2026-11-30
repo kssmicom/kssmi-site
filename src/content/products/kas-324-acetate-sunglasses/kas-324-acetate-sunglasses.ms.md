@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Unisex Klasik KAS-324 | Pengilang Tempahan"
-seoDescription: "Bekerjasama dengan pengilang tersuai terkemuka untuk cermin mata hitam asetat KAS-324. Bingkai Mazzucchelli yang menyerlah dengan 300 MOQ untuk butik pereka bebas."
-seoKeywords: "cermin mata hitam asetat premium, gaya kacamata asetat fesyen, pengilang OEM kacamata, kilang kacamata China, jenama kacamata mewah, bingkai asetat borong, pengeluaran cermin mata hitam boleh suai, pengilang kacamata tempahan"
+seoTitle: "Kilang OEM Cermin Mata Hitam Asetat Segi Empat Mazzucchelli | KAS-324"
+seoDescription: "Cermin mata hitam segi empat tebal daripada asetat Mazzucchelli, sedia untuk label peribadi dengan warna bingkai dipadankan mengikut permintaan anda; 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat segi empat Mazzucchelli, cermin mata hitam asetat segi empat tersuai, cermin mata hitam asetat label peribadi, kilang OEM cermin mata hitam segi empat, kanta cermin mata hitam nilon tersuai, pembekal cermin mata asetat, warna asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

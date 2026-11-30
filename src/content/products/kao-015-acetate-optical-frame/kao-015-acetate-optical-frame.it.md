@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Montature lusso acetato trasparente | Fornitore su misura"
-seoDescription: "Montature in acetato Mazzucchelli rifinite a mano con cerniere a 5 snodi. Misure e loghi metallici su misura OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature ottiche di lusso in acetato trasparente, montature OEM in acetato Mazzucchelli rifinite a mano, occhiali ottici con logo metallico personalizzato, fornitore di montature ottiche in acetato in Cina, montature private label per case di moda, ingrosso montature ottiche con cerniere articolate, montature ottiche ODM con misure personalizzate, montature ottiche su misura per catene di negozi"
+seoTitle: "Produttore di montature flat-top in acetato su misura | KAO-015"
+seoDescription: "Montature ottiche rettangolari flat-top in acetato Mazzucchelli. Personalizza il contrasto tra frontale e aste per il private label; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato su misura, montature in acetato flat-top, montature per occhiali rettangolari OEM, occhiali in acetato private label, montature in acetato Mazzucchelli, produttore di occhiali su misura, montature ottiche OEM ODM"
 ---
 
 ## Caratteristiche

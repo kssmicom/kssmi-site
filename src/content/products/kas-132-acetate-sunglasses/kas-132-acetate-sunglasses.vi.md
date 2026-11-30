@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat Flat-top Oversized KAS-132 | Nhà cung cấp tùy chỉnh"
-seoDescription: "Mở rộng dòng kính mắt xa xỉ của bạn với kính mát axetat flat-top oversized KAS-132. Gọng Mazzucchelli cao cấp, MOQ 300. Tùy chỉnh OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt flat-top tùy chỉnh, kính mát oversized OEM, gọng axetat Mazzucchelli, nhà máy kính mắt Trung Quốc, kính mát nhãn hiệu riêng xa xỉ, sản xuất kính mắt theo yêu cầu, bán buôn kính mát axetat"
+seoTitle: "Xưởng OEM kính mát axetat Mazzucchelli đỉnh phẳng theo yêu cầu | KAS-132"
+seoDescription: "Kính mát axetat Mazzucchelli đỉnh phẳng quá khổ, thích ứng cho dự án OEM nhãn hiệu riêng, với lựa chọn tròng nylon và 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát đỉnh phẳng, kính mát axetat quá khổ OEM, nhà máy kính mát axetat Mazzucchelli, kính mát đỉnh phẳng đặt riêng, kính mát quá khổ nhãn hiệu riêng, nhà cung cấp kính mát axetat, phát triển kính mát OEM"
 ---
 
 ## Đặc điểm

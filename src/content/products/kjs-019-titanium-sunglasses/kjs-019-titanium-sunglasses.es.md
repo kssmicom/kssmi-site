@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-019 Gafas de Sol de Lujo de Acetato y Titanio | Fabricante OEM"
-seoDescription: "Eleve su marca de marca propia con gafas de sol de lujo de acetato y titanio personalizables. Galvanoplastia iónica de precisión y capacidades OEM/ODM con 300 unidades MOQ."
-seoKeywords: "gafas de sol de acetato y titanio OEM, gafas de marca propia de lujo, fabricante de monturas de acetato personalizadas, fábrica de gafas de sol de titanio de China, proveedor de gafas de sol a medida, producción de gafas premium de China"
+seoTitle: "Fabricante de gafas de sol cat-eye de acetato y titanio a medida | KJS-019"
+seoDescription: "Frente cat eye angular de acetato con patillas de titanio para ediciones de marca privada; tono del acetato y cristal a elegir. Pedidos desde 300 pares/modelo."
+seoKeywords: "gafas de sol cat eye acetato y titanio, fabricante de gafas de sol cat eye a medida, gafas de sol cat eye acetato OEM, gafas de sol cat eye marca privada, fábrica de gafas de sol con patillas de titanio, desarrollo de gafas de sol OEM ODM, proveedor de gafas de sol cat eye de lujo"
 ---
 
 ## Características

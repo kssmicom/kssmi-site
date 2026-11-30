@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques KMO-016 Métal et Acétate | Usine Custom"
-seoDescription: "Améliorez votre collection de lunettes avec les montures hybrides KMO-016 en métal et acétate. Dotées de charnières 4+3 et color-blocking. OEM/ODM personnalisé avec 300 MOQ."
-seoKeywords: "montures optiques métal acétate, montures optiques personnalisées, fabricant lunettes OEM, usine montures optiques Chine, marques lunettes marque propre, montures optiques en gros, production lunettes personnalisable, montures métal hybrides en gros"
+seoTitle: "Fabricant ODM de Montures Optiques Rondes en Métal et Acétate | KMO-016"
+seoDescription: "Montures optiques rondes en métal avec branches en acétate à blocs de couleur, réalisées selon votre brief OEM en design hybride, 300 paires/modèle minimum."
+seoKeywords: "fabricant de montures optiques en métal et acétate, montures optiques rondes sur mesure OEM, montures en métal et acétate de marque propre, usine de montures optiques en métal et acétate, fournisseur de montures rondes en métal, développement de montures optiques hybrides, fabricant de montures de lunettes sur mesure"
 ---
 ## Caractéristiques
 

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Titanio di Lusso KJS-005 | Fornitore all'Ingrosso OEM/ODM"
-seoDescription: "Eleva la tua collezione a marchio privato con i nostri occhiali da sole in titanio di lusso di grado aerospaziale. Offriamo personalizzazione su misura OEM/ODM completa con un basso MOQ di 300."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali di lusso OEM personalizzati, montature in titanio all'ingrosso, fabbrica di occhiali premium cinese, fornitore di occhiali da sole su misura, occhiali da sole a marchio privato, occhiali in titanio personalizzabili"
+seoTitle: "Fabbrica OEM di occhiali da sole cat-eye sottili in titanio su misura | KJS-005"
+seoDescription: "Montatura a occhio di gatto sottile in titanio con aste coordinate, adattabile a linee a marchio privato tramite produzione OEM e ODM a 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, fornitore di occhiali da sole a occhio di gatto sottili, fabbrica di occhiali personalizzati in titanio, occhiali da sole a occhio di gatto a marchio privato, produttore di occhiali da sole OEM/ODM, occhiali da sole con montatura interamente in titanio, produttore di occhiali da sole in metallo di lusso"
 ---
 
 ## Caratteristiche

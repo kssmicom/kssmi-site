@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Monturas ópticas de acetato violeta ahumado | Fábrica OEM"
-seoDescription: "Monturas de acetato Mazzucchelli violeta ahumado con bisagras remachadas de 7 segmentos. Tallas y logo láser a medida OEM/ODM; 300 pares/modelo, 100/color."
-seoKeywords: "fabricante de monturas ópticas de acetato violeta ahumado, gafas OEM de acetato Mazzucchelli, monturas ópticas con logotipo láser personalizado, fábrica de monturas ópticas de acetato en China, monturas de marca privada para marcas boutique, gafas unisex de acetato al por mayor, producción de monturas ópticas con bisagras remachadas, monturas ópticas ODM con medidas personalizadas"
+seoTitle: "Fabricante de monturas rectangulares de acetato a medida | KAO-301"
+seoDescription: "Monturas ópticas rectangulares clásicas de acetato Mazzucchelli rayado con línea superior definida. Adapta colores y dimensiones para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de monturas rectangulares de acetato a medida, monturas de acetato rayado, monturas ópticas de marca propia, monturas de acetato Mazzucchelli, monturas de acetato OEM ODM, gafas rectangulares clásicas, fabricante de gafas a medida"
 ---
 
 ## Características

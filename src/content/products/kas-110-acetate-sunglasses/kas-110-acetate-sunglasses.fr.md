@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Acétate Premium Unisexes KAS-110 | Usine Custom"
-seoDescription: "Partenaire d'une usine chinoise de premier plan pour les lunettes en acétate KAS-110. Production OEM/ODM haut de gamme pour marques de mode, MOQ 300. Support logo personnalisé complet."
-seoKeywords: "fabricant lunettes acétate, lunettes OEM sur mesure, lunettes luxe marque distributeur, montures acétate en gros, usine lunettes chinoise, lunettes de soleil mode ODM, fournisseur lunettes premium, production lunettes acétate sur mesure"
+seoTitle: "Fabricant de Lunettes de Soleil Ovales Sculptées en Acétate sur mesure | KAS-110"
+seoDescription: "Lunettes de soleil ovales sculptées en acétate Mazzucchelli à bord extérieur nervuré; développement OEM avec teintes sur mesure et écaille rose, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil ovales en acétate OEM, usine de lunettes de soleil en acétate pour marque propre, lunettes de soleil en acétate de couleur sur mesure, fournisseur de lunettes ovales sculptées, fabricant de lunettes de soleil OEM, lunettes de soleil en acétate écaille rose"
 ---
 
 ## Caractéristiques Techniques

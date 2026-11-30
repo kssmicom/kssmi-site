@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Axetat KAS-319 Cổ Điển Phong Cách | Nhà Máy Tùy Chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat KAS-319 có thể tùy chỉnh. Cấu trúc Mazzucchelli cao cấp, MOQ 300 và sản xuất OEM/ODM trọn gói."
-seoKeywords: "nhà sản xuất kính mát axetat cao cấp, sản xuất kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng xa xỉ, nhà máy kính mắt axetat Trung Quốc, bán buôn kính mát axetat Mazzucchelli, nhà cung cấp kính mắt thời trang theo yêu cầu, kính mát unisex tùy chỉnh Trung Quốc, sản xuất kính mắt boutique cao cấp"
+seoTitle: "Xưởng OEM kính mát tròn axetat Mazzucchelli theo yêu cầu | KAS-319"
+seoDescription: "Kính mát tròn axetat Mazzucchelli với viền mỏng và các tông trong suốt, hồng hoặc havana, sản xuất theo lô nhãn hiệu riêng OEM/ODM. MOQ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat theo yêu cầu, kính mát tròn axetat Mazzucchelli, xưởng kính mát tròn axetat, kính mát tròn nhãn hiệu riêng, sản xuất kính axetat OEM ODM, kính mát axetat Mazzucchelli theo yêu cầu, đối tác phát triển kính mát axetat"
 ---
 
 ## Đặc điểm

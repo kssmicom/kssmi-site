@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-502 Frame Optik Asetat Retro Mewah | Produsen Kustom"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo frame optik asetat premium KAO-502. Kustomisasi OEM/ODM lengkap kanggo merek mewah kanthi MOQ 300. Takon saiki!"
-seoKeywords: "produsen frame optik asetat, produksi kacamata OEM kustom, frame optik label pribadi mewah, grosir frame asetat China, pabrik kacamata China OEM, supplier frame optik kustom, manufaktur kacamata butik premium, produksi kacamata asetat sing bisa dikustomisasi"
+seoTitle: "Pabrik Bingkai Optik Oval Tipis Asetat Label Pribadi OEM | KAO-502"
+seoDescription: "Frame optik oval tipis saka asetat Mazzucchelli, kanthi kontur dipoles tangan lan struktur entheng. Setel warna lan pasangane ing ODM, 300 pasang/model."
+seoKeywords: "produsen kacamata kustom, frame optik OEM ODM, kacamata asetat label pribadi, frame optik asetat Mazzucchelli, frame oval tipis asetat, produsen frame asetat dipoles tangan, frame asetat kustom OEM"
 ---
 ## Fitur
 

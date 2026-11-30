@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Luxus-Acetat-Metall-Optikbrille | Hersteller"
-seoDescription: "Premium-Acetat- und Metalloptikbrillen mit vollständiger Individualisierung. Ionenplattierte Beschläge und MOQ von 300 Stück pro Modell für Luxusmarken."
-seoKeywords: "Acetat-Metall-Optikbrillen Hersteller, OEM-Optikbrillen individualisiert, Luxus-Eigenmarken-Brillenproduktion, Hybrid-Metallbrillen Großhandel, chinesische Premium-Brillenfabrik, anpassbare Optikbrillen China, Designer-Brillenproduktion Maßanfertigung, High-End-Optikbrillen-Lieferant"
+seoTitle: "Hersteller runder Acetat-Metall-Brillenfassungen nach Maß | KMO-228"
+seoDescription: "Runde Acetatfront mit schlanken goldenen Metallbügeln und ionenplattierter Oberfläche. Farbpalette und Maße um dieses Modell herum entwickeln; 300 Paar/Modell."
+seoKeywords: "runde Acetat-Metall-Brillenfassungen, Hersteller von Acetatfassungen nach Maß, Private-Label-Brillenfassungen, OEM ODM Brillenfassungen, Fassungen mit Acetatfront und Metallbügeln, Brillenhersteller nach Maß, Fabrik ionenplattierter Brillenfassungen"
 ---
 
 ## Technische Merkmale

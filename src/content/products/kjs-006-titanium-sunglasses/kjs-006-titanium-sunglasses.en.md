@@ -41,9 +41,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-006 Luxury Titanium Sunglasses | Bespoke OEM Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable aerospace-grade titanium sunglasses. We offer bespoke OEM/ODM manufacturing with a flexible 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, bespoke OEM eyewear factory, luxury private label sunglasses, premium titanium frames supplier, Chinese custom eyewear production, wholesale luxury sunglasses, custom optical frames China"
+seoTitle: "Square Navigator Titanium Sunglasses ODM Manufacturer | KJS-006"
+seoDescription: "Square navigator titanium sunglasses with a twin-bar bridge and nylon lenses, developed through ODM or private label work starting at 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, square navigator sunglasses, double bridge titanium sunglasses, custom navigator sunglasses factory, private label titanium sunglasses, nylon lens sunglasses supplier, OEM/ODM eyewear manufacturer"
 ---
 
 ## Technical Features

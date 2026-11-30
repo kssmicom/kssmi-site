@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-164 Gafas de Sol de Acetato Audaces y de Lujo | Fábrica Personalizada"
-seoDescription: "Asóciese con una fábrica líder en personalización para las audaces gafas de sol de acetato KAS-164. Material Mazzucchelli, MOQ de 300 y soporte OEM/ODM completo."
-seoKeywords: "gafas de sol de acetato Mazzucchelli, fabricante de gafas de acetato a medida, fábrica de gafas en China, gafas de sol de marca privada de lujo, gafas de moda al por mayor, monturas de acetato personalizables, gafas de diseño audaz OEM, producción de gafas de acetato china"
+seoTitle: "Fabricante OEM de gafas de sol angulares de acetato a medida | KAS-164"
+seoDescription: "Gafas de sol angulares de diseño marcado en acetato Mazzucchelli, fabricadas según sus indicaciones OEM como modelo de marca propia con borde superior anguloso; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol angulares de acetato, gafas de sol audaces de acetato OEM a medida, fábrica de gafas de sol de acetato de marca propia, proveedor de gafas de sol de acetato Mazzucchelli, desarrollo de gafas de sol angulares de acetato, diseño de gafas de sol de acetato ODM, fabricante de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

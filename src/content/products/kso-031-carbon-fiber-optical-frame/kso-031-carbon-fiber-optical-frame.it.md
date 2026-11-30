@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produttore di Montature Ottiche di Lusso in Fibra di Carbonio e Titanio KSO-031"
-seoDescription: "KSO-031: Montature ottiche di lusso su misura in fibra di carbonio e titanio per il mercato B2B. Materiale di grado aerospaziale premium con MOQ di 200 pezzi. Servizio esperto OEM/ODM per marchi private label."
-seoKeywords: "montature ottiche in fibra di carbonio, montature ottiche di lusso, produttore di occhiali Cina, occhiali personalizzati private label, vendita all'ingrosso montature in fibra di carbonio, servizio OEM ODM occhiali, fornitore occhiali in fibra di carbonio, fabbrica occhiali cinesi premium"
+seoTitle: "Produttore di OEM montature quadrate arrotondate in carbonio su misura | KSO-031"
+seoDescription: "Montature ottiche quadrate arrotondate in carbonio con aste in titanio. A 200 paia/modello, finiture twill, piane o effetto legno per private label OEM/ODM."
+seoKeywords: "montature ottiche in fibra di carbonio, montature quadrate arrotondate in carbonio, occhialeria in carbonio personalizzata, montature ottiche private label OEM, produttore di montature in carbonio, fornitore di montature ODM, montature ottiche con aste in titanio"
 ---
 
 ## Caratteristiche

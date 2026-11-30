@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Moderne Luxus-Metall-Sonnenbrillen | Großhandelslieferant"
-seoDescription: "Partner für professionelle Hersteller für anpassbare KMS-135 Metall-Sonnenbrillen. Präzises Doppelsteg-Design für Luxusbrillenmarken mit 300 Stück MOQ."
-seoKeywords: "Metall-Sonnenbrillenhersteller, Großhandel Luxusbrillen, anpassbare Sonnenbrillenproduktion, chinesische Brillenfabrik, Premium-Brillenmarken, OEM-Brillenfabrik, KMS-135 Sonnenbrillenlieferant"
+seoTitle: "Fabrik für OEM Navigator-Sonnenbrillen aus Metall für Eigenmarken | KMS-135"
+seoDescription: "Navigator-Fassung aus Metall mit kantigen Glasformen und Doppelsteg; wählen Sie Nylontönung und Metallfinish für Private Label. Aufträge ab 300 Paar/Modell."
+seoKeywords: "Navigator-Sonnenbrillen aus Metall, Hersteller individueller Navigator-Sonnenbrillen, Navigator-Sonnenbrillen mit Doppelsteg, Navigator-Sonnenbrillen Private Label OEM, Fabrik für Navigator-Sonnenbrillen aus Metall, OEM ODM Produktion von Metall-Sonnenbrillen, Navigator-Sonnenbrillen mit Nylongläsern"
 ---
 
 ## Eigenschaften

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-231 Klassische Luxus-Metall-Optikfassungen | Individuelle Fabrik"
-seoDescription: "Partnern Sie mit einer führenden Fabrik für KMO-231 Metall-Optikfassungen. Premium-ionenplattiertes Metall mit 2+1 Scharnieren. 300 MOQ für maßgeschneiderte OEM/ODM-Produktion!"
-seoKeywords: "Hersteller von Metall-Optikfassungen, individuelle OEM-Optikfassungen, chinesische Brillenfabrik, luxuriöse maßgeschneiderte Brillenproduktion, Private Label Metallfassungen Großhandel, anpassbarer Metallbrillen-Lieferant, China Metall-Optikfassungen Lieferant, unabhängige Designer Brillen OEM"
+seoTitle: "OEM-Fabrik für randlose Metall-Brillenfassungen nach Maß | KMO-231"
+seoDescription: "Randlose Metall-Brillenfassungen in Glanzgold mit flachem Bügelprofil. Linsenform und Oberfläche für OEM oder ODM anpassen; 300 Paar/Modell."
+seoKeywords: "randlose Metall-Brillenfassungen, Hersteller randloser Fassungen nach Maß, Private-Label-Brillenfassungen, OEM ODM Brillenfassungen, Lieferant randloser Brillenfassungen, Brillenhersteller nach Maß, Fabrik goldfarbener Metall-Brillenfassungen"
 ---
 
 ## Eigenschaften

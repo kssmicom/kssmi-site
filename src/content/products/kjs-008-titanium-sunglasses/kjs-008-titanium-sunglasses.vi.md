@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Kính mát Titan Xa xỉ | Nhà sản xuất Tùy chỉnh OEM"
-seoDescription: "Nâng tầm bộ sưu tập đặt riêng của bạn với kính mát titan siêu nhẹ của chúng tôi. Có tròng kính nylon cao cấp, mạ ion và tùy chỉnh OEM với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát titan, kính mát OEM tùy chỉnh, kính mắt thời trang xa xỉ, gọng titan bán buôn, nhà máy kính mắt cao cấp Trung Quốc, nhà cung cấp kính mát có thể tùy chỉnh, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát titan aviator gọng ngang phẳng theo yêu cầu | KJS-008"
+seoDescription: "Kính mát aviator titan gọng ngang phẳng với tròng nylon và lớp mạ ion vàng hoặc bạc; điều chỉnh thanh ngang phía trước cho sản xuất nhãn riêng. 300 cặp/mẫu."
+seoKeywords: "kính mát aviator titan gọng ngang phẳng, nhà sản xuất kính mát titan theo yêu cầu, kính mát titan nhãn riêng OEM, phát triển kính aviator gọng ngang phẳng, nhà máy kính mát titan tròng nylon, cung ứng gọng kính aviator titan, sản xuất kính mát titan theo yêu cầu"
 ---
 
 ## Đặc điểm

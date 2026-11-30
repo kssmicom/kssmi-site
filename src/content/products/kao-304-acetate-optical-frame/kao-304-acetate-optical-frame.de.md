@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Gestreifte Acetat-Brillenfassungen | Auftragshersteller"
-seoDescription: "Beziehen Sie gestreifte Mazzucchelli-Acetatfassungen mit 7-teiligen Scharnieren in 48-22-145 mm. OEM/ODM-Wunschmaße und eigene Metalllogos; 300 Paar/Modell."
-seoKeywords: "Hersteller gestreifter Acetat-Brillenfassungen, Korrektionsfassungen mit individuellem Metalllogo, OEM-Mazzucchelli-Acetat-Fassungen aus China, Großhandel für Brillenfassungen in Schildpatt, Eigenmarken-Fassungen für Modehäuser, Acetat-Brillen in individuellen Maßen, Zulieferer von Brillenfassungen mit genieteten Scharnieren, ODM-Brillenfassungen für Einzelhandelsketten"
+seoTitle: "OEM-Fabrik für Private-Label-Acetatfassungen in Rechteckform | KAO-304"
+seoDescription: "Weiche rechteckige Brillenfassungen mit breitem Glas und gestreiften Acetatbügeln. Entwickeln Sie eigene Farben und Fassungsmaße für Private Label; 300 Paar/Modell."
+seoKeywords: "rechteckige Acetat-Brillenfassungen, Hersteller von Private-Label-Acetatfassungen, optische Fassungen OEM ODM, Mazzucchelli-Acetatfassungen, breite rechteckige Brillenfassungen, Brillenhersteller nach Maß, Entwicklung von Acetatfassungen"
 ---
 
 ## Eigenschaften

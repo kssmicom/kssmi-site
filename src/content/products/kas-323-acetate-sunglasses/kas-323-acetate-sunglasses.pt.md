@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol KAS-323 Unissex em Acetato Premium | Fábrica"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol unissex KAS-323. Acetato Mazzucchelli premium, MOQ de 300 pçs e suporte OEM/ODM completo da China."
-seoKeywords: "fabricante de óculos de sol em acetato premium, fábrica de óculos OEM personalizados, eyewear de marca própria de luxo China, atacado de óculos de sol em acetato unissex, parceiro de produção de eyewear sob medida, fornecedor de armações em acetato Mazzucchelli, fábrica de eyewear chinesa para designers, óculos de sol modernos personalizáveis"
+seoTitle: "Fábrica de óculos de sol retangulares arredondados de acetato sob medida | KAS-323"
+seoDescription: "Óculos de sol retangulares arredondados de acetato Mazzucchelli com hastes finas, linhas de marca própria OEM/ODM em vermelho forte ou havana. Mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol retangulares arredondados de acetato, fábrica de óculos de sol de acetato sob medida, fabricante de óculos de sol de acetato Mazzucchelli, óculos de sol arredondados marca própria, produção de óculos de sol de acetato OEM ODM, óculos de sol retangulares arredondados sob medida, desenvolvimento OEM de óculos de sol de acetato"
 ---
 
 ## Características

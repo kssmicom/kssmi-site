@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Sang Trọng Cổ Điển KMO-231 | Nhà Máy Tùy Chỉnh"
-seoDescription: "Hợp tác với nhà máy hàng đầu về gọng kính cận kim loại KMO-231. Kim loại mạ ion cao cấp với bản lề 2+1. MOQ 300 cho sản xuất OEM/ODM trọn gói!"
-seoKeywords: "nhà sản xuất gọng kính kim loại, gọng kính OEM tùy chỉnh, nhà máy kính mắt Trung Quốc, sản xuất kính mắt xa xỉ theo yêu cầu, bán buôn gọng kim loại nhãn hiệu riêng, nhà cung cấp kính mắt kim loại có thể tùy chỉnh, nhà cung cấp gọng kính kim loại Trung Quốc, OEM kính mắt nhà thiết kế độc lập"
+seoTitle: "Nhà máy OEM gọng kính kim loại không viền theo yêu cầu | KMO-231"
+seoDescription: "Gọng kính quang học kim loại không viền màu vàng bóng, càng kính phẳng và nhẹ. Điều chỉnh hình dạng tròng và lớp hoàn thiện cho OEM hoặc ODM; tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học kim loại không viền, nhà sản xuất gọng kính không viền theo yêu cầu, gọng kính quang học nhãn riêng, gọng kính quang học OEM ODM, nhà cung cấp gọng kính không viền, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính kim loại màu vàng"
 ---
 
 ## Đặc điểm

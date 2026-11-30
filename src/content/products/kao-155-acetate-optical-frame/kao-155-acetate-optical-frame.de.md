@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Markante florale Acetat-Brillenfassungen | OEM/ODM"
-seoDescription: "Florale Mazzucchelli-Acetatfassungen in Gelb oder Petrol mit 3-teiligen Scharnieren und Maß 51-18-140 mm. OEM/ODM-Wunschmaße und Laserlogos; ab 300 Paar/Modell."
-seoKeywords: "Hersteller markanter floraler Acetat-Brillenfassungen, gelbe florale OEM-Brillenfassungen, individuelle Mazzucchelli-Acetatfassungen in Petrol aus China, Eigenmarken-Brillenfassungen für Designer, Großhandel für florale Acetat-Brillen, Brillenfassungsproduktion mit individuellem Laserlogo, Acetat-Fassungen mit mehrteiligen Scharnieren, Acetat-Brillenzulieferer für Optikketten"
+seoTitle: "Hersteller von Cat-Eye-Fassungen aus Mazzucchelli-Acetat | KAO-155"
+seoDescription: "Aufgeschwungene Cat-Eye-Brillenfassungen mit gemusterter Acetatfront. Entwickeln Sie Farbkombination und Fassungsmaße für Private Label; 300 Paar/Modell."
+seoKeywords: "Hersteller von Cat-Eye-Acetatfassungen, Brillenhersteller nach Maß, aufgeschwungene Cat-Eye-Fassungen, Private-Label-Acetatbrillen, Mazzucchelli-Acetatfassungen, optische Fassungen OEM ODM, gemusterte Acetatfassungen"
 ---
 
 ## Eigenschaften

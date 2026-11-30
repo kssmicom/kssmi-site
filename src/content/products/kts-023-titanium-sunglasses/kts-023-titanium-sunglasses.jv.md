@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Titanium Fesyen Mewah KTS-023 | Produsen Bespoke"
-seoDescription: "Mitra karo produsen kustom terkemuka kanggo kacamata hitam titanium mewah KTS-023. Spesialisasi ing produksi OEM/ODM high-end kanggo merek global kanthi MOQ 300."
-seoKeywords: "produsen kacamata hitam titanium, kacamata OEM kustom, frame label pribadi mewah, kacamata hitam titanium desainer, pabrik kacamata Cina, grosir kacamata hitam titanium, produksi kacamata sing bisa disesuaikan, pemasok kacamata premium"
+seoTitle: "Produsen Kacamata Hitam Titanium Geometris Kustom | KTS-023"
+seoDescription: "Kacamata hitam titanium geometris kanthi rangka tipis bingkai kebak. Pangembangan OEM lan label pribadi nyakup finishing logam lan pilihan warna; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium geometris kustom, pemasok kacamata hitam label pribadi, pabrik kacamata hitam OEM ODM, kacamata titanium bingkai kebak, pangembangan kacamata hitam logam kustom, pemasok kacamata hitam titanium"
 ---
 
 ## Fitur

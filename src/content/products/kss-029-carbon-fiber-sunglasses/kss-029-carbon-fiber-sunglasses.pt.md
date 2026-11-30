@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Óculos de Sol de Luxo em Fibra de Carbono | Fabricante OEM"
-seoDescription: "Adquira óculos de sol premium KSS-029 em fibra de carbono de um fabricante OEM líder na China. Armações leves e duráveis com dobradiças 2+1 e MOQ de 200 unidades."
-seoKeywords: "fabricante de óculos de sol de fibra de carbono, OEM de óculos de luxo, óculos de sol marca própria China, armações de fibra de carbono atacado, óculos de fibra de carbono personalizados, óculos qualidade exportação, fornecedor de óculos OEM ODM, óculos de sol leves de fibra de carbono"
+seoTitle: "Flat-Top Fábrica de OEM Óculos de sol redondos em carbono por medida | KSS-029"
+seoDescription: "Óculos de sol redondos em fibra de carbono com barra superior plana; escolha acabamento fosco, trama colorida ou carbono forjado para o OEM, 200 pares/modelo."
+seoKeywords: "Flat-Top óculos de sol redondos em carbono personalizados, fabricante de óculos de sol redondos em carbono, fábrica OEM/ODM de óculos de sol em carbono, óculos de sol em carbono de marca própria, fornecedor OEM/ODM de óculos de sol em carbono, desenvolvimento de óculos em carbono, fabricante de óculos de sol com barra superior plana"
 ---
 
 ## Características

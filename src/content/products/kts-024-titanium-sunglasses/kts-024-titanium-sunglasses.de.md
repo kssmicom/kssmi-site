@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-024 Stilvolle Unisex Titan-Sonnenbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit den KTS-024 anpassbaren Titan-Sonnenbrillen. Mit 2+1 Scharnieren und Premium-Nylongläsern bei einer MOQ von 300 Einheiten."
-seoKeywords: "titan sonnenbrillen hersteller, großhandel titan sonnenbrillen, luxus private label sonnenbrillen, maßgeschneiderte oem brillenfabrik, china titanrahmen lieferant, boutique brillenproduktion, anpassbare unisex sonnenbrillen, chinesische designer brillenfabrik"
+seoTitle: "OEM-Fabrik für abgerundet quadratische Titan-Sonnenbrillen | KTS-024"
+seoDescription: "Abgerundet quadratische Sonnenbrillen aus Titan auf einem Metall-Vollrandrahmen. ODM- und OEM-Fertigung passt Finish und Nylonglas-Tönung an; 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, quadratische Sonnenbrillen aus Titan individuell, Titanbrillen als Private Label, ODM-Sonnenbrillenhersteller, Metallsonnenbrillen-Fabrik mit Vollrand, individuelle Sonnenbrillenentwicklung, Lieferant von Sonnenbrillen aus Titan"
 ---
 
 ## Eigenschaften

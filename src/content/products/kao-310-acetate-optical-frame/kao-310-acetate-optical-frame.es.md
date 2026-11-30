@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas Clásicas Retro de Acetato KAO-310 | Fábrica Personalizada"
-seoDescription: "Asóciese con una fábrica a medida de primer nivel para las monturas ópticas de acetato premium KAO-310. Con acetato Mazzucchelli y bisagras 4+3. OEM/ODM completo con MOQ 300."
-seoKeywords: "monturas de acetato Mazzucchelli, monturas ópticas de acetato, fabricante de gafas OEM ODM, fábrica de gafas en China, producción para casas de moda de lujo, monturas ópticas de marca propia, fabricante de gafas a medida"
+seoTitle: "Fábrica OEM de monturas redondas de acetato Mazzucchelli | KAO-310"
+seoDescription: "Monturas ópticas redondas de acetato Mazzucchelli en tonos claros. Adapte colores y dimensiones para producción ODM marca privada; 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, monturas redondas de acetato, monturas transparentes de acetato, fabricante de monturas ópticas personalizadas, monturas redondas marca privada ODM, fábrica de gafas de acetato OEM, desarrollo de monturas de acetato translúcido"
 ---
 
 ## Características

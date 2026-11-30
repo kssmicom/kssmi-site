@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Occhiali da Sole in Metallo Donna Lusso | Fabbrica Custom"
-seoDescription: "Fornitura KMS-136 occhiali da sole lusso in metallo per donna. Design a doppio ponte e cerniere 2+1. Personalizzazione OEM/ODM completa disponibile con MOQ di 300 pezzi."
-seoKeywords: "produttore occhiali da sole metallo lusso, personalizzazione occhiali donna OEM, fabbrica montature metallo doppio ponte, occhiali da sole private label Cina, produzione occhiali su misura, fornitore occhiali moda all'ingrosso, marchi occhiali donna premium, fabbrica occhiali sole metallo personalizzabili"
+seoTitle: "Produttore di OEM occhiali da sole oversize a farfalla in metallo | KMS-136"
+seoDescription: "Frontali oversize a farfalla sotto un doppio ponte; adatta larghezza del cerchio e colore delle lenti alle proporzioni del tuo marchio. Minimo 300 paia/modello."
+seoKeywords: "occhiali da sole oversize a farfalla in metallo, produttore di occhiali da sole oversize personalizzati, Fabbrica di occhiali da sole a farfalla OEM, occhiali da sole oversize private label, occhiali da sole a farfalla con doppio ponte, produzione OEM ODM di occhiali da sole oversize, fornitore di occhiali da sole a farfalla di lusso"
 ---
 ## Caratteristiche Tecniche
 - **Montatura in Metallo Premium:** Struttura in metallo di alta qualità che fornisce una base sofisticata e durevole per collezioni di occhiali di lusso.

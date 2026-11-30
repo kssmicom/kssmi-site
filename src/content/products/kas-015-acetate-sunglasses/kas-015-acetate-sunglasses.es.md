@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-015 Gafas de Sol Unisex de Lujo en Acetato | Fábrica a Medida"
-seoDescription: "Asóciese con un fabricante líder de gafas de sol de lujo en acetato. Ofrecemos servicios completos de OEM/ODM para marcas de moda premium con un MOQ flexible de 300 unidades."
-seoKeywords: "fabricante gafas de sol lujo acetato, fábrica gafas personalizadas OEM, producción gafas acetato Mazzucchelli, proveedor gafas premium China, producción gafas marca propia, monturas acetato personalizables, venta al por mayor gafas lujo China, fabricante gafas a medida"
+seoTitle: "Fabricante de gafas de sol redondas de acetato de marca propia | KAS-015"
+seoDescription: "Gafas de sol redondas carey de acetato Mazzucchelli para colecciones de marca privada: pida el frontal redondo en su color de acetato y tono de lente. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol redondas de acetato OEM, fábrica de gafas de sol redondas de marca privada, proveedor de gafas de sol carey de acetato, gafas de sol redondas de acetato a medida ODM, desarrollo OEM de gafas de sol redondas, producción de gafas de sol redondas"
 ---
 
 

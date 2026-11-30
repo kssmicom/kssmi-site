@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Occhiali da Sole in Acetato Trendy Unisex | Partner di Produzione"
-seoDescription: "Eleva il tuo portfolio private label con gli occhiali da sole in acetato trendy unisex KAS-345. Materiale Mazzucchelli premium, MOQ 300 e personalizzazione OEM/ODM completa."
-seoKeywords: "produttore occhiali in acetato, occhiali OEM personalizzati, eyewear unisex premium, fabbrica montature acetato Cina, occhiali private label lusso, eyewear acetato personalizzabile, partner produzione occhiali Cina, occhiali moda su misura"
+seoTitle: "Produttore OEM di occhiali da sole rettangolari in acetato su misura | KAS-345"
+seoDescription: "Occhiali da sole rettangolari in acetato Mazzucchelli, realizzati in OEM con calzata su specifiche e colore scelto; ordine minimo 300 paia/modello."
+seoKeywords: "occhiali da sole rettangolari in acetato Mazzucchelli, occhiali da sole in acetato rettangolari su misura, occhiali da sole private label in acetato OEM, fabbrica di occhiali da sole rettangolari, lenti da sole in nylon su misura, produttore di occhialeria in acetato, sviluppo occhiali da sole in acetato OEM"
 ---
 
 ## Caratteristiche

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-016 Luxury Trendy Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Scale your luxury eyewear brand with KAS-016 premium Mazzucchelli acetate sunglasses. We offer full OEM/ODM customization with 300 MOQ. Partner with us today."
-seoKeywords: "Mazzucchelli acetate sunglasses, custom sunglasses manufacturer, OEM sunglasses factory, Chinese eyewear producer, luxury fashion brand supplier, private label eyewear production, customizable acetate frames, bespoke sunglasses production"
+seoTitle: "Custom Hexagonal Acetate Sunglasses OEM Manufacturer | KAS-016"
+seoDescription: "Hexagonal Mazzucchelli acetate sunglasses with a bold rim geometry, produced in the acetate sheet and nylon lens tint of your choice. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, hexagonal acetate sunglasses OEM, geometric acetate sunglass factory, private label hexagon sunglasses ODM, custom hexagonal sunglass supplier, hexagon sunglass OEM development, thick rim acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

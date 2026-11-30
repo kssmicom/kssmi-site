@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique en Acétate Classique Rétro KAO-340 | Partenaire de Production"
-seoDescription: "Valorisez votre marque avec les montures optiques en acétate personnalisables KAO-340. Nous proposons des services OEM/ODM de qualité supérieure, des tailles et des logos sur mesure avec un MOQ flexible de 300 pièces."
-seoKeywords: "montures optiques en acétate, fabricant OEM de lunettes B2B, usine de lunettes chinoise, marques de lunettes de marque de distributeur, lunettes en acétate en gros, montures optiques personnalisables, fabrication de lunettes sur mesure, fournisseur de lunettes en acétate personnalisées"
+seoTitle: "Fabricant de montures rondes en acétate en marque propre | KAO-340"
+seoDescription: "Montures rondes compactes en acétate à pont trou de serrure surélevé et plaquettes intégrées. Adaptez teinte et chaussant pour marque privée; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate rondes compactes sur mesure, montures à pont trou de serrure surélevé OEM, montures ODM en marque privée, fournisseur de montures en acétate noires et havana, personnalisation du chaussant des montures en acétate, développement de montures rondes compactes"
 ---
 
 ## Caractéristiques

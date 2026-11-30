@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-252 Lüks Unisex Metal Optik Çerçeveler | Özel Üretici"
-seoDescription: "Yaylı menteşeler ve naylon lenslere sahip yüksek performanslı KMO-252 lüks metal optik çerçeveler. 300 MOQ ile premium markalar için tam OEM/ODM özelleştirme."
-seoKeywords: "metal optik çerçeve üreticisi, özel OEM gözlük, lüks özel marka çerçeveler, Çin metal gözlük fabrikası, unisex optik çerçeve toptan, premium gözlük tedarikçisi, özelleştirilebilir metal gözlükler, sipariş üzerine gözlük üretimi"
+seoTitle: "Özel etiket ince yuvarlak metal optik çerçeve OEM fabrikası | KMO-252"
+seoDescription: "Hafif ve ince halkalı, sade saplı ince yuvarlak metal çerçeveler. Bu minimal formu 300 çift/modelden itibaren OEM veya ODM üretime taşıyın."
+seoKeywords: "ince yuvarlak metal optik çerçeveler, özel metal optik çerçeve üreticisi, özel etiket optik çerçeveler, OEM ODM gözlük çerçeveleri, minimal yuvarlak metal gözlük tedarikçisi, özel gözlük fabrikası, ince halkalı metal çerçeve tedarikçisi"
 ---
 
 ## Özellikler

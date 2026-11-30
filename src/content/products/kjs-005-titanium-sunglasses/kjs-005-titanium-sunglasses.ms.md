@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-005 Cermin Mata Hitam Titanium Mewah | Pembekal Borong OEM/ODM"
-seoDescription: "Tingkatkan koleksi label peribadi anda dengan cermin mata hitam titanium mewah gred aeroangkasa kami. Kami menyediakan penyesuaian tempahan OEM/ODM penuh pada MOQ rendah 300."
-seoKeywords: "pengilang cermin mata hitam titanium, cermin mata mewah oem tersuai, bingkai titanium borong, kilang cermin mata premium cina, pembekal cermin mata hitam yang dipesan lebih dahulu, cermin mata hitam label peribadi, cermin mata titanium boleh disesuaikan"
+seoTitle: "Kilang OEM cermin mata hitam titanium mata kucing nipis tersuai | KJS-005"
+seoDescription: "Bingkai mata kucing nipis daripada titanium dengan tangkai sepadan, boleh disesuaikan untuk barisan label peribadi melalui OEM dan ODM dari 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam titanium, pembekal cermin mata hitam mata kucing nipis, kilang cermin mata titanium tersuai, cermin mata hitam mata kucing label peribadi, pengeluar cermin mata hitam OEM/ODM, cermin mata hitam bingkai titanium penuh, pengeluar cermin mata hitam logam mewah"
 ---
 
 ## Ciri-ciri Utama

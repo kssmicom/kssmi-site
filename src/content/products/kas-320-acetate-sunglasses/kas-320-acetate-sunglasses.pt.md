@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Óculos de Sol de Acetato Unisex Trendy | Fabricante Sob Medida"
-seoDescription: "Parceria com uma fábrica líder para óculos de sol de acetato KAS-320. Com acetato Mazzucchelli premium e dobradiças de 4+3 barris. OEM/ODM completo com MOQ 300. Personalize hoje!"
-seoKeywords: "fabricante óculos de sol acetato, óculos de sol OEM personalizados, armações de acetato Mazzucchelli, fábrica de óculos chinesa, óculos private label luxo, fornecedor óculos de sol moda unisex, produção óculos sob medida, fabricante óculos premium China"
+seoTitle: "Fabricante de óculos de sol panto de acetato sob medida | KAS-320"
+seoDescription: "Óculos de sol panto redondos em acetato Mazzucchelli com ponte dupla. Especifique lentes de nylon para produção OEM/ODM e marca própria; mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol panto de acetato, fabricante de óculos de sol de acetato sob medida, fábrica de óculos de sol de acetato Mazzucchelli, óculos de sol redondos OEM ODM, óculos de sol de acetato marca própria, fornecedor de óculos de sol panto sob medida, fabricação OEM de óculos de acetato"
 ---
 
 ## Características

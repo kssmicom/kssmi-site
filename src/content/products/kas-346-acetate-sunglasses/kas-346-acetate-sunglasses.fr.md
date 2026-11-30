@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Unisexe KAS-346 | Fabricant Sur Mesure"
-seoDescription: "Partenaire d'un fabricant de premier plan pour les lunettes de soleil en acétate Mazzucchelli KAS-346. Personnalisation OEM/ODM complète, MOQ 300."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes soleil OEM sur mesure, lunettes marque privée luxe, montures acétate en gros, usine lunettes chine, lunettes soleil sur mesure OEM, fournisseur lunettes premium, production eyewear chine"
+seoTitle: "Fabricant de lunettes de soleil carrées en acétate Mazzucchelli | KAS-346"
+seoDescription: "Lunettes de soleil carrées épaisses en acétate Mazzucchelli, JIMEI ou JINYU ; nous adaptons le profil à front droit et la couleur pour votre marque privée. 300 paires/modèle."
+seoKeywords: "lunettes de soleil carrées en acétate Mazzucchelli, fabricant de lunettes de soleil en acétate carrées sur mesure, lunettes de soleil carrées en marque privée OEM, développement ODM de lunettes de soleil en acétate, usine de lunettes de soleil à verres nylon, fournisseur de montures de soleil en acétate, fabrication de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

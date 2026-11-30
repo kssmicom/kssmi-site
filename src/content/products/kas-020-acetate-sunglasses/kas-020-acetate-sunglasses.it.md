@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Occhiali da Sole in Acetato di Lusso Unici | Partner di Produzione"
-seoDescription: "Eleva il tuo portfolio private label con gli occhiali da sole in acetato KAS-020 personalizzabili. Montature Mazzucchelli premium e MOQ di 300 pezzi per marchi di occhialeria di lusso."
-seoKeywords: "produttore occhiali da sole acetato, OEM occhiali lusso personalizzati, montature Mazzucchelli premium, vendita ingrosso occhiali unisex, fabbrica produzione occhiali Cina, occhiali moda personalizzabili, fornitore occhiali acetato su misura, occhiali private label Cina"
+seoTitle: "Produttore private label di occhiali da sole quadrati in acetato | KAS-020"
+seoDescription: "Occhiali da sole quadrati in acetato Mazzucchelli con frontale compatto e lenti in nylon. Adatta le dimensioni e il tono delle lenti a un progetto OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole quadrati in acetato Mazzucchelli, occhiali da sole quadrati in acetato su misura, fabbrica OEM di occhiali da sole quadrati, occhiali da sole quadrati in acetato private label, fornitore di occhiali da sole in acetato compatti, sviluppo ODM di occhiali da sole quadrati, produttore di occhiali da sole in acetato private label"
 ---
 
 ## Caratteristiche

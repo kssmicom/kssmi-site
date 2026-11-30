@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques Classiques Rétro en Acétate KAO-310 | Usine Personnalisée"
-seoDescription: "Partenaire d'une usine sur mesure de premier plan pour les montures optiques en acétate haut de gamme KAO-310. Avec acétate Mazzucchelli et charnières 4+3. OEM/ODM complet avec MOQ 300."
-seoKeywords: "montures en acétate Mazzucchelli, montures optiques en acétate, fabricant de lunettes OEM ODM, usine de lunettes en Chine, production pour maisons de mode de luxe, montures optiques marque de distributeur, fabricant de lunettes sur mesure"
+seoTitle: "Usine OEM de montures rondes en acétate Mazzucchelli | KAO-310"
+seoDescription: "Montures optiques rondes en acétate Mazzucchelli aux teintes claires. Adaptez coloris et dimensions en production ODM marque privée ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, montures rondes en acétate, montures transparentes en acétate, fabricant de montures optiques personnalisées, montures rondes marque privée ODM, usine de lunettes en acétate OEM, développement de montures en acétate translucide"
 ---
 
 ## Caractéristiques

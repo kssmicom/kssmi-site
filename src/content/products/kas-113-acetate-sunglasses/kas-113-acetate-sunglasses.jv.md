@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Kacamata Hitam Asetat Premium Unisex Kandel | Pabrik"
-seoDescription: "Tingkatake merek sampeyan nganggo kacamata asetat unisex KAS-113 sing kandel. Konstruksi Mazzucchelli premium kanthi kustomisasi OEM/ODM lengkap."
-seoKeywords: "pabrikan kacamata asetat, kacamata OEM kustom, kacamata label pribadi mewah, pabrik kacamata asetat China"
+seoTitle: "Pabrik OEM kacamata srengenge asetat mata kucing alus kanggo label pribadi | KAS-113"
+seoDescription: "Kacamata srengenge asetat mata kucing kanthi pojok munggah saka asetat Mazzucchelli. Wangun lan warna lensa nilon bisa diatur kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge mata kucing miturut pesenan, kacamata srengenge mata kucing asetat OEM ODM, kacamata srengenge mata kucing asetat label pribadi, pabrik kacamata srengenge asetat Mazzucchelli, pemasok kacamata srengenge mata kucing asetat, kacamata srengenge mata kucing lensa nilon OEM, produsen kacamata srengenge asetat miturut pesenan"
 ---
 
 ## Fitur Teknis

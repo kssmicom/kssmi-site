@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Montature Ottiche in Acetato di Lusso | Produttore Su Misura"
-seoDescription: "Collabora con un produttore di occhiali di prim'ordine per montature di lusso in acetato Mazzucchelli. Offriamo personalizzazione OEM/ODM su misura e cerniere a rivetto 3+2 con un MOQ di 300."
-seoKeywords: "produttore di montature ottiche in acetato, fabbrica di occhiali OEM su misura, occhiali di lusso a marchio privato, montature ottiche in acetato all'ingrosso, produzione di occhiali su misura in Cina, fornitore di montature ottiche premium, occhiali in acetato personalizzabili, OEM per designer di occhiali indipendenti"
+seoTitle: "Produttore montature quadrate massicce acetato Private Label | KAO-325"
+seoDescription: "Montature quadrate massicce in acetato Mazzucchelli, cerchi tartaruga e aste bordeaux. Adatta abbinamenti di colore e dimensioni; 300 paia/modello."
+seoKeywords: "produttore montature ottiche in acetato Mazzucchelli, montature in acetato quadrate massicce personalizzate, montature ottiche in acetato spesso OEM, montature da vista Private Label ODM, fornitore montature da vista in acetato tartaruga, fabbrica dimensioni montatura in acetato personalizzate, sviluppo occhiali quadrati massicci"
 ---
 
 ## Caratteristiche

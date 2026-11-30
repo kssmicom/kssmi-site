@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Luxury Unisex Acetate Sunglasses | Custom Manufacturer"
-seoDescription: "Elevate your private label portfolio with KAS-018 luxury acetate sunglasses. Premium Mazzucchelli frames with 3+2 barrel hinges. Full OEM/ODM with 300 PCS MOQ."
-seoKeywords: "acetate sunglasses manufacturer, luxury private label eyewear, custom sunglasses China, KAS-018 acetate frames, wholesale designer sunglasses, China eyewear factory, bespoke eyewear production, customizable sunglasses"
+seoTitle: "Custom Mazzucchelli Cat-Eye Sunglasses Manufacturer | KAS-018"
+seoDescription: "Bold cat-eye Mazzucchelli acetate sunglasses with nylon lenses. Adapt the front shape and lens tint for your private label; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, custom cat-eye acetate sunglasses, bold cat-eye sunglasses OEM, private label acetate sunglasses factory, unisex cat-eye sunglasses supplier, cat-eye sunglasses ODM development, custom acetate eyewear manufacturer"
 ---
 
 ## Technical Features

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Klasik Asetat Optik Çerçeveler | OEM Fabrikası"
-seoDescription: "53-18-140 mm Mazzucchelli asetat optik çerçevelerde 5 boğumlu perçinli menteşeler ve entegre burun pedleri bulunur. OEM/ODM ölçüler ve kazıma logolar; 300 çift/model."
-seoKeywords: "klasik asetat optik çerçeve üreticisi, özel ölçülü OEM asetat optik çerçeveler, Çin optik çerçeve üretimi, tasarımcılar için özel markalı optik çerçeveler, şeffaf ve kırmızı asetat çerçeve toptan satışı, özel kazıma logolu gözlükler, çok boğumlu menteşeli optik çerçeve geliştirme, Mazzucchelli asetat gözlük tedarikçisi"
+seoTitle: "Özel Yuvarlak Asetat Gözlük OEM/ODM Üreticisi | KAO-014"
+seoDescription: "İnce yuvarlak asetat optik çerçevelerin özel OEM/ODM üretimi. Tasarımınıza uygun Mazzucchelli malzemeyi ve çerçeve ölçülerini belirtin; 300 çift/model."
+seoKeywords: "siparişe özel gözlük üreticisi, OEM ODM optik çerçeveler, yuvarlak asetat gözlükler, Mazzucchelli asetat çerçeve üreticisi, özel markalı gözlük çerçeveleri, özel üretim asetat çerçeve imalatı, ince yuvarlak gözlük çerçeveleri, özel ölçülü optik çerçeveler"
 ---
 
 ## Özellikler

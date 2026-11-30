@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-044 Luxus-Kohlefaser-Sonnenbrille | Custom OEM Hersteller"
-seoDescription: "Beziehen Sie hochwertige KSS-044 Kohlefaser-Sonnenbrillen von einem führenden chinesischen OEM-Hersteller. Wir bieten volle ODM-Individualisierung für Luxusmarken mit einer Mindestbestellmenge von 200 Einheiten."
-seoKeywords: "Kohlefaser-Sonnenbrillen Hersteller, kundenspezifische OEM-Sonnenbrillen, Eigenmarken-Brillen China, Großhandel Kohlefaser-Rahmen, Luxus-Sonnenbrillen-Lieferant, maßgeschneiderte Kohlefaser-Brillen, B2B-Sonnenbrillen-Hersteller, Exportqualität Brillen China"
+seoTitle: "Fabrik für eckige Sonnenbrillen aus Carbonfaser für Eigenmarken | KSS-044"
+seoDescription: "Eckige Sonnenbrillen mit durchgehendem Rand und weichen Ecken aus Carbonfaser; legen Sie Gewebefinish und Passform für Private Label fest, 200 Paar/Modell."
+seoKeywords: "individuelle eckige Sonnenbrillen aus Carbonfaser, Hersteller eckiger Sonnenbrillen aus Carbonfaser, Fabrik für Sonnenbrillen aus Carbonfaser OEM/ODM, eckige Sonnenbrillen Private Label, Lieferant von Sonnenbrillen aus Carbonfaser OEM/ODM, Entwicklung von Sonnenbrillen aus Carbonfaser, Hersteller eckiger Sonnenbrillen"
 ---
 
 ## Eigenschaften

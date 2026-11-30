@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Acetato Classico Retrò KAO-308 | Fabbrica Su Misura"
-seoDescription: "Collabora con un partner di produzione leader per le montature ottiche in acetato retrò KAO-308. Finiture lucidate a mano, MOQ 300 e supporto completo per la personalizzazione OEM/ODM."
-seoKeywords: "produttore montature ottiche acetato, occhiali OEM personalizzati Cina, montature luxury private label, fabbrica occhiali acetato retrò, produzione montature ottiche su misura, occhiali lucidati a mano all'ingrosso, fornitore occhiali di design premium, fabbrica cinese montature in acetato"
+seoTitle: "Produttore di montature quadrate in acetato su misura | KAO-308"
+seoDescription: "Montature ottiche quadrate in acetato Mazzucchelli con angoli superiori smussati. Adattate colori e dimensioni per OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, montature quadrate in acetato, produttore di montature ottiche personalizzate, montature in acetato private label ODM, fabbrica di occhiali in acetato, fornitore OEM di montature quadrate, sviluppo di montature ottiche in acetato retro"
 ---
 
 ## Caratteristiche

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Frame Optik Asetat Kembang Mewah | Pabrik OEM"
-seoDescription: "Kanggo merek butik: frame asetat Mazzucchelli corak kembang biru lan magenta nganggo engsel 3 ruas lan logo pesenan. Pesenan OEM/ODM wiwit 300 pasang/model."
-seoKeywords: "produsen frame optik asetat corak kembang mewah, frame asetat OEM biru lan magenta, pabrik frame optik pesenan ing China, kacamata label pribadi kanggo merek butik, grosir asetat Mazzucchelli dipoles tangan, frame optik corak kembang nganggo logo pesenan, kacamata optik ODM nganggo engsel akeh ruas, pemasok frame optik corak kembang siap dipasangi lensa resep"
+seoTitle: "Pabrik OEM Bingkai Optik Asetat Blok Warna Pesenan | KAO-156"
+seoDescription: "Bingkai optik asetat kothak pojok bunder, ngarep motif lan pinggir ndhuwur kontras. Atur desain blok warna liwat OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik asetat blok warna, produsen frame asetat pesenan, frame optik OEM ODM, kacamata asetat merek dhewe, frame asetat Mazzucchelli, frame kacamata bunder asetat, produsen kacamata pesenan"
 ---
 
 ## Fitur

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Cổ Điển KAO-337 | Nhà Cung Cấp Bán Sỉ B2B"
-seoDescription: "Hợp tác với nhà máy hàng đầu sản xuất gọng kính cận cổ điển từ axetat Mazzucchelli cao cấp. Bản lề đinh tán ổn định tùy chỉnh, MOQ 300 cái, dịch vụ OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất gọng kính axetat, gọng kính OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán sỉ gọng kính axetat, nhà máy kính mắt Trung Quốc, gọng kính cận tùy chỉnh, nhà cung cấp kính mắt cao cấp, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất gọng kính axetat vuông hai tông theo yêu cầu | KAO-337"
+seoDescription: "Gọng kính axetat vuông hai tông có viền trên phẳng dạng bậc, dành cho đơn hàng OEM và nhãn riêng. Điều chỉnh cách phối màu và độ rộng gọng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng kính axetat vuông hai tông đặt riêng, gọng kính vuông mặt trước dạng bậc OEM, gọng kính ODM nhãn hiệu riêng, nhà cung cấp gọng kính axetat sọc, tùy chỉnh kích thước gọng kính axetat, xưởng phát triển kính vuông hai tông"
 ---
 
 ## Đặc điểm

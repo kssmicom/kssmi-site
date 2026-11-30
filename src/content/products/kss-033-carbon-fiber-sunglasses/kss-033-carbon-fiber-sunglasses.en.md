@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-033 Luxury Classic Carbon Fiber Sunglasses | OEM Manufacturer"
-seoDescription: "Partner with a premier Chinese manufacturer for KSS-033 luxury carbon fiber sunglasses. High-strength aerospace frames with 200 MOQ and full global OEM/ODM services."
-seoKeywords: "carbon fiber sunglasses manufacturer, custom OEM sunglasses, private label eyewear China, wholesale carbon fiber frames, luxury sunglasses supplier, high-strength eyewear factory, export-quality sunglasses, premium carbon fiber glasses"
+seoTitle: "Custom Flat-Top Square Carbon Fiber Sunglasses Factory | KSS-033"
+seoDescription: "Flat-top square carbon fiber sunglasses; specify matte, glossy or forged carbon finishes and the frame fit for private label work, 200 pairs/model per style."
+seoKeywords: "custom flat-top square carbon fiber sunglasses, flat top square carbon fiber sunglasses manufacturer, carbon fiber sunglasses factory, private label flat-top sunglasses, OEM/ODM carbon fiber sunglasses supplier, forged carbon sunglasses development, custom carbon fiber sunglasses manufacturer"
 ---
 
 ## Technical Features

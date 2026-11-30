@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-005 Luxury Titanium Optical Frames | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable luxury titanium and acetate optical frames. Offering full OEM/ODM support with 300 MOQ for global brands."
-seoKeywords: "titanium optical frames manufacturer, custom acetate titanium eyewear, luxury private label optical frames, wholesale luxury eyewear China, bespoke optical frames production, OEM eyewear factory China, premium optical frames supplier, customizable titanium frames"
+seoTitle: "Custom Flat-Top Square Acetate Titanium Frames OEM Manufacturer | KTO-005"
+seoDescription: "Flat-top square optical frames in acetate and titanium with a textured brow; develop the rim geometry and color mix for OEM production at 300 pairs/model."
+seoKeywords: "flat-top square titanium optical frames, custom acetate titanium frames manufacturer, private label square optical frames, OEM ODM optical frame development, titanium acetate spectacle frames supplier, custom eyewear manufacturer, bold acetate optical frames factory"
 ---
 
 ## Technical Features

@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Hybrid Metal KMS-007 | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec des lunettes de soleil en métal hybride personnalisables. Finitions en acétate de haute qualité, charnières à ressort et MOQ de 300 pour les marques premium."
-seoKeywords: "fabricant lunettes de soleil métal hybride, production lunettes personnalisées Chine, lunettes de soleil marque propre luxe, fournisseur lunettes métal en gros, montures métal acétate sur mesure, lunettes de soleil personnalisables OEM, usine lunettes premium Chine, lunettes de soleil métal haut de gamme"
+seoTitle: "Usine OEM Lunettes de Soleil Rondes Acétate Marque Privée | KMS-007"
+seoDescription: "Lunettes de soleil rondes en acétate, branches métalliques fines et verres AC ou nylon; 300 paires/modèle, coloris et chaussant développés pour votre marque."
+seoKeywords: "fabricant de lunettes de soleil rondes en acétate sur mesure, lunettes de soleil en acétate à branches métalliques, usine de lunettes de soleil en marque privée, fournisseur de lunettes de soleil OEM ODM, fabricant de lunettes de soleil à verres AC, lunettes de soleil en acétate sur mesure, lunettes de soleil rondes en acétate blanc"
 ---
 
 ## Caractéristiques

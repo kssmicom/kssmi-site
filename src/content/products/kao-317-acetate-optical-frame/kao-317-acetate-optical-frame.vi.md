@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận Axetat Retro cao cấp KAO-317 | Xưởng tùy chỉnh"
-seoDescription: "Gọng kính cận axetat cao cấp KAO-317 sử dụng vật liệu Mazzucchelli và bản lề đinh tán chắc chắn. Tùy chỉnh OEM/ODM đầy đủ với MOQ 300 cho các thương hiệu toàn cầu."
-seoKeywords: "nhà sản xuất gọng kính axetat, nhà cung cấp kính mắt OEM tùy chỉnh, gọng kính cận thương hiệu riêng xa xỉ, sản xuất kính mắt cao cấp Trung Quốc, xưởng gọng kính cận theo yêu cầu, đối tác nhà thiết kế kính mắt độc lập, kính mắt axetat tùy chỉnh Trung Quốc, bán buôn gọng kính cận cao cấp"
+seoTitle: "Nhà máy OEM gọng kính acetate tròn Mazzucchelli | KAO-317"
+seoDescription: "Gọng kính quang học tròn mảnh bằng acetate Mazzucchelli, JIMEI hoặc JINYU; làm lại bảng màu và kích thước gọng theo OEM/ODM, 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học acetate Mazzucchelli, nhà sản xuất gọng kính acetate tròn, gọng kính acetate tròn theo yêu cầu, gọng kính quang học tròn nhãn hiệu riêng, nhà máy kính acetate mảnh OEM, nhà cung cấp gọng kính acetate tròn, bảng màu acetate theo yêu cầu"
 ---
 
 ## Đặc điểm

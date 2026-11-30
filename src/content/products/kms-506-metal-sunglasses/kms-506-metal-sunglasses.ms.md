@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Cermin Mata Hitam Logam Mewah Klasik | Pengilang Tersuai"
-seoDescription: "Tingkatkan jenama label peribadi anda dengan cermin mata hitam logam bersadur ion tersuai kami. Engsel struktur tong 2+1 premium, pad hidung silikon dan pilihan OEM/ODM dengan MOQ 300 unit."
-seoKeywords: "pengilang cermin mata hitam logam tersuai, borong cermin mata hitam logam bersadur ion, kilang cermin mata bingkai logam premium, pembekal cermin mata hitam logam label peribadi, kilang cermin mata hitam OEM ODM China, cermin mata hitam fesyen unisex boleh suai, pengeluaran cermin mata bingkai logam buatan khas, pembekal cermin mata hitam premium China"
+seoTitle: "Kilang OEM cermin mata hitam logam oval nipis label peribadi | KMS-506"
+seoDescription: "Cermin mata hitam logam oval nipis dengan kemasan gunmetal berkilat, rose-gold atau emas cerah. Pilih tona kanta dan warna untuk label peribadi anda; 300 pasang/model."
+seoKeywords: "cermin mata hitam logam oval nipis, pengeluar cermin mata hitam logam tersuai, kilang cermin mata hitam label peribadi, cermin mata hitam logam rose-gold OEM, pembekal cermin mata hitam OEM ODM, pembangunan cermin mata logam, pengeluar cermin mata hitam logam berkilat"
 ---
 
 ## Ciri-ciri

@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Titânio de Luxo Únicos KTS-212 | Parceiro de Produção"
-seoDescription: "Eleve a sua marca de óculos com os óculos de sol de titânio premium KTS-212. Com dobradiças estáveis 2+1 e lentes de nylon com suporte total OEM/ODM 300 MOQ."
-seoKeywords: "fabricante de óculos de sol de titânio, fornecedor de óculos OEM personalizado, armações de titânio de luxo atacado, fábrica chinesa de óculos de titânio, óculos de sol de luxo personalizáveis, produção de óculos premium China, óculos de sol de designer sob medida OEM, óculos de titânio marca própria"
+seoTitle: "Fabricante de óculos de sol de titânio com viseira envolvente sob medida | KTS-212"
+seoDescription: "Óculos de sol com hastes de titânio e viseira envolvente de nylon de uma peça. Desenvolva contorno e tom da viseira por ODM; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol envolventes de peça única personalizados, óculos de sol de titânio marca própria, fabricante ODM de óculos de sol envolventes, fábrica OEM de óculos de sol de titânio, desenvolvimento de óculos de sol de titânio personalizados, fornecedor de óculos de sol de titânio"
 ---
 
 ## Características

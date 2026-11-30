@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Titanium Fashion Mewah KTS-207 | Partner Produksi"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo kacamata hitam titanium kelas aeroangkasa sing bisa dikustomisasi. Frame premium KTS-207 nganggo lensa nilon lan 300 MOQ kanggo OEM/ODM."
-seoKeywords: "produsen kacamata hitam titanium, pabrik kacamata hitam OEM kustom, kacamata label pribadi mewah, pemasok frame titanium Cina, produksi kacamata pesenan, grosir kacamata unisex Cina, kacamata hitam premium sing bisa dikustomisasi, kacamata kanggo merek mewah"
+seoTitle: "Pabrik Kacamata Hitam Titanium Tanpa Bingkai Label Pribadi | KTS-207"
+seoDescription: "Kacamata hitam titanium tanpa bingkai kanthi lensa geometris ndhuwur rata. Pangembangan label pribadi lan OEM nyesuaikake finishing logam lan pas; minimal 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium tanpa bingkai, produsen kacamata hitam geometris kustom, pabrik kacamata hitam tanpa bingkai OEM, kacamata hitam titanium label pribadi, pangembangan kacamata ODM, pemasok kacamata hitam titanium"
 ---
 
 ## Fitur

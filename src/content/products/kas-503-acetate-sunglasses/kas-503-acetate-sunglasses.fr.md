@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Lunettes de Soleil en Acétate Premium Élégantes | Fabricant OEM"
-seoDescription: "Élevez votre portefeuille de marques de distributeur avec des lunettes de soleil en acétate Mazzucchelli premium. Offrant une personnalisation OEM/ODM complète et un MOQ fiable de 300 pour les marques mondiales."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de marque de distributeur premium, montures en acétate en gros, usine de lunettes chinoise, fournisseur de lunettes de soleil personnalisées, fabrication de lunettes boutique, production de lunettes de soleil sur mesure"
+seoTitle: "Fabricant OEM de Lunettes de Soleil Cat-Eye Slim en Acétate | KAS-503"
+seoDescription: "Lunettes de soleil cat-eye slim en acétate Mazzucchelli avec verres nylon ; nous personnalisons le profil relevé et la finition écaille, dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil cat-eye slim en acétate Mazzucchelli, fabricant de lunettes de soleil cat-eye slim, lunettes de soleil cat-eye en acétate sur mesure OEM, développement de lunettes de soleil cat-eye en marque privée, fournisseur de lunettes de soleil cat-eye à verres nylon, usine de montures de soleil en acétate ODM, approvisionnement en lunettes de soleil cat-eye en acétate"
 ---
 
 ## Caractéristiques

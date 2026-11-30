@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-009 Kacamata Hitam Asetat & Titanium Mewah | Pabrik"
-seoDescription: "Ngapikake portofolio kacamata sampeyan kanthi kacamata ireng asetat lan titanium mewah. Kita nawakake layanan kustomisasi OEM/ODM lengkap."
-seoKeywords: "pabrikan kacamata hitam titanium khusus, oem kacamata asetat mewah, kacamata hitam grosir khusus, pabrik produksi kacamata china"
+seoTitle: "Produsen OEM kacamata hitam asetat titanium kothak desain kandel | KJS-009"
+seoDescription: "Kacamata hitam kothak desain kandel kanthi ngarep asetat, gagang titanium lan lensa nilon. Atur profil rim kandel lan finishing ireng-emas kanggo OEM; minimal 300 pasang/model."
+seoKeywords: "kacamata hitam kothak desain kandel asetat titanium, produsen kacamata hitam kotak, kacamata hitam asetat titanium label pribadi OEM, pengembangan kacamata kotak rim kandel, pabrik kacamata asetat titanium lensa nilon, pengadaan frame asetat titanium, produksi kacamata asetat titanium custom"
 ---
 
 ## Fitur

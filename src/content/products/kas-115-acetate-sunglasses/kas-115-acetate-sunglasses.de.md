@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Luxus-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Arbeiten Sie mit einem führenden maßgeschneiderten Hersteller für lebendige Mazzucchelli-Acetat-Sonnenbrillen zusammen. Komplette OEM/ODM-Individualisierung mit 300 MOQ für Luxusmarken."
-seoKeywords: "acetat-sonnenbrillen-hersteller, individuelle oem-sonnenbrillen, luxus-eigenmarken-brillen, großhandel acetat-rahmen, chinesische brillenfabrik nach maß, premium-sonnenbrillen-lieferant, individuelle brillenproduktion, china brillen-oem"
+seoTitle: "Hersteller achteckiger Acetat-Sonnenbrillen nach Maß | KAS-115"
+seoDescription: "Achteckige Acetat-Sonnenbrillen mit facettierter Front aus Mazzucchelli-Acetat. Wählen Sie Ihr Acetat und passen Sie die Rahmengröße an; 300 Paar/Modell."
+seoKeywords: "Hersteller von achteckigen Sonnenbrillen nach Maß, achteckige Acetat-Sonnenbrillen OEM ODM, achteckige Acetat-Sonnenbrillen für Eigenmarken, Hersteller von Mazzucchelli-Acetat-Sonnenbrillen, Fabrik für facettierte achteckige Acetat-Sonnenbrillen, Lieferant von achteckigen Sonnenbrillen mit Nylongläsern, Acetat-Sonnenbrillen OEM Sonderanfertigung"
 ---
 
 ## Technische Eigenschaften

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-341 Luxury Retro Acetate Optical Frame | Bespoke Manufacturer"
-seoDescription: "Elevate your brand with premium KAO-341 acetate optical frames. Offering full OEM/ODM customization with Mazzucchelli acetate, 300 MOQ, and custom logos."
-seoKeywords: "custom acetate optical frames, acetate glasses manufacturer, wholesale acetate optical frames, Chinese eyewear factory, private label optical frames, luxury eyewear supplier China, bespoke optical frames, custom eyewear manufacturer"
+seoTitle: "Custom Trapeze Clear Acetate Frames OEM Factory | KAO-341"
+seoDescription: "Trapeze Mazzucchelli acetate frames in translucent blue and olive. Adapt the clear colourways and frame fit for OEM or private label programs; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom trapeze acetate optical frames, clear acetate frames manufacturer, private label clear eyewear ODM, translucent acetate frames supplier, custom acetate frame dimensions, trapeze eyewear development factory"
 ---
 
 ## Technical Features

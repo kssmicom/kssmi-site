@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Acetato Eleganti KAO-327 | Produttore a Misura"
-seoDescription: "Collabora con un produttore su misura leader per montature ottiche in acetato premium. Supportiamo il branding OEM/ODM completo, cerniere a rivetto 3+2 e un MOQ flessibile di 300 pezzi."
-seoKeywords: "montature ottiche in acetato eleganti, produttore di montature in acetato personalizzate, montature in acetato all'ingrosso, fabbrica di occhiali premium in Cina, fornitore di occhiali in acetato su misura, produzione di montature per marchio privato, occhiali unisex personalizzabili, produzione personalizzata di marchi di occhiali"
+seoTitle: "Fabbrica di Montature in acetato quadrate arrotondate private label OEM | KAO-327"
+seoDescription: "Montature ottiche quadrate arrotondate in acetato Mazzucchelli tartaruga. Sviluppa la profondità del colore e le dimensioni in OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche quadrate arrotondate in acetato, montature ottiche in acetato Mazzucchelli, produttore montature in acetato su misura, montature ottiche a marchio privato ODM, montature in acetato tartaruga, fabbrica di occhiali in acetato, sviluppo tonalità acetato"
 ---
 
 ## Caratteristiche

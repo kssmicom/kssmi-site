@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Bingkai Asetat Corak Tortoiseshell | Pembekal Borong"
-seoDescription: "Bingkai optik asetat Mazzucchelli menggabungkan engsel rivet 7 ruas dengan alas hidung bersepadu. Teras tembaga dan logo laser tersuai melalui OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat corak tortoiseshell, bingkai optik OEM dengan engsel berbilang ruas, cermin mata asetat Mazzucchelli tersuai di China, borong bingkai optik sedia untuk kanta preskripsi, bingkai label peribadi untuk rumah fesyen, bingkai optik dengan teras dawai tembaga tersuai, pembekal cermin mata asetat untuk butik, pengeluaran bingkai optik asetat ODM"
+seoTitle: "Bingkai Optik Mata Kucing Mazzucchelli Jenama Sendiri | KAO-002"
+seoDescription: "Bingkai optik mata kucing asetat Mazzucchelli jenama sendiri. Sesuaikan reka bentuk terangkat dan padanan dengan jenama anda melalui pembuatan OEM/ODM; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata jenama sendiri, bingkai optik mata kucing tersuai, cermin mata asetat Mazzucchelli, bingkai mata kucing OEM, pembangunan bingkai optik ODM, bingkai cermin mata jenama sendiri, pengeluar cermin mata asetat tersuai, kilang bingkai mata kucing"
 ---
 
 ## Ciri-ciri Utama

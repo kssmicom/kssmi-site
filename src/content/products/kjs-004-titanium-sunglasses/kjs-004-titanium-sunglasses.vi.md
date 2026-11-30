@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Titan xa xỉ KJS-004 | Nhà cung cấp tùy chỉnh cao cấp"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát titan xa xỉ có thể tùy chỉnh. Nổi bật với bản lề 3+2 bền bỉ và mạ ion. MOQ 300."
-seoKeywords: "nhà sản xuất kính mát titan, nhà máy kính xa xỉ tùy chỉnh, OEM kính titan Trung Quốc, nhà cung cấp kính mát đặt làm, gọng titan nhãn hiệu riêng, bán sỉ kính mát xa xỉ Trung Quốc, sản xuất kính mắt tùy chỉnh"
+seoTitle: "Xưởng OEM kính mát axetat titan hình học nhãn hiệu riêng | KJS-004"
+seoDescription: "Kính mát hình học với mặt trước axetat nổi bật và càng titan. Sản xuất theo quy cách của bạn cho nhãn hiệu riêng hoặc OEM/ODM; tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, nhà sản xuất kính mát axetat hình học, kính mát axetat titan tùy chỉnh, nhà máy kính mắt thiết kế hình học, kính mát nhãn riêng OEM, nhà sản xuất kính mắt OEM/ODM, nhà cung cấp kính mát axetat cao cấp"
 ---
 
 ## Đặc điểm

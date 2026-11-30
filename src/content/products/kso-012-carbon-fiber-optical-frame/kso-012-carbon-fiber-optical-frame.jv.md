@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-012 Frame Optik Serat Karbon Mewah | Supplier Grosir"
-seoDescription: "Sumber frame optik serat karbon KSO-012 sing entheng banget kanthi gagang titanium saka pabrik ekspor utama China. Kustomisasi OEM/ODM lengkap kanthi MOQ 200 pcs."
-seoKeywords: "frame optik serat karbon, produsen kacamata kustom, kacamata titanium serat karbon, grosir frame optik China, pabrik kacamata label pribadi, frame serat karbon mewah OEM, supplier kacamata mesin CNC, produsen ekspor frame optik"
+seoTitle: "Produsen Frame optik persegi ndhuwur rata serat karbon OEM kustom | KSO-012"
+seoDescription: "Frame optik persegi kanthi ndhuwur rata saka serat karbon lan gagang tipis; ngembangake finishing rim lan pas kanggo label pribadi, 200 pasang/model saben gaya."
+seoKeywords: "frame optik persegi ndhuwur rata serat karbon khusus, produsen frame persegi serat karbon, pabrik kacamata serat karbon gagang tipis, frame optik ndhuwur rata label pribadi, frame kacamata serat karbon OEM, frame persegi serat karbon kustom, pangembangan frame ODM serat karbon"
 ---
 
 ## Fitur

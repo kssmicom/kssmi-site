@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-102 Kühne Fashion Premium Acetat-Sonnenbrillen | Maßgeschneiderte Fabrik"
-seoDescription: "Partner für KAS-102 Acetat-Sonnenbrillen in kühnem Design. Umfassende OEM/ODM-Anpassung mit 300 Stk. MOQ für Modemarken."
-seoKeywords: "Acetat Sonnenbrillen Hersteller, anpassbare Acetat Brillen, Private Label Acetat Sonnenbrillen, China Acetat Brillen Fabrik, Premium Modemarken Lieferant"
+seoTitle: "OEM-Hersteller für rechteckige Acetat-Sonnenbrillen nach Maß | KAS-102"
+seoDescription: "Rechteckige Acetat-Sonnenbrillen mit gerader Oberkante und AC- oder Nylongläsern. Entwickeln Sie Größen und Gläserton für Ihr Private Label; 300 Paar/Modell."
+seoKeywords: "Hersteller rechteckiger Acetat-Sonnenbrillen, Mazzucchelli-Acetat-Sonnenbrillen OEM, Fabrik für rechteckige Sonnenbrillen nach Maß, Acetat-Sonnenbrillen mit gerader Oberkante, Lieferant rechteckiger Private-Label-Sonnenbrillen, ODM-Entwicklung kräftiger rechteckiger Sonnenbrillen, OEM-ODM-Entwicklung von Acetatbrillen"
 ---
 
 ## Eigenschaften

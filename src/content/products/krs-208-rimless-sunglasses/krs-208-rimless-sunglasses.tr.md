@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-208 Moda Çerçevesiz Metal Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "KRS-208 çerçevesiz metal güneş gözlükleri için lider bir Çinli üretici ile ortaklık kurun. Küresel B2B markaları için premium OEM/ODM özelleştirme ve 300 adet MOQ sunuyoruz."
-seoKeywords: "çerçevesiz güneş gözlüğü üreticisi, özel metal güneş gözlüğü OEM, toptan çerçevesiz gözlük Çin, lüks gözlük fabrikası, özel etiketli metal çerçeveler, ODM gözlük tedarikçisi, ihracat kalitesinde çerçevesiz gözlükler, B2B gözlük üreticisi"
+seoTitle: "Özel Üretim Çerçevesiz Metal Güneş Gözlüğü OEM/ODM Üreticisi | KRS-208"
+seoDescription: "Yumuşak dikdörtgen çerçevesiz güneş gözlükleri; premium metal ve naylon lenslerle, özel etiket ODM üretiminde kademeli lens geçişleriyle üretilir, en az 300 çift/model."
+seoKeywords: "metal çerçevesiz güneş gözlüğü üreticisi, özel metal güneş gözlüğü OEM, özel etiket güneş gözlüğü üreticisi, çerçevesiz gözlük ODM tedarikçisi, naylon lensli güneş gözlüğü üreticisi, geçişli lens geliştirme, özel güneş gözlüğü fabrikası"
 ---
 
 ## Özellikler

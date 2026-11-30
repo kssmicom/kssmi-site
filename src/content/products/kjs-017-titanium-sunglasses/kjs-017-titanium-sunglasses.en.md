@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-017 Luxury Titanium Sunglasses | Premium OEM Manufacturer"
-seoDescription: "Enhance your private label portfolio with aerospace-grade titanium sunglasses. Featuring nylon lenses and full bespoke OEM/ODM customization with a 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, bespoke titanium frames, Chinese premium eyewear factory, wholesale titanium sunglasses, China eyewear production"
+seoTitle: "Private Label Geometric Titanium Sunglasses Manufacturer | KJS-017"
+seoDescription: "Titanium sunglasses with angular rectangular lenses. Private-label the model and adapt frame fit and finish for OEM production; MOQ 300 pairs/model."
+seoKeywords: "geometric titanium sunglasses manufacturer, custom geometric sunglasses OEM, private label geometric eyewear, titanium geometric frame factory, rectangular titanium sunglass development, OEM/ODM geometric sunglasses production, luxury geometric sunglasses supplier"
 ---
 
 ## Technical Features

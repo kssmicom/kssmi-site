@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-017 Óculos de Sol de Titânio de Luxo | Fabricante OEM Premium"
-seoDescription: "Melhore seu portfólio de marca própria com óculos de sol de titânio de grau aeroespacial. Lentes de nylon e personalização total OEM/ODM (MOQ 300)."
-seoKeywords: "fabricante de óculos de sol de titânio, óculos OEM personalizados, óculos de marca própria de luxo, armações de titânio, fábrica de óculos premium china"
+seoTitle: "Fabricante de óculos de sol geométricos de titânio para marca própria | KJS-017"
+seoDescription: "Óculos de sol de titânio com lentes retangulares angulares. Produza o modelo com sua marca e adapte o caimento e acabamento da armação para OEM; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio geométricos, óculos de sol geométricos personalizados OEM, óculos geométricos em marca própria, fábrica de armações geométricas de titânio, desenvolvimento de óculos retangulares de titânio, produção de óculos de sol geométricos OEM/ODM, fornecedor de óculos de sol geométricos de luxo"
 ---
 
 ## Características

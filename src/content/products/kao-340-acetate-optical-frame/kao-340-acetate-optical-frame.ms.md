@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Klasik KAO-340 | Rakan Kongsi Pengeluaran"
-seoDescription: "Tingkatkan jenama anda dengan bingkai optik asetat boleh suai KAO-340. Menawarkan perkhidmatan premium OEM/ODM, saiz dan logo tersuai dengan MOQ 300 unit yang fleksibel."
-seoKeywords: "bingkai optik asetat, pengilang OEM kacamata, kilang cermin mata Cina, jenama kacamata label peribadi, kacamata asetat borong, bingkai optik boleh suai, pembuatan kacamata tersuai, pembekal cermin mata asetat tersuai"
+seoTitle: "Pengeluar Bingkai Asetat Bulat Label Peribadi | KAO-340"
+seoDescription: "Bingkai asetat bulat kompak dengan jambatan lubang kunci menonjol dan alas hidung bersepadu. Sesuaikan warna dan padanan untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar bingkai optik asetat Mazzucchelli, bingkai asetat bulat kompak atas pesanan, bingkai jambatan lubang kunci menonjol OEM, bingkai ODM asetat label peribadi, pembekal bingkai asetat hitam dan havana, pembangunan padanan bingkai asetat tersuai, kilang pembangunan cermin mata bulat kompak"
 ---
 
 ## Ciri-ciri Utama

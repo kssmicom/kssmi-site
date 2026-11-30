@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-207 Luxury Fashion Titanium Sunglasses | Production Partner"
-seoDescription: "Elevate your private label portfolio with customizable aerospace-grade titanium sunglasses. Premium KTS-207 frames with nylon lenses and 300 MOQ for OEM/ODM."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM sunglasses factory, luxury private label eyewear, Chinese titanium frames supplier, bespoke sunglasses production, wholesale unisex eyewear China, customizable premium sunglasses, eyewear for luxury brands"
+seoTitle: "Private Label Rimless Titanium Sunglasses Factory | KTS-207"
+seoDescription: "Rimless titanium sunglasses with a flat-top geometric lens profile. Private label and OEM development tailors the metal finish and fit; 300 pairs/model minimum."
+seoKeywords: "titanium sunglasses manufacturer, rimless titanium sunglasses, custom geometric sunglasses manufacturer, rimless sunglasses OEM factory, private label titanium sunglasses, ODM eyewear development, titanium sunglasses supplier"
 ---
 
 ## Technical Features

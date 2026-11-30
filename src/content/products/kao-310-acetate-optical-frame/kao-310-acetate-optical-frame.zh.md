@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-310 经典复古板材光学镜架 | 定制工厂"
-seoDescription: "与优质定制工厂合作，订购 KAO-310 高端板材光学镜架。采用马祖凯利板材和 4+3 铰链。提供全面 OEM/ODM 服务，起订量 300 付。"
-seoKeywords: "马祖凯利板材镜架, 板材光学镜架, 眼镜 OEM ODM 制造商, 中国眼镜工厂, 奢侈时尚品牌生产, 私有品牌光学镜架, 定制眼镜制造商"
+seoTitle: "马祖凯利圆形板材光学镜架OEM工厂 | KAO-310"
+seoDescription: "圆形马祖凯利（Mazzucchelli）板材光学镜架，通透浅色。按自有品牌ODM生产调整配色与尺寸；300付/款。"
+seoKeywords: "马祖凯利板材光学镜架, 圆形板材眼镜架, 透明板材光学镜架, 光学镜架定制制造商, 自有品牌圆形镜架ODM, 板材眼镜OEM工厂, 半透明板材镜架开发"
 ---
 
 ## 特点

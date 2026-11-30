@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Luxus Unisex Acetat-Sonnenbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Werten Sie Ihre Premium-Brillenkollektion mit unseren mutigen Mazzucchelli-Acetat-Sonnenbrillen auf. Bietet volle maßgeschneiderte OEM/ODM-Individualisierung und eine zugängliche MOQ von 300."
-seoKeywords: "Hersteller von Acetat-Sonnenbrillen, maßgeschneiderte OEM-Brillenfabrik, Luxus-Eigenmarken-Sonnenbrillen, Großhandel Unisex Acetat-Rahmen, chinesischer Maß-Brillenlieferant, Premium-Brillenproduktion, China Sonnenbrillen OEM, anpassbare Acetatbrillen"
+seoTitle: "Hersteller für Acetat-Sonnenbrillen in grüner Marmoroptik nach Maß OEM | KAS-116"
+seoDescription: "Acetat-Sonnenbrillen in Grünmarmor mit facettierter Front und breiten Bügeln. Entwickeln Sie Marmorton und Nylonglas-Tönung im OEM; 300 Paar/Modell."
+seoKeywords: "Hersteller von Marmor-Acetat-Sonnenbrillen nach Maß, Acetat-Sonnenbrillen in Grünmarmor OEM ODM, Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Mazzucchelli-Acetat-Sonnenbrillen, Lieferant von Acetat-Sonnenbrillen in Grünmarmor, Acetat-Sonnenbrillen in Marmoroptik mit Nylongläsern OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Technische Merkmale

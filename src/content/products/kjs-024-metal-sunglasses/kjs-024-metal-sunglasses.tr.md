@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Lüks Özel Metal Güneş Gözlüğü | Üretici"
-seoDescription: "Kişiye özel lüks gözlükler mi arıyorsunuz? Gelişmiş iyon kaplamalı şık metal güneş gözlükleri için premium fabrikamızla ortak olun. 300 adetten başlayan OEM/ODM."
-seoKeywords: "lüks metal güneş gözlüğü üreticisi, özel oem gözlük çin, ismarlama metal çerçeve fabrikası, özel etiket güneş gözlüğü tedarikçisi, toptan butik gözlük üretimi"
+seoTitle: "Özel Etiket Çerçevesiz Metal Güneş Gözlüğü OEM Fabrikası | KJS-024"
+seoDescription: "Altın tonlu heykelsi saplara sahip çerçevesiz metal güneş gözlükleri, heykelsi tasarım arayan özel etiket serileri için ODM ile geliştirilir, 300 çift/model."
+seoKeywords: "çerçevesiz metal güneş gözlüğü üreticisi, özel çerçevesiz güneş gözlüğü OEM, özel etiket metal güneş gözlüğü fabrikası, çerçevesiz güneş gözlüğü tedarikçisi, metal güneş gözlüğü tasarım geliştirme, heykelsi saplı güneş gözlüğü OEM, özel metal güneş gözlüğü fabrikası"
 ---
 
 ## Özellikler

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Gafas de Sol Clásicas de Lujo en Fibra de Carbonio | Fabricante OEM"
-seoDescription: "Asóciese con un fabricante de exportación chino líder para las gafas de sol KSS-028 de fibra de carbono de grado aeroespacial. Especializado en OEM/ODM para el crecimiento de marcas de marca propia. MOQ 200."
-seoKeywords: "fabricante de gafas de sol de fibra de carbono, gafas de sol OEM personalizadas, gafas de marca propia China, monturas de fibra de carbono al por mayor, proveedor de gafas de sol de lujo, gafas de sol de calidad de exportación, personalización de gafas de sol OEM ODM, fábrica de gafas de sol KSS-028"
+seoTitle: "Fabricante OEM de gafas de sol redondas de fibra de carbono a medida | KSS-028"
+seoDescription: "Gafas de sol redondas de fibra de carbono con tejido fino y lentes de nailon; lleva acabados de carbono forjado o mate a producción ODM. Pedidos desde 200 pares/modelo."
+seoKeywords: "gafas de sol redondas de fibra de carbono, fabricante de gafas de sol redondas a medida, gafas de sol con tejido fino de carbono, gafas de sol de carbono forjado OEM, gafas de sol redondas marca propia, desarrollo de gafas de sol de fibra de carbono OEM ODM, proveedor de gafas de sol de fibra de carbono ligeras"
 ---
 
 ## Características

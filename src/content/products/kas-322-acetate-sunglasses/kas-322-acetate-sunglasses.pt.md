@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Elegantes Premium KAS-322 | Fornecedor Atacadista"
-seoDescription: "Eleve sua marca de óculos com os óculos de sol em acetato Mazzucchelli premium KAS-322. Suporte especializado em fabricação OEM/ODM com MOQ de 300 peças e personalização completa."
-seoKeywords: "óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol de acetato, fábrica de óculos da China, marcas de óculos de marca própria, óculos de sol de moda no atacado, óculos de acetato personalizados, produção de óculos OEM ODM, óculos de moda sob medida"
+seoTitle: "Fabricante de óculos de sol retangulares de acetato OEM/ODM | KAS-322"
+seoDescription: "Óculos de sol retangulares de acetato Mazzucchelli com frente profunda e hastes largas, desenvolvidos para marca própria OEM/ODM. Pedido a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol retangulares de acetato, óculos de sol de acetato Mazzucchelli sob medida, fábrica de óculos de sol retangulares, produção de marca própria de óculos de acetato, fornecedor de óculos de sol retangulares sob medida, desenvolvimento OEM de óculos de sol de acetato, fábrica de óculos de sol de acetato Mazzucchelli"
 ---
 
 ## Características

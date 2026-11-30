@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Gafas de Sol de Titanio de Lujo | Fabricante OEM a Medida"
-seoDescription: "Eleve su cartera de gafas a medida con gafas de sol de titanio aeroespacial que cuentan con lentes de nailon tenaces. Capacidades OEM/ODM desde 300 MOQ."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas OEM a medida, gafas de sol de marca privada de lujo, fábrica de monturas de titanio aeroespacial, proveedor chino de gafas de sol personalizadas, producción de gafas premium China, gafas de sol unisex de titanio al por mayor"
+seoTitle: "Fabricante de Gafas de Sol Máscara Titanio Marca Privada | KJS-011"
+seoDescription: "Gafas de sol tipo máscara sin montura de titanio con lente única de nailon y acabado oro o plata; adaptamos el perfil de visera para producción OEM con 300 pares/modelo."
+seoKeywords: "gafas de sol tipo máscara sin montura de titanio, fabricante de gafas de sol tipo máscara, gafas de sol tipo máscara de marca privada OEM, desarrollo de gafas con lente única, fábrica de gafas tipo máscara con lentes de nailon, suministro de monturas tipo máscara de titanio, fabricación de gafas tipo máscara personalizadas"
 ---
 
 ## Características

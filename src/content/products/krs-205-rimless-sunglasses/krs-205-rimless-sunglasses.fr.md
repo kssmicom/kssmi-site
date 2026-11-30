@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fournisseur en gros de lunettes de soleil en métal rimless de luxe KRS-205 | OEM"
-seoDescription: "Associez-vous à un premier fabricant d'exportation chinois pour des lunettes de soleil en métal rimless de luxe KRS-205 de haute qualité. Spécialisé en OEM/ODM avec un MOQ de 300. Contactez-nous !"
-seoKeywords: "fabricant de lunettes de soleil en métal rimless, vente en gros de lunettes de luxe Chine, lunettes de soleil rimless personnalisées OEM, usine de lunettes de soleil de marque propre, fournisseur de lunettes de soleil KRS-205, lunettes rimless de qualité export, lunettes de soleil de mode ODM Chine"
+seoTitle: "Fabricant de lunettes de soleil en métal sans monture, marque privée | KRS-205"
+seoDescription: "Production pour votre marque propre. Lunettes de soleil sans monture à pont métallique à maillons et branches métal premium, chaussant et teinte des verres en nylon sur commande OEM/ODM, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sans monture en métal, lunettes de soleil personnalisées OEM, usine de lunettes de soleil marque privée, fournisseur ODM de lunettes sans monture, fabricant de lunettes de soleil à verres nylon, développement du chaussant de lunettes de soleil, fabricant de lunettes de soleil en métal personnalisées"
 ---
 ## Caractéristiques
 

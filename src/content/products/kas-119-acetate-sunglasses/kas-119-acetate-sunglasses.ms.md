@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Cermin Mata Hitam Asetat Unisex Berani & Mewah | Pembekal Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat Mazzucchelli uniseks buatan khusus. Kami menyediakan penyesuaian OEM/ODM yang lengkap dan 300 MOQ yang boleh diakses."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, cermin mata label peribadi mewah, bingkai asetat borong, kilang cermin mata Cina, cermin mata hitam uniseks buatan khusus OEM, pembekal cermin mata premium, pengeluaran cermin mata China"
+seoTitle: "Pengilang cermin mata hitam asetat segi empat tepat bergaya menonjol tersuai | KAS-119"
+seoDescription: "Cermin mata hitam asetat segi empat tepat bergaya menonjol daripada Mazzucchelli, JIMEI atau JINYU. Bangunkan paduan warna mozek dan perkadaran hadapan untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat tersuai, cermin mata hitam asetat OEM ODM, cermin mata hitam asetat label peribadi, pengilang cermin mata hitam asetat Mazzucchelli, kilang cermin mata hitam asetat segi empat tepat, pembekal cermin mata hitam asetat mozek, kilang OEM cermin mata hitam tersuai"
 ---
 
 ## Spesifikasi

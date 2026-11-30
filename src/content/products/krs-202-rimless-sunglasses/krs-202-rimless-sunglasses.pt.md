@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-202 Óculos de Sol Sem Aro de Luxo | Fábrica OEM"
-seoDescription: "Adquira óculos de sol sem aro de luxo KRS-202 de um fabricante OEM chinês líder. Lentes de nylon premium e dobradiças duráveis com 300 MOQ. Contate-nos para ODM."
-seoKeywords: "fabricante óculos de sol sem aro metal, óculos de luxo atacado, óculos personalizados OEM China, fornecedor óculos marca própria, fábrica óculos sem aro unisex, ODM óculos de alta gama, óculos armação metal premium, atacado óculos qualidade exportação"
+seoTitle: "Flat-Top Fabricante de óculos de sol de metal sem aro personalizados | KRS-202"
+seoDescription: "Óculos de sol retangulares sem aro em metal premium com lentes de nylon degradê, adaptados em ODM de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol sem aro retangulares, óculos de sol de metal personalizados OEM, fábrica de óculos de sol de marca própria, fornecedor ODM de óculos sem aro, fabricante de óculos de sol com lentes de nylon, desenvolvimento de design de óculos de sol, fabricante de óculos de sol personalizados"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Classic Unisex Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier manufacturer for KAS-311 acetate sunglasses. Featuring Mazzucchelli frames and 4+3 barrel hinges. Full OEM/ODM support with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, customized unisex eyewear, Mazzucchelli acetate frames, China eyewear factory, wholesale acetate sunglasses, luxury private label eyewear, bespoke sunglasses production, premium eyewear supplier"
+seoTitle: "Custom Square Cat-Eye Acetate Sunglasses Factory | KAS-311"
+seoDescription: "Square cat-eye acetate sunglasses in Mazzucchelli acetate, produced under your private label with a wide flat brow and squared lens, 300 pairs/model."
+seoKeywords: "square cat eye acetate sunglasses manufacturer, custom square cat eye sunglasses OEM, Mazzucchelli acetate sunglasses supplier, private label cat eye sunglasses, flat brow acetate sunglasses supplier, ODM acetate sunglasses development, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

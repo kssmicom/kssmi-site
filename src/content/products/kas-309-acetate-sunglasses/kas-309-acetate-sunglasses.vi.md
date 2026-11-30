@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat Retro thời trang KAS-309 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu cho kính mát axetat cao cấp KAS-309. Gọng kính Mazzucchelli chất lượng cao với MOQ 300 và hỗ trợ OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, sản xuất kính mắt tùy chỉnh Trung Quốc, bán buôn kính mát KAS-309, gọng kính axetat Mazzucchelli cao cấp, kính mát nhãn hiệu riêng OEM, nhà máy kính mắt theo yêu cầu, nhà cung cấp kính mát Trung Quốc, kính mắt axetat có thể tùy chỉnh"
+seoTitle: "Nhà máy kính mát axetat mắt mèo OEM Mazzucchelli | KAS-309"
+seoDescription: "Kính mát mắt mèo góc cạnh bằng axetat Mazzucchelli, sản xuất theo mô hình nhãn riêng với đường chân mày nâng cao và góc ngoài nhọn, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat mắt mèo, kính mát mắt mèo tùy chỉnh OEM, nhà máy kính mát axetat Mazzucchelli, kính mát mắt mèo nhãn riêng, nhà cung cấp kính mát axetat mắt mèo góc cạnh, phát triển kính mát mắt mèo ODM, nhà sản xuất kính mát axetat tùy chỉnh"
 ---
 
 ## Đặc điểm

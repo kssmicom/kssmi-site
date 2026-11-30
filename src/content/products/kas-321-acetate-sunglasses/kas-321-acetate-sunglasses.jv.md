@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-321 Kacamata Hitam Asetat Klasik Fesyen | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat KAS-321 sing bisa dikustomisasi. Nganggo bahan Mazzucchelli premium lan 300 MOQ kanggo merek global."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, grosir frame asetat Mazzucchelli, pabrik kacamata Cina, produksi kacamata pesenan, pemasok kacamata hitam unisex premium, produksi kacamata asetat Cina"
+seoTitle: "Pabrik OEM kacamata srengenge asetat kothak kanggo label pribadi | KAS-321"
+seoDescription: "Kacamata srengenge kotak asetat Mazzucchelli kanthi pinggiran ndhuwur rata lan jembatan amba, diadaptasi kanggo karya Label Pribadi OEM/ODM. Produksi diwiwiti saka 300 pasang/model."
+seoKeywords: "pabrik kacamata srengenge kotak asetat, kacamata srengenge asetat Mazzucchelli miturut pesenan, produsen kacamata srengenge label pribadi, kacamata kotak asetat OEM ODM, produksi label pribadi kacamata srengenge kotak, pangembangan kacamata srengenge asetat miturut pesenan, kacamata srengenge kotak Mazzucchelli OEM"
 ---
 
 ## Fitur

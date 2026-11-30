@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-308 Retro Klassik Acetat-Brillenrahmen | Individuelle Fabrik"
-seoDescription: "Partner mit einem führenden Produktionspartner für KAO-308 Retro-Acetat-Brillenrahmen. Handpolierte Oberflächen, 300 Mindestbestellmenge und volle OEM/ODM-Unterstützung."
-seoKeywords: "Hersteller von Acetat-Brillenrahmen, kundenspezifische OEM-Brillen China, Luxus-Eigenmarken-Rahmen, Fabrik für Retro-Acetat-Brillen, maßgeschneiderte Brillenrahmenproduktion, handpolierte Brillen im Großhandel, Premium-Designer-Brillenlieferant, chinesische Acetat-Rahmen-Fabrik"
+seoTitle: "Hersteller quadratischer Acetatfassungen nach Maß | KAO-308"
+seoDescription: "Eckige optische Fassungen aus Mazzucchelli-Acetat mit gefasten oberen Ecken. Farbvarianten und Maße für OEM/ODM anpassen; 300 Paar/Modell."
+seoKeywords: "optische Fassungen aus Mazzucchelli-Acetat, eckige Acetat-Brillenfassungen, Hersteller individueller optischer Fassungen, Private-Label-Acetatfassungen ODM, Acetat-Brillenfabrik, OEM-Anbieter eckiger Fassungen, Entwicklung von Retro-Acetatfassungen"
 ---
 
 ## Eigenschaften

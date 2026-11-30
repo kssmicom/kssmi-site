@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate Rétro Élégantes KAS-309 | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant leader pour les lunettes de soleil en acétate premium KAS-309. Montures Mazzucchelli de haute qualité avec un MOQ de 300 et un support OEM/ODM complet."
-seoKeywords: "fabricant de lunettes de soleil en acétate, production de lunettes personnalisées Chine, lunettes de soleil en gros KAS-309, montures en acétate Mazzucchelli premium, lunettes de soleil private label OEM, usine de lunettes sur mesure, fournisseur de lunettes de soleil Chine, lunettes en acétate personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil œil-de-chat en acétate Mazzucchelli | KAS-309"
+seoDescription: "Lunettes de soleil œil-de-chat angulaires en acétate Mazzucchelli, fabriquées en marque propre avec bord supérieur relevé et coins extérieurs pointus ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil œil-de-chat en acétate, lunettes de soleil œil-de-chat personnalisées OEM, usine de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil œil-de-chat de marque propre, fournisseur de lunettes de soleil œil-de-chat angulaires en acétate, développement de lunettes de soleil œil-de-chat ODM, fabricant de lunettes de soleil en acétate personnalisées"
 ---
 
 ## Caractéristiques

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Classic Retro Unisex Acetate Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier China factory for KAS-308 acetate sunglasses. Premium Mazzucchelli material with full OEM/ODM customization and a flexible 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Chinese acetate frames factory, retro unisex sunglasses wholesale, premium sunglasses supplier, customizable eyewear production, China eyewear production"
+seoTitle: "Private Label Square Acetate Sunglasses Manufacturer | KAS-308"
+seoDescription: "Wide square acetate sunglasses in Mazzucchelli acetate, built to your OEM specification with a broad straight brow and acetate temples, 300 pairs/model."
+seoKeywords: "square acetate sunglasses manufacturer, custom square acetate sunglasses OEM, Mazzucchelli acetate sunglasses manufacturer, private label square sunglasses, wide square acetate sunglasses supplier, ODM acetate sunglasses design, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

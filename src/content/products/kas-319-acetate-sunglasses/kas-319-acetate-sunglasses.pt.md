@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Clássicos e Elegantes KAS-319 | Fábrica Sob Medida"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol em acetato personalizáveis KAS-319. Construção premium Mazzucchelli, MOQ de 300 e fabricação completa OEM/ODM."
-seoKeywords: "fabricante de óculos de sol em acetato premium, produção de óculos OEM personalizada, óculos de sol de marca própria de luxo, fábrica chinesa de óculos de acetato, óculos de sol em acetato Mazzucchelli atacado, fornecedor de óculos de moda sob medida, óculos de sol unissex personalizáveis China, fabricação de óculos boutique de alta gama"
+seoTitle: "Fábrica OEM de óculos de sol redondos de acetato Mazzucchelli sob medida | KAS-319"
+seoDescription: "Óculos de sol redondos de acetato Mazzucchelli com armação fina e tons transparente, rosa ou havana, produzidos como séries de marca própria OEM/ODM. MOQ 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato sob medida, óculos de sol redondos de acetato Mazzucchelli, fábrica de óculos de sol redondos de acetato, óculos de sol redondos marca própria, produção de óculos de acetato OEM ODM, óculos de sol de acetato Mazzucchelli sob medida, parceiro de desenvolvimento de óculos de sol de acetato"
 ---
 
 ## Características

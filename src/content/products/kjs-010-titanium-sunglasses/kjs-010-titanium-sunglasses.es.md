@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Gafas de Sol de Titanio de Lujo | Proveedor Mayorista Personalizado"
-seoDescription: "Mejore su cartera de lujo con nuestras gafas de sol de titanio premium. Ofrecemos fabricación OEM/ODM a medida con un MOQ flexible de 300 para marcas B2B globales."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas OEM personalizadas, gafas de sol de lujo de marca privada, monturas de titanio al por mayor, fábrica china de gafas a medida, proveedor de gafas de sol premium, producción de gafas de sol personalizables, fabricación de gafas de lujo en China"
+seoTitle: "Fábrica OEM de Gafas de Sol Titanio Sin Montura Geométricas a medida | KJS-010"
+seoDescription: "Gafas de sol sin montura de titanio con lentes angulares en azul o violeta degradado; adaptamos geometría y colores para marca privada, mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol de titanio sin montura, fabricante de gafas de sol geométricas sin montura, fábrica OEM de gafas de sol sin montura personalizadas, desarrollo del diseño de lentes de gafas de sol sin montura, proveedor de gafas de sol sin montura con lentes de nailon, suministro de monturas de titanio sin aro, fabricación OEM de gafas sin montura"
 ---
 
 ## Características

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Cermin Mata Hitam Asetat Mewah Unik | Pengilang Tempahan"
-seoDescription: "Bekerjasama dengan pengilang tersuai terkemuka untuk cermin mata hitam asetat mewah KAS-017. Kami menawarkan penyesuaian OEM/ODM penuh untuk jenama mewah dengan MOQ 300."
-seoKeywords: "cermin mata hitam asetat mewah, pengilang kacamata tersuai, bingkai asetat tempahan, kilang cermin mata hitam China, kacamata label peribadi, OEM cermin mata hitam premium, cermin mata hitam unisex boleh suai, pengeluaran kacamata asetat China"
+seoTitle: "Kilang OEM Cermin Mata Hitam Oversize Asetat Mazzucchelli | KAS-017"
+seoDescription: "Cermin mata hitam oversize bingkai tebal daripada asetat Mazzucchelli: bangunkan hadapan lebar dalam warna asetat dan kanta anda untuk label peribadi. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat Mazzucchelli, cermin mata hitam oversize asetat OEM, kilang cermin mata hitam asetat lebar, cermin mata hitam oversize label peribadi ODM, pembekal cermin mata hitam oversize tersuai, pembangunan cermin mata hitam oversize, pengeluaran cermin mata hitam asetat bingkai tebal"
 ---
 
 ## Ciri-ciri Utama

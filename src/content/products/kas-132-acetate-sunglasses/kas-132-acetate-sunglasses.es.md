@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Flat-top Oversize KAS-132 | Proveedor Custom"
-seoDescription: "Amplíe su línea de gafas de lujo con las gafas de sol de acetato oversize flat-top KAS-132. Monturas premium Mazzucchelli, MOQ 300. Personalización completa OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas flat-top personalizadas, gafas de sol oversize OEM, monturas de acetato Mazzucchelli, fábrica de gafas en China, gafas de sol de marca privada de lujo, producción de gafas a medida, venta al por mayor de gafas de sol de acetato"
+seoTitle: "Fábrica OEM de gafas de sol con borde superior recto de acetato Mazzucchelli a medida | KAS-132"
+seoDescription: "Gafas de sol de gran tamaño y frente plana de acetato Mazzucchelli, adaptadas a proyectos OEM de marca propia, con selección personalizada de lentes de nailon y 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de frente plana, gafas de sol de gran tamaño de acetato OEM, fábrica de gafas de sol de acetato Mazzucchelli, gafas de sol de frente plana personalizadas, gafas de sol de gran tamaño de marca propia, proveedor de gafas de sol de acetato, desarrollo de gafas de sol OEM"
 ---
 
 ## Características

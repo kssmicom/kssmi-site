@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-317 Occhiali da Sole Classici Unici | Produttore su Misura"
-seoDescription: "Valorizza il tuo portfolio di occhiali di lusso con gli occhiali in acetato personalizzabili KAS-317. Montature Mazzucchelli lucidate a mano con cerniere a 4+3 barili. MOQ 300 OEM."
-seoKeywords: "occhiali da sole in acetato Mazzucchelli, produttore occhiali personalizzati, produzione marchi moda lusso, occhiali da sole moda acetato, fabbrica occhiali cinese, fornitore occhiali ingrosso, produzione occhiali personalizzabili, montature acetato su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole rotondi compatti in acetato su misura | KAS-317"
+seoDescription: "Occhiali da sole rotondi compatti in acetato, montatura sottile in Mazzucchelli. Regola le proporzioni del frontale e tono lenti per produzione OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole rotondi compatti in acetato, occhiali da sole rotondi in acetato su misura OEM, occhiali da sole rotondi in acetato Mazzucchelli, fabbrica di occhiali da sole rotondi private label, sviluppo OEM ODM di occhiali da sole rotondi, produttore di occhiali in acetato su misura, fornitore di occhiali da sole rotondi piccoli in acetato"
 ---
 
 ## Caratteristiche

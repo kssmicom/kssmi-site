@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Retro Elegan KAO-511 | Produsen Kustom"
-seoDescription: "Tuku frame optik asetat Mazzucchelli kustom langsung saka produsen utama ing China. Pilihan branding OEM/ODM lengkap kanthi MOQ 300 pcs."
-seoKeywords: "produsen frame optik asetat, frame optik OEM kustom, grosir kacamata asetat, pabrik kacamata China, kacamata private label premium, frame unisex kustom, supplier frame optik kustom, produksi frame optik ing China"
+seoTitle: "Produsen frame optik asetat jambon bening kustom | KAO-511"
+seoDescription: "Frame optik saka asetat jambon bening, kanthi gagang tipis lan struktur entheng. Setel warna lan ukuran kanggo label pribadi, 300 pasang/model."
+seoKeywords: "produsen kacamata kustom, frame optik OEM ODM, kacamata asetat label pribadi, frame optik asetat Mazzucchelli, produsen frame optik asetat transparan, pemasok frame asetat jambon, frame asetat kustom OEM"
 ---
 
 ## Fitur Utama

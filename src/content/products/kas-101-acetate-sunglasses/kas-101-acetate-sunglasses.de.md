@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Bold Fashion Acetat-Sonnenbrillen | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr luxuriöses Eigenmarken-Portfolio mit anpassbaren, markanten Acetat-Sonnenbrillen. Wir bieten volle OEM/ODM-Produktion und individuelles Branding ab 300 Stk. MOQ."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, kundenspezifische OEM-Sonnenbrillen, Luxus-Eigenmarken-Eyewear, Acetat-Fassungen Großhandel, chinesische Brillenfabrik, Mode-Sonnenbrillen OEM, Premium-Brillenlieferant, individuelle Acetat-Produktion"
+seoTitle: "OEM-Fabrik für kräftige eckige Acetat-Sonnenbrillen nach Maß | KAS-101"
+seoDescription: "Kräftige eckige Acetat-Sonnenbrillen mit dicker transparenter Front und Nylongläsern. Passen Sie Silhouette und Gläserfarbe an Ihr Design an; 300 Paar/Modell."
+seoKeywords: "Hersteller kräftiger eckiger Acetat-Sonnenbrillen, Mazzucchelli-Acetat-Sonnenbrillen OEM, eckige Sonnenbrillen mit dickem Rahmen nach Maß, Fabrik für eckige Acetat-Sonnenbrillen, Lieferant von Acetat-Sonnenbrillen für Private Label, ODM-Entwicklung modischer eckiger Sonnenbrillen, Hersteller von Acetatbrillen nach Maß"
 ---
 
 ## Eigenschaften

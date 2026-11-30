@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Cermin Mata Hitam Asetat Unisex | Pembekal Tersuai"
-seoDescription: "Cermin mata hitam asetat premium Mazzucchelli, JIMEI, JINYU untuk penyesuaian OEM/ODM penuh. Siluet unisex untuk jenama fesyen. Dari 300 MOQ."
-seoKeywords: "pengilang cermin mata hitam asetat tersuai, OEM asetat cermin mata hitam, pembekal label peribadi cermin mata hitam, borong asetat kacamata China, kilang OEM cermin mata hitam fesyen, cermin mata hitam unisex boleh disesuaikan, pengeluaran kacamata asetat bespoke"
+seoTitle: "Pengilang Cermin Mata Hitam Oval Ramping asetat Mazzucchelli | KAS-504"
+seoDescription: "Cermin mata hitam oval ramping daripada asetat Mazzucchelli, JIMEI atau JINYU dengan kanta nilon; bingkai sempit dan warna disesuaikan untuk label peribadi. 300 pasang/model."
+seoKeywords: "cermin mata hitam oval ramping asetat Mazzucchelli, pengilang cermin mata hitam oval ramping asetat, kilang OEM cermin mata hitam asetat tersuai, pembangunan cermin mata hitam oval label peribadi, pembekal cermin mata hitam asetat kanta nilon, pembuatan ODM bingkai cermin mata hitam asetat, perolehan cermin mata hitam oval asetat"
 ---
 
 ## Ciri-ciri Utama

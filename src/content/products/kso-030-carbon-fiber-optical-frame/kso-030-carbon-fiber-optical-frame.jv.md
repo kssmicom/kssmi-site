@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-030 Frame Optik Serat Karbon Mewah | Produsen OEM"
-seoDescription: "Pesen frame optik serat karbon KSO-030 kustom saka pabrik terkemuka. Kekuatan kelas aerospace kanthi tekstur serat kayu, MOQ 200 kanggo OEM/ODM label pribadi."
-seoKeywords: "produsen frame optik serat karbon, kacamata serat karbon kustom China, frame optik label pribadi OEM, grosir frame serat karbon mewah, pabrik frame serat karbon KSO-030, supplier kacamata titanium serat karbon, kustomisasi ODM frame optik premium, kacamata serat karbon kualitas ekspor"
+seoTitle: "Pabrik OEM frame optik serat karbon kanthi palang ndhuwur logam kustom | KSO-030"
+seoDescription: "Frame optik persegi panjang saka serat karbon kanthi bar ndhuwur logam lan gagang tipis; setel proporsi lan pas kanggo proyek ODM, wiwit 200 pasang/model."
+seoKeywords: "frame optik persegi panjang bar logam khusus, produsen frame persegi panjang serat karbon, pabrik frame optik serat karbon, frame optik persegi panjang label pribadi, kacamata serat karbon gagang titanium OEM, frame kacamata serat karbon kustom, pangembangan frame optik ODM serat karbon"
 ---
 
 ## Fitur

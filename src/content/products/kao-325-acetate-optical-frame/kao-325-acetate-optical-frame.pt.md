@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Armações Ópticas de Acetato de Luxo | Fabricante Personalizado"
-seoDescription: "Faça parceria com um importante fabricante de óculos para armações de luxo de acetato Mazzucchelli. Oferecemos personalização OEM/ODM sob medida e dobradiças de rebite 3+2 a partir de 300 MOQ."
-seoKeywords: "fabricante de armações ópticas de acetato, fábrica de óculos OEM sob medida, óculos de luxo de marca própria, armações ópticas de acetato no atacado, produção de óculos sob medida na China, fornecedor de armações ópticas premium, óculos de acetato personalizáveis, OEM de designers de óculos independentes"
+seoTitle: "Fabricante de armações quadradas robustas de acetato de marca própria | KAO-325"
+seoDescription: "Armações quadradas robustas de acetato Mazzucchelli, aros tartaruga e hastes bordô. Adapte combinações de cor e dimensões; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato quadradas robustas personalizadas, armações ópticas de acetato grosso OEM, armações de grau de marca própria ODM, fornecedor de armações de grau de acetato tartaruga, fábrica de dimensões de armação de acetato personalizadas, desenvolvimento de óculos quadrados robustos"
 ---
 
 ## Características

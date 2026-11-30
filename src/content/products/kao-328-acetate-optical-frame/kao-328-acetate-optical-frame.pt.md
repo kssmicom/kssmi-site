@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Armação Óptica de Acetato Retrô Unissex | Fornecedor Atacadista"
-seoDescription: "Armações ópticas de acetato Mazzucchelli premium com dobradiças personalizadas 3+2. Aproveite nosso serviço de atacado OEM/ODM para personalizar sua marca de óculos. MOQ de 300 pçs."
-seoKeywords: "fabricante de armações ópticas de acetato, fábrica de óculos OEM sob medida, óculos de luxo de marca própria, armações ópticas de acetato no atacado, produção de óculos sob medida na China, fornecedor de armações ópticas premium, óculos de acetato personalizáveis, OEM de designers de óculos independentes"
+seoTitle: "Fabricante OEM de armações ópticas retangulares de acetato | KAO-328"
+seoDescription: "Armações ópticas retangulares de acetato Mazzucchelli com linha superior reta. Adapte as variantes preta e azul e a largura em OEM/ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas retangulares de acetato, fornecedor de armações de acetato Mazzucchelli, fabricante de armações retangulares sob medida, armações de acetato de marca própria ODM, armações de acetato pretas e azuis, fábrica de armações ópticas de acetato, desenvolvimento de armações retangulares"
 ---
 
 ## Características

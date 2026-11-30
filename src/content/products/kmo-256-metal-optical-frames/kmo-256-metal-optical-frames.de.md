@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-256 Luxus Fashion Metall-Brillenfassungen | Maßhersteller"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit KMO-256 Hybrid-Acetat-Metall-Fassungen. Premium-Ionenplattierung, 300er MOQ und vollständige OEM/ODM-Anpassung."
-seoKeywords: "Hybrid-Metall-Acetat-Fassungen, Hersteller individueller Brillenfassungen, Luxus-Private-Label-Brillen, Großhandel Metallbrillen, Brillenfabrik China"
+seoTitle: "Hersteller Runder Acetat-Metall-Fassungen nach Maß | KMO-256"
+seoDescription: "Runde Acetatfronten mit ionenplattierten Metallbügeln; beide Farbstellungen und Metalloberfläche lassen sich für Ihr Private Label anpassen. 300 Paar/Modell."
+seoKeywords: "runde Acetat-Brillenfassungen nach Maß, Hersteller von Acetatfassungen mit Metallbügeln, Fabrik für ionenplattierte Brillenfassungen, optische Brillenfassungen als Private Label, hybride Brillen aus Acetat und Metall, Lieferant für Brillenfassungen OEM ODM, optische Metallfassungen nach Maß"
 ---
 
 ## Eigenschaften

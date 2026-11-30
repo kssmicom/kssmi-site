@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Óculos de Sol Clássicos de Luxo em Fibra de Carbono | Fabricante OEM"
-seoDescription: "Parceria com um principal fabricante de exportação chinês para óculos de sol KSS-028 em fibra de carbono de grau aeroespacial. Especializada em OEM/ODM para o crescimento de marcas de marca própria. MOQ 200."
-seoKeywords: "fabricante de óculos de sol em fibra de carbono, óculos de sol OEM personalizados, óculos de marca própria China, armações em fibra de carbono no atacado, fornecedor de óculos de sol de luxo, óculos de sol de qualidade de exportação, personalização de óculos de sol OEM ODM, fábrica de óculos KSS-028"
+seoTitle: "Fabricante OEM de óculos de sol redondos de fibra de carbono sob medida | KSS-028"
+seoDescription: "Óculos de sol redondos de fibra de carbono com tecido fino e lentes de náilon; leve acabamentos de carbono forjado ou mate à produção ODM. Pedidos a partir de 200 pares/modelo."
+seoKeywords: "óculos de sol redondos de fibra de carbono, fabricante de óculos de sol redondos sob medida, óculos de sol com tecido fino de carbono, óculos de sol de carbono forjado OEM, óculos de sol redondos marca própria, desenvolvimento de óculos de sol de fibra de carbono OEM ODM, fornecedor de óculos de sol de fibra de carbono leves"
 ---
 
 ## Características

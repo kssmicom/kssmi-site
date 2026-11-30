@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-154 Luxus-Klassik-Acetat-Sonnenbrille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der anpassbaren KAS-154 Acetat-Sonnenbrille. Premium Mazzucchelli-Material, 4+3 Nietscharniere, 300 MOQ. OEM/ODM-Unterstützung."
-seoKeywords: "Acetat Sonnenbrillen Hersteller, individuelle OEM Sonnenbrillen, Luxus Eigenmarken Brillen, chinesische Acetat Brillenfabrik, maßgeschneiderte Sonnenbrillen Produktion, Premium Sonnenbrillen Lieferant China, anpassbare Unisex Sonnenbrillen, Boutique Brillenhersteller"
+seoTitle: "OEM-Hersteller runder Sonnenbrillen aus Mazzucchelli-Acetat | KAS-154"
+seoDescription: "Runde Acetat-Sonnenbrillen aus Mazzucchelli-Acetat, unter Ihrer Eigenmarke mit klassischer runder Front und Acetatbügeln gefertigt, 300 Paar/Modell."
+seoKeywords: "Hersteller runder Acetat-Sonnenbrillen, runde Acetat-Sonnenbrillen OEM individuell, runde Acetat-Sonnenbrillen Eigenmarke, Fabrik für Sonnenbrillen aus Mazzucchelli-Acetat, klassische runde Acetat-Sonnenbrillen, Acetat-Sonnenbrillen Gestaltungsentwicklung, Lieferant von Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

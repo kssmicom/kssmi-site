@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-110 Trendy Unisex Premium-Acetat-Sonnenbrille | Custom Fabrik"
-seoDescription: "Arbeiten Sie mit einer erstklassigen chinesischen Fabrik für KAS-110 Acetat-Sonnenbrillen zusammen. High-End-OEM/ODM-Produktion für Modemarken mit MOQ 300. Volle Logo-Unterstützung."
-seoKeywords: "Acetat-Brillenhersteller, individuelle OEM-Sonnenbrillen, Luxus-Private-Label-Brillen, Großhandel Acetat-Rahmen, chinesische Brillenfabrik, Mode-Sonnenbrillen ODM, Premium-Brillenlieferant, maßgeschneiderte Acetat-Brillenproduktion"
+seoTitle: "Hersteller skulptierter ovaler Acetat-Sonnenbrillen nach Maß | KAS-110"
+seoDescription: "Skulptierte ovale Sonnenbrillen aus Mazzucchelli-Acetat mit gerippter Außenkante; OEM-Entwicklung mit individuellen Farben und Rosé-Schildpatt, 300 Paar/Modell."
+seoKeywords: "Mazzucchelli-Acetat Sonnenbrillen Hersteller, ovale Acetat Sonnenbrillen OEM, Fabrik für Private-Label-Acetat-Sonnenbrillen, Acetat Sonnenbrillen in Wunschfarben, skulptierte ovale Brillen Lieferant, OEM Brillen Hersteller, Acetat Sonnenbrillen in Rosé-Schildpatt"
 ---
 
 ## Technische Eigenschaften

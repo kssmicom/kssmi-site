@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Einzigartige Luxus-Titan-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Arbeiten Sie mit einer Premium-Titan-Sonnenbrillenfabrik für KTS-211 zusammen. Wir bieten Rahmen in Luftfahrtqualität, 300 MOQ und volle OEM/ODM-Anpassung für Luxusmarken."
-seoKeywords: "Titan-Sonnenbrillen-Hersteller, individuelle OEM-Brillen, Luxus-Eigenmarken-Sonnenbrillen, chinesische Titanrahmen-Fabrik, Boutique-Brillendesigner-Produktion, anpassbare Titan-Sonnenbrillen, Premium-Brillenlieferant, Brillenherstellung in China"
+seoTitle: "Fabrik für Kompakte randlose Sonnenbrillen aus Titan ODM | KTS-211"
+seoDescription: "Kompakte randlose Sonnenbrillen aus Titan mit schmalen, abgerundeten Gläsern. Die ODM-Entwicklung passt Metallfinish und Glasfarbe an Ihre Marke an, 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, randlose Sonnenbrillen aus Titan, kompakte randlose Sonnenbrillen OEM, individuelle Titanbrillen-Fabrik, randlose Sonnenbrillen als Private Label, ODM-Sonnenbrillenhersteller, Lieferant von Sonnenbrillen aus Titan"
 ---
 
 ## Eigenschaften

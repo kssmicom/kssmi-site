@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal Unisexe de Luxe KMO-252 | Fabricant sur Mesure"
-seoDescription: "Montures optiques de luxe en métal KMO-252 haute performance avec charnières à ressort et verres en nylon. Personnalisation OEM/ODM complète pour marques premium avec MOQ 300."
-seoKeywords: "fabricant montures optiques métal, lunettes OEM personnalisées, montures luxe marque de distributeur, usine chinoise lunettes métal, vente en gros montures optiques unisexe, fournisseur lunettes premium, lunettes métal personnalisables, production lunettes sur mesure"
+seoTitle: "Usine OEM de montures métalliques rondes fines pour marque propre | KMO-252"
+seoDescription: "Montures métalliques rondes et fines, au cerclage léger et aux branches sobres. Amenez cette forme minimale en production OEM ou ODM dès 300 paires/modèle."
+seoKeywords: "montures optiques métalliques rondes fines, fabricant de montures optiques métalliques sur mesure, montures optiques en marque propre, montures de vue OEM ODM, fournisseur de lunettes métalliques rondes minimalistes, usine de lunettes sur mesure, fournisseur de montures métalliques à cerclage fin"
 ---
 
 ## Caractéristiques

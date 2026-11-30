@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-110 Trend Unisex Premium Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KAS-110 asetat güneş gözlükleri için lider bir Çin fabrikasıyla ortaklık kurun. Moda markaları için 300 MOQ ile üst düzey OEM/ODM üretimi. Tam özel logo desteği."
-seoKeywords: "asetat gözlük üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, moda güneş gözlüğü ODM, premium gözlük tedarikçisi, ısmarlama asetat gözlük üretimi"
+seoTitle: "Özel Heykelsi Oval Asetat Güneş Gözlüğü Üreticisi | KAS-110"
+seoDescription: "Yivli dış kenarlı, heykelsi oval Mazzucchelli asetat güneş gözlüğü; renk bazında özel OEM geliştirme ve pembe kaplumbağa, 300 çift/model."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü üreticisi, oval asetat güneş gözlüğü OEM, özel etiket asetat güneş gözlüğü fabrikası, özel renkli asetat güneş gözlüğü, heykelsi oval gözlük tedarikçisi, OEM gözlük üreticisi, pembe kaplumbağa desenli asetat güneş gözlüğü"
 ---
 
 ## Teknik Özellikler

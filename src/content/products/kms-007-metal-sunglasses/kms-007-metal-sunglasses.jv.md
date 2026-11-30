@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-007 Kacamata Hitam Logam Hibrid | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan kanthi kacamata hitam logam hibrid sing bisa dikustomisasi. Finishing asetat berkualitas tinggi, engsel pegas, lan 300 MOQ kanggo merek premium."
-seoKeywords: "produsen kacamata hitam logam hibrid, produksi kacamata kustom China, kacamata hitam label pribadi mewah, supplier kacamata hitam logam grosir, frame logam asetat kustom, kacamata hitam bisa dikustomisasi OEM, pabrik kacamata premium China, kacamata hitam logam kelas dhuwur"
+seoTitle: "Pabrik OEM Kacamata Hitam Bunder Asetat Label Pribadi | KMS-007"
+seoDescription: "Kacamata hitam bunder saka asetat kanthi tangkai logam tipis lan lensa AC utawa nilon; 300 pasang/model, warna lan pasé dikembangake kanggo merek sampeyan."
+seoKeywords: "produsen kacamata hitam bunder asetat kustom, kacamata hitam asetat tangkai logam, pabrik kacamata hitam label pribadi, pemasok kacamata hitam OEM/ODM, produsen kacamata hitam lensa AC, kacamata hitam asetat kustom, kacamata hitam bunder asetat putih"
 ---
 
 ## Fitur

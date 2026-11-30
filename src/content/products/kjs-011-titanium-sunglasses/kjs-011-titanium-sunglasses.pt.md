@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Óculos de Sol de Titânio de Luxo | Fabricante OEM Personalizado"
-seoDescription: "Eleve seu portfólio de óculos sob medida com óculos de sol de titânio aeroespacial, apresentando lentes de nylon tenazes. Recursos completos OEM/ODM a partir de 300 MOQ."
-seoKeywords: "fabricante de óculos de sol de titânio, óculos OEM sob medida, óculos de sol marca própria de luxo, fábrica de armações de titânio aeroespacial, fornecedor de óculos de sol personalizados chinês, produção de óculos premium na China, atacado de óculos de sol de titânio unissex"
+seoTitle: "Fabricante de Óculos de Sol Máscara Titânio Marca Própria | KJS-011"
+seoDescription: "Óculos de sol tipo máscara sem armação em titânio com lente única de nylon e acabamento dourado ou prateado; adaptamos o perfil de viseira para OEM com 300 pares/modelo."
+seoKeywords: "óculos de sol tipo máscara sem armação de titânio, fabricante de óculos de sol tipo máscara, óculos de sol tipo máscara de marca própria OEM, desenvolvimento de óculos com lente única, fábrica de óculos tipo máscara com lentes de nylon, fornecimento de armações tipo máscara de titânio, fabrico de óculos tipo máscara personalizados"
 ---
 
 ## Características

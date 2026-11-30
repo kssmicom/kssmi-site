@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Frame Optik Asetat Desain Kendel | Pabrik OEM/ODM"
-seoDescription: "Gawe merek dhewe nganggo frame optik asetat Mazzucchelli, engsel 7 ruas lan logo pesenan. OEM/ODM saka gambar 2D nganti sampel; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat kanthi desain kendel, frame optik asetat OEM pesenan, grosir kacamata asetat Mazzucchelli, pabrik kacamata asetat ing China, frame optik label pribadi kanggo butik, produksi frame optik nganggo logo pesenan, kacamata asetat nganggo engsel akeh ruas, gawe sampel frame asetat ODM"
+seoTitle: "Produsen Frame Kacamata Mazzucchelli Pesenan | KAO-001"
+seoDescription: "Frame kacamata bunder saka asetat Mazzucchelli kanthi kreteg bolongan kunci. Kirim gambar kanggo konfirmasi CAD lan gawé sampel sadurungé produksi OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata pesenan, frame kacamata Mazzucchelli, produsen frame asetat bunder, frame kacamata OEM, frame optik kreteg bolongan kunci, kacamata asetat merek dhewe, pangembangan frame optik pesenan, gawé sampel frame asetat"
 ---
 
 ## Fitur Teknis

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Vintage Clásicas KAS-122 | Fábrica B2B Personalizada"
-seoDescription: "Asóciese con nuestra fábrica personalizada para gafas de sol de acetato premium Mazzucchelli KAS-122. Ofrecemos personalización completa OEM/ODM con MOQ de 300 para marcas de lujo."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas OEM personalizadas, gafas de sol de marca privada de lujo, fábrica de marcos de acetato de China, proveedor de gafas vintage, producción de gafas de acetato personalizadas, fabricante de gafas de marca premium, marcos de acetato al por mayor"
+seoTitle: "Fábrica OEM de gafas de sol ojo de gato de acetato para marca propia | KAS-122"
+seoDescription: "Gafas de sol ojo de gato de acetato Mazzucchelli con bordes elevados. Adapte la silueta y el tono de lente de nailon para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol ojo de gato de acetato, gafas de sol ojo de gato marca propia OEM, gafas de sol ojo de gato de acetato Mazzucchelli, fábrica de gafas de sol ojo de gato, gafas de sol de acetato OEM ODM, proveedor de gafas de sol ojo de gato a medida, adaptación de diseño de gafas de sol de acetato"
 ---
 
 ## Características

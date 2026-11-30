@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Montures Optiques de Luxe en Métal | Fournisseur en Gros"
-seoDescription: "Élevez votre portefeuille de marque propre avec les montures optiques en métal personnalisables KMO-007. Construction en métal premium avec un MOQ de 300 et un support complet d'usine OEM/ODM."
-seoKeywords: "montures optiques en métal, fabricant de montures optiques, usine de lunettes personnalisées, fournisseur de lunettes chinois, marques de lunettes de luxe, montures en métal en gros, production optique sur mesure, montures en métal personnalisables"
+seoTitle: "Fabricant de Montures Optiques Rondes en Métal sur Mesure | KMO-007"
+seoDescription: "Montures optiques rondes à branches métalliques fines, fabriquées sous votre marque avec adaptation des dimensions et de l’ajustement ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques rondes, montures optiques rondes sur mesure OEM, montures de marque propre, usine de montures optiques, fournisseur de montures rondes, développement de montures optiques ODM, fabricant de montures sur mesure"
 ---
 
 ## Caractéristiques

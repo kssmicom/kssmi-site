@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-033 Kacamata Hitam Serat Karbon Klasik Mewah | Produsen OEM"
-seoDescription: "Partner karo produsen China sing misuwur kanggo kacamata hitam serat karbon mewah KSS-033. Frame aeroangkasa kanthi kekuatan dhuwur kanthi 200 MOQ lan layanan OEM/ODM global sing lengkap."
-seoKeywords: "produsen kacamata hitam serat karbon, kacamata hitam OEM kustom, kacamata label pribadi China, frame serat karbon grosir, pemasok kacamata hitam mewah"
+seoTitle: "Pabrik Kacamata Hitam Kotak Ndhuwur Rata Serat Karbon kustom | KSS-033"
+seoDescription: "Kacamata hitam kotak ndhuwur rata saka serat karbon; tentokaké finish doff, gumebyar utawa karbon tempa lan pasé kanggo label pribadi, 200 pasang/model."
+seoKeywords: "kacamata hitam kotak ndhuwur rata serat karbon kustom, produsen kacamata hitam kotak ndhuwur rata serat karbon, pabrik kacamata hitam serat karbon, kacamata hitam ndhuwur rata label pribadi, pemasok kacamata hitam serat karbon OEM/ODM, pangembangan kacamata hitam karbon tempa, produsen kacamata hitam serat karbon kustom"
 ---
 
 ## Fitur

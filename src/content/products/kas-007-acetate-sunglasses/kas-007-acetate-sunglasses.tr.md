@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-007 Cesur Lüks Asetat Güneş Gözlükleri | Özel Üretici"
-seoDescription: "KAS-007 cesur lüks asetat güneş gözlükleri için lider bir üretici ile ortaklık kurun. Premium gözlük markaları için tam OEM/ODM özelleştirme ve 300 MOQ sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel lüks gözlük OEM, cesur asetat çerçeveler toptan, Çin gözlük fabrikası, özel marka güneş gözlüğü üretimi, ısmarlama asetat güneş gözlüğü tedarikçisi, özelleştirilebilir unisex gözlük, Çin premium gözlük üreticisi"
+seoTitle: "Özel Sekizgen Asetat Güneş Gözlüğü Üreticisi | KAS-007"
+seoDescription: "Yarı şeffaf kırmızı asetatlı cesur sekizgen güneş gözlükleri, naylon lensli. Lens özelliklerini seçin ve asetat renklerini uyarlayın, 300 çift/model."
+seoKeywords: "özel güneş gözlüğü üreticisi, asetat güneş gözlükleri OEM ODM, özel etiket asetat güneş gözlükleri, Mazzucchelli asetat güneş gözlüğü üreticisi, sekizgen asetat güneş gözlüğü fabrikası, özel naylon lensli güneş gözlükleri, özel asetat güneş gözlükleri OEM"
 ---
 
 ## Özellikler

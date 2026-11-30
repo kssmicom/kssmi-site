@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Unisex Klasik KAS-349 | Pengeluar Tersuai"
-seoDescription: "Tingkatkan portfolio jenama anda dengan cermin mata hitam asetat unisex yang boleh disesuaikan. Kami menawarkan pengeluaran OEM/ODM premium, kanta nilon, dan perkakasan tersuai dengan MOQ 300."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, jenama cermin mata label peribadi, kilang cermin mata hitam China, cermin mata hitam asetat boleh disesuaikan, borong cermin mata fesyen, pembekal cermin mata tersuai"
+seoTitle: "Kilang OEM cermin mata hitam asetat segi empat sama besar label peribadi | KAS-349"
+seoDescription: "Cermin mata hitam segi empat sama besar daripada asetat Mazzucchelli dengan kanta nilon. Perhalusi bentuk rim atas yang menonjol dan kemasan bingkai; minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam oversize asetat Mazzucchelli, pengilang cermin mata hitam segi empat oversize, cermin mata hitam asetat label peribadi OEM, kilang cermin mata hitam rim atas menonjol tersuai, pembangunan ODM cermin mata hitam asetat, pembekal cermin mata hitam kanta nilon, perolehan bingkai cermin mata hitam asetat"
 ---
 
 ## Ciri-ciri Utama

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Bingkai Optik Asetat Retro Mewah | Pembekal Borong"
-seoDescription: "Tingkatkan jenama anda dengan bingkai optik asetat mewah KAO-321 yang boleh disesuaikan. Mempunyai engsel rivet 4+3 tong, MOQ 300, dan pengeluaran OEM/ODM profesional."
-seoKeywords: "pengilang bingkai optik asetat, kilang kacamata tersuai China, borong bingkai mewah, pembekal bingkai optik OEM, kacamata asetat boleh suai, pengeluaran kacamata China, pembekal jenama fesyen butik, bingkai optik label peribadi"
+seoTitle: "Kilang Bingkai cermin mata asetat bulat label peribadi OEM | KAO-321"
+seoDescription: "Bingkai bulat hijau gelap asetat Mazzucchelli dengan rim lebih tebal. Sesuaikan warna dan saiz padanan untuk pesanan label peribadi; 300 pasang/model."
+seoKeywords: "pengilang bingkai optik asetat Mazzucchelli, bingkai asetat bulat tersuai OEM, kilang cermin mata asetat hijau gelap, bingkai cermin mata label peribadi ODM, pembekal bingkai optik asetat rim tebal, pembangunan warna asetat tersuai, pembuatan bingkai optik asetat"
 ---
 
 ## Ciri-ciri Utama

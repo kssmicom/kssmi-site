@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Kacamata Hitam Titanium Mewah | Pabrikan Kustom OEM"
-seoDescription: "Tingkatake koleksi kustom sampeyan karo kacamata hitam titanium sing entheng banget. Fitur lensa nilon premium, plating ion, lan kustomisasi OEM ing 300 MOQ."
-seoKeywords: "pabrikan kacamata hitam titanium, kacamata hitam OEM kustom, kacamata fesyen mewah, pigura titanium grosir, pabrik kacamata premium Cina, pemasok kacamata hitam sing bisa disesuaikan, produksi kacamata Cina"
+seoTitle: "Produsen kacamata hitam titanium aviator ndhuwur rata miturut pesenan | KJS-008"
+seoDescription: "Kacamata hitam aviator brow datar saka titanium kanthi lensa nilon lan lapisan ion emas utawa selaka; brow ngarep bisa diatur kanggo label pribadi. 300 pasang/model."
+seoKeywords: "kacamata hitam aviator titanium brow datar, produsen kacamata hitam titanium custom, kacamata hitam titanium label pribadi OEM, pengembangan kacamata aviator brow datar, pabrik kacamata hitam titanium lensa nilon, pengadaan frame aviator titanium, produksi kacamata titanium custom"
 ---
 
 ## Fitur

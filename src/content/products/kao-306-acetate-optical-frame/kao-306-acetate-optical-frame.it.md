@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Montature ottiche unisex in acetato grigio | OEM/ODM"
-seoDescription: "Montature ottiche in acetato Mazzucchelli 46-23-145 mm con cerniere a 7 snodi e naselli integrati. Misure e loghi laser su misura OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature ottiche unisex in acetato grigio, montature ottiche OEM in acetato Mazzucchelli, fabbrica di montature ottiche personalizzate in Cina, montature private label per stilisti, ingrosso occhiali in acetato oliva, montature ottiche con logo laser personalizzato, dimensionamento ODM di montature in acetato, fornitore di occhiali con cerniere rivettate"
+seoTitle: "Produttore di montature rettangolari in acetato trasparente su misura | KAO-306"
+seoDescription: "Produzione OEM/ODM su misura di montature ottiche rettangolari in acetato trasparente. Adatta proporzioni e colori del frontale al tuo design; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato trasparente, produttore di montature in acetato su misura, montature ottiche OEM ODM, occhiali in acetato private label, montature in acetato Mazzucchelli, montature rettangolari OEM, produttore di occhiali su misura"
 ---
 
 ## Caratteristiche Tecniche

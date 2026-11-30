@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques Rétro en Acétate KAO-337 | Fournisseur B2B en Gros"
-seoDescription: "Partenaire d'une usine leader pour montures optiques rétro en acétate premium Mazzucchelli. Comprend des charnières à rivets stables personnalisées, un MOQ de 300 pcs et des services OEM/ODM complets."
-seoKeywords: "fabricant montures optiques acétate, montures optiques OEM personnalisées, lunettes marque privée luxe, montures acétate en gros, usine chinoise de lunettes, montures optiques personnalisables, fournisseur lunettes premium, production de lunettes en Chine"
+seoTitle: "Fabricant de montures carrées bicolores en acétate sur mesure | KAO-337"
+seoDescription: "Montures carrées bicolores en acétate à bord supérieur plat et étagé, conçues pour les commandes OEM et en marque propre. Adaptez l'assortiment de couleurs et la largeur de la face; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate carrées bicolores sur mesure, montures carrées à face étagée OEM, montures ODM en marque privée, fournisseur de montures en acétate rayées, personnalisation des mesures de montures en acétate, usine de développement de lunettes bicolores"
 ---
 
 ## Caractéristiques

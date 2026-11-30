@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-315 Occhiali da Sole in Acetato Unisex Moda | Produttore su Misura"
-seoDescription: "Eleva il tuo portfolio private label con gli occhiali da sole in acetato personalizzabili KAS-315. Con acetato Mazzucchelli premium e MOQ 300 per OEM/ODM di marchi di lusso."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati Cina, occhiali private label lusso, montature in acetato all'ingrosso, fabbrica occhiali premium cinese, produzione occhiali da sole su misura, occhiali moda personalizzabili, fornitore occhiali designer indipendenti"
+seoTitle: "Produttore di occhiali da sole quadrati in acetato private label | KAS-315"
+seoDescription: "Occhiali da sole quadrati in acetato con fronte piatto in acetato Mazzucchelli, JIMEI o JINYU. Adatta silhouette e colore dell'acetato per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole quadrati in acetato, occhiali da sole quadrati in acetato private label, occhiali da sole in acetato Mazzucchelli OEM, occhiali da sole in acetato con fronte piatto su misura, fabbrica OEM ODM di occhiali da sole in acetato, adattamento del design di occhiali da sole in acetato, fornitore di occhiali in acetato su misura"
 ---
 
 ## Caratteristiche

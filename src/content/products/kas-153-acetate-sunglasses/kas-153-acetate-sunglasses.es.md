@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Gafas de Sol de Acetato de Lujo Clásicas | Fabricante a Medida"
-seoDescription: "Monturas de acetato premium Mazzucchelli con bisagras de 3+2 remaches para una durabilidad de lujo. Personalización completa OEM/ODM con MOQ de 300 para casas de moda globales."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de lujo de marca propia, monturas de acetato al por mayor, fábrica de gafas china, producción de gafas en China, producción de gafas a medida, proveedor de gafas premium"
+seoTitle: "Fábrica OEM de gafas de sol de acetato de montura gruesa a medida | KAS-153"
+seoDescription: "Gafas de sol rectangulares de montura gruesa en acetato Mazzucchelli, fabricadas según su especificación OEM con frontal y varillas robustos, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato de montura gruesa, fábrica de gafas de sol de acetato a medida, gafas de sol de acetato gruesas OEM, gafas de sol de montura gruesa de marca propia, proveedor de gafas de sol de acetato Mazzucchelli, diseño de gafas de sol de acetato ODM, fabricante de gafas de sol de acetato a medida"
 ---
 
 ## Características

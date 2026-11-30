@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Bingkai Optik Titanium Unisex Mewah | Kilang Tersuai"
-seoDescription: "Bingkai optik titanium unisex premium direka untuk ketahanan dan keselesaan. Kilang kami menawarkan penyesuaian OEM/ODM penuh dengan MOQ 300 unit untuk jenama mewah."
-seoKeywords: "bingkai optik titanium, pengeluar kacamata tersuai, kacamata label peribadi mewah, kilang bingkai titanium OEM, pengeluaran kacamata China, borong bingkai optik, penyesuaian kacamata tempahan, pembekal kacamata jenama premium"
+seoTitle: "Pengilang Bingkai Bulat Titanium Jambatan Berganda Tersuai | KTO-019"
+seoDescription: "Bingkai bulat titanium dengan jambatan berganda dan aksen berwarna pada bar; warna aksen dan kemasan boleh disesuaikan untuk label peribadi, dari 300 pasang/model."
+seoKeywords: "bingkai optik titanium tersuai, pengilang bingkai bulat titanium, kilang bingkai titanium jambatan berganda, bingkai optik titanium label peribadi, pembekal bingkai titanium OEM/ODM, bingkai optik bulat tersuai, pembuatan cermin mata titanium tersuai"
 ---
 
 ## Ciri-ciri Utama

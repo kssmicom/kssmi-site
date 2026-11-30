@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Monturas Ópticas de Acetato de Lujo | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante de gafas de primera línea para monturas de lujo de acetato Mazzucchelli. Ofrecemos personalización OEM/ODM a medida y bisagras de remache 3+2 con un MOQ de 300."
-seoKeywords: "fabricante de monturas ópticas de acetato, fábrica de gafas OEM a medida, gafas de lujo de marca privada, monturas ópticas de acetato al por mayor, producción de gafas a medida en China, proveedor de monturas ópticas premium, gafas de acetato personalizables, OEM para diseñadores de gafas independientes"
+seoTitle: "Fabricante monturas cuadradas macizas acetato marca privada | KAO-325"
+seoDescription: "Monturas cuadradas macizas de acetato Mazzucchelli, aros carey y varillas burdeos. Adapta combinaciones de color y dimensiones; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas de acetato cuadradas macizas personalizadas, monturas ópticas de acetato grueso OEM, monturas de vista de marca privada ODM, proveedor de monturas de vista de acetato carey, fábrica de dimensiones de montura de acetato personalizadas, desarrollo de gafas cuadradas macizas"
 ---
 
 ## Características

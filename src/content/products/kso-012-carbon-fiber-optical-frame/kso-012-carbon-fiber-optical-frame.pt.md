@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-012 Armação Óptica de Fibra de Carbono de Luxo | Fornecedor Atacadista"
-seoDescription: "Adquira armações ópticas KSO-012 de fibra de carbono ultraleves com hastes de titânio de uma das principais fábricas de exportação chinesas. Personalização OEM/ODM completa com MOQ de 200 peças."
-seoKeywords: "armações ópticas de fibra de carbono, fabricante de óculos personalizados, óculos de titânio e fibra de carbono, atacado de armações ópticas China, fábrica de óculos private label, armações de fibra de carbono de luxo OEM, fornecedor de óculos usinados em CNC, fabricante de exportação de armações ópticas"
+seoTitle: "Fabricante de Armações quadradas de perfil plano de fibra de carbono OEM sob medida | KSO-012"
+seoDescription: "Armações ópticas quadradas de topo plano em fibra de carbono e hastes finas; desenvolva acabamento do aro e caimento para marca própria, 200 pares/modelo por estilo."
+seoKeywords: "armações ópticas quadradas de perfil plano de fibra de carbono personalizadas, fabricante de armações quadradas de fibra de carbono, fábrica de óculos de fibra de carbono com hastes finas, armações ópticas de perfil plano marca própria, armações de fibra de carbono OEM, armações quadradas de fibra de carbono sob medida, desenvolvimento de armações ODM de fibra de carbono"
 ---
 
 ## Características

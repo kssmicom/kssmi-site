@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate de Luxe KAS-014 | Usine OEM Personnalisée"
-seoDescription: "Devenez partenaire de Kssmi, un fabricant de premier plan pour les lunettes de soleil en acétate de luxe KAS-014. Nous offrons une personnalisation OEM/ODM complète avec un MOQ de 300 pour les marques de mode mondiales."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de luxe personnalisées OEM, usine de montures en acétate chinoise, vente en gros de lunettes de soleil de mode unisexe, fournisseur de lunettes en acétate Mazzucchelli, production de lunettes de soleil sur mesure, marque de distributeur de lunettes premium, lunettes de soleil en acétate personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil sans monture en acétate Mazzucchelli | KAS-014"
+seoDescription: "Lunettes de soleil sans monture à branches en acétate Mazzucchelli pour marque privée : choisissez la plaque d’acétate et la teinte des verres. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil sans monture à branches en acétate OEM, usine de lunettes de soleil sans monture marque privée, fournisseur de lunettes de soleil sans monture sur mesure, développement OEM de lunettes de soleil sans monture, lunettes de soleil sans monture en acétate ODM, production de lunettes de soleil sans monture"
 ---
 
 ## Caractéristiques

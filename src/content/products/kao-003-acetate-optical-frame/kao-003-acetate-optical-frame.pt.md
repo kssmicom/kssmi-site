@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Armações acetato zebra e tartaruga | Produção sob medida"
-seoDescription: "Armações de acetato Mazzucchelli zebra ou tartaruga com dobradiças de 7 segmentos. Cores e logos metálicos sob medida OEM/ODM a partir de só 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato zebra, armações ópticas OEM tartaruga personalizadas, óculos de acetato Mazzucchelli estampado na China, armações ópticas de design de marca própria, óculos de acetato no atacado para boutiques, óculos ópticos com logotipo metálico personalizado, armações ópticas com dobradiças rebitadas, fábrica chinesa de armações ópticas de acetato"
+seoTitle: "Fábrica OEM de armações flat-top de acetato sob medida | KAO-003"
+seoDescription: "Fabricação OEM sob medida de armações flat-top de aro espesso em acetato Mazzucchelli, personalizadas conforme suas exigências de design e marca; 300 pares/modelo."
+seoKeywords: "fabricante de armações de acetato sob medida, armações de óculos flat-top, fábrica OEM de armações de óculos, armações em acetato Mazzucchelli, armações ópticas de aro espesso, fabricação de armações de marca própria, fabricação de óculos sob medida, óculos de acetato ODM"
 ---
 
 ## Características

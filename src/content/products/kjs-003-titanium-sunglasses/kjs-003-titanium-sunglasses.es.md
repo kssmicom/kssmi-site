@@ -32,9 +32,9 @@ gallery:
 customizable: true
 featured: true
 
-seoTitle: "KJS-003 Gafas de Sol de Titanio de Lujo Personalizadas | Proveedor Mayorista"
-seoDescription: "Eleva tu marca privada con gafas de sol de titanio de lujo KJS-003 personalizadas. OEM/ODM completo con acabados chapados iónicos, recubrimientos avanzados para lentes y MOQ flexible de 300."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas OEM personalizadas China, gafas de sol de marca privada de lujo, proveedor mayorista de gafas de titanio, montura de gafas de acetato y titanio, fábrica de gafas china, gafas OEM para marcas de lujo, gafas premium personalizables"
+seoTitle: "Fabricante de gafas de sol de acetato y titanio con borde superior recto a medida | KJS-003"
+seoDescription: "Frontal cuadrado de acetato con borde superior recto con patillas de titanio, fabricadas como gafas de sol de marca privada con producción OEM y ODM desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol personalizadas de acetato y titanio, proveedor de gafas de sol cuadradas con borde superior recto, fabricante de gafas de sol de marca privada, fábrica de gafas de sol OEM/ODM, gafas de sol con montura de acetato y titanio, fabricante de gafas de sol de lujo personalizadas"
 ---
 
 ## Características

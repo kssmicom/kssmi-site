@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Eleganti Occhiali da Sole in Acetato Premium | Produttore OEM"
-seoDescription: "Eleva il tuo portafoglio private label con occhiali da sole in acetato Mazzucchelli premium. Offrendo personalizzazione OEM/ODM completa e MOQ affidabile di 300 per i marchi globali."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali private label premium, montature in acetato all'ingrosso, fabbrica occhiali cinese, fornitore occhiali da sole personalizzati, produzione occhiali boutique, produzione occhiali da sole su misura"
+seoTitle: "Produttore OEM di Occhiali da Sole Cat-Eye Slim in Acetato | KAS-503"
+seoDescription: "Occhiali da sole cat-eye slim in acetato Mazzucchelli con lenti in nylon; personalizziamo il profilo rialzato e la finitura tartaruga, minimo 300 paia/modello."
+seoKeywords: "occhiali da sole cat-eye slim in acetato Mazzucchelli, produttore di occhiali da sole cat-eye slim, occhiali da sole cat-eye in acetato su misura OEM, sviluppo di occhiali da sole cat-eye private label, fornitore di occhiali da sole cat-eye con lenti in nylon, fabbrica di montature da sole in acetato ODM, approvvigionamento di occhiali da sole cat-eye in acetato"
 ---
 
 ## Caratteristiche

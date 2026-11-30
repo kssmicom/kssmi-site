@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol KAS-324 em Acetato Unisex | Fabricante Sob Medida"
-seoDescription: "Parceria com um fabricante líder para óculos de sol em acetato KAS-324. Armações Mazzucchelli de alta vibrância com MOQ de 300 para boutiques de designers independentes."
-seoKeywords: "óculos de sol em acetato premium, óculos de moda em acetato, fabricante OEM de óculos, fábrica de óculos na China, marcas de óculos de luxo, armações em acetato no atacado, produção de óculos de sol personalizáveis, fabricante de óculos sob medida"
+seoTitle: "Fábrica OEM de óculos de sol quadrados de acetato Mazzucchelli | KAS-324"
+seoDescription: "Óculos de sol quadrados e robustos em acetato Mazzucchelli, prontos para produção em marca própria com a sua cor combinada na armação; 300 pares/modelo."
+seoKeywords: "óculos de sol quadrados de acetato Mazzucchelli, óculos de sol de acetato quadrados personalizados, óculos de sol de acetato marca própria, fábrica OEM de óculos de sol quadrados, lentes de sol de náilon personalizadas, fornecedor de óculos de acetato, cores de acetato personalizadas"
 ---
 
 ## Características

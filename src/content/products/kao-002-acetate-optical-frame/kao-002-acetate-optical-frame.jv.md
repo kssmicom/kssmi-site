@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Frame Optik Asetat Corak Bulus | Pemasok Grosir"
-seoDescription: "Frame optik asetat Mazzucchelli nganggo engsel keling 7 ruas lan bantalan irung nyawiji. Inti tembaga lan logo laser bisa dipesen liwat OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat corak bulus, frame optik OEM nganggo engsel akeh ruas, kacamata asetat Mazzucchelli pesenan ing China, grosir frame optik siap dipasangi lensa resep, frame label pribadi kanggo omah mode, frame optik nganggo inti kawat tembaga pesenan, pemasok kacamata asetat kanggo butik, produksi frame optik asetat ODM"
+seoTitle: "Frame Optik Cat-Eye Mazzucchelli Merek Dhewe | KAO-002"
+seoDescription: "Frame optik cat-eye asetat Mazzucchelli kanggo merek dhewe. Cocogake desain munggah lan pasé karo merek sampeyan lumantar produksi OEM/ODM; 300 pasang/model."
+seoKeywords: "produsen kacamata merek dhewe, frame optik cat-eye pesenan, kacamata asetat Mazzucchelli, frame cat-eye OEM, pangembangan frame optik ODM, frame kacamata merek dhewe, produsen kacamata asetat pesenan, pabrik frame cat-eye"
 ---
 
 ## Fitur

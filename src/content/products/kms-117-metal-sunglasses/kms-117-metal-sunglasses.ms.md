@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Cermin Mata Hitam Mewah Asetat-Logam | Pengilang Bespoke"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam hibrid asetat dan logam yang boleh disesuaikan. Kami menawarkan pengeluaran bespoke OEM & ODM sepenuhnya dengan 300 MOQ."
-seoKeywords: "cermin mata hitam mewah asetat logam, pengilang cermin mata OEM tersuai, cermin mata hitam label peribadi premium, bingkai fesyen butik borong, kilang cermin mata bespoke China, cermin mata hitam hibrid boleh disesuaikan, pengeluaran cermin mata hitam China"
+seoTitle: "Pengilang OEM Cermin Mata Hitam Bulat Asetat Tortoiseshell | KMS-117"
+seoDescription: "Bingkai bulat asetat tortoiseshell pada jambatan dan tangkai logam nipis; pilihan kanta AC atau nilon boleh dibangunkan untuk label peribadi, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam bulat asetat tersuai, cermin mata hitam asetat jambatan logam, kilang cermin mata hitam asetat tortoiseshell, pembekal cermin mata hitam label peribadi, cermin mata hitam logam OEM/ODM, pengilang cermin mata hitam kanta nilon, cermin mata hitam asetat logam tersuai"
 ---
 
 ## Ciri-ciri Utama

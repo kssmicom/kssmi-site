@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Bingkai Optik Asetat Klasik | Kilang OEM"
-seoDescription: "Bingkai optik asetat Mazzucchelli 53-18-140 mm dilengkapi engsel rivet 5 ruas dan alas hidung bersepadu. Saiz dan logo berukir OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat klasik, bingkai optik asetat OEM saiz tersuai, pengeluaran bingkai optik di China, bingkai optik label peribadi untuk pereka, borong bingkai asetat jernih dan merah, cermin mata dengan logo ukiran tersuai, pembangunan bingkai optik dengan engsel berbilang ruas, pembekal cermin mata asetat Mazzucchelli"
+seoTitle: "Pengeluar OEM/ODM Cermin Mata Asetat Bulat Tersuai | KAO-014"
+seoDescription: "Pengeluaran OEM/ODM tersuai bingkai optik asetat bulat nipis. Nyatakan bahan Mazzucchelli dan dimensi bingkai mengikut reka bentuk anda; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata tersuai, bingkai optik OEM ODM, cermin mata asetat bulat, pengeluar bingkai asetat Mazzucchelli, bingkai cermin mata jenama sendiri, pembuatan bingkai asetat tersuai, bingkai cermin mata bulat nipis, bingkai optik bersaiz tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Kacamata Hitam Asetat Premium sing Gaya | Produsen OEM"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat Mazzucchelli premium. Nawakake kustomisasi OEM/ODM kanthi lengkap lan MOQ 300 sing bisa dipercaya kanggo merek global."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam oem kustom, kacamata label pribadi premium, frame asetat grosir, pabrik kacamata china, supplier kacamata hitam disesuaikan, produksi kacamata butik, produksi kacamata hitam sing dipesen"
+seoTitle: "Produsen OEM Kacamata Hitam Cat-Eye Tipis asetat | KAS-503"
+seoDescription: "Kacamata hitam cat-eye tipis saka asetat Mazzucchelli lan lensa nilon; profil munggah lan finishing tortoise bisa dikustom, 300 pasang/model MOQ."
+seoKeywords: "kacamata hitam cat-eye tipis asetat Mazzucchelli, produsen kacamata hitam cat-eye tipis, kacamata hitam cat-eye asetat custom OEM, pengembangan kacamata hitam cat-eye label pribadi, supplier kacamata hitam cat-eye lensa nilon, pabrik frame kacamata hitam asetat ODM, pengadaan kacamata hitam cat-eye asetat"
 ---
 
 ## Fitur

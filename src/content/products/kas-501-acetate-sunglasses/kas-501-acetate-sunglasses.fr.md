@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Classiques en Acétate KAS-501 | Fournisseur en Gros"
-seoDescription: "Améliorez votre collection de marque propre avec les lunettes de soleil classiques en acétate KAS-501. Matériau Mazzucchelli haut de gamme, MOQ 300 et support complet de personnalisation OEM/ODM."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées, lunettes luxe marque de distributeur, usine chinoise lunettes acétate, lunettes de soleil designer en gros, fournisseur eyewear premium Chine, production montures acétate sur mesure, lunettes mode personnalisables"
+seoTitle: "Fabricant de lunettes de soleil ovales fines en acétate sur mesure | KAS-501"
+seoDescription: "Lunettes de soleil ovales slim en acétate Mazzucchelli avec verres nylon. Nous ajustons la monture ovale étroite et les teintes crème ou havane ; 300 paires/modèle."
+seoKeywords: "lunettes de soleil ovales slim en acétate Mazzucchelli, fabricant de lunettes de soleil ovales slim, usine de lunettes de soleil en acétate sur mesure OEM, développement de lunettes de soleil ovales en marque privée, fournisseur de lunettes de soleil en acétate à verres nylon, production ODM de lunettes de soleil en acétate, approvisionnement en montures ovales de soleil en acétate"
 ---
 
 ## Caractéristiques

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-210 Luxus Randlose Metall-Sonnenbrille | Großhandel Lieferant"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der anpassbaren randlosen KRS-210 Metall-Sonnenbrille. Kompletter OEM/ODM-Service, Premium-Nylon-Optik und niedrige 300er MOQ pro Modell."
-seoKeywords: "Hersteller randlose Metall-Sonnenbrille, Großhandel randlose Brillen, kundenindividuelle Brillenproduktion, Brillenfabrik China, Luxus Eigenmarken-Brillen, maßgeschneiderte Metallfassungen Lieferant, OEM randlose Sonnenbrille, China Brillenproduktion"
+seoTitle: "Fabrik für Eckige Metall-Sonnenbrillen ohne Rahmen als Private Label | KRS-210"
+seoDescription: "Eckige Sonnenbrillen ohne Rahmen mit schlanken Metallbügeln und Nylon-Gläsern im Verlauf; Tönung und Passform für Ihr Private Label, 300 Paar/Modell."
+seoKeywords: "individuelle eckige Sonnenbrillen ohne Rahmen, Fabrik für eckige Metall-Sonnenbrillen, eckige Sonnenbrillen als Private Label, Brillen mit schlanken Metallbügeln, Sonnenbrillen mit Nylon-Gläsern im Verlauf, Hersteller von Sonnenbrillen OEM ODM, Lieferant für eckige Metall-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

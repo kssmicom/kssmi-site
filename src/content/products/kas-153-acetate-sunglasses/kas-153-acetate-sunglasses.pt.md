@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Óculos de Sol de Acetato de Luxo Clássicos | Fabricante sob Medida"
-seoDescription: "Armações de acetato premium Mazzucchelli com dobradiças de 3+2 rebites para durabilidade de luxo. Personalização completa OEM/ODM com MOQ de 300 para casas de moda globais."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de luxo de marca própria, armações de acetato no atacado, fábrica de óculos chinesa, produção de óculos na China, produção de óculos sob medida, fornecedor de óculos premium"
+seoTitle: "Fábrica OEM de óculos de sol de acetato com armação grossa sob medida | KAS-153"
+seoDescription: "Óculos de sol retangulares de armação grossa em acetato Mazzucchelli, produzidos conforme a sua especificação OEM com frente e hastes robustas, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato de armação grossa, fábrica de óculos de sol de acetato personalizados, óculos de sol de acetato grossos OEM, óculos de sol de armação grossa de marca própria, fornecedor de óculos de sol de acetato Mazzucchelli, concepção de óculos de sol de acetato ODM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características

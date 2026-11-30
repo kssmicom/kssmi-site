@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Luxury Retro Titanium Optical Frames | Custom Factory"
-seoDescription: "Elevate your private label portfolio with KTO-006 luxury retro titanium optical frames. Premium acetate fronts, 300 MOQ, and full OEM/ODM customization."
-seoKeywords: "titanium optical frames manufacturer, custom retro eyewear OEM, luxury acetate titanium frames wholesale, Chinese premium eyewear factory, private label optical frames supplier, customizable titanium glasses production, bespoke designer eyewear manufacturer, China titanium optical frames factory"
+seoTitle: "Private Label Retro Round Acetate Titanium Frames OEM Factory | KTO-006"
+seoDescription: "Retro round optical frames with an acetate front, keyhole bridge and titanium temples; adapt the front depth and colorway under your label from 300 pairs/model."
+seoKeywords: "retro round acetate titanium frames, custom retro optical frames manufacturer, private label round acetate eyewear, OEM ODM optical frame development, titanium temple spectacle frames supplier, custom eyewear manufacturer, keyhole bridge optical frames factory"
 ---
 
 ## Technical Features

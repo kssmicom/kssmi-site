@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Logam Tanpa Bingkai Mewah KRS-209 | Supplier Grosir"
-seoDescription: "Mitra karo produsen kustom utama kanggo kacamata hitam logam tanpa bingkai premium KRS-209. Layanan OEM/ODM profesional kanggo merek label pribadi mewah kanthi 300 MOQ."
-seoKeywords: "produsen kacamata hitam tanpa bingkai, kacamata hitam logam kustom, eyewear label pribadi mewah, bingkai tanpa bingkai grosir, kacamata hitam China OEM, pabrik eyewear 300 MOQ, supplier Cina premium, produksi eyewear butik"
+seoTitle: "Produsen Kacamata Hitam Logam Tanpa Rangka Faset Kustom | KRS-209"
+seoDescription: "Kacamata hitam logam tanpa rangka faset, tangkai logam lapisan ion lan lensa nilon gradasi; nada logam lan werna lensa bisa diatur kanggo OEM, 300 pasang/model."
+seoKeywords: "Produsen kacamata hitam tanpa rangka kustom, kacamata hitam logam tanpa rangka faset, pabrik kacamata hitam lapisan ion, kacamata hitam tanpa rangka label pribadi, kacamata hitam lensa nilon gradasi, pemasok kacamata hitam OEM/ODM, kacamata hitam logam kustom"
 ---
 
 ## Fitur

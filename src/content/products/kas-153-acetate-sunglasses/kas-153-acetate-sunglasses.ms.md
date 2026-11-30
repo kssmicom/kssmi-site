@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Cermin Mata Hitam Asetat Mewah Klasik | Pengeluar Ditempah"
-seoDescription: "Bingkai asetat premium Mazzucchelli yang menampilkan engsel rivet 3+2 untuk ketahanan mewah. Penyesuaian OEM/ODM penuh dengan 300 MOQ untuk rumah fesyen global."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, label peribadi cermin mata mewah, borong bingkai asetat, kilang cermin mata China, pengeluaran cermin mata China, pengeluaran cermin mata ditempah, pembekal cermin mata premium"
+seoTitle: "Kilang OEM cermin mata hitam asetat bingkai tebal tersuai | KAS-153"
+seoDescription: "Cermin mata hitam asetat segi empat bingkai tebal daripada asetat Mazzucchelli, dikeluarkan mengikut spesifikasi OEM dengan hadapan dan tangkai tebal, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat bingkai tebal, kilang cermin mata hitam asetat tersuai, cermin mata hitam asetat tebal OEM, cermin mata hitam bingkai tebal label peribadi, pembekal cermin mata hitam asetat Mazzucchelli, reka bentuk cermin mata hitam asetat ODM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

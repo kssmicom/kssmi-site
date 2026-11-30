@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Óculos de Sol de Acetato de Luxo Únicos | Parceiro de Produção"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol de acetato personalizáveis KAS-020. Com armações Mazzucchelli premium e MOQ de 300 para marcas de óculos de luxo."
-seoKeywords: "fabricante de óculos de sol de acetato, OEM de óculos de luxo personalizados, armações Mazzucchelli premium, atacado de óculos de sol unissex, fábrica de produção de óculos na China, óculos de moda personalizáveis, fornecedor de óculos de acetato sob medida, óculos de marca própria China"
+seoTitle: "Fabricante de óculos de sol quadrados de acetato de marca própria | KAS-020"
+seoDescription: "Óculos de sol quadrados em acetato Mazzucchelli com frente compacta e lentes de náilon. Ajuste as dimensões e o tom das lentes para um projeto OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol quadrados em acetato Mazzucchelli, óculos de sol quadrados em acetato sob medida, fábrica OEM de óculos de sol quadrados, óculos de sol quadrados em acetato de marca própria, fornecedor de óculos de sol em acetato compactos, desenvolvimento ODM de óculos de sol quadrados, fabricante de óculos de sol em acetato de marca própria"
 ---
 
 ## Características

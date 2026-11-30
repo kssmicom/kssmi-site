@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Lunettes de Soleil Luxe en Métal à Double Pont | Usine"
-seoDescription: "Associez-vous à un fabricant sur mesure pour les lunettes de soleil luxe en métal KMS-120. Design double pont et MOQ 300 pcs. Support complet OEM/ODM."
-seoKeywords: "fabricant lunettes de soleil métal, lunettes de soleil personnalisées OEM, usine lunettes Chine, fournisseur chinois lunettes de soleil, marques lunettes luxe"
+seoTitle: "Usine de lunettes de soleil carrées en métal double pont sur mesure | KMS-120"
+seoDescription: "Lunettes de soleil carrées en métal à double pont. Adaptez barre supérieure et ajustement des branches pour produire sous votre marque ; minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil carrées en métal double pont, fabricant de lunettes de soleil en métal sur mesure, lunettes de soleil double pont OEM, lunettes de soleil en métal marque privée, usine de lunettes de soleil carrées en métal, développement OEM ODM de lunettes de soleil, fournisseur de lunettes de soleil en métal"
 ---
 
 ## Caractéristiques

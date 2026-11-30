@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-507 Luxus Metall-Sonnenbrille | Premium-Brillenhersteller"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit der anpassbaren Metall-Sonnenbrille KMS-507. Wir bieten umfassende OEM/ODM-Dienste, erstklassige Nylon-Gläser und eine niedrige Mindestbestellmenge von 300 Stück."
-seoKeywords: "metall sonnenbrillen hersteller, maßgeschneiderte metall sonnenbrille, großhandel metall sonnenbrille, OEM metall sonnenbrille, China brillen fabrik, private label sonnenbrille marke, anpassbare sonnenbrille, chinesischer brillenlieferant"
+seoTitle: "Hersteller schlanker randloser Metall-Sonnenbrillen nach Maß | KMS-507"
+seoDescription: "Randlose Metall-Sonnenbrillen mit schmalem Steg. Verlaufende Glastönungen und Metalloberfläche durch ODM-Fertigung entwickeln; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller randloser Metall-Sonnenbrillen, randlose Sonnenbrillen nach Maß, schmale randlose Sonnenbrillen OEM, randlose Brillen für Eigenmarken, Lieferant von Metall-Sonnenbrillen OEM ODM, Sonnenbrillen-Fabrik nach Maß, Entwicklung randloser Metallbrillen"
 ---
 
 ## Eigenschaften

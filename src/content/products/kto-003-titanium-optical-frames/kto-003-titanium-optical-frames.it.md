@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-003 Montature Ottiche in Titanio Classiche di Lusso | Fabbrica su Misura"
-seoDescription: "Collabora con un produttore leader per le montature ottiche in titanio di lusso KTO-003. Titanio di grado aerospaziale con placcatura ionica premium, MOQ 300 e OEM/ODM completo."
-seoKeywords: "produttore montature ottiche titanio, occhiali in titanio personalizzati OEM, montature ottiche lusso private label, ingrosso montature occhiali titanio, fabbrica cinese occhiali titanio, fornitore montature titanio personalizzabili, produzione occhiali titanio premium, fabbrica montature ottiche titanio Cina"
+seoTitle: "Fabbrica di montature ottiche geometriche in titanio OEM su misura | KTO-003"
+seoDescription: "Montature ottiche geometriche in titanio con barra superiore decorativa; imposta dettagli del frontale e calzata con lo sviluppo ODM, minimo 300 paia/modello."
+seoKeywords: "montature ottiche geometriche in titanio personalizzate, produttore di montature ottiche geometriche in titanio, fabbrica di montature ottiche in titanio OEM, montature ottiche in titanio private label, fornitore di occhiali in titanio OEM/ODM, sviluppo di occhiali in titanio con barra superiore, produttore di montature ottiche quadrate in titanio"
 ---
 
 ## Caratteristiche

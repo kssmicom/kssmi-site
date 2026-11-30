@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-309 Klassische Retro Acetat Brillenfassungen | Custom Fabrik"
-seoDescription: "Partner für die Herstellung individueller KAO-309 Retro-Acetat-Brillenfassungen. Mit 4+3-Fass-Scharnieren und Mazzucchelli-Acetat bei 300 Stk. MOQ."
-seoKeywords: "Acetat Brillenfassungen Hersteller, individuelle Brillen OEM, Luxus Private Label Brillen, Brillenfabrik China, maßgeschneiderte Acetatfassungen, Großhandel Brillenfassungen, Premium Brillenfassungen Lieferant, Produktion Retro Acetatbrillen"
+seoTitle: "OEM-Hersteller rechteckiger Acetatfassungen nach Maß | KAO-309"
+seoDescription: "Rechteckige optische Fassungen aus Mazzucchelli-Acetat mit gerader Brauenlinie. Farbvarianten und Größen für OEM/ODM entwickeln; 300 Paar/Modell."
+seoKeywords: "optische Fassungen aus Mazzucchelli-Acetat, rechteckige Acetat-Brillenfassungen, Hersteller individueller optischer Fassungen, Private-Label-Acetatfassungen ODM, Acetat-Brillenfabrik, OEM-Anbieter rechteckiger Fassungen, Entwicklung rechteckiger Fassungen"
 ---
 
 ## Eigenschaften

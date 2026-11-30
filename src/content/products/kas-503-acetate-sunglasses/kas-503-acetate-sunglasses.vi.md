@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Kính mát Axetat cao cấp phong cách | Nhà sản xuất OEM"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat Mazzucchelli cao cấp. Cung cấp tùy chỉnh OEM/ODM toàn diện và MOQ 300 đáng tin cậy cho các thương hiệu toàn cầu."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát oem tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, gọng kính axetat bán buôn, nhà máy kính mắt trung quốc, nhà cung cấp kính mát tùy chỉnh, sản xuất kính mắt boutique, sản xuất kính mát theo yêu cầu"
+seoTitle: "Nhà sản xuất OEM kính mát cat-eye mảnh bằng axetat | KAS-503"
+seoDescription: "Kính mát cat-eye mảnh bằng axetat Mazzucchelli với tròng nylon; tùy chỉnh dáng vuốt cao và lớp hoàn thiện đồi mồi, 300 cặp/mẫu MOQ."
+seoKeywords: "kính mát cat-eye mảnh axetat Mazzucchelli, nhà sản xuất kính mát cat-eye mảnh, kính mát cat-eye axetat theo yêu cầu OEM, phát triển kính mát cat-eye nhãn riêng, nhà cung cấp kính mát cat-eye tròng nylon, nhà máy gọng kính mát axetat ODM, tìm nguồn kính mát cat-eye axetat"
 ---
 
 ## Đặc điểm

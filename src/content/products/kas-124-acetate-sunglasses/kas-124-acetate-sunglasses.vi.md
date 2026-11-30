@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-124 Kính mát Axetat Unisex Vintage Táo bạo | Xưởng tùy chỉnh"
-seoDescription: "Hợp tác với xưởng sản xuất hàng đầu cho kính mát axetat vintage KAS-124. Chúng tôi cung cấp dịch vụ tùy chỉnh OEM/ODM đầy đủ với MOQ 300 cái cho các thương hiệu thời trang xa xỉ."
-seoKeywords: "nhà sản xuất kính mát axetat, xưởng sản xuất kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán sỉ gọng kính axetat vintage, nhà cung cấp kính mắt cao cấp Trung Quốc, sản xuất kính mát axetat unisex, nhà sản xuất kính mắt thiết kế riêng Trung Quốc, kính mát thời trang có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất OEM kính mát axetat gọng dày theo yêu cầu | KAS-124"
+seoDescription: "Kính mát chữ nhật đậm bằng axetat Mazzucchelli với gọng dày. Tùy chỉnh tỷ lệ gọng và tông màu tròng cho sản xuất OEM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat gọng dày, xưởng kính mát chữ nhật axetat, kính mát axetat Mazzucchelli, kính mát chữ nhật nhãn hiệu riêng OEM, kính mát axetat OEM ODM, nhà cung cấp kính mát axetat theo yêu cầu, nhà sản xuất kính mát theo yêu cầu"
 ---
 
 ## Đặc điểm

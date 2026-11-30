@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-012 Montatura Ottica in Fibra di Carbonio di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Acquista montature ottiche KSO-012 in fibra di carbonio ultraleggera con aste in titanio da una delle principali fabbriche di esportazione cinesi. Personalizzazione OEM/ODM completa con MOQ di 200 pezzi."
-seoKeywords: "montature ottiche in fibra di carbonio, produttore di occhiali personalizzati, occhiali in titanio e fibra di carbonio, vendita all'ingrosso montature ottiche Cina, fabbrica di occhiali private label, montature in fibra di carbonio di lusso OEM, fornitore di occhiali lavorati a CNC, produttore di esportazione montature ottiche"
+seoTitle: "Produttore di Montature quadrate a profilo piatto in fibra di carbonio OEM su misura | KSO-012"
+seoDescription: "Montature quadrate a profilo piatto in fibra di carbonio e aste sottili; sviluppa finitura del cerchio e vestibilità per il private label, 200 paia/modello per stile."
+seoKeywords: "montature ottiche quadrate a profilo piatto in fibra di carbonio personalizzate, produttore di montature quadrate in fibra di carbonio, fabbrica di occhiali in fibra di carbonio con aste sottili, montature ottiche a profilo piatto private label, montature per occhiali in fibra di carbonio OEM, montature quadrate in fibra di carbonio su misura, sviluppo di montature ODM in fibra di carbonio"
 ---
 
 ## Caratteristiche

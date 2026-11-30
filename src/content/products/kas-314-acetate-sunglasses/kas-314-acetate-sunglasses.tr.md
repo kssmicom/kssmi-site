@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-314 Trend Moda Asetat Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "Kişiselleştirilebilir KAS-314 asetat güneş gözlükleriyle özel marka portföyünüzü yükseltin. Premium Mazzucchelli yapısı, 300 MOQ ve tam OEM/ODM desteği."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, premium güneş gözlüğü tedarikçisi, özelleştirilebilir gözlük üretimi, Çin gözlük üreticisi"
+seoTitle: "Özel Aviator Asetat Güneş Gözlüğü OEM Üreticisi | KAS-314"
+seoDescription: "Mazzucchelli asetat levhadan çift köprülü, geniş Aviator güneş gözlükleri. Üst çubuğu ve lens tonunu özel markanız için geliştirin; 300 çift/model."
+seoKeywords: "aviator asetat güneş gözlüğü üreticisi, çift köprülü güneş gözlüğü özel üretim OEM, Mazzucchelli asetat aviator güneş gözlüğü, özel markalı aviator güneş gözlüğü fabrikası, OEM ODM aviator güneş gözlüğü geliştirme, özel asetat gözlük üreticisi, asetat güneş gözlüğü tasarım uyarlaması"
 ---
 
 ## Özellikler

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 烟紫色板材光学镜架 | OEM工厂"
-seoDescription: "烟紫色马祖凯利（Mazzucchelli）板材光学镜架，搭载7牙铆钉铰链。支持OEM/ODM尺寸定制与镭射Logo，300付/款起订，每色100付。"
-seoKeywords: "烟紫色板材光学镜架制造商, OEM马祖凯利板材眼镜, 定制镭射Logo光学镜架, 中国板材光学镜架工厂, 精品品牌私有品牌镜架, 中性板材眼镜批发, 铆钉铰链光学镜架生产, ODM定制尺寸光学镜架"
+seoTitle: "定制长方形板材眼镜架制造商 | KAO-301"
+seoDescription: "经典长方形板材光学镜架，采用马祖凯利（Mazzucchelli）条纹板材，上框线清晰。可按自有品牌调整配色与尺寸；300付/款。"
+seoKeywords: "定制长方形板材镜架制造商, 条纹板材眼镜架, 自有品牌光学镜架, 马祖凯利板材镜架, OEM ODM板材镜架, 经典长方形眼镜, 定制眼镜制造商"
 ---
 
 ## 特点

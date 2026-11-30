@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-348 Classic Retro Acetate Optical Frames | Custom Supplier"
-seoDescription: "Elevate your optical chain with KAO-348 premium Mazzucchelli acetate frames. We offer full OEM/ODM bespoke customization with a low 300 MOQ for global brands."
-seoKeywords: "acetate optical frames manufacturer, custom OEM eyewear, luxury private label glasses, wholesale bespoke acetate frames, Chinese premium optical factory, customizable designer eyeglasses, eyewear production for independent brands"
+seoTitle: "OEM/ODM Bold Rectangular Acetate Frames Manufacturer | KAO-348"
+seoDescription: "Bold flat-top rectangular Mazzucchelli acetate frames in Black or Tortoise. Tailor the fit and front profile for OEM/ODM work; MOQ 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, bold rectangular acetate frames OEM, custom thick-rim eyeglass frames factory, private label acetate optical frames ODM, flat-top acetate frame development, wide acetate frame fit customization, Mazzucchelli acetate eyewear supplier"
 ---
 
 ## Technical Features

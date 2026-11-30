@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Montures Optiques Luxe Acétate et Métal | Fabricant"
-seoDescription: "Montures optiques premium en acétate et métal avec personnalisation complète. Quincaillerie avec placage ionique et MOQ de 300 pièces par modèle pour marques de luxe."
-seoKeywords: "fabricant montures optiques acétate métal, montures optiques OEM personnalisées, production lunettes luxe marque privée, montures hybrides métal en gros, usine lunettes premium Chine, montures optiques personnalisables Chine, production lunettes designer sur mesure, fournisseur montures optiques haut de gamme"
+seoTitle: "Fabricant de montures rondes acétate et métal sur mesure | KMO-228"
+seoDescription: "Face ronde en acétate, branches fines en métal doré et finition ion-plaquée. Développez les coloris et les dimensions autour de ce modèle ; 300 paires/modèle."
+seoKeywords: "montures optiques rondes acétate et métal, fabricant de montures en acétate sur mesure, montures optiques en marque propre, montures optiques OEM ODM, montures à face acétate et branches métalliques, fabricant de lunettes sur mesure, usine de montures optiques à placage ionique"
 ---
 
 ## Caractéristiques Techniques

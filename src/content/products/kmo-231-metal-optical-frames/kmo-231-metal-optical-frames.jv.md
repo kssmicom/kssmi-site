@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Mewah Klasik KMO-231 | Pabrik Kustom"
-seoDescription: "Partner karo pabrik terkemuka kanggo frame optik logam KMO-231. Logam ion-plated premium karo engsel barrel 2+1. 300 MOQ kanggo produksi OEM/ODM bespoke lengkap!"
-seoKeywords: "produsen frame optik logam, frame optik OEM kustom, pabrik kacamata China, produksi kacamata mewah kustom, grosir frame logam label pribadi, supplier kacamata logam kustom, supplier frame optik logam China, OEM kacamata desainer independen"
+seoTitle: "Pabrik OEM frame optik logam tanpa rim pesenan | KMO-231"
+seoDescription: "Frame optik logam tanpa rim warna emas mengkilap, tang kacamata rata lan entheng. Setel wangun lensa lan lapisan kanggo OEM utawa ODM; paling sithik 300 pasang/model."
+seoKeywords: "frame optik logam tanpa rim, produsen frame tanpa rim kustom, frame optik label pribadi, frame optik OEM ODM, pemasok frame kacamata tanpa rim, produsen kacamata pesenan, pabrik frame optik logam warna emas"
 ---
 
 ## Fitur

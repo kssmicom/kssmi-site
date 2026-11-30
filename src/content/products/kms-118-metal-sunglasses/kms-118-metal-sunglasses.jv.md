@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Fashion Logam & Asetat Mewah KMS-118 | Pabrik Kustom"
-seoDescription: "Partner karo produsen utama kanggo kacamata hitam logam & asetat KMS-118. Nampilake engsel tong 2+1 sing awet lan kustomisasi OEM/ODM lengkap kanthi 300 MOQ."
-seoKeywords: "kacamata hitam logam asetat, gaya kacamata fashion mewah, produsen kacamata hitam OEM, pabrik kacamata China, merek kacamata premium, kacamata hitam kustom grosir"
+seoTitle: "Pabrik OEM kacamata hitam persegi panjang asetat logam kustom | KMS-118"
+seoDescription: "Rangka ngarep persegi panjang saka asetat kanthi gagang logam tipis; cocogake werna asetat, werna lensa lan pas gagang kanggo label pribadi. Wiwit 300 pasang/model."
+seoKeywords: "kacamata hitam persegi panjang asetat logam, produsen kacamata hitam asetat kustom, kacamata hitam asetat logam OEM, kacamata hitam asetat label pribadi, pabrik kacamata hitam asetat bulus, kacamata hitam asetat gagang logam, produksi kacamata hitam OEM ODM"
 ---
 
 ## Fitur

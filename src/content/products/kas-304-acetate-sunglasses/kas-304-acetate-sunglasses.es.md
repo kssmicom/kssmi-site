@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Gafas de Sol de Acetato Retro Fashion | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato retro KAS-304 personalizables. Con acetato Mazzucchelli y un MOQ de 300 para marcas de moda globales."
-seoKeywords: "fabricante de gafas de acetato KAS-304, gafas de acetato personalizadas OEM, fábrica de gafas de marca propia de lujo, monturas de acetato premium chinas, proveedor de gafas de sol de moda retro, producción de gafas a medida China, gafas de sol de acetato unisex al por mayor, socio de gafas de moda personalizables"
+seoTitle: "Fabricante OEM de gafas de sol cuadradas retro de acetato a medida | KAS-304"
+seoDescription: "Gafas de sol de acetato cuadradas retro con esquinas suaves en Mazzucchelli. Elija su lámina de acetato y adapte las medidas de la montura para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato cuadradas a medida, gafas de sol de acetato retro OEM ODM, fábrica de gafas de sol de acetato para marca propia, proveedor de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol de acetato cuadradas retro, gafas de sol de acetato con esquinas suaves OEM, fabricante de gafas de sol de acetato a medida"
 ---
 
 ## Características

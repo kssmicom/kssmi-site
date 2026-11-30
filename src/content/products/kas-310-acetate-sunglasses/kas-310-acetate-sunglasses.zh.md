@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 潮流经典板材太阳镜 | 生产合作伙伴"
-seoDescription: "通过 KAS-310 优质 马祖凯利 板材太阳镜提升您的品牌。我们为奢侈时尚品牌提供全方位的 OEM/ODM 定制服务，起订量 300 件。"
-seoKeywords: "马祖凯利 板材太阳镜, 定制板材太阳镜 OEM, 中国眼镜制造商, 私有品牌时尚眼镜, 可定制设计师太阳镜, 批发优质眼镜, 定制板材镜框工厂"
+seoTitle: "Mazzucchelli板材飞行员太阳镜OEM制造商 | KAS-310"
+seoDescription: "Mazzucchelli（马祖凯利）板材飞行员太阳镜，采用双梁与纤细镜腿造型。按自有品牌OEM生产需求调整镜框比例；300付/款起订。"
+seoKeywords: "板材飞行员太阳镜制造商, 定制板材飞行员太阳镜OEM, 马祖凯利板材镜框制造商, 自有品牌飞行员太阳镜, 双梁板材太阳镜供应商, 飞行员太阳镜ODM设计, 定制板材太阳镜制造商"
 ---
 
 ## 特点

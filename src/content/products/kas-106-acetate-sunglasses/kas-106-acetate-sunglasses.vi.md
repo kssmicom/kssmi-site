@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat thời trang táo bạo KAS-106 | Nhà cung cấp xưởng tùy chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat táo bạo KAS-106. Gọng kính Mazzucchelli hoàn thiện thủ công với MOQ 300 và tùy chỉnh OEM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, gọng axetat cao cấp Trung Quốc, xưởng kính mắt Trung Quốc, nhà cung cấp kính mát unisex táo bạo, sản xuất gọng axetat theo đơn đặt hàng, sản xuất cho nhà thiết kế kính mắt"
+seoTitle: "Xưởng OEM kính mát axetat góc cạnh theo yêu cầu | KAS-106"
+seoDescription: "Kính mát góc cạnh bằng axetat Mazzucchelli hoặc JIMEI với tròng nylon; phối màu gọng với màu tròng tùy chỉnh qua ODM. 300 cặp/mẫu."
+seoKeywords: "kính mát axetat Mazzucchelli, nhà sản xuất kính mát axetat góc cạnh, xưởng OEM kính mát axetat cá tính, nhà cung cấp kính mát axetat theo yêu cầu, kính mát axetat nhãn hiệu riêng ODM, phát triển kính mát tròng nylon, phối màu axetat và tròng kính"
 ---
 
 ## Đặc điểm

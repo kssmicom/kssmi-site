@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Luxo em Acetato e Titânio KJS-001 | Parceiro de Produção"
-seoDescription: "Eleve a sua marca com óculos de sol personalizados de acetato e titânio premium. Oferecemos personalização completa OEM/ODM e branding sob medida com um MOQ baixo de 300 unidades por modelo."
-seoKeywords: "óculos de sol em titânio personalizados, fabricante de óculos de sol em acetato e titânio, óculos de luxo marca própria, fábrica de óculos chinesa, óculos de sol de luxo no atacado, óculos de sol personalizáveis OEM, armações de titânio sob medida"
+seoTitle: "Fábrica OEM de óculos de sol gatinho de acetato e titânio para marca própria | KJS-001"
+seoDescription: "Óculos de sol gatinho com frente em acetato, hastes em titânio e acabamento iónico; ajustamos perfil elevado e lentes de nylon para OEM, mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol gatinho de acetato e titânio, fabricante de óculos de sol gatinho sob medida, OEM de óculos de sol de marca própria com hastes em titânio, desenvolvimento ODM de óculos de sol gatinho, fornecedor de óculos de sol de acetato e titânio com lentes de nylon, fornecimento de armações gatinho com hastes em titânio, fabrico de óculos de acetato e titânio sob medida"
 ---
 
 ## Características

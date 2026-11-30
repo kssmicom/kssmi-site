@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Fesyen Mewah KMO-257 | Rakan Pengeluaran"
-seoDescription: "Bingkai hibrid asetat dan logam premium dengan kemasan penyaduran ion. Tersedia untuk penyesuaian penuh OEM/ODM dengan 300 MOQ untuk jenama kacamata."
-seoKeywords: "bingkai optik logam, bingkai hibrid asetat logam, pengeluar kacamata tersuai, borong bingkai optik China, pengeluaran kacamata OEM ODM, pembekal cermin mata jenama premium, bingkai logam boleh disesuaikan, kilang kacamata China"
+seoTitle: "Pengilang OEM Bingkai Optik Bujur Asetat | KMO-257"
+seoDescription: "OEM: Bingkai bujur dengan bahagian atas asetat dan bingkai logam nipis; pilih tona tortoiseshell dan hijau atau laraskan keselesaan, minimum 300 pasang/model."
+seoKeywords: "pengilang bingkai optik bujur asetat tersuai, bingkai optik dengan bahagian atas asetat, kilang bingkai bujur bingkai logam, bingkai bujur label peribadi, pembekal bingkai kacamata OEM/ODM, bingkai optik asetat tortoiseshell, bingkai asetat logam tersuai"
 ---
 
 ## Ciri-ciri Utama

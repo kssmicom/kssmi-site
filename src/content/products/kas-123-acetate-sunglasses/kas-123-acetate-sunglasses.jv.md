@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Kacamata Hitam Asetat Fashion Semangat | Pabrik Kustom China"
-seoDescription: "Partner karo produsen kustom utama kanggo kacamata hitam asetat KAS-123 sing semangat. Kita spesialis ing OEM/ODM kanggo merek mewah kanthi 300 MOQ lan kustomisasi lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata OEM kustom, kacamata hitam label pribadi mewah, bingkai asetat grosir, pabrik kacamata China, kacamata hitam fashion semangat OEM, supplier kacamata premium, produksi kacamata hitam China"
+seoTitle: "Pabrik OEM kacamata srengenge asetat kothak pinggiran ndhuwur rata miturut pesenan | KAS-123"
+seoDescription: "Kacamata srengenge kothak saka asetat Mazzucchelli, JIMEI utawa JINYU kanthi pinggiran ndhuwur rata. Garap garis ndhuwur kothak lan pilih warna lensa kanggo OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge kothak asetat, pabrik kacamata srengenge asetat pinggiran ndhuwur rata, kacamata srengenge asetat label pribadi OEM, pemasok kacamata srengenge asetat Mazzucchelli, kacamata srengenge kothak OEM ODM, pangembangan kacamata srengenge asetat miturut pesenan, produsen kacamata srengenge miturut pesenan"
 ---
 
 ## Fitur

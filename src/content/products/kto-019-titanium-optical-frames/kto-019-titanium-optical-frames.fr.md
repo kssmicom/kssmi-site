@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Montures Optiques en Titane Unisexe de Luxe | Usine sur Mesure"
-seoDescription: "Montures optiques en titane unisexe de qualité supérieure conçues pour la durabilité et le confort. Notre usine propose une personnalisation OEM/ODM complète avec un MOQ de 300 pièces pour les marques de luxe."
-seoKeywords: "montures optiques en titane, fabricant de lunettes personnalisées, lunettes de luxe marque propre, usine montures en titane OEM, production de lunettes en Chine, vente en gros montures optiques, personnalisation lunettes sur mesure, fournisseur lunettes marques premium"
+seoTitle: "Fabricant de montures rondes en titane à double pont sur mesure | KTO-019"
+seoDescription: "Montures optiques rondes en titane à double pont et inserts colorés sur la barre; inserts et finition adaptables en marque privée, dès 300 paires/modèle."
+seoKeywords: "montures optiques en titane sur mesure, fabricant de montures rondes en titane, usine de montures en titane à double pont, montures optiques en titane marque privée, fournisseur de montures en titane OEM/ODM, montures optiques rondes sur mesure, fabrication de lunettes en titane sur mesure"
 ---
 
 ## Caractéristiques

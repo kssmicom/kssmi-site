@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Óculos de Sol de Titânio de Luxo | Fabricante OEM Personalizado"
-seoDescription: "Eleve suas coleções sob medida com nossos óculos de sol de titânio ultraleves. Com lentes de nylon premium, galvanização iônica e personalização OEM com MOQ de 300."
-seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol OEM personalizados, óculos de moda de luxo, armações de titânio no atacado, fábrica de óculos premium da China, fornecedor de óculos de sol personalizáveis, produção de óculos na China"
+seoTitle: "Fabricante de óculos de sol aviador de titânio com topo reto sob medida | KJS-008"
+seoDescription: "Óculos de sol aviador de frente plana em titânio com lentes de nylon e acabamento iónico dourado ou prateado; adaptamos a barra frontal para a sua marca própria. 300 pares/modelo."
+seoKeywords: "óculos de sol aviador de titânio com frente plana, fabricante de óculos de sol de titânio personalizados, óculos de sol de titânio de marca própria OEM, desenvolvimento de óculos aviador de frente plana, fábrica de óculos de sol de titânio com lentes de nylon, fornecimento de armações aviador de titânio, fabrico de óculos de sol de titânio personalizados"
 ---
 
 ## Características

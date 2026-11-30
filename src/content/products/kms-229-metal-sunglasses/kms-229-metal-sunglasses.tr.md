@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Lüks Moda Metal Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Gözlük portföyünüzü KMS-229 premium metal güneş gözlükleriyle yükseltin. Gelişmiş iyon kaplama ve ergonomik tasarım. Tam OEM/ODM özel hizmetleri ile 300 MOQ."
-seoKeywords: "premium metal güneş gözlüğü, özel gözlük üreticisi, Çin güneş gözlüğü fabrikası, lüks gözlük markaları, toptan metal çerçeveler, ısmarlama gözlük üretimi, moda gözlükleri, bağımsız tasarımcılar"
+seoTitle: "Özel üretim Altıgen metal güneş gözlüğü ODM üreticisi | KMS-229"
+seoDescription: "Keskin köşeli çerçeveli altıgen metal güneş gözlüğü, naylon lensler. Altıgen ön yüz, kaplama ve lensi özel etiket için özelleştirin. 300 çift/model."
+seoKeywords: "güneş gözlüğü üreticisi, özel üretim güneş gözlüğü üreticisi, özel etiket güneş gözlüğü üreticisi, altıgen güneş gözlüğü üreticisi, özel üretim metal güneş gözlüğü, lüks güneş gözlüğü üreticisi, OEM/ODM gözlük üretimi"
 ---
 
 ## Özellikler

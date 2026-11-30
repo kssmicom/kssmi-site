@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Unique Fashion Metal Optical Frames | Wholesale Supplier"
-seoDescription: "Elevate your private label portfolio with customizable KMO-258 metal optical frames. Premium acetate fronts with ion-plated temples for luxury brands. 300 MOQ."
-seoKeywords: "acetate metal frames, metal optical frames, eyewear manufacturer, China eyewear factory, private label eyewear brands, wholesale optical frames, customizable eyewear production, ion plated eyewear"
+seoTitle: "Custom Round Acetate Metal-Bridge Optical Frames Factory | KMO-258"
+seoDescription: "Round lake-blue acetate rims on a slim metal bridge and temples; choose translucent acetate tones and plating for private label runs from 300 pairs/model."
+seoKeywords: "custom round optical frames manufacturer, acetate metal bridge frames, translucent acetate optical frames, private label eyeglass frames factory, OEM ODM acetate frames supplier, metal bridge round frames, custom acetate optical frames"
 ---
 
 ## Technical Features

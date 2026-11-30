@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-202 Kacamata Hitam Metal Tanpa Frame Mewah | Pabrik OEM"
-seoDescription: "Entuk kacamata hitam metal tanpa frame mewah KRS-202 saka produsen OEM China sing unggul. Lensa nylon premium lan engsel awet kanti 300 MOQ. Hubungi kita kanggo ODM."
-seoKeywords: "produsen kacamata hitam metal tanpa frame, grosir kacamata fashion mewah, kacamata hitam OEM kustom China, pemasok kacamata label pribadi, pabrik kacamata tanpa frame unisex, ODM kacamata hitam high-end, kacamata frame metal premium, grosir kacamata kualitas ekspor"
+seoTitle: "Flat-Top Produsen kacamata hitam logam tanpa rangka pesenan khusus | KRS-202"
+seoDescription: "Kacamata hitam tanpa rangka wangun persegi dawa saka logam premium kanthi lensa nilon gradasi, dikembangake lumantar penyesuaian desain ODM label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam tanpa rangka persegi dawa, kacamata hitam logam pesenan khusus OEM, pabrik kacamata hitam label pribadi, supplier ODM kacamata tanpa rangka, produsen kacamata hitam lensa nilon, pangembangan desain kacamata hitam, produsen kacamata hitam pesenan khusus"
 ---
 
 ## Fitur

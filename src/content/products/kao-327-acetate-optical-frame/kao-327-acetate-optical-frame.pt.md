@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-327 Armações Ópticas de Acetato Elegantes | Fabricante Personalizado"
-seoDescription: "Parceria com um fabricante personalizado líder para armações ópticas de acetato premium. Suportamos branding OEM/ODM completo, dobradiças de rebite 3+2 e um MOQ flexível de 300 unidades."
-seoKeywords: "armações ópticas de acetato elegantes, fabricante de armações ópticas de acetato personalizado, armações ópticas de acetato por atacado, fábrica de óculos premium na China, fornecedor de óculos de acetato sob medida, produção de armações de marca própria, óculos unisex personalizáveis, fabricação personalizada para marcas de óculos"
+seoTitle: "Fábrica de Armações de acetato quadradas arredondadas de marca própria OEM | KAO-327"
+seoDescription: "Armações ópticas quadradas arredondadas de acetato Mazzucchelli em tartaruga. Desenvolva a profundidade da cor e as dimensões da armação em OEM/ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas quadradas arredondadas de acetato, armações ópticas de acetato Mazzucchelli, fabricante de armações de acetato sob medida, armações ópticas de marca própria ODM, armações de acetato tartaruga, fábrica de óculos de acetato, desenvolvimento de tons de acetato"
 ---
 
 ## Características

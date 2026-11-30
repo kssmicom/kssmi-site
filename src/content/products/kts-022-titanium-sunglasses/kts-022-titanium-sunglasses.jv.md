@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Kacamata Hitam Titanium Mewah Fesyen | Produsen Kustom"
-seoDescription: "Ningkatake merek sampeyan nganggo kacamata hitam titanium KTS-022 sing bisa dikustomisasi. Fitur engsel tong 2+1 lan lensa nilon kanthi MOQ 300 kanggo mitra eyewear label pribadi."
-seoKeywords: "produsen kacamata hitam titanium, kacamata hitam OEM kustom, eyewear mewah label pribadi, pabrik kacamata titanium China, kacamata hitam lensa nilon kustom, mitra produksi eyewear premium, grosir frame titanium China, kacamata hitam desainer kustom OEM"
+seoTitle: "Produsen Kacamata Hitam Titanium Kothak Alus Kustom | KTS-022"
+seoDescription: "Kacamata hitam titanium kothak alus kanthi rim lan gagang entheng lan tipis, dikembangake liwat ODM kanthi pilihan lensa nilon; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium kothak alus kustom, kacamata hitam titanium label pribadi, pabrik kacamata hitam titanium OEM, produksi kacamata titanium ODM, kacamata hitam titanium kothak alus khusus, produsen kacamata titanium"
 ---
 
 ## Fitur

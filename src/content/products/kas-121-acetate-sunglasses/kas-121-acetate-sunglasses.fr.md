@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Lunettes de Soleil en Acétate Vintage Classiques | Fournisseur Personnalisé"
-seoDescription: "Élevez votre marque de luxe avec nos lunettes de soleil en acétate Mazzucchelli premium d'inspiration vintage. Nous offrons une personnalisation complète OEM/ODM à un MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de luxe marque de distributeur, montures en acétate en gros, usine de lunettes en acétate en Chine, lunettes de soleil sur mesure OEM, fournisseur de lunettes pour designers indépendants, production de lunettes de soleil en Chine"
+seoTitle: "Fabricant OEM de lunettes de soleil rondes en acétate Mazzucchelli | KAS-121"
+seoDescription: "Lunettes de soleil rondes en acétate Mazzucchelli, verres compacts et pont large. Adaptez la face vintage et la teinte des verres en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil rondes en acétate, lunettes de soleil rondes vintage OEM, lunettes de soleil rondes en acétate marque propre, lunettes de soleil rondes en acétate Mazzucchelli, usine de lunettes de soleil en acétate sur mesure, développement de lunettes de soleil rondes OEM ODM, fabricant de lunettes de soleil sur mesure"
 ---
 
 ## Caractéristiques

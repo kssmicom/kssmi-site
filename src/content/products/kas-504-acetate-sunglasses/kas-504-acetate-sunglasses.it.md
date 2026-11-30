@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Occhiali da Sole Unisex in Acetato | Fornitore Custom"
-seoDescription: "Occhiali da sole in acetato premium Mazzucchelli, JIMEI, JINYU disponibili per personalizzazione OEM/ODM completa. Silhouette unisex per brand di moda. Da 300 MOQ."
-seoKeywords: "produttore occhiali da sole in acetato personalizzati, OEM occhiali acetato, fornitore private label occhiali da sole, occhiali acetato all'ingrosso Cina, fabbrica OEM occhiali da sole moda, occhiali unisex personalizzabili, produzione occhiali acetato su misura"
+seoTitle: "Produttore di occhiali da sole ovali sottili in acetato Mazzucchelli | KAS-504"
+seoDescription: "Occhiali da sole ovali slim in acetato Mazzucchelli, JIMEI o JINYU con lenti in nylon; adattiamo montatura e colori per private label. 300 paia/modello."
+seoKeywords: "occhiali da sole ovali slim in acetato Mazzucchelli, produttore di occhiali da sole ovali slim in acetato, fabbrica OEM di occhiali da sole in acetato su misura, sviluppo di occhiali da sole ovali private label, fornitore di occhiali da sole in acetato con lenti in nylon, produzione ODM di montature da sole in acetato, approvvigionamento di occhiali da sole ovali in acetato"
 ---
 
 ## Caratteristiche

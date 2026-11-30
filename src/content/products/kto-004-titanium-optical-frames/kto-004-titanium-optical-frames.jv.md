@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik KTO-004 Titanium & Asetat Mewah | Supplier Grosir"
-seoDescription: "Frame optik titanium lan asetat mewah kanthi plating ion lan engsel 3-barel. Kustomisasi OEM/ODM lengkap kanggo merek label pribadi kanthi MOQ 300 pcs."
-seoKeywords: "frame optik titanium, produsen frame optik, produsen kacamata China, merek kacamata mewah, frame optik label pribadi, produsen kacamata kustom, pabrik kacamata titanium"
+seoTitle: "Produsen Frame Optik Bunder Titanium lan Asetat Pesenan OEM | KTO-004"
+seoDescription: "Frame optik bunder saka titanium lan asetat kanthi ngarep asetat klasik; cocogake ambane ngarep, kecocokan, lan werna kanggo produksi merek dhewe; 300 pasang/model."
+seoKeywords: "frame optik bunder titanium lan asetat, produsen frame optik titanium pesenan, kacamata asetat merek dhewe, pangembangan frame optik OEM ODM, supplier frame optik titanium, produsen kacamata pesenan, pabrik frame optik asetat"
 ---
 
 ## Fitur

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận kim loại Unisex xa xỉ KMO-252 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Gọng kính cận kim loại xa xỉ KMO-252 hiệu suất cao với bản lề lò xo và tròng kính nylon. Tùy chỉnh OEM/ODM toàn diện cho các thương hiệu cao cấp với MOQ 300."
-seoKeywords: "nhà sản xuất gọng kính kim loại, kính mắt OEM tùy chỉnh, gọng kính thương hiệu riêng xa xỉ, nhà máy kính kim loại Trung Quốc, bán buôn gọng kính cận unisex, nhà cung cấp kính mắt cao cấp, kính kim loại có thể tùy chỉnh, sản xuất kính mắt theo yêu cầu"
+seoTitle: "Nhà máy OEM gọng kính kim loại tròn mảnh nhãn hiệu riêng | KMO-252"
+seoDescription: "Gọng kính cận kim loại tròn mảnh với viền nhẹ và càng kính tối giản. Đưa dáng kính tối giản này vào sản xuất OEM hoặc ODM từ 300 cặp/mẫu."
+seoKeywords: "gọng kính kim loại tròn mảnh, nhà sản xuất gọng kính kim loại theo yêu cầu, gọng kính nhãn hiệu riêng, gọng kính OEM ODM, nhà cung cấp kính kim loại tròn tối giản, nhà máy kính theo yêu cầu, nhà cung cấp gọng kim loại viền mảnh"
 ---
 
 ## Đặc điểm

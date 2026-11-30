@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Cesur Lüks Asetat Güneş Gözlüğü | Özel Tedarikçi"
-seoDescription: "Cesur asetat güneş gözlükleri için lider bir üretici ile ortak olun. 300 MOQ ile özel markalar için lüks OEM/ODM konusunda uzmanlaşmıştır. Özel logolar."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin premium gözlük fabrikası, özelleştirilebilir unisex güneş gözlüğü, ısmarlama gözlük üretimi, Çin gözlük tedarikçisi"
+seoTitle: "Mazzucchelli asetat sivri kedi gözü güneş gözlüğü OEM üreticisi | KAS-129"
+seoDescription: "Mazzucchelli asetattan, yukarı kıvrılan kaş hattına sahip sivri kedi gözü güneş gözlükleri; heykelsi ön yüz özel etiket üretimi için uyarlanır. 300 çift/model."
+seoKeywords: "Mazzucchelli kedi gözü asetat güneş gözlüğü, sivri kedi gözü güneş gözlüğü üreticisi, sivri kedi gözü asetat güneş gözlüğü OEM, özel asetat güneş gözlüğü fabrikası, özel etiket kedi gözü güneş gözlüğü ODM, asetat ön yüz tasarımı uyarlama, naylon lensli güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

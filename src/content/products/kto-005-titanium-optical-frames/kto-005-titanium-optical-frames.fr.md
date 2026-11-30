@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-005 Montures Optiques en Titane de Luxe | Fabricant sur Mesure"
-seoDescription: "Améliorez votre portefeuille de marque propre avec des montures optiques de luxe personnalisables en titane et en acétate. Support complet OEM/ODM avec MOQ 300 pour les marques mondiales."
-seoKeywords: "fabricant de montures optiques en titane, lunettes personnalisées en acétate et titane, montures optiques de marque propre de luxe, vente en gros de lunettes de luxe Chine, production de montures optiques sur mesure, usine de lunettes OEM Chine, fournisseur de montures optiques premium, montures en titane personnalisables"
+seoTitle: "Fabricant de Montures carrées flat-top sur mesure en acétate et titane OEM | KTO-005"
+seoDescription: "Montures optiques carrées flat-top en acétate et titane à dessus texturé ; développez la géométrie de face et les coloris pour une production OEM dès 300 paires/modèle."
+seoKeywords: "montures optiques carrées flat-top en titane, fabricant de montures en acétate et titane sur mesure, montures optiques carrées en marque propre, développement de montures optiques OEM ODM, fournisseur de montures optiques en acétate et titane, fabricant de lunettes sur mesure, usine de montures optiques en acétate"
 ---
 
 ## Caractéristiques

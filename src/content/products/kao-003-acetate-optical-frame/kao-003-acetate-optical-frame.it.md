@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Montature in acetato zebra/tartaruga | Fabbrica su misura"
-seoDescription: "Montature da vista in acetato Mazzucchelli zebra o tartarugato con cerniere a 7 snodi. Colori e loghi metallici su misura OEM/ODM; minimo 300 paia/modello."
-seoKeywords: "produttore di montature ottiche in acetato zebrato, montature ottiche OEM personalizzate tartarugate, occhiali in acetato Mazzucchelli a motivi in Cina, montature ottiche di design private label, ingrosso occhiali in acetato per boutique, occhiali da vista con logo metallico personalizzato, montature ottiche con cerniere rivettate, fabbrica cinese di montature ottiche in acetato"
+seoTitle: "Fabbrica OEM montature in acetato flat-top su misura | KAO-003"
+seoDescription: "Produzione OEM su misura di montature flat-top a bordo spesso in acetato Mazzucchelli, personalizzate secondo le tue esigenze di design e marchio; 300 paia/modello."
+seoKeywords: "produttore di montature in acetato su misura, montature per occhiali flat-top, fabbrica OEM di montature per occhiali, montature in acetato Mazzucchelli, montature ottiche a bordo spesso, produzione di montature a marchio privato, produzione di occhiali su misura, occhiali in acetato ODM"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Axetat Cổ Điển Retro KAS-305 | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat cổ điển retro KAS-305 có thể tùy chỉnh. Axetat Mazzucchelli cao cấp, MOQ 300 và hỗ trợ OEM/ODM."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, bán sỉ gọng kính axetat Mazzucchelli, sản xuất kính mắt Trung Quốc, kính mát nhãn hiệu riêng xa xỉ, kính mắt axetat có thể tùy chỉnh, xưởng kính tùy chỉnh Trung Quốc, nhà sản xuất kính mát theo yêu cầu"
+seoTitle: "Xưởng OEM kính mát axetat mắt mèo nhãn hiệu riêng | KAS-305"
+seoDescription: "Kính mát axetat mắt mèo với góc ngoài vểnh lên bằng axetat Mazzucchelli. Phát triển dáng retro và tông tròng cho nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat mắt mèo theo yêu cầu, kính mát axetat mắt mèo OEM ODM, kính mát mắt mèo axetat nhãn hiệu riêng, xưởng kính mát axetat Mazzucchelli, nhà cung cấp kính mát axetat mắt mèo, kính mát mắt mèo tròng nylon OEM, nhà sản xuất kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

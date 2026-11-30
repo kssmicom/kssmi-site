@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Klasik Unisex Metal Güneş Gözlüğü | Özel Üretici"
-seoDescription: "İyon kaplamalı, özelleştirilebilir naylon lensli ve 2+1 varil menteşeli birinci sınıf metal güneş gözlüğü. Eksiksiz OEM/ODM ve 300 MOQ ile lüks markalar için tasarlandı."
-seoKeywords: "özelleştirilebilir metal güneş gözlüğü, metal güneş gözlüğü üreticisi, toptan metal gözlük, lüks özel marka gözlük, Çin metal güneş gözlüğü fabrikası, özel OEM güneş gözlüğü, ısmarlama gözlük üretimi, iyon kaplama güneş gözlüğü tedarikçisi"
+seoTitle: "Özel Üretim Oval Metal Güneş Gözlüğü OEM/ODM Üreticisi | KMS-505"
+seoDescription: "Klasik oval metal güneş gözlükleri; ince iyon kaplama çerçeve ve renkli naylon lensler. OEM veya özel etiket üretimi için rengi belirleyin; 300 çift/model."
+seoKeywords: "özel üretim oval metal güneş gözlüğü, metal güneş gözlüğü üreticisi, özel etiket oval güneş gözlüğü, OEM ODM metal güneş gözlüğü fabrikası, iyon kaplama metal çerçeve tedarikçisi, özel gözlük üreticisi, oval güneş gözlüğü OEM fabrikası"
 ---
 
 ## Özellikler

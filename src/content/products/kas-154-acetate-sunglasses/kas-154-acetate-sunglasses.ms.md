@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Klasik Mewah KAS-154 | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat KAS-154 yang boleh disesuaikan. Bahan Mazzucchelli premium, engsel rivet 4+3, 300 MOQ. Sokongan OEM/ODM."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear label peribadi mewah, kilang eyewear asetat China, pengeluaran cermin mata hitam tempahan, pembekal eyewear premium China, cermin mata hitam unisex boleh suai, pengilang eyewear butik"
+seoTitle: "Pengilang OEM cermin mata hitam bulat daripada asetat Mazzucchelli | KAS-154"
+seoDescription: "Cermin mata hitam asetat bulat daripada asetat Mazzucchelli, dikeluarkan di bawah label peribadi anda dengan hadapan bulat klasik dan tangkai asetat, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat bulat, cermin mata hitam asetat bulat OEM tersuai, cermin mata hitam bulat label peribadi, kilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam asetat bulat klasik, pembangunan reka bentuk cermin mata hitam asetat, pembekal cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Cermin Mata Hitam Asetat Premium Bergaya | Pengilang OEM"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat Mazzucchelli premium. Menawarkan penyesuaian OEM/ODM penuh dan 300 MOQ yang boleh dipercayai untuk jenama global."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam oem tersuai, cermin mata label peribadi premium, bingkai asetat borong, kilang cermin mata cina, pembekal cermin mata hitam disesuaikan, pembuatan cermin mata butik, pengeluaran cermin mata hitam yang dipesan lebih dahulu"
+seoTitle: "Pengilang OEM Cermin Mata Hitam Cat-Eye Ramping asetat | KAS-503"
+seoDescription: "Cermin mata hitam cat-eye ramping daripada asetat Mazzucchelli dengan kanta nilon; profil menaik dan kemasan tortoise disesuaikan, 300 pasang/model MOQ."
+seoKeywords: "cermin mata hitam cat-eye ramping asetat Mazzucchelli, pengilang cermin mata hitam cat-eye ramping, cermin mata hitam cat-eye asetat tersuai OEM, pembangunan cermin mata hitam cat-eye label peribadi, pembekal cermin mata hitam cat-eye kanta nilon, kilang bingkai cermin mata hitam asetat ODM, perolehan cermin mata hitam cat-eye asetat"
 ---
 
 ## Ciri-ciri Utama

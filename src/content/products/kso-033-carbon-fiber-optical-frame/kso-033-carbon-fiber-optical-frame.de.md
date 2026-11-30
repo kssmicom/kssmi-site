@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-033 Luxus-Carbon-Brillengestelle | Großhandel Lieferant"
-seoDescription: "KSO-033 Luxus-Carbonfaser-Brillengestelle mit Titanbügeln für Brillenmarken. Hochleistungs-OEM/ODM-Fertigung mit 200 MOQ und CNC-Präzision."
-seoKeywords: "Kohlefaser Brillengestelle Hersteller, maßgeschneiderte Titanbrillen China, Großhandel Luxus-Brillengestelle, Eigenmarken Carbon-Brillen, OEM Brillenfabrik, CNC Brillengestell Hersteller, Exportqualität Brillenlieferant, professioneller Brillen OEM"
+seoTitle: "OEM-Fabrik für schlanke runde Carbonfaser-Brillenfassungen | KSO-033"
+seoDescription: "Schlank runde Brillenfassungen aus Carbonfaser mit Titanbügeln. ODM-Anpassung von Rand und Finish für Private Label ab 200 Paar/Modell."
+seoKeywords: "schlank runde Carbonfaser-Brillenfassungen, Hersteller optischer Brillen aus Carbonfaser, individuelle schmale Brillen, Brillenfassungen Private Label, ODM-Entwicklung von Carbonfaser-Brillenfassungen, OEM-Fabrik für Brillenfassungen, Carbonfaser-Brillenfassungen mit Titanbügeln"
 ---
 
 ## Eigenschaften

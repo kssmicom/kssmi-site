@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-348 Klassische Retro Acetat-Korrekturfassungen | Maßlieferant"
-seoDescription: "Werten Sie Ihre Optikkette mit KAO-348 Premium-Mazzucchelli-Acetatfassungen auf. Wir bieten volle OEM/ODM-Individualisierung ab 300 MOQ."
-seoKeywords: "hersteller von acetat-korrekturfassungen, oem-brillen nach maß, luxus-eigenmarkenbrillen, großhandel maßgeschneiderte acetatfassungen"
+seoTitle: "OEM/ODM-Hersteller kräftiger rechteckiger Acetat-Brillen | KAO-348"
+seoDescription: "Rechteckige Brillen aus Mazzucchelli-Acetat mit gerader Oberkante in Schwarz oder Schildpatt. Passform und Frontprofil für OEM/ODM anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Brillen aus Mazzucchelli-Acetat, kräftige rechteckige Acetat-Brillen OEM, Fabrik für dickrandige Brillenfassungen nach Maß, optische Brillen aus Acetat Private Label ODM, Entwicklung von Acetat-Brillen mit gerader Oberkante, Passformanpassung breiter Acetat-Brillen, Lieferant von Mazzucchelli-Acetat-Brillen"
 ---
 
 ## Eigenschaften

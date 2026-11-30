@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-134 Luxury Fashion Men's Metal Sunglasses | Production Partner"
-seoDescription: "Partner with a premier custom manufacturer for KMS-134 luxury metal sunglasses. Structural double bridge design, 300 MOQ, and full OEM/ODM service available."
-seoKeywords: "metal sunglasses manufacturer, custom OEM metal eyewear, luxury private label sunglasses, wholesale metal frames China, premium men's sunglasses factory, bespoke metal eyewear production, Chinese sunglasses supplier, customizable double bridge sunglasses"
+seoTitle: "Custom Square Aviator Metal Sunglasses Manufacturer | KMS-134"
+seoDescription: "Square aviator lenses set in a wide double-bridge metal frame; adapt the frame width, metal finish and lens tint for private label. MOQ 300 pairs/model."
+seoKeywords: "square aviator metal sunglasses, custom aviator sunglasses manufacturer, double bridge aviator sunglasses OEM, private label metal aviator sunglasses, metal aviator sunglasses factory, nylon lens sunglasses manufacturer, OEM ODM sunglasses production"
 ---
 
 ## Technical Features

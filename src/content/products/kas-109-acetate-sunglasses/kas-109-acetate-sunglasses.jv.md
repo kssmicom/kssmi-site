@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-109 Kacamata Hitam Asetat Vintage Kendel | Mitra Produksi"
-seoDescription: "Tambah koleksi mewah sampeyan kanthi kacamata hitam asetat vintage kendel KAS-109. Frame Mazzucchelli premium kanthi engsel 3+2, MOQ 300, lan layanan OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat premium, pabrik eyewear OEM kustom, supplier kacamata asetat China, kacamata hitam label pribadi mewah, grosir kacamata hitam vintage kendel, produksi eyewear fesyen kustomisasi, kacamata asetat Mazzucchelli China, kacamata hitam pesanan khusus kanggo merek mewah"
+seoTitle: "Pabrik OEM/ODM Kacamata Hitam Asetat Bunder Pesenan | KAS-109"
+seoDescription: "Kacamata hitam bunder kanthi rim kandel lan pojok njaba munggah saka asetat Mazzucchelli; pewarnaan lensa nilon kustom kanggo label pribadi, 300 pasang/model."
+seoKeywords: "pabrikan kacamata hitam asetat Mazzucchelli, kacamata hitam bunder asetat OEM, kacamata hitam bunder asetat label pribadi, kacamata hitam lensa nilon kanthi werna kustom, pabrik kacamata hitam OEM, pemasok kacamata asetat rim kandel, pabrikan kacamata hitam asetat kustom"
 ---
 
 ## Fitur

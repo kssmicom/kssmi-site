@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-318 Retro Klassik Acetat-Brillenfassungen | Custom-Fabrik"
-seoDescription: "Partner eines führenden Herstellers für KAO-318 Retro Klassik Acetat-Brillenfassungen. Mit Premium Mazzucchelli Acetat & 4+3 Scharnieren. OEM/ODM mit 300 Stk. MOQ."
-seoKeywords: "Acetat-Rahmen Hersteller, individuelle Brillenfassungen, Boutique Brillen-Designer, Eigenmarken-Brillen, Brillenfabrik China, maßgeschneiderte Acetat-Rahmen, Großhandel Brillenfassungen, OEM ODM Brillenlieferant"
+seoTitle: "OEM-Hersteller geometrischer Acetatfassungen nach Maß | KAO-318"
+seoDescription: "Kompakte geometrische Brillenfassungen aus Acetat von Mazzucchelli, JIMEI oder JINYU; Maße und Farben für OEM- oder ODM-Entwicklung anpassen, 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat-Brillenfassungen, Hersteller von geometrischen Acetatfassungen, geometrische Acetat-Brillenfassungen OEM, kleine Acetatfassungen als Eigenmarke, Acetat-Brillenfabrik, individuelle geometrische Brillenfassungen, ODM-Entwicklung von Acetatbrillen"
 ---
 
 ## Eigenschaften

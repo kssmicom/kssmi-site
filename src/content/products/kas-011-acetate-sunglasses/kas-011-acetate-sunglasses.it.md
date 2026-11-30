@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato di Lusso KAS-011 | Produttore su Misura"
-seoDescription: "Collabora con una fabbrica di produzione leader per occhiali da sole in acetato di lusso KAS-011. Offriamo personalizzazione OEM/ODM completa con MOQ di 300 per marchi di fascia alta."
-seoKeywords: "produttore occhiali da sole in acetato KAS-011, occhiali di lusso personalizzati OEM, montature in acetato Mazzucchelli premium, occhiali da sole di design all'ingrosso Cina, produzione occhiali su misura, fornitore occhiali per etichette boutique, fabbrica occhiali unisex personalizzabili, produzione ottica di fascia alta"
+seoTitle: "Produttore di occhiali da sole ovali su misura | KAS-011"
+seoDescription: "Occhiali da sole ovali con cerchi sottili e aste in acetato Mazzucchelli. Specifica colori dell’acetato e tinta delle lenti in nylon per OEM private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole ovali con aste in acetato OEM, fabbrica di occhiali da sole ovali private label, fornitore di occhiali da sole ovali su misura, sviluppo OEM di occhiali da sole ovali, occhiali da sole in acetato Mazzucchelli ODM, produzione di occhiali da sole ovali"
 ---
 
 ## Caratteristiche

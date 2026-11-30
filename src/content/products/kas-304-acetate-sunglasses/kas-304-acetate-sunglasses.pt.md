@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Óculos de Sol em Acetato Retro Fashion | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol em acetato retro KAS-304 personalizáveis. Com acetato Mazzucchelli e MOQ de 300 para marcas de moda globais."
-seoKeywords: "fabricante de óculos de acetato KAS-304, óculos de acetato personalizados OEM, fábrica de óculos de marca própria de luxo, armações de acetato premium chinesas, fornecedor de óculos de moda retrô, produção de óculos sob medida China, óculos de sol de acetato unissex no atacado, parceiro de óculos de moda personalizável"
+seoTitle: "Fabricante OEM de óculos de sol quadrados retrô de acetato sob medida | KAS-304"
+seoDescription: "Óculos de sol de acetato quadrados retrô com cantos suaves em Mazzucchelli. Escolha a sua placa de acetato e ajuste as medidas da armação para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato quadrados sob medida, óculos de sol de acetato retrô OEM ODM, fábrica de óculos de sol de acetato para marca própria, fornecedor de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol de acetato quadrados retrô, óculos de sol de acetato com cantos suaves OEM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características

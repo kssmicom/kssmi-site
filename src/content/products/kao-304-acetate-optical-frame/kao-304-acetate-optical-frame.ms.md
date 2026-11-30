@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Bingkai Optik Asetat Berjalur | Pengeluar Tersuai"
-seoDescription: "Dapatkan bingkai optik asetat Mazzucchelli berjalur dengan engsel 7 ruas dan saiz 48-22-145 mm. Dimensi dan logo logam tersuai OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat berjalur, cermin mata optik dengan logo logam tersuai, bingkai asetat Mazzucchelli OEM di China, borong bingkai optik corak tortoiseshell, bingkai label peribadi untuk rumah fesyen, cermin mata asetat dengan dimensi tersuai, pembekal bingkai optik dengan engsel rivet, bingkai optik ODM untuk rangkaian runcit"
+seoTitle: "Kilang OEM Bingkai Asetat Segi Empat Label Peribadi | KAO-304"
+seoDescription: "Bingkai optik segi empat lembut dengan kanta lebar dan tangkai asetat berjalur. Kembangkan warna dan dimensi bingkai untuk label peribadi; 300 pasang/model."
+seoKeywords: "bingkai optik asetat segi empat, pengeluar bingkai asetat label peribadi, bingkai optik OEM ODM, bingkai asetat Mazzucchelli, bingkai segi empat kanta lebar, pengeluar cermin mata tersuai, pembangunan bingkai asetat"
 ---
 
 ## Ciri-ciri Utama

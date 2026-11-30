@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Trendige Metall-Brillenfassungen | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den anpassbaren KMO-251 Metallbrillenfassungen. Wir bieten Premium OEM/ODM Produktion für hochwertige Optikerketten. 300 MOQ."
-seoKeywords: "hersteller metall brillenfassungen, individuelle oem brillen, luxus eigenmarken fassungen, großhandel optische brillen, chinesische brillenfabrik, maßgeschneiderte metallfassungen, lieferant premium brillenfassungen"
+seoTitle: "Hersteller Runder Metallfassungen mit Farbblock nach Maß | KMO-251"
+seoDescription: "Runde Metallfassungen mit Farbblock, segmentierten Rändern und schlanken Bügeln. Passen Sie die Segmentfarben an Ihre Eigenmarke an; 300 Paar/Modell."
+seoKeywords: "runde Metallfassungen mit Farbblock, Hersteller individueller Metallfassungen, Metallfassungen für Eigenmarken, metallene Brillen OEM ODM, Brillen mit segmentierten Rändern, Hersteller individueller Brillen, Fabrik für Metallfassungen mit Farbblock"
 ---
 
 ## Eigenschaften

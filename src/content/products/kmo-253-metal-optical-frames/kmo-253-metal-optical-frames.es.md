@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Metal Unisex de Lujo KMO-253 | Proveedor Mayorista"
-seoDescription: "Asóciese con una fábrica de gafas china líder para producir monturas ópticas de metal de lujo a medida. Ofrecemos personalización OEM y ODM completa a partir de 300 MOQ."
-seoKeywords: "fábrica de monturas ópticas de metal, gafas OEM personalizadas, gafas de lujo a medida, monturas de metal al por mayor, fabricante de gafas chino, gafas de marca propia premium, producción de monturas ópticas personalizadas"
+seoTitle: "Fábrica de Monturas Ópticas Metálicas Redondas Bicolor a medida | KMO-253"
+seoDescription: "Monturas metálicas redondas bicolor: frente azul marino, varillas naranjas y aro plano texturizado. Desarrolla acabado y colores en OEM con mínimo de 300 pares/modelo."
+seoKeywords: "monturas ópticas metálicas redondas bicolor, fabricante de monturas metálicas personalizadas, monturas ópticas metálicas de marca propia, monturas ópticas metálicas OEM ODM, gafas redondas de aro plano, fábrica de monturas ópticas personalizadas, proveedor de monturas metálicas redondas"
 ---
 ## Características
 - **Construcción de Metal Premium:** Marco y varillas de metal de alta calidad que proporcionan integridad estructural y una estética de lujo refinada.

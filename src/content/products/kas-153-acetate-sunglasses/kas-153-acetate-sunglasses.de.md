@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-153 Klassische Luxus-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Premium-Mazzucchelli-Acetatrahmen mit 3+2 Nietenscharnieren für luxuriöse Haltbarkeit. Vollständige OEM/ODM-Anpassung mit 300 MOQ für globale Modehäuser."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Luxus-Eigenmarken-Brillen, Großhandel Acetat-Rahmen, chinesische Brillenfabrik, Brillenproduktion China, maßgeschneiderte Brillenproduktion, Premium-Brillenlieferant"
+seoTitle: "OEM-Fabrik für Acetat-Sonnenbrillen mit dicker Fassung nach Maß | KAS-153"
+seoDescription: "Rechteckige Acetat-Sonnenbrillen mit dicker Fassung aus Mazzucchelli-Acetat, nach Ihrer OEM-Spezifikation mit kräftiger Front und Bügeln gefertigt, 300 Paar/Modell."
+seoKeywords: "Hersteller von Acetat-Sonnenbrillen mit dicker Fassung, Fabrik für Acetat-Sonnenbrillen nach Maß, kräftige Acetat-Sonnenbrillen OEM, Acetat-Sonnenbrillen dicke Fassung Eigenmarke, Lieferant von Sonnenbrillen aus Mazzucchelli-Acetat, Acetat-Sonnenbrillen ODM-Gestaltung, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

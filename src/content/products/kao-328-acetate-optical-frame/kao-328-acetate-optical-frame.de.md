@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Unisex Retro Acetat-Optikbrille | Großhandelslieferant"
-seoDescription: "Premium-Optikbrillen aus Mazzucchelli-Acetat mit maßgeschneiderten 3+2-Scharnieren. Nutzen Sie unseren OEM/ODM-Großhandelsservice zur individuellen Anpassung Ihrer Brillenmarke. Mindestbestellmenge 300 Stk."
-seoKeywords: "hersteller optischer acetatbrillen, maßgeschneiderte OEM brillenfabrik, luxus eigenmarken-brillen, großhandel optische acetatbrillen, maßgeschneiderte brillenproduktion in china, premium anbieter optischer brillen, individualisierbare acetatbrillen, unabhängiger designer brillen-OEM"
+seoTitle: "OEM-Hersteller rechteckiger optischer Acetatfassungen | KAO-328"
+seoDescription: "Rechteckige Brillenfassungen aus Mazzucchelli-Acetat mit gerader Oberlinie. Die schwarze und blaue Variante sowie die Breite in OEM/ODM anpassen; 300 Paar/Modell."
+seoKeywords: "rechteckige Acetat-Brillenfassungen, Lieferant von Mazzucchelli-Acetatfassungen, Hersteller rechteckiger Fassungen nach Maß, Private-Label-Acetatfassungen ODM, schwarze und blaue Acetatfassungen, Fabrik für optische Acetatfassungen, Entwicklung rechteckiger Fassungen"
 ---
 
 ## Eigenschaften

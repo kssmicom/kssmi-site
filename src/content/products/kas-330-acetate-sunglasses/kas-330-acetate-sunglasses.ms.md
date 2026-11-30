@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat KAS-330 Berani Unik Unisex | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan rakan pengeluaran terkemuka untuk cermin mata hitam asetat KAS-330 yang berani. Kualiti Mazzucchelli premium, penyesuaian OEM/ODM penuh dengan MOQ 300 unit."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, label peribadi eyewear mewah, bingkai asetat borong, kilang eyewear asetat China, cermin mata fesyen unisex OEM, pengeluaran eyewear tempahan, pembekal cermin mata premium China"
+seoTitle: "Pengeluar Cermin Mata Hitam Asetat Segi Empat Berani Tersuai | KAS-330"
+seoDescription: "Cermin mata hitam segi empat berani daripada asetat Mazzucchelli, disesuaikan melalui ODM kepada warna jenama dan perkadaran bingkai anda, dengan 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat berani Mazzucchelli, cermin mata hitam asetat segi empat berani tersuai, pengeluar cermin mata hitam asetat label peribadi, kilang ODM cermin mata hitam berani, kanta cermin mata hitam nilon tersuai, pembekal OEM cermin mata asetat, pembangunan cermin mata asetat OEM"
 ---
 
 ## Ciri-ciri Utama

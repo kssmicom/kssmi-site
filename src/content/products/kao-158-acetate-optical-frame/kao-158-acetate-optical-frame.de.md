@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Unisex-Acetat-Brillenfassungen | Großhandelsfabrik"
-seoDescription: "Unisex-Mazzucchelli-Acetatfassungen in Schwarz, Rot oder Grün mit genieteten 5-teiligen Scharnieren. OEM/ODM-Farben und Logo-Prägung; 300 Paar/Modell."
-seoKeywords: "Hersteller von Unisex-Acetat-Brillenfassungen, schwarze OEM-Mazzucchelli-Acetatfassungen, Korrektionsfassungen in individuellen Farben aus China, Eigenmarken-Brillenfassungen für Boutiquen, Großhandel für rote und grüne Acetat-Fassungen, Brillenfassungen mit individuell geprägtem Logo, Acetat-Brillen mit mehrteiligen Scharnieren, Fassungszulieferer für Luxusoptikketten"
+seoTitle: "Hersteller dicker Acetatfassungen nach Maß | KAO-158"
+seoDescription: "Rechteckige Dickrand-Brillenfassungen aus transluzentem Mazzucchelli-Acetat. Passen Sie die markante Frontproportion für Private-Label-OEM-Produktion an; 300 Paar/Modell."
+seoKeywords: "dicke Acetat-Brillenfassungen, Brillenhersteller nach Maß, optische Fassungen OEM ODM, Private-Label-Acetatbrillen, Mazzucchelli-Acetatfassungen, rechteckige Fassungen mit dickem Rand, Hersteller von Acetatfassungen nach Maß"
 ---
 
 ## Eigenschaften

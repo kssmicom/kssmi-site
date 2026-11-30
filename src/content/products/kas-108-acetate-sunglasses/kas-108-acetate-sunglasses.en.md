@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-108 Bold Vintage Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable KAS-108 vintage acetate sunglasses. Premium Mazzucchelli frames, 300 MOQ, and full OEM/ODM support."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, premium private label eyewear, wholesale acetate frames, Chinese eyewear factory, vintage sunglasses OEM, customizable acetate eyewear, luxury eyewear production partner"
+seoTitle: "Private Label Square Acetate Sunglasses Manufacturer | KAS-108"
+seoDescription: "Wide square Mazzucchelli acetate sunglasses with stepped outer corners in translucent olive; ODM frame adaptation and nylon lens selection, 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, square acetate sunglasses OEM, private label acetate sunglasses, translucent acetate sunglasses supplier, OEM sunglasses factory, custom acetate eyewear manufacturer, ODM sunglasses development"
 ---
 
 ## Technical Features

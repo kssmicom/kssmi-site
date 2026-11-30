@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique Rétro Classique en Acétate KAO-339 | Fournisseur Sur Mesure"
-seoDescription: "Montures optiques rétro en acétate haut de gamme conçues pour le branding personnalisé. Fabriquées en acétate Mazzucchelli, MOQ de 300 pièces et fabrication B2B OEM/ODM."
-seoKeywords: "fabricant de montures optiques en acétate, lunettes en acétate personnalisables, montures optiques rétro en gros, fournisseur de lunettes de marque de distributeur, usine de montures optiques en Chine, lunettes en acétate Mazzucchelli, production de lunettes sur mesure, fournisseur de lunettes personnalisées en Chine"
+seoTitle: "Fabricant OEM de montures carrées douces en acétate sur mesure | KAO-339"
+seoDescription: "Montures carrées douces en acétate à cercles épais et bord inférieur arrondi. Développez proportions et teinte pour vos programmes ODM; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate carrées douces sur mesure, montures carrées à cercles épais OEM, montures en acétate marque privée, fournisseur de lunettes havane de forme carrée douce, personnalisation des mesures de montures en acétate, développement de lunettes carrées en acétate"
 ---
 
 ## Caractéristiques

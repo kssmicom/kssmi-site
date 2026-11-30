@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-018 Luxury Acetate & Titanium Sunglasses | Custom Factory"
-seoDescription: "Elevate your private label portfolio with customizable premium acetate and titanium sunglasses. We specialize in OEM/ODM bespoke production with a 300 MOQ."
-seoKeywords: "acetate titanium sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Chinese premium eyewear factory, bespoke sunglasses production, wholesale eyewear supplier China, premium brands eyewear OEM"
+seoTitle: "Custom Flat-Top Acetate & Titanium Sunglasses Factory | KJS-018"
+seoDescription: "Flat-top square acetate frame with titanium temples; adapt the rim profile and temple fit under your own label. OEM and ODM production from 300 pairs/model."
+seoKeywords: "flat-top acetate titanium sunglasses, custom titanium sunglasses manufacturer, acetate and titanium sunglasses OEM, private label flat-top sunglasses, acetate sunglasses factory, OEM ODM sunglasses production, titanium temple sunglasses sourcing"
 ---
 
 ## Technical Features

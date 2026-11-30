@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Óculos de Sol de Luxo em Acetato | Fabricante Sob Encomenda"
-seoDescription: "Seja parceiro de um fabricante personalizado de primeira linha para os óculos de sol de luxo em acetato KAS-017. Oferecemos personalização OEM/ODM completa para marcas de alto padrão com um MOQ de 300."
-seoKeywords: "óculos de sol de luxo em acetato, fabricante de óculos personalizados, armações de acetato sob medida, fábrica de óculos de sol na China, óculos de marca própria, OEM de óculos de sol premium, óculos de sol unissex personalizáveis, produção chinesa de óculos em acetato"
+seoTitle: "Fábrica OEM de óculos de sol oversize de acetato Mazzucchelli | KAS-017"
+seoDescription: "Óculos de sol oversize de armação grossa em acetato Mazzucchelli: desenvolva uma frente ampla na sua cor de acetato e tom de lente para marca própria. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol oversize em acetato OEM, fábrica de óculos de sol amplos em acetato, óculos de sol oversize marca própria ODM, fornecedor de óculos de sol oversize sob medida, desenvolvimento de óculos de sol oversize, produção de óculos de sol em acetato de armação grossa"
 ---
 
 ## Características

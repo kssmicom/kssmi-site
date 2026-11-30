@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Gri Unisex Asetat Optik Çerçeveler | OEM/ODM"
-seoDescription: "46-23-145 mm Mazzucchelli asetat çerçeveler 7 boğumlu menteşeleri entegre burun pedleriyle birleştirir. OEM/ODM özel ölçüler ve lazer logolar; 300 çift/model."
-seoKeywords: "gri unisex asetat optik çerçeve üreticisi, OEM Mazzucchelli asetat optik çerçeveler, Çin özel optik çerçeve fabrikası, moda tasarımcıları için özel markalı çerçeveler, zeytin rengi asetat gözlük toptan satışı, özel lazer logolu optik çerçeveler, ODM asetat çerçeve ölçülendirme, perçinli menteşeli gözlük tedarikçisi"
+seoTitle: "Özel Şeffaf Dikdörtgen Asetat Çerçeve Üreticisi | KAO-306"
+seoDescription: "Şeffaf dikdörtgen asetat optik çerçevelerin siparişe özel OEM/ODM üretimi. Ön çerçeve oranlarını ve renklerini tasarımınıza uyarlayın; 300 çift/model."
+seoKeywords: "şeffaf asetat optik çerçeveler, özel asetat çerçeve üreticisi, OEM ODM optik çerçeveler, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, dikdörtgen gözlük çerçevesi OEM, siparişe özel gözlük üreticisi"
 ---
 
 ## Özellikler

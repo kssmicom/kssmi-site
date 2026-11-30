@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-033 Luxus-Kohlefaser-Sonnenbrille | OEM-Hersteller"
-seoDescription: "Arbeiten Sie mit einem führenden chinesischen Hersteller für die KSS-033 Luxus-Kohlefaser-Sonnenbrille zusammen. Hochfeste Luftfahrtrahmen mit 200 MOQ und umfassenden globalen OEM/ODM-Services."
-seoKeywords: "Kohlefaser-Sonnenbrillen-Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Private-Label-Brillen China, Großhandel Kohlefaserrahmen, Luxus-Sonnenbrillen-Lieferant, hochfeste Brillenfabrik"
+seoTitle: "Fabrik für Quadratische Carbonfaser-Sonnenbrillen mit flacher Front, nach Maß | KSS-033"
+seoDescription: "Quadratische Sonnenbrillen aus Carbonfaser mit flacher Front; matte, glänzende oder Forged-Carbon-Oberflächen und Sitz für Private Label, 200 Paar/Modell je Stil."
+seoKeywords: "flache quadratische Sonnenbrillen aus Carbonfaser nach Maß, Hersteller flacher quadratischer Carbonfaser-Sonnenbrillen, Fabrik für Sonnenbrillen aus Carbonfaser, Private-Label-Sonnenbrillen mit flacher Front, OEM/ODM-Lieferant für Sonnenbrillen aus Carbonfaser, Entwicklung geschmiedeter Carbonsonnenbrillen, Hersteller von Carbonfaser-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

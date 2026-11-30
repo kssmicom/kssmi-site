@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Óculos de Sol de Luxo em Acetato | Parceiro de Produção"
-seoDescription: "Faça parceria com uma fábrica líder para os óculos de sol de luxo em acetato KAS-163. Acetato Mazzucchelli premium, dobradiças de rebite 3+2 e MOQ de 300 para OEM/ODM sob medida."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos personalizados KAS-163, fábrica de óculos de acetato na China, óculos de sol de marca própria de luxo, armações de acetato Mazzucchelli no atacado, parceiro de produção de óculos sob medida, fornecedor de óculos para marcas premium, óculos de sol de acetato personalizáveis China"
+seoTitle: "Fábrica OEM de óculos de sol gatinho de acetato para marca própria | KAS-163"
+seoDescription: "Óculos de sol gatinho com cantos elevados em acetato Mazzucchelli, desenvolvidos em ODM para programas de marca própria com frente alada, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol gatinho de acetato, óculos de sol gatinho de acetato OEM personalizados, óculos de sol gatinho de marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol gatinho, desenvolvimento de óculos de sol de acetato ODM, fabricante de óculos de sol de acetato personalizados"
 ---
 
 ## Características

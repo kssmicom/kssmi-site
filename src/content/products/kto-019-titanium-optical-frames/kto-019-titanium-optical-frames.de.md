@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Luxus Unisex Titan-Brillenfassungen | Maßgeschneiderte Fabrik"
-seoDescription: "Premium Unisex Titan-Brillenfassungen, entwickelt für Langlebigkeit und Komfort. Unsere Fabrik bietet volle OEM/ODM-Individualisierung mit einer Mindestbestellmenge von 300 Stück für Luxusmarken."
-seoKeywords: "Titan-Brillenfassungen, kundenspezifischer Brillenhersteller, Luxus-Eigenmarken-Brillen, OEM Titan-Rahmen-Fabrik, chinesische Brillenproduktion, Großhandel Brillenfassungen, maßgeschneiderte Brillen-Individualisierung, Lieferant für Premium-Markenbrillen"
+seoTitle: "Hersteller Runder Titan-Brillenfassungen mit Doppelsteg nach Maß | KTO-019"
+seoDescription: "Runde Brillenfassungen aus Titan mit Doppelsteg und farbigen Akzenten am Obersteg; Akzentfarbe und Oberfläche fürs Private Label anpassbar, ab 300 Paar/Modell."
+seoKeywords: "individuelle Brillenfassungen aus Titan, Hersteller runder Titanfassungen, Fabrik für Titanfassungen mit Doppelsteg, Brillenfassungen aus Titan als Private Label, Lieferant für Titanfassungen OEM/ODM, individuelle runde Brillenfassungen, Fertigung von Titanbrillen nach Maß"
 ---
 
 ## Eigenschaften

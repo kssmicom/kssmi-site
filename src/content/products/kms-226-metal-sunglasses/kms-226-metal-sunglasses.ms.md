@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Cermin Mata Hitam Logam Mewah | Pengeluar OEM"
-seoDescription: "Bermitra dengan pengeluar China terkemuka untuk cermin mata KMS-226 dengan penyaduran ion dan engsel presisi. Penyesuaian OEM/ODM penuh dari 300 unit."
-seoKeywords: "pengeluar cermin mata hitam logam, OEM cermin mata tersuai, label peribadi kacamata mewah, bingkai logam borong, kilang kacamata China, cermin mata logam boleh suai, pengeluaran atas tempahan, pembekal kacamata China"
+seoTitle: "OEM Kilang cermin mata hitam logam bulat label peribadi | KMS-226"
+seoDescription: "Cermin mata hitam logam bulat dengan bingkai nipis bersaduran ion dan kanta nilon. Dalam label peribadi, warna dan kanta ditetapkan setiap pesanan. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam, cermin mata hitam logam tersuai, pengeluar cermin mata hitam label peribadi, pengeluar cermin mata hitam tersuai, kilang cermin mata hitam logam bulat, pengeluar cermin mata label peribadi, pembuatan cermin mata OEM/ODM"
 ---
 
 ## Ciri-ciri Utama

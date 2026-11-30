@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Lunettes de Soleil en Acétate Mode Vibrantes | Usine Custom Chine"
-seoDescription: "Associez-vous à un fabricant leader pour les vibrantes lunettes de soleil en acétate KAS-123. Spécialistes en OEM/ODM pour les marques de luxe avec 300 MOQ et personnalisation complète."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes OEM personnalisées, lunettes de soleil marque de distributeur luxe, montures acétate en gros, usine de lunettes chinoise, lunettes de soleil mode vibrantes OEM, fournisseur lunettes premium, production lunettes de soleil Chine"
+seoTitle: "Usine OEM de lunettes de soleil carrées en acétate à dessus droit sur mesure | KAS-123"
+seoDescription: "Lunettes de soleil carrées en acétate Mazzucchelli, JIMEI ou JINYU à dessus droit. Développez la ligne supérieure carrée et choisissez la teinte des verres pour OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil carrées en acétate, usine de lunettes de soleil en acétate à dessus droit, lunettes de soleil en acétate marque propre OEM, fournisseur de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil carrées OEM ODM, développement de lunettes de soleil en acétate sur mesure, fabricant de lunettes de soleil sur mesure"
 ---
 
 ## Caractéristiques

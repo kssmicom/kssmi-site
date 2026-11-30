@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Retro Stylish Acetate Optical Frame | Custom Supplier"
-seoDescription: "Looking for bespoke eyewear? Our KAO-331 acetate optical frames feature Mazzucchelli, JIMEI, JINYU acetate, robust hinges, and full OEM/ODM customization. 300 MOQ."
-seoKeywords: "custom acetate optical frames, wholesale custom glasses, premium acetate eyewear manufacturer, private label optical frames, Chinese acetate eyewear factory, customizable retro glasses, boutique designer optical frames, China acetate frame supplier"
+seoTitle: "Custom Bold Rectangular Acetate Frames Manufacturer | KAO-331"
+seoDescription: "Bold rectangular Mazzucchelli acetate optical frames in black and honey. Develop the thick-rim proportions and honey colourway for OEM/ODM; 300 pairs/model."
+seoKeywords: "bold rectangular acetate optical frames, Mazzucchelli acetate eyeglass frames, custom acetate frames manufacturer, private label optical frames OEM, black and honey acetate frames, acetate eyewear factory, thick-rim frame development"
 ---
 
 ## Technical Features

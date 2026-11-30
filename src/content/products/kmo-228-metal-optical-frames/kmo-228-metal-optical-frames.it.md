@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Montature Ottiche Lusso in Acetato e Metallo | Produttore"
-seoDescription: "Montature ottiche premium in acetato e metallo con personalizzazione completa. Hardware con placcatura ionica e MOQ di 300 pezzi per modello per marchi di lusso."
-seoKeywords: "produttore montature ottiche acetato metallo, montature ottiche OEM personalizzate, produzione occhiali lusso private label, montature ibride metallo all'ingrosso, fabbrica occhiali premium cinese, montature ottiche personalizzabili Cina, produzione occhiali designer su misura, fornitore montature ottiche alta gamma"
+seoTitle: "Produttore di montature rotonde in acetato e metallo su misura | KMO-228"
+seoDescription: "Frontale rotondo in acetato, aste sottili in metallo dorato e finitura placcata a ioni. Sviluppa gamma colori e dimensioni su questo modello; 300 paia/modello."
+seoKeywords: "montature ottiche rotonde in acetato e metallo, produttore di montature in acetato su misura, montature ottiche private label, montature ottiche OEM ODM, montature con frontale in acetato e aste in metallo, produttore di occhiali su misura, fabbrica di montature ottiche con placcatura ionica"
 ---
 
 ## Caratteristiche Tecniche

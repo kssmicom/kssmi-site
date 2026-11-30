@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-124 Cesur Vintage Unisex Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KAS-124 vintage asetat güneş gözlükleri için lider bir fabrika ile ortaklık kurun. Lüks moda markaları için 300 adet MOQ ile tam OEM/ODM özelleştirme sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü fabrikası, lüks özel marka gözlük, vintage asetat çerçeve toptan, Çinli premium gözlük tedarikçisi, unisex asetat güneş gözlüğü üretimi, Çin yapımı ısmarlama gözlük üreticisi, özelleştirilebilir moda güneş gözlükleri"
+seoTitle: "Özel üretim kalın çerçeveli asetat güneş gözlüğü OEM üreticisi | KAS-124"
+seoDescription: "Derin çerçeveli Mazzucchelli asetat cesur dikdörtgen güneş gözlükleri. Çerçeve oranlarını ve cam tonunu OEM üretimi için uyarlayın; 300 çift/model."
+seoKeywords: "kalın çerçeveli asetat güneş gözlüğü üreticisi, dikdörtgen asetat güneş gözlüğü fabrikası, Mazzucchelli asetat güneş gözlüğü, dikdörtgen güneş gözlüğü özel etiket OEM, asetat güneş gözlüğü OEM ODM, özel üretim asetat güneş gözlüğü tedarikçisi, özel üretim güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

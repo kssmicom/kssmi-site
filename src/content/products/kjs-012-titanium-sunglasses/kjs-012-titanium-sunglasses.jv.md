@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Kacamata Hitam Titanium Mewah | Mitra Produksi Premium"
-seoDescription: "Ningkatake merek sampeyan nganggo kacamata hitam titanium ultra-ringan lan lensa nilon sing kuat. Kustomisasi OEM/ODM lengkap kasedhiya kanthi MOQ 300."
-seoKeywords: "produsen kacamata hitam titanium, kacamata hitam OEM kustom, kacamata label pribadi premium, grosir bingkai titanium, pabrik kacamata mewah Cina, pemasok kacamata hitam kustom, produksi kacamata premium, kacamata hitam titanium sing bisa disesuaikan"
+seoTitle: "Produsen OEM Kacamata Hitam Titanium Bar Ngarep miturut pesenan | KJS-012"
+seoDescription: "Kacamata hitam titanium persegi dawa kanthi bar ngarep amba lan bertekstur warna abu-abu gunmetal utawa selaka; ambane bar lan proporsi lensa dikembangake kanggo OEM, saka 300 pasang/model."
+seoKeywords: "kacamata hitam titanium bar ngarep persegi dawa, produsen kacamata hitam bar ngarep, kacamata hitam bar ngarep label pribadi OEM, pengembangan kacamata hitam bar ngarep, pabrik kacamata hitam titanium lensa nilon, pengadaan frame titanium bar ngarep, produksi OEM kacamata titanium"
 ---
 
 ## Fitur

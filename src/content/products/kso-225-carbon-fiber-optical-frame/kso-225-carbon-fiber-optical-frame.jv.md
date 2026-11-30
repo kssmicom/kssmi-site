@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Frame Optik Serat Karbon Serat Mahoni Mewah | OEM"
-seoDescription: "Mitra karo produsen Cina terkemuka kanggo frame optik serat karbon serat mahoni KSO-225. Layanan OEM/ODM ahli kanthi MOQ 200."
-seoKeywords: "produsen frame optik serat karbon, kacamata serat mahoni kustom, pabrik frame optik OEM Cina, grosir frame serat karbon mewah"
+seoTitle: "Pabrik OEM frame optik bunder serat karbon motif kayu kustom | KSO-225"
+seoDescription: "Frame optik bunder saka serat karbon kanthi ngarep motif kayu mahoni lan gagang titanium; cocogake finishing lan pas kanggo label pribadi, wiwit 200 pasang/model."
+seoKeywords: "frame optik bunder serat karbon, produsen frame serat karbon khusus, frame serat karbon motif kayu, pabrik frame optik gagang titanium, frame optik bunder label pribadi, pangembangan kacamata serat karbon OEM ODM, panyedhiya frame serat karbon mahoni"
 ---
 
 ## Fitur

@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Unisex Vintage Atrevidas KAS-124 | Fábrica Custom"
-seoDescription: "Asóciese con una fábrica líder para las gafas de sol de acetato vintage KAS-124. Ofrecemos personalización OEM/ODM completa con un MOQ de 300 unidades para marcas de moda de lujo."
-seoKeywords: "fabricante gafas de sol acetato, fábrica gafas sol OEM custom, gafas private label lujo, monturas acetato vintage mayorista, proveedor gafas premium chino, producción gafas acetato unisex, fabricante gafas a medida China, gafas moda personalizables"
+seoTitle: "Fabricante OEM de gafas de sol de acetato de montura gruesa a medida | KAS-124"
+seoDescription: "Gafas de sol rectangulares de acetato Mazzucchelli con montura profunda. Adapte las proporciones de la montura y el tono de lente para producción OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato con montura gruesa, fábrica de gafas de sol rectangulares de acetato, gafas de sol de acetato Mazzucchelli, gafas de sol rectangulares marca propia OEM, gafas de sol de acetato OEM ODM, proveedor de gafas de sol de acetato a medida, fabricante de gafas de sol a medida"
 ---
 
 ## Características

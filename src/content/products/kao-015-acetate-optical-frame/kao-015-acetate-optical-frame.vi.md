@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Gọng axetat trong suốt cao cấp | Cung cấp theo yêu cầu"
-seoDescription: "Gọng kính quang học axetat Mazzucchelli hoàn thiện thủ công, bản lề 5 chấu. Tùy chỉnh kích thước và logo kim loại qua OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat trong suốt cao cấp, gọng axetat Mazzucchelli OEM hoàn thiện thủ công, kính quang học với logo kim loại tùy chỉnh, nhà cung cấp gọng kính quang học axetat Trung Quốc, gọng kính nhãn hiệu riêng cho nhà thời trang, bán buôn gọng kính quang học bản lề nhiều chấu, gọng kính quang học ODM tùy chỉnh kích thước, gọng kính quang học theo yêu cầu cho chuỗi bán lẻ"
+seoTitle: "Nhà sản xuất gọng kính axetat flat-top theo yêu cầu | KAO-015"
+seoDescription: "Gọng kính quang học chữ nhật flat-top bằng axetat Mazzucchelli. Tùy chỉnh độ tương phản màu giữa mặt trước và càng kính cho nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat theo yêu cầu, gọng kính axetat flat-top, gọng kính chữ nhật OEM, kính axetat nhãn hiệu riêng, gọng axetat Mazzucchelli, nhà sản xuất kính mắt theo yêu cầu, gọng kính quang học OEM ODM"
 ---
 
 ## Đặc điểm

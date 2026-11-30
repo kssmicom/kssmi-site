@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Gọng kính quang học axetat cổ điển | Nhà máy OEM"
-seoDescription: "Gọng kính quang học axetat Mazzucchelli 53-18-140 mm có bản lề đinh tán 5 chấu và đệm mũi liền. Tùy chỉnh kích thước và khắc logo OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat cổ điển, gọng kính quang học axetat OEM tùy chỉnh kích thước, sản xuất gọng kính quang học tại Trung Quốc, gọng kính quang học nhãn hiệu riêng cho nhà thiết kế, bán buôn gọng axetat trong suốt và đỏ, kính với logo khắc tùy chỉnh, phát triển gọng kính quang học bản lề nhiều chấu, nhà cung cấp kính axetat Mazzucchelli"
+seoTitle: "Nhà sản xuất OEM/ODM kính axetat tròn theo yêu cầu | KAO-014"
+seoDescription: "Sản xuất OEM/ODM theo yêu cầu gọng kính quang học axetat tròn mảnh. Chỉ định vật liệu Mazzucchelli và kích thước gọng theo thiết kế; 300 cặp/mẫu thiết kế."
+seoKeywords: "nhà sản xuất kính mắt theo yêu cầu, gọng kính quang học OEM ODM, kính axetat tròn, nhà sản xuất gọng axetat Mazzucchelli, gọng kính thương hiệu riêng, sản xuất gọng axetat theo yêu cầu, gọng kính tròn mảnh, gọng kính quang học kích thước theo yêu cầu"
 ---
 
 ## Đặc điểm

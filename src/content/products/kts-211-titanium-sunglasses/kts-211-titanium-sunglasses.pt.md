@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Óculos de Sol em Titânio Únicos | Fabricante Sob Medida"
-seoDescription: "Seja parceiro de uma fábrica de óculos de sol em titânio premium para o modelo KTS-211. Oferecemos armações de grau aeroespacial, MOQ 300 e personalização OEM/ODM completa para marcas de lux."
-seoKeywords: "fabricante de óculos de sol em titânio, óculos OEM personalizados, óculos de sol luxury private label, fábrica chinesa de armações de titânio, produção de designers de óculos boutique, óculos de sol em titânio personalizáveis, fornecedor de óculos premium, fabricação de óculos na China"
+seoTitle: "Fábrica de Óculos de sol compactos em titânio sem aro ODM | KTS-211"
+seoDescription: "Óculos de sol compactos em titânio sem aro, com lentes finas e arredondadas. O desenvolvimento ODM adapta acabamento metálico e cor da lente à sua marca, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol de titânio sem aro, óculos de sol compactos sem aro OEM, fábrica de óculos de titânio personalizados, óculos de sol sem aro de marca própria, fabricante de óculos de sol ODM, fornecedor de óculos de sol de titânio"
 ---
 
 ## Características

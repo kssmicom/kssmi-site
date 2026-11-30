@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Bingkai Optik Asetat Mewah | Pengilang Tersuai"
-seoDescription: "Rakan kongsi dengan pengeluar cermin mata terkemuka untuk bingkai asetat Mazzucchelli yang mewah. Kami menawarkan penyesuaian OEM/ODM tersuai dan engsel rivet 3+2 pada MOQ 300."
-seoKeywords: "pengeluar bingkai optik asetat, kilang cermin mata OEM tersuai, cermin mata label peribadi mewah, bingkai optik asetat borong, pengeluaran cermin mata tersuai China, pembekal bingkai optik premium, cermin mata asetat yang boleh disesuaikan, cermin mata pereka bebas OEM"
+seoTitle: "Pengilang bingkai asetat segi empat tebal label peribadi | KAO-325"
+seoDescription: "Bingkai asetat Mazzucchelli segi empat tebal dengan rim tortoiseshell dan tangkai burgundy. Sesuaikan gabungan warna dan saiz bingkai; 300 pasang/model."
+seoKeywords: "pengilang bingkai optik asetat Mazzucchelli, bingkai asetat segi empat tebal tersuai, bingkai optik asetat tebal OEM, bingkai cermin mata label peribadi ODM, pembekal bingkai cermin mata asetat tortoiseshell, kilang saiz bingkai asetat tersuai, pembangunan cermin mata segi empat tebal"
 ---
 
 ## Ciri-ciri Utama

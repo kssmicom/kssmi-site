@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-012 Classic Luxury Carbon Fiber Sunglasses | OEM Manufacturer"
-seoDescription: "Partner with a premier Chinese manufacturer for KSS-012 luxury carbon fiber sunglasses. Custom CNC aerospace-grade eyewear with OEM/ODM services and 200 MOQ."
-seoKeywords: "carbon fiber sunglasses manufacturer, custom carbon fiber frames, luxury eyewear OEM China, wholesale carbon fiber sunglasses, CNC machined carbon fiber eyewear, private label luxury sunglasses, high strength-to-weight ratio frames, premium aerospace carbon fiber eyewear"
+seoTitle: "Private Label Flat-Top Carbon Fiber Sunglasses Factory | KSS-012"
+seoDescription: "Flat-top carbon fiber sunglasses with a bold upper rim and nylon lenses; develop your own weave finish and lens tint under private label; MOQ 200 pairs/model."
+seoKeywords: "flat-top carbon fiber sunglasses, custom flat top sunglasses manufacturer, carbon fiber browline sunglasses factory, nylon lens sunglasses ODM, private label flat-top sunglasses, OEM ODM carbon fiber eyewear development, deep brow carbon fiber sunglasses"
 ---
 
 ## Technical Features

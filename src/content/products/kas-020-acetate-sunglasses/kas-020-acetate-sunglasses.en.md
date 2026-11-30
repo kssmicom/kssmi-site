@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Unique Luxury Acetate Sunglasses | Production Partner"
-seoDescription: "Elevate your private label portfolio with customizable KAS-020 acetate sunglasses. Featuring premium Mazzucchelli frames and 300 MOQ for luxury eyewear brands."
-seoKeywords: "acetate sunglasses manufacturer, custom luxury eyewear OEM, premium Mazzucchelli frames, wholesale unisex sunglasses, China eyewear production factory, customizable fashion eyewear, bespoke acetate glasses supplier, private label sunglasses China"
+seoTitle: "Private Label Square Acetate Sunglasses Manufacturer | KAS-020"
+seoDescription: "Square Mazzucchelli acetate sunglasses with a compact front and nylon lenses. Adjust dimensions and lens tint for an OEM project; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate square sunglasses manufacturer, custom square acetate sunglasses, square sunglasses OEM factory, private label square acetate sunglasses, compact acetate sunglasses supplier, square sunglasses ODM development, private label acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

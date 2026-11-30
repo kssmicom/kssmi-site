@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-023 Luxus Titan-Brillenfassungen | OEM"
-seoDescription: "Premium-Titan-Brillenfassungen für Luxusmarken. Volle OEM/ODM-Individualisierung, 300 Stück MOQ und maßgeschneiderte Logo-Optionen für unabhängige Designer."
-seoKeywords: "Hersteller von Titan-Brillenfassungen, kundenspezifische OEM-Brillenfassungen, Luxus-Eigenmarken-Brillen, Großhandel mit Titan-Fassungen, chinesische Brillenfabrik, Lieferant für Premium-Brillen, Titan-Brillen OEM, maßgeschneiderte Fassungs-Individualisierung"
+seoTitle: "Hersteller Geometrischer Titan-Brillenfassungen nach Maß | KTO-023"
+seoDescription: "Sechseckige Brillenfassungen aus Titan mit geometrischen Ringen; Ringproportionen und Farbgebung für OEM-Projekte entwickelbar, mindestens 300 Paar/Modell."
+seoKeywords: "individuelle geometrische Brillenfassungen aus Titan, Hersteller geometrischer Titanfassungen, geometrische Brillenfassungen als Private Label, Lieferant für Titan-Brillenfassungen OEM/ODM, Fabrik für geometrische Titanbrillen, individuelle eckige Titanfassungen, Fertigung geometrischer Titanfassungen nach Maß"
 ---
 
 ## Eigenschaften

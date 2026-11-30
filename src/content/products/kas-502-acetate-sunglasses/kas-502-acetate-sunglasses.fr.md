@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Acétate Tendances KAS-502 | Usine Custom"
-seoDescription: "Élevez votre portefeuille de marque propre avec les lunettes de soleil en acétate personnalisables KAS-502. Montures Mazzucchelli premium, MOQ 300 et support OEM/ODM complet."
-seoKeywords: "fabricant lunettes acétate, lunettes OEM personnalisées, lunettes luxe marque propre, montures acétate gros, usine lunettes Chine, lunettes unisexe élégantes, production lunettes premium, lunettes acétate personnalisables"
+seoTitle: "Usine de lunettes de soleil ovales étroites en acétate pour marque propre | KAS-502"
+seoDescription: "Lunettes de soleil ovales en acétate Mazzucchelli avec verres nylon ; nous développons silhouette compacte et coloris rose ou havane, dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil ovales étroites en acétate Mazzucchelli, lunettes de soleil ovales étroites en acétate sur mesure, fabricant de lunettes de soleil en acétate en marque privée, développement OEM de lunettes de soleil en acétate, usine de lunettes de soleil à verres nylon, fournisseur de montures ovales compactes de soleil, approvisionnement en lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

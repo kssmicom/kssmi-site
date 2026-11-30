@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-023 Armações Ópticas de Titânio de Luxo | OEM"
-seoDescription: "Armações ópticas de titânio premium projetadas para marcas de lux. Personalização completa OEM/ODM, MOQ de 300 peças e opções de logotipo sob medida para designers independentes."
-seoKeywords: "fabricante de armações ópticas de titânio, armações ópticas OEM personalizadas, óculos de marca própria de luxo, atacado de armações de titânio, fábrica de óculos chinesa, fornecedor de óculos premium, OEM de óculos de titânio, personalização de armações sob medida"
+seoTitle: "Fabricante de Armações Geométricas de Titânio Sob Medida | KTO-023"
+seoDescription: "Armações ópticas geométricas de titânio com aros geométricos finos; proporções do aro e gama de cor desenvolvíveis para projetos OEM, mínimo de 300 pares/modelo."
+seoKeywords: "armações ópticas geométricas de titânio sob medida, fabricante de armações geométricas de titânio, armações geométricas marca própria, fornecedor de armações ópticas de titânio OEM/ODM, fábrica de óculos geométricas de titânio, armações de titânio angulares sob medida, produção de armações ópticas de titânio geométricas sob medida"
 ---
 
 ## Características

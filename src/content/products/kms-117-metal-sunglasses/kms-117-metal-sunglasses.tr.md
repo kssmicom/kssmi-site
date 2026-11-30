@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Lüks Asetat-Metal Güneş Gözlüğü | Özel Üretim Üreticisi"
-seoDescription: "Özelleştirilebilir lüks asetat ve metal hibrit güneş gözlükleriyle özel marka portföyünüzü yükseltin. 300 MOQ ile tam OEM ve ODM özel üretim sunuyoruz."
-seoKeywords: "lüks asetat metal güneş gözlüğü, özel OEM gözlük üreticisi, premium özel marka güneş gözlüğü, toptan butik moda çerçeveleri, Çin özel yapım gözlük fabrikası, özelleştirilebilir hibrit güneş gözlüğü, Çin güneş gözlüğü üretimi"
+seoTitle: "Kaplumbağa Asetat Yuvarlak Güneş Gözlüğü OEM Üreticisi | KMS-117"
+seoDescription: "Kaplumbağa desenli asetat yuvarlak halkalar ince metal köprü ve saplar üzerinde; özel etiket için AC veya naylon lens seçimini geliştirin, 300 çift/model."
+seoKeywords: "özel üretim yuvarlak asetat güneş gözlüğü üreticisi, metal köprülü asetat güneş gözlüğü, kaplumbağa desenli asetat güneş gözlüğü fabrikası, özel etiket güneş gözlüğü tedarikçisi, OEM ODM metal güneş gözlüğü, naylon lensli güneş gözlüğü üreticisi, özel üretim asetat metal güneş gözlüğü"
 ---
 
 ## Özellikler

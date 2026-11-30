@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Klasik Kemas KMO-233 | Kilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik logam KMO-233 kami yang boleh disesuaikan. Asetat premium Mazzucchelli, 300 MOQ, dan pengeluaran B2B OEM/ODM penuh."
-seoKeywords: "pengeluar bingkai optik logam, kilang kacamata asetat tersuai, bingkai optik label peribadi mewah, borong kacamata logam China, pengeluaran kacamata tempahan khas, pembekal bingkai optik China, OEM kacamata pereka premium, bingkai optik boleh disesuaikan"
+seoTitle: "Pengeluar Bingkai Optik Bulat Asetat Mazzucchelli | KMO-233"
+seoDescription: "Bahagian hadapan bulat daripada asetat Mazzucchelli dengan tangkai logam emas nipis dan dua warna. Pilih warna asetat dan dimensi untuk label peribadi; 300 pasang/model."
+seoKeywords: "bingkai optik bulat asetat Mazzucchelli, pengeluar bingkai asetat tersuai, bingkai optik label peribadi, bingkai optik OEM ODM, pembekal bingkai asetat Mazzucchelli, pengeluar cermin mata tersuai, kilang bingkai optik asetat logam"
 ---
 
 ## Ciri-ciri Utama

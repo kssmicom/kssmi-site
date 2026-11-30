@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Lüks Şeffaf Asetat Optik Çerçeveler | Özel Tedarikçi"
-seoDescription: "Elle işlenmiş Mazzucchelli asetat optik çerçeveler 5 boğumlu menteşelere sahiptir. OEM/ODM ile özel ölçüler ve metal logolar; 300 çift/model."
-seoKeywords: "lüks şeffaf asetat optik çerçeve üreticisi, elle işlenmiş Mazzucchelli asetat OEM çerçeveler, özel metal logolu optik gözlükler, Çin asetat optik çerçeve tedarikçisi, moda evleri için özel markalı çerçeveler, çok boğumlu menteşeli optik çerçeve toptan satışı, özel ölçülü ODM optik çerçeveler, perakende zincirleri için özel üretim optik çerçeveler"
+seoTitle: "Özel Flat-Top Asetat Gözlük Çerçevesi Üreticisi | KAO-015"
+seoDescription: "Mazzucchelli asetattan flat-top dikdörtgen optik çerçeveler. Ön çerçeve ve saplar arasındaki kontrastı özel markanız için özelleştirin; 300 çift/model."
+seoKeywords: "özel asetat optik çerçeve üreticisi, flat-top asetat çerçeveler, dikdörtgen gözlük çerçevesi OEM, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, siparişe özel gözlük üreticisi, OEM ODM optik çerçeveler"
 ---
 
 ## Özellikler

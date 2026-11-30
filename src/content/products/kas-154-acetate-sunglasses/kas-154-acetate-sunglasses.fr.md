@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KAS-154 en Acétate Classique de Luxe | Partenaire de Production"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil en acétate personnalisables KAS-154. Matériau Mazzucchelli premium, charnières à 4+3 rivets, MOQ 300. Support OEM/ODM."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de luxe de marque propre, usine de lunettes en acétate en Chine, fabrication de lunettes de soleil sur mesure, fournisseur de lunettes premium en Chine, lunettes unisexes personnalisables, fabricant de lunettes boutique"
+seoTitle: "Fabricant OEM de lunettes de soleil rondes en acétate Mazzucchelli | KAS-154"
+seoDescription: "Lunettes de soleil rondes en acétate Mazzucchelli, fabriquées sous votre marque propre avec face ronde classique et branches en acétate, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil rondes en acétate, lunettes de soleil rondes en acétate sur mesure OEM, lunettes de soleil rondes de marque propre, usine de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rondes classiques en acétate, développement de la conception de lunettes de soleil en acétate, fournisseur de lunettes de soleil personnalisées"
 ---
 
 ## Caractéristiques

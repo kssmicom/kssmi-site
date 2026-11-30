@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat KAS-112 Berani Vintaj Unisex | Kilang"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat vintaj berani KAS-112 yang boleh disesuaikan. Bingkai Mazzucchelli premium, MOQ 300. Kilang pakar OEM/ODM."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear label peribadi mewah, bingkai asetat borong, kilang eyewear China, cermin mata asetat boleh suai, pembekal eyewear premium, pengeluaran eyewear China"
+seoTitle: "Kilang OEM cermin mata hitam asetat segi empat berpenjuru bulat tersuai | KAS-112"
+seoDescription: "Cermin mata hitam asetat segi empat berpenjuru bulat warna havana daripada Mazzucchelli, JIMEI atau JINYU. Sesuaikan dimensi bingkai dan tona kanta untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam tersuai, cermin mata hitam asetat OEM ODM, cermin mata hitam asetat label peribadi, pengilang cermin mata hitam asetat Mazzucchelli, kilang cermin mata hitam asetat segi empat, pembekal cermin mata hitam asetat havana, cermin mata hitam asetat OEM tersuai"
 ---
 
 ## Ciri-ciri Utama

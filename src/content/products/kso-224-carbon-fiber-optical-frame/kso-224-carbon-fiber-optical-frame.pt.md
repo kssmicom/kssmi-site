@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Luxo KSO-224 | Fabricante OEM"
-seoDescription: "KSO-224: Armação óptica de luxo em fibra de carbono com hastes de titânio e acabamento em mogno. MOQ 200. Personalização OEM/ODM premium para marcas globais."
-seoKeywords: "armações ópticas de fibra de carbono, óculos de titânio sob medida, fabricante de óculos de luxo China, atacado de armações de carbono, fábrica de óculos OEM"
+seoTitle: "Fábrica de OEM armações ópticas em fibra de carbono mogno para marca própria | KSO-224"
+seoDescription: "Armações ópticas retangulares em fibra de carbono, acabamento mogno de veio montanhoso e hastes em titânio, em marca própria desde 200 pares/modelo."
+seoKeywords: "armações ópticas em fibra de carbono mogno, armações retangulares em fibra de carbono, óculos em carbono efeito madeira, armações ópticas marca própria personalizadas, fabricante de armações em carbono OEM, desenvolvimento ODM de armações de óculos, armações ópticas com hastes em titânio"
 ---
 
 ## Características

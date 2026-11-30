@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-030 Bingkai Optik Gentian Karbon Mewah | Pengilang OEM"
-seoDescription: "Pesan bingkai optik gentian karbon KSO-030 tersuai daripada kilang terkemuka. Kekuatan gred aeroangkasa dengan tekstur corak kayu, 200 MOQ untuk OEM/ODM label peribadi."
-seoKeywords: "pengilang bingkai optik gentian karbon, kacamata gentian karbon tersuai China, bingkai optik label peribadi OEM, borong bingkai gentian karbon mewah, kilang bingkai gentian karbon KSO-030, pembekal kacamata gentian karbon titanium, penyesuaian ODM bingkai optik premium, kacamata gentian karbon kualiti eksport"
+seoTitle: "Kilang OEM bingkai optik gentian karbon dengan palang atas logam tersuai | KSO-030"
+seoDescription: "Bingkai optik segi empat tepat daripada gentian karbon dengan bar atas logam dan tangkai nipis; laraskan perkadaran dan padanan untuk projek ODM, dari 200 pasang/model."
+seoKeywords: "bingkai optik segi empat tepat bar logam tersuai, pengilang bingkai segi empat tepat gentian karbon, kilang bingkai optik gentian karbon, bingkai optik segi empat tepat label peribadi, cermin mata gentian karbon tangkai titanium OEM, bingkai cermin mata gentian karbon tersuai, pembangunan bingkai optik ODM gentian karbon"
 ---
 
 ## Ciri-ciri Utama

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận axetat KAO-343 Unisex | Nhà cung cấp tùy chỉnh"
-seoDescription: "Nâng tầm thương hiệu của bạn với gọng kính cận axetat unisex có thể tùy chỉnh. Được chế tác từ chất liệu axetat Mazzucchelli cao cấp với MOQ 300 chiếc và hỗ trợ toàn diện từ nhà máy OEM/ODM."
-seoKeywords: "nhà sản xuất gọng kính axetat, kính mắt unisex tùy chỉnh, kính mắt thương hiệu riêng xa xỉ, nhà máy gọng kính Trung Quốc, bán buôn gọng kính axetat, sản xuất kính mắt theo yêu cầu, nhà cung cấp gọng kính cao cấp, kính mắt OEM tùy chỉnh Trung Quốc"
+seoTitle: "Xưởng OEM Gọng Kính Mắt Mèo Màu Hồng Axetat nhãn riêng | KAO-343"
+seoDescription: "Gọng kính quang học mắt mèo bằng axetat Mazzucchelli. Phát triển mẫu màu hồng, kaki hoặc đen này cho sản xuất nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng kính mắt mèo hồng axetat OEM, xưởng sản xuất gọng kính mắt mèo theo yêu cầu, gọng kính axetat nhãn hiệu riêng ODM, phát triển gọng kính mắt mèo axetat, tùy chỉnh kích thước gọng kính mắt mèo, nhà cung cấp gọng kính axetat Mazzucchelli"
 ---
 
 ## Đặc điểm

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Kacamata Hitam Asetat Klasik Tren | Mitra Produksi"
-seoDescription: "Unggahake merek sampeyan nganggo kacamata hitam asetat Mazzucchelli premium KAS-310. Kita nawakake kustomisasi OEM/ODM lengkap kanggo rumah mode mewah kanti MOQ 300 unit."
-seoKeywords: "kacamata hitam asetat Mazzucchelli, kacamata hitam asetat kustom OEM, produsen kacamata China, eyewear fashion label pribadi, kacamata hitam desainer bisa dikustomisasi, grosir eyewear premium, pabrik bingkai asetat pesanan"
+seoTitle: "Produsen OEM kacamata hitam aviator saka asetat Mazzucchelli | KAS-310"
+seoDescription: "Kacamata hitam aviator saka asetat Mazzucchelli kanthi jembatan dobel lan gagang tipis. Atur proporsi frame kanggo produksi OEM label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat aviator, kacamata hitam asetat aviator miturut pesenan OEM, produsen rangka asetat Mazzucchelli, kacamata hitam aviator label pribadi, pemasok kacamata hitam asetat jembatan dobel, desain kacamata hitam aviator ODM, produsen kacamata hitam asetat kustom"
 ---
 
 ## Fitur

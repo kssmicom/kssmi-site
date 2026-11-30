@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Cermin Mata Hitam Titanium Mewah | Pengilang OEM Tersuai"
-seoDescription: "Tingkatkan portfolio cermin mata tersuai anda dengan cermin mata hitam titanium gred aeroangkasa yang menampilkan lensa nilon yang tahan lasak. Keupayaan OEM/ODM penuh dari MOQ 300."
-seoKeywords: "pengilang cermin mata hitam titanium, cermin mata OEM tersuai, cermin mata hitam label peribadi mewah, kilang bingkai titanium aeroangkasa, pembekal cermin mata hitam tersuai Cina, pengeluaran cermin mata premium China, borong cermin mata hitam titanium uniseks"
+seoTitle: "Pengilang Cermin Mata Hitam Titanium Perisai Label Peribadi | KJS-011"
+seoDescription: "Cermin mata hitam perisai tanpa bingkai daripada titanium dengan satu kanta nilon dan kemasan emas atau perak; profil perisai disesuaikan untuk OEM, 300 pasang/model."
+seoKeywords: "cermin mata hitam perisai titanium tanpa bingkai, pengilang cermin mata hitam perisai, cermin mata hitam perisai label peribadi OEM, pembangunan cermin mata satu kanta, kilang cermin mata hitam perisai kanta nilon, perolehan bingkai perisai titanium, pembuatan cermin mata perisai tersuai"
 ---
 
 ## Ciri-ciri Utama

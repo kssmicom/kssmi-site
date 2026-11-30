@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Kacamata Hitam Asetat Mewah Gaya | Produsen Kustom"
-seoDescription: "Ningkatake merek sampeyan kanthi kacamata hitam asetat mewah KAS-138. Frame Mazzucchelli premium kanthi MOQ 300. Dhukungan kustomisasi OEM/ODM China lengkap saiki."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, eyewear label pribadi mewah, pabrik asetat Mazzucchelli China, supplier kacamata hitam fashion unisex, produksi eyewear kustom, grosir frame asetat mewah, kacamata hitam bisa dicocokake China"
+seoTitle: "Produsen kacamata hitam oval tipis miturut pesenan | KAS-138"
+seoDescription: "Kacamata hitam oval tipis kanthi ngarep gabungan bahan lan gagang asetat Mazzucchelli. Atur pilihan lensa nilon kanggo pesenan label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam oval, kacamata hitam tipis kustom OEM, pabrik kacamata hitam kanthi gagang asetat Mazzucchelli, kacamata hitam oval label pribadi, pemasok kacamata hitam, produsen kacamata hitam OEM, kacamata hitam oval kustom"
 ---
 
 ## Fitur

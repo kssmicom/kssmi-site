@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-022 Occhiali da Sole Audaci in Titanio di Lusso | Produttore Personalizzato"
-seoDescription: "Eleva il tuo portafoglio private label con occhiali da sole in titanio di grado aerospaziale personalizzabili. Offriamo produzione completa OEM/ODM premium con un MOQ flessibile di 300 pezzi."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali da sole OEM personalizzati, occhiali di lusso private label, montature in titanio su misura, fabbrica di occhiali cinese, occhiali da sole premium all'ingrosso, produzione di occhiali su misura, fornitore di occhiali da sole boutique"
+seoTitle: "Produttore ODM occhiali da sole titanio double bridge | KJS-022"
+seoDescription: "Occhiali da sole in titanio con doppio ponte e bordi superiori piatti; adattate barra superiore e calzata delle aste al vostro marchio. Produzione OEM e ODM; minimo 300 paia/modello."
+seoKeywords: "occhiali da sole in titanio double bridge, produttore di occhiali da sole in titanio su richiesta, occhiali da sole in titanio a top piatto OEM, occhiali da sole in metallo private label, fabbrica di occhiali da sole in titanio, produzione ODM di occhiali da sole double bridge, fornitore di occhiali da sole in titanio di lusso"
 ---
 
 ## Caratteristiche

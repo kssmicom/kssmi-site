@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Mewah Unik KMO-227 | Supplier Grosir"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan kanthi frame optik asetat lan logam KMO-227 sing bisa dikustomisasi. Konstruksi hibrida premium, MOQ 300, lan dhukungan OEM/ODM lengkap."
-seoKeywords: "frame optik logam asetat, produsen kacamata kustom, frame optik logam grosir, pabrik kacamata China, frame optik OEM ODM, kacamata label pribadi mewah, produksi kacamata butik premium, frame unisex kustom"
+seoTitle: "Produsen Frame Optik Asetat Logam Kothak Bunder Kustom | KMO-227"
+seoDescription: "Frame optik asetat kothak bunder kanthi gagang logam tipis, dicocogake karo kabutuhan label pribadi panjenengan minangka model bahan campuran, 300 pasang/model."
+seoKeywords: "produsen frame optik asetat logam, frame optik kothak bunder OEM kustom, frame asetat logam label pribadi, pabrik frame optik asetat, pemasok frame gagang logam, pangembangan frame asetat ODM, produsen frame optik kustom"
 ---
 
 ## Fitur

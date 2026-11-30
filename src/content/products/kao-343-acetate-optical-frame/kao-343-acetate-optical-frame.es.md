@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato Unisex KAO-343 | Proveedor Personalizado"
-seoDescription: "Eleve su marca con monturas ópticas unisex de acetato personalizables. Fabricadas con acetato Mazzucchelli premium con un MOQ de 300 uds y soporte completo de fábrica OEM/ODM."
-seoKeywords: "fabricante de monturas ópticas de acetato, gafas unisex personalizables, gafas de marca propia de lujo, fábrica china de monturas ópticas, monturas de acetato al por mayor, producción de gafas a medida, proveedor de monturas ópticas premium, gafas personalizadas OEM China"
+seoTitle: "Fábrica OEM de Monturas Cat-Eye Rosas de Acetato de marca propia | KAO-343"
+seoDescription: "Monturas ópticas cat-eye de acetato Mazzucchelli. Desarrolla este modelo rosa, caqui o negro para producción de marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas cat-eye rosas de acetato OEM, fábrica de monturas cat-eye personalizadas, monturas ópticas de acetato marca privada ODM, desarrollo de monturas cat-eye de acetato, personalización de tallas de monturas cat-eye, proveedor de monturas de acetato Mazzucchelli"
 ---
 
 ## Características

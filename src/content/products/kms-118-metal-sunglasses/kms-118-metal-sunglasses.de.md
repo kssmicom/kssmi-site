@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-118 Luxus Metall- & Acetat-Sonnenbrillen | Maßgeschneidert"
-seoDescription: "Arbeiten Sie mit einem führenden Hersteller für KMS-118 Metall- & Acetat-Brillen zusammen. Langlebige 2+1-Fass-Scharniere und volle OEM/ODM-Anpassung mit 300 MOQ."
-seoKeywords: "Metall Acetat Sonnenbrillen, Luxusmode Brillen, OEM Brillenhersteller, China Brillenfabrik, Premium Brillenmarken, Großhandel maßgeschneiderte Sonnenbrillen"
+seoTitle: "Fabrik für OEM rechteckige Sonnenbrillen aus Acetat und Metall nach Maß | KMS-118"
+seoDescription: "Rechteckige Acetatfronten an schlanken Metallbügeln; passen Sie Acetatton, Glasfarbe und Bügelweite für Ihre eigene Marke an. Ab 300 Paar/Modell."
+seoKeywords: "rechteckige Sonnenbrillen aus Acetat und Metall, Hersteller individueller Acetat-Sonnenbrillen, Acetat-Metall-Sonnenbrillen OEM, Acetat-Sonnenbrillen Private Label, Fabrik für Schildpatt-Acetat-Sonnenbrillen, Acetat-Sonnenbrillen mit Metallbügeln, OEM ODM Sonnenbrillenproduktion"
 ---
 
 ## Eigenschaften

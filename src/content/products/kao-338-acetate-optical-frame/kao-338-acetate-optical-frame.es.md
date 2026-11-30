@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Monturas Ópticas de Acetato Lujo Retro | Proveedor"
-seoDescription: "Mejore su cartera de gafas de lujo con monturas ópticas de acetato Mazzucchelli personalizables. Ofrecemos fabricación OEM/ODM experta con un MOQ de 300."
-seoKeywords: "fabricante monturas ópticas acetato, fábrica gafas OEM, gafas lujo marca privada, monturas acetato premium mayorista, producción gafas personalizadas china, gafas personalizadas diseñadores, proveedor monturas ópticas lujo, fábrica gafas acetato china"
+seoTitle: "Fábrica OEM de monturas redondas de acetato con puente de cerradura a medida | KAO-338"
+seoDescription: "Monturas redondas anchas de acetato con puente de cerradura y aros habana. Adapta medidas y colores para marca privada; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas de acetato redondas con puente de cerradura a medida, monturas ópticas redondas de acetato OEM, monturas ODM de marca privada, proveedor de monturas de acetato habana, personalización de medidas de monturas de acetato, fábrica de gafas redondas con desarrollo de diseños"
 ---
 
 ## Características

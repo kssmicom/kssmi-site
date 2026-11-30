@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-502 Montature Ottiche in Acetato Retro di Lusso | Produttore su Misura"
-seoDescription: "Eleva il tuo portafoglio private label con le montature ottiche in acetato premium KAO-502. Personalizzazione OEM/ODM completa per marchi di lusso con MOQ 300. Richiedi ora!"
-seoKeywords: "produttore montature ottiche in acetato, produzione occhiali OEM personalizzati, montature ottiche private label di lusso, ingrosso montature in acetato Cina, fabbrica occhiali cinese OEM, fornitore montature ottiche su misura, produzione occhiali boutique premium, produzione occhiali in acetato personalizzabili"
+seoTitle: "Fabbrica di Montature ottiche ovali sottili in acetato private label OEM | KAO-502"
+seoDescription: "Montature ottiche ovali sottili in acetato Mazzucchelli, con profili lucidati a mano e struttura leggera. Adattate colori e calzata in ODM; 300 paia/modello."
+seoKeywords: "produttore di occhiali personalizzati, montature ottiche OEM ODM, occhiali in acetato a marchio privato, montature ottiche in acetato Mazzucchelli, montature ovali sottili in acetato, produttore di montature in acetato lucidate a mano, montature in acetato personalizzate OEM"
 ---
 ## Caratteristiche
 

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique de Luxe en Fibre de Carbone KSO-006 | Fabricant OEM & ODM"
-seoDescription: "Monture optique de luxe KSO-006 en fibre de carbone avec branches en métal premium. Premier fabricant chinois de lunettes OEM/ODM pour commandes mondiales 200 MOQ."
-seoKeywords: "fabricant montures optiques fibre de carbone, lunettes personnalisées OEM Chine, montures fibre de carbone marque propre, usine monture optique luxe, grossiste lunettes fibre de carbone, montures optiques qualité export, service lunettes OEM ODM Chine, fournisseur B2B montures optiques"
+seoTitle: "Usine de Montures Rondes en Fibre de Carbone Marque Privée | KSO-006"
+seoDescription: "Montures optiques rondes en fibre de carbone effet ébène et branches métalliques bleues; finition, teinte et chaussant pour vos programmes ODM, 200 paires/modèle."
+seoKeywords: "montures optiques en fibre de carbone sur mesure, fabricant de montures rondes en fibre de carbone, usine de lunettes à branches métalliques bleues, montures en fibre de carbone en marque privée, fournisseur de montures à branches métal, lunettes en fibre de carbone OEM ODM, montures optiques rondes sur mesure"
 ---
 
 ## Caractéristiques

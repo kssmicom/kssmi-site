@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas de Acetato de Lujo KAO-342 | Fabricante Personalizado"
-seoDescription: "¿Busca producción personalizada de monturas ópticas de acetato? Ofrecemos monturas personalizables de acetato Mazzucchelli, JIMEI, JINYU con soporte B2B OEM/ODM y un MOQ bajo de 300 unidades."
-seoKeywords: "fabricante de monturas ópticas de acetato, monturas ópticas OEM personalizadas, gafas de marca propia de lujo, monturas de acetato al por mayor, fábrica china de gafas de acetato, proveedor de gafas personalizables, producción de monturas ópticas a medida, fabricante de gafas en China"
+seoTitle: "Fabricante de Monturas Ópticas Florales en Acetato a medida | KAO-342"
+seoDescription: "Monturas de acetato Mazzucchelli en floral verde o carey negro con patillas contrastadas. Adapta la diseño a marca privada; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas florales bicolor de acetato OEM, fábrica de monturas de acetato personalizadas, monturas ópticas de acetato de marca privada, desarrollo de monturas florales de acetato, personalización de tallas de monturas de acetato, proveedor de gafas de acetato Mazzucchelli"
 ---
 
 ## Características

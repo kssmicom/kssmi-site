@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 独特大胆奢华板材太阳镜 | 定制供应商"
-seoDescription: "与领先的定制制造商合作，打造大胆的板材太阳镜。专注于奢侈品 OEM/ODM，适用于私有品牌，起订量 300。定制标志。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢华私有品牌眼镜, 批发板材镜架, 中国优质眼镜工厂, 可定制中性太阳镜, 定制眼镜生产, 中国眼镜供应商"
+seoTitle: "Mazzucchelli板材尖角猫眼太阳镜OEM制造商 | KAS-129"
+seoDescription: "尖角猫眼板材太阳镜，眉线明显上扬，采用马祖凯利（Mazzucchelli）板材；雕塑感前框可按自有品牌生产调整。300付/款。"
+seoKeywords: "马祖凯利猫眼板材太阳镜, 尖角猫眼太阳镜制造商, 尖角猫眼板材太阳镜OEM, 定制板材太阳镜工厂, 自有品牌猫眼太阳镜ODM, 板材前框设计调整, 尼龙镜片太阳镜供应商"
 ---
 
 ## 特点

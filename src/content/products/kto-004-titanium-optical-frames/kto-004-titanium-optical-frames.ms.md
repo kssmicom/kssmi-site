@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Titan & Asetat Mewah KTO-004 | Pembekal Borong"
-seoDescription: "Bingkai optik titan dan asetat mewah yang menampilkan penyaduran ion dan engsel 3-laras. Penyesuaian OEM/ODM lengkap untuk jenama label peribadi dengan MOQ 300 unit."
-seoKeywords: "bingkai optik titan, pengeluar bingkai optik, pengeluar kacamata China, jenama kacamata mewah, bingkai optik label peribadi, pengeluar kacamata tersuai, kilang kacamata titan"
+seoTitle: "Pengilang Bingkai Optik Bulat Titanium dan Asetat Tersuai OEM | KTO-004"
+seoDescription: "Bingkai optik bulat daripada titanium dan asetat dengan hadapan klasik; sesuaikan kedalaman hadapan, keselesaan dan warna untuk jenama sendiri; 300 pasang/model."
+seoKeywords: "bingkai optik bulat titanium dan asetat, pengeluar bingkai optik titanium tersuai, cermin mata asetat jenama sendiri, pembangunan bingkai optik OEM ODM, pembekal bingkai optik titanium, pengeluar cermin mata tersuai, kilang bingkai optik asetat"
 ---
 
 ## Ciri-ciri Utama

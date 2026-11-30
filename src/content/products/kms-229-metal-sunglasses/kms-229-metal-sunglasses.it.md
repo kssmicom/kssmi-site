@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Occhiali da Sole in Metallo di Lusso | Produttore su Misura"
-seoDescription: "Eleva il tuo portfolio di occhiali con gli occhiali da sole in metallo premium KMS-229. Placcatura ionica avanzata e design ergonomico. MOQ 300 con servizi personalizzati OEM/ODM completi."
-seoKeywords: "occhiali da sole in metallo premium, produttore di occhiali personalizzati, fabbrica di occhiali da sole in Cina, marchi di occhiali di lusso, montature in metallo all'ingrosso, produzione di occhiali su misura, occhiali alla moda, designer indipendenti"
+seoTitle: "ODM Produttore occhiali da sole esagonali in metallo su misura | KMS-229"
+seoDescription: "Occhiali da sole esagonali in metallo con montatura angolare e lenti in nylon; personalizzate frontale, finitura e lente in private label. 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole, produttore occhiali da sole su ordinazione, produttore occhiali da sole private label, produttore occhiali da sole esagonali, occhiali da sole in metallo personalizzati, produttore occhiali da sole di lusso, produzione occhiali OEM/ODM"
 ---
 
 ## Caratteristiche

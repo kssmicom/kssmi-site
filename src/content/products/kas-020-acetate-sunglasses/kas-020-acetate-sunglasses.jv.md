@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Kacamata Hitam Asetat Mewah Unik | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat KAS-020 sing bisa dikustomisasi. Nganggo bingkai Mazzucchelli premium lan 300 MOQ kanggo merek kacamata mewah."
-seoKeywords: "produsen kacamata hitam asetat, OEM kacamata mewah kustom, bingkai Mazzucchelli premium, grosir kacamata hitam unisex, pabrik produksi kacamata China, kacamata fashion sing bisa dikustomisasi, pemasok kacamata asetat pesenan, kacamata label pribadi China"
+seoTitle: "Produsen Kacamata Hitam Kotak Asetat Label Pribadi | KAS-020"
+seoDescription: "Kacamata hitam kotak asetat Mazzucchelli kanthi ngarep cendhak lan lensa nilon. Ukuran lan werna lensa bisa diatur kanggo proyek OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam kotak asetat Mazzucchelli, kacamata hitam kotak asetat pesenan, pabrik OEM kacamata hitam kotak, kacamata hitam kotak asetat label pribadi, pemasok kacamata hitam asetat cendhak, pangembangan ODM kacamata hitam kotak, produsen kacamata hitam asetat label pribadi"
 ---
 
 ## Fitur

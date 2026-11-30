@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques Acétate Rétro Audacieuses KAO-314 | Fabricant Sur Mesure"
-seoDescription: "Partenariat avec une usine de premier plan pour les montures optiques en acétate rétro audacieuses KAO-314. Comprend l'acétate Mazzucchelli et des charnières à 4+3 barillets. OEM/ODM complet avec 300 MOQ."
-seoKeywords: "montures optiques en acétate, lunettes optiques personnalisées, fabricant de montures optiques OEM, usine de lunettes en Chine, marques de lunettes de luxe, montures en acétate en gros, production de lunettes sur mesure, fournisseur ODM de lunettes"
+seoTitle: "Fabricant de montures affirmées en acétate à double pont sur mesure | KAO-314"
+seoDescription: "Montures optiques à double pont en acétate Mazzucchelli, JIMEI ou JINYU ; adaptation des coloris et des dimensions en OEM/ODM, 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, fabricant de montures en acétate à double pont, montures de vue en acétate personnalisées, montures optiques en acétate en marque privée, usine OEM de lunettes en acétate, coloris personnalisés pour montures en acétate, fournisseur de montures optiques en acétate"
 ---
 
 ## Caractéristiques

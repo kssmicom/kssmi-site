@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-310 Frame Optik Asetat Klasik Retro | Pabrik Kustom"
-seoDescription: "Mitra karo pabrik pesanan utama kanggo frame optik asetat premium KAO-310. Nampilake asetat Mazzucchelli lan engsel 4+3. Layanan OEM/ODM lengkap kanthi MOQ 300."
-seoKeywords: "frame asetat Mazzucchelli, frame optik asetat, produsen kacamata OEM ODM, pabrik kacamata China, produksi omah mode mewah, frame optik label pribadi, produsen kacamata kustom"
+seoTitle: "Pabrik OEM Bingkai Optik Bunder Asetat Mazzucchelli | KAO-310"
+seoDescription: "Frame optik bunder saka asetat Mazzucchelli kanthi warna bening. Nyesuaikake kombinasi warna lan ukuran kanggo produksi ODM label pribadi; 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, frame kacamata asetat bunder, frame asetat bening, produsen frame optik kustom, frame bunder label pribadi ODM, pabrik kacamata asetat OEM, pangembangan frame asetat semi bening"
 ---
 
 ## Fitur

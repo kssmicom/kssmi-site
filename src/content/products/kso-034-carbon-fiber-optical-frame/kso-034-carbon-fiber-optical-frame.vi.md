@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Nhà sản xuất gọng kính cận sợi carbon xa xỉ KSO-034 | OEM"
-seoDescription: "Hợp tác với nhà máy gọng kính sợi carbon hàng đầu Trung Quốc cho mẫu KSO-034. Vật liệu cấp hàng không với càng kính titan. MOQ 200 cho đơn hàng OEM/ODM."
-seoKeywords: "nhà sản xuất gọng kính sợi carbon, kính sợi carbon tùy chỉnh Trung Quốc, bán buôn gọng sợi carbon, kính titan sợi carbon OEM, nhà máy gọng kính xa xỉ, kính sợi carbon nhãn hiệu riêng, nhà cung cấp kính mắt cao cấp ODM"
+seoTitle: "Nhà sản xuất gọng kính cận vuông sợi carbon theo yêu cầu | KSO-034"
+seoDescription: "Gọng kính cận vuông màu đen bằng sợi carbon với càng kính titan. Nhà máy chúng tôi sản xuất mẫu này theo OEM và nhãn hiệu riêng với tối thiểu 200 cặp/mẫu."
+seoKeywords: "gọng kính cận vuông sợi carbon, gọng kính sợi carbon tùy chỉnh, gọng kính sợi carbon đen, nhà sản xuất gọng kính nhãn hiệu riêng, nhà máy kính sợi carbon OEM, phát triển gọng kính vuông ODM, nhà cung cấp gọng kính càng titan"
 ---
 
 ## Đặc điểm kỹ thuật

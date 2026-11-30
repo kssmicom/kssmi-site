@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 Gafas de Sol de Acetato Elegantes Premium | Proveedor Mayorista"
-seoDescription: "Eleve su marca de gafas con las gafas de sol de acetato Mazzucchelli premium KAS-322. Soporte experto en fabricación OEM/ODM con un MOQ de 300 unidades y personalización completa."
-seoKeywords: "gafas de sol de acetato Mazzucchelli, fabricante de gafas de sol de acetato, fábrica de gafas de China, marcas de gafas de marca propia, gafas de sol de moda al por mayor, gafas de acetato personalizadas, producción de gafas OEM ODM, gafas de moda a medida"
+seoTitle: "Fabricante de gafas de sol rectangulares de acetato OEM/ODM | KAS-322"
+seoDescription: "Gafas de sol rectangulares de acetato Mazzucchelli con frente profundo y patillas anchas, desarrolladas para marca privada OEM/ODM. Pedido desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol rectangulares de acetato, gafas de sol de acetato Mazzucchelli a medida, fábrica de gafas de sol rectangulares, producción de marca privada de gafas de acetato, proveedor de gafas de sol rectangulares a medida, desarrollo OEM de gafas de sol de acetato, fábrica de gafas de sol de acetato Mazzucchelli"
 ---
 
 ## Características

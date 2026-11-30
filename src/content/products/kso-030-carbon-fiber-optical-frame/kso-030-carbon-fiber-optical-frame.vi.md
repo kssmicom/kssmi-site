@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Sợi Carbon Cao Cấp KSO-030 | Nhà Sản Xuất OEM"
-seoDescription: "Đặt hàng gọng kính cận sợi carbon KSO-030 tùy chỉnh từ một nhà máy hàng đầu. Độ bền cấp hàng không vũ trụ với kết cấu vân gỗ, MOQ 200 cho OEM/ODM nhãn hiệu riêng."
-seoKeywords: "nhà sản xuất gọng kính sợi carbon, kính mắt sợi carbon tùy chỉnh Trung Quốc, gọng kính nhãn hiệu riêng OEM, bán buôn gọng kính sợi carbon cao cấp, nhà máy gọng kính sợi carbon KSO-030, nhà cung cấp kính mắt titan sợi carbon, tùy chỉnh gọng kính cận cao cấp ODM, kính mắt sợi carbon chất lượng xuất khẩu"
+seoTitle: "Nhà máy OEM gọng kính sợi carbon có thanh ngang trên kim loại theo yêu cầu | KSO-030"
+seoDescription: "Gọng kính quang học chữ nhật bằng sợi carbon với thanh ngang kim loại và càng mảnh; điều chỉnh tỷ lệ và độ vừa cho dự án ODM, từ 200 cặp/mẫu."
+seoKeywords: "gọng kính quang học chữ nhật thanh kim loại tùy chỉnh, nhà sản xuất gọng kính chữ nhật sợi carbon, xưởng gọng kính quang học sợi carbon, gọng kính quang học chữ nhật nhãn riêng, kính sợi carbon càng titan OEM, gọng kính sợi carbon theo yêu cầu, phát triển gọng kính ODM sợi carbon"
 ---
 
 ## Đặc điểm

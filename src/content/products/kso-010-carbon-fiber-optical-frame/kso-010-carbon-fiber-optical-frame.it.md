@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-010 Montatura Ottica Lusso in Fibra di Carbonio | Produttore OEM"
-seoDescription: "Acquista montature ottiche di lusso in fibra di carbonio KSO-010 con aste in titanio e dettagli in legno da una prestigiosa fabbrica OEM cinese. MOQ 200 pz. Contattaci!"
-seoKeywords: "produttore montature ottiche in fibra di carbonio, occhiali personalizzati titanio e carbonio, montature ottiche lusso OEM Cina, ingrosso occhiali con dettagli legno, montature fibra di carbonio private label, fabbrica occhiali Shenzhen"
+seoTitle: "Produttore di montature ottiche rotonde in fibra di carbonio su misura | KSO-010"
+seoDescription: "Montature ottiche rotonde in fibra di carbonio con cerchi sottili e aste in titanio; lo sviluppo ODM definisce disegno e vestibilità da 200 paia/modello."
+seoKeywords: "montature ottiche rotonde in fibra di carbonio personalizzate, produttore di montature per occhiali rotonde in fibra di carbonio, fabbrica di montature in fibra di carbonio con cerchi sottili, montature ottiche rotonde private label, occhiali con aste in titanio OEM, fornitore di montature ottiche in fibra di carbonio, sviluppo ODM di occhiali in fibra di carbonio"
 ---
 
 ## Caratteristiche

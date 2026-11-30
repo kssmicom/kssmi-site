@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Audaces Gafas de Sol de Titanio de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su marca de marca propia con audaces gafas de sol de titanio. Con bisagras personalizadas de 3+2 barriles y revestimiento iónico duradero. Soporte OEM/ODM completo con MOQ 300."
-seoKeywords: "fabricante gafas de sol titanio personalizadas, fábrica gafas OEM a medida, gafas de sol lujo marca propia, marcos de titanio al por mayor, producción china de gafas premium, proveedor gafas marca boutique, gafas titanio personalizables"
+seoTitle: "Fabricante de Gafas de Sol de Titanio con Frente Plano a medida | KJS-023"
+seoDescription: "Gafas de sol de titanio con frente plano, borde grueso tono oro y varillas de titanio, fabricadas según su especificación OEM en marca propia, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio a medida, gafas de sol de titanio con frente plano OEM, fábrica de gafas de sol de titanio de marca propia, proveedor de gafas de sol de titanio, desarrollo de gafas de sol de titanio ODM, fabricante de gafas de sol llamativas con frente plano, fábrica de gafas de sol de metal a medida OEM"
 ---
 
 ## Características

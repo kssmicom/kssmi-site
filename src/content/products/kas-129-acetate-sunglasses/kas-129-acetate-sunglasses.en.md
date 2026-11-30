@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Unique Bold Luxury Acetate Sunglasses | Custom Supplier"
-seoDescription: "Partner with a premier custom manufacturer for bold acetate sunglasses. Specializing in luxury OEM/ODM for private label brands with 300 MOQ. Custom logos."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese premium eyewear factory, customizable unisex sunglasses, bespoke eyewear production, China eyewear supplier"
+seoTitle: "Mazzucchelli Pointed Cat-Eye Sunglasses OEM Manufacturer | KAS-129"
+seoDescription: "Pointed cat-eye acetate sunglasses in Mazzucchelli acetate with a sharp upswept brow; adapt the sculpted front for private-label production. 300 pairs/model."
+seoKeywords: "Mazzucchelli cat-eye acetate sunglasses, pointed cat-eye sunglasses manufacturer, sharp cat-eye acetate sunglasses OEM, custom acetate sunglasses factory, private label cat-eye sunglasses ODM, acetate front design adaptation, nylon lens sunglasses supplier"
 ---
 
 ## Technical Features

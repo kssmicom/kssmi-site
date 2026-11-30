@@ -41,9 +41,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-006 Occhiali da Sole in Titanio Lusso | Produttore OEM su Misura"
-seoDescription: "Migliora il tuo portafoglio private label con occhiali da sole in titanio aerospaziale personalizzabili. Offriamo produzione OEM/ODM su misura con un MOQ flessibile di 300 pezzi."
-seoKeywords: "produttore occhiali da sole in titanio, fabbrica occhiali OEM su misura, occhiali da sole lusso private label, fornitore montature in titanio premium, produzione occhiali personalizzati Cina, occhiali da sole lusso ingrosso, montature ottiche personalizzate Cina"
+seoTitle: "Produttore ODM di occhiali da sole navigator quadrati in titanio | KJS-006"
+seoDescription: "Occhiali da sole squadrati in titanio con ponte a doppia barra e lenti in nylon, sviluppati in ODM o a marchio privato da 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole navigator quadrati, occhiali da sole in titanio con doppio ponte, fabbrica di occhiali da sole navigator su misura, occhiali da sole in titanio a marchio privato, fornitore di occhiali da sole con lenti in nylon, produttore di occhiali OEM/ODM"
 ---
 
 ## Caratteristiche

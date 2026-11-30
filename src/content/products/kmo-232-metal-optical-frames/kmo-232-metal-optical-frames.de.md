@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Luxus Klassische Metall-Optikfassungen | Fabrik"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Sortiment mit unseren Premium-Metall-Optikfassungen mit 2+1 Scharnieren. Umfassende OEM/ODM-Individualisierung bei 300 MOQ."
-seoKeywords: "hersteller von metall-optikfassungen, individuelle OEM-brillen, luxus-eigenmarken-brillen, großhandel metallfassungen, chinesische maßbrillenfabrik, premium-marken-lieferant, anpassbare optische fassungen"
+seoTitle: "Hersteller von Brillenfassungen für Eigenmarken | KMO-232"
+seoDescription: "Brillenfassungen mit schlanken Metallbügeln, unter Ihrer Eigenmarke mit Anpassung von Größe und Passform gefertigt; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Brillenfassungen, Hersteller von fassungen nach Maß, Private-Label-Brillenfassungen, OEM ODM Brillenfassungen, Lieferant Brillenfassungen, Brillenhersteller nach Maß, Fabrik für Brillenfassungen"
 ---
 
 ## Eigenschaften

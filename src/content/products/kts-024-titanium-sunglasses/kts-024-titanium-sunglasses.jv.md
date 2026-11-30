@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-024 Kacamata Hitam Titanium Unisex Stylish | Produsen Mirunggan"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan kanthi kacamata hitam titanium KTS-024 sing bisa dikustomisasi. Ngemot engsel tong 2+1 lan lensa nilon premium kanthi MOQ 300 unit."
-seoKeywords: "produsen kacamata hitam titanium, grosir kacamata hitam titanium, kacamata hitam label pribadi mewah, pabrik eyewear OEM kustom, pemasok bingkai titanium China, produksi eyewear butik, kacamata hitam unisex kustom, pabrik eyewear desainer China"
+seoTitle: "Pabrik Kacamata Hitam Titanium Kotak Bunder OEM | KTS-024"
+seoDescription: "Kacamata hitam titanium kotak bunder kanthi rangka logam bingkai kebak. Produksi ODM lan OEM nyesuaikake finishing logam lan werna lensa nilon; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium kotak kustom, kacamata titanium label pribadi, produsen kacamata hitam ODM, pabrik kacamata hitam logam bingkai kebak, pangembangan kacamata hitam kustom, pemasok kacamata hitam titanium"
 ---
 
 ## Fitur

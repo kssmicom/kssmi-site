@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-256 Luxury Fashion Metal Optical Frames | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with KMO-256 hybrid acetate-metal frames. Premium ion plating, 300 MOQ, and full OEM/ODM customization from China factory."
-seoKeywords: "hybrid metal acetate frames, custom optical frames manufacturer, luxury private label eyewear, wholesale metal eyeglass frames, China eyewear factory, customizable optical frames, boutique eyewear production, bespoke frames supplier"
+seoTitle: "Custom Round Acetate Metal Optical Frames Manufacturer | KMO-256"
+seoDescription: "Round acetate fronts pair with ion-plated metal temples; adapt both colourways and the metal finish for your private label launch. 300 pairs/model."
+seoKeywords: "custom round acetate optical frames, metal temple acetate frames manufacturer, ion plated optical frame factory, private label optical frames, hybrid acetate metal eyewear, OEM ODM eyeglass frame supplier, custom metal optical frames"
 ---
 
 ## Technical Features

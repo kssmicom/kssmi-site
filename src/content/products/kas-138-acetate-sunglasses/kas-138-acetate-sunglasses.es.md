@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Gafas de Sol de Acetato Elegantes de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su marca con las gafas de sol de acetato de lujo KAS-138. Monturas premium Mazzucchelli con MOQ 300. Soporte completo de personalización OEM/ODM en China ahora."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca propia de lujo, fábrica de acetato Mazzucchelli China, proveedor de gafas de sol de moda unisex, producción de gafas a medida, monturas de acetato de lujo al por mayor, gafas de sol personalizables China"
+seoTitle: "Fabricante de gafas de sol ovaladas finas a medida | KAS-138"
+seoDescription: "Gafas de sol ovaladas finas con frontal de materiales combinados y varillas de acetato Mazzucchelli. Personalice la selección de lentes de nailon para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol ovaladas, gafas de sol finas personalizadas OEM, fábrica de gafas de sol con varillas de acetato Mazzucchelli, gafas de sol ovaladas de marca propia, proveedor de gafas de sol, fabricante OEM de gafas de sol, gafas de sol ovaladas personalizadas"
 ---
 
 ## Características

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Stylish Unisex Acetate Sunglasses | Custom Supplier"
-seoDescription: "Premium Mazzucchelli, JIMEI, JINYU acetate sunglasses available for full OEM/ODM customization. Stylish, unisex silhouettes for fashion brands. From 300 MOQ."
-seoKeywords: "custom acetate sunglasses manufacturer, OEM acetate sunglasses, private label sunglasses supplier, wholesale acetate eyewear China, fashion sunglasses OEM factory, customizable unisex sunglasses, bespoke acetate eyewear production"
+seoTitle: "Mazzucchelli Slim Oval Acetate Sunglasses Manufacturer | KAS-504"
+seoDescription: "Slim oval acetate sunglasses in Mazzucchelli, JIMEI or JINYU acetate with nylon lenses; adapt the narrow rim and colorways for private label. 300 pairs/model."
+seoKeywords: "Mazzucchelli slim oval acetate sunglasses, slim oval acetate sunglass manufacturer, custom acetate sunglasses OEM factory, private label oval sunglasses development, nylon lens acetate sunglasses supplier, ODM acetate sunglass frame production, oval acetate eyewear sourcing"
 ---
 
 ## Technical Features

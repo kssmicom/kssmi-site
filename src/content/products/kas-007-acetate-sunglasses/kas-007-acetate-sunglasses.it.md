@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-007 Occhiali da Sole Audaci in Acetato | Produttore su Misura"
-seoDescription: "Collabora con un produttore leader per gli occhiali da sole audaci in acetato KAS-007. Offriamo personalizzazione OEM/ODM completa e MOQ di 300 pezzi per marchi di occhiali premium."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali di lusso personalizzati OEM, montature audaci in acetato all'ingrosso, fabbrica occhiali cinese, produzione occhiali da sole private label, fornitore occhiali in acetato su misura, occhiali unisex personalizzabili, produttore occhiali premium Cina"
+seoTitle: "Produttore di occhiali da sole ottagonali in acetato su misura | KAS-007"
+seoDescription: "Occhiali da sole ottagonali audaci in acetato rosso traslucido con lenti in nylon. Selezionate le specifiche delle lenti e adattate i colori; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole personalizzati, occhiali da sole in acetato OEM ODM, occhiali da sole in acetato a marchio privato, produttore di occhiali da sole in acetato Mazzucchelli, fabbrica di occhiali da sole ottagonali in acetato, occhiali da sole con lenti in nylon personalizzati, occhiali da sole in acetato personalizzati OEM"
 ---
 
 ## Caratteristiche

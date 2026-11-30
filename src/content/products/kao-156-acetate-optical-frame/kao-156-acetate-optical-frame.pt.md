@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Armações ópticas de luxo em acetato floral | Fábrica OEM"
-seoDescription: "Para boutiques: armações de acetato Mazzucchelli floral azul e magenta com dobradiças de 3 segmentos e logos sob medida. Pedidos OEM/ODM de 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de luxo de acetato floral, armações OEM de acetato azul e magenta, fábrica de armações ópticas personalizadas na China, óculos de marca própria para marcas boutique, acetato Mazzucchelli polido à mão no atacado, armações ópticas florais com logotipo personalizado, óculos ópticos ODM com dobradiças articuladas, fornecedor de armações ópticas florais prontas para lentes de grau"
+seoTitle: "Fábrica OEM de armações acetato color-block sob medida | KAO-156"
+seoDescription: "Armações ópticas de acetato quadradas arredondadas, com frente estampada e borda superior contrastante. Adapte o design color-block via OEM/ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas de acetato color-block, fabricante de armações de acetato sob medida, armações ópticas OEM ODM, óculos de acetato de marca própria, armações de acetato Mazzucchelli, armações arredondadas de acetato, fabricante de óculos sob medida"
 ---
 
 ## Características

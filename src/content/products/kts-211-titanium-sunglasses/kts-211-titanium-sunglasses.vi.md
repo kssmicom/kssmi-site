@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Kính mát Titan xa xỉ độc đáo | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà máy kính mát titan cao cấp cho mẫu KTS-211. Cung cấp gọng kính cấp hàng không, MOQ 300 và tùy chỉnh OEM/ODM toàn diện cho các thương hiệu xa xỉ."
-seoKeywords: "nhà sản xuất kính mát titan, kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng xa xỉ, nhà máy gọng kính titan Trung Quốc, sản xuất thiết kế kính mắt boutique, kính mát titan có thể tùy chỉnh, nhà cung cấp kính mắt cao cấp, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà máy kính mát titan không viền nhỏ gọn ODM | KTS-211"
+seoDescription: "Kính mát titan không viền nhỏ gọn với tròng mảnh và bo tròn. Phát triển ODM điều chỉnh lớp hoàn thiện kim loại và màu tròng theo thương hiệu, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan không viền, kính mát không viền nhỏ gọn OEM, nhà máy kính titan tùy chỉnh, kính mát không viền nhãn hiệu riêng, nhà sản xuất kính mát ODM, nhà cung cấp kính mát titan"
 ---
 
 ## Đặc điểm

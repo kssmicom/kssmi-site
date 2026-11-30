@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Luxury Acetate-Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable luxury acetate and metal hybrid sunglasses. We offer full OEM & ODM bespoke production with 300 MOQ."
-seoKeywords: "luxury acetate metal sunglasses, custom OEM eyewear manufacturer, premium private label sunglasses, wholesale boutique fashion frames, Chinese bespoke eyewear factory, customizable hybrid sunglasses, China sunglasses production"
+seoTitle: "Round Tortoise Acetate Metal Sunglasses OEM Manufacturer | KMS-117"
+seoDescription: "Round tortoise-acetate rims on a metal bridge and slender metal temples; develop AC or nylon lens selection for private label work at 300 pairs/model."
+seoKeywords: "custom round acetate sunglasses manufacturer, acetate metal bridge sunglasses, tortoise acetate sunglasses factory, private label sunglasses supplier, OEM ODM metal sunglasses, nylon lens sunglasses manufacturer, custom acetate metal sunglasses"
 ---
 
 ## Technical Features

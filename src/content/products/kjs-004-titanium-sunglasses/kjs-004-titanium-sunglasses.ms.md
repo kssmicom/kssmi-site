@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-004 Cermin Mata Hitam Titanium Mewah | Pembekal Tersuai Premium"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam titanium mewah yang boleh disesuaikan. Menampilkan engsel 3+2 yang tahan lama dan penyaduran ion. MOQ 300."
-seoKeywords: "pengeluar cermin mata hitam titanium, kilang cermin mata mewah tersuai, OEM cermin mata titanium China, pembekal cermin mata hitam tersuai, bingkai titanium label peribadi, pemborong cermin mata hitam mewah China, pengeluaran cermin mata boleh laras"
+seoTitle: "Kilang OEM cermin mata hitam asetat titanium geometri label peribadi | KJS-004"
+seoDescription: "Cermin mata hitam geometri dengan hadapan asetat menonjol dan tangkai titanium. Dihasilkan mengikut spesifikasi anda untuk label peribadi atau OEM/ODM; minimum 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam titanium, pengeluar cermin mata hitam asetat geometri, cermin mata hitam asetat titanium tersuai, kilang cermin mata reka bentuk geometri, cermin mata hitam label peribadi OEM, pengeluar cermin mata OEM/ODM, pembekal cermin mata hitam asetat mewah"
 ---
 
 ## Ciri-ciri Utama

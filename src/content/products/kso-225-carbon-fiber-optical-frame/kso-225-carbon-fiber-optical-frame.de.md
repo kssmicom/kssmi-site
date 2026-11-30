@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Luxus Mahagoni Maserung Kohlefaser Brille | OEM"
-seoDescription: "Partner eines führenden chinesischen Herstellers für KSO-225 Mahagoni-Maserung Kohlefaser-Brillenfassungen. Kompetente OEM/ODM-Services mit 200 MOQ."
-seoKeywords: "Kohlefaser-Brillenfassungen Hersteller, maßgeschneiderte Mahagoni Maserung Brillen, OEM Brillenfabrik China, Großhandel Luxus Kohlefaser Rahmen"
+seoTitle: "Fabrik für OEM runde Brillenfassungen aus Carbonfaser mit Holzmaserung nach Maß | KSO-225"
+seoDescription: "Runde Brillenfassungen aus Carbonfaser mit Mahagoni-Holzmaserung und Titanbügeln; Oberfläche und Passform für Private Label anpassen, ab 200 Paar/Modell."
+seoKeywords: "runde Brillenfassungen aus Carbonfaser, Hersteller individueller Brillenfassungen aus Carbonfaser, Brillenfassungen aus Carbonfaser mit Mahagoni-Maserung, Fabrik für optische Fassungen mit Titanbügeln, runde Brillenfassungen als Private Label, Entwicklung von Carbonfaser-Brillen OEM ODM, Lieferant von Carbonfaser-Brillen mit Mahagoni-Maserung"
 ---
 
 ## Technische Eigenschaften

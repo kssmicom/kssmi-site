@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Gafas de Sol de Lujo Deportivas de Acetato | Socio de Producción"
-seoDescription: "Asóciese con un fabricante líder para gafas de sol de acetato de lujo deportivas. Monturas Mazzucchelli de alta calidad con MOQ de 300 y soporte OEM/ODM completo."
-seoKeywords: "fabricante gafas de sol acetato, fabricante gafas personalizadas, gafas de marca propia de lujo, fábrica monturas acetato China, venta al por mayor gafas diseño, producción gafas de sol a medida, proveedor gafas China"
+seoTitle: "Fabricante de gafas de sol rectangulares de acetato de diseño marcado a medida | KAS-131"
+seoDescription: "Gafas de sol rectangulares audaces de acetato Mazzucchelli, desarrolladas para marca propia, con selección de lentes de nailon y mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol rectangulares personalizadas, gafas de sol de acetato Mazzucchelli, fabricante de gafas de sol de marca propia, fábrica OEM de gafas de sol de acetato, proveedor de gafas de sol rectangulares de acetato, desarrollo de gafas de sol personalizadas"
 ---
 
 ## Características Técnicas

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Klasik KAO-318 | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan pengeluar terkemuka untuk Bingkai Optik Asetat Retro Klasik KAO-318. Menampilkan asetat Mazzucchelli premium & engsel 4+3. OEM/ODM dengan MOQ 300 unit."
-seoKeywords: "pengeluar bingkai asetat, bingkai optik tersuai, pereka kacamata butik, kacamata label peribadi, kilang kacamata China, bingkai asetat disesuaikan, borong bingkai optik, pembekal kacamata OEM ODM"
+seoTitle: "Pengeluar OEM bingkai asetat geometri tersuai | KAO-318"
+seoDescription: "Bingkai optik asetat geometri padat daripada asetat Mazzucchelli, JIMEI atau JINYU; laraskan saiz dan warna untuk pembangunan OEM atau ODM, 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli, pengeluar bingkai asetat geometri, bingkai optik asetat geometri OEM, bingkai asetat kecil label peribadi, kilang bingkai optik asetat, bingkai cermin mata geometri tersuai, pembangunan cermin mata asetat ODM"
 ---
 
 ## Ciri-ciri Utama

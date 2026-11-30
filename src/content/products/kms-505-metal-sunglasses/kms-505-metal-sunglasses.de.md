@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Klassische Unisex-Metallsonnenbrille | Custom-Hersteller"
-seoDescription: "Premium-Metallsonnenbrille mit Ionenplattierung, anpassbaren Nylon-Linsen und 2+1 Fassscharnieren. Entwickelt für Luxusmarken mit komplettem OEM/ODM und 300er MOQ."
-seoKeywords: "anpassbare Metallsonnenbrillen, Metallsonnenbrillen-Hersteller, Metallbrillen Großhandel, Luxus-Eigenmarkenbrillen, China Metallsonnenbrillen-Fabrik, kundenspezifische OEM-Sonnenbrillen, maßgeschneiderte Brillenherstellung, ionenplattierter Sonnenbrillen-Lieferant"
+seoTitle: "OEM/ODM Ovale Metall-Sonnenbrillen nach Maß vom Hersteller | KMS-505"
+seoDescription: "Ovale Metall-Sonnenbrillen mit schmaler ionenplattierter Fassung und getönten Nylon-Gläsern. Farbgebung für OEM- oder Eigenmarkenserien wählen; 300 Paar/Modell."
+seoKeywords: "ovale Metall-Sonnenbrillen nach Maß, Hersteller von Metall-Sonnenbrillen, ovale Sonnenbrillen für Eigenmarken, OEM ODM Sonnenbrillen-Fabrik aus Metall, Lieferant ionenplattierter Metallfassungen, Brillenhersteller nach Maß, ovale Sonnenbrillen OEM Fabrik"
 ---
 
 ## Eigenschaften

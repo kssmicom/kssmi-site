@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-030 Montatura Ottica in Fibra di Carbonio di Lusso | Produttore OEM"
-seoDescription: "Ordina montature ottiche in fibra di carbonio KSO-030 personalizzate da una fabbrica leader. Resistenza di grado aerospaziale con trame effetto legno, MOQ 200 per OEM/ODM private label."
-seoKeywords: "produttore montature ottiche in fibra di carbonio, occhiali in fibra di carbonio personalizzati Cina, montature ottiche private label OEM, montature in fibra di carbonio di lusso all'ingrosso, fabbrica montature in fibra di carbonio KSO-030, fornitore occhiali in titanio e fibra di carbonio, personalizzazione ODM montature ottiche premium, occhiali in fibra di carbonio qualità export"
+seoTitle: "Fabbrica OEM di montature in fibra di carbonio con barra superiore in metallo su misura | KSO-030"
+seoDescription: "Montature ottiche rettangolari in fibra di carbonio con barra superiore in metallo e aste sottili; regola proporzioni e vestibilità per progetti ODM da 200 paia/modello."
+seoKeywords: "montature ottiche rettangolari con barra in metallo personalizzate, produttore di montature rettangolari in fibra di carbonio, fabbrica di montature ottiche in fibra di carbonio, montature ottiche rettangolari private label, occhiali in fibra di carbonio con aste in titanio OEM, montature in fibra di carbonio personalizzate, sviluppo ODM di montature in fibra di carbonio"
 ---
 
 ## Caratteristiche Tecniche

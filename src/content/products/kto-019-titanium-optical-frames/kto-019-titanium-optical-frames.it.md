@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Montature Ottiche in Titanio Unisex di Lusso | Fabbrica su Misura"
-seoDescription: "Montature ottiche in titanio unisex premium progettate per durata e comfort. La nostra fabbrica offre personalizzazione OEM/ODM completa con un MOQ di 300 pezzi per marchi di lusso."
-seoKeywords: "montature ottiche in titanio, produttore di occhiali personalizzati, occhiali di lusso private label, fabbrica montature in titanio OEM, produzione occhiali in Cina, montature ottiche all'ingrosso, personalizzazione occhiali su misura, fornitore occhiali marchi premium"
+seoTitle: "Produttore Montature Tonde a Doppio Ponte in Titanio su misura | KTO-019"
+seoDescription: "Montature ottiche tonde in titanio con doppio ponte e inserti colorati sulla barra; inserti e finitura personalizzabili per il private label, da 300 paia/modello."
+seoKeywords: "montature ottiche in titanio su misura, produttore montature tonde in titanio, fabbrica montature in titanio a doppio ponte, montature ottiche in titanio private label, fornitore montature in titanio OEM/ODM, montature ottiche tonde su misura, produzione montature in titanio su misura"
 ---
 
 ## Caratteristiche

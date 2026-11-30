@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Lüks Retro Asetat Optik Çerçeveler | Toptan Satış Tedarikçisi"
-seoDescription: "KAO-321 özelleştirilebilir lüks asetat optik çerçevelerle markanızı yükseltin. 4+3 varil perçinli menteşeler, 300 MOQ ve profesyonel OEM/ODM üretimi."
-seoKeywords: "asetat optik çerçeve üreticisi, özel gözlük fabrikası Çin, toptan lüks çerçeveler, OEM optik çerçeve tedarikçisi, özelleştirilebilir asetat gözlük, Çin gözlük üretimi, butik moda markası tedarikçisi, özel marka optik çerçeveler"
+seoTitle: "Özel etiket yuvarlak asetat gözlük çerçeveleri OEM fabrikası | KAO-321"
+seoDescription: "Mazzucchelli asetat koyu yeşil yuvarlak çerçeveler, kalın rimli. Renk ve oturma ölçülerini özel etiket siparişleri için uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, özel yuvarlak asetat çerçeveler OEM, koyu yeşil asetat gözlük fabrikası, özel etiket gözlük çerçevesi ODM, kalın rimli asetat optik çerçeve tedarikçisi, özel asetat renk geliştirme, asetat optik çerçeve üretimi"
 ---
 
 ## Özellikler

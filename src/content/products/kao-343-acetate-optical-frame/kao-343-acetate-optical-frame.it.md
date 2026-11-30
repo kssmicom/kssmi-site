@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica Unisex in Acetato KAO-343 | Fornitore Personalizzato"
-seoDescription: "Eleva il tuo brand con montature ottiche unisex in acetato personalizzabili. Realizzate in acetato Mazzucchelli premium con MOQ di 300 pezzi e supporto di fabbrica OEM/ODM completo."
-seoKeywords: "produttore montature ottiche acetato, occhiali unisex personalizzabili, occhiali luxury private label, fabbrica montature ottiche cinesi, montature acetato ingrosso, produzione occhiali su misura, fornitore montature ottiche premium, occhiali personalizzati OEM Cina"
+seoTitle: "Fabbrica OEM di Montature Cat-Eye Rosa in Acetato private label | KAO-343"
+seoDescription: "Montature ottiche cat-eye in acetato Mazzucchelli. Sviluppa questo modello rosa, cachi o nero per la produzione private label; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature cat-eye rosa in acetato OEM, fabbrica di montature cat-eye personalizzate, montature ottiche in acetato private label ODM, sviluppo di montature cat-eye in acetato, personalizzazione delle dimensioni per montature cat-eye, fornitore di montature in acetato Mazzucchelli"
 ---
 
 ## Caratteristiche

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-227 Monturas Ópticas de Metal de Lujo Únicas | Proveedor Mayorista"
-seoDescription: "Eleve su cartera de marca propia con las monturas ópticas KMO-227 de acetato y metal personalizables. Construcción híbrida premium, MOQ de 300 y soporte OEM/ODM completo."
-seoKeywords: "monturas ópticas de acetato y metal, fabricante de gafas personalizadas, monturas ópticas de metal al por mayor, fábrica de gafas china, monturas ópticas OEM ODM, gafas de lujo de marca propia, producción de gafas boutique premium, monturas unisex personalizables"
+seoTitle: "Fabricante de monturas cuadradas redondeadas de acetato y metal a medida | KMO-227"
+seoDescription: "Monturas ópticas cuadradas redondeadas de acetato con varillas finas de metal, adaptadas a sus requisitos de marca propia como modelo mixto, 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato y metal, monturas cuadradas redondeadas a medida OEM, monturas de acetato y metal de marca propia, fábrica de monturas ópticas de acetato, proveedor de monturas con varillas de metal, desarrollo de monturas de acetato ODM, fabricante de monturas ópticas a medida"
 ---
 
 ## Características

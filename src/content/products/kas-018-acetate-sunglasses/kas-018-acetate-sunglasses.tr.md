@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Lüks Unisex Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Private label portföyünüzü KAS-018 lüks asetat güneş gözlüğü ile yükseltin. 3+2 varil menteşeli premium Mazzucchelli çerçeveler. 300 adet MOQ ile tam OEM/ODM."
-seoKeywords: "asetat güneş gözlüğü üreticisi, lüks private label gözlük, özel güneş gözlüğü Çin, KAS-018 asetat çerçeveler, toptan tasarımcı gözlükleri, Çin gözlük fabrikası, ısmarlama gözlük üretimi, kişiselleştirilebilir güneş gözlüğü"
+seoTitle: "Özel Kedi Gözü Mazzucchelli Güneş Gözlüğü Üreticisi | KAS-018"
+seoDescription: "Mazzucchelli asetat kedi gözü güneş gözlükleri, naylon lenslerle. Ön formu ve lens tonunu özel markanız için uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü üreticisi, özel kedi gözü asetat güneş gözlüğü, kedi gözü güneş gözlüğü OEM, özel markalı asetat güneş gözlüğü fabrikası, uniseks kedi gözü güneş gözlüğü tedarikçisi, kedi gözü güneş gözlüğü ODM geliştirme, özel asetat gözlük üreticisi"
 ---
 
 ## Özellikler

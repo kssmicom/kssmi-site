@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Audaci KAS-130 | Produttore su Misura"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali in acetato personalizzabili KAS-130. Materiale Mazzucchelli e cerniere 4+3. Supporto OEM/ODM con MOQ 300."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM Cina, occhiali private label lusso, fabbrica occhiali acetato Mazzucchelli, produzione occhiali su misura, fornitore occhiali firmati all'ingrosso, fabbrica occhiali cinese premium, montature acetato personalizzabili"
+seoTitle: "Fabbrica OEM di occhiali da sole rotondi compatti in acetato private label | KAS-130"
+seoDescription: "Occhiali da sole rotondi compatti in acetato Mazzucchelli. Adattate misure della montatura e abbinamento delle lenti per ordini private label; minimo 300 paia/modello."
+seoKeywords: "occhiali da sole in acetato Mazzucchelli, occhiali da sole rotondi compatti in acetato, produttore di occhiali da sole in acetato rotondi, occhiali da sole in acetato su misura OEM, occhiali da sole rotondi private label ODM, sviluppo del design di occhiali da sole in acetato, fornitore di occhiali da sole con lenti in nylon"
 ---
 
 ## Caratteristiche

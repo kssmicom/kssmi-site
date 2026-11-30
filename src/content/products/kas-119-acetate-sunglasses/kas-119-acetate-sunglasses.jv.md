@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Kacamata Hitam Asetat Unisex Wani & Mewah | Pemasok Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata asetat Mazzucchelli unisex bespoke. Kita nyedhiyakake kustomisasi OEM / ODM lengkap lan MOQ 300 sing bisa diakses."
-seoKeywords: "pabrikan kacamata hitam asetat, kacamata hitam OEM khusus, kacamata merek pribadi mewah, bingkai asetat grosir, pabrik kacamata Cina, kacamata hitam unisex bespoke OEM, pemasok kacamata premium, produksi kacamata China"
+seoTitle: "Produsen kacamata srengenge asetat persegi dawa desain kandel miturut pesenan | KAS-119"
+seoDescription: "Kacamata srengenge asetat persegi dawa desain kandel saka Mazzucchelli, JIMEI utawa JINYU. Garap paduan warna mozaik lan proporsi ngarep kanggo produksi OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat miturut pesenan, kacamata srengenge asetat OEM ODM, kacamata srengenge asetat label pribadi, produsen kacamata srengenge asetat Mazzucchelli, pabrik kacamata srengenge asetat persegi dawa, pemasok kacamata srengenge asetat mozaik, pabrik OEM kacamata srengenge miturut pesenan"
 ---
 
 ## Spesifikasi

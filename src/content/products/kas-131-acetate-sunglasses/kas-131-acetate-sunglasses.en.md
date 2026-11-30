@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Sporty Luxury Acetate Sunglasses | Production Partner"
-seoDescription: "Partner with a premier custom manufacturer for sporty luxury acetate sunglasses. High-grade Mazzucchelli frames with 300 MOQ and full OEM/ODM bespoke support."
-seoKeywords: "acetate sunglasses manufacturer, custom eyewear manufacturer, luxury private label eyewear, Chinese acetate frame factory, designer eyewear wholesale, bespoke sunglasses production, China eyewear supplier"
+seoTitle: "Custom Bold Rectangular Acetate Sunglasses Manufacturer | KAS-131"
+seoDescription: "Bold rectangular Mazzucchelli acetate sunglasses built for private-label development, with custom nylon lens selection and a 300 pairs/model minimum."
+seoKeywords: "acetate sunglasses manufacturer, custom rectangular sunglasses, Mazzucchelli acetate sunglasses, private label sunglasses manufacturer, OEM acetate sunglasses factory, rectangular acetate sunglasses supplier, custom sunglasses development"
 ---
 
 ## Technical Features

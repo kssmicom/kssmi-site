@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Mewah KAO-342 | Produsen Kustom"
-seoDescription: "Nggoleki produksi frame optik asetat kustom? Kita nawakake frame Mazzucchelli, JIMEI, JINYU sing bisa disesuaikan kanthi dhukungan B2B OEM/ODM lengkap lan MOQ murah 300 pcs."
-seoKeywords: "produsen frame optik asetat, frame optik OEM kustom, kacamata label pribadi mewah, grosir frame asetat, pabrik kacamata asetat cina, supplier kacamata bisa dicocokake, produksi frame optik pesenan, produsen kacamata cina"
+seoTitle: "Produsen Frame Optik Asetat Kembang Khusus | KAO-342"
+seoDescription: "Frame optik asetat Mazzucchelli kanthi ngarep kembang ijo utawa cangkang ireng lan tangkai kontras. Setel desain bingkai kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, frame asetat kembang rong warna OEM, pabrik frame kacamata asetat khusus, frame optik asetat label pribadi, pangembangan frame asetat kembang, kustomisasi ukuran frame optik asetat, supplier kacamata asetat Mazzucchelli"
 ---
 
 ## Fitur

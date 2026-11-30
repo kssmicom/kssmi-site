@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Gafas de Sol de Titanio Únicas | Socio de Producción"
-seoDescription: "Asóciese con un fabricante de primer nivel de gafas de sol de titanio de lujo. Ofrecemos personalización OEM/ODM completa para marcas privadas con un MOQ de 300 uds."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol OEM personalizadas, gafas de lujo marca propia, monturas de titanio al por mayor, fábrica de gafas en China, proveedor de gafas de sol premium"
+seoTitle: "Fábrica de gafas de sol redondas de titanio para marca propia | KTS-021"
+seoDescription: "Desarrolle gafas de sol redondas finas de titanio con su marca y seleccione lentes de nailon para su diseño; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol redondas de titanio a medida, gafas de sol redondas de titanio de marca privada, producción OEM de gafas de sol de titanio, fábrica ODM de gafas de titanio, gafas de sol redondas de titanio personalizadas, desarrollo de gafas de titanio a medida"
 ---
 
 ## Características

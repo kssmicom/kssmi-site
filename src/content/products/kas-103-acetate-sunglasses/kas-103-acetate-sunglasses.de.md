@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-103 Mutige Fashion-Acetat-Sonnenbrille | Custom Fabrik China"
-seoDescription: "Partnern Sie mit unserer Custom-Fabrik für die mutige KAS-103 Acetat-Sonnenbrille. Mit Premium-Mazzucchelli-Mustern und 3+2 Scharnieren. Professionelles OEM/ODM mit 300 MOQ."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, Custom OEM Sonnenbrillen, Luxus Private Label Brillen, Acetat-Fassungen Großhandel, China Brillenfirma, Fashion-Sonnenbrillen OEM, Premium Brillenlieferant, maßgeschneiderte Acetat-Produktion"
+seoTitle: "Hersteller karierter Acetat-Sonnenbrillen nach Maß | KAS-103"
+seoDescription: "Rechteckige Sonnenbrillen aus Mazzucchelli-Acetat mit Schachbrettmuster; ODM-Entwicklung der Farbstellung nach Ihren Vorgaben. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat Sonnenbrillen, Hersteller karierter Acetat-Sonnenbrillen, rechteckige Acetat-Sonnenbrillen OEM, Fabrik für Acetat-Sonnenbrillen nach Maß, Private Label Acetat-Sonnenbrillen ODM, Lieferant für Acetat-Farbentwicklung, Entwicklung von Sonnenbrillen mit Nylonlinsen"
 ---
 
 ## Eigenschaften

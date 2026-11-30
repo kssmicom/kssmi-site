@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Gafas de Sol Unisex de Acetato | Proveedor Custom"
-seoDescription: "Gafas de sol de acetato premium Mazzucchelli, JIMEI, JINYU disponibles para personalización OEM/ODM completa. Siluetas unisex para marcas de moda. Desde 300 MOQ."
-seoKeywords: "fabricante gafas sol acetato personalizado, OEM gafas acetato, proveedor private label gafas sol, gafas acetato al por mayor China, fábrica OEM gafas sol moda, gafas unisex personalizables, producción gafas acetato a medida"
+seoTitle: "Fabricante de gafas de sol ovaladas finas de acetato Mazzucchelli | KAS-504"
+seoDescription: "Gafas de sol ovaladas slim de acetato Mazzucchelli, JIMEI o JINYU con lentes de nailon; ajustamos montura y colores para marca privada. 300 pares/modelo."
+seoKeywords: "gafas de sol ovaladas slim de acetato Mazzucchelli, fabricante de gafas de sol ovaladas slim de acetato, fábrica OEM de gafas de sol de acetato a medida, desarrollo de gafas de sol ovaladas de marca privada, proveedor de gafas de sol de acetato con lentes de nailon, fabricación ODM de monturas de sol de acetato, abastecimiento de gafas de sol ovaladas de acetato"
 ---
 
 ## Características

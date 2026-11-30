@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Logam Hibrid KMS-007 | Pengilang Berpesan"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam logam hibrid yang boleh disesuaikan. Kemasan asetat berkualiti tinggi, engsel spring, dan 300 MOQ untuk jenama premium."
-seoKeywords: "pengilang cermin mata hitam logam hibrid, pengeluaran kacamata tersuai China, cermin mata hitam label peribadi mewah, pembekal cermin mata hitam logam borong, bingkai logam asetat berpesan, cermin mata hitam boleh disesuaikan OEM, kilang kacamata premium China, cermin mata hitam logam kelas tinggi"
+seoTitle: "Kilang OEM Cermin Mata Hitam Bulat Asetat Label Peribadi | KMS-007"
+seoDescription: "Cermin mata hitam bulat asetat dengan tangkai logam nipis dan kanta AC atau nilon; 300 pasang/model, warna dan keselesaan dibangunkan untuk jenama anda."
+seoKeywords: "pengilang cermin mata hitam bulat asetat tersuai, cermin mata hitam asetat tangkai logam, kilang cermin mata hitam label peribadi, pembekal cermin mata hitam OEM/ODM, pengilang cermin mata hitam kanta AC, cermin mata hitam asetat tersuai, cermin mata hitam bulat asetat putih"
 ---
 
 ## Ciri-ciri Utama

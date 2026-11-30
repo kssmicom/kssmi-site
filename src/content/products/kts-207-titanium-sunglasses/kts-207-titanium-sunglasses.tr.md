@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-207 Lüks Moda Titanyum Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "Özelleştirilebilir havacılık sınıfı titanyum güneş gözlükleriyle özel marka portföyünüzü yükseltin. Naylon lensli ve OEM/ODM için 300 MOQ'lu premium KTS-207 çerçeveler."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM güneş gözlüğü fabrikası, lüks özel marka gözlük, Çinli titanyum çerçeve tedarikçisi, sipariş üzerine güneş gözlüğü üretimi, toptan unisex gözlük Çin, özelleştirilebilir premium güneş gözlüğü, lüks markalar için gözlük"
+seoTitle: "Özel Etiket Çerçevesiz Titanyum Güneş Gözlüğü fabrikası | KTS-207"
+seoDescription: "Düz üstlü geometrik lens profiline sahip çerçevesiz titanyum güneş gözlüğü. Özel etiket ve OEM geliştirme metal kaplamayı ve oturuşu uyarlar; minimum 300 çift/model."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, çerçevesiz titanyum güneş gözlüğü, özel geometrik güneş gözlüğü üreticisi, çerçevesiz güneş gözlüğü OEM fabrikası, özel etiket titanyum güneş gözlüğü, gözlük ODM geliştirme, titanyum güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

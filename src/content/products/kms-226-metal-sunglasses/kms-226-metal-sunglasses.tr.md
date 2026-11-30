@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Lüks Metal Güneş Gözlüğü | OEM Üretici"
-seoDescription: "İyon kaplamalı KMS-226 metal güneş gözlükleri için önde gelen Çinli üreticiyle ortaklık kurun. OEM/ODM özelleştirme, 300 adet MOQ ile tam destek."
-seoKeywords: "metal güneş gözlüğü üreticisi, OEM özel güneş gözlüğü, lüks özel marka gözlük, metal çerçeve toptan, Çin gözlük fabrikası, özelleştirilebilir metal gözlük, sipariş üretimi, Çin gözlük tedarikçisi"
+seoTitle: "OEM Yuvarlak metal güneş gözlüğü özel etiket fabrikası | KMS-226"
+seoDescription: "İnce iyon kaplamalı çerçeveli yuvarlak metal güneş gözlüğü, naylon lensler. Özel etiket üretiminde her sipariş için renk ve lens seçebilirsiniz. 300 çift/model."
+seoKeywords: "güneş gözlüğü üreticisi, özel üretim metal güneş gözlüğü, özel etiket güneş gözlüğü üreticisi, özel üretim güneş gözlüğü üreticisi, yuvarlak metal güneş gözlüğü fabrikası, özel etiket gözlük üreticisi, OEM/ODM gözlük üretimi"
 ---
 
 ## Özellikler

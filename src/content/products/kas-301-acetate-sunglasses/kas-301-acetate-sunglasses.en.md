@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Bold Luxury Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable KAS-301 bold acetate sunglasses. Premium Mazzucchelli material, 4+3 hinges, and 300 MOQ for OEM/ODM."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Chinese acetate frames factory, bespoke sunglasses production, Mazzucchelli acetate eyewear supplier, premium eyewear brands partner, China eyewear manufacturing"
+seoTitle: "Custom Bold Rectangular Acetate Sunglasses Manufacturer | KAS-301"
+seoDescription: "Bold rectangular acetate sunglasses with thick rims in Mazzucchelli, JIMEI or JINYU acetate. Adapt the chunky front and lens tint for OEM; 300 pairs/model."
+seoKeywords: "custom rectangular acetate sunglasses manufacturer, OEM ODM bold acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses factory, thick rim acetate sunglasses supplier, chunky rectangular sunglass OEM, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

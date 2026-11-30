@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Klasik Retro Unisex Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KAS-308 asetat güneş gözlükleri için Çin'in önde gelen fabrikasıyla ortaklık kurun. Tam OEM/ODM özelleştirme ve esnek 300 MOQ ile premium Mazzucchelli malzeme."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, Çin asetat çerçeve fabrikası, retro unisex güneş gözlüğü toptan, premium güneş gözlüğü tedarikçisi, özelleştirilebilir gözlük üretimi, Çin gözlük üretimi"
+seoTitle: "Özel Etiket Kare Asetat Güneş Gözlüğü Üreticisi | KAS-308"
+seoDescription: "Geniş kare asetat güneş gözlükleri, Mazzucchelli asetatla OEM spesifikasyonunuza göre düz geniş kaş hattı ve asetat saplarla üretilir, 300 çift/model."
+seoKeywords: "kare asetat güneş gözlüğü üreticisi, özel kare asetat güneş gözlüğü OEM, Mazzucchelli asetat güneş gözlüğü üreticisi, özel etiket kare güneş gözlüğü, geniş kare asetat güneş gözlüğü tedarikçisi, asetat güneş gözlüğü ODM tasarımı, özel asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

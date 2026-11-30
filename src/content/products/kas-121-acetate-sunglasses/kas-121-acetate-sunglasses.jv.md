@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Kacamata Hitam Asetat Vintage Klasik | Supplier Kustom"
-seoDescription: "Tingkatake label pribadi mewah sampeyan nganggo kacamata hitam asetat Mazzucchelli premium sing diilhami vintage. Kita nawakake kustomisasi OEM/ODM lengkap kanthi MOQ 300 unit."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata mewah private label, frame asetat grosir, pabrik kacamata asetat China, kacamata hitam bespoke OEM, supplier kacamata desainer independen, produksi kacamata hitam China"
+seoTitle: "Produsen OEM kacamata srengenge bunder saka asetat Mazzucchelli | KAS-121"
+seoDescription: "Kacamata srengenge bunder saka asetat Mazzucchelli kanthi lensa kompak lan kreteg amba. Atur ngarep gaya vintage lan warna lensa kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge bunder asetat, kacamata srengenge bunder vintage OEM, kacamata srengenge bunder asetat label pribadi, kacamata srengenge bunder asetat Mazzucchelli, pabrik kacamata srengenge asetat miturut pesenan, pangembangan kacamata srengenge bunder OEM ODM, produsen kacamata srengenge miturut pesenan"
 ---
 
 ## Fitur

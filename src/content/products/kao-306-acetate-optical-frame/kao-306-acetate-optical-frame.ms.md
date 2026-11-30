@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Bingkai Optik Asetat Kelabu Uniseks | OEM/ODM"
-seoDescription: "Bingkai optik asetat Mazzucchelli 46-23-145 mm menggabungkan engsel 7 ruas dengan alas hidung bersepadu. Saiz dan logo laser tersuai OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat kelabu uniseks, bingkai optik asetat Mazzucchelli OEM, kilang bingkai optik tersuai di China, bingkai label peribadi untuk pereka fesyen, borong cermin mata asetat warna zaitun, bingkai optik dengan logo laser tersuai, penyesuaian saiz bingkai asetat ODM, pembekal cermin mata dengan engsel rivet"
+seoTitle: "Pengeluar Bingkai Asetat Segi Empat Lutsinar Tersuai | KAO-306"
+seoDescription: "Pengeluaran OEM/ODM tersuai bingkai optik asetat lutsinar segi empat tepat. Sesuaikan perkadaran dan warna hadapan dengan reka bentuk bingkai anda; 300 pasang/model."
+seoKeywords: "bingkai optik asetat lutsinar, pengeluar bingkai asetat tersuai, bingkai optik OEM ODM, cermin mata asetat jenama sendiri, bingkai asetat Mazzucchelli, bingkai segi empat OEM, pengeluar cermin mata tersuai"
 ---
 
 ## Ciri-ciri Utama

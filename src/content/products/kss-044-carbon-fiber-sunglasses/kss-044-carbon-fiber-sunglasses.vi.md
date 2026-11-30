@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát sợi carbon xa xỉ KSS-044 | Nhà sản xuất OEM tùy chỉnh"
-seoDescription: "Nhập khẩu kính mát sợi carbon KSS-044 cao cấp từ nhà sản xuất OEM hàng đầu Trung Quốc. Chúng tôi cung cấp tùy chỉnh ODM toàn diện cho các thương hiệu xa xỉ với MOQ 200 chiếc."
-seoKeywords: "nhà sản xuất kính mát sợi carbon, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng Trung Quốc, bán sỉ gọng sợi carbon, nhà cung cấp kính mát xa xỉ, kính mắt sợi carbon tùy chỉnh, nhà sản xuất kính mát B2B, kính mắt chất lượng xuất khẩu Trung Quốc"
+seoTitle: "Xưởng kính mát sợi carbon vuông nhãn riêng | KSS-044"
+seoDescription: "Kính mát vuông sợi carbon với vành kín và góc bo mềm; chỉ định lớp hoàn thiện vân dệt và độ vừa cho nhãn riêng, 200 cặp/mẫu."
+seoKeywords: "kính mát vuông sợi carbon tùy chỉnh, nhà sản xuất kính mát vuông sợi carbon, xưởng kính mát sợi carbon OEM/ODM, kính mát vuông nhãn riêng, nhà cung cấp kính mát sợi carbon OEM/ODM, phát triển kính sợi carbon, nhà sản xuất kính mát vuông"
 ---
 
 ## Đặc điểm

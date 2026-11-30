@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Metal de Lujo KMO-255 | Fábrica Personalizada"
-seoDescription: "Asóciese con un fabricante premium para monturas ópticas de metal KMO-255. Estructura híbrida de acetato/metal e Ion Plating. MOQ de 300 para OEM/ODM."
-seoKeywords: "fabricante de monturas ópticas de metal, gafas OEM personalizadas China, monturas de lujo de marca propia, gafas híbridas de acetato y metal, fábrica de monturas ópticas al por mayor, producción de gafas personalizables, monturas premium para diseñadores, proveedor de monturas ópticas de China"
+seoTitle: "Fabricante de Monturas Metálicas Geométricas Marca Propia | KMO-255"
+seoDescription: "Monturas metálicas geométricas en morado con barra dorada brillante y detalles en acetato. Desarrolla color y acabado en ODM sobre una base de 300 pares/modelo."
+seoKeywords: "monturas ópticas metálicas geométricas, monturas híbridas de acetato y metal personalizadas, fabricante de gafas geométricas de marca propia, monturas ópticas metálicas OEM ODM, gafas metálicas con barra superior dorada, proveedor de gafas metálicas personalizadas, fábrica de monturas metálicas moradas"
 ---
 
 ## Características

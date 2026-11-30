@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Gafas de Sol de Acetato Unisex Atrevidas | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de acetato unisex atrevidas KAS-302. Material Mazzucchelli premium y personalización OEM/ODM con 300 MOQ."
-seoKeywords: "gafas de sol de acetato, gafas de sol unisex, fabricante de gafas, fábrica de gafas en China, marcas de moda de lujo, gafas de marca propia, producción de gafas personalizadas, proveedor de gafas OEM"
+seoTitle: "Fábrica OEM de gafas de sol ovaladas de diseño marcado en acetato Mazzucchelli | KAS-302"
+seoDescription: "Gafas de sol ovaladas de diseño marcado con borde superior elevado en acetato Mazzucchelli. Adapte ajuste unisex y tono de lentes de nailon para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato ovaladas a medida, gafas de sol de acetato unisex OEM ODM, gafas de sol de acetato marca propia, fábrica de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol de acetato ovaladas audaces, gafas de sol de acetato amplias OEM, fabricante de gafas de sol de acetato a medida"
 ---
 
 ## Características

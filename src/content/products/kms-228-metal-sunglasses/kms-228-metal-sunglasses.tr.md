@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Lüks Moda Metal Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "İyon kaplama ve naylon lenslere sahip KMS-228 lüks metal güneş gözlükleri için lider bir özel üretici ile ortak olun. Tam OEM/ODM desteği ile 300 MOQ."
-seoKeywords: "metal güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan metal çerçeveler, Çin gözlük fabrikası, özelleştirilebilir güneş gözlüğü üreticisi, premium güneş gözlüğü tedarikçisi, Çin gözlük üretimi"
+seoTitle: "Büyük geometrik metal güneş gözlüğü ODM fabrikası | KMS-228"
+seoDescription: "Geniş ön yüzlü, büyük geometrik metal güneş gözlüğü ve gradyan naylon lensler. Şekil ve kaplamayı ODM projesiyle geliştiriyoruz. 300 çift/model."
+seoKeywords: "güneş gözlüğü üreticisi, özel üretim güneş gözlüğü üreticisi, özel etiket güneş gözlüğü üreticisi, büyük güneş gözlüğü üreticisi, geometrik metal güneş gözlüğü fabrikası, özel gözlük üreticisi, OEM/ODM gözlük üretimi"
 ---
 
 ## Özellikler

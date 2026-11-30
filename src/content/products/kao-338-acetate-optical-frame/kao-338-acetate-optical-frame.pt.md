@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Armações Ópticas Acetato Luxo Retrô | Fornecedor"
-seoDescription: "Eleve seu portfólio de óculos de luxo com armações ópticas de acetato Mazzucchelli personalizáveis. Fabricação OEM/ODM especializada com MOQ de 300."
-seoKeywords: "fabricante armações ópticas acetato, fábrica óculos oem, óculos luxo marca própria, armações acetato premium atacado, produção óculos china, óculos personalizados designers, fornecedor armações ópticas luxo"
+seoTitle: "Fábrica OEM de armações redondas de acetato com ponte de fechadura sob medida | KAO-338"
+seoDescription: "Armações redondas largas em acetato com ponte de fechadura e aros havana. Adapte medidas e cores para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato redondas com ponte de fechadura sob medida, armações ópticas redondas de acetato OEM, armações ODM de marca própria, fornecedor de armações de acetato havana, personalização de medidas de armações de acetato, fábrica de desenvolvimento de óculos redondos"
 ---
 
 ## Características

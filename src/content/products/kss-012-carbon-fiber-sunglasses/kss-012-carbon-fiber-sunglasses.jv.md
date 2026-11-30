@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Serat Karbon Mewah Klasik KSS-012 | Produsen OEM"
-seoDescription: "Mitra karo produsen Cina sing unggul kanggo kacamata hitam serat karbon mewah KSS-012. Kacamata karbon kelas dirgantara CNC kanthi layanan OEM/ODM lan MOQ 200."
-seoKeywords: "produsen kacamata hitam serat karbon, bingkai karbon kustom, OEM kacamata mewah Cina, grosir kacamata hitam serat karbon, kacamata karbon mesin CNC, kacamata hitam mewah label pribadi, bingkai rasio kekuatan-kanggo-bobot dhuwur, kacamata karbon dirgantara premium"
+seoTitle: "Pabrik kacamata hitam ndhuwur rata serat karbon label pribadi | KSS-012"
+seoDescription: "Kacamata hitam ndhuwur rata serat karbon kanthi bingkai ndhuwur kandel lan lensa nilon; ngembangake anyaman lan werna lensa kanggo label pribadi; lot 200 pasang/model."
+seoKeywords: "kacamata hitam ndhuwur rata serat karbon, produsen kacamata hitam ndhuwur rata khusus, pabrik kacamata hitam serat karbon kanthi bingkai ndhuwur, kacamata hitam lensa nilon ODM, kacamata hitam ndhuwur rata label pribadi, pangembangan kacamata serat karbon OEM ODM, kacamata hitam serat karbon bingkai ndhuwur kandel"
 ---
 
 ## Fitur

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Kính mát Titan xa xỉ | Nhà cung cấp tùy chỉnh bán buôn"
-seoDescription: "Nâng cao danh mục đầu tư xa xỉ của bạn với kính mát titan cao cấp của chúng tôi. Chúng tôi cung cấp sản xuất OEM/ODM theo yêu cầu với MOQ 300 linh hoạt cho các thương hiệu B2B toàn cầu."
-seoKeywords: "nhà sản xuất kính mát titan, kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng xa xỉ, gọng titan bán buôn, nhà máy sản xuất kính mắt theo yêu cầu của Trung Quốc, nhà cung cấp kính mát cao cấp, sản xuất kính mát có thể tùy chỉnh, sản xuất kính mắt xa xỉ tại Trung Quốc"
+seoTitle: "Nhà máy OEM kính mát titan không gọng dáng hình học theo yêu cầu | KJS-010"
+seoDescription: "Kính mát titan không gọng với tròng góc cạnh chuyển màu xanh hoặc tím; điều chỉnh hình học và phối màu cho sản xuất nhãn riêng, tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát titan không gọng, nhà sản xuất kính mát không gọng dáng hình học, nhà máy OEM kính mát không gọng theo yêu cầu, phát triển thiết kế tròng kính mát không gọng, nhà cung cấp kính mát không gọng tròng nylon, cung ứng gọng titan không viền, sản xuất OEM kính không gọng"
 ---
 
 ## Đặc điểm

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Frame Optik Logam Trendi | Mitra Produksi"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame optik logam KMO-251 sing bisa dikustomisasi. Kita nawakake produksi OEM/ODM premium kanggo jaringan optik mewah. 300 MOQ."
-seoKeywords: "produsen frame optik logam, kacamata OEM kustom, frame label pribadi mewah, grosir kacamata optik, pabrik kacamata China, frame logam pesenan, pemasok frame optik premium"
+seoTitle: "Produsen Frame Optik Logam Bunder Warna Blok Kustom | KMO-251"
+seoDescription: "Frame optik logam bunder warna blok kanthi rim dipérang lan tangkai tipis. Rancang manèh warna saben bagéan kanggo label pribadi; 300 pasang/model."
+seoKeywords: "frame optik logam bunder warna blok, produsen frame optik logam kustom, frame logam label pribadi, kacamata logam OEM ODM, frame logam rim dipérang, produsen kacamata kustom, pabrik frame logam warna blok"
 ---
 
 ## Fitur

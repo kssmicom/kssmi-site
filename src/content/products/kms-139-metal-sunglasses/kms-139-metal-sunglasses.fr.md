@@ -52,9 +52,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Métal de Luxe KMS-139 | Fabricant sur Mesure"
-seoDescription: "Élevez votre marque avec les lunettes de soleil en métal de luxe KMS-139. Dotées de montures de qualité aérospatiale et de charnières en barillet 2+1. MOQ 300 avec support complet de personnalisation OEM/ODM."
-seoKeywords: "fabricant de lunettes de soleil en métal, lunettes de luxe personnalisées OEM, usine de lunettes de qualité aérospatiale, lunettes en métal de marque propre, partenaire de production de lunettes en Chine, fournisseur de lunettes de mode sur mesure, concepteur de montures en métal haut de gamme, vente en gros de lunettes en métal personnalisables"
+seoTitle: "Fabricant de lunettes de soleil carrées aux angles arrondis en métal sur mesure | KMS-139"
+seoDescription: "Lunettes de soleil carrées aux angles arrondis en métal, pont torsadé et verres en nylon ; la face et la finition ionique s'adaptent à votre marque. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil, fabricant de lunettes de soleil sur mesure, fabricant de lunettes de soleil en marque propre, lunettes de soleil en métal sur mesure, usine de lunettes de soleil carrées aux angles arrondis, fabrication de lunettes OEM/ODM, fabricant de lunettes sur mesure"
 ---
 
 ## Caractéristiques

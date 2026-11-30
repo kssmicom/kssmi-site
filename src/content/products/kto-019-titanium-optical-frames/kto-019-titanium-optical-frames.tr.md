@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Lüks Unisex Titanyum Optik Çerçeveler | Özel Fabrika"
-seoDescription: "Dayanıklılık ve konfor için tasarlanmış premium unisex titanyum optik çerçeveler. Fabrikamız, lüks markalar için 300 adet MOQ ile tam OEM/ODM özelleştirme sunmaktadır."
-seoKeywords: "titanyum optik çerçeveler, özel gözlük üreticisi, lüks özel marka gözlük, OEM titanyum çerçeve fabrikası, Çin gözlük üretimi, toptan optik çerçeve, ısmarlama gözlük özelleştirme, premium marka gözlük tedarikçisi"
+seoTitle: "Özel Üretim Yuvarlak Titanyum Çift Köprü Çerçeve Üreticisi | KTO-019"
+seoDescription: "Çift köprülü ve üst çubukta renkli vurguları olan yuvarlak titanyum optik çerçeve; vurgu rengi ve yüzey işlemi özel etiket için uyarlanabilir, 300 çift/modelden."
+seoKeywords: "özel üretim titanyum optik çerçeve, yuvarlak titanyum çerçeve üreticisi, çift köprü titanyum çerçeve fabrikası, özel etiket titanyum optik çerçeve, OEM/ODM titanyum çerçeve tedarikçisi, özel üretim yuvarlak optik çerçeve, titanyum gözlük üretimi Özel üretim"
 ---
 
 ## Özellikler

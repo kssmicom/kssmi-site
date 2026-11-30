@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-321 Fashion Classic Acetate Sunglasses | Production Partner"
-seoDescription: "Elevate your private label portfolio with customizable KAS-321 acetate sunglasses. Featuring premium Mazzucchelli materials and 300 MOQ for global brands."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Mazzucchelli acetate frames wholesale, Chinese eyewear factory, bespoke eyewear production, premium unisex sunglasses supplier, China acetate eyewear production"
+seoTitle: "Private Label Square Acetate Sunglasses OEM Factory | KAS-321"
+seoDescription: "Square Mazzucchelli acetate sunglasses with a flat brow line and a wide bridge, adapted for private label OEM/ODM work. Production starts at 300 pairs/model."
+seoKeywords: "square acetate sunglasses factory, custom Mazzucchelli acetate sunglasses, private label sunglasses manufacturer, OEM ODM square acetate eyewear, square sunglasses private label production, acetate sunglasses custom development, Mazzucchelli square sunglasses OEM"
 ---
 
 ## Technical Features

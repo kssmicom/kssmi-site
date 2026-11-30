@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-031 Luxury Carbon Fiber Sunglasses | Wholesale OEM Factory"
-seoDescription: "KSS-031: Premium aerospace-grade carbon fiber sunglasses featuring CNC precision & 2+1 barrel hinges. Expert OEM/ODM services for global eyewear brands. 200 MOQ."
-seoKeywords: "carbon fiber sunglasses manufacturer, custom OEM sunglasses China, wholesale carbon fiber frames, private label eyewear supplier, luxury sunglasses wholesale factory, CNC carbon fiber eyewear, B2B sunglasses manufacturer, export quality sunglasses OEM"
+seoTitle: "Custom Double-Bridge Carbon Fiber Sunglasses OEM Factory | KSS-031"
+seoDescription: "Rounded carbon fiber sunglasses with a double bridge; develop the weave finish and frame fit for ODM projects, with production starting at 200 pairs/model."
+seoKeywords: "custom double-bridge carbon fiber sunglasses, rounded double-bridge carbon fiber sunglasses, carbon fiber sunglasses manufacturer, private label carbon fiber sunglasses, OEM/ODM carbon fiber sunglasses development, double-bridge sunglasses OEM factory, custom carbon fiber eyewear supplier"
 ---
 
 ## Technical Features

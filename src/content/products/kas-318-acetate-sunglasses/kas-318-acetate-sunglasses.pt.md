@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Óculos de Sol de Acetato Fashion e Trendy | Fornecedor Atacadista"
-seoDescription: "Eleve o portfólio da sua marca própria com os óculos de sol de acetato fashion personalizáveis KAS-318. Armações Mazzucchelli premium, MOQ de 300 e total flexibilidade OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de luxo marca própria, armações de acetato no atacado, fábrica de óculos chinesa, óculos de sol fashion OEM, fornecedor de óculos premium, produção de óculos personalizáveis"
+seoTitle: "Fábrica OEM de óculos de sol geométricos de acetato para marca própria | KAS-318"
+seoDescription: "Óculos de sol geométricos em acetato Mazzucchelli. Desenvolva o design dos aros facetados e a cor das lentes para produção de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol geométricos em acetato, óculos de sol geométricos em acetato sob medida OEM, óculos de sol geométricos em acetato Mazzucchelli, fábrica de óculos de sol geométricos de marca própria, desenvolvimento OEM ODM de óculos de sol em acetato, adaptação de design de óculos de sol em acetato, fornecedor de óculos em acetato sob medida"
 ---
 
 ## Características

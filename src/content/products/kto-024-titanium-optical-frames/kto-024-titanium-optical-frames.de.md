@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-024 Luxus-Titan-Brillenfassungen | Individuelle Fabrik"
-seoDescription: "Werten Sie Ihre Premium-Brillenkollektion mit den KTO-024 Titan-Brillenfassungen auf. Wir bieten vollständige OEM/ODM-Anpassung mit einer MOQ von 300 für Luxusmarken."
-seoKeywords: "Hersteller von Titan-Brillenfassungen, Lieferant für individuelle Titanbrillen, Großhandel für Luxusbrillen, Titanbrillen-Fabrik China, maßgeschneiderte Titanfassungen Produktion, OEM-Brillenfassungen für Luxusmarken, chinesischer Private-Label-Brillenhersteller, anpassbare Titan-Brillenfassungen"
+seoTitle: "OEM-Fabrik für abgerundet-quadratische Titan-Brillenfassungen nach Maß | KTO-024"
+seoDescription: "Eckige Titan-Brillenfassungen mit schmalem Rahmen und Bügel, bereit für die Private-Label-Entwicklung dieses Modells; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller von Titan-Brillenfassungen, eckige Titan-Brillenfassungen nach Maß, Titan-Brillenfassungen Private Label, Titan-Brillenfassungen OEM, Titan-Brillenfassungen Fabrik, eckige Titanbrillen, Titan-Brillen nach Maß vom Hersteller"
 ---
 
 ## Eigenschaften

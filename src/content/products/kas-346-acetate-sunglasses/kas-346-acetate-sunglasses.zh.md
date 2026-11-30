@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-346 潮范中性板材太阳镜 | 定制制造商"
-seoDescription: "与领先的定制制造商合作，获取 KAS-346 高品质马祖凯利板材太阳镜。提供全面的 OEM/ODM 定制，起订量 300 付。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢侈私有品牌眼镜, 批发板材镜架, 中国眼镜工厂, 定制太阳镜 OEM, 优质太阳镜供应商, 中国眼镜生产"
+seoTitle: "马祖凯利方形板材太阳镜制造商 | KAS-346"
+seoDescription: "采用马祖凯利（Mazzucchelli）、JIMEI或JINYU 板材的宽厚方形太阳镜；可针对自有品牌生产调整平直上框造型与配色。300付/款。"
+seoKeywords: "马祖凯利方形板材太阳镜, 定制方形板材太阳镜制造商, 自有品牌宽框方形太阳镜OEM, 板材太阳镜ODM开发, 尼龙镜片太阳镜工厂, 板材太阳镜框供应商, 定制板材眼镜制造"
 ---
 
 ## 特点

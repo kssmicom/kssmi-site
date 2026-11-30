@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Montature Ottiche in Acetato Retrò Uniche | Partner di Produzione"
-seoDescription: "Eleva il tuo portfolio private label con le montature ottiche in acetato premium KAO-315. Dotate di cerniere 4+3 barrel e MOQ di 300 con personalizzazione OEM/ODM completa."
-seoKeywords: "produttore montature ottiche acetato, occhiali OEM personalizzati, montature private label lusso, occhiali acetato ingrosso, fabbrica occhiali Cina, montature ottiche su misura, fornitore occhiali premium, produzione occhiali personalizzabile"
+seoTitle: "Fabbrica di montature acetato squadrate arrotondate a marchio privato | KAO-315"
+seoDescription: "Montature ottiche squadrate arrotondate in acetato Mazzucchelli, JIMEI o JINYU; sviluppo di colori e misure per marchio privato o OEM/ODM, 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, produttore di montature in acetato squadrate, montature da vista in acetato a marchio privato, montature ottiche in acetato avana OEM, misure personalizzate per montature in acetato, fabbrica ODM di occhiali in acetato, fornitore di montature in acetato"
 ---
 
 ## Caratteristiche

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas KTO-004 de Luxo em Titânio e Acetato | Fornecedor Atacadista"
-seoDescription: "Armações ópticas de luxo em titânio e acetato com eletrodeposição iônica e dobradiças de 3 barris. Personalização OEM/ODM completa para marcas de marca própria com MOQ de 300 peças."
-seoKeywords: "armações ópticas de titânio, fabricante de armações ópticas, fabricante chinês de óculos, marcas de óculos de luxo, armações ópticas de marca própria, fabricante de óculos personalizados, fábrica de óculos de titânio"
+seoTitle: "OEM Fabricante de armações ópticas redondas em titânio e acetato sob medida | KTO-004"
+seoDescription: "Armações ópticas redondas em titânio e acetato com frente de acetato clássica; adapte a profundidade da frente, o ajuste e as cores à sua marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas redondas em titânio e acetato, fabricante de armações ópticas em titânio sob medida, óculos de acetato de marca própria, desenvolvimento de armações ópticas OEM ODM, fornecedor de armações ópticas em titânio, fabricante de óculos sob medida, fábrica de armações ópticas de acetato"
 ---
 
 ## Características

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-334 Klassische Retro-Acetat-Brille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit anpassbaren Retro-Acetat-Brillenfassungen. Premium-Mazzucchelli-Acetat, 3+2-Zylinder-Nietenscharniere & flexibles 300er MOQ."
-seoKeywords: "acetat brillenfassung hersteller, custom OEM brille China, großhandel acetat brillen, private label brillenfassung, premium brillenlieferant, anpassbare retro brille, china acetat brillenfabrik, maßgeschneiderte brillenproduktion"
+seoTitle: "OEM-Hersteller runder Acetatfassungen nach Maß | KAO-334"
+seoDescription: "Kompakte runde Acetatfassungen von Mazzucchelli, Kristallblau und Schildpatt, auf Ihre Passform als Private Label abgestimmt; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, kompakte runde Acetat-Brillenfassungen OEM, Entwicklung von Private-Label-Acetatfassungen, Fabrik für runde Brillenfassungen nach Maß, Größenabstimmung von Acetatfassungen OEM, Lieferant optischer Acetatfassungen, Fertigung runder Mazzucchelli-Fassungen"
 ---
 
 ## Eigenschaften

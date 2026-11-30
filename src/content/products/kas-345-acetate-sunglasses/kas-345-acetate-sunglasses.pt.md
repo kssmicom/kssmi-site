@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Óculos de Sol em Acetato Trendy Unisex | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol em acetato trendy unisex KAS-345. Material Mazzucchelli premium, MOQ de 300 e personalização OEM/ODM completa."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol OEM personalizados, eyewear unisex premium, fábrica de armações de acetato chinesa, óculos de sol de marca própria de luxo, eyewear de acetato personalizável, parceiro de produção de óculos na China, óculos de moda sob medida"
+seoTitle: "Fabricante OEM de óculos de sol retangulares de acetato sob medida | KAS-345"
+seoDescription: "Óculos de sol retangulares em acetato Mazzucchelli, fabricados em OEM com ajuste segundo especificações e cor escolhida; pedido mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol retangulares de acetato Mazzucchelli, óculos de sol de acetato retangulares personalizados, óculos de sol de acetato marca própria OEM, fábrica de óculos de sol retangulares, lentes de sol de náilon personalizadas, fabricante de óculos de acetato, desenvolvimento OEM de óculos de sol de acetato"
 ---
 
 ## Características

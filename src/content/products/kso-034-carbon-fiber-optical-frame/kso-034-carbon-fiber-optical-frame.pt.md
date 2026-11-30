@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante de Armações Ópticas de Fibra de Carbono KSO-034 | OEM"
-seoDescription: "Parceria com uma fábrica líder na China de armações ópticas de fibra de carbono para o KSO-034. Material de grau aeroespacial com hastes de titânio. MOQ 200."
-seoKeywords: "fabricante de armação óptica de fibra de carbono, óculos personalizados de fibra de carbono China, armações de fibra de carbono atacado, óculos de titânio e fibra de carbono OEM, fábrica de armação óptica de luxo, óculos de fibra de carbono marca própria, fornecedor ODM de óculos de alta gama"
+seoTitle: "Fabricante de armações ópticas quadradas em fibra de carbono sob medida | KSO-034"
+seoDescription: "Armações ópticas quadradas pretas em fibra de carbono com hastes em titânio. A nossa fábrica produz o modelo em OEM e marca própria desde 200 pares/modelo."
+seoKeywords: "armações ópticas quadradas em fibra de carbono, armações de óculos em carbono personalizadas, armações pretas em fibra de carbono, fabricante de armações ópticas marca própria, fábrica OEM de óculos em carbono, desenvolvimento ODM de armações quadradas, fornecedor de armações com hastes em titânio"
 ---
 
 ## Características Técnicas

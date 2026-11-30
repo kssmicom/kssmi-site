@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-020 Luxuriöse Elegante Titan-Brillengestelle | Eigene Fabrik"
-seoDescription: "Partnern Sie mit Kssmi für KTO-020 Luxus-Titan-Brillengestelle. Mit 3-Zylinder-Scharnieren & einteiligen Nasenpads. OEM/ODM-bereit mit 300 MOQ. Full-Service-Fabrik."
-seoKeywords: "Hersteller von Titan-Brillengestellen, Fabrik für maßgeschneiderte Luxusbrillen, maßgeschneiderte Titanrahmen China, Private Label Brillengestelle OEM, chinesischer Partner für Brillenproduktion, anpassbare Titanbrillen, Premium-Brillengestelle Großhandel, Lieferant für Luxusbrillen-Designer"
+seoTitle: "Private-Label-Fabrik Runder Titan-Brillenfassungen | KTO-020"
+seoDescription: "Runde Fassungen aus Titan mit verzierten Bügeln und Schildpatt-Endstücken; Bügelmuster und Passform für die OEM-Fertigung anpassbar, ab 300 Paar/Modell."
+seoKeywords: "individuelle Brillenfassungen aus Titan, Hersteller runder Brillenfassungen aus Titan, Fabrik für Titanfassungen mit verzierten Bügeln, runde Brillenfassungen als Private Label, Lieferant für Titanbrillen OEM/ODM, individuelle Schildpatt-Titanfassungen, Fertigungspartner für Titanfassungen"
 ---
 
 ## Eigenschaften

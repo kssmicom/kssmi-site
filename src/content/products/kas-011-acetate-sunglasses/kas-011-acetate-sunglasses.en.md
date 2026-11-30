@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-011 Unique Luxury Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier production factory for KAS-011 luxury acetate sunglasses. We provide full OEM/ODM customization with 300 MOQ for high-end brands."
-seoKeywords: "KAS-011 acetate sunglasses manufacturer, custom luxury eyewear OEM, premium Mazzucchelli acetate frames, wholesale designer sunglasses China, bespoke eyewear production, boutique label eyewear supplier, customizable unisex sunglasses factory, high-end optical manufacturing"
+seoTitle: "Custom Oval Sunglasses Manufacturer | KAS-011"
+seoDescription: "Oval sunglasses with slim rims and Mazzucchelli acetate temples. Specify acetate colours and nylon lens tint for private-label OEM; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, oval acetate temple sunglasses OEM, private label oval sunglasses factory, custom oval sunglasses supplier, oval sunglass OEM development, Mazzucchelli acetate sunglasses ODM, oval sunglass manufacturing"
 ---
 
 ## Technical Features

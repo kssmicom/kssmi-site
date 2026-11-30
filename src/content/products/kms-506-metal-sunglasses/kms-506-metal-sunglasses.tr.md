@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Klasik Lüks Metal Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Özel iyon kaplama metal güneş gözlüklerimizle özel markanızı yükseltin. Premium 2+1 menteşeler, silikon burun tamponları ve 300 adet MOQ ile OEM/ODM seçenekleri."
-seoKeywords: "özel metal güneş gözlüğü üreticisi, toptan iyon kaplama metal güneş gözlüğü, premium metal çerçeveli gözlük fabrikası, özel marka metal güneş gözlüğü tedarikçisi, Çinli OEM ODM güneş gözlüğü fabrikası, özelleştirilebilir unisex moda güneş gözlükleri, ısmarlama metal çerçeveli gözlük üretimi, Çin premium güneş gözlüğü tedarikçisi"
+seoTitle: "OEM Özel etiket ince oval metal güneş gözlüğü fabrikası | KMS-506"
+seoDescription: "İnce oval metal güneş gözlükleri; parlak gunmetal, rose-gold veya açık altın finişler. Özel etiket üretiminiz için lens tonunu ve rengi seçin; 300 çift/model."
+seoKeywords: "ince oval metal güneş gözlüğü, özel üretim metal güneş gözlüğü üreticisi, özel etiket güneş gözlüğü fabrikası, rose-gold metal güneş gözlüğü OEM, OEM ODM güneş gözlüğü tedarikçisi, metal gözlük geliştirme, parlak metal güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

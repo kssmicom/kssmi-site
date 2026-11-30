@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Bold Luxury Unisex Acetate Sunglasses | Custom Supplier"
-seoDescription: "Elevate your private label portfolio with bespoke unisex Mazzucchelli acetate sunglasses. We provide complete OEM/ODM customization and an accessible 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, bespoke unisex sunglasses OEM, premium eyewear supplier, China eyewear production"
+seoTitle: "Custom Bold Rectangular Acetate Sunglasses Manufacturer | KAS-119"
+seoDescription: "Bold rectangular acetate sunglasses in Mazzucchelli, JIMEI or JINYU acetate. Develop the mosaic colourway and front proportions for OEM runs; 300 pairs/model."
+seoKeywords: "custom acetate sunglasses manufacturer, OEM ODM acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses manufacturer, bold rectangular acetate sunglass factory, mosaic acetate sunglass supplier, custom sunglasses OEM factory"
 ---
 
 ## Technical Features

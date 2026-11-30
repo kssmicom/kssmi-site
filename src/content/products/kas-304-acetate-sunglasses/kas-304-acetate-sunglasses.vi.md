@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat thời trang Retro KAS-304 | Đối tác sản xuất"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat retro KAS-304 có thể tùy chỉnh. Sử dụng axetat Mazzucchelli và MOQ 300 cho các thương hiệu thời trang toàn cầu."
-seoKeywords: "nhà sản xuất kính mát axetat KAS-304, kính mắt axetat OEM tùy chỉnh, xưởng kính mắt nhãn hiệu riêng cao cấp, gọng kính axetat cao cấp Trung Quốc, nhà cung cấp kính mát thời trang retro, sản xuất kính mắt theo yêu cầu Trung Quốc, bán buôn kính mát axetat unisex, đối tác kính mắt thời trang tùy chỉnh"
+seoTitle: "Nhà sản xuất OEM kính mát axetat vuông retro theo yêu cầu | KAS-304"
+seoDescription: "Kính mát axetat vuông phong cách retro với góc bo mềm bằng axetat Mazzucchelli. Chọn tấm axetat và điều chỉnh kích thước gọng cho OEM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat vuông theo yêu cầu, kính mát axetat retro OEM ODM, xưởng kính mát axetat nhãn hiệu riêng, nhà cung cấp kính mát axetat Mazzucchelli, nhà cung cấp kính mát axetat vuông retro, kính mát axetat góc bo mềm OEM, nhà sản xuất kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

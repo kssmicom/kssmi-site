@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-314 Frame Optik Asetat Retro Wani | Produsen Kustom"
-seoDescription: "Partner karo pabrik utama kanggo KAO-314 Frame Optik Asetat Retro Wani. Fitur asetat Mazzucchelli lan engsel 4+3 barrel. Full OEM/ODM kanthi 300 MOQ."
-seoKeywords: "frame optik asetat, kacamata optik kustom, produsen frame optik OEM, pabrik kacamata China, merek kacamata mewah, grosir frame asetat, produksi kacamata kustom, pemasok ODM kacamata"
+seoTitle: "Produsen Bingkai Asetat Jembatan Ganda Wujud Tegas Pesenan | KAO-314"
+seoDescription: "Frame optik asetat jembatan ganda saka asetat Mazzucchelli, JIMEI utawa JINYU; setel warna lan ukuran rangka kanggo OEM/ODM, 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, produsen frame asetat jembatan ganda, frame kacamata asetat kustom, frame optik asetat label pribadi, pabrik kacamata asetat OEM, warna asetat kustom, pemasok frame optik asetat"
 ---
 
 ## Fitur

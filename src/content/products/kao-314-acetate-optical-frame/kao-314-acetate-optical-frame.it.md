@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Acetato Audaci Retro KAO-314 | Produttore Su Misura"
-seoDescription: "Collabora con una fabbrica leader per le montature ottiche in acetato audaci retro KAO-314. Presenta acetato Mazzucchelli e cerniere a 4+3 barili. OEM/ODM completo con 300 MOQ."
-seoKeywords: "montature ottiche in acetato, occhiali ottici personalizzati, produttore montature ottiche OEM, fabbrica occhiali Cina, marchi occhiali lusso, montature in acetato all'ingrosso, produzione occhiali su misura, fornitore occhiali ODM"
+seoTitle: "Produttore di montature marcate in acetato a doppio ponte su misura | KAO-314"
+seoDescription: "Montature ottiche a doppio ponte in acetato Mazzucchelli, JIMEI o JINYU; adattamento di colori e dimensioni per OEM/ODM, 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, produttore di montature in acetato a doppio ponte, montature da vista in acetato personalizzate, montature ottiche in acetato a marchio privato, fabbrica OEM di occhiali in acetato, colori personalizzati per montature in acetato, fornitore di montature ottiche in acetato"
 ---
 
 ## Caratteristiche

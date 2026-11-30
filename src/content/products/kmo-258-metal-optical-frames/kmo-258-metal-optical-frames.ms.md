@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Bingkai Optik Logam Fesyen Unik | Pembekal Borong"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik logam KMO-258 yang boleh disesuaikan. Hadapan asetat premium dengan tangkai bersalut ion untuk jenama mewah. MOQ 300."
-seoKeywords: "bingkai logam asetat, bingkai optik logam, pengeluar kacamata, kilang kacamata China, jenama kacamata label peribadi, bingkai optik borong, pengeluaran kacamata boleh suai, kacamata bersalut ion"
+seoTitle: "Kilang Bingkai Optik Bulat Asetat dengan Jambatan Logam tersuai | KMO-258"
+seoDescription: "Pengeluaran untuk label peribadi anda. Bingkai bulat asetat biru tasik pada jambatan dan tangkai logam nipis; pilih tona asetat lut sinar dan penyaduran, dari 300 pasang/model."
+seoKeywords: "pengilang bingkai optik bulat asetat tersuai, bingkai asetat jambatan logam, bingkai optik asetat lut sinar, kilang bingkai optik label peribadi, pembekal bingkai asetat OEM/ODM, bingkai bulat jambatan logam, bingkai optik asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

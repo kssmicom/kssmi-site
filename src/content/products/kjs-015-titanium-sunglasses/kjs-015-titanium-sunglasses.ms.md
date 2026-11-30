@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Cermin Mata Hitam Titanium Uniseks Berani | Pengilang Tersuai"
-seoDescription: "Mencari bingkai titanium gred aeroangkasa tersuai? Bekerjasama dengan kilang kami untuk penyesuaian OEM/ODM premium dengan penyaduran ion yang berdaya tahan dan 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam titanium, OEM cermin mata tersuai, cermin mata hitam titanium tersuai, cermin mata jenama bebas premium, pengeluaran cermin mata CNC China, kilang cermin mata hitam tersuai, bingkai titanium mewah borong, cermin mata hitam label peribadi tersuai"
+seoTitle: "Pengilang OEM Cermin Mata Hitam Navigator Titanium | KJS-015"
+seoDescription: "Siluet navigator berani dalam titanium dengan salutan ion. Bawa model daripada pembangunan ODM ke pengeluaran di bawah label anda sendiri, dari 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, kilang cermin mata hitam navigator OEM, cermin mata hitam titanium label peribadi, pembangunan cermin mata navigator tersuai, bingkai titanium berani, pengeluaran cermin mata hitam titanium mewah, pengeluaran cermin mata hitam OEM/ODM"
 ---
 
 ## Ciri-ciri Utama

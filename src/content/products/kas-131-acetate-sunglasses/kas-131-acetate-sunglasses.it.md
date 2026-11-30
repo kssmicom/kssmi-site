@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Occhiali da Sole in Acetato di Lusso Sportivi | Partner di Produzione"
-seoDescription: "Collabora con un produttore leader per occhiali da sole sportivi in acetato di lusso. Montature in Mazzucchelli di alta qualità con MOQ di 300 e supporto OEM/ODM completo."
-seoKeywords: "produttore occhiali da sole acetato, produttore occhiali personalizzati, occhiali luxury private label, fabbrica montature acetato Cina, ingrosso occhiali di design, produzione occhiali da sole su misura, fornitore occhiali Cina"
+seoTitle: "Produttore di occhiali da sole rettangolari in acetato dal design deciso su misura | KAS-131"
+seoDescription: "Occhiali da sole rettangolari audaci in acetato Mazzucchelli, sviluppati per marchi privati, con selezione di lenti in nylon e minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato, occhiali da sole rettangolari personalizzati, occhiali da sole in acetato Mazzucchelli, produttore di occhiali da sole a marchio privato, fabbrica OEM di occhiali da sole in acetato, fornitore di occhiali da sole rettangolari in acetato, sviluppo di occhiali da sole personalizzati"
 ---
 
 ## Caratteristiche Tecniche

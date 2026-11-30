@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Unique Luxury Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier custom manufacturer for the KAS-017 luxury acetate sunglasses. We offer full OEM/ODM customization for high-end brands with a 300 MOQ."
-seoKeywords: "luxury acetate sunglasses, custom eyewear manufacturer, bespoke acetate frames, China sunglasses factory, private label eyewear, premium sunglasses OEM, customizable unisex sunglasses, Chinese acetate eyewear production"
+seoTitle: "Oversized Mazzucchelli Acetate Sunglasses OEM Factory | KAS-017"
+seoDescription: "Oversized thick-rim Mazzucchelli acetate sunglasses: develop a wide frame in your acetate color and lens tint for private-label release. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, oversized acetate sunglasses OEM, wide acetate sunglass factory, private label oversized sunglasses ODM, custom oversized sunglass supplier, oversized sunglass development, thick rim acetate sunglasses manufacturing"
 ---
 
 ## Technical Features

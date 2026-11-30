@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe KTS-023 en Titane | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant de premier plan pour les lunettes de soleil de luxe KTS-023 en titane. Spécialisé dans la production OEM/ODM haut de gamme pour les marques mondiales avec un MOQ de 300."
-seoKeywords: "fabricant lunettes titane, lunettes OEM sur mesure, montures luxe marque propre, lunettes designer titane, usine lunettes Chine, vente en gros lunettes titane, production lunettes personnalisées, fournisseur lunettes premium"
+seoTitle: "Fabricant de lunettes de soleil géométriques en titane sur mesure | KTS-023"
+seoDescription: "Lunettes de soleil géométriques en titane sur une monture fine à cercle complet. Le développement OEM et marque privée couvre finition métal et coloris ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil géométriques en titane sur mesure, fournisseur de lunettes de soleil marque privée, usine de lunettes de soleil OEM ODM, lunettes en titane à cercle complet, développement de lunettes de soleil métal sur mesure, fournisseur de lunettes de soleil en titane"
 ---
 
 ## Caractéristiques

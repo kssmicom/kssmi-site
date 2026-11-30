@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 İddialı Asetat Optik Çerçeveler | OEM/ODM Fabrikası"
-seoDescription: "Mazzucchelli asetat optik çerçeveler, 7 boğumlu menteşeler ve özel logolarla markanızı kurun. 2D çizimden numuneye OEM/ODM; 300 çift/model."
-seoKeywords: "iddialı asetat optik çerçeve üreticisi, özel OEM asetat optik çerçeveler, Mazzucchelli asetat gözlük toptan satışı, Çin asetat gözlük fabrikası, butikler için özel markalı optik çerçeveler, özel logolu optik çerçeve üretimi, çok boğumlu menteşeli asetat gözlükler, ODM asetat çerçeve numune üretimi"
+seoTitle: "Siparişe Özel Mazzucchelli Çerçeve Üreticisi | KAO-001"
+seoDescription: "Anahtar deliği köprülü yuvarlak Mazzucchelli asetat çerçeveler. OEM üretiminden önce CAD onayı ve numune yapımı için çiziminizi gönderin; model başına 300 çift."
+seoKeywords: "siparişe özel gözlük üreticisi, Mazzucchelli gözlük çerçeveleri, yuvarlak asetat çerçeve üreticisi, OEM gözlük çerçeveleri, anahtar deliği köprülü optik çerçeveler, özel markalı asetat gözlükler, özel optik çerçeve geliştirme, asetat çerçeve numune üretimi"
 ---
 
 ## Teknik Özellikler

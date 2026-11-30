@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica in Acetato Classica Retrò KAO-340 | Partner di Produzione"
-seoDescription: "Migliora il tuo marchio con le montature ottiche in acetato personalizzabili KAO-340. Offriamo servizi premium OEM/ODM, taglie e loghi personalizzati con un MOQ flessibile di 300 pezzi."
-seoKeywords: "montature ottiche in acetato, produttore B2B occhiali OEM, fabbrica cinese occhiali, marchi occhiali private label, occhiali in acetato all'ingrosso, montature ottiche personalizzabili, produzione occhiali su misura, fornitore occhiali in acetato personalizzati"
+seoTitle: "Produttore montature rotonde in acetato per marchio privato | KAO-340"
+seoDescription: "Montature rotonde compatte in acetato con ponte a serratura rilevato e naselli integrati. Adatta colore e calzata per marchi privati; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature in acetato rotonde compatte su misura, montature con ponte a serratura rilevato OEM, montature ODM per marchio privato in acetato, fornitore di montature in acetato nere e havana, personalizzazione calzata montature in acetato, sviluppo montature rotonde compatte"
 ---
 
 ## Caratteristiche

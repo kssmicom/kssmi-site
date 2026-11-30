@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Kính mát kim loại cổ điển xa xỉ | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát kim loại mạ ion cao cấp. Chúng tôi cung cấp dịch vụ tùy chỉnh OEM/ODM đầy đủ cho các thương hiệu xa xỉ với MOQ 300 cái."
-seoKeywords: "nhà sản xuất kính mát kim loại, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, gọng kính kim loại bán buôn, nhà máy kính mắt Trung Quốc, nhà cung cấp kính mát kim loại cao cấp, sản xuất kính mắt theo yêu cầu, sản xuất kính mắt Trung Quốc"
+seoTitle: "OEM Nhà sản xuất kính mát kim loại phi công cầu đôi theo yêu cầu | KMS-227"
+seoDescription: "Kính mát kim loại phi công cầu đôi với tròng kính nylon. Đội ngũ ODM của chúng tôi đưa mặt trước phi công này vào sản xuất OEM cho thương hiệu của bạn. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát phi công, nhà sản xuất kính mát, nhà sản xuất kính mát tùy chỉnh, nhà sản xuất kính mát nhãn hiệu riêng, kính mát kim loại tùy chỉnh, nhà máy kính phi công cầu đôi, sản xuất kính mắt OEM/ODM"
 ---
 
 ## Đặc điểm

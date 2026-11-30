@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Unique Retro Acetate Optical Frames | Production Partner"
-seoDescription: "Elevate your private label portfolio with KAO-315 premium acetate optical frames. Featuring 4+3 barrel hinges and 300 MOQ with full OEM/ODM customization."
-seoKeywords: "acetate optical frames manufacturer, custom OEM eyewear, luxury private label frames, wholesale acetate eyewear, China eyewear factory, bespoke optical frames, premium eyewear supplier, customizable eyewear production"
+seoTitle: "Private Label Rounded-Square Acetate Frames Factory | KAO-315"
+seoDescription: "Rounded-square acetate optical frames in Mazzucchelli, JIMEI or JINYU acetate; develop colourways and sizing under private label or OEM/ODM at 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, rounded-square acetate frames manufacturer, private label acetate eyeglass frames, Havana acetate optical frames OEM, custom acetate frame sizing, acetate eyewear ODM factory, China acetate frames supplier"
 ---
 
 ## Technical Features

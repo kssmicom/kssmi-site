@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Classic Luxury Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label brand with our custom ion-plated metal sunglasses. Premium 2+1 barrel hinges, silicone nose pads, and OEM/ODM options at 300 MOQ."
-seoKeywords: "custom metal sunglasses manufacturer, wholesale ion plated metal sunglasses, premium metal frame eyewear factory, private label metal sunglasses supplier, Chinese OEM ODM sunglasses factory, customizable unisex fashion sunglasses, bespoke metal frame eyewear production, China premium sunglasses supplier"
+seoTitle: "Slim Oval Metal Sunglasses Private Label OEM Factory | KMS-506"
+seoDescription: "Slim oval metal sunglasses in glossy gunmetal, rose-gold or light-gold finishes. Choose the lens tint and colourway for your private label run, 300 pairs/model."
+seoKeywords: "slim oval metal sunglasses, custom metal sunglasses manufacturer, private label sunglasses factory, rose gold metal sunglasses OEM, OEM ODM sunglasses supplier, metal eyewear development, glossy metal sunglasses manufacturer"
 ---
 
 ## Technical Features

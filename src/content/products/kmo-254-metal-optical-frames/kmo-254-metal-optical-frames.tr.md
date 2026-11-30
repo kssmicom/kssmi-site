@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-254 Benzersiz Moda Metal Optik Çerçeveler | Üretim Ortağı"
-seoDescription: "KMO-254 renk bloklu metal optik çerçeveler için lider bir özel fabrika ile ortak olun. Yaylı menteşeler ve metal burun pedleri içerir. Tam OEM desteği için 300 MOQ."
-seoKeywords: "metal optik çerçeve üreticisi, özel gözlük üretimi Çin, lüks unisex optik çerçeveler, toptan metal gözlük tedarikçisi, Çinli optik çerçeve fabrikası, özel marka gözlük üreticisi, sipariş üzerine metal çerçeveler OEM, özelleştirilebilir optik çerçeveler"
+seoTitle: "Özel üretim Altıgen Metal Optik Çerçeve Üreticisi | KMO-254"
+seoDescription: "Renk bloklu ön segmentlere sahip fasetli altıgen metal çerçeveler. Açılı önü ve kaplamayı markanıza uyarlayın; minimum sipariş 300 çift/model."
+seoKeywords: "altıgen metal optik çerçeveler, özel geometrik metal çerçeve üreticisi, özel etiket altıgen gözlükler, OEM ODM metal optik çerçeveler, fasetli metal gözlük çerçevesi tedarikçisi, özel gözlük üreticisi, köşeli metal optik çerçeve fabrikası"
 ---
 
 ## Özellikler

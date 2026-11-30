@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Titanium Xa Xỉ KTO-022 | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Nâng tầm bộ sưu tập kính mắt xa xỉ của bạn với gọng kính cận titanium KTO-022 có thể tùy chỉnh. Sản xuất OEM/ODM chuyên nghiệp cho các thương hiệu cao cấp với MOQ 300."
-seoKeywords: "gọng kính cận titanium, sản xuất kính mắt xa xỉ, nhà máy kính mắt OEM, nhà cung cấp kính titanium Trung Quốc, sản xuất thương hiệu kính mắt cao cấp, gọng kính nhãn hiệu riêng, gọng kính titanium tùy chỉnh, nhà sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất gọng kính cận vuông bo góc titan theo yêu cầu | KTO-022"
+seoDescription: "Gọng kính vuông bo góc bằng titan tông đồi mồi, đen và bạc, với mức tối thiểu 300 cặp/mẫu; kích thước và phối màu có thể điều chỉnh cho nhãn hiệu riêng."
+seoKeywords: "gọng kính cận vuông titan theo yêu cầu, nhà sản xuất gọng kính vuông bo góc titan, gọng kính titan nhãn hiệu riêng, nhà máy gọng kính titan OEM/ODM, gọng kính cận vuông bo góc theo yêu cầu, nhà cung cấp phát triển kính titan, sản xuất gọng kính titan theo yêu cầu"
 ---
 
 ## Đặc điểm

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Occhiali da Sole in Acetato di Lusso | Produttore su Misura"
-seoDescription: "Collabora con un produttore su misura d'eccellenza per occhiali da sole in vivace acetato Mazzucchelli. Offriamo completa personalizzazione OEM/ODM con MOQ di 300 per marchi di lusso."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali di lusso private label, montature in acetato all'ingrosso, fabbrica cinese occhiali su misura, fornitore occhiali da sole premium, produzione occhiali personalizzati, OEM occhiali Cina"
+seoTitle: "Produttore di occhiali da sole ottagonali in acetato su misura | KAS-115"
+seoDescription: "Occhiali da sole ottagonali con fronte sfaccettata in acetato Mazzucchelli. Scegliete il vostro acetato e adattate le misure della montatura; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole ottagonali su misura, occhiali da sole ottagonali in acetato OEM ODM, occhiali da sole ottagonali in acetato private label, produttore di occhiali da sole in acetato Mazzucchelli, fabbrica di occhiali da sole ottagonali sfaccettati in acetato, fornitore di occhiali da sole ottagonali con lenti in nylon, occhiali da sole in acetato su misura OEM"
 ---
 
 ## Caratteristiche Tecniche

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-031 Occhiali da Sole di Lusso in Fibra di Carbonio | Fabbrica OEM all'Ingrosso"
-seoDescription: "KSS-031: Occhiali da sole in fibra di carbonio di grado aerospaziale con precisione CNC e cerniere a 2+1 barile. Servizi OEM/ODM per marchi globali. MOQ 200."
-seoKeywords: "produttore occhiali da sole fibra di carbonio, occhiali da sole personalizzati OEM Cina, montature in fibra di carbonio all'ingrosso, fornitore occhiali private label, fabbrica occhiali da sole lusso, occhiali CNC fibra di carbonio, produttore occhiali B2B, esportazione occhiali OEM"
+seoTitle: "Fabbrica di OEM Occhiali da sole rotondi con doppio ponte in carbonio su misura | KSS-031"
+seoDescription: "Occhiali da sole arrotondati in fibra di carbonio con doppio ponte; sviluppa trama e calzata per progetti ODM, con produzione da 200 paia/modello."
+seoKeywords: "occhiali da sole rotondi con doppio ponte in carbonio personalizzati, occhiali da sole arrotondati con doppio ponte in carbonio, produttore di occhiali da sole in carbonio, occhiali da sole in carbonio private label, sviluppo OEM/ODM di occhiali da sole in carbonio, fabbrica OEM di occhiali da sole con doppio ponte, fornitore di occhiali in carbonio personalizzati"
 ---
 
 ## Caratteristiche

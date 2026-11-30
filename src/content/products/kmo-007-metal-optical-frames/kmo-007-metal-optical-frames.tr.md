@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Lüks Moda Metal Optik Çerçeveler | Toptan Tedarikçi"
-seoDescription: "Özelleştirilebilir KMO-007 metal optik çerçevelerle özel markalı portföyünüzü yükseltin. 300 MOQ ve tam OEM/ODM fabrika desteği ile premium metal yapı."
-seoKeywords: "metal optik çerçeveler, optik çerçeve üreticisi, özel gözlük fabrikası, Çinli gözlük tedarikçisi, lüks gözlük markaları, toptan metal çerçeveler, ısmarlama optik üretimi, özelleştirilebilir metal çerçeveler"
+seoTitle: "Özel Üretim Yuvarlak Optik Çerçeve Üreticisi | KMO-007"
+seoDescription: "İnce metal saplı yuvarlak optik çerçeveler; özel etiketinizle boyut ve uyum uyarlaması yapılarak üretilir. Minimum 300 çift/model."
+seoKeywords: "yuvarlak optik çerçeve üreticisi, özel yuvarlak optik çerçeve OEM, özel etiket gözlük çerçevesi, optik çerçeve fabrikası, yuvarlak gözlük çerçevesi tedarikçisi, optik çerçeve ODM geliştirme, özel çerçeve üreticisi"
 ---
 
 ## Özellikler

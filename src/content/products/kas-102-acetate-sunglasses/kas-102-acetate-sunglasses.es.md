@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-102 Gafas de Sol de Acetato Atrevidas | Fábrica Personalizada"
-seoDescription: "Asóciese con un fabricante chino líder para las gafas de sol de acetato atrevidas KAS-102. Personalización completa OEM/ODM con MOQ de 300 unidades."
-seoKeywords: "fabricante gafas de sol acetato, gafas acetato personalizables, gafas de sol marca propia, fábrica gafas acetato China, proveedor gafas moda premium, venta al por mayor gafas sol acetato"
+seoTitle: "Fábrica OEM de gafas de sol rectangulares de acetato a medida | KAS-102"
+seoDescription: "Gafas de sol rectangulares gruesas de acetato con ceja recta y lentes AC o de nailon. Desarrolla tallas de marca propia y el tono de lentes en este modelo; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol rectangulares de acetato, gafas de sol de acetato Mazzucchelli OEM, fábrica de gafas de sol rectangulares a medida, gafas de sol de acetato con ceja recta, proveedor de gafas de sol rectangulares de marca propia, desarrollo ODM de gafas de sol rectangulares gruesas, desarrollo OEM ODM de gafas de acetato"
 ---
 
 ## Características

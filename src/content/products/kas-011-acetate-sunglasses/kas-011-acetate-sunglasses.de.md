@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-011 Einzigartige Luxus-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Partner einer führenden Produktionsfabrik für KAS-011 Luxus-Acetat-Sonnenbrillen. Wir bieten vollständige OEM/ODM-Individualisierung mit 300 MOQ für High-End-Marken."
-seoKeywords: "KAS-011 Acetat-Sonnenbrille Hersteller, maßgeschneiderte Luxusbrillen OEM, Premium-Mazzucchelli-Acetatrahmen, Großhandel Designer-Sonnenbrillen China, maßgeschneiderte Brillenproduktion, Boutique-Label Brillenlieferant, anpassbare Unisex-Sonnenbrillen Fabrik, High-End-Optikfertigung"
+seoTitle: "Hersteller ovaler Sonnenbrillen nach Maß | KAS-011"
+seoDescription: "Ovale Sonnenbrillen mit schmalen Rändern und Bügeln aus Mazzucchelli-Acetat. Legen Sie Acetatfarben und Nylonglastönung für Private-Label-OEM fest; 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Mazzucchelli-Acetat, ovale Sonnenbrillen mit Acetatbügeln OEM, Fabrik für ovale Sonnenbrillen Private Label, Lieferant ovaler Sonnenbrillen nach Maß, OEM-Entwicklung von ovalen Sonnenbrillen, Mazzucchelli-Acetat-Sonnenbrillen ODM, Fertigung von ovalen Sonnenbrillen"
 ---
 
 ## Eigenschaften

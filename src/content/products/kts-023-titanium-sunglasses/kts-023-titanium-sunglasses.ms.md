@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Titanium Fesyen Mewah KTS-023 | Pengeluar Bespoke"
-seoDescription: "Rakan kongsi dengan pengeluar tersuai terkemuka untuk cermin mata hitam titanium mewah KTS-023. Pakar dalam pengeluaran OEM/ODM mewah untuk jenama global dengan 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata OEM tersuai, bingkai label peribadi mewah, cermin mata hitam titanium pereka, kilang cermin mata China, borong cermin mata hitam titanium, pengeluaran cermin mata boleh disesuaikan, pembekal cermin mata premium"
+seoTitle: "Pengilang Cermin Mata Hitam Titanium Geometri Tersuai | KTS-023"
+seoDescription: "Cermin mata hitam titanium geometri dengan bingkai nipis penuh. Pembangunan OEM dan label peribadi merangkumi kemasan logam dan pilihan warna; MOQ 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam titanium geometri tersuai, pembekal cermin mata hitam label peribadi, kilang cermin mata hitam OEM ODM, cermin mata titanium bingkai penuh, pembangunan cermin mata hitam logam tersuai, pembekal cermin mata hitam titanium"
 ---
 
 ## Ciri-ciri Utama

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Monturas ópticas de acetato a rayas | Fabricante a medida"
-seoDescription: "Monturas ópticas de acetato Mazzucchelli a rayas con bisagras de 7 segmentos y talla 48-22-145 mm. Medidas y logos metálicos a medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato a rayas, gafas ópticas con logotipo metálico personalizado, monturas OEM de acetato Mazzucchelli en China, monturas ópticas carey al por mayor, monturas de marca privada para casas de moda, gafas de acetato con medidas personalizadas, proveedor de monturas ópticas con bisagras remachadas, monturas ópticas ODM para cadenas de tiendas"
+seoTitle: "Fábrica OEM de monturas rectangulares de acetato de marca propia | KAO-304"
+seoDescription: "Monturas ópticas rectangulares suaves con lente amplia y varillas de acetato rayado. Desarrolla tus colores y dimensiones de montura para marca propia; 300 pares/modelo."
+seoKeywords: "monturas ópticas rectangulares de acetato, fabricante de monturas de acetato de marca propia, monturas ópticas OEM ODM, monturas de acetato Mazzucchelli, monturas rectangulares de lente amplia, fabricante de gafas a medida, desarrollo de monturas de acetato"
 ---
 
 ## Características

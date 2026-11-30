@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Montures optiques en acétate rayé | Fabricant sur mesure"
-seoDescription: "Montures acétate Mazzucchelli rayé, charnières à 7 charnons et taille 48-22-145 mm. Dimensions et logos métalliques sur mesure OEM/ODM ; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate rayé, lunettes optiques avec logo métallique personnalisé, montures OEM en acétate Mazzucchelli en Chine, montures optiques écaille en gros, montures en marque propre pour maisons de mode, lunettes en acétate aux dimensions sur mesure, fournisseur de montures optiques avec charnières rivetées, montures optiques ODM pour chaînes de magasins"
+seoTitle: "Usine OEM de montures rectangulaires en acétate en marque propre | KAO-304"
+seoDescription: "Montures optiques rectangulaires douces à verre large et branches en acétate rayé. Développez vos couleurs et dimensions de monture en marque propre ; 300 paires/modèle."
+seoKeywords: "montures optiques rectangulaires en acétate, fabricant de montures en acétate en marque propre, montures optiques OEM ODM, montures en acétate Mazzucchelli, montures rectangulaires à verre large, fabricant de lunettes sur mesure, développement de montures en acétate"
 ---
 
 ## Caractéristiques

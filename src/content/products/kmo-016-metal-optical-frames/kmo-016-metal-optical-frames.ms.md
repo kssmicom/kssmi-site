@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam & Asetat Mewah KMO-016 | Kilang Tersuai"
-seoDescription: "Tingkatkan koleksi cermin mata anda dengan bingkai hibrid logam & asetat KMO-016. Menampilkan engsel 4+3 dan sekat warna. OEM/ODM tersuai dengan 300 MOQ."
-seoKeywords: "bingkai optik logam asetat, bingkai optik tersuai, pengeluar OEM cermin mata, kilang bingkai optik China, jenama cermin mata label peribadi, bingkai optik borong, pengeluaran cermin mata boleh suai, bingkai logam hibrid borong"
+seoTitle: "Pengilang ODM Bingkai Optik Bulat Logam dan Asetat | KMO-016"
+seoDescription: "Bingkai optik logam bulat dengan tangkai asetat blok warna, dibuat mengikut brief OEM anda sebagai reka bentuk hibrid logam dan asetat, minimum 300 pasang/model."
+seoKeywords: "pengilang bingkai optik logam asetat, bingkai optik bulat OEM tersuai, bingkai logam asetat label peribadi, kilang bingkai optik logam asetat, pembekal bingkai bulat logam, pembangunan bingkai optik hibrid, pengilang bingkai cermin mata tersuai"
 ---
 ## Ciri-ciri Utama
 

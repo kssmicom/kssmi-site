@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-014 Luxus Acetat & Titan Sonnenbrillen | OEM Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit maßgeschneiderten Luxus-Sonnenbrillen aus Acetat und Titan. OEM/ODM-Produktion ab 300 Stück."
-seoKeywords: "Titan Sonnenbrillen Hersteller, OEM Sonnenbrillen, Luxus Eigenmarke Brillen, Acetatrahmen Großhandel, China Brillenfabrik, individuelle Brillenproduktion, anpassbare Sonnenbrillen"
+seoTitle: "OEM-Fabrik für achteckige Acetat-Titan-Sonnenbrillen für Eigenmarken | KJS-014"
+seoDescription: "Achteckiges Acetat-Vorderteil, Titanbügel. Fertigen Sie die Form als Private Label oder entwickeln Sie Passform und Oberfläche mit dem OEM/ODM-Team; 300 Paar/Modell."
+seoKeywords: "Acetat-Titan-Sonnenbrillen Hersteller, achteckige Acetat-Sonnenbrillen OEM, Acetat-Brillen als Private Label, Sonnenbrillen Fabrik mit Titanbügeln, Entwicklung individueller achteckiger Sonnenbrillen, Acetat-Brillenfassungen Lieferant, Luxusbrillen Private-Label-Fertigung"
 ---
 
 ## Eigenschaften

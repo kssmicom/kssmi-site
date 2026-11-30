@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal Classiques et Élégantes KMO-233 | Usine Personnalisée"
-seoDescription: "Élevez votre portefeuille de marque blanche avec nos montures optiques en métal personnalisables KMO-233. Acétate premium Mazzucchelli, MOQ 300, et production complète B2B OEM/ODM."
-seoKeywords: "fabricant de montures optiques en métal, usine de lunettes en acétate personnalisées, montures optiques de marque blanche de luxe, vente en gros de lunettes en métal Chine, production de lunettes sur mesure, fournisseur de montures optiques Chine, OEM de lunettes de créateur premium, montures optiques personnalisables"
+seoTitle: "Fabricant de montures rondes en acétate Mazzucchelli | KMO-233"
+seoDescription: "Face ronde en acétate Mazzucchelli, branches fines en métal doré et deux coloris. Choisissez coloris d'acétate et dimensions pour la marque propre ; 300 paires/modèle."
+seoKeywords: "montures rondes en acétate Mazzucchelli, fabricant de montures en acétate sur mesure, montures optiques en marque propre, montures optiques OEM ODM, fournisseur de montures en acétate Mazzucchelli, fabricant de lunettes sur mesure, usine de montures optiques en acétate et métal"
 ---
 
 ## Caractéristiques

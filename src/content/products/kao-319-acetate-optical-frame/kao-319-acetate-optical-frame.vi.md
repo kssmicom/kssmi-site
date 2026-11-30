@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Axetat Retro Cổ Điển KAO-319 | Xưởng Tùy Chỉnh"
-seoDescription: "Gọng kính cận axetat Mazzucchelli cao cấp với bản lề đinh tán 4+3 barrel. Tùy chỉnh OEM/ODM toàn diện cho các nhà thời trang xa xỉ và thiết kế với MOQ 300."
-seoKeywords: "gọng kính axetat Mazzucchelli, nhà sản xuất kính mắt tùy chỉnh, kính mắt nhãn hiệu riêng, sản xuất kính mắt Trung Quốc, gọng kính có thể tùy chỉnh, gọng kính cận OEM, nhà thiết kế kính mắt độc lập, kính mắt axetat đặt làm"
+seoTitle: "Nhà sản xuất gọng kính acetate panto theo yêu cầu | KAO-319"
+seoDescription: "Gọng kính quang học panto tròn bằng acetate Mazzucchelli, JIMEI hoặc JINYU; điều chỉnh màu sắc và kích thước cho sản xuất nhãn hiệu riêng, 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học acetate Mazzucchelli, nhà sản xuất gọng kính acetate panto, gọng kính panto theo yêu cầu OEM, gọng kính quang học acetate nhãn hiệu riêng, nhà máy gọng kính acetate panto, kích thước gọng kính acetate theo yêu cầu, nhà cung cấp kính acetate ODM"
 ---
 
 ## Đặc điểm

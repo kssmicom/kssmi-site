@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Frame Optik Asetat Luxury Retro | Partner Produksi"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo Frame Optik Asetat Mewah KAO-312. Asetat Mazzucchelli kustom, 300 MOQ, lan dhukungan branding OEM/ODM lengkap."
-seoKeywords: "asetat Mazzucchelli, frame optik asetat, produsen kacamata, pabrik kacamata China, rumah mode mewah, kacamata label pribadi, frame optik kustom, kacamata asetat retro"
+seoTitle: "Produsen Label Pribadi Frame Optik Asetat Rangka Kandel | KAO-312"
+seoDescription: "Frame optik kotak kandel saka asetat Mazzucchelli kanthi alis cetha. Ngembangake kombinasi warna Havana lan neon sarta ukuran kanggo OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, frame kacamata asetat kotak kandel, produsen frame asetat kustom, frame asetat label pribadi ODM, pabrik kacamata asetat OEM, pemasok frame asetat Havana, pangembangan frame asetat kandel"
 ---
 
 ## Fitur

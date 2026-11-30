@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Luxuriöse Stilvolle Acetat-Sonnenbrillen | Maßhersteller"
-seoDescription: "Werten Sie Ihre Marke mit den KAS-138 Luxus-Acetat-Sonnenbrillen auf. Premium-Mazzucchelli-Rahmen mit 300er Mindestbestellmenge. Vollständige China OEM/ODM Maßanfertigung jetzt verfügbar."
-seoKeywords: "Hersteller von Acetat-Sonnenbrillen, kundenspezifische OEM-Sonnenbrillen, Luxus-Eigenmarken-Brillen, chinesische Mazzucchelli-Acetat-Fabrik, Unisex-Mode-Sonnenbrillen-Lieferant, maßgeschneiderte Brillenproduktion, Großhandel mit Luxus-Acetat-Fassungen, anpassbare Sonnenbrillen China"
+seoTitle: "Hersteller schlanker ovaler Sonnenbrillen nach Maß | KAS-138"
+seoDescription: "Schlanke ovale Sonnenbrillen mit Materialmix-Front und Bügeln aus Mazzucchelli-Acetat. Nylon-Gläser nach Vorgabe für Eigenmarken-Aufträge auswählen; 300 Paar/Modell."
+seoKeywords: "Hersteller ovaler Sonnenbrillen, individuelle schlanke Sonnenbrillen OEM, Fabrik für Sonnenbrillen mit Bügeln aus Mazzucchelli-Acetat, ovale Eigenmarken-Sonnenbrillen, Lieferant von Sonnenbrillen, OEM-Hersteller von Sonnenbrillen, individuelle ovale Sonnenbrillen"
 ---
 
 ## Eigenschaften

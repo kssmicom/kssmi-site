@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe KAS-133 en Acétate | Fabricant sur Mesure"
-seoDescription: "Associez-vous à une usine d'acétate chinoise de premier plan pour les lunettes de soleil de luxe KAS-133. Personnalisation OEM/ODM complète avec un MOQ de 300 pour les designers mondiaux."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées, lunettes de luxe marque blanche, montures acétate en gros, usine lunettes chinoise, fournisseur lunettes de soleil unisexes tendance, production lunettes sur mesure, fabrication lunettes Chine"
+seoTitle: "Usine de lunettes de soleil rectangulaires fines en acétate pour marque propre | KAS-133"
+seoDescription: "Lunettes de soleil rectangulaires fines en acétate Mazzucchelli, développées pour des lignes OEM de marque privée, avec choix personnalisé de verres en nylon et 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil fines en acétate, lunettes de soleil rectangulaires personnalisées OEM, lunettes de soleil en acétate pour marque privée, usine de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil fines, production OEM de lunettes de soleil en acétate, fabricant de lunettes de soleil personnalisées"
 ---
 
 ## Caractéristiques

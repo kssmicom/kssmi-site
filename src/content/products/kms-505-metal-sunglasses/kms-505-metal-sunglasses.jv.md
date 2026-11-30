@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Kacamata Hitam Logam Unisex Klasik | Produsen Kustom"
-seoDescription: "Kacamata hitam logam premium kanthi plating ion, lensa nilon sing bisa disesuaikan, lan engsel tong 2+1. Dirancang kanggo merek mewah kanthi OEM/ODM lengkap lan MOQ 300 pcs."
-seoKeywords: "kacamata hitam logam kustom, produsen kacamata hitam logam, grosir kacamata logam, kacamata label pribadi mewah, kacamata logam China, kacamata hitam OEM kustom, produksi kacamata pesenan khusus, supplier kacamata plating ion"
+seoTitle: "OEM/ODM Produsen Kacamata Hitam Logam Oval Pesenan | KMS-505"
+seoDescription: "Kacamata hitam logam oval klasik kanthi rim tipis mawa plating ion lan lensa nilon sing diwarnai. Pilih werna kanggo OEM utawa label pribadi; 300 pasang/model."
+seoKeywords: "kacamata hitam logam oval pesenan, produsen kacamata hitam logam, kacamata hitam oval label pribadi, pabrik kacamata hitam logam OEM ODM, pemasok rim logam plating ion, produsen kacamata pesenan, pabrik kacamata hitam oval OEM"
 ---
 
 ## Fitur

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-227 Montature da Vista in Metallo di Lusso Uniche | Fornitore all'Ingrosso"
-seoDescription: "Migliora il tuo portafoglio private label con le montature da vista personalizzabili KMO-227 in acetato e metallo. Costruzione ibrida premium, MOQ 300 e supporto OEM/ODM completo."
-seoKeywords: "montature da vista in acetato e metallo, produttore di occhiali personalizzati, montature da vista in metallo all'ingrosso, fabbrica di occhiali cinese, montature da vista OEM ODM, occhiali di lusso private label, produzione di occhiali boutique premium, montature unisex personalizzabili"
+seoTitle: "Produttore di Montature Quadrate Arrotondate Acetato-Metallo su misura | KMO-227"
+seoDescription: "Montature ottiche quadrate arrotondate in acetato con aste sottili in metallo, adattate alle vostre esigenze di marchio proprio, 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato e metallo, montature quadrate arrotondate su misura OEM, montature in acetato e metallo a marchio proprio, fabbrica di montature ottiche in acetato, fornitore di montature con aste in metallo, sviluppo di montature in acetato ODM, produttore di montature ottiche su misura"
 ---
 
 ## Caratteristiche

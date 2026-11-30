@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Unisex Vintage Berani KAS-124 | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan kilang terkemuka untuk cermin mata hitam asetat vintage KAS-124. Kami menawarkan penyesuaian OEM/ODM penuh dengan MOQ 300 unit untuk jenama fesyen mewah."
-seoKeywords: "pengilang cermin mata hitam asetat, kilang cermin mata hitam OEM tersuai, cermin mata label peribadi mewah, borong bingkai asetat vintage, pembekal cermin mata premium China, pengeluaran cermin mata hitam asetat unisex, pengilang cermin mata tempahan khas China, cermin mata hitam fesyen boleh suai"
+seoTitle: "Pengilang OEM cermin mata hitam asetat bingkai tebal tersuai | KAS-124"
+seoDescription: "Cermin mata hitam asetat segi empat tepat berani daripada Mazzucchelli dengan bingkai tebal. Sesuaikan perkadaran bingkai dan tona kanta untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat bingkai tebal, kilang cermin mata hitam segi empat tepat asetat, cermin mata hitam asetat Mazzucchelli, cermin mata hitam segi empat tepat label peribadi OEM, cermin mata hitam asetat OEM ODM, pembekal cermin mata hitam asetat tersuai, pengilang cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

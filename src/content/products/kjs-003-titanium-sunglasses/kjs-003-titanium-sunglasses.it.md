@@ -32,9 +32,9 @@ gallery:
 customizable: true
 featured: true
 
-seoTitle: "KJS-003 Occhiali da Sole Personalizzati in Titanio di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Eleva il tuo private label con occhiali da sole KJS-003 in titanio di lusso personalizzati. Full OEM/ODM con finiture placcate ionicamente, rivestimenti avanzati per lenti e MOQ flessibile di 300."
-seoKeywords: "produttore di occhiali da sole in titanio, occhiali OEM personalizzati Cina, occhiali da sole private label di lusso, fornitore all'ingrosso di occhiali in titanio, montatura occhiali in acetato e titanio, fabbrica di occhiali cinese, occhiali OEM per marchi di lusso, occhiali premium personalizzabili"
+seoTitle: "Produttore di occhiali da sole in acetato e titanio con bordo superiore piatto su misura | KJS-003"
+seoDescription: "Frontale squadrato in acetato con bordo superiore piatto con aste in titanio, realizzati come occhiali da sole a marchio privato con produzione OEM e ODM da 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole personalizzati in acetato e titanio, fornitore di occhiali da sole quadrati con bordo superiore piatto, produttore di occhiali da sole a marchio privato, fabbrica di occhiali da sole OEM/ODM, occhiali da sole con montatura in acetato e titanio, produttore di occhiali da sole di lusso personalizzati"
 ---
 
 ## Caratteristiche

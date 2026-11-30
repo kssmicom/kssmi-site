@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Cermin Mata Hitam Gentian Karbon Mewah Klasik | Pengilang OEM"
-seoDescription: "Dapatkan cermin mata hitam gentian karbon KSS-029 premium daripada pengilang OEM terkemuka China. Bingkai ringan dan tahan lama dengan engsel tong 2+1 dan MOQ 200 unit."
-seoKeywords: "pengilang cermin mata hitam gentian karbon, OEM eyewear mewah, cermin mata hitam label peribadi China, bingkai gentian karbon borong, eyewear gentian karbon tersuai, cermin mata hitam kualiti eksport, pembekal eyewear OEM ODM, cermin mata hitam gentian karbon ringan"
+seoTitle: "Flat-Top Kilang OEM Cermin Mata Hitam Bulat Gentian Karbon Tersuai | KSS-029"
+seoDescription: "Cermin mata hitam bulat gentian karbon dengan bar atas rata; sesuaikan kemasan matte, tenunan berwarna atau karbon tempa untuk OEM, dari 200 pasang/model."
+seoKeywords: "Flat-Top cermin mata hitam bulat gentian karbon tersuai, pengeluar cermin mata hitam bulat gentian karbon, kilang OEM/ODM cermin mata hitam gentian karbon, cermin mata hitam gentian karbon label peribadi, pembekal cermin mata hitam gentian karbon OEM/ODM, pembangunan cermin mata gentian karbon, pengeluar cermin mata hitam bar atas rata"
 ---
 
 ## Ciri-ciri Utama

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-139 Kacamata Hitam Logam Mewah & Fesyen | Pabrik Kustom"
-seoDescription: "Ningkatake jeneng merek sampeyan kanthi kacamata hitam logam mewah KMS-139. Nganggo bingkai kelas aeroangkasa lan engsel tong 2+1. MOQ 300 kanthi dhukungan kustomisasi OEM/ODM lengkap."
-seoKeywords: "pabrik kacamata hitam logam, kacamata mewah kustom OEM, pabrik kacamata kelas aeroangkasa, kacamata hitam logam label pribadi, mitra produksi kacamata China, pemasok kacamata fesyen kustom, desainer bingkai logam kelas dhuwur, grosir kacamata logam kustom"
+seoTitle: "Produsen kacamata hitam logam kothak pojok bunder kustom | KMS-139"
+seoDescription: "Kacamata hitam logam kothak pojok bunder kanthi jembatan logam pilinan lan lensa nilon; ngarep lan plating ion bisa dicocogake karo merek sampeyan. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam, produsen kacamata hitam kustom, produsen kacamata hitam label pribadi, kacamata hitam logam kustom, pabrik kacamata hitam kothak pojok bunder, produksi kacamata OEM/ODM, produsen kacamata kustom"
 ---
 
 ## Fitur

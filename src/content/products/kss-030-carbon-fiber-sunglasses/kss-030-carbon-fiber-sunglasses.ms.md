@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-030 Cermin Mata Hitam Gentian Karbon Mewah | Pengilang OEM & ODM"
-seoDescription: "KSS-030 ialah bingkai gentian karbon premium untuk jenama kacamata mewah. Penyesuaian OEM & ODM penuh dengan 200 MOQ. Rakan kongsi dengan kilang eksport China yang terkemuka."
-seoKeywords: "pengilang cermin mata hitam gentian karbon, cermin mata hitam OEM tersuai, kacamata label peribadi China, bingkai gentian karbon borong, pembekal cermin mata hitam mewah"
+seoTitle: "Pengilang OEM cermin mata hitam gentian karbon segi empat bersudut bulat label peribadi | KSS-030"
+seoDescription: "Cermin mata hitam segi empat lembut gentian karbon dengan bahagian atas melengkung; sesuaikan padanan dan kemasan untuk label peribadi, 200 pasang/model."
+seoKeywords: "cermin mata hitam segi empat lembut gentian karbon tersuai, pengeluar cermin mata hitam segi empat gentian karbon, kilang OEM cermin mata hitam gentian karbon, cermin mata hitam segi empat label peribadi, pembekal cermin mata gentian karbon OEM/ODM, pembangunan cermin mata hitam gentian karbon, kilang cermin mata hitam segi empat gentian karbon tersuai"
 ---
 
 ## Ciri-ciri Utama

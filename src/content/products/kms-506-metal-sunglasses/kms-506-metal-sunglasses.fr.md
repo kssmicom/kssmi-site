@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Lunettes de Soleil Classiques de Luxe en Métal | Fabricant sur Mesure"
-seoDescription: "Valorisez votre marque de distributeur avec nos lunettes de soleil en métal personnalisées avec placage ionique. Charnières à barillet 2+1 haut de gamme, plaquettes en silicone et options OEM/ODM avec un MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en métal personnalisées, lunettes de soleil en métal avec placage ionique en gros, usine de lunettes à monture métallique haut de gamme, fournisseur de lunettes de soleil en métal de marque de distributeur, usine de lunettes de soleil OEM ODM en Chine, lunettes de soleil de mode unisexe personnalisables, production de lunettes à monture métallique sur mesure, fournisseur de lunettes de soleil premium en Chine"
+seoTitle: "Usine de OEM lunettes de soleil ovales fines en métal pour marque propre | KMS-506"
+seoDescription: "Lunettes de soleil ovales fines en gunmetal brillant, or rose ou or clair. Choisissez teinte de verre et coloris pour votre marque propre ; 300 paires/modèle."
+seoKeywords: "lunettes de soleil ovales fines en métal, fabricant de lunettes de soleil en métal sur mesure, usine de lunettes de soleil en marque propre, lunettes de soleil en métal or rose OEM, fournisseur de lunettes de soleil OEM ODM, développement de lunettes en métal, fabricant de lunettes de soleil en métal brillant"
 ---
 
 ## Caractéristiques

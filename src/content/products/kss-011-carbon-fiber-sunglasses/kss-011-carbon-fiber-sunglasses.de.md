@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Individuelle Kohlefaser-Sonnenbrillen | OEM-Lieferant"
-seoDescription: "Hochwertige Kohlefaser-Sonnenbrillen in Luftfahrtqualität von einem chinesischen Export-Hersteller mit voller OEM/ODM- und Eigenmarken-Anpassung ab 200 MOQ."
-seoKeywords: "Kohlefaser-Brillenhersteller, individuelle OEM-Sonnenbrille, Eigenmarkenbrillen China, Großhandel Kohlefaserrahmen, CNC-Brillenfabrik, Sportsonnenbrillen OEM, Luxussonnenbrillen-Lieferant, Exportqualität Sonnenbrillen"
+seoTitle: "Hersteller rechteckiger Sonnenbrillen aus Carbonfaser nach Maß | KSS-011"
+seoDescription: "Rechteckige Sonnenbrillen aus Carbonfaser mit matter Gewebefront und Nylon-Gläsern; Glastönung und Passform für OEM-Aufträge wählen, 200 Paar/Modell."
+seoKeywords: "rechteckige Sonnenbrillen aus Carbonfaser, Hersteller individueller Sonnenbrillen aus Carbonfaser, Fabrik für Sonnenbrillen aus mattem Carbongewebe, Sonnenbrillen mit Nylon-Gläsern OEM, rechteckige Sonnenbrillen als Private Label, Entwicklung von Carbonfaser-Sonnenbrillen OEM ODM, Lieferant von Sonnenbrillen aus Carbonfaser mit Vollrahmen"
 ---
 
 ## Eigenschaften

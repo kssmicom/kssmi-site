@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-022 Markante Luxus-Titan-Sonnenbrille | Maßgefertigter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit anpassbaren Sonnenbrillen aus Titan in Luft- und Raumfahrtqualität. Bietet komplette Premium OEM/ODM-Produktion ab einer flexiblen MOQ von 300."
-seoKeywords: "titan sonnenbrillen hersteller, maßgefertigte OEM sonnenbrillen, luxus eigenmarken brillen, maßgeschneiderte titanrahmen, chinesische brillenfabrik, großhandel premium sonnenbrillen, maßgeschneiderte brillenproduktion, boutique sonnenbrillen lieferant"
+seoTitle: "ODM-Hersteller von Titan-Sonnenbrillen mit Doppelsteg | KJS-022"
+seoDescription: "Titan-Sonnenbrillen mit Doppelsteg und flachen oberen Rändern; oberen Steg und Bügelpassform für Ihre Eigenmarke anpassen. OEM- und ODM-Fertigung ab 300 Paar/Modell."
+seoKeywords: "Titan-Sonnenbrille mit Doppelsteg, Hersteller von Titan-Sonnenbrillen nach Maß, Titan-Sonnenbrille mit flachem Oberteil OEM, Private-Label-Metall-Sonnenbrille, Titan-Sonnenbrillen-Fabrik, ODM-Fertigung von Doppelsteg-Sonnenbrillen, Luxus-Titan-Sonnenbrillen-Lieferant"
 ---
 
 ## Eigenschaften

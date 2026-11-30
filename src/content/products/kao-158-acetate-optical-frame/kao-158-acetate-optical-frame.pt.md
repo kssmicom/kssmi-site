@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Armações ópticas unissex de acetato | Fábrica atacadista"
-seoDescription: "Armações unissex de acetato Mazzucchelli preto, vermelho ou verde com dobradiças rebitadas de 5 segmentos. Cores e logos em relevo OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas unissex de acetato, armações OEM de acetato Mazzucchelli preto, óculos ópticos com cores personalizadas na China, armações ópticas de marca própria para boutiques, armações de acetato vermelhas e verdes no atacado, armações ópticas com logotipo em relevo personalizado, óculos de acetato com dobradiças articuladas, fornecedor de armações para redes de ópticas de luxo"
+seoTitle: "Fabricante de armações ópticas de acetato espesso sob medida | KAO-158"
+seoDescription: "Armações ópticas retangulares de borda espessa em acetato Mazzucchelli translúcido. Adapte as proporções marcantes da frente para OEM de marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas de acetato espesso, fabricante de óculos sob medida, armações ópticas OEM ODM, óculos de acetato de marca própria, armações de acetato Mazzucchelli, armações retangulares de borda espessa, fabricante de armações de acetato sob medida"
 ---
 
 ## Características

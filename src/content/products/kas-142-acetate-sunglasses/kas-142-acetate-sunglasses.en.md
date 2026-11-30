@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Trendy Stylish Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable KAS-142 luxury acetate sunglasses. Featuring Mazzucchelli acetate and 300 MOQ for global fashion brands."
-seoKeywords: "acetate sunglasses, fashion eyewear manufacturer, China eyewear factory, luxury fashion houses, customizable acetate frames, wholesale sunglasses, OEM ODM sunglasses production"
+seoTitle: "Custom Rectangular Acetate Sunglasses OEM Factory | KAS-142"
+seoDescription: "Rectangular Mazzucchelli acetate sunglasses developed for OEM and private-label manufacturing, with custom nylon lens selection and 300 pairs/model."
+seoKeywords: "rectangular acetate sunglasses manufacturer, custom acetate sunglasses OEM, Mazzucchelli acetate sunglasses factory, private label sunglasses manufacturer, OEM sunglasses production, acetate frame supplier, custom sunglasses manufacturer"
 ---
 
 ## Technical Features

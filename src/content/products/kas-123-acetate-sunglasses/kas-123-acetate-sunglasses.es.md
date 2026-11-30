@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Gafas de Sol de Acetato de Moda Vibrantes | Fábrica Custom China"
-seoDescription: "Asóciese con un fabricante líder para las vibrantes gafas de sol de acetato KAS-123. Especialistas en OEM/ODM para marcas de lujo con 300 MOQ y personalización completa."
-seoKeywords: "fabricante gafas de sol acetato, gafas OEM personalizadas, gafas de sol private label lujo, monturas de acetato al por mayor, fábrica de gafas china, gafas de sol de moda vibrantes OEM, proveedor gafas premium, producción gafas de sol China"
+seoTitle: "Fábrica OEM de gafas de sol cuadradas de acetato con borde superior recto a medida | KAS-123"
+seoDescription: "Gafas de sol cuadradas de acetato Mazzucchelli, JIMEI o JINYU con borde superior recto. Desarrolle la línea superior cuadrada y elija el tono de lentes para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol cuadradas de acetato, fábrica de gafas de sol de acetato con borde superior recto, gafas de sol de acetato marca propia OEM, proveedor de gafas de sol de acetato Mazzucchelli, gafas de sol cuadradas OEM ODM, desarrollo de gafas de sol de acetato a medida, fabricante de gafas de sol a medida"
 ---
 
 ## Características

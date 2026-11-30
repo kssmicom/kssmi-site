@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Montature in acetato tartarugato | Fornitore all'ingrosso"
-seoDescription: "Montature in acetato Mazzucchelli con cerniere rivettate a 7 snodi e naselli integrati. Anime in rame e loghi laser su misura OEM/ODM; minimo 300 paia/modello."
-seoKeywords: "produttore di montature ottiche in acetato tartarugato, montature ottiche OEM con cerniere, occhiali personalizzati in acetato Mazzucchelli in Cina, ingrosso montature ottiche predisposte per lenti graduate, montature private label per case di moda, montature ottiche con anime in filo di rame personalizzate, fornitore di occhiali in acetato per boutique, produzione ODM di montature ottiche in acetato"
+seoTitle: "Montature ottiche cat-eye Mazzucchelli private label | KAO-002"
+seoDescription: "Montature ottiche cat-eye in acetato Mazzucchelli a marchio privato. Adatta il design rialzato e la vestibilità al tuo marchio con produzione OEM/ODM; 300 paia/modello."
+seoKeywords: "produttore di occhiali a marchio privato, montature ottiche cat-eye su misura, occhiali in acetato Mazzucchelli, montature cat-eye OEM, sviluppo di montature ottiche ODM, montature per occhiali a marchio privato, produttore di occhiali in acetato su misura, fabbrica di montature cat-eye"
 ---
 
 ## Caratteristiche

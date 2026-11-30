@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Metallo di Lusso KMO-255 | Fabbrica Personalizzata"
-seoDescription: "Collabora con un produttore premium per montature ottiche in metallo KMO-255. Struttura ibrida acetato/metallo e Ion Plating. MOQ 300 per OEM/ODM."
-seoKeywords: "produttore montature ottiche metallo, occhiali OEM personalizzati Cina, montature lusso private label, occhiali ibridi acetato metallo, fabbrica montature ottiche all'ingrosso, produzione occhiali personalizzabili, montature premium per designer, fornitore montature ottiche Cina"
+seoTitle: "Produttore di Montature Metalliche Geometriche Private Label | KMO-255"
+seoDescription: "Montature metalliche geometriche viola con barra dorata lucida e dettagli in acetato. Sviluppa colori e finitura in ODM su una base di 300 paia/modello."
+seoKeywords: "montature ottiche metalliche geometriche, montature ibride acetato e metallo personalizzate, produttore di occhiali geometrici a marchio proprio, montature ottiche metalliche OEM ODM, occhiali metallici con barra superiore dorata, fornitore di occhialeria metallica personalizzata, fabbrica di montature metalliche viola"
 ---
 
 ## Caratteristiche

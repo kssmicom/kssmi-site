@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-312 潮流时尚醋酸纤维太阳镜 | 生产合作伙伴"
-seoDescription: "选用 KAS-312 潮流醋酸纤维太阳镜提升您的自有品牌眼镜系列。优质马祖凯利材质，300 付起订，支持全方位 OEM/ODM 定制。"
-seoKeywords: "醋酸纤维太阳镜制造商, 定制时尚眼镜, 中国板材镜架工厂, 独立眼镜设计师, 批发太阳镜供应商, 可定制醋酸纤维太阳镜, OEM ODM 太阳镜生产, 优质眼镜中国工厂"
+seoTitle: "定制醒目旅行者款板材太阳镜制造商 | KAS-312"
+seoDescription: "粗框旅行者款板材太阳镜，采用马祖凯利（Mazzucchelli）、JIMEI或JINYU 板材。可按自有品牌调整前框比例；300付/款。"
+seoKeywords: "醒目旅行者款板材太阳镜制造商, 定制粗框板材太阳镜, 马祖凯利板材太阳镜OEM, 自有品牌旅行者太阳镜工厂, 板材太阳镜OEM ODM开发, 定制板材眼镜制造商, 旅行者款板材太阳镜供应商"
 ---
 
 ## 特点

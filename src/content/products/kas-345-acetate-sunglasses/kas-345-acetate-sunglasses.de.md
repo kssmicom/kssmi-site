@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Trendy Unisex Acetat-Sonnenbrille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarkenportfolio mit der trendigen KAS-345 Unisex Acetat-Sonnenbrille. Premium-Mazzucchelli-Material, 300 MOQ und vollständige OEM/ODM-Individualisierung."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Premium-Unisex-Brillen, chinesische Acetat-Rahmen-Fabrik, Luxus-Eigenmarken-Sonnenbrillen, anpassbare Acetat-Brillen, China Brillen-Produktionspartner, maßgeschneiderte Mode-Sonnenbrillen"
+seoTitle: "OEM-Hersteller für rechteckige Acetat-Sonnenbrillen nach Maß | KAS-345"
+seoDescription: "Rechteckige Sonnenbrillen aus Mazzucchelli-Acetat, in OEM mit einer nach Ihren Maßvorgaben entwickelten Passform und gewählter Farbe gefertigt; Mindestmenge 300 Paar/Modell."
+seoKeywords: "rechteckige Sonnenbrillen aus Mazzucchelli-Acetat, individuelle rechteckige Acetat-Sonnenbrillen, Private-Label-Acetat-Sonnenbrillen OEM, Fabrik für rechteckige Sonnenbrillen, individuelle Nylon-Sonnenbrillengläser, Acetat-Brillenhersteller, OEM-Acetat-Sonnenbrillenentwicklung"
 ---
 
 ## Eigenschaften

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Acetato Flat-top Oversize KAS-132 | Fornitore Custom"
-seoDescription: "Amplia la tua linea di occhiali di lusso con gli occhiali da sole in acetato oversize flat-top KAS-132. Montature premium Mazzucchelli, MOQ 300. Personalizzazione OEM/ODM completa."
-seoKeywords: "produttore occhiali da sole acetato, occhiali flat-top personalizzati, occhiali da sole oversize OEM, montature acetato Mazzucchelli, fabbrica occhiali Cina, occhiali da sole luxury private label, produzione occhiali su misura, vendita all'ingrosso occhiali acetato"
+seoTitle: "Fabbrica OEM di occhiali da sole con bordo superiore piatto in acetato Mazzucchelli su misura | KAS-132"
+seoDescription: "Occhiali da sole maxi con bordo superiore piatto in acetato Mazzucchelli, adattati a progetti OEM per marchi privati, con scelta personalizzata di lenti in nylon e 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole con bordo superiore piatto, occhiali da sole maxi in acetato OEM, fabbrica di occhiali da sole in acetato Mazzucchelli, occhiali da sole con bordo superiore piatto personalizzati, occhiali da sole maxi a marchio privato, fornitore di occhiali da sole in acetato, sviluppo di occhiali da sole OEM"
 ---
 
 ## Caratteristiche

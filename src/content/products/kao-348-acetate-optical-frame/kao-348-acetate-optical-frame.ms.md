@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Klasik Retro KAO-348 | Pembekal Tersuai"
-seoDescription: "Tingkatkan rangkaian optik anda dengan bingkai asetat premium Mazzucchelli KAO-348. Kami menawarkan penyesuaian OEM/ODM penuh dengan MOQ rendah 300."
-seoKeywords: "pengeluar bingkai optik asetat, cermin mata oem tersuai, cermin mata label peribadi mewah, bingkai asetat tersuai borong"
+seoTitle: "Pembuat OEM/ODM Bingkai Asetat Segi Empat Tebal | KAO-348"
+seoDescription: "Bingkai segi empat tebal asetat Mazzucchelli dengan bahagian atas lurus, hitam atau tortoiseshell. Sesuaikan padanan dan hadapan untuk OEM/ODM; 300 pasang/model."
+seoKeywords: "pembuat bingkai optik asetat Mazzucchelli, bingkai asetat segi empat tebal OEM, kilang bingkai asetat bingkai tebal tersuai, bingkai optik asetat label peribadi ODM, pembangunan bingkai asetat atas lurus, penyesuaian padanan bingkai asetat lebar, pembekal cermin mata asetat Mazzucchelli"
 ---
 
 ## Ciri-ciri Utama

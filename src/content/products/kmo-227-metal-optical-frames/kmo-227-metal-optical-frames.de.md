@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-227 Einzigartige Luxus-Metall-Korrektionsfassungen | Großhandel"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den individualisierbaren KMO-227 Acetat- und Metall-Korrektionsfassungen. Premium-Hybridkonstruktion, 300 MOQ und voller OEM/ODM-Support."
-seoKeywords: "Acetat-Metall-Brillenfassungen, kundenspezifischer Brillenhersteller, Großhandel Metallbrillenfassungen, chinesische Brillenfabrik, OEM ODM Korrektionsfassungen, Luxus-Eigenmarkenbrillen, Premium-Boutique-Brillenproduktion, anpassbare Unisex-Rahmen"
+seoTitle: "Hersteller abgerundet-quadratischer Acetat-Metall-Fassungen nach Maß | KMO-227"
+seoDescription: "Abgerundet quadratische Acetat-Brillenfassungen mit schlanken Metallbügeln, an Ihre Eigenmarkenanforderungen als Mischmaterialmodell angepasst, 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Acetat und Metall, abgerundet quadratische Fassungen individuell OEM, Acetat-Metall-Fassungen Eigenmarke, Acetat-Brillenfassungen Fabrik, Fassungen mit Metallbügeln Lieferant, Acetat-Fassungen ODM-Entwicklung, individuelle optische Fassungen Hersteller"
 ---
 
 ## Eigenschaften

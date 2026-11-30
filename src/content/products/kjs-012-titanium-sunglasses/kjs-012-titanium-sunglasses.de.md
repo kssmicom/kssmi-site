@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Luxus-Titan-Sonnenbrillen | Premium-Produktionspartner"
-seoDescription: "Werten Sie Ihre Marke mit ultraleichten Titan-Sonnenbrillen und widerstandsfähigen Nylon-Gläsern auf. Vollständige OEM/ODM-Individualisierung mit 300 MOQ."
-seoKeywords: "Hersteller von Titan-Sonnenbrillen, maßgeschneiderte OEM-Sonnenbrillen, Premium-Eigenmarken-Brillen, Großhandel Titan-Fassungen, chinesische Luxus-Brillenfabrik, maßgeschneiderter Sonnenbrillen-Lieferant, Premium-Brillenproduktion, anpassbare Titan-Sonnenbrillen"
+seoTitle: "OEM-Hersteller von Titan-Sonnenbrillen mit breiter Frontleiste nach Maß | KJS-012"
+seoDescription: "Rechteckige Titan-Sonnenbrillen mit breiter, strukturierter Frontleiste in Gunmetal oder Silber; wir entwickeln Leistenbreite und Linsenproportionen für OEM, Mindestmenge 300 Paar/Modell."
+seoKeywords: "rechteckige Titan-Sonnenbrillen mit Frontleiste, Hersteller von Sonnenbrillen mit Frontleiste, Sonnenbrillen mit Frontleiste Private Label OEM, Entwicklung von Sonnenbrillen mit breiter Frontleiste, Fabrik für Titan-Sonnenbrillen mit Nylonlinsen, Beschaffung von Titanfassungen mit Frontleiste, OEM-Fertigung von Titan-Sonnenbrillen"
 ---
 
 ## Eigenschaften

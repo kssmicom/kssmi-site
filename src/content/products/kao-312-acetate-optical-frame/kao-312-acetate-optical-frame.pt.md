@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Armação Óptica de Acetato Luxury Retrô | Parceiro de Produção"
-seoDescription: "Eleve o seu portfólio de marca própria com a armação óptica de acetato KAO-312. Acetato Mazzucchelli personalizado, MOQ 300 e suporte completo de branding OEM/ODM."
-seoKeywords: "acetato Mazzucchelli, armações ópticas de acetato, fabricante de óculos, fábrica de óculos China, casas de moda de luxo, óculos de marca própria, armações ópticas personalizables, óculos de acetato retrô"
+seoTitle: "Fabricante de Marca Própria: Armações Ópticas Grossas em Acetato | KAO-312"
+seoDescription: "Armações ópticas quadradas de aro espesso em acetato Mazzucchelli com linha superior marcada. Desenvolva cores Havana e neon e tamanhos para OEM/ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas em acetato Mazzucchelli, armações quadradas grossas em acetato, fabricante de armações em acetato sob medida, armações marca própria ODM, fábrica de óculos em acetato OEM, fornecedor de armações de acetato havana, desenvolvimento de armações de acetato de design marcante"
 ---
 
 ## Características

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica Unisex em Acetato KAO-343 | Fornecedor Personalizado"
-seoDescription: "Eleve a sua marca com armações ópticas unissex de acetato personalizáveis. Fabricado em acetato Mazzucchelli premium com MOQ de 300 peças e suporte de fábrica OEM/ODM completo."
-seoKeywords: "fabricante de armação óptica de acetato, óculos unissex personalizáveis, óculos de luxo marca própria, fábrica chinesa de armação óptica, armações de acetato atacado, produção de óculos sob medida, fornecedor de armação óptica premium, óculos OEM personalizados China"
+seoTitle: "Fábrica OEM de Armações Gatinho Rosas em Acetato de marca própria | KAO-343"
+seoDescription: "Armações ópticas cat-eye de acetato Mazzucchelli. Desenvolva este modelo rosa, cáqui ou preto para produção de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações gatinho rosas de acetato OEM, fábrica de armações gatinho personalizadas, armações ópticas de acetato marca própria ODM, desenvolvimento de armações gatinho de acetato, personalização de tamanhos de armações gatinho, fornecedor de armações de acetato Mazzucchelli"
 ---
 
 ## Características

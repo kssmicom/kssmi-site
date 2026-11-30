@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-012 Luxus-Kohlefaser-Brillenfassung | Großhandel-Lieferant"
-seoDescription: "Beziehen Sie ultraleichte KSO-012 Kohlefaser-Brillenfassungen mit Titanbügeln von einer führenden chinesischen Exportfabrik. Volle OEM/ODM-Individualisierung mit 200 Stk. MOQ."
-seoKeywords: "Kohlefaser-Brillenfassungen, Brillenhersteller nach Maß, Titan-Kohlefaser-Brillen, Großhandel Brillenfassungen China, Private-Label-Brillenfabrik, Luxus-Kohlefaserfassungen OEM, CNC-gefräste Brillenfassungen Lieferant, Brillenfassung Export-Hersteller"
+seoTitle: "Hersteller von Brillenfassungen mit flachem Oberrand aus Carbonfaser OEM nach Maß | KSO-012"
+seoDescription: "Eckige Brillenfassungen mit flachem Oberrand aus Carbonfaser an schlanken Bügeln; entwickeln Sie Randfinish und Passform für Private Label, 200 Paar/Modell je Stil."
+seoKeywords: "individuelle eckige Brillenfassungen mit flachem Oberrand aus Carbonfaser, Hersteller eckiger Brillenfassungen aus Carbonfaser, Fabrik für Carbonfaser-Brillen mit schlanken Bügeln, Brillenfassungen mit flachem Oberrand Private Label, Brillenfassungen aus Carbonfaser OEM, eckige Carbonfaser-Fassungen nach Maß, ODM-Entwicklung von Carbonfaser-Fassungen"
 ---
 
 ## Eigenschaften

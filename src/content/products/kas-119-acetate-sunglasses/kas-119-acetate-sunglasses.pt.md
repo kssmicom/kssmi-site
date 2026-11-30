@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Óculos de Sol de Acetato Unisex Ousados de Luxo | Fornecedor Personalizado"
-seoDescription: "Eleve seu portfólio de marca própria com óculos de sol unisex sob medida de acetato Mazzucchelli. Oferecemos personalização completa OEM/ODM e um MOQ acessível de 300 peças."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de marca própria de luxo, armações de acetato no atacado, fábrica de óculos chinesa, óculos de sol unissex sob medida OEM, fornecedor de óculos premium, produção de óculos na China"
+seoTitle: "Fabricante de óculos de sol retangulares de acetato de design marcante sob medida | KAS-119"
+seoDescription: "Óculos de sol retangulares de design marcante em acetato Mazzucchelli, JIMEI ou JINYU. Desenvolva a combinação de cores mosaico e proporções da frente para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato sob medida, óculos de sol de acetato OEM ODM, óculos de sol de acetato marca própria, fabricante de óculos de sol de acetato Mazzucchelli, fábrica de óculos de sol retangulares de acetato, fornecedor de óculos de sol de acetato mosaico, fábrica de óculos de sol sob medida OEM"
 ---
 
 ## Características Técnicas

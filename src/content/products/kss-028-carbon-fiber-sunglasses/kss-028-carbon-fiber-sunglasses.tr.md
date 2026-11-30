@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Lüks Klasik Karbon Fiber Güneş Gözlüğü | OEM Üreticisi"
-seoDescription: "KSS-028 havacılık sınıfı karbon fiber güneş gözlükleri için önde gelen bir Çinli ihracat üreticisi ile ortaklık kurun. Özel markalı marka ölçeklendirmesi için OEM/ODM konusunda uzmanlaşmıştır. 200 MOQ."
-seoKeywords: "karbon fiber güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, özel markalı gözlük Çin, toptan karbon fiber çerçeveler, lüks güneş gözlüğü tedarikçisi, ihracat kalitesinde güneş gözlüğü, OEM ODM güneş gözlüğü özelleştirme, KSS-028 gözlük fabrikası"
+seoTitle: "Özel üretim Yuvarlak Karbon Elyaf Güneş Gözlüğü OEM Üreticisi | KSS-028"
+seoDescription: "İnce karbon dokusu ve naylon camlara sahip yuvarlak karbon elyaf güneş gözlükleri; dövme veya mat kaplamaları ODM üretimine taşıyın. Siparişler 200 çift/modelden başlar."
+seoKeywords: "yuvarlak karbon elyaf güneş gözlükleri, özel üretim yuvarlak güneş gözlüğü üreticisi, ince karbon dokulu güneş gözlükleri, dövme karbon güneş gözlüğü OEM, özel etiket yuvarlak güneş gözlükleri, karbon elyaf güneş gözlüğü geliştirme OEM ODM, hafif karbon elyaf güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Cermin Mata Hitam Logam Unisex Klasik | Pengeluar Tersuai"
-seoDescription: "Cermin mata hitam logam premium dengan penyaduran ion, lensa nilon boleh disesuaikan dan engsel tong 2+1. Direka untuk jenama mewah dengan OEM/ODM lengkap dan MOQ 300 unit."
-seoKeywords: "cermin mata hitam logam boleh disesuaikan, pengeluar cermin mata hitam logam, borong cermin mata logam, cermin mata label peribadi mewah, kilang cermin mata hitam logam China, cermin mata hitam OEM tersuai, pengeluaran cermin mata tempahan, pembekal cermin mata hitam bersalut ion"
+seoTitle: "OEM/ODM Pengilang Cermin Mata Hitam Logam Oval Tersuai | KMS-505"
+seoDescription: "Cermin mata hitam logam oval klasik dengan rim nipis bersaduran ion dan kanta nilon berwarna. Tetapkan warna untuk OEM atau label peribadi; 300 pasang/model."
+seoKeywords: "cermin mata hitam logam oval tersuai, pengeluar cermin mata hitam logam, cermin mata hitam oval label peribadi, kilang cermin mata hitam logam OEM ODM, pembekal rim logam bersaduran ion, pengeluar cermin mata tersuai, kilang cermin mata hitam oval OEM"
 ---
 
 ## Ciri-ciri Utama

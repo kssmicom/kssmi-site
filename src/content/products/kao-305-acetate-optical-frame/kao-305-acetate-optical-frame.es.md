@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Monturas ópticas de acetato oliva | Proveedor mayorista"
-seoDescription: "Marcas boutique: monturas ópticas de acetato Mazzucchelli oliva con bisagras de 7 segmentos. Medidas y logos impresos a medida OEM/ODM desde 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato oliva, monturas ópticas OEM Havana, gafas con logotipo impreso personalizado, proveedor de monturas de acetato Mazzucchelli en China, monturas de marca privada para marcas boutique, monturas ópticas de acetato a rayas al por mayor, monturas ópticas ODM con medidas personalizadas, gafas a medida para cadenas de ópticas"
+seoTitle: "Fabricante OEM de monturas cat-eye de acetato Mazzucchelli | KAO-305"
+seoDescription: "Monturas ópticas cat-eye pequeñas de acetato Mazzucchelli oliva con línea superior fina. Adapta colores y dimensiones para tu línea de marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de monturas cat-eye de acetato, fabricante de gafas a medida, monturas de acetato Mazzucchelli, monturas ópticas de acetato oliva, gafas de acetato de marca propia, monturas ópticas OEM ODM, gafas cat-eye pequeñas"
 ---
 
 ## Características

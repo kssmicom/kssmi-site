@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Titan Sang Trọng KTO-020 | Nhà Máy Tùy Chỉnh"
-seoDescription: "Hợp tác với Kssmi cho gọng kính cận titan xa xỉ KTO-020. Đặc điểm bản lề 3 chấu & đệm mũi đúc liền. Sẵn sàng cho OEM/ODM với MOQ 300. Nhà máy tùy chỉnh toàn diện."
-seoKeywords: "nhà sản xuất gọng kính titan, nhà máy kính mắt xa xỉ tùy chỉnh, gọng titan đặt làm Trung Quốc, OEM gọng kính thương hiệu riêng, đối tác sản xuất kính mắt Trung Quốc, kính mắt titan có thể tùy chỉnh, bán buôn gọng kính cao cấp, nhà cung cấp thiết kế kính mắt xa xỉ"
+seoTitle: "Nhà máy gọng kính cận tròn titan nhãn hiệu riêng | KTO-020"
+seoDescription: "Gọng kính tròn bằng titan với càng có họa tiết và đuôi càng màu đồi mồi; họa tiết càng và độ vừa vặn có thể điều chỉnh cho sản xuất OEM, từ 300 cặp/mẫu."
+seoKeywords: "gọng kính titan theo yêu cầu, nhà sản xuất gọng kính cận tròn titan, nhà máy gọng kính titan càng họa tiết, gọng kính cận tròn nhãn hiệu riêng, nhà cung cấp kính titan OEM/ODM, gọng kính titan màu đồi mồi theo yêu cầu, đối tác sản xuất gọng kính titan"
 ---
 
 ## Đặc điểm

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Luxus-Retro-Acetat-Brillenrahmen | Großhandel Lieferant"
-seoDescription: "Werten Sie Ihre Marke mit den anpassbaren Luxus-Acetat-Brillenrahmen KAO-321 auf. Mit 4+3 Fass-Niet-Scharnieren, 300 Stk. MOQ und professioneller OEM/ODM-Produktion."
-seoKeywords: "Acetat-Brillenrahmen Hersteller, individuelle Brillenfabrik China, Großhandel Luxusrahmen, OEM-Brillenrahmen Lieferant, anpassbare Acetatbrillen, Brillenproduktion China, Boutique-Modemarken Lieferant, Eigenmarken-Brillenrahmen"
+seoTitle: "OEM-Fabrik für runde Acetat-Brillenfassungen für Eigenmarken | KAO-321"
+seoDescription: "Runde dunkelgrüne Fassungen mit dickerem Rand aus Mazzucchelli-Acetat. Farbgebung und Passmaße für Private-Label-Aufträge anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, individuelle runde Acetatfassungen OEM, Fabrik für dunkelgrüne Acetatbrillen, Brillenfassungen Private Label ODM, Lieferant optischer Acetatfassungen mit dickem Rand, Entwicklung individueller Acetat-Farbgebungen, Fertigung optischer Acetatfassungen"
 ---
 
 ## Eigenschaften

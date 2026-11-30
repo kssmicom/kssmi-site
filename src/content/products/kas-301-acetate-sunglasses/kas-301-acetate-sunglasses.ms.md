@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Cermin Mata Hitam Asetat Mewah Berani | Pengeluar Bespoke"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat berani KAS-301 yang boleh disesuaikan. Bahan Mazzucchelli premium, engsel 4+3, dan 300 MOQ untuk OEM/ODM."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear label peribadi mewah, kilang bingkai asetat China, pengeluaran cermin mata hitam bespoke, pembekal eyewear asetat Mazzucchelli, rakan kongsi jenama eyewear premium, pembuatan eyewear China"
+seoTitle: "Pengilang cermin mata hitam asetat segi empat tepat bergaya menonjol tersuai | KAS-301"
+seoDescription: "Cermin mata hitam asetat segi empat tepat bergaya menonjol dengan rim tebal daripada Mazzucchelli, JIMEI atau JINYU. Sesuaikan hadapan tebal dan tona kanta untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat segi empat tepat tersuai, cermin mata hitam asetat berani OEM ODM, cermin mata hitam asetat label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam asetat rim tebal, cermin mata hitam segi empat tepat tebal OEM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato Retrô KAO-337 | Fornecedor B2B no Atacado"
-seoDescription: "Parceria com uma fábrica líder para armações ópticas retrô em acetato premium Mazzucchelli. Apresenta dobradiças de rebite estáveis personalizadas, MOQ de 300 pçs e serviços OEM/ODM completos."
-seoKeywords: "fabricante armações ópticas acetato, armações ópticas OEM personalizadas, óculos private label luxo, armações acetato atacado, fábrica óculos chinesa, armações ópticas personalizáveis, fornecedor óculos premium, produção óculos na China"
+seoTitle: "Fabricante de armações quadradas bicolor em acetato sob medida | KAO-337"
+seoDescription: "Armações quadradas bicolor em acetato com borda superior plana e escalonada, para encomendas OEM e de marca própria. Adapte a combinação de cores e a largura do aro; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato quadradas bicolor sob medida, armações quadradas com frente escalonada OEM, armações ODM de marca própria em acetato, fornecedor de armações de acetato listadas, personalização de medidas de armações de acetato, fábrica de desenvolvimento de óculos bicolores"
 ---
 
 ## Características

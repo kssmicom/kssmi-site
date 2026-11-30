@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato de Lujo Retro KAO-341 | Fabricante a Medida"
-seoDescription: "Eleve su marca con las monturas ópticas de acétato premium KAO-341. Personalización OEM/ODM completa con acetato Mazzucchelli, MOQ de 300 unidades y logotipos personalizados."
-seoKeywords: "monturas ópticas de acetato personalizadas, fabricante de gafas de acetato, monturas ópticas de acetato al por mayor, fábrica de gafas en China, monturas ópticas de marca propia, proveedor de gafas de lujo en China, monturas ópticas a medida, fabricante de gafas personalizadas"
+seoTitle: "Fábrica OEM de monturas trapezoidales de acetato transparente a medida | KAO-341"
+seoDescription: "Monturas trapezoidales de acetato Mazzucchelli con frentes azul y oliva translúcidos. Adapta colores y ajuste para OEM o marca privada; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas de acetato trapezoidales a medida, fabricante de monturas de acetato transparente, monturas ODM de marca privada transparentes, proveedor de monturas de acetato translúcidas, personalización de medidas de monturas de acetato, fábrica de gafas trapezoidales con desarrollo de diseños"
 ---
 
 ## Características

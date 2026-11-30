@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Kính mát kim loại tùy chỉnh xa xỉ | Nhà sản xuất"
-seoDescription: "Tìm kiếm kính mắt xa xỉ thiết kế riêng? Hợp tác với nhà máy cao cấp của chúng tôi để sản xuất kính mát kim loại kiểu dáng đẹp có lớp mạ ion tiên tiến. OEM/ODM từ 300 MOQ."
-seoKeywords: "nhà sản xuất kính mát kim loại xa xỉ, kính oem tùy chỉnh trung quốc, nhà máy gọng kim loại thiết kế riêng, nhà cung cấp kính mát nhãn hiệu riêng, sản xuất kính mắt boutique bán buôn"
+seoTitle: "Nhà máy OEM kính mát kim loại không viền nhãn riêng | KJS-024"
+seoDescription: "Kính mát kim loại không viền với càng tạo hình điêu khắc tông vàng, phát triển theo ODM cho các dòng nhãn riêng muốn thiết kế kính mát mang tính điêu khắc, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát kim loại không viền, kính mát không viền OEM tùy chỉnh, nhà máy kính mát kim loại nhãn riêng, nhà cung cấp kính mát không viền, phát triển thiết kế kính mát kim loại, kính mát càng tạo hình điêu khắc OEM, nhà máy kính mát kim loại tùy chỉnh"
 ---
 
 ## Đặc điểm

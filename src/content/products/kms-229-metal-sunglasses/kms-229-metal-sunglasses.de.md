@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Luxus-Mode Metall-Sonnenbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Brillen-Portfolio mit den KMS-229 Premium-Metall-Sonnenbrillen. Fortgeschrittene Ionenplattierung und ergonomisches Design. 300 MOQ mit vollem OEM/ODM-Service."
-seoKeywords: "Premium-Metall-Sonnenbrillen, individueller Brillenhersteller, Sonnenbrillenfabrik China, Luxusbrillenmarken, Metallrahmen Großhandel, maßgeschneiderte Brillenproduktion, Modebrillen, unabhängige Designer"
+seoTitle: "ODM Hersteller sechseckiger Metall-Sonnenbrillen nach Maß | KMS-229"
+seoDescription: "Sechseckige Metall-Sonnenbrillen mit kantiger Fassung und Nylongläsern. Passen Sie hexagonale Front, Oberfläche und Glas für Private Label an. 300 Paar/Modell."
+seoKeywords: "Sonnenbrillenhersteller, Sonnenbrillenhersteller für Sonderanfertigungen, Private-Label-Sonnenbrillenhersteller, Hersteller sechseckiger Sonnenbrillen, individuelle Sonnenbrillen aus Metall, Luxus-Sonnenbrillenhersteller, OEM/ODM-Brillenfertigung"
 ---
 
 ## Eigenschaften

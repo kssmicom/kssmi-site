@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Luxus Klassik Metall Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Partner eines führenden Herstellers für hochwertige ionenplattierte Metall-Sonnenbrillen. Wir bieten vollständige OEM/ODM-Anpassung für Luxusmarken mit einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Metall Sonnenbrillen Hersteller, maßgeschneiderte OEM Sonnenbrillen, Luxus Eigenmarken Brillen, Großhandel Metallgestelle, chinesische Brillenfabrik, Premium Metall Sonnenbrillen Lieferant, maßgeschneiderte Brillenproduktion, China Brillenherstellung"
+seoTitle: "OEM Hersteller von Aviator-Sonnenbrillen mit Doppelsteg nach Maß | KMS-227"
+seoDescription: "Aviator-Sonnenbrillen aus Metall mit Doppelsteg und Nylongläsern. Unser ODM-Team bringt diese Aviator-Front für Ihre Marke in die OEM-Fertigung. 300 Paar/Modell."
+seoKeywords: "Aviator-Sonnenbrillenhersteller, Sonnenbrillenhersteller, Sonnenbrillenhersteller für Sonderanfertigungen, Private-Label-Sonnenbrillenhersteller, individuelle Sonnenbrillen aus Metall, Fabrik für Aviator-Sonnenbrillen mit Doppelsteg, OEM/ODM-Brillenfertigung"
 ---
 
 ## Eigenschaften

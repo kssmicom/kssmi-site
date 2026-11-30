@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Monturas de acetato carey | Proveedor mayorista"
-seoDescription: "Monturas de acetato Mazzucchelli con bisagras remachadas de 7 segmentos y plaquetas integradas. Almas de cobre y logos láser a medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato carey, monturas ópticas OEM con bisagras, gafas personalizadas de acetato Mazzucchelli en China, monturas ópticas aptas para lentes graduadas al por mayor, monturas de marca privada para casas de moda, monturas ópticas con almas de alambre de cobre personalizadas, proveedor de gafas de acetato para boutiques, producción ODM de monturas ópticas de acetato"
+seoTitle: "Monturas ópticas cat-eye Mazzucchelli de marca propia | KAO-002"
+seoDescription: "Monturas ópticas cat-eye de acetato Mazzucchelli de marca propia. Adapte el diseño elevado y el ajuste a su marca mediante fabricación OEM/ODM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de marca propia, monturas ópticas cat-eye a medida, gafas de acetato Mazzucchelli, monturas cat-eye OEM, desarrollo de monturas ópticas ODM, monturas de gafas de marca propia, fabricante de gafas de acetato a medida, fábrica de monturas cat-eye"
 ---
 
 ## Características

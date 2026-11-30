@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Axetat Cao Cấp Độc Đáo KAS-011 | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Hợp tác với nhà máy sản xuất hàng đầu cho kính mát axetat cao cấp KAS-011. Chúng tôi cung cấp dịch vụ tùy chỉnh OEM/ODM đầy đủ với MOQ 300 cho các thương hiệu cao cấp."
-seoKeywords: "nhà sản xuất kính mát axetat KAS-011, OEM kính mắt cao cấp tùy chỉnh, gọng axetat Mazzucchelli cao cấp, bán buôn kính mát thiết kế Trung Quốc, sản xuất kính mắt theo yêu cầu, nhà cung cấp kính mắt nhãn hiệu boutique, xưởng kính mát unisex tùy chỉnh, sản xuất quang học cao cấp"
+seoTitle: "Nhà sản xuất kính mát bầu dục theo yêu cầu | KAS-011"
+seoDescription: "Kính mát bầu dục viền mảnh với càng axetat Mazzucchelli. Chỉ định màu axetat và màu tròng nylon cho OEM nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat Mazzucchelli, kính mát bầu dục càng axetat OEM, xưởng kính mát bầu dục nhãn hiệu riêng, nhà cung cấp kính mát bầu dục theo yêu cầu, phát triển kính mát bầu dục OEM, kính mát axetat Mazzucchelli ODM, sản xuất kính mát bầu dục"
 ---
 
 ## Đặc điểm

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Occhiali da Sole Unisex Audaci in Acetato Premium | Fabbrica"
-seoDescription: "Eleva il tuo marchio con gli occhiali da sole unisex audaci in acetato KAS-113. Costruzione Mazzucchelli premium con personalizzazione OEM/ODM completa e MOQ flessibile di 300 pezzi."
-seoKeywords: "produttore di occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali private label di lusso, fabbrica cinese di occhiali in acetato, ingrosso occhiali da sole unisex, montature in acetato personalizzabili, fornitore su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole cat-eye morbidi in acetato private label | KAS-113"
+seoDescription: "Occhiali da sole cat-eye morbidi in acetato Mazzucchelli con bordi rialzati. Adattate il profilo e la tinta delle lenti in nylon per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole occhio di gatto su misura, occhiali da sole occhio di gatto in acetato OEM ODM, occhiali da sole occhio di gatto in acetato private label, fabbrica di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole occhio di gatto in acetato, occhiali da sole occhio di gatto con lenti in nylon OEM, produttore di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche Tecniche

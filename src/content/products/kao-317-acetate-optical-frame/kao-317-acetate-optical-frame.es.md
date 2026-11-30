@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-317 Monturas Ópticas de Acetato Retro de Lujo | Fábrica Custom"
-seoDescription: "Monturas ópticas de acetato premium KAO-317 con materiales Mazzucchelli y robustas bisagras de remache. Personalización OEM/ODM completa con MOQ 300 para marcas globales."
-seoKeywords: "fabricante monturas ópticas acetato, proveedor gafas OEM custom, monturas ópticas lujo marca propia, producción gafas premium China, fábrica monturas ópticas a medida, socio diseñadores gafas independientes, gafas acetato personalizables China, venta al por mayor monturas ópticas alta gama"
+seoTitle: "Fábrica OEM de monturas redondas de acetato Mazzucchelli | KAO-317"
+seoDescription: "Monturas ópticas redondas y finas en acetato Mazzucchelli, JIMEI o JINYU; revisión de la paleta de colores y las medidas bajo OEM/ODM, 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, fabricante de monturas redondas de acetato, monturas oftálmicas redondas de acetato personalizadas, monturas ópticas redondas de marca propia, fábrica OEM de gafas finas de acetato, proveedor de monturas redondas de acetato, paleta de colores personalizada para acetato"
 ---
 
 ## Características

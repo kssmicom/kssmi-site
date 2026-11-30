@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Füme Mor Asetat Optik Çerçeveler | OEM Fabrikası"
-seoDescription: "Füme mor Mazzucchelli asetat optik çerçeveler 7 boğumlu perçinli menteşelere sahiptir. OEM/ODM özel ölçüler ve lazer logolar; 300 çift/model, 100 çift/renk."
-seoKeywords: "füme mor asetat optik çerçeve üreticisi, OEM Mazzucchelli asetat gözlükler, özel lazer logolu optik çerçeveler, Çin asetat optik çerçeve fabrikası, butik markalar için özel markalı çerçeveler, unisex asetat gözlük toptan satışı, perçinli menteşeli optik çerçeve üretimi, özel ölçülü ODM optik çerçeveler"
+seoTitle: "Özel Dikdörtgen Asetat Çerçeve Üreticisi | KAO-301"
+seoDescription: "Çizgili Mazzucchelli asetat klasik dikdörtgen optik çerçeveler; belirgin üst hat. Özel marka için renkleri ve ölçüleri uyarlayın; 300 çift/model."
+seoKeywords: "özel dikdörtgen asetat çerçeve üreticisi, çizgili asetat gözlük çerçeveleri, özel markalı optik çerçeveler, Mazzucchelli asetat çerçeveler, asetat çerçeveler OEM ODM, klasik dikdörtgen gözlükler, siparişe özel gözlük üreticisi"
 ---
 
 ## Özellikler

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Armações Ópticas Luxo Acetato e Metal | Fabricante"
-seoDescription: "Armações ópticas premium de acetato e metal com personalização completa. Ferragens com deposição iónica e MOQ de 300 peças por modelo para marcas de luxo."
-seoKeywords: "fabricante armações ópticas acetato metal, armações ópticas OEM personalizadas, produção óculos luxo marca própria, armações híbridas metal atacado, fábrica óculos premium China, armações ópticas personalizáveis China, produção óculos designer sob medida, fornecedor armações ópticas alta gama"
+seoTitle: "Fabricante de armações redondas de acetato e metal sob medida | KMO-228"
+seoDescription: "Frente redonda em acetato com hastes finas em metal dourado e acabamento ionizado. Desenvolva a gama de cores e as dimensões neste modelo; 300 pares/modelo."
+seoKeywords: "armações ópticas redondas de acetato e metal, fabricante de armações de acetato sob medida, armações ópticas de marca própria, armações ópticas OEM ODM, armações com frente de acetato e hastes de metal, fabricante de óculos sob medida, fábrica de armações ópticas com revestimento iónico"
 ---
 
 ## Características Técnicas

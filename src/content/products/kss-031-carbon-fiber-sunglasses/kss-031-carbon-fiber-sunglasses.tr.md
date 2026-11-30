@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-031 Lüks Karbon Fiber Güneş Gözlüğü | Toptan OEM Fabrikası"
-seoDescription: "KSS-031: CNC hassasiyeti ve 2+1 varil menteşelere sahip premium havacılık sınıfı karbon fiber güneş gözlüğü. Küresel markalar için uzman OEM/ODM hizmetleri. 200 MOQ."
-seoKeywords: "karbon fiber güneş gözlüğü üreticisi, özel OEM güneş gözlüğü Çin, toptan karbon fiber çerçeveler, özel marka gözlük tedarikçisi, lüks güneş gözlüğü fabrikası, CNC karbon fiber gözlük, B2B güneş gözlüğü üreticisi, ihracat kalitesinde güneş gözlüğü OEM"
+seoTitle: "OEM Özel Üretim Çift Köprü Yuvarlak Karbon Güneş Gözlüğü fabrikası | KSS-031"
+seoDescription: "Çift köprülü yuvarlak karbon elyaf güneş gözlüğü; dokuma yüzeyini ve oturuşu ODM projeleri için geliştirin, 200 çift/model üretimle."
+seoKeywords: "özel üretim çift köprü karbon elyaf güneş gözlüğü, yuvarlak çift köprü karbon elyaf güneş gözlüğü, karbon elyaf güneş gözlüğü üreticisi, özel etiket karbon elyaf güneş gözlüğü, OEM/ODM karbon elyaf güneş gözlüğü geliştirme, çift köprü güneş gözlüğü OEM fabrikası, özel karbon elyaf gözlük tedarikçisi"
 ---
 
 ## Özellikler

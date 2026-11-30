@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Bold Unisex Titanium Sunglasses | Bespoke Manufacturer"
-seoDescription: "Looking for bespoke aerospace-grade titanium frames? Partner with our factory for premium OEM/ODM customization with resilient ion plating and a 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom eyewear OEM, bespoke titanium sunglasses, premium independent brands eyewear, China CNC eyewear production, custom sunglasses factory, wholesale luxury titanium frames, tailored private label sunglasses"
+seoTitle: "OEM Navigator Titanium Sunglasses Manufacturer | KJS-015"
+seoDescription: "A bold navigator silhouette in titanium with ion plating. Take the model through ODM development into production under your own label, from 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, navigator sunglasses OEM factory, private label titanium sunglasses, custom navigator eyewear development, bold titanium sunglass frames, luxury titanium sunglass manufacturing, OEM/ODM sunglasses production"
 ---
 
 ## Technical Features

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-233 Schlanke klassische Metall-Brillenfassungen | Maßgeschneiderte Fabrik"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit unseren anpassbaren KMO-233 Metall-Brillenfassungen. Premium-Mazzucchelli-Acetat, 300 Mindestbestellmenge und komplette B2B OEM/ODM-Produktion."
-seoKeywords: "hersteller metallbrillenfassungen, fabrik für maßgeschneiderte acetatbrillen, luxus eigenmarken brillenfassungen, großhandel metallbrillen china, maßgeschneiderte brillenproduktion, lieferant brillenfassungen china, premium designer brillen oem, anpassbare brillenfassungen"
+seoTitle: "Runde Mazzucchelli-Acetat-Brillenfassungen vom Hersteller | KMO-233"
+seoDescription: "Runde Front aus Mazzucchelli-Acetat mit schlanken goldfarbenen Metallbügeln in zwei Farben. Acetatfarben und Maße für Private Label wählen; 300 Paar/Modell."
+seoKeywords: "runde Mazzucchelli-Acetat-Brillenfassungen, Hersteller von Acetatfassungen nach Maß, Private-Label-Brillenfassungen, OEM ODM Brillenfassungen, Lieferant für Mazzucchelli-Acetatfassungen, Brillenhersteller nach Maß, Fabrik für Acetat-Metall-Brillenfassungen"
 ---
 
 ## Eigenschaften

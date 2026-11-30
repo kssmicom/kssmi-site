@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Acetato Retro KAO-337 | Fornitore B2B all'Ingrosso"
-seoDescription: "Collabora con una fabbrica leader per montature ottiche retro in acetato premium Mazzucchelli. Presenta cerniere a rivetto stabili personalizzate, MOQ 300 pz e servizi OEM/ODM completi."
-seoKeywords: "produttore montature ottiche acetato, montature ottiche OEM personalizzate, occhiali private label di lusso, montature acetato ingrosso, fabbrica occhiali cinese, montature ottiche personalizzabili, fornitore occhiali premium, produzione occhiali Cina"
+seoTitle: "Produttore di montature quadrate bicolore in acetato su misura | KAO-337"
+seoDescription: "Montature quadrate bicolore in acetato con bordo superiore piatto a gradini, per ordini OEM e private label. Adatta l'abbinamento cromatico e la larghezza del telaio; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature in acetato quadrate bicolore su misura, montature quadrate con fronte a gradini OEM, montature ODM per marchio privato in acetato, fornitore di montature in acetato rigate, personalizzazione misure montature in acetato, fabbrica per lo sviluppo di occhiali bicolore"
 ---
 
 ## Caratteristiche

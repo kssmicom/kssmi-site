@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Unisex KAS-346 | Produsen Kustom"
-seoDescription: "Mitra karo produsen kustom utama kanggo kacamata hitam asetat Mazzucchelli kualitas dhuwur KAS-346. Nawakake kustomisasi OEM/ODM lengkap kanthi 300 MOQ."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, eyewear label pribadi mewah, frame asetat grosir, pabrik eyewear China, kacamata hitam kustom OEM, supplier kacamata hitam premium, produksi eyewear China"
+seoTitle: "Produsen Kacamata Hitam Kotak asetat Mazzucchelli | KAS-346"
+seoDescription: "Kacamata hitam kotak kandel saka asetat Mazzucchelli, JIMEI utawa JINYU; profil pinggiran ndhuwur lurus lan warna bisa diatur kanggo label pribadi. 300 pasang/model."
+seoKeywords: "kacamata hitam kotak asetat Mazzucchelli, produsen kacamata hitam asetat kotak custom, kacamata hitam kotak label pribadi OEM, pengembangan ODM kacamata hitam asetat, pabrik kacamata hitam lensa nilon, supplier frame kacamata hitam asetat, produksi kacamata asetat custom"
 ---
 
 ## Fitur

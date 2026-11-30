@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Gafas de Sol de Acetato Unisex Retro | Fábrica Custom"
-seoDescription: "Asóciese con una fábrica líder en China para las gafas de acetato KAS-308. Material Mazzucchelli premium con personalización completa OEM/ODM y un MOQ flexible de 300 unidades."
-seoKeywords: "fabricante gafas acetato, gafas OEM personalizadas, gafas marca propia lujo, fábrica monturas acetato china, gafas unisex retro mayorista, proveedor gafas premium, producción eyewear personalizable, producción gafas china"
+seoTitle: "Fabricante de gafas de sol cuadradas de acetato para marca propia | KAS-308"
+seoDescription: "Gafas de sol cuadradas amplias de acetato Mazzucchelli, fabricadas según sus especificaciones OEM con borde superior ancho y recto y varillas de acetato; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol cuadradas de acetato, gafas de sol cuadradas de acetato personalizadas OEM, fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol cuadradas de marca propia, proveedor de gafas de sol cuadradas amplias de acetato, diseño de gafas de sol de acetato ODM, fabricante de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

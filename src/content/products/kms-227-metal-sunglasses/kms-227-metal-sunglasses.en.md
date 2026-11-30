@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Luxury Classic Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier custom manufacturer for premium ion-plated metal sunglasses. We offer full OEM/ODM customization for luxury brands with a 300 MOQ."
-seoKeywords: "metal sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale metal frames, Chinese eyewear factory, premium metal sunglasses supplier, bespoke eyewear production, China eyewear manufacturing"
+seoTitle: "Custom Aviator Metal Sunglasses OEM Manufacturer | KMS-227"
+seoDescription: "Double-bridge aviator metal sunglasses with nylon lenses. Our ODM team takes this aviator front into OEM production for your label. 300 pairs/model."
+seoKeywords: "aviator sunglasses manufacturer, sunglasses manufacturer, custom sunglasses manufacturer, private label sunglasses manufacturer, custom metal sunglasses, double bridge aviator factory, OEM/ODM eyewear manufacturing"
 ---
 
 ## Technical Features

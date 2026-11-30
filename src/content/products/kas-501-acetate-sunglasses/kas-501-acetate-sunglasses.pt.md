@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato Clássicos e Elegantes KAS-501 | Fornecedor Atacadista"
-seoDescription: "Eleve sua coleção de marca própria com os óculos de sol de acetato clássicos KAS-501. Material Mazzucchelli premium, MOQ 300 e suporte completo de personalização OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de luxo marca própria, fábrica chinesa de óculos de acetato, óculos de sol de designer atacado, fornecedor de eyewear premium China, produção de armação de acetato sob medida, óculos de moda personalizáveis"
+seoTitle: "Fabricante de Óculos de Sol Ovais Slim em Acetato Sob Medida | KAS-501"
+seoDescription: "Óculos de sol ovais slim em acetato Mazzucchelli com lentes de nylon. Ajustamos a armação oval estreita e os tons creme ou havana; 300 pares/modelo."
+seoKeywords: "óculos de sol ovais slim em acetato Mazzucchelli, fabricante de óculos de sol ovais slim, fábrica de óculos de sol em acetato personalizados OEM, desenvolvimento de óculos de sol ovais de marca própria, fornecedor de óculos de sol em acetato com lentes de nylon, fabrico ODM de óculos de sol em acetato, fornecimento de armações ovais de sol em acetato"
 ---
 
 ## Características

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Occhiali da Sole Lusso in Acetato | Partner di Produzione"
-seoDescription: "Collabora con una fabbrica leader per gli occhiali da sole in acetato di lusso KAS-163. Acetato Mazzucchelli premium, cerniere 3+2 e MOQ 300 per OEM/ODM su misura."
-seoKeywords: "produttore occhiali da sole acetato, occhiali personalizzati KAS-163, fabbrica occhiali acetato Cina, occhiali da sole private label lusso, montature acetato Mazzucchelli all'ingrosso, partner produzione occhiali su misura, fornitore occhiali marche premium, occhiali da sole acetato personalizzabili Cina"
+seoTitle: "Fabbrica OEM di occhiali da sole cat-eye in acetato private label | KAS-163"
+seoDescription: "Occhiali da sole a occhio di gatto con angoli rialzati in acetato Mazzucchelli, sviluppati in ODM per programmi a marchio proprio con fronte alato, 300 paia/modello."
+seoKeywords: "produttore occhiali da sole a occhio di gatto in acetato, occhiali da sole a occhio di gatto OEM su misura, occhiali da sole a occhio di gatto a marchio proprio, fabbrica occhiali da sole in acetato Mazzucchelli, fornitore occhiali da sole a occhio di gatto, sviluppo occhiali da sole in acetato ODM, produttore occhiali da sole in acetato personalizzati"
 ---
 
 ## Caratteristiche

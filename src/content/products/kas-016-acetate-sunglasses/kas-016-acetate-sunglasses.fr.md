@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-016 Lunettes de Soleil de Luxe Tendance en Acétate | Fabricant sur Mesure"
-seoDescription: "Développez votre marque de lunettes de luxe avec les lunettes de soleil en acétate premium Mazzucchelli KAS-016. Nous offrons une personnalisation OEM/ODM complète avec un MOQ de 300. Devenez partenaire dès aujourd'hui."
-seoKeywords: "lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes personnalisées, usine de lunettes OEM, producteur chinois de lunettes, fournisseur de marques de mode de luxe, production de lunettes de marque propre, montures en acétate personnalisables, production de lunettes de soleil sur mesure"
+seoTitle: "Fabricant OEM de lunettes de soleil hexagonales en acétate sur mesure | KAS-016"
+seoDescription: "Lunettes de soleil hexagonales en acétate Mazzucchelli au bord marqué, produites dans la plaque d’acétate et la teinte de verres en nylon que vous choisissez. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil hexagonales en acétate OEM, usine de lunettes de soleil géométriques en acétate, lunettes de soleil hexagonales marque privée ODM, fournisseur de lunettes de soleil hexagonales sur mesure, développement OEM de lunettes de soleil hexagonales, fabricant de lunettes de soleil en acétate à monture épaisse"
 ---
 
 ## Caractéristiques

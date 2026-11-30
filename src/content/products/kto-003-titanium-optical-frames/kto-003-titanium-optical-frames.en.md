@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-003 Luxury Classic Titanium Optical Frames | Custom Factory"
-seoDescription: "Partner with a leading manufacturer for KTO-003 luxury titanium optical frames. Premium ion-plated aerospace-grade titanium with 300 MOQ and full OEM/ODM."
-seoKeywords: "titanium optical frames manufacturer, custom titanium eyewear OEM, luxury private label optical frames, wholesale titanium glasses frames, Chinese titanium eyewear factory, customizable titanium frames supplier, premium titanium eyewear production, China titanium optical frame factory"
+seoTitle: "Custom Geometric Titanium Optical Frames OEM Factory | KTO-003"
+seoDescription: "Geometric titanium optical frames under a decorative brow bar; set the front detailing and frame fit through ODM development, minimum 300 pairs/model."
+seoKeywords: "custom geometric titanium optical frames, geometric titanium optical frames manufacturer, titanium optical frames OEM factory, private label titanium optical frames, OEM/ODM titanium eyewear supplier, brow bar titanium eyewear development, square titanium optical frames manufacturer"
 ---
 
 ## Technical Features

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-007 Cermin Mata Hitam Titanium Mewah | Pengeluar OEM Premium"
-seoDescription: "Tingkatkan portfolio cermin mata label peribadi anda dengan cermin mata hitam titanium mewah kami. Menampilkan penyaduran ion premium dan penyesuaian OEM/ODM penuh dengan 300 MOQ."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata label peribadi mewah, cermin mata hitam oem tersuai, bingkai titanium yang dipesan lebih dahulu, kilang cermin mata premium cina, pembekal cermin mata hitam fesyen butik, cermin mata hitam titanium borong"
+seoTitle: "Kilang cermin mata hitam titanium aviator bergaya menonjol berjambatan berganda | KJS-007"
+seoDescription: "Cermin mata hitam aviator persegi jambatan berganda daripada titanium, dihasilkan atas pesanan sebagai label peribadi atau OEM/ODM, minimum 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata hitam aviator jambatan berganda, kilang cermin mata hitam aviator persegi, cermin mata hitam aviator tersuai OEM, cermin mata hitam aviator label peribadi, pengeluar cermin mata titanium mewah, pengeluar cermin mata hitam OEM/ODM"
 ---
 
 ## Ciri-ciri Utama

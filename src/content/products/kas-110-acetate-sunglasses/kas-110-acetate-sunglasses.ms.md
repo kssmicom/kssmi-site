@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Premium Unisex KAS-110 | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan kilang China terkemuka untuk cermin mata hitam asetat KAS-110. Pengeluaran OEM/ODM mewah untuk jenama fesyen dengan 300 MOQ. Sokongan logo tersuai penuh."
-seoKeywords: "pengeluar cermin mata asetat, cermin mata hitam OEM tersuai, label peribadi mewah, bingkai asetat borong, kilang cermin mata China, cermin mata hitam fesyen ODM, pembekal cermin mata premium, pengeluaran cermin mata asetat tempahan"
+seoTitle: "Pengilang Cermin Mata Hitam Bujur Asetat Berukir Tersuai | KAS-110"
+seoDescription: "Cermin mata hitam bujur berkontur daripada asetat Mazzucchelli dengan tepi luar berusuk; pembangunan OEM mengikut warna dan corak tortoiseshell merah jambu, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam oval asetat OEM, kilang cermin mata hitam asetat label peribadi, cermin mata hitam asetat warna tersuai, pembekal cermin mata bujur berkonturan, pengilang cermin mata OEM, cermin mata hitam asetat sisik penyu merah jambu"
 ---
 
 ## Ciri-ciri Utama

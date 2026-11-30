@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Montures en acétate au style affirmé | Usine OEM/ODM"
-seoDescription: "Montures optiques acétate Mazzucchelli, charnières à 7 charnons et logos sur mesure. OEM/ODM du 2D au prototype; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate au style affirmé, montures optiques OEM en acétate sur mesure, lunettes en acétate Mazzucchelli en gros, usine de lunettes en acétate en Chine, montures optiques en marque propre pour boutiques, production de montures optiques avec logo personnalisé, lunettes en acétate avec charnières, prototypage ODM de montures en acétate"
+seoTitle: "Fabricant de montures Mazzucchelli sur mesure | KAO-001"
+seoDescription: "Montures rondes en acétate Mazzucchelli à pont clé. Envoyez votre dessin pour validation CAO et réalisation d’un échantillon avant production OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes sur mesure, montures Mazzucchelli, fabricant de montures rondes en acétate, montures de lunettes OEM, montures optiques à pont clé, lunettes en acétate en marque propre, développement de montures optiques sur mesure, réalisation d’échantillons de montures en acétate"
 ---
 
 ## Caractéristiques Techniques

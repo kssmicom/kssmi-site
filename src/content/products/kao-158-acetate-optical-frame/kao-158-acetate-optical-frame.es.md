@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Monturas ópticas unisex de acetato | Fábrica mayorista"
-seoDescription: "Monturas unisex de acetato Mazzucchelli negro, rojo o verde con bisagras remachadas de 5 segmentos. Colores y logos en relieve OEM/ODM; desde 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas unisex de acetato, monturas OEM de acetato Mazzucchelli negro, gafas ópticas con colores personalizados en China, monturas ópticas de marca privada para boutiques, monturas de acetato rojas y verdes al por mayor, monturas ópticas con logotipo en relieve personalizado, gafas de acetato con bisagras articuladas, proveedor de monturas para cadenas de ópticas de lujo"
+seoTitle: "Fabricante de monturas ópticas de acetato grueso a medida | KAO-158"
+seoDescription: "Monturas ópticas rectangulares de borde grueso en acetato Mazzucchelli translúcido. Adapta las proporciones marcadas del frontal para OEM de marca propia; 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato grueso, fabricante de gafas a medida, monturas ópticas OEM ODM, gafas de acetato de marca propia, monturas de acetato Mazzucchelli, monturas rectangulares de borde grueso, fabricante de monturas de acetato a medida"
 ---
 
 ## Características

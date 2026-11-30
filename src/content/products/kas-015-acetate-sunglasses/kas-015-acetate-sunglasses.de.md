@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-015 Luxus-Unisex-Acetat-Sonnenbrille | Maßgeschneiderte Fabrik"
-seoDescription: "Partner für die Herstellung von Luxus-Acetat-Sonnenbrillen. Wir bieten umfassende OEM/ODM-Dienstleistungen für Premium-Modemarken mit einer flexiblen Mindestbestellmenge von 300 Stück."
-seoKeywords: "Luxus-Acetat-Sonnenbrillen Hersteller, maßgeschneiderte OEM Sonnenbrillen Fabrik, Mazzucchelli Acetat Brillen OEM, chinesischer Premium-Brillenlieferant, Eigenmarken-Sonnenbrillenproduktion, anpassbare Acetatrahmen, Großhandel Luxusbrillen China, maßgeschneiderte Sonnenbrillen Hersteller"
+seoTitle: "Hersteller runder Acetat-Sonnenbrillen für Private Label | KAS-015"
+seoDescription: "Runde Schildpatt-Sonnenbrillen aus Mazzucchelli-Acetat für Private-Label-Serien: das runde Vorderteil in Ihrer Acetatfarbe und Wunschtönung bestellen. 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Mazzucchelli-Acetat, runde Acetat-Sonnenbrillen OEM, Fabrik für runde Sonnenbrillen Private Label, Lieferant von Schildpatt-Sonnenbrillen aus Acetat, maßgefertigte runde Acetat-Sonnenbrillen ODM, OEM-Entwicklung runder Sonnenbrillen, Fertigung runder Sonnenbrillen"
 ---
 
 

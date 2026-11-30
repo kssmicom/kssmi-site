@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-209 Luxury Rimless Metal Sunglasses | Wholesale Supplier"
-seoDescription: "Partner with a premier custom manufacturer for premium KRS-209 rimless metal sunglasses. Professional OEM/ODM services for luxury private label brands with 300 MOQ."
-seoKeywords: "rimless sunglasses manufacturer, custom metal sunglasses, luxury private label eyewear, wholesale rimless frames, China sunglasses OEM, 300 MOQ eyewear factory, premium Chinese supplier, boutique eyewear production"
+seoTitle: "Custom Faceted Rimless Metal Sunglasses Manufacturer | KRS-209"
+seoDescription: "Faceted rimless metal sunglasses with ion-plated metal temples and gradient nylon lenses; tailor the metal tone and lens tint for OEM work from 300 pairs/model."
+seoKeywords: "custom rimless sunglasses manufacturer, faceted metal rimless sunglasses, ion plated sunglasses factory, private label rimless sunglasses, gradient nylon lens sunglasses, OEM ODM sunglasses supplier, custom metal sunglasses"
 ---
 
 ## Technical Features

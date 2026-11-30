@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-139 Cermin Mata Hitam Logam Mewah & Bergaya | Pengilang Tersuai"
-seoDescription: "Tingkatkan jenama anda dengan cermin mata hitam logam mewah KMS-139. Memaparkan bingkai gred aeroangkasa dan engsel tong 2+1. MOQ 300 dengan sokongan penuh penyesuaian OEM/ODM."
-seoKeywords: "pengilang cermin mata hitam logam, OEM cermin mata mewah tersuai, kilang cermin mata gred aeroangkasa, cermin mata hitam logam label peribadi, rakan kongsi pengeluaran cermin mata China, pembekal cermin mata fesyen tersuai, pereka bingkai logam mewah, borong cermin mata logam yang boleh disesuaikan"
+seoTitle: "Pengeluar cermin mata hitam logam segi empat bulat tersuai | KMS-139"
+seoDescription: "Cermin mata hitam logam segi empat bulat dengan jambatan berpintal dan kanta nilon; bahagian depan dan saduran ion boleh disesuaikan dengan jenama anda. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam, pengeluar cermin mata hitam tersuai, pengeluar cermin mata hitam label peribadi, cermin mata hitam logam tersuai, kilang cermin mata hitam segi empat bulat, pembuatan cermin mata OEM/ODM, pengeluar cermin mata tersuai"
 ---
 
 ## Ciri-ciri Utama

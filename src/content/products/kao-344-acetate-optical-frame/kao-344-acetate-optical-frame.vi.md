@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Gọng kính cận Axetat Mazzucchelli Retro | Xưởng tùy chỉnh"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với gọng kính axetat Mazzucchelli retro KAO-344. Đặc điểm bản lề 4+3 nấc chắc chắn và hỗ trợ OEM/ODM đầy đủ với MOQ 300."
-seoKeywords: "gọng kính axetat Mazzucchelli, bán sỉ gọng kính cận, nhà sản xuất kính mắt Trung Quốc, xưởng kính mắt Trung Quốc, thương hiệu kính mắt xa xỉ, kính mắt axetat nhãn hiệu riêng, gọng kính cận có thể tùy chỉnh, sản xuất kính mắt theo yêu cầu"
+seoTitle: "Xưởng ODM gọng kính axetat dáng phi công theo yêu cầu | KAO-344"
+seoDescription: "Gọng kính quang học phi công cầu đôi bằng axetat Mazzucchelli. Điều chỉnh hình dáng mặt trước, cầu và độ ôm qua phát triển ODM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng kính phi công axetat vân đồi mồi OEM, xưởng gọng kính phi công theo yêu cầu, gọng kính phi công axetat nhãn riêng ODM, phát triển gọng kính phi công axetat cổ điển, tùy chỉnh độ ôm gọng kính phi công axetat, nhà cung cấp gọng kính phi công Mazzucchelli"
 ---
 
 ## Đặc điểm

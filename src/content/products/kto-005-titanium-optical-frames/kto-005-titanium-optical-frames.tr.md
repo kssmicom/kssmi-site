@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-005 Lüks Titanyum Optik Çerçeveler | Özel Tasarım Üreticisi"
-seoDescription: "Özelleştirilebilir lüks titanyum ve asetat optik çerçevelerle özel etiket portföyünüzü yükseltin. Küresel markalar için 300 MOQ ile tam OEM/ODM desteği."
-seoKeywords: "titanyum optik çerçeve üreticisi, özel asetat titanyum gözlük, lüks özel etiket optik çerçeveler, toptan lüks gözlük Çin, özel tasarım optik çerçeve üretimi, OEM gözlük fabrikası Çin, premium optik çerçeve tedarikçisi, özelleştirilebilir titanyum çerçeveler"
+seoTitle: "Siparişe Özel Düz Üstlü Kare Asetat Titanyum Çerçeve OEM üreticisi | KTO-005"
+seoDescription: "Dokulu üst kısmı olan asetat ve titanyum düz üstlü kare optik çerçeveler; ön geometrisini ve renk karışımını OEM üretimi için geliştirin, model başına 300 çiftten itibaren."
+seoKeywords: "düz üstlü kare titanyum optik çerçeveler, siparişe özel asetat titanyum çerçeve üreticisi, özel markalı kare optik çerçeveler, OEM ODM optik çerçeve geliştirme, asetat titanyum optik çerçeve tedarikçisi, siparişe özel gözlük üreticisi, asetat optik çerçeve fabrikası"
 ---
 
 ## Özellikler

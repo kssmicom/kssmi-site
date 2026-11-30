@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Vintaj Berani KAS-107s | Pengilang Tempahan"
-seoDescription: "Tingkatkan jenama kacamata anda dengan cermin mata hitam asetat vintaj berani KAS-107s. Kualiti Mazzucchelli Premium dengan MOQ 300. Sokongan pengeluaran tempahan OEM/ODM penuh."
-seoKeywords: "cermin mata hitam asetat Mazzucchelli, cermin mata hitam asetat tersuai, pengilang OEM kacamata, kilang cermin mata hitam China, jenama kacamata mewah, pengeluaran kacamata label peribadi, pembekal cermin mata hitam boleh suai, bingkai asetat tempahan"
+seoTitle: "Kilang OEM Cermin Mata Hitam Bulat Asetat Mazzucchelli Tersuai | KAS-107S"
+seoDescription: "Cermin mata hitam bulat dengan bingkai tebal daripada asetat Mazzucchelli dan kemasan berkilat; penyesuaian bingkai label peribadi dan padanan warna, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam bulat asetat OEM tersuai, cermin mata hitam asetat label peribadi, kilang cermin mata hitam OEM, pembekal cermin mata asetat bulat, Pengilang cermin mata hitam asetat tersuai, cermin mata hitam kanta nilon tersuai"
 ---
 
 ## Ciri-ciri Utama

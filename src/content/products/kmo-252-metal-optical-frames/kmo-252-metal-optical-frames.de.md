@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-252 Luxus-Unisex-Metallbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Hochwertige KMO-252 Luxus-Metall-Brillenfassungen mit Federscharnieren und Nylon-Gläsern. Vollständige OEM/ODM-Anpassung für Premium-Marken ab 300 Stück MOQ."
-seoKeywords: "Hersteller Metallbrillen, individuelle OEM-Brillen, Luxus-Eigenmarkenfassungen, chinesische Metallbrillenfabrik, Unisex-Brillenfassungen Großhandel, Premium-Brillenlieferant, anpassbare Metallbrillen, maßgeschneiderte Brillenproduktion"
+seoTitle: "OEM-Fabrik für schlanke runde Metallfassungen für Eigenmarken | KMO-252"
+seoDescription: "Schlanke runde Metallfassungen mit leichtem Rand und reduzierten Bügeln. Bringen Sie diese minimale Form ab 300 Paar/Modell in die OEM- oder ODM-Fertigung."
+seoKeywords: "schlanke runde Metallfassungen, Hersteller individueller Metallfassungen, Metallfassungen für Eigenmarken, Brillenfassungen OEM ODM, Lieferant minimaler runder Metallbrillen, Fabrik für individuelle Brillen, Lieferant schmaler Metallfassungen"
 ---
 
 ## Eigenschaften

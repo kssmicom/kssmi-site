@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Monturas Ópticas de Lujo Acetato y Metal | Fabricante"
-seoDescription: "Monturas ópticas premium de acetato y metal con personalización completa. Herrajes con galvanoplastia iónica y MOQ de 300 unidades por modelo para marcas de lujo."
-seoKeywords: "fabricante monturas ópticas acetato metal, monturas ópticas OEM personalizadas, producción gafas lujo marca privada, monturas híbridas metal al por mayor, fábrica gafas premium China, monturas ópticas personalizables China, producción gafas diseñador a medida, proveedor monturas ópticas alta gama"
+seoTitle: "Fabricante de monturas redondas de acetato y metal a medida | KMO-228"
+seoDescription: "Frontal redondo de acetato con varillas finas de metal dorado y acabado ionizado. Desarrolla la gama de colores y las dimensiones en este modelo; 300 pares/modelo."
+seoKeywords: "monturas ópticas redondas de acetato y metal, fabricante de monturas de acetato a medida, monturas ópticas de marca propia, monturas ópticas OEM ODM, monturas con frente de acetato y patillas de metal, fabricante de gafas a medida, fábrica de monturas ópticas con recubrimiento iónico"
 ---
 
 ## Características Técnicas

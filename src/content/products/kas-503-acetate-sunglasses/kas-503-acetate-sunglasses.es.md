@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Elegantes Gafas de Sol de Acetato Premium | Fabricante OEM"
-seoDescription: "Eleve su cartera de marca privada con gafas de sol de acetato Mazzucchelli premium. Ofreciendo personalización OEM/ODM completa y MOQ confiable de 300 para marcas globales."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca privada premium, monturas de acetato al por mayor, fábrica de gafas china, proveedor de gafas de sol personalizadas, fabricación de gafas boutique, producción de gafas de sol a medida"
+seoTitle: "Fabricante OEM de Gafas de Sol Cat-Eye Slim de Acetato | KAS-503"
+seoDescription: "Gafas de sol cat-eye slim en acetato Mazzucchelli con lentes de nailon; personalizamos el perfil elevado y el acabado carey, mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol cat-eye slim de acetato Mazzucchelli, fabricante de gafas de sol cat-eye slim, gafas de sol cat-eye de acetato personalizadas OEM, desarrollo de gafas de sol cat-eye de marca privada, proveedor de gafas de sol cat-eye con lentes de nailon, fábrica de monturas de sol de acetato ODM, abastecimiento de gafas de sol cat-eye de acetato"
 ---
 
 ## Características

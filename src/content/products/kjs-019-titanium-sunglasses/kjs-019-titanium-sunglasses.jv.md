@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-019 Kacamata Hitam Asetat Titanium Mewah | Produsen OEM"
-seoDescription: "Nambah merek label pribadi sampeyan nganggo kacamata hitam asetat lan titanium mewah sing bisa dikustomisasi. Plating ion akurat lan kapabilitas OEM/ODM kanthi MOQ 300 unit."
-seoKeywords: "kacamata hitam asetat titanium OEM, kacamata mewah label pribadi, produsen frame asetat kustom, pabrik kacamata hitam titanium cina, pemasok kacamata hitam pesenan, produksi kacamata premium cina"
+seoTitle: "Produsen kacamata hitam mata kucing asetat titanium kustom | KJS-019"
+seoDescription: "Rangka ngarep asetat mata kucing sudut cetha karo gagang titanium kanggo edisi label pribadi; warna asetat lan lensa bisa dipilih. Pesenan wiwit 300 pasang/model."
+seoKeywords: "kacamata hitam mata kucing asetat titanium, produsen kacamata hitam mata kucing kustom, kacamata hitam mata kucing asetat OEM, kacamata hitam mata kucing label pribadi, pabrik kacamata hitam gagang titanium, pangembangan kacamata hitam OEM ODM, panyedhiya kacamata hitam mata kucing mewah"
 ---
 
 ## Fitur

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique Acétate Rétro KAO-334 | Partenaire de Production"
-seoDescription: "Enrichissez votre gamme de marque blanche avec nos montures optiques rétro en acétate personnalisables. Acétate premium Mazzucchelli, charnières 3+2 rivets et MOQ flexible de 300 pièces."
-seoKeywords: "fabricant monture optique acétate, lunettes OEM personnalisées Chine, vente en gros monture acétate lunettes, monture optique marque distributeur, fournisseur lunettes marques premium, lunettes rétro personnalisables, usine chinoise lunettes acétate, production monture sur mesure"
+seoTitle: "Fabricant OEM de montures rondes en acétate sur mesure | KAO-334"
+seoDescription: "Montures rondes compactes en acétate Mazzucchelli, bleu cristal et écaille, ajustées à votre chaussant en marque privée ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures optiques rondes compactes en acétate OEM, développement de montures en acétate en marque privée, usine de montures rondes de vue sur mesure, dimensionnement de montures en acétate OEM, fournisseur de montures optiques en acétate, fabrication de montures rondes Mazzucchelli"
 ---
 
 ## Caractéristiques

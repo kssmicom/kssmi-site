@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Luxus Fashion Metall-Sonnenbrillen | Großhandel"
-seoDescription: "Partnern Sie mit einem führenden Hersteller für KMS-228 Luxus-Metall-Sonnenbrillen mit Ionenplattierung und Nylon-Gläsern. 300er Mindestbestellmenge mit vollem OEM/ODM-Support."
-seoKeywords: "Hersteller von Metall-Sonnenbrillen, maßgeschneiderte OEM-Sonnenbrillen, Luxus-Eigenmarkenbrillen, Metallrahmen im Großhandel, chinesische Brillenfabrik, individualisierbarer Sonnenbrillenhersteller, Premium-Sonnenbrillenlieferant, Brillenproduktion China"
+seoTitle: "ODM-Fabrik für große geometrische Metall-Sonnenbrillen | KMS-228"
+seoDescription: "Oversize-geometrische Metall-Sonnenbrillen mit breiter Front und Nylongläsern im Verlauf. Wir entwickeln Form und Oberfläche im ODM-Projekt. 300 Paar/Modell."
+seoKeywords: "Sonnenbrillenhersteller, Sonnenbrillenhersteller für Sonderanfertigungen, Private-Label-Sonnenbrillenhersteller, Hersteller von Oversize-Sonnenbrillen, Fabrik für geometrische Metall-Sonnenbrillen, Hersteller individueller Brillen, OEM/ODM-Brillenfertigung"
 ---
 
 ## Eigenschaften

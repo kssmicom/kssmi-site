@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Luxus-Acetat-Metall-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit anpassbaren hybriden Sonnenbrillen aus Acetat und Metall. Wir bieten vollständige OEM- und ODM-Maßanfertigung mit 300er MOQ."
-seoKeywords: "Luxus Acetat Metall Sonnenbrille, individueller OEM Brillenhersteller, Premium Eigenmarken Sonnenbrille, Großhandel Boutique Modefassungen, chinesische Brillenfabrik für Maßanfertigungen, anpassbare Hybrid-Sonnenbrille, Sonnenbrillenproduktion China"
+seoTitle: "OEM-Hersteller Runder Schildpatt-Acetat-Sonnenbrillen | KMS-117"
+seoDescription: "Runde Ringe aus Schildpatt-Acetat auf Metallsteg und schlanken Metallbügeln; entwickeln Sie AC- oder Nylongläser für Ihr Private Label, ab 300 Paar/Modell."
+seoKeywords: "Hersteller runder Sonnenbrillen aus Acetat nach Maß, Sonnenbrillen aus Acetat mit Metallsteg, Fabrik für Sonnenbrillen aus Schildpatt-Acetat, Lieferant für Sonnenbrillen als Private Label, Sonnenbrillen aus Metall OEM ODM, Hersteller von Sonnenbrillen mit Nylongläsern, Sonnenbrillen aus Acetat und Metall nach Maß"
 ---
 
 ## Eigenschaften

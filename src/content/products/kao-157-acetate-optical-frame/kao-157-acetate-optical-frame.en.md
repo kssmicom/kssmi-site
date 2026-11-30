@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Gradient Blue Acetate Optical Frames | Custom Factory"
-seoDescription: "Gradient blue and violet Mazzucchelli acetate optical frames pair 3-barrel hinges with a 50-19-145mm fit. OEM/ODM sizing and metal logos; 300 pairs/model."
-seoKeywords: "gradient acetate optical frames manufacturer, OEM blue and violet optical frames, Mazzucchelli acetate eyewear China, private label frames for fashion designers, wholesale clear violet optical frames, custom metal logo acetate eyewear, 3-barrel hinge optical frame OEM, boutique acetate optical frame supplier"
+seoTitle: "Square Acetate Optical Frames OEM Manufacturer | KAO-157"
+seoDescription: "Square optical frames with a straight browline and gradient acetate front. Adapt the colour gradient and dimensions for OEM production; 300 pairs/model."
+seoKeywords: "square acetate optical frames, custom eyewear manufacturer, OEM ODM optical frames, private label acetate eyewear, Mazzucchelli acetate frames, square optical frames manufacturer, gradient acetate frames"
 ---
 
 ## Technical Features

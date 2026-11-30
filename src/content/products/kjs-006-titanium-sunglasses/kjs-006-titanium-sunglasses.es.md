@@ -41,9 +41,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-006 Gafas de Sol de Titanio de Lujo | Fabricante OEM a Medida"
-seoDescription: "Eleve su cartera de marca privada con gafas de sol de titanio de grado aeroespacial personalizables. Ofrecemos fabricación OEM/ODM a medida con un MOQ flexible de 300 unidades."
-seoKeywords: "fabricante gafas de sol titanio, fábrica gafas OEM a medida, gafas de sol lujo marca privada, proveedor marcos titanio premium, producción gafas personalizadas China, venta al por mayor gafas sol lujo, monturas ópticas personalizadas China"
+seoTitle: "Fabricante ODM de gafas de sol navigator cuadradas de titanio | KJS-006"
+seoDescription: "Gafas de sol cuadradas de titanio con puente de doble barra y lentes de nailon, desarrolladas en ODM o marca privada desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol navigator cuadradas, gafas de sol de titanio con puente doble, fábrica de gafas de sol navigator a medida, gafas de sol de titanio de marca privada, proveedor de gafas de sol con lentes de nailon, fabricante de gafas OEM/ODM"
 ---
 
 ## Características

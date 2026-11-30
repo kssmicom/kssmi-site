@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Montures optiques unisexes en acétate gris | OEM/ODM"
-seoDescription: "Montures acétate Mazzucchelli 46-23-145 mm, charnières à 7 charnons et plaquettes intégrées. Tailles et logos laser sur mesure OEM/ODM ; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques unisexes en acétate gris, montures optiques OEM en acétate Mazzucchelli, usine de montures optiques sur mesure en Chine, montures en marque propre pour stylistes, lunettes en acétate olive en gros, montures optiques avec logo laser personnalisé, dimensionnement ODM de montures en acétate, fournisseur de lunettes avec charnières rivetées"
+seoTitle: "Fabricant de montures en acétate transparent sur mesure | KAO-306"
+seoDescription: "Production OEM/ODM sur mesure de montures optiques rectangulaires en acétate transparent. Adaptez proportions et couleurs de la face à votre design ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate transparent, fabricant de montures en acétate sur mesure, montures optiques OEM ODM, lunettes en acétate en marque propre, montures en acétate Mazzucchelli, montures rectangulaires OEM, fabricant de lunettes sur mesure"
 ---
 
 ## Caractéristiques Techniques

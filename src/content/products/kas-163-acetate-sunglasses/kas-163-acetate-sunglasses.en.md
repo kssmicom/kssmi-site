@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Luxury Classic Acetate Sunglasses | Production Partner"
-seoDescription: "Partner with a premier factory for KAS-163 luxury acetate sunglasses. Features premium Mazzucchelli acetate, 3+2 rivet hinges, and 300 MOQ for bespoke OEM/ODM."
-seoKeywords: "acetate sunglasses manufacturer, KAS-163 custom eyewear, Chinese acetate glasses factory, luxury private label sunglasses, wholesale Mazzucchelli acetate frames, bespoke eyewear production partner, premium brands eyewear supplier, customizable acetate sunglasses China"
+seoTitle: "Cat-Eye Acetate Sunglasses Private Label OEM Factory | KAS-163"
+seoDescription: "Upswept cat-eye acetate sunglasses in Mazzucchelli acetate, developed through ODM for private label programs with this winged front, 300 pairs/model."
+seoKeywords: "cat eye acetate sunglasses manufacturer, custom cat eye sunglasses OEM, private label cat eye sunglasses, Mazzucchelli acetate sunglasses factory, cat eye sunglasses supplier, ODM acetate sunglasses development, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

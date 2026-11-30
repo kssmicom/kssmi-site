@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-007 Kühne Luxus-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Partner für die kühne Luxus-Acetat-Sonnenbrille KAS-007. Wir bieten volle OEM/ODM-Anpassung und 300er MOQ für Premium-Brillenmarken."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, maßgeschneiderte Luxusbrillen OEM, kühne Acetatrahmen Großhandel, chinesische Brillenfabrik, Private-Label-Sonnenbrillenproduktion, maßgeschneiderter Acetat-Sonnenbrillen-Lieferant, anpassbare Unisex-Brillen, China Premium-Brillenhersteller"
+seoTitle: "Hersteller achteckiger Acetat-Sonnenbrillen nach Maß | KAS-007"
+seoDescription: "Markante achteckige Sonnenbrillen aus rotem, transparentem Acetat mit Nylon-Gläsern. Glasspezifikationen wählen und Acetatfarben anpassen, 300 Paar/Modell."
+seoKeywords: "Hersteller individueller Sonnenbrillen, Acetat-Sonnenbrillen OEM ODM, Acetat-Sonnenbrillen als Eigenmarke, Hersteller von Mazzucchelli Acetat-Sonnenbrillen, Fabrik für achteckige Acetat-Sonnenbrillen, individuelle Sonnenbrillen mit Nylon-Gläsern, individuelle Acetat-Sonnenbrillen OEM"
 ---
 
 ## Eigenschaften

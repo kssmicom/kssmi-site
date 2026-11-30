@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Lüks Asetat Güneş Gözlükleri | Özel Üretici"
-seoDescription: "Canlı Mazzucchelli asetat güneş gözlükleri için önde gelen özel üreticiyle ortak olun. Lüks markalar için 300 MOQ ile tam OEM/ODM özelleştirme sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel oem güneş gözlükleri, lüks özel etiket gözlük, toptan asetat çerçeveler, çin özel gözlük fabrikası, premium güneş gözlüğü tedarikçisi, özel gözlük üretimi, çin gözlük oem"
+seoTitle: "Özel üretim sekizgen asetat güneş gözlüğü üreticisi | KAS-115"
+seoDescription: "Yüzeyi pahlı sekizgen asetat güneş gözlükleri Mazzucchelli asetattan üretilir. Asetat levhanızı seçin ve çerçeve ölçüsünü uyarlayın; 300 çift/model."
+seoKeywords: "özel üretim sekizgen güneş gözlüğü üreticisi, sekizgen asetat güneş gözlüğü OEM ODM, sekizgen asetat güneş gözlüğü özel etiket, Mazzucchelli asetat güneş gözlüğü üreticisi, pahlı sekizgen asetat güneş gözlüğü fabrikası, naylon camlı sekizgen güneş gözlüğü tedarikçisi, özel üretim asetat güneş gözlüğü OEM"
 ---
 
 ## Teknik Özellikler

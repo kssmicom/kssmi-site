@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole KAS-323 Unisex in Acetato Premium | Fabbrica"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole unisex KAS-323. Acetato Mazzucchelli premium, MOQ 300 pz e supporto OEM/ODM completo dalla Cina."
-seoKeywords: "produttore occhiali acetato premium, fabbrica occhiali OEM personalizzati, eyewear private label lusso Cina, vendita all'ingrosso occhiali acetato unisex, partner produzione eyewear su misura, fornitore montature acetato Mazzucchelli, fabbrica eyewear cinese per designer, occhiali da sole trendy personalizzabili"
+seoTitle: "Fabbrica di occhiali da sole rettangolari arrotondati in acetato su misura | KAS-323"
+seoDescription: "Occhiali da sole rettangolari arrotondati in acetato Mazzucchelli con aste sottili, linee private label OEM/ODM in rosso o avana. Ordine minimo 300 paia/modello."
+seoKeywords: "occhiali da sole rettangolari arrotondati in acetato, fabbrica di occhiali da sole in acetato su misura, produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole arrotondati private label, produzione occhiali da sole in acetato OEM ODM, occhiali da sole rettangolari arrotondati su misura, sviluppo occhiali da sole in acetato OEM"
 ---
 
 ## Caratteristiche

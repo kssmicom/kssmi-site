@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-031 Gafas de Sol de Lujo en Fibra de Carbono | Fábrica OEM Mayorista"
-seoDescription: "KSS-031: Gafas de sol premium de fibra de carbono de grado aeroespacial con precisión CNC y bisagras de 2+1 barril. Servicios expertos OEM/ODM para marcas globales. 200 MOQ."
-seoKeywords: "fabricante de gafas de sol de fibra de carbono, gafas de sol OEM personalizadas China, monturas de fibra de carbono al por mayor, proveedor de gafas de marca propia, fábrica de gafas de sol de lujo, gafas de fibra de carbono CNC, fabricante de gafas B2B, exportación de gafas OEM"
+seoTitle: "Fábrica de OEM Gafas de sol redondeadas de carbono con doble puente a medida | KSS-031"
+seoDescription: "Gafas de sol redondeadas de fibra de carbono con doble puente; desarrolla el acabado del tejido y el calce para proyectos ODM, desde 200 pares/modelo."
+seoKeywords: "gafas de sol redondeadas de carbono con doble puente personalizadas, gafas de sol redondeadas con doble puente de carbono, fabricante de gafas de sol de carbono, gafas de sol de carbono de marca privada, desarrollo OEM/ODM de gafas de sol de carbono, fábrica OEM de gafas de sol con doble puente, proveedor de gafas de carbono personalizadas"
 ---
 
 ## Características

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Unissex KAS-349 | Fabricante Personalizado"
-seoDescription: "Eleve o portfólio da sua marca com óculos de sol de acetato unissex personalizáveis. Oferecemos produção premium OEM/ODM, lentes de nylon e hardware personalizado com MOQ 300."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, marcas de óculos de marca própria, fábrica de óculos na China, óculos de sol de acetato personalizáveis, óculos de moda no atacado, fornecedor de óculos sob medida"
+seoTitle: "Fábrica OEM de óculos de sol quadrados oversize de acetato para marca própria | KAS-349"
+seoDescription: "Óculos de sol quadrados oversize em acetato Mazzucchelli com lentes de nylon. Refinamos frente e acabamento; mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol oversize em acetato Mazzucchelli, fabricante de óculos de sol quadrados oversize, óculos de sol em acetato de marca própria OEM, fábrica de óculos de sol com frente marcada personalizados, desenvolvimento ODM de óculos de sol em acetato, fornecedor de óculos de sol com lentes de nylon, fornecimento de armações de sol em acetato"
 ---
 
 ## Características

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-016 Kacamata Hitam Asetat & Titanium Mewah | Pabrik Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat lan titanium mewah sing bisa disesuaikan. Layanan pabrik OEM/ODM lengkap ing 300 MOQ."
-seoKeywords: "produsen kacamata titanium asetat, kacamata hitam mewah OEM kustom, kacamata label pribadi khusus, pigura titanium grosir, pabrik kacamata premium, produksi kacamata kustom"
+seoTitle: "Pabrik Kacamata Hitam Kotak Asetat Titanium Khusus | KJS-016"
+seoDescription: "Ngarep asetat kotak kanthi bar ing ndhuwur lan gagang titanium, werna marmer. Setel pas utawa finishing kanggo produksi label pribadi, wiwit 300 pasang/model."
+seoKeywords: "pabrikan kacamata hitam asetat titanium, kacamata hitam asetat kotak OEM, kacamata asetat titanium label pribadi, pabrik kacamata hitam asetat titanium kanthi bar ndhuwur, pangembangan kacamata kotak khusus, supplier pigura asetat, produksi kacamata hitam premium label pribadi"
 ---
 
 ## Fitur

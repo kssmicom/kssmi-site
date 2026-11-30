@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-009 Armação Óptica de Luxo em Fibra de Carbono | Fabricante OEM"
-seoDescription: "Fabricante de armações ópticas premium em fibra de carbono e titânio KSO-009. Oferecemos personalização OEM/ODM de alto nível para marcas globais. Contato para MOQ 200."
-seoKeywords: "fabricante armações ópticas fibra de carbono, óculos de titânio personalizados China, armações fibra de carbono marca própria, fornecedor armações ópticas OEM, atacado armações luxo, fábrica óculos alta gama, armações com ponteiras ajustáveis, ODM óculos fibra de carbono"
+seoTitle: "Fábrica de armações ópticas retangulares de fibra de carbono sob medida | KSO-009"
+seoDescription: "Armações retangulares de fibra de carbono com frente em veio de madeira e hastes finas de titânio; adapte desenho e ajuste para marca própria. A partir de 200 pares/modelo."
+seoKeywords: "armações ópticas retangulares de fibra de carbono personalizadas, fabricante de armações de fibra de carbono com veio de madeira, fábrica de armações ópticas com hastes de titânio, armações de fibra de carbono marca própria, armações ópticas de fibra de carbono OEM, fornecedor de armações ópticas retangulares, desenvolvimento de óculos de fibra de carbono sob medida"
 ---
 
 ## Características

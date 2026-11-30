@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Kacamata Hitam Asetat Mewah Unik | Produsen Kustom"
-seoDescription: "Partner karo produsen kustom terkemuka kanggo kacamata hitam asetat mewah KAS-017. Kita nawakake kustomisasi OEM/ODM lengkap kanggo merek kelas dhuwur kanthi MOQ 300."
-seoKeywords: "kacamata hitam asetat mewah, produsen kacamata kustom, frame asetat pesenan, pabrik kacamata hitam China, kacamata label pribadi, OEM kacamata hitam premium, kacamata hitam unisex sing bisa dicocokake, produksi kacamata asetat China"
+seoTitle: "Pabrik OEM Kacamata Hitam Oversize Asetat Mazzucchelli | KAS-017"
+seoDescription: "Kacamata hitam oversize bingkai kandel saka asetat Mazzucchelli: kembangake ngarep amba nganggo warna asetat lan lensa sampeyan kanggo label pribadi. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat Mazzucchelli, kacamata hitam oversize asetat OEM, pabrik kacamata hitam asetat amba, kacamata hitam oversize label pribadi ODM, supplier kacamata hitam oversize pesenan, pangembangan kacamata hitam oversize, produksi kacamata hitam asetat bingkai kandel"
 ---
 
 ## Fitur

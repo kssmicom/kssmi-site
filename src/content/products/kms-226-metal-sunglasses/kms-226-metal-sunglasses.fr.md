@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Lunettes de Soleil Métal Luxe | Fabricant OEM"
-seoDescription: "Collaborez avec un fabricant chinois de premier plan pour les lunettes KMS-226 avec dépôt ionique et charnières de précision. Personnalisation OEM/ODM avec MOQ 300."
-seoKeywords: "fabricant lunettes de soleil métal, OEM lunettes personnalisées, marque propre lunettes luxe, montures métal en gros, usine lunettes Chine, lunettes personnalisables, production sur mesure, fournisseur lunettes Chine"
+seoTitle: "OEM Usine de lunettes de soleil en métal rondes en marque propre | KMS-226"
+seoDescription: "Lunettes de soleil rondes en métal, monture fine à placage ionique et verres en nylon ; en marque propre, choisissez couleur et verre par commande. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil, lunettes de soleil en métal sur mesure, fabricant de lunettes de soleil en marque propre, fabricant de lunettes de soleil sur mesure, usine de lunettes de soleil rondes en métal, fabricant de lunettes en marque propre, fabrication de lunettes OEM/ODM"
 ---
 
 ## Caractéristiques

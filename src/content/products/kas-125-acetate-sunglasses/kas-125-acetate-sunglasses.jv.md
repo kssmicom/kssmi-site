@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-125 Kacamata Hitam Asetat Mewah Kustom | Supplier Grosir"
-seoDescription: "Partner karo produsen premium kanggo kacamata hitam asetat kustom KAS-125. Nganggo asetat Mazzucchelli, 300 MOQ, lan layanan branding OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata kustom OEM, kacamata hitam label pribadi mewah, frame asetat grosir, pabrik kacamata China, produksi kacamata kustom, supplier kacamata hitam premium, produksi frame asetat China"
+seoTitle: "Produsen kacamata hitam asetat geometris miturut pesenan | KAS-125"
+seoDescription: "Kacamata hitam geometris saka asetat Mazzucchelli kanthi rim ngarep kandel lan sudut dipotong; pangembangan warna ODM kanggo produksi label pribadi. 300 pasang/model."
+seoKeywords: "kacamata hitam asetat geometris Mazzucchelli, kacamata hitam asetat geometris, produsen kacamata hitam asetat geometris, kacamata hitam asetat miturut pesenan OEM, kacamata hitam asetat label pribadi ODM, pangembangan warna asetat, pemasok kacamata hitam lensa nilon"
 ---
 ## Fitur
 

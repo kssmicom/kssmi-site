@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Montature Ottiche in Acetato Luxury Retro | Partner di Produzione"
-seoDescription: "Collabora con un produttore personalizzato leader per montature ottiche in acetato di alta qualità. Offriamo OEM/ODM completo per marchi privati di lusso con MOQ di 300 pezzi."
-seoKeywords: "produttore montature ottiche acetato, montature ottiche OEM personalizzate, occhiali private label lusso, fabbrica occhiali acetato cinese, produzione designer occhiali indipendenti, fornitore montature acetato su misura, montature ottiche moda all'ingrosso, partner produzione occhiali Cina"
+seoTitle: "Produttore montature rotonde bicolore in acetato su misura | KAO-320"
+seoDescription: "Montature ottiche rotonde bicolore in acetato Mazzucchelli, con parte superiore scura e cerchi havana. Adatta colore della parte superiore e dimensioni per l'OEM; 300 paia/modello."
+seoKeywords: "produttore montature ottiche in acetato Mazzucchelli, montature in acetato bicolore personalizzate, montature ottiche rotonde in acetato OEM, montature ottiche Private Label ODM, fornitore montature da vista in acetato havana, dimensioni montatura in acetato personalizzate, fabbrica sviluppo occhiali in acetato"
 ---
 
 ## Caratteristiche

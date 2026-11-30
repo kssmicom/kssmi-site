@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica in Acetato Classica Retrò KAO-322 | Produttore su Misura"
-seoDescription: "Eleva il tuo marchio privato con le montature ottiche in acetato premium KAO-322. Caratterizzate da cerniere a 4+3 barili e materiali Mazzucchelli. Servizio OEM/ODM completo e MOQ 300."
-seoKeywords: "montature ottiche in acetato, occhiali moda, produttore di occhiali, fabbrica cinese di montature in acetato, occhiali private label di lusso, montature ottiche all'ingrosso, produzione di montature in acetato personalizzate, fornitore di occhiali su misura"
+seoTitle: "Fabbrica OEM montature rettangolari in acetato su misura | KAO-322"
+seoDescription: "Montature ottiche rettangolari oliva con fronte piatta in acetato Mazzucchelli. Adatta dimensioni e colorazioni per programmi OEM o ODM; 300 paia/modello."
+seoKeywords: "produttore montature ottiche in acetato Mazzucchelli, montature rettangolari in acetato personalizzate, montature in acetato con fronte piatta OEM, fabbrica montature da vista Private Label ODM, fornitore montature ottiche in acetato oliva, dimensioni montatura in acetato personalizzate, sviluppo occhiali rettangolari"
 ---
 
 ## Caratteristiche

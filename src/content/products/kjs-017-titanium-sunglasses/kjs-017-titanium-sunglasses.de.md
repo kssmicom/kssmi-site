@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-017 Luxus-Titan-Sonnenbrille | Premium OEM Hersteller"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit Titan-Sonnenbrillen in Luft- und Raumfahrtqualität. Nylon-Gläser und komplette OEM/ODM-Anpassung ab 300 MOQ."
-seoKeywords: "titan sonnenbrillen hersteller, maßgeschneiderte OEM sonnenbrillen, luxus private label brillen, titan brillengestelle, premium brillenfabrik china"
+seoTitle: "Hersteller geometrischer Titan-Sonnenbrillen für Eigenmarken | KJS-017"
+seoDescription: "Titan-Sonnenbrillen mit kantigen rechteckigen Gläsern. Modell als Eigenmarke produzieren und Rahmenpassform sowie Oberfläche für OEM anpassen; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller geometrischer Titan-Sonnenbrillen, individuelle geometrische Sonnenbrillen OEM, geometrische Brillen als Private Label, Fabrik für geometrische Titan-Brillenfassungen, Entwicklung rechteckiger Titan-Sonnenbrillen, OEM/ODM Fertigung geometrischer Sonnenbrillen, Lieferant von Luxus-Sonnenbrillen in geometrischer Form"
 ---
 
 ## Eigenschaften

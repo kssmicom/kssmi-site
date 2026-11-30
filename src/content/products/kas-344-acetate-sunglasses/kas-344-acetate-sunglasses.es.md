@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol KAS-344 de Acetato de Moda | Fabricante Personalizado"
-seoDescription: "Mejore su cartera de marca propia con las gafas de sol de acetato Mazzucchelli premium KAS-344 con almohadillas nasales de titanio. Personalización OEM/ODM completa con MOQ de 300."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca propia de lujo, monturas de acetato Mazzucchelli, fábrica de gafas china, monturas de acetato al por mayor, producción de gafas personalizables, fabricante de gafas de China"
+seoTitle: "Fabricante OEM de gafas de sol aviador de acetato a medida | KAS-344"
+seoDescription: "Gafas de sol aviador de acetato Mazzucchelli con doble puente. Desarrolle ajuste y proporciones de montura para producción de marca propia; 300 pares/modelo."
+seoKeywords: "gafas de sol aviador de acetato Mazzucchelli, gafas de sol de acetato aviador personalizadas, fábrica de gafas de sol aviador marca privada, fabricante OEM de gafas de sol aviador, proveedor de lentes de sol de nailon personalizadas, proveedor de gafas de acetato, desarrollo del ajuste de gafas de sol de acetato"
 ---
 
 ## Características Técnicas

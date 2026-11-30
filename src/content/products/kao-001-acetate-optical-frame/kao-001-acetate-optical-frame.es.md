@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Monturas de acetato de diseño audaz | Fábrica OEM/ODM"
-seoDescription: "Crea tu marca: monturas de acetato Mazzucchelli, bisagras de 7 segmentos y logos a medida. OEM/ODM de 2D a muestra; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato de diseño audaz, monturas ópticas OEM de acetato personalizadas, gafas de acetato Mazzucchelli al por mayor, fábrica de gafas de acetato en China, monturas ópticas de marca privada para boutiques, producción de monturas ópticas con logotipo personalizado, gafas de acetato con bisagras, muestras ODM de monturas de acetato"
+seoTitle: "Fabricante de monturas Mazzucchelli a medida | KAO-001"
+seoDescription: "Monturas redondas de acetato Mazzucchelli con puente de llave. Envíe su dibujo para aprobar el CAD y crear la muestra antes de producir en OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas a medida, monturas Mazzucchelli, fabricante de monturas redondas de acetato, monturas de gafas OEM, monturas ópticas con puente de llave, gafas de acetato de marca propia, desarrollo de monturas ópticas a medida, creación de muestras de monturas de acetato"
 ---
 
 ## Características Técnicas

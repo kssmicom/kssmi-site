@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Occhiali da Sole Unisex in Titanio Audaci | Produttore su Misura"
-seoDescription: "Cerchi montature su misura in titanio di grado aerospaziale? Collabora con la nostra fabbrica per una personalizzazione OEM/ODM premium con placcatura ionica resiliente e un MOQ di 300."
-seoKeywords: "produttore di occhiali da sole in titanio, occhiali personalizzati OEM, occhiali da sole in titanio su misura, occhiali per marchi indipendenti premium, produzione occhiali CNC Cina, fabbrica occhiali da sole personalizzati, montature in titanio di lusso all'ingrosso, occhiali da sole private label su misura"
+seoTitle: "Produttore OEM Occhiali da Sole Navigator in Titanio | KJS-015"
+seoDescription: "Silhouette navigator audace in titanio con placcatura ionica. Porta il modello dallo sviluppo ODM alla produzione con il tuo marchio, da 300 paia/modello."
+seoKeywords: "produttore occhiali da sole in titanio, fabbrica occhiali da sole navigator OEM, occhiali da sole in titanio private label, sviluppo occhiali navigator personalizzati, montature in titanio audaci, produzione occhiali da sole in titanio di lusso, produzione occhiali da sole OEM/ODM"
 ---
 
 ## Caratteristiche

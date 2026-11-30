@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Cesur Unisex Premium Asetat Güneş Gözlüğü | Fabrika"
-seoDescription: "KAS-113 cesur unisex asetat güneş gözlüğü ile markanızı yükseltin. Tam OEM/ODM özelleştirme ve 300 adet MOQ ile premium Mazzucchelli yapısı."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, Çin asetat gözlük fabrikası, kişiye özel güneş gözlüğü tedarikçisi"
+seoTitle: "Özel etiket için yumuşak kedi gözü asetat güneş gözlüğü OEM fabrikası | KAS-113"
+seoDescription: "Kalkık köşeli kedi gözü asetat güneş gözlükleri Mazzucchelli asetattan üretilir. Siluet ve naylon cam tonu özel etiket için uyarlanır; 300 çift/model."
+seoKeywords: "özel üretim kedi gözü güneş gözlüğü üreticisi, kedi gözü asetat güneş gözlüğü OEM ODM, kedi gözü asetat güneş gözlüğü özel etiket, Mazzucchelli asetat güneş gözlüğü fabrikası, kedi gözü asetat güneş gözlüğü tedarikçisi, naylon camlı kedi gözü güneş gözlüğü OEM, özel üretim asetat güneş gözlüğü üreticisi"
 ---
 
 ## Teknik Özellikler

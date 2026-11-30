@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-344 Trend Moda Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Titanyum burun tamponlarına sahip KAS-344 premium Mazzucchelli asetat güneş gözlüğü ile özel marka portföyünüzü yükseltin. 300 MOQ ile tam OEM/ODM özelleştirme."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, Mazzucchelli asetat çerçeveler, Çin gözlük fabrikası, toptan asetat çerçeveler, özelleştirilebilir gözlük üretimi, Çin gözlük üreticisi"
+seoTitle: "Özel üretim asetat aviator güneş gözlüğü OEM üreticisi | KAS-344"
+seoDescription: "Çift köprülü Mazzucchelli asetat aviator güneş gözlükleri. Özel etiket üretimi için çerçeve uyumunu ve oranlarını geliştirin; 300 çift/model."
+seoKeywords: "Mazzucchelli aviator asetat güneş gözlüğü, özel üretim aviator asetat güneş gözlüğü, özel etiket aviator güneş gözlüğü fabrikası, aviator güneş gözlüğü OEM üreticisi, özel naylon güneş gözlüğü camı tedarikçisi, asetat gözlük tedarikçisi, asetat güneş gözlüğü uyumu geliştirme"
 ---
 
 ## Özellikler

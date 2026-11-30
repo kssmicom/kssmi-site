@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Cermin Mata Hitam Titanium Mewah & Fesyen | Pengeluar Tersuai"
-seoDescription: "Tingkatkan jenama anda dengan cermin mata hitam titanium KTS-022 yang boleh disesuaikan. Menampilkan engsel tong 2+1 dan lensa nilon dengan MOQ 300 untuk rakan kongsi label peribadi."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata hitam OEM tersuai, eyewear mewah label peribadi, kilang eyewear titanium China, cermin mata hitam lensa nilon tersuai, rakan kongsi pengeluaran eyewear premium, bingkai titanium borong China, cermin mata hitam pereka tersuai OEM"
+seoTitle: "Pengilang Cermin Mata Hitam Titanium Segi Empat Lembut Tersuai | KTS-022"
+seoDescription: "Cermin mata hitam titanium segi empat lembut dengan rim dan tangkai ringan serta nipis, dibangunkan melalui ODM dengan pilihan kanta nilon; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam titanium segi empat lembut tersuai, cermin mata hitam titanium label peribadi, kilang cermin mata hitam titanium OEM, pengeluaran cermin mata titanium ODM, cermin mata hitam titanium segi empat lembut tempahan, pengilang cermin mata titanium"
 ---
 
 ## Ciri-ciri Utama

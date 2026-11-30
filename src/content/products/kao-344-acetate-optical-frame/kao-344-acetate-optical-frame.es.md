@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Montatura Óptica Retro de Acetato Mazzucchelli | Fábrica Custom"
-seoDescription: "Eleve su cartera de marca propia con las monturas retro KAO-344 de acetato Mazzucchelli. Con robustas bisagras de 4+3 barriles y soporte OEM/ODM completo con MOQ de 300."
-seoKeywords: "monturas de acetato Mazzucchelli, mayorista monturas ópticas, fabricante gafas China, fábrica gafas China, marcas gafas de lujo, gafas de acetato marca propia, monturas ópticas personalizables, producción gafas a medida"
+seoTitle: "Fábrica ODM de monturas ópticas aviador de acetato a medida | KAO-344"
+seoDescription: "Monturas ópticas aviador de doble puente de acetato Mazzucchelli. Adapta forma del frontal, puente y ajuste mediante desarrollo ODM; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas aviador de acetato carey OEM, fábrica de monturas aviador a medida, monturas aviador de acetato de marca propia ODM, desarrollo de monturas aviador retro de acetato, personalización del ajuste de monturas aviador de acetato, proveedor de monturas aviador Mazzucchelli"
 ---
 
 ## Características

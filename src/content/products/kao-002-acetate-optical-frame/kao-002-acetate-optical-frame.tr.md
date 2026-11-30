@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Havana Desenli Asetat Optik Çerçeve | Toptan Tedarikçi"
-seoDescription: "Mazzucchelli asetat optik çerçevelerde 7 boğumlu perçinli menteşeler ve entegre burun pedleri bulunur. OEM/ODM ile özel bakır özler ve lazer logolar; 300 çift/model."
-seoKeywords: "havana desenli asetat optik çerçeve üreticisi, çok boğumlu menteşeli OEM optik çerçeveler, Çin özel üretim Mazzucchelli asetat gözlükler, numaralı cam takılabilen optik çerçeve toptan satışı, moda evleri için özel markalı çerçeveler, özel bakır tel özlü optik çerçeveler, butikler için asetat gözlük tedarikçisi, ODM asetat optik çerçeve üretimi"
+seoTitle: "Özel Markalı Mazzucchelli Kedi Gözü Optik Çerçeveler | KAO-002"
+seoDescription: "Özel markalı Mazzucchelli asetat kedi gözü optik çerçeveler. Yukarı kıvrılan tasarımı ve oturuşu OEM/ODM üretimiyle markanıza uyarlayın; 300 çift/model."
+seoKeywords: "özel markalı gözlük üreticisi, özel üretim kedi gözü optik çerçeveler, Mazzucchelli asetat gözlükler, OEM kedi gözü çerçeveler, ODM optik çerçeve geliştirme, özel markalı gözlük çerçeveleri, özel üretim asetat gözlük üreticisi, kedi gözü çerçeve fabrikası"
 ---
 
 ## Özellikler

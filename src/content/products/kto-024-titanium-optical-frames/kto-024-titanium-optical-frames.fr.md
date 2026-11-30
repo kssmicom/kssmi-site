@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-024 Montures Optiques en Titane de Luxe | Usine sur Mesure"
-seoDescription: "Élevez votre collection de lunettes premium avec les montures optiques en titane KTO-024. Nous offrons une personnalisation OEM/ODM complète avec un MOQ de 300 pour les marques de luxe."
-seoKeywords: "fabricant de montures optiques en titane, fournisseur de lunettes en titane personnalisées, vente en gros de montures optiques de luxe, usine de lunettes en titane Chine, production de montures en titane sur mesure, montures optiques OEM pour marques de luxe, fabricant chinois de lunettes de marque propre, montures optiques en titane personnalisables"
+seoTitle: "Usine OEM de montures en titane carrées aux angles arrondis sur mesure | KTO-024"
+seoDescription: "Montures optiques carrées en titane, avec cercle et branche fins, prêtes pour un développement en marque privée de ce modèle ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en titane, montures en titane carrées sur mesure, montures optiques en titane marque privée, montures de vue en titane OEM, usine de montures optiques en titane, lunettes de vue carrées en titane, fabricant de lunettes en titane sur mesure"
 ---
 
 ## Caractéristiques

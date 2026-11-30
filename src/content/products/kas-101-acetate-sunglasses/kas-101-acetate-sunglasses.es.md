@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Gafas de Sol de Acetato de Moda Atrevida | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia de lujo con gafas de sol de acetato atrevidas y personalizables. Ofrecemos producción completa OEM/ODM y branding a medida con MOQ de 300 uds."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca propia de lujo, monturas de acetato al por mayor, fábrica de gafas china, gafas de sol de moda OEM, proveedor de gafas premium, producción de acetato a medida"
+seoTitle: "Fábrica OEM de gafas de sol cuadradas gruesas de acetato a medida | KAS-101"
+seoDescription: "Gafas de sol cuadradas de acetato con frontal transparente grueso y lentes de nailon. Adapta la silueta robusta y el color de las lentes a tu diseño; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol cuadradas gruesas de acetato, gafas de sol de acetato Mazzucchelli OEM, gafas de sol cuadradas de montura gruesa a medida, fábrica de gafas de sol cuadradas de acetato, proveedor de gafas de sol de acetato de marca propia, desarrollo ODM de gafas de sol cuadradas de moda, fabricante de gafas de acetato a medida"
 ---
 
 ## Características

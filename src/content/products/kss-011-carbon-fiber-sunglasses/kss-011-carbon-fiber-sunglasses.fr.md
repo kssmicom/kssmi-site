@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Lunettes de Soleil en Fibre de Carbone Personnalisées | Fournisseur OEM"
-seoDescription: "Lunettes de soleil en fibre de carbone de qualité aérospatiale premium d'un fabricant chinois avec personnalisation complète OEM/ODM et marque propre à partir de 200 MOQ."
-seoKeywords: "fabricant de lunettes en fibre de carbone, lunettes OEM personnalisées, marque propre lunettes Chine, montures fibre de carbone en gros, usine lunettes CNC, lunettes de soleil OEM, fournisseur lunettes de luxe, lunettes qualité export"
+seoTitle: "Fabricant de lunettes de soleil rectangulaires en fibre de carbone sur mesure | KSS-011"
+seoDescription: "Lunettes de soleil rectangulaires en fibre de carbone à face tissée mate et verres en nylon ; choisissez teinte des verres et ajustement pour commandes OEM, 200 paires/modèle."
+seoKeywords: "lunettes de soleil rectangulaires en fibre de carbone, fabricant de lunettes de soleil en fibre de carbone sur mesure, usine de lunettes de soleil en carbone tissé mat, lunettes de soleil à verres en nylon OEM, lunettes de soleil rectangulaires marque privée, développement de lunettes de soleil en fibre de carbone OEM ODM, fournisseur de lunettes de soleil en fibre de carbone monture pleine"
 ---
 
 ## Caractéristiques

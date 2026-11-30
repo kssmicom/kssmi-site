@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Trendi Unisex Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "KAS-320 asetat güneş gözlükleri için lider bir fabrikayla ortak olun. Premium Mazzucchelli asetat ve 4+3 menteşeler. 300 MOQ ile tam OEM/ODM. Bugün özelleştirin!"
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, Mazzucchelli asetat çerçeveler, Çin gözlük fabrikası, lüks özel etiket gözlük, unisex moda güneş gözlüğü tedarikçisi, özel gözlük üretimi, Çin premium gözlük üreticisi"
+seoTitle: "Özel üretim panto asetat güneş gözlüğü üreticisi | KAS-320"
+seoDescription: "Çift köprülü yuvarlak panto Mazzucchelli asetat güneş gözlükleri. OEM/ODM ve özel etiket üretimi için naylon lensleri belirleyin; minimum 300 çift/model."
+seoKeywords: "panto asetat güneş gözlüğü, özel üretim asetat güneş gözlüğü üreticisi, Mazzucchelli asetat güneş gözlüğü fabrikası, yuvarlak güneş gözlüğü OEM ODM, özel etiket asetat güneş gözlüğü, özel üretim panto güneş gözlüğü tedarikçisi, asetat gözlük OEM üretimi"
 ---
 
 ## Özellikler

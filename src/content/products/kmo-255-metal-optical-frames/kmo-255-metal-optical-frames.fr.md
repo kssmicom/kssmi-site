@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal de Luxe KMO-255 | Usine Personnalisée"
-seoDescription: "Associez-vous à un fabricant premium pour les montures optiques en métal KMO-255. Structure hybride acétate/métal et Ion Plating. MOQ de 300 pour OEM/ODM."
-seoKeywords: "fabricant de montures optiques en métal, lunettes OEM personnalisées Chine, montures de luxe marque propre, lunettes hybrides acétate métal, usine de montures optiques en gros, production de lunettes personnalisables, montures premium pour designers, fournisseur de montures optiques en Chine"
+seoTitle: "Fabricant de Montures Métalliques Géométriques Marque Propre | KMO-255"
+seoDescription: "Montures métalliques géométriques violettes avec barre dorée brillante et détails en acétate. Développez coloris et finition en ODM sur une base de 300 paires/modèle."
+seoKeywords: "montures optiques métalliques géométriques, montures hybrides acétate et métal sur mesure, fabricant de lunettes géométriques en marque propre, montures optiques métalliques OEM ODM, lunettes métalliques à barre supérieure dorée, fournisseur de lunettes métalliques sur mesure, usine de montures métalliques violettes"
 ---
 
 ## Caractéristiques

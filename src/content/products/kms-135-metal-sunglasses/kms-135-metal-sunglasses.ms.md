@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Cermin Mata Hitam Logam Mewah Moden | Pembekal Borong"
-seoDescription: "Rakan kongsi dengan pengilang profesional untuk cermin mata hitam logam KMS-135 yang boleh disesuaikan. Reka bentuk jambatan berganda tepat untuk jenama kacamata mewah dengan MOQ 300 unit."
-seoKeywords: "pengilang cermin mata hitam logam, borong kacamata mewah, pengeluaran cermin mata hitam boleh disesuaikan, kilang kacamata China, jenama kacamata premium, kilang kacamata OEM, pembekal kacamata KMS-135"
+seoTitle: "Kilang OEM cermin mata hitam navigator logam label peribadi | KMS-135"
+seoDescription: "Bingkai navigator logam dengan sudut kanta tajam dan jambatan berganda; pilih warna nilon dan kemasan logam untuk label peribadi. Pesanan dari 300 pasang/model."
+seoKeywords: "cermin mata hitam navigator logam, pengilang cermin mata hitam navigator tersuai, cermin mata hitam navigator jambatan berganda, cermin mata hitam navigator label peribadi OEM, kilang cermin mata hitam navigator logam, pengeluaran cermin mata hitam logam OEM ODM, cermin mata hitam navigator kanta nilon"
 ---
 
 ## Ciri-ciri Utama

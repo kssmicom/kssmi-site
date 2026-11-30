@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Lüks Çiçek Desenli Asetat Optik Çerçeve | OEM Fabrikası"
-seoDescription: "Butik markalara çiçek desenli mavi ve macenta Mazzucchelli asetat çerçeveler sunun; 3 boğumlu menteşeler ve özel logolarla. OEM/ODM siparişleri 300 çift/modelden başlar."
-seoKeywords: "lüks çiçek desenli asetat optik çerçeve üreticisi, mavi ve macenta OEM asetat çerçeveler, Çin özel optik çerçeve fabrikası, butik markalar için özel markalı gözlükler, elle parlatılmış Mazzucchelli asetat toptan satışı, özel logolu çiçek desenli optik çerçeveler, çok boğumlu menteşeli ODM optik gözlükler, numaralı cam takılabilen çiçek desenli optik çerçeve tedarikçisi"
+seoTitle: "Özel Renk Bloklu Asetat Optik Çerçeve OEM Fabrikası | KAO-156"
+seoDescription: "Şeffaf taban üzerinde çiçek desenli üst kenarlı, yuvarlak hatlı katmanlı asetat çerçeveler. Renk katmanlarını ve ölçüleri OEM/ODM için geliştirin; 300 çift/model."
+seoKeywords: "renk bloklu asetat optik çerçeveler, özel asetat çerçeve üreticisi, OEM ODM optik çerçeveler, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, yuvarlak asetat gözlük çerçeveleri, siparişe özel gözlük üreticisi"
 ---
 
 ## Özellikler

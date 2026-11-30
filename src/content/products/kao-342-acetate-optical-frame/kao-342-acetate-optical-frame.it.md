@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature in Acetato di Lusso KAO-342 | Produttore su Misura"
-seoDescription: "Cerchi una produzione di montature ottiche in acetato su misura? Offriamo montature personalizzabili in acetato Mazzucchelli, JIMEI, JINYU con supporto B2B OEM/ODM e un MOQ basso di 300 pezzi."
-seoKeywords: "produttore montature ottiche acetato, montature ottiche OEM personalizzate, occhiali di lusso private label, montature in acetato all'ingrosso, fabbrica cinese occhiali acetato, fornitore occhiali personalizzabili, produzione montature ottiche su misura, produttore occhiali Cina"
+seoTitle: "Produttore di Montature Ottiche Floreali in Acetato su misura | KAO-342"
+seoDescription: "Montature ottiche in acetato Mazzucchelli, verde floreale o tartaruga nera e aste a contrasto. Adatta il modello al private label; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature in acetato floreale bicolore OEM, fabbrica di montature da vista in acetato personalizzate, montature ottiche in acetato private label, sviluppo di montature in acetato floreale, personalizzazione delle dimensioni delle montature in acetato, fornitore di occhiali in acetato Mazzucchelli"
 ---
 
 ## Caratteristiche

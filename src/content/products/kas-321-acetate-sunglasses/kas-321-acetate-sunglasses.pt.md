@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-321 Óculos de Sol de Acetato Clássicos e de Moda | Parceiro de Produção"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol de acetato KAS-321 personalizáveis. Com materiais Mazzucchelli premium e MOQ de 300 para marcas globais."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol personalizados OEM, óculos de marca própria de luxo, armações de acetato Mazzucchelli por atacado, fábrica de óculos na China, produção de óculos sob medida, fornecedor de óculos de sol unissex premium, produção de óculos de acetato na China"
+seoTitle: "Fábrica OEM de óculos de sol quadrados de acetato para marca própria | KAS-321"
+seoDescription: "Óculos de sol quadrados de acetato Mazzucchelli com borda superior reta e ponte larga, adaptados à marca própria OEM/ODM. Produção a partir de 300 pares/modelo."
+seoKeywords: "fábrica de óculos de sol quadrados de acetato, óculos de sol de acetato Mazzucchelli sob medida, fabricante de óculos de sol marca própria, óculos quadrados de acetato OEM ODM, produção marca própria de óculos de sol quadrados, desenvolvimento de óculos de sol de acetato sob medida, óculos de sol quadrados Mazzucchelli OEM"
 ---
 
 ## Características

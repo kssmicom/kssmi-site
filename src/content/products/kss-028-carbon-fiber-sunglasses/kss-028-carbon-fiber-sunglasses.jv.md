@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Kacamata Hitam Klasik Mewah Serat Karbon | Produsen OEM"
-seoDescription: "Partner karo produsen ekspor China sing misuwur kanggo kacamata hitam serat karbon kelas aeroangkasa KSS-028. Spesialisasi ing OEM/ODM kanggo skala merek label pribadi. MOQ 200."
-seoKeywords: "produsen kacamata hitam serat karbon, kacamata hitam OEM kustom, kacamata label pribadi China, bingkai serat karbon grosir, pemasok kacamata hitam mewah, kacamata hitam kualitas ekspor, kustomisasi kacamata hitam OEM ODM, pabrik kacamata KSS-028"
+seoTitle: "OEM Produsen kacamata hitam bunder serat karbon khusus kustom | KSS-028"
+seoDescription: "Kacamata hitam bunder saka serat karbon kanthi anyaman karbon alus lan lensa nilon; gawa finishing tempa utawa matte menyang produksi ODM. Pesenan wiwit 200 pasang/model."
+seoKeywords: "kacamata hitam bunder serat karbon, produsen kacamata hitam bunder khusus, kacamata hitam anyaman karbon alus, kacamata hitam karbon tempa OEM, kacamata hitam bunder label pribadi, pangembangan kacamata hitam serat karbon OEM ODM, panyedhiya kacamata hitam serat karbon entheng"
 ---
 
 ## Fitur

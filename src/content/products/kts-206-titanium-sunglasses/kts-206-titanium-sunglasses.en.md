@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-206 Unique Fashion Titanium Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with KTS-206 CNC-machined titanium sunglasses. Premium aerospace-grade frames with full OEM/ODM support at 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, luxury private label eyewear, custom OEM sunglasses factory, Chinese eyewear production, bespoke titanium frames, premium sunglasses supplier, wholesale titanium eyewear, customizable luxury sunglasses"
+seoTitle: "Custom Rimless Hexagon Titanium Sunglasses OEM Manufacturer | KTS-206"
+seoDescription: "Rimless hexagon titanium sunglasses with a slim bridge and nylon lenses. Develop the frame finish and lens choice under OEM/ODM, from 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, rimless titanium sunglasses, custom rimless sunglasses manufacturer, hexagon rimless sunglasses OEM, private label sunglasses factory, ODM rimless eyewear development, titanium sunglasses supplier"
 ---
 ## Technical Features
 

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato KAO-347 | Fornecedor de Atacado"
-seoDescription: "Armações ópticas de acetato KAO-347 sob medida com dobradiças de mola premium e acetato Mazzucchelli. Personalização completa de marca OEM/ODM com MOQ baixo de 300 pçs."
-seoKeywords: "fabricante de armações ópticas de acetato, armações ópticas OEM personalizadas, óculos de acetato sob medida, fábrica chinesa de óculos, óculos de marca própria de luxury, óculos personalizados no atacado, fornecedor de armações de acetato premium, produção de óculos personalizáveis"
+seoTitle: "Fabricante de Armações Ópticas Retangulares em Acetato sob medida | KAO-347"
+seoDescription: "Armações retangulares de acetato Mazzucchelli em preto, havana e cinza claro. Desenvolva o perfil como estilo de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações retangulares de acetato OEM, fábrica de armações retangulares personalizadas, armações retangulares de acetato marca própria, desenvolvimento de armações de acetato cinza claro, personalização de tamanhos de armações retangulares, fornecedor de armações de acetato Mazzucchelli"
 ---
 
 ## Características

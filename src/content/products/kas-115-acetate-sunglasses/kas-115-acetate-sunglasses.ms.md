@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Cermin Mata Hitam Asetat Mewah | Pengeluar Tersuai"
-seoDescription: "Rakan kongsi dengan pengeluar tersuai terkemuka untuk cermin mata hitam asetat Mazzucchelli yang terang. Menawarkan penyesuaian OEM/ODM penuh dengan 300 MOQ untuk jenama mewah."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam oem tersuai, cermin mata mewah label peribadi, bingkai asetat borong, kilang cermin mata tersuai china, pembekal cermin mata hitam premium, pengeluaran cermin mata tersuai, oem cermin mata china"
+seoTitle: "Pengilang cermin mata hitam asetat oktagon tersuai | KAS-115"
+seoDescription: "Cermin mata hitam asetat oktagon dengan bahagian hadapan berfaset daripada asetat Mazzucchelli. Pilih asetat anda dan sesuaikan saiz bingkai; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam oktagon tersuai, cermin mata hitam oktagon asetat OEM ODM, cermin mata hitam oktagon asetat label peribadi, pengilang cermin mata hitam asetat Mazzucchelli, kilang cermin mata hitam asetat oktagon berfaset, pembekal cermin mata hitam oktagon kanta nilon, cermin mata hitam asetat OEM tersuai"
 ---
 
 ## Ciri-ciri Teknikal

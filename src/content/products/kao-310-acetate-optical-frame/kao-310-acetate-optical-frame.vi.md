@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận Axetat Cổ điển Rétro KAO-310 | Nhà máy tùy chỉnh"
-seoDescription: "Hợp tác với nhà máy sản xuất gọng kính Axetat cao cấp KAO-310 hàng đầu. Sử dụng Axetat Mazzucchelli và bản lề 4+3. Dịch vụ OEM/ODM đầy đủ với MOQ 300."
-seoKeywords: "gọng kính axetat Mazzucchelli, gọng kính cận axetat, nhà sản xuất kính mắt OEM ODM, nhà máy kính mắt Trung Quốc, sản xuất cho nhà thời trang xa xỉ, gọng kính nhãn hiệu riêng, nhà sản xuất kính mắt tùy chỉnh"
+seoTitle: "Xưởng OEM gọng kính tròn bằng axetat Mazzucchelli | KAO-310"
+seoDescription: "Gọng kính cận tròn bằng axetat Mazzucchelli với tông màu trong. Điều chỉnh phối màu và kích thước cho sản xuất ODM nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "gọng kính cận axetat Mazzucchelli, gọng kính tròn axetat, gọng axetat trong suốt, nhà sản xuất gọng kính tùy chỉnh, gọng tròn nhãn hiệu riêng ODM, xưởng kính axetat OEM, phát triển gọng axetat bán trong suốt"
 ---
 
 ## Đặc điểm

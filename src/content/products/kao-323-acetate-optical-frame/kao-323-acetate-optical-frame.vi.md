@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Gọng Kính Cận Axetat Cổ Điển Phong Cách | Đối Tác Sản Xuất"
-seoDescription: "Hợp tác với nhà máy hàng đầu Trung Quốc cho dòng gọng kính cận axetat cổ điển phong cách KAO-323. Tùy chỉnh OEM/ODM toàn diện với MOQ 300 cho các nhãn hiệu thời trang xa xỉ."
-seoKeywords: "gọng kính cận axetat, nhà sản xuất gọng axetat tùy chỉnh, nhà máy kính mắt Trung Quốc, kính mắt nhãn hiệu thời trang xa xỉ, sản xuất gọng axetat theo yêu cầu, gọng kính cận thương hiệu riêng, bán buôn kính mắt cổ điển phong cách, nhà cung cấp kính mắt Trung Quốc"
+seoTitle: "Nhà máy gọng kính axetat chữ nhật bo góc theo yêu cầu | KAO-323"
+seoDescription: "Gọng kính quang học chữ nhật bo góc màu đỏ trong mờ bằng axetat Mazzucchelli. Điều chỉnh màu sắc và tỷ lệ cho phát triển ODM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng axetat chữ nhật bo góc tùy chỉnh, gọng axetat đỏ trong mờ OEM, nhà máy gọng kính nhãn hiệu riêng ODM, nhà cung cấp gọng kính axetat tùy chỉnh, tùy chỉnh màu gọng axetat, phát triển kính axetat bo góc"
 ---
 
 ## Đặc điểm

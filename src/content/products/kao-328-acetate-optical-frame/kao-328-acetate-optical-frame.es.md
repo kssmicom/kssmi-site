@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Montura Óptica de Acetato Retro Unisex | Proveedor al por Mayor"
-seoDescription: "Monturas ópticas de acetato Mazzucchelli premium con bisagras personalizadas 3+2. Aproveche nuestro servicio mayorista OEM/ODM para personalizar su marca de gafas. MOQ de 300 uds."
-seoKeywords: "fabricante de monturas ópticas de acetato, fábrica de gafas OEM a medida, gafas de lujo de marca privada, monturas ópticas de acetato al por mayor, producción de gafas a medida en China, proveedor de monturas ópticas premium, gafas de acetato personalizables, OEM para diseñadores de gafas independientes"
+seoTitle: "Fabricante OEM de monturas ópticas rectangulares de acetato | KAO-328"
+seoDescription: "Monturas ópticas rectangulares de acetato Mazzucchelli con línea superior recta. Adapta los colores negro y azul y el ancho en OEM/ODM; 300 pares/modelo."
+seoKeywords: "monturas ópticas rectangulares de acetato, proveedor de monturas de acetato Mazzucchelli, fabricante de monturas rectangulares a medida, monturas de acetato de marca privada ODM, monturas de acetato negras y azules, fábrica de monturas ópticas de acetato, desarrollo de monturas rectangulares"
 ---
 
 ## Características

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-164 Cesur ve Benzersiz Lüks Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KAS-164 cesur asetat güneş gözlükleri için lider bir özel üretim fabrikasıyla ortak olun. Mazzucchelli malzeme, 300 MOQ ve tasarımcılar için tam OEM/ODM desteği."
-seoKeywords: "Mazzucchelli asetat güneş gözlüğü, özel asetat gözlük üreticisi, Çin gözlük fabrikası, lüks özel marka güneş gözlüğü, toptan moda gözlükleri, özelleştirilebilir asetat çerçeveler, cesur tasarım güneş gözlüğü OEM, Çin asetat gözlük üretimi"
+seoTitle: "Özel Köşeli Asetat Güneş Gözlüğü OEM Üreticisi | KAS-164"
+seoDescription: "Mazzucchelli asetatlı cesur köşeli güneş gözlükleri, OEM talimatlarınıza göre köşeli üst kısımlı özel etiket modeli olarak üretilir, 300 çift/model."
+seoKeywords: "köşeli asetat güneş gözlüğü üreticisi, cesur asetat güneş gözlüğü OEM özel, özel etiket asetat güneş gözlüğü fabrikası, Mazzucchelli asetat güneş gözlüğü tedarikçisi, köşeli asetat güneş gözlüğü geliştirme, asetat güneş gözlüğü ODM tasarımı, özel asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

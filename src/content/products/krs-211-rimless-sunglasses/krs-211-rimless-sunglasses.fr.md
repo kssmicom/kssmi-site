@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KRS-211 de Luxe en Titane Rimless | Fabricant sur Mesure"
-seoDescription: "Améliorez votre portefeuille de marque propre avec les lunettes de soleil rimless en titane KRS-211 personnalisables. Verres en nylon premium et MOQ de 300 pour les marques de boutique haut de gamme."
-seoKeywords: "fabricant de lunettes de soleil en titane sans monture, fournisseur de lunettes OEM sur mesure, lunettes de soleil de luxe de marque propre, usine chinoise de lunettes en titane, production de montures rimless sur mesure, partenaire de marque de lunettes boutique, usine de production de lunettes de soleil en Chine"
+seoTitle: "Usine OEM de lunettes de soleil géométriques en titane sans monture sur mesure | KRS-211"
+seoDescription: "Lunettes de soleil géométriques en titane sans monture, verres en nylon dégradé; choisissez teinte et finition du titane pour vos programmes ODM, 300 paires/modèle."
+seoKeywords: "lunettes de soleil en titane sans monture sur mesure, fabricant de lunettes de soleil géométriques en titane, lunettes de soleil en titane en marque privée, usine de lunettes en titane sans monture, lunettes de soleil à verres en nylon dégradé, lunettes de soleil en titane OEM ODM, fournisseur de lunettes de soleil géométriques sur mesure"
 ---
 
 ## Caractéristiques

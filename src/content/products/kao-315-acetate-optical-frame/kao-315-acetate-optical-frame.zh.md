@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 独特复古板材光学镜架 | 生产合作伙伴"
-seoDescription: "使用 KAO-315 优质板材光学镜架提升您的私有品牌组合。配备 4+3 桶形铰链，300 付起订，支持全方位 OEM/ODM 定制。"
-seoKeywords: "板材光学镜架制造商, 定制 OEM 眼镜, 奢华私有品牌镜架, 批发板材眼镜, 中国眼镜工厂, 定制光学镜架, 优质眼镜供应商, 可定制眼镜生产"
+seoTitle: "自有品牌圆角方形板材镜架工厂 | KAO-315"
+seoDescription: "圆角方形板材光学镜架，采用马祖凯利（Mazzucchelli）、JIMEI或JINYU板材；为自有品牌或OEM/ODM开发配色与尺寸，每款300付起订。"
+seoKeywords: "马祖凯利板材光学镜架, 圆角方形板材镜架制造商, 自有品牌板材眼镜架, 哈瓦那色板材光学镜架OEM, 板材镜架尺寸定制, 板材眼镜ODM工厂, 中国板材镜架供应商"
 ---
 
 ## 特点

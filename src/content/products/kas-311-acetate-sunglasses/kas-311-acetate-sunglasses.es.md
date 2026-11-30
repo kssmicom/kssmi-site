@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Gafas de Sol de Acetato Unisex | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder para las gafas de sol de acetato KAS-311. Con monturas Mazzucchelli y bisagras de 4+3 barriles. Soporte OEM/ODM completo con MOQ de 300."
-seoKeywords: "fabricante gafas de sol acetato, gafas unisex personalizadas, monturas acetato Mazzucchelli, fábrica gafas China, venta al por mayor gafas sol acetato, gafas lusso marca propia, producción gafas sol a medida, proveedor gafas premium"
+seoTitle: "Fábrica de gafas de sol cuadradas ojo de gato de acetato a medida | KAS-311"
+seoDescription: "Gafas de sol cuadradas cat-eye de acetato Mazzucchelli, producidas bajo su marca propia con borde superior ancho y plano y lentes cuadradas; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol cuadradas ojo de gato de acetato, gafas de sol cuadradas ojo de gato personalizadas OEM, proveedor de gafas de sol de acetato Mazzucchelli, gafas de sol ojo de gato de marca propia, proveedor de gafas de sol de acetato con borde superior recto, desarrollo de gafas de sol de acetato ODM, fabricante de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Montures optiques classiques en acétate | Usine OEM"
-seoDescription: "Montures en acétate Mazzucchelli 53-18-140 mm, charnières rivetées à 5 charnons et plaquettes intégrées. Tailles et logos gravés OEM/ODM; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques classiques en acétate, montures optiques OEM en acétate aux dimensions sur mesure, production de montures optiques en Chine, montures optiques en marque propre pour créateurs, montures en acétate transparentes et rouges en gros, lunettes avec logo gravé personnalisé, développement de montures optiques avec charnières, fournisseur de lunettes en acétate Mazzucchelli"
+seoTitle: "Fabricant OEM/ODM de lunettes rondes en acétate sur mesure | KAO-014"
+seoDescription: "Production OEM/ODM sur mesure de montures optiques rondes fines en acétate. Précisez le matériau Mazzucchelli et les dimensions selon votre design ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes sur mesure, montures optiques OEM ODM, lunettes rondes en acétate, fabricant de montures en acétate Mazzucchelli, montures de lunettes en marque propre, fabrication de montures en acétate sur mesure, montures de lunettes rondes fines, montures optiques aux dimensions sur mesure"
 ---
 
 ## Caractéristiques

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes Soleil Acétate Flat-top Oversize KAS-132 | Fournisseur"
-seoDescription: "Développez votre gamme de lunettes de luxe avec les lunettes de soleil en acétate oversize flat-top KAS-132. Montures Mazzucchelli premium, MOQ 300. Personnalisation OEM/ODM complète."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes flat-top personnalisées, lunettes de soleil oversize OEM, montures acétate Mazzucchelli, usine lunettes Chine, lunettes de soleil luxe marque blanche, production lunettes sur mesure, vente en gros lunettes acétate"
+seoTitle: "Usine OEM de lunettes de soleil à dessus droit en acétate Mazzucchelli sur mesure | KAS-132"
+seoDescription: "Lunettes de soleil grand format à dessus plat en acétate Mazzucchelli, adaptées à des projets OEM de marque privée, avec choix personnalisé de verres en nylon et 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil à dessus plat, lunettes de soleil grand format en acétate OEM, usine de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil à dessus plat personnalisées, lunettes de soleil grand format en marque privée, fournisseur de lunettes de soleil en acétate, développement de lunettes de soleil OEM"
 ---
 
 ## Caractéristiques

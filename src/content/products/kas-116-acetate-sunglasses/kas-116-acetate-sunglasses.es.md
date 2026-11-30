@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Gafas de Sol de Acetato Unisex de Lujo | Fabricante a Medida"
-seoDescription: "Eleva tu colección de gafas premium con nuestras audaces gafas de sol de acetato Mazzucchelli. Ofreciendo personalización completa OEM/ODM y un MOQ accesible de 300."
-seoKeywords: "fabricante de gafas de sol de acetato, fábrica de gafas OEM a medida, gafas de sol de lujo de marca privada, monturas unisex de acetato al por mayor, proveedor chino de gafas a medida, producción de gafas premium, OEM de gafas de sol de China, gafas de acetato personalizables"
+seoTitle: "Fabricante OEM de gafas de sol de acetato efecto mármol verde a medida | KAS-116"
+seoDescription: "Gafas de sol de acetato verde mármol con frente facetado y patillas anchas. Desarrolle el tono del mármol y de la lente de nailon para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato mármol a medida, gafas de sol de acetato mármol verde OEM ODM, gafas de sol de acetato de marca propia, fábrica de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol de acetato mármol verde, gafas de sol de acetato mármol con lente de nailon OEM, fabricante de gafas de sol de acetato a medida"
 ---
 
 ## Características Técnicas

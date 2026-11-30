@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Klasik KAO-339 | Pembekal Tersuai"
-seoDescription: "Bingkai optik retro asetat premium yang dibina untuk penjenamaan tersuai. Direka dengan asetat Mazzucchelli, 300 MOQ, dan pengeluaran OEM/ODM B2B yang komprehensif."
-seoKeywords: "pengilang bingkai optik asetat, kacamata asetat boleh suai, borong bingkai optik retro, pembekal kacamata label peribadi, kilang bingkai optik Cina, cermin mata asetat Mazzucchelli, pengeluaran kacamata tempahan khas, pembekal cermin mata tersuai China"
+seoTitle: "Pengeluar OEM bingkai asetat segi empat lembut tersuai | KAO-339"
+seoDescription: "Bingkai asetat segi empat lembut dengan rim tebal dan tepi bawah bulat. Bangunkan perkadaran dan warna asetat untuk program ODM; 300 pasang/model."
+seoKeywords: "pengeluar bingkai optik asetat Mazzucchelli, bingkai asetat segi empat lembut atas pesanan, bingkai segi empat rim tebal OEM, bingkai asetat label peribadi, pembekal cermin mata havana berbentuk segi empat lembut, penyesuaian ukuran bingkai asetat, pembangunan cermin mata asetat segi empat"
 ---
 
 ## Ciri-ciri Utama

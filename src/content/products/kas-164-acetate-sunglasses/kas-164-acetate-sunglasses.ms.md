@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-164 Cermin Mata Hitam Asetat Mewah Berani Unik | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan kilang tersuai terkemuka untuk cermin mata hitam asetat berani KAS-164. Menampilkan bahan Mazzucchelli, 300 MOQ, dan sokongan penuh OEM/ODM untuk pereka."
-seoKeywords: "cermin mata hitam asetat Mazzucchelli, pengeluar kacamata asetat tersuai, kilang kacamata China, cermin mata hitam label peribadi mewah, kacamata fesyen borong, bingkai asetat boleh suai, OEM cermin mata hitam reka bentuk berani, pengeluaran kacamata asetat Cina"
+seoTitle: "Pengilang OEM Cermin Mata Hitam Asetat Bersudut Tersuai | KAS-164"
+seoDescription: "Cermin mata hitam asetat Mazzucchelli dengan bentuk bersudut menonjol, dikeluarkan mengikut keperluan OEM sebagai gaya label peribadi dengan bingkai atas bersegi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat bersudut, cermin mata hitam asetat berani OEM tersuai, kilang cermin mata hitam asetat label peribadi, pembekal cermin mata hitam asetat Mazzucchelli, pembangunan cermin mata hitam asetat bersudut, reka bentuk cermin mata hitam asetat ODM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-206 Benzersiz Moda Titanyum Gözlükler | Özel Üretici"
-seoDescription: "KTS-206 CNC işlenmiş titanyum güneş gözlükleri ile özel marka portföyünüzü yükseltin. 300 MOQ ile havacılık sınıfı premium çerçeveler ve tam OEM/ODM desteği."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, lüks özel marka gözlükler, özel OEM güneş gözlüğü fabrikası, Çin gözlük üretimi, ısmarlama titanyum çerçeveler, premium gözlük tedarikçisi, toptan titanyum gözlükler, kişiselleştirilebilir lüks gözlükler"
+seoTitle: "Özel üretim Çerçevesiz Altıgen Titanyum Güneş Gözlüğü OEM üreticisi | KTS-206"
+seoDescription: "İnce köprülü ve naylon lensli çerçevesiz altıgen titanyum güneş gözlüğü. OEM/ODM kapsamında çerçeve kaplaması ve lens seçimini geliştirin, 300 çift/modelden itibaren."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, çerçevesiz titanyum güneş gözlüğü, özel çerçevesiz güneş gözlüğü üreticisi, altıgen çerçevesiz güneş gözlüğü OEM, özel etiket güneş gözlüğü fabrikası, çerçevesiz gözlük ODM geliştirme, titanyum güneş gözlüğü tedarikçisi"
 ---
 ## Özellikler
 

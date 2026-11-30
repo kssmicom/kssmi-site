@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-130 Luxus-Acetat-Sonnenbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit der anpassbaren Acetat-Sonnenbrille KAS-130. Ausgestattet mit Mazzucchelli-Material und 4+3 Scharnieren. OEM/ODM-Unterstützung mit 300 MOQ."
-seoKeywords: "Hersteller von Acetat-Sonnenbrillen, maßgeschneiderte OEM-Sonnenbrillen China, Luxus-Eigenmarken-Brillen, Mazzucchelli-Acetat-Brillenfabrik, maßgeschneiderte Brillenproduktion, Großhandel für Designer-Sonnenbrillen, erstklassige chinesische Brillenfabrik, anpassbare Acetat-Rahmen"
+seoTitle: "OEM-Fabrik für kompakte runde Acetat-Sonnenbrillen für Eigenmarken | KAS-130"
+seoDescription: "Kompakte runde Sonnenbrillen aus Mazzucchelli-Acetat. Rahmenmaße und Glaskombinationen für Eigenmarken-Aufträge anpassen; Mindestmenge 300 Paar pro Modell."
+seoKeywords: "Mazzucchelli Acetat-Sonnenbrillen, kompakte runde Acetat-Sonnenbrillen, Hersteller runder Acetat-Sonnenbrillen, Acetat-Sonnenbrillen nach Maß OEM, runde Sonnenbrillen für Eigenmarken ODM, Designentwicklung von Acetat-Sonnenbrillen, Lieferant von Sonnenbrillen mit Nylonlinsen"
 ---
 
 ## Eigenschaften

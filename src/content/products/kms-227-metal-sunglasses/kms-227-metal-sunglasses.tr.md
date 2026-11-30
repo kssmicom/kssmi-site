@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Lüks Klasik Metal Güneş Gözlüğü | Özel Üretim Üreticisi"
-seoDescription: "Premium iyon kaplama metal güneş gözlükleri için lider bir özel üretici ile ortaklık kurun. Lüks markalar için 300 MOQ ile tam OEM/ODM özelleştirme sunuyoruz."
-seoKeywords: "metal güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel markalı gözlük, toptan metal çerçeveler, Çin gözlük fabrikası, premium metal güneş gözlüğü tedarikçisi, özel gözlük üretimi, Çin gözlük imalatı"
+seoTitle: "OEM Özel üretim Çift köprülü aviator metal güneş gözlüğü üreticisi | KMS-227"
+seoDescription: "Çift köprülü aviator metal güneş gözlüğü, naylon lensler. ODM ekibimiz bu aviator ön yüzünü markanız için OEM üretimine alır. 300 çift/model."
+seoKeywords: "aviator güneş gözlüğü üreticisi, güneş gözlüğü üreticisi, özel üretim güneş gözlüğü üreticisi, özel etiket güneş gözlüğü üreticisi, özel üretim metal güneş gözlüğü, çift köprülü aviator fabrikası, OEM/ODM gözlük üretimi"
 ---
 
 ## Özellikler

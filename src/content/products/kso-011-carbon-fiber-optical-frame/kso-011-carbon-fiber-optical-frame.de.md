@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-011 Luxus-Carbonfaser-Brillengestell | Großhandelslieferant"
-seoDescription: "Partner mit einem führenden chinesischen Hersteller für KSO-011 Luxus-Carbonfaser-Brillengestelle mit Titanbügeln. OEM/ODM für Eigenmarken mit 200 MOQ."
-seoKeywords: "Carbonfaser Brillengestell Hersteller, maßgeschneiderte Titanbrillen China, Eigenmarken Carbonfasergestelle, Großhandel Luxusbrillen, OEM Carbonfaserbrillen Fabrik, B2B Brillengestell Lieferant, High-End Carbonfaserbrillen OEM, Exportqualität Brillengestelle"
+seoTitle: "Fabrik für Eckige Brillenfassungen aus Carbonfaser OEM Private Label | KSO-011"
+seoDescription: "Eckige Brillenfassungen aus Carbonfaser mit weichen Ecken und Titanbügeln; stimmen Sie Frontmuster und Passform auf OEM-Aufträge ab, mindestens 200 Paar/Modell."
+seoKeywords: "individuelle eckige Brillenfassungen aus Carbonfaser, Hersteller eckiger Brillenfassungen aus Carbonfaser, eckige optische Fassungen mit Titanbügeln, Fabrik für eckige Brillenfassungen für Eigenmarken, Lieferant für optische Fassungen aus Carbonfaser OEM, eckige Brillenfassungen nach Maß, ODM-Entwicklung optischer Fassungen"
 ---
 
 ## Eigenschaften

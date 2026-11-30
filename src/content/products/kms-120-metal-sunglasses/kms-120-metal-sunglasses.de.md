@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Luxus-Metall-Sonnenbrille mit Doppelsteg | Fabrik"
-seoDescription: "Partner für individuelle KMS-120 Luxus-Metall-Sonnenbrillen. Doppelsteg-Design und 300er MOQ. Volle OEM/ODM-Unterstützung."
-seoKeywords: "Metall-Sonnenbrillen Hersteller, individuelle Sonnenbrillen OEM, Brillenfabrik China, chinesischer Sonnenbrillen-Lieferant, Luxusbrillen-Marken"
+seoTitle: "Fabrik für quadratische Metall-Sonnenbrillen mit Doppelsteg nach Maß | KMS-120"
+seoDescription: "Quadratische Metall-Sonnenbrillen mit Doppelsteg. Oberen Steg und Bügelpassform für die Eigenmarkenproduktion anpassen; Mindestmenge 300 Paar/Modell."
+seoKeywords: "quadratische Metall-Sonnenbrillen mit Doppelsteg, Hersteller individueller Metall-Sonnenbrillen, Sonnenbrillen mit Doppelsteg OEM, Metall-Sonnenbrillen Private Label, Fabrik für quadratische Metall-Sonnenbrillen, OEM ODM Sonnenbrillenentwicklung, Lieferant für Metall-Sonnenbrillen"
 ---
 
 ## Eigenschaften

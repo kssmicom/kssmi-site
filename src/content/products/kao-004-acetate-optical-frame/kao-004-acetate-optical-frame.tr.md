@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Unisex Havana Asetat Optik Çerçeveler | B2B Fabrikası"
-seoDescription: "Optik butikleri için Mazzucchelli asetat çerçeveler: 7 boğumlu menteşeler ve numaralı camla değiştirilebilen demo camlar. OEM/ODM logo ve renkler 300 çift/modelden başlar."
-seoKeywords: "unisex havana desenli asetat çerçeve üreticisi, numaralı cam takılabilen OEM asetat optik çerçeveler, Çin özel optik çerçeveler, konsept mağazalar için özel markalı gözlükler, çok boğumlu menteşeli optik çerçeve toptan satışı, özel lazer logolu optik çerçeveler, Mazzucchelli asetat çerçeve üretimi, ODM özel renkli optik çerçeveler"
+seoTitle: "Özel Markalı İnce Yuvarlak Optik Çerçeve Üreticisi | KAO-004"
+seoDescription: "İnce yuvarlak Mazzucchelli asetat optik çerçeveler, tasarımı marka briefinize uyarlanarak sizin özel markanız altında üretilir; 300 çift/model."
+seoKeywords: "özel markalı gözlük üreticisi, ince yuvarlak optik çerçeveler, Mazzucchelli asetat gözlükler, özel üretim gözlük çerçevesi üreticisi, OEM yuvarlak asetat çerçeveler, özel markalı çerçeve üretimi, ODM optik çerçeveler, özel üretim optik çerçeve tedarikçisi"
 ---
 
 ## Özellikler

@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Kacamata Hitam Logam Mewah Klasik | Produsen Kustom"
-seoDescription: "Unggahake merek label pribadi sampeyan nganggo kacamata hitam logam bersadur ion kustom kita. Engsel struktur tong 2+1 premium, pad irung silikon lan pilihan OEM/ODM kanthi MOQ 300 unit."
-seoKeywords: "produsen kacamata hitam logam kustom, grosir kacamata hitam logam bersadur ion, pabrik kacamata bingkai logam premium, pemasok kacamata hitam logam label pribadi, pabrik kacamata hitam OEM ODM China, kacamata hitam fashion unisex bisa disesuaikan, produksi kacamata bingkai logam kustom, pemasok kacamata hitam premium China"
+seoTitle: "Pabrik OEM kacamata hitam logam oval tipis label pribadi | KMS-506"
+seoDescription: "Kacamata hitam logam oval tipis kanthi finish gunmetal mengkilap, rose-gold utawa emas enom. Pilih werna lensa lan werna kanggo label pribadi; 300 pasang/model."
+seoKeywords: "kacamata hitam logam oval tipis, produsen kacamata hitam logam pesenan, pabrik kacamata hitam label pribadi, kacamata hitam logam rose-gold OEM, pemasok kacamata hitam OEM ODM, pangembangan kacamata logam, produsen kacamata hitam logam mengkilap"
 ---
 
 ## Fitur

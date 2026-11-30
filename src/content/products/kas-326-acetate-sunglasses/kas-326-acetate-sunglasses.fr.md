@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate à Rivets Classiques KAS-326 | Fournisseur en Gros"
-seoDescription: "Commandez des lunettes de soleil en acétate à rivets classiques sur mesure auprès d'une usine OEM/ODM de premier plan. Montures Mazzucchelli de haute qualité avec un MOQ de 300 et un support de personnalisation complet."
-seoKeywords: "lunettes de soleil en acétate personnalisées, lunettes en acétate en gros, fabricant de lunettes de soleil de marque propre, usine de lunettes personnalisées en Chine, OEM de lunettes de soleil haut de gamme, lunettes de soleil à rivets personnalisables, fabrication de lunettes de designer sur mesure"
+seoTitle: "Usine de Lunettes de Soleil Rondes en Acétate Marque Privée | KAS-326"
+seoDescription: "Lunettes de soleil rondes en acétate Mazzucchelli, développées en marque privée avec une teinte de verres nylon adaptée à votre palette, dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil rondes en acétate Mazzucchelli, lunettes de soleil en acétate rondes sur mesure, lunettes de soleil rondes marque privée, fabricant OEM de lunettes de soleil rondes, teintes de verres en nylon sur mesure, usine de lunettes en acétate, développement de lunettes de soleil en marque propre"
 ---
 
 ## Caractéristiques

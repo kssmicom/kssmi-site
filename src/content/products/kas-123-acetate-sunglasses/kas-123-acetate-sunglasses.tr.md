@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Canlı Moda Asetat Güneş Gözlüğü | Çin Özel Fabrika"
-seoDescription: "Canlı KAS-123 asetat güneş gözlükleri için lider bir özel üretici ile ortaklık kurun. 300 MOQ ve tam özelleştirme ile lüks markalar için OEM/ODM konusunda uzmanız."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM gözlük, lüks özel marka güneş gözlüğü, toptan asetat çerçeveler, Çin gözlük fabrikası, canlı moda güneş gözlüğü OEM, premium gözlük tedarikçisi, Çin güneş gözlüğü üretimi"
+seoTitle: "Özel üretim düz üst çerçeveli kare asetat güneş gözlüğü OEM fabrikası | KAS-123"
+seoDescription: "Mazzucchelli, JIMEI veya JINYU asetattan düz üst çerçeveli kare güneş gözlükleri. Köşeli üst çerçeve çizgisini geliştirin ve OEM için cam tonunu seçin; 300 çift/model."
+seoKeywords: "kare asetat güneş gözlüğü üreticisi, düz üst çerçeveli asetat güneş gözlüğü fabrikası, asetat güneş gözlüğü özel etiket OEM, Mazzucchelli asetat güneş gözlüğü tedarikçisi, kare güneş gözlüğü OEM ODM, özel üretim asetat güneş gözlüğü geliştirme, özel üretim güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

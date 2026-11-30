@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-210 Luxury Rimless Metal Sunglasses | Wholesale Supplier"
-seoDescription: "Elevate your private label portfolio with customizable KRS-210 rimless metal sunglasses. Full OEM/ODM service, premium nylon optics, and low 300 MOQ per model."
-seoKeywords: "rimless metal sunglasses manufacturer, wholesale rimless eyewear, custom sunglasses production, Chinese eyewear factory, luxury private label eyewear, bespoke metal frames supplier, OEM rimless sunglasses, China eyewear production"
+seoTitle: "Private Label Square Rimless Metal Sunglasses Factory | KRS-210"
+seoDescription: "Square rimless metal sunglasses with slim metal temples and gradient nylon lenses; develop the tint and frame fit for private label runs at 300 pairs/model."
+seoKeywords: "custom square rimless sunglasses, square metal rimless sunglasses factory, private label square sunglasses, slim metal temple eyewear, gradient nylon lens sunglasses, OEM ODM sunglasses manufacturer, custom metal rimless sunglasses supplier"
 ---
 
 ## Technical Features

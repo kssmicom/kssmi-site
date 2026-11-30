@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Fashion em Acetato KAS-314 | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol em acetato personalizáveis KAS-314. Construção em acetato Mazzucchelli premium com MOQ de 300 e suporte OEM/ODM completo."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol OEM personalizados, óculos private label de luxo, armações em acetato no atacado, fábrica de óculos chinesa, fornecedor de óculos de sol premium, produção de óculos personalizáveis, fabricante de óculos na China"
+seoTitle: "Fabricante OEM de óculos de sol aviador de acetato sob medida | KAS-314"
+seoDescription: "Óculos de sol aviador em acetato com ponte dupla em chapa Mazzucchelli. Desenvolva a barra superior e o tom das lentes para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol aviador em acetato, óculos de sol com ponte dupla sob medida OEM, óculos de sol aviador em acetato Mazzucchelli, fábrica de óculos de sol aviador de marca própria, desenvolvimento OEM ODM de óculos de sol aviador, fabricante de óculos em acetato sob medida, adaptação de design de óculos de sol em acetato"
 ---
 
 ## Características

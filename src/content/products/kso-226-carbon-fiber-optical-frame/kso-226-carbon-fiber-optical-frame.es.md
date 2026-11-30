@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Fibra de Carbono de Lujo KSO-226 | Fabricante OEM"
-seoDescription: "Adquiera monturas ópticas de lujo en fibra de carbono KSO-226 con veta de caoba única de un fabricante líder en China. Personalización OEM/ODM escalable con MOQ de 200."
-seoKeywords: "fabricante de monturas ópticas de fibra de carbono, gafas de fibra de carbono personalizadas KSO-226, venta al por mayor de monturas ópticas China, gafas de fibra de carbono marca propia, proveedor OEM de gafas de lujo, monturas de fibra de carbono veta caoba, fábrica de monturas ópticas B2B, gafas de fibra de carbono ODM"
+seoTitle: "Fábrica de OEM monturas ópticas cuadradas de fibra de carbono | KSO-226"
+seoDescription: "Monturas ópticas cuadradas de esquinas redondeadas en fibra de carbono, acabado caoba y patillas de titanio; define dibujo y ajuste para ODM, mínimo 200 pares/modelo."
+seoKeywords: "monturas ópticas cuadradas de fibra de carbono, fabricante de monturas cuadradas de fibra de carbono, monturas de fibra de carbono veta de caoba, monturas ópticas cuadradas con patillas de titanio, monturas ópticas cuadradas marca propia, desarrollo de monturas de fibra de carbono OEM ODM, monturas cuadradas de esquinas redondeadas a medida"
 ---
 
 ## Características

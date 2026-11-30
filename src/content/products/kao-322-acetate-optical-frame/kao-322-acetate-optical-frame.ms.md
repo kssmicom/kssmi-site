@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Klasik Retro KAO-322 | Pengeluar Tempahan"
-seoDescription: "Tingkatkan label peribadi anda dengan bingkai optik asetat premium KAO-322. Mempunyai engsel rivet 4+3 barrel dan bahan Mazzucchelli. OEM/ODM penuh & 300 MOQ."
-seoKeywords: "bingkai optik asetat, kacamata fesyen, pengeluar kacamata, kilang bingkai asetat China, kacamata label peribadi mewah, bingkai optik borong, pengeluaran bingkai asetat tersuai, pembekal kacamata tempahan"
+seoTitle: "Kilang OEM bingkai optik asetat segi empat tersuai | KAO-322"
+seoDescription: "Bingkai optik asetat Mazzucchelli segi empat warna zaitun dengan dahi rata. Sesuaikan saiz dan warna untuk program OEM atau ODM; 300 pasang/model."
+seoKeywords: "pengilang bingkai optik asetat Mazzucchelli, bingkai asetat segi empat tersuai, bingkai asetat dahi rata OEM, kilang bingkai cermin mata label peribadi ODM, pembekal bingkai optik asetat zaitun, saiz bingkai asetat tersuai, pembangunan cermin mata segi empat"
 ---
 
 ## Ciri-ciri Utama

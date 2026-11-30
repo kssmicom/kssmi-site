@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Bingkai Optik Asetat Jernih | Kilang B2B"
-seoDescription: "Lancarkan bingkai optik asetat Mazzucchelli jernih dengan tangkai digilap tangan dan engsel rivet 7 ruas. Logo dan warna tersuai OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat jernih, tangkai asetat OEM digilap tangan, bingkai asetat Mazzucchelli tersuai di China, bingkai optik label peribadi untuk butik, borong cermin mata asetat corak tortoiseshell, bingkai optik dengan logo timbul tersuai, bingkai optik ODM warna tersuai, pembuatan cermin mata pereka"
+seoTitle: "Pengeluar OEM Bingkai Optik Bulat Asetat | KAO-307"
+seoDescription: "Bingkai optik bulat kecil daripada asetat Mazzucchelli corak kura-kura dengan rim nipis. Laraskan warna dan dimensi untuk barisan label peribadi anda; 300 pasang/model."
+seoKeywords: "bingkai optik bulat asetat, pengeluar cermin mata tersuai, bingkai optik OEM ODM, cermin mata asetat jenama sendiri, bingkai asetat Mazzucchelli, bingkai bulat kecil, pengeluar bingkai asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

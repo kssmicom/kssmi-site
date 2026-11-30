@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-010 Unique Luxury Acetate Sunglasses | Wholesale Supplier"
-seoDescription: "Partner with a premier custom manufacturer for KAS-010 luxury acetate sunglasses. We offer full OEM/ODM services with 300 MOQ for private label eyewear."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, Chinese acetate frame factory, bespoke sunglasses production, wholesale luxury sunglasses, premium eyewear designer supplier, customizable unisex sunglasses"
+seoTitle: "Custom Bold Square Acetate Sunglasses OEM Factory | KAS-010"
+seoDescription: "Bold square acetate sunglasses with thick rims, a wide browline and a nylon lens selection. Adapt the acetate colourways and frame dimensions; 300 pairs/model."
+seoKeywords: "custom sunglasses manufacturer, OEM ODM acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses manufacturer, square thick rim acetate sunglasses, custom square sunglasses factory, custom acetate sunglasses OEM"
 ---
 
 ## Technical Features

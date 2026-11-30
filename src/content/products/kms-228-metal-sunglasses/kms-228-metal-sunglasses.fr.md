@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Lunettes de Soleil en Métal de Luxe | Fournisseur en Gros"
-seoDescription: "Associez-vous à un fabricant sur mesure de premier plan pour les lunettes de soleil en métal de luxe KMS-228 dotées d'un placage ionique et de verres en nylon. MOQ 300 avec support OEM/ODM complet."
-seoKeywords: "fabricant de lunettes de soleil en métal, lunettes de soleil OEM personnalisées, lunettes de marque privée de luxe, montures en métal en gros, usine de lunettes chinoise, fabricant de lunettes personnalisables, fournisseur de lunettes premium, production de lunettes en Chine"
+seoTitle: "ODM Usine de lunettes de soleil en métal oversize géométriques | KMS-228"
+seoDescription: "Lunettes de soleil oversize géométriques en métal, face large et verres en nylon dégradés ; nous développons forme et finition en projet ODM. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil, fabricant de lunettes de soleil sur mesure, fabricant de lunettes de soleil en marque propre, fabricant de lunettes de soleil oversize, usine de lunettes de soleil géométriques en métal, fabricant de lunettes sur mesure, fabrication de lunettes OEM/ODM"
 ---
 
 ## Caractéristiques

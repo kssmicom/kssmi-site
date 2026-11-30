@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-326 Retro Classic Acetate Optical Frame | Production Partner"
-seoDescription: "Expand your luxury private label with custom retro acetate optical frames. Full OEM/ODM support, robust 3+2 rivet hinges, bespoke branding & 300 model MOQ."
-seoKeywords: "retro acetate optical frames, custom acetate eyewear manufacturer, wholesale premium optical frames, private label acetate glasses, Chinese OEM eyewear factory, customizable optical frames wholesale, independent designer eyewear production, bespoke acetate frame supplier"
+seoTitle: "Custom Round Acetate Optical Frames Manufacturer | KAO-326"
+seoDescription: "Small round Mazzucchelli acetate optical frames with a teal front and Havana temples. Adapt the two-tone contrast for private label production; 300 pairs/model."
+seoKeywords: "round acetate optical frames, Mazzucchelli acetate eyeglass frames, custom acetate frames manufacturer, private label round frames OEM, teal and havana acetate frames, acetate eyewear factory, acetate frame colour development"
 ---
 
 ## Technical Features

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-504 Kacamata Hitam Asetat Unisex Stylish | Supplier Kustom"
-seoDescription: "Kacamata hitam asetat premium Mazzucchelli, JIMEI, JINYU kanggo kustomisasi OEM/ODM lengkap. Siluet unisex kanggo merek fesyen. Wiwit 300 MOQ."
-seoKeywords: "produsen kacamata hitam asetat kustom, OEM asetat kacamata hitam, supplier merek pribadi kacamata hitam, grosir asetat kacamata China, pabrik OEM kacamata hitam fesyen, kacamata hitam unisex bisa dikustomisasi, produksi kacamata asetat bespoke"
+seoTitle: "Produsen Kacamata Hitam Oval Tipis asetat Mazzucchelli | KAS-504"
+seoDescription: "Kacamata hitam oval tipis saka asetat Mazzucchelli, JIMEI utawa JINYU nganggo lensa nilon; rim ciyut lan warna diatur kanggo label pribadi. 300 pasang/model."
+seoKeywords: "kacamata hitam oval tipis asetat Mazzucchelli, produsen kacamata hitam oval tipis asetat, pabrik OEM kacamata hitam asetat custom, pangembangan kacamata hitam oval label pribadi, supplier kacamata hitam asetat lensa nilon, produksi ODM frame kacamata hitam asetat, pengadaan kacamata hitam oval asetat"
 ---
 
 ## Fitur

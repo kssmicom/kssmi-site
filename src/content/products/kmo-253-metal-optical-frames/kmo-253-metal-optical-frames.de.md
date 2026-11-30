@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-253 Luxuriöse Unisex-Metallbrillenfassungen | Großhandel"
-seoDescription: "Arbeiten Sie mit einer führenden chinesischen Brillenfabrik zusammen, um maßgeschneiderte Luxus-Metallbrillenfassungen herzustellen. Wir bieten vollständige OEM- und ODM-Individualisierung ab 300 MOQ."
-seoKeywords: "Metallbrillenfassungen Fabrik, individuelle OEM-Brillen, maßgeschneiderte Luxusbrillen, Großhandel Metallfassungen, chinesischer Brillenhersteller, Premium Private Label Brillen, individuelle Brillenfassungen Produktion"
+seoTitle: "Fabrik für Zweifarbige Runde Metallfassungen nach Maß | KMO-253"
+seoDescription: "Zweifarbige runde Metallfassungen: marineblaue Front, orange Bügel, flacher texturierter Rand. Entwickeln Sie Finish und Farben in OEM, mindestens 300 Paar/Modell."
+seoKeywords: "zweifarbige runde Metallfassungen, Hersteller individueller Metallfassungen, Metallfassungen für Eigenmarken, metallene Brillenfassungen OEM ODM, runde Brillen mit flachem Rand, Fabrik für individuelle Brillenfassungen, Lieferant runder Metallfassungen"
 ---
 ## Eigenschaften
 - **Premium-Metallkonstruktion:** Hochwertiger Metallrahmen und Bügel sorgen für strukturelle Integrität und eine raffinierte Luxusästhetik.

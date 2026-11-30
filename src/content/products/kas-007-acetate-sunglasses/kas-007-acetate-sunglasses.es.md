@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-007 Gafas de Sol de Lujo en Acetato | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder para las gafas de sol de lujo en acetato KAS-007. Ofrecemos personalización OEM/ODM completa y MOQ de 300 unidades para marcas de gafas premium."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de lujo personalizadas OEM, monturas de acetato audaces al por mayor, fábrica de gafas en China, producción de gafas de sol de marca propia, proveedor de gafas de acetato a medida, gafas unisex personalizables, fabricante de gafas premium de China"
+seoTitle: "Fabricante de gafas de sol octogonales de acetato a medida | KAS-007"
+seoDescription: "Gafas de sol octogonales llamativas en acetato rojo translúcido con lentes de nailon. Seleccione las especificaciones de las lentes y adapte los colores del acetato; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol personalizadas, gafas de sol de acetato OEM ODM, gafas de sol de acetato de marca propia, fabricante de gafas de sol de acetato Mazzucchelli, fábrica de gafas de sol octogonales de acetato, gafas de sol personalizadas con lentes de nailon, gafas de sol de acetato personalizadas OEM"
 ---
 
 ## Características

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Fashion en Acétate KAS-103 | Usine Custom Chine"
-seoDescription: "Associez-vous à notre usine pour les lunettes de soleil audacieuses en acétate KAS-103. Motifs Mazzucchelli premium et charnières 3+2. OEM/ODM professionnel avec MOQ 300."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes soleil OEM personnalisées, eyewear marque de distributeur luxe, montures acétate en gros, usine lunettes Chine, lunettes soleil mode OEM, fournisseur eyewear premium, production acétate sur mesure"
+seoTitle: "Fabricant de lunettes de soleil en acétate à damier sur mesure | KAS-103"
+seoDescription: "Lunettes de soleil rectangulaires en acétate Mazzucchelli à motif damier ; développement de coloris ODM selon vos besoins. 300 paires/modèle."
+seoKeywords: "lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes de soleil en acétate à damier, lunettes de soleil rectangulaires en acétate OEM, usine de lunettes de soleil en acétate sur mesure, lunettes de soleil en acétate marque privée ODM, fournisseur de développement de coloris acétate, développement de lunettes de soleil à verres nylon"
 ---
 
 ## Caractéristiques

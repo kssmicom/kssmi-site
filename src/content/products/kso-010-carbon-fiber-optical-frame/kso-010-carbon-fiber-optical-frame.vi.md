@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Sợi Carbon Sang Trọng KSO-010 | Nhà Sản Xuất OEM"
-seoDescription: "Đặt mua gọng kính cận sợi carbon sang trọng KSO-010 cao cấp với càng kính titan và chi tiết gỗ từ nhà máy OEM hàng đầu Trung Quốc. MOQ 200 cái. Liên hệ ngay!"
-seoKeywords: "nhà sản xuất gọng kính sợi carbon, kính mắt titan sợi carbon tùy chỉnh, gọng kính cận sang trọng OEM Trung Quốc, bán sỉ kính mắt chi tiết gỗ, gọng kính sợi carbon nhãn hiệu riêng, xưởng kính mắt Thâm Quyến"
+seoTitle: "Nhà sản xuất gọng kính quang học tròn sợi carbon theo yêu cầu | KSO-010"
+seoDescription: "Gọng kính quang học tròn bằng sợi carbon với vành mảnh và càng titan; phát triển ODM có thể thiết lập vân và độ vừa, từ 200 cặp/mẫu."
+seoKeywords: "gọng kính quang học tròn sợi carbon tùy chỉnh, nhà sản xuất gọng kính tròn sợi carbon, xưởng gọng kính sợi carbon vành mảnh, gọng kính quang học tròn nhãn riêng, kính càng titan OEM, nhà cung cấp gọng kính quang học sợi carbon, phát triển kính sợi carbon ODM"
 ---
 
 ## Đặc điểm

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-507 Lüks Klasik Metal Güneş Gözlüğü | B2B Üretici Fabrika"
-seoDescription: "Özelleştirilebilir KMS-507 metal güneş gözlüğü ile private label portföyünüzü yükseltin. Kapsamlı OEM/ODM hizmetleri, premium naylon lensler ve 300 adet gibi düşük MOQ sunuyoruz."
-seoKeywords: "metal güneş gözlüğü üreticisi, özel metal güneş gözlüğü, toptan metal güneş gözlüğü, OEM metal gözlük çerçevesi, Çin gözlük fabrikası, private label güneş gözlüğü markası, kişiselleştirilebilir güneş gözlüğü, Çinli gözlük tedarikçisi"
+seoTitle: "Özel üretim ince çerçevesiz güneş gözlüğü üreticisi | KMS-507"
+seoDescription: "İnce köprülü çerçevesiz metal güneş gözlükleri. ODM üretimiyle degrade lens tonlarını ve metal yüzey bitişini geliştirin; minimum 300 çift/model."
+seoKeywords: "çerçevesiz metal güneş gözlüğü üreticisi, özel çerçevesiz güneş gözlüğü, ince çerçevesiz güneş gözlüğü OEM, özel etiket çerçevesiz gözlük, OEM ODM metal güneş gözlüğü tedarikçisi, özel güneş gözlüğü fabrikası, çerçevesiz metal gözlük geliştirme"
 ---
 
 ## Özellikler

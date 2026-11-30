@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica in Acetato Retrò Elegante KAO-511 | Produttore su Misura"
-seoDescription: "Acquista montature ottiche in acetato Mazzucchelli personalizzate direttamente dal principale produttore cinese. Opzioni complete di branding OEM/ODM con MOQ 300."
-seoKeywords: "produttore montature ottiche in acetato, montature ottiche OEM personalizzate, occhiali in acetato all'ingrosso, fabbrica cinese di occhiali, occhiali private label premium, montature unisex personalizzabili, fornitore montature su misura, produzione montature cina"
+seoTitle: "Produttore di montature ottiche in acetato rosa trasparente su misura | KAO-511"
+seoDescription: "Montature ottiche in acetato rosa trasparente, con aste sottili rastremate e struttura leggera. Adattate colori e misure per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali personalizzati, montature ottiche OEM ODM, occhiali in acetato a marchio privato, montature ottiche in acetato Mazzucchelli, produttore di montature ottiche in acetato traslucido, fornitore di montature in acetato rosa, montature in acetato personalizzate OEM"
 ---
 
 ## Caratteristiche

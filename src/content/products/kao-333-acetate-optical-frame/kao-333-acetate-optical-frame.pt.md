@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato KAO-333 | Fornecedor Premium"
-seoDescription: "Adquira armações ópticas em acetato Mazzucchelli premium com robustas dobradiças de rebite 3+2. Produção OEM/ODM totalmente personalizável para marcas de óculos de luxo. MOQ 300 pçs."
-seoKeywords: "armações ópticas de acetato, armações de acetato personalizáveis, fabricante de óculos na China, armações ópticas no atacado, marcas de óculos de luxo, armações ópticas OEM personalizadas, fábrica de óculos de acetato"
+seoTitle: "Fábrica OEM de armações redondas de acetato de marca própria | KAO-333"
+seoDescription: "Armações ópticas redondas retrô de acetato Mazzucchelli, em tartaruga e mel, produzidas com a chapa de acetato que escolher em ODM; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações ópticas redondas retrô de acetato OEM, armações oftálmicas redondas de acetato de marca própria, desenvolvimento de armações de acetato sob medida, seleção de material de acetato OEM, fábrica de armações redondas de grau, fornecedor de armações de acetato Mazzucchelli"
 ---
 
 ## Características

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Occhiali da Sole Unisex in Acetato | Produttore su Misura"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole unisex in acetato KAS-302. Materiale Mazzucchelli premium e personalizzazione OEM/ODM con MOQ 300."
-seoKeywords: "occhiali da sole in acetato, occhiali da sole unisex, produttore di occhiali, fabbrica di occhiali in Cina, marchi di moda di lusso, occhiali private label, produzione occhiali personalizzati, fornitore occhiali OEM"
+seoTitle: "Fabbrica OEM di occhiali da sole ovali dal design deciso in acetato Mazzucchelli | KAS-302"
+seoDescription: "Occhiali da sole ovali dal design deciso con bordo superiore rialzato in acetato Mazzucchelli. Adattate calzata unisex e tinta delle lenti in nylon per private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato ovali su misura, occhiali da sole in acetato unisex OEM ODM, occhiali da sole in acetato private label, fabbrica di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole in acetato ovali decisi, occhiali da sole in acetato ampi OEM, produttore di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche

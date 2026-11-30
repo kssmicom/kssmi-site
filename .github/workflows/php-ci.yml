@@ -113,5 +113,8 @@ jobs:
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
 
+      - name: Test local Search Console tooling
+        run: npm run test:gsc
+
       - name: Run content, media and SEO regression suites
         run: node --test tests/content-validation.test.mjs tests/image-pipeline.test.mjs tests/rendered-product-media.test.mjs tests/seo-identity.test.mjs tests/product-localizations.test.mjs tests/customization-specs.test.mjs tests/customization-i18n.test.mjs tests/external-workflow-run.test.mjs

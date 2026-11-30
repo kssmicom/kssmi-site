@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Kacamata Ireng Mewah Asetat-Logam | Produsen Bespoke"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata ireng hibrida asetat lan logam sing bisa dikustomisasi. Kita nawakake produksi bespoke OEM & ODM lengkap kanthi MOQ 300."
-seoKeywords: "kacamata ireng mewah asetat logam, produsen kacamata OEM kustom, kacamata ireng label pribadi premium, bingkai fesyen butik grosir, pabrik kacamata bespoke China, kacamata ireng hibrida bisa dikustomisasi, produksi kacamata ireng China"
+seoTitle: "Produsen OEM Kacamata Hitam Bunder Asetat Bulus lan Logam | KMS-117"
+seoDescription: "Rim bunder asetat bulus ing kreteg lan tangkai logam tipis; pilihan lensa AC utawa nilon bisa dikembangake kanggo label pribadi, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam bunder asetat kustom, kacamata hitam asetat kreteg logam, pabrik kacamata hitam asetat bulus, pemasok kacamata hitam label pribadi, kacamata hitam logam OEM/ODM, produsen kacamata hitam lensa nilon, kacamata hitam asetat logam kustom"
 ---
 
 ## Fitur

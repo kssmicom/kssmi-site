@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-132 平顶大框板材太阳镜 | 定制供应商"
-seoDescription: "通过 KAS-132 大框平顶板材太阳镜扩展您的奢华眼镜系列。优质板材镜框，300件起订。提供全面的 OEM/ODM 定制服务。"
-seoKeywords: "板材太阳镜制造商, 定制平顶眼镜, 大框太阳镜 OEM, 板材镜框, 中国眼镜工厂, 奢华私人品牌太阳镜, 定制眼镜生产, 批发板材太阳镜"
+seoTitle: "定制Mazzucchelli板材平顶太阳镜OEM工厂 | KAS-132"
+seoDescription: "大框平顶马祖凯利（Mazzucchelli）板材太阳镜，适配OEM自有品牌项目，支持尼龙镜片选择，300付/款起订。"
+seoKeywords: "平顶太阳镜制造商, 大框板材太阳镜OEM, 马祖凯利板材太阳镜工厂, 定制平顶太阳镜, 大框自有品牌太阳镜, 板材太阳镜供应商, OEM太阳镜开发"
 ---
 
 ## 特点

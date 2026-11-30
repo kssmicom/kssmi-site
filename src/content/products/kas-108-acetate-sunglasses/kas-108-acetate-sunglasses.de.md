@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-108 Kühne Vintage Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarkenportfolio mit den anpassbaren KAS-108 Vintage-Acetat-Sonnenbrillen. Premium-Mazzucchelli-Rahmen, 300 Mindestbestellmenge und voller OEM/ODM-Support."
-seoKeywords: "Acetat-Sonnenbrillenhersteller, maßgeschneiderte OEM-Sonnenbrillen, Premium-Eigenmarken-Brillen, Großhandel für Acetatrahmen, chinesische Brillenfabrik, Vintage-Sonnenbrillen OEM, anpassbare Acetatbrillen, Produktionspartner für Luxusbrillen"
+seoTitle: "Hersteller quadratischer Acetat-Sonnenbrillen für Private Label | KAS-108"
+seoDescription: "Breite quadratische Mazzucchelli-Acetat-Sonnenbrillen mit gestuften Außenecken in durchscheinendem Oliv; ODM-Rahmenanpassung und Nylon-Glasauswahl, 300 Paar/Modell."
+seoKeywords: "Mazzucchelli-Acetat Sonnenbrillen Hersteller, quadratische Acetat-Sonnenbrillen OEM, Private Label Acetat Sonnenbrillen, durchscheinende Acetat Brillen Lieferant, OEM Sonnenbrillen Fabrik, individuelle Acetat Brillen Hersteller, ODM Sonnenbrillen Entwicklung"
 ---
 
 ## Eigenschaften

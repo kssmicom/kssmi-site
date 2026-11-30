@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Mewah Klasik KMO-231 | Kilang Tersuai"
-seoDescription: "Bekerjasama dengan kilang terkemuka untuk bingkai optik logam KMO-231. Logam bersalut ion premium dengan engsel barel 2+1. 300 MOQ untuk pengeluaran OEM/ODM sepenuhnya!"
-seoKeywords: "pengilang bingkai optik logam, bingkai optik OEM tersuai, kilang kacamata China, pengeluaran kacamata mewah tempahan, borong bingkai logam label peribadi, pembekal kacamata logam boleh suai, pembekal bingkai optik logam China, OEM kacamata pereka bebas"
+seoTitle: "Kilang OEM bingkai optik logam tanpa rim tersuai | KMO-231"
+seoDescription: "Bingkai optik logam tanpa rim berwarna emas berkilat, tangkai rata dan ringan. Sesuaikan bentuk kanta dan kemasan untuk OEM atau ODM; sekurang-kurangnya 300 pasang/model."
+seoKeywords: "bingkai optik logam tanpa rim, pengeluar bingkai tanpa rim tersuai, bingkai optik label peribadi, bingkai optik OEM ODM, pembekal bingkai cermin mata tanpa rim, pengeluar cermin mata tersuai, kilang bingkai optik logam berwarna emas"
 ---
 
 ## Ciri-ciri Utama

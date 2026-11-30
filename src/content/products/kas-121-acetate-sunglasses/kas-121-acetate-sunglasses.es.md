@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Gafas de Sol de Acetato Vintage Clásicas | Proveedor Personalizado"
-seoDescription: "Eleve su marca privada de lujo con nuestras gafas de sol de acetato Mazzucchelli premium de inspiración vintage. Ofrecemos personalización completa OEM/ODM con un MOQ de 300 unidades."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de lujo de marca propia, monturas de acetato al por mayor, fábrica china de gafas de acetato, gafas de sol bespoke OEM, proveedor de gafas para diseñadores independientes, producción de gafas de sol en China"
+seoTitle: "Fabricante OEM de gafas de sol redondas de acetato Mazzucchelli | KAS-121"
+seoDescription: "Gafas de sol redondas de acetato Mazzucchelli con lente compacta y puente ancho. Adapte el frontal vintage y el tono de lente para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol redondas de acetato, gafas de sol redondas vintage OEM, gafas de sol redondas de acetato marca propia, gafas de sol redondas de acetato Mazzucchelli, fábrica de gafas de sol de acetato a medida, desarrollo de gafas de sol redondas OEM ODM, fabricante de gafas de sol a medida"
 ---
 
 ## Características

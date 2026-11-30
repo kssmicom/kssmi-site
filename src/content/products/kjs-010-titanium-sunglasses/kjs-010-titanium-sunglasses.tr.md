@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Lüks Titanyum Güneş Gözlükleri | Toptan Özel Tedarikçi"
-seoDescription: "Premium titanyum güneş gözlüklerimizle lüks portföyünüzü geliştirin. Küresel B2B markaları için esnek 300 MOQ ile özel OEM/ODM üretimi sağlıyoruz."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM gözlükler, lüks özel etiket güneş gözlükleri, toptan titanyum çerçeveler, Çin ısmarlama gözlük fabrikası, premium güneş gözlüğü tedarikçisi, özelleştirilebilir güneş gözlüğü üretimi, Çin lüks gözlük üretimi"
+seoTitle: "Özel üretim Çerçevesiz Geometrik Titanyum Güneş Gözlüğü OEM Fabrikası | KJS-010"
+seoDescription: "Mavi veya mor degrade lensli çerçevesiz titanyum güneş gözlükleri; çerçevesiz geometriyi ve renkleri özel etiket üretimi için uyarlıyoruz, minimum 300 çift/model."
+seoKeywords: "çerçevesiz titanyum güneş gözlüğü, geometrik çerçevesiz güneş gözlüğü üreticisi, özel çerçevesiz güneş gözlüğü OEM fabrikası, çerçevesiz güneş gözlüğü lens tasarımı geliştirme, naylon lensli çerçevesiz güneş gözlüğü tedarikçisi, çerçevesiz titanyum çerçeve tedariki, OEM çerçevesiz gözlük üretimi"
 ---
 
 ## Özellikler

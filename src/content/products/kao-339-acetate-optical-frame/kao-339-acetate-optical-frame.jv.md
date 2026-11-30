@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Retro Klasik KAO-339 | Supplier Kustom"
-seoDescription: "Frame optik retro asetat premium sing digawe kanggo branding kustom. Didesain nganggo asetat Mazzucchelli, MOQ 300 pcs, lan B2B OEM/ODM sing komprehensif."
-seoKeywords: "produsen frame optik asetat, kacamata asetat bisa disesuaikan, grosir frame optik retro, supplier kacamata label pribadi, pabrik frame optik Cina, kacamata asetat Mazzucchelli, produksi kacamata kustom, supplier kacamata kustom China"
+seoTitle: "Pabrikan OEM bingkai asetat kothak alus miturut pesenan | KAO-339"
+seoDescription: "Bingkai asetat kothak alus kanthi rim kandel lan pinggir ngisor bunder. Kembangna proporsi lan warna asetat kanggo program ODM; 300 pasang/model."
+seoKeywords: "pabrikan bingkai optik asetat Mazzucchelli, bingkai asetat kothak alus manut pesenan, bingkai kothak rim kandel OEM, bingkai asetat label pribadi, panyedhiya kacamata havana wangun kothak alus, kustomisasi ukuran bingkai asetat, pangembangan kacamata asetat kothak"
 ---
 
 ## Fitur

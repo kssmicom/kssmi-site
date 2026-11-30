@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-007 Gafas de Sol de Titanio de Lujo | Fabricante OEM Premium"
-seoDescription: "Eleve su cartera de gafas de marca privada con nuestras gafas de sol de titanio de lujo. Cuenta con galvanoplastia iónica premium y personalización OEM/ODM completa con un MOQ de 300."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de marca privada de lujo, gafas de sol OEM personalizadas, marcos de titanio a medida, fábrica de gafas premium china, proveedor de gafas de sol de moda boutique, gafas de sol de titanio al por mayor"
+seoTitle: "Fábrica de gafas de sol aviador de titanio de diseño marcado con doble puente | KJS-007"
+seoDescription: "Gafas de sol aviador cuadradas de doble puente en titanio, fabricadas bajo pedido como marca privada u OEM/ODM, con mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol aviador con puente doble, fábrica de gafas de sol aviador cuadradas, gafas de sol aviador personalizadas OEM, gafas de sol aviador de marca privada, fabricante de gafas de titanio de lujo, fabricante de gafas de sol OEM/ODM"
 ---
 
 ## Características

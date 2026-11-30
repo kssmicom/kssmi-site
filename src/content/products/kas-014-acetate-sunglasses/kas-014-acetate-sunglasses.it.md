@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato di Lusso KAS-014 | Fabbrica OEM Personalizzata"
-seoDescription: "Collabora con Kssmi, produttore leader di occhiali da sole in acetato di lusso KAS-014. Offriamo personalizzazione OEM/ODM completa con MOQ di 300 pezzi per marchi di moda globali."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali di lusso personalizzati OEM, fabbrica montature in acetato cinese, ingrosso occhiali da sole moda unisex, fornitore occhiali in acetato Mazzucchelli, produzione occhiali da sole su misura, private label occhiali premium, occhiali da sole in acetato personalizzabili"
+seoTitle: "Fabbrica OEM di occhiali da sole senza montatura in acetato Mazzucchelli | KAS-014"
+seoDescription: "Occhiali da sole senza montatura con aste in acetato Mazzucchelli per linee private label: scegli la lastra di acetato e la tonalità delle lenti. 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole senza montatura con aste in acetato OEM, fabbrica di occhiali da sole senza montatura private label, fornitore di occhiali da sole senza montatura su misura, sviluppo OEM di occhiali da sole senza montatura, occhiali da sole senza montatura in acetato ODM, produzione di occhiali da sole senza montatura"
 ---
 
 ## Caratteristiche

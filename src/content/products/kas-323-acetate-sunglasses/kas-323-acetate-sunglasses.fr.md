@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KAS-323 Unisexe en Acétate Premium | Usine"
-seoDescription: "Enrichissez votre portefeuille de marque propre avec les lunettes de soleil unisexe KAS-323. Acétate Mazzucchelli premium, MOQ de 300 pcs et support OEM/ODM complet de Chine."
-seoKeywords: "fabricant de lunettes de soleil en acétate premium, usine de lunettes OEM personnalisées, lunettes de marque propre de luxe Chine, vente en gros de lunettes de soleil en acétate unisexe, partenaire de production de lunettes sur mesure, fournisseur de montures en acétate Mazzucchelli, usine de lunettes chinoise pour designers, lunettes de soleil tendance personnalisables"
+seoTitle: "Usine de lunettes de soleil rectangulaires arrondies en acétate sur mesure | KAS-323"
+seoDescription: "Lunettes de soleil rectangulaires arrondies en acétate Mazzucchelli à branches fines, lignes marque privée OEM/ODM en rouge vif ou écaille. Minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil rectangulaires arrondies en acétate, usine de lunettes de soleil en acétate sur mesure, fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil arrondies marque privée, production de lunettes de soleil en acétate OEM ODM, lunettes de soleil rectangulaires arrondies sur mesure, développement OEM de lunettes de soleil en acétate"
 ---
 
 ## Caractéristiques

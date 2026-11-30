@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Frame Optik Asetat Retro Apik | Supplier Kustom"
-seoDescription: "Golek kacamata kustom? Frame optik asetat KAO-331 kita nggunakake asetat Mazzucchelli, JIMEI, JINYU, engsel kuwat, lan kustomisasi OEM/ODM lengkap. MOQ 300 pcs."
-seoKeywords: "frame optik asetat kustom, grosir kacamata kustom, produsen kacamata asetat premium, frame optik label pribadi, pabrik kacamata asetat China, kacamata retro kustomisasi, frame optik desainer butik, supplier frame asetat China"
+seoTitle: "Produsen frame persegi panjang kandel asetat miturut pesenan | KAO-331"
+seoDescription: "Frame optik persegi panjang kandel saka asetat Mazzucchelli warna ireng lan madu. Ngembangake proporsi kandel lan werna madu liwat OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik persegi panjang kandel asetat, frame kacamata asetat Mazzucchelli, produsen frame asetat miturut pesenan, frame optik label pribadi OEM, frame asetat ireng lan madu, pabrik kacamata asetat, pangembangan frame kandel"
 ---
 
 ## Fitur

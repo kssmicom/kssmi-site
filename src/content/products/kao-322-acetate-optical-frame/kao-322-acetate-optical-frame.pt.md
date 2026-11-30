@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato Clássica Retrô KAO-322 | Fabricante Personalizado"
-seoDescription: "Eleve sua marca própria com as armações ópticas de acetato premium KAO-322. Possui dobradiças de 4+3 barris e materiais Mazzucchelli. OEM/ODM completo e MOQ de 300."
-seoKeywords: "armações ópticas de acetato, óculos de moda, fabricante de óculos, fábrica chinesa de armações de acetato, óculos de marca própria de luxo, armações ópticas no atacado, produção de armações de acetato personalizadas, fornecedor de óculos sob medida"
+seoTitle: "Fábrica OEM de armações retangulares de acetato sob medida | KAO-322"
+seoDescription: "Armações ópticas retangulares oliva com linha superior reta de acetato Mazzucchelli. Adapte dimensões e colorações para programas OEM ou ODM; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações retangulares de acetato personalizadas, armações de acetato com testa reta OEM, fábrica de armações de grau de marca própria ODM, fornecedor de armações ópticas de acetato oliva, dimensões de armação de acetato personalizadas, desenvolvimento de óculos retangulares"
 ---
 
 ## Características

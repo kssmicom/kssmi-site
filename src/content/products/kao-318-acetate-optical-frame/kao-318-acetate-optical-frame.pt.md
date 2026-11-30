@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato Retrô Clássicas KAO-318 | Fábrica Custom"
-seoDescription: "Parceria com um fabricante líder para armações ópticas de acetato retrô clássicas KAO-318. Com acetato Mazzucchelli premium e dobradiças 4+3. OEM/ODM com MOQ de 300 pçs."
-seoKeywords: "fabricante de armações de acetato, armações ópticas personalizadas, designers de óculos boutique, óculos marca própria, fábrica de óculos China, armações de acetato sob medida, atacado de armações ópticas, fornecedor de óculos OEM ODM"
+seoTitle: "Fabricante OEM de armações geométricas de acetato sob medida | KAO-318"
+seoDescription: "Armações ópticas geométricas compactas em acetato Mazzucchelli, JIMEI ou JINYU; ajuste de medidas e cores para desenvolvimento OEM ou ODM, 300 pares/modelo."
+seoKeywords: "armações ópticas de acetato Mazzucchelli, fabricante de armações geométricas de acetato, armações ópticas geométricas de acetato OEM, armações pequenas de acetato de marca própria, fábrica de armações ópticas de acetato, armações de grau geométricas personalizadas, desenvolvimento ODM de óculos de acetato"
 ---
 
 ## Características

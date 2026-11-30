@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Gọng kính axetat tím khói | Nhà máy OEM"
-seoDescription: "Gọng kính quang học axetat Mazzucchelli tím khói có bản lề đinh tán 7 chấu. Tùy chỉnh kích thước và logo laser qua OEM/ODM; 300 cặp/mẫu, 100 cặp/màu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat tím khói, kính axetat Mazzucchelli OEM, gọng kính quang học với logo laser tùy chỉnh, nhà máy gọng kính quang học axetat Trung Quốc, gọng kính nhãn hiệu riêng cho thương hiệu boutique, bán buôn kính axetat unisex, sản xuất gọng kính quang học bản lề đinh tán, gọng kính quang học ODM tùy chỉnh kích thước"
+seoTitle: "Nhà sản xuất gọng kính axetat chữ nhật theo yêu cầu | KAO-301"
+seoDescription: "Gọng kính quang học chữ nhật cổ điển bằng axetat Mazzucchelli sọc với đường viền trên rõ nét. Điều chỉnh màu sắc và kích thước theo nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat chữ nhật theo yêu cầu, gọng kính axetat sọc, gọng kính quang học nhãn hiệu riêng, gọng axetat Mazzucchelli, gọng kính axetat OEM ODM, kính chữ nhật cổ điển, nhà sản xuất kính mắt theo yêu cầu"
 ---
 
 ## Đặc điểm

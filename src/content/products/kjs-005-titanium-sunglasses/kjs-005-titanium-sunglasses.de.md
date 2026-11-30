@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-005 Luxus-Titan-Sonnenbrille | OEM/ODM Großhandelslieferant"
-seoDescription: "Werten Sie Ihre Eigenmarken-Kollektion mit unseren Luxus-Titan-Sonnenbrillen in Luft- und Raumfahrtqualität auf. Wir bieten vollständige OEM/ODM-Maßanfertigung bei einem niedrigen MOQ von 300."
-seoKeywords: "hersteller von titan-sonnenbrillen, maßgeschneiderte oem luxus-brillen, titanrahmen im großhandel, chinesische premium-brillenfabrik, anbieter von maßgeschneiderten sonnenbrillen, eigenmarken-sonnenbrillen, anpassbare titan-brillen"
+seoTitle: "OEM-Fabrik für schlanke Titan-Cat-Eye-Sonnenbrillen nach Maß | KJS-005"
+seoDescription: "Schmale Cat-Eye-Fassung aus Titan mit passenden Bügeln, für Private-Label-Serien anpassbar, OEM- und ODM-Produktion ab 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, Lieferant schmaler Cat-Eye-Sonnenbrillen, Fabrik für individuell gefertigte Titanbrillen, Cat-Eye-Sonnenbrillen als Private Label, Hersteller von Sonnenbrillen für OEM/ODM, Sonnenbrillen mit vollständig aus Titan bestehender Fassung, Hersteller von Luxus-Sonnenbrillen aus Metall"
 ---
 
 ## Eigenschaften

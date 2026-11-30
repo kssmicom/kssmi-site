@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Cổ Điển Gọn Gàng KMO-233 | Xưởng Tùy Chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận kim loại KMO-233 có thể tùy chỉnh của chúng tôi. Axetat Mazzucchelli cao cấp, MOQ 300 và sản xuất B2B OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất gọng kính kim loại, xưởng sản xuất kính mắt axetat tùy chỉnh, gọng kính cận nhãn hiệu riêng xa xỉ, bán buôn kính kim loại Trung Quốc, sản xuất kính mắt theo yêu cầu, nhà cung cấp gọng kính cận Trung Quốc, OEM kính mắt thiết kế cao cấp, gọng kính cận có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất gọng kính tròn axetat Mazzucchelli | KMO-233"
+seoDescription: "Mặt trước tròn bằng axetat Mazzucchelli với càng kính kim loại vàng mảnh, hai phối màu. Chọn màu axetat và kích thước cho nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "gọng kính tròn axetat Mazzucchelli, nhà sản xuất gọng kính axetat theo yêu cầu, gọng kính quang học nhãn riêng, gọng kính quang học OEM ODM, nhà cung cấp gọng kính axetat Mazzucchelli, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính axetat kim loại"
 ---
 
 ## Đặc điểm

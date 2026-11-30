@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Uomo in Metallo KMS-134 Lusso | Partner di Produzione"
-seoDescription: "Collabora con un produttore personalizzato di prim'ordine per occhiali da sole in metallo di lusso KMS-134. Design a doppio ponte, MOQ 300 e servizio OEM/ODM completo."
-seoKeywords: "produttore occhiali da sole in metallo, occhiali in metallo personalizzati OEM, occhiali da sole di lusso private label, ingrosso montature in metallo Cina, fabbrica occhiali da sole uomo premium, produzione occhiali in metallo su misura, fornitore cinese occhiali da sole, occhiali da sole doppio ponte personalizzabili"
+seoTitle: "Produttore di occhiali da sole aviator quadrati in metallo su misura | KMS-134"
+seoDescription: "Lenti aviator quadrate in una montatura in metallo a doppio ponte; adatta larghezza, finitura e colore delle lenti per il private label. MOQ 300 paia/modello."
+seoKeywords: "occhiali da sole aviator quadrati in metallo, produttore di occhiali da sole aviator personalizzati, occhiali da sole aviator con doppio ponte OEM, occhiali da sole aviator in metallo private label, fabbrica di occhiali da sole aviator in metallo, produttore di occhiali da sole con lenti in nylon, produzione OEM ODM di occhiali da sole"
 ---
 
 ## Caratteristiche

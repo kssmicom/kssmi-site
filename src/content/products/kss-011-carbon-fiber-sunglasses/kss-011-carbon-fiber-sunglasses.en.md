@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Custom Carbon Fiber Sunglasses | OEM Supplier"
-seoDescription: "Premium aerospace-grade carbon fiber sunglasses from a Chinese export manufacturer with full OEM/ODM and private-label customization starting at 200 MOQ."
-seoKeywords: "carbon fiber sunglasses manufacturer, custom OEM sunglasses, private label eyewear China, wholesale carbon fiber frames, CNC eyewear factory, sports sunglasses OEM, luxury sunglasses supplier, export-quality sunglasses"
+seoTitle: "Custom Rectangular Carbon Fiber Sunglasses Manufacturer | KSS-011"
+seoDescription: "Rectangular carbon fiber sunglasses with a matte carbon weave front and nylon lenses; choose the lens tint and frame fit for OEM orders at 200 pairs/model."
+seoKeywords: "rectangular carbon fiber sunglasses, custom carbon fiber sunglasses manufacturer, matte carbon weave sunglasses factory, nylon lens sunglasses OEM, private label rectangular sunglasses, OEM ODM carbon fiber sunglasses development, full-rim carbon fiber sunglasses supplier"
 ---
 
 ## Technical Features

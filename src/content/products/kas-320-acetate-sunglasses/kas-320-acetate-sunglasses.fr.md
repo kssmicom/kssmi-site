@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate Unisexe KAS-320 | Fabricant sur Mesure"
-seoDescription: "Associez-vous à une usine de premier plan pour les lunettes de soleil en acétate KAS-320. Avec acétate Mazzucchelli premium et charnières à 4+3 barillets. OEM/ODM complet avec MOQ 300. Personnalisez dès aujourd'hui !"
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées, montures acétate Mazzucchelli, usine lunettes chinoise, lunettes de luxe marque blanche, fournisseur lunettes de soleil mode unisexe, production lunettes sur mesure, fabricant lunettes premium Chine"
+seoTitle: "Fabricant de lunettes de soleil panto en acétate sur mesure | KAS-320"
+seoDescription: "Lunettes de soleil panto rondes en acétate Mazzucchelli à double pont. Précisez les verres nylon pour la production OEM/ODM et en marque propre ; minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil panto en acétate, fabricant de lunettes de soleil en acétate sur mesure, usine de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rondes OEM ODM, lunettes de soleil en acétate marque privée, fournisseur de lunettes de soleil panto sur mesure, fabrication OEM de lunettes en acétate"
 ---
 
 ## Caractéristiques

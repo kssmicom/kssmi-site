@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-018 Montature Ottiche in Titanio di Lusso | Fabbrica Custom"
-seoDescription: "Migliora il tuo portfolio private label con le montature ottiche in titanio KTO-018 personalizzabili. Dotate di cerniere 4+3 e titanio aerospaziale per OEM con MOQ 300."
-seoKeywords: "produttore montature ottiche titanio, occhiali titanio custom OEM, montature ottiche lusso private label, fabbrica occhiali titanio cinese, montature titanio personalizzabili all'ingrosso, produzione occhiali su misura Cina, fornitore montature ottiche premium, partner marchio occhiali lusso"
+seoTitle: "Produttore di Montature ottiche tonde in titanio private label OEM | KTO-018"
+seoDescription: "Montature ottiche tonde in titanio in colori bicolore; adatta larghezza del cerchio e mix colori per produzione OEM e private label, minimo 300 paia/modello."
+seoKeywords: "montature ottiche tonde in titanio, produttore di montature ottiche in titanio su misura, montature ottiche in titanio a marchio privato, montature ottiche in titanio bicolore, sviluppo di montature ottiche OEM ODM, produttore di occhiali su misura, fabbrica di montature ottiche in titanio"
 ---
 
 ## Caratteristiche

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-331 Armação Óptica Retro Elegante em Acetato | Fornecedor Custom"
-seoDescription: "Procura óculos personalizados? As armações de acetato KAO-331 possuem acetato Mazzucchelli, JIMEI, JINYU, dobradiças robustas e personalização OEM/ODM completa. MOQ de 300 pçs."
-seoKeywords: "armações ópticas de acetato personalizadas, atacado de óculos personalizados, fabricante de óculos de acetato premium, armações ópticas de marca própria, fábrica de óculos de acetato na China, óculos retro personalizáveis, armações ópticas de designer boutique, fornecedor de armações de acetato da China"
+seoTitle: "Fabricante de armações marcantes retangulares de acetato sob medida | KAO-331"
+seoDescription: "Armações ópticas retangulares robustas de acetato Mazzucchelli, pretas e mel. Desenvolva proporções e tom mel em OEM/ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas retangulares robustas de acetato, armações de grau em acetato Mazzucchelli, fabricante de armações de acetato sob medida, armações ópticas de marca própria OEM, armações de acetato pretas e mel, fábrica de óculos de acetato, desenvolvimento de armações de perfil espesso"
 ---
 
 ## Características

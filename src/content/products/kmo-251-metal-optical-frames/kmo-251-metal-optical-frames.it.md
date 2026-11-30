@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Montature Ottiche in Metallo alla Moda | Partner di Produzione"
-seoDescription: "Eleva il tuo portfolio private label con le montature in metallo personalizzabili KMO-251. Offriamo produzione OEM/ODM premium per catene ottiche di lusso. 300 MOQ."
-seoKeywords: "produttore montature ottiche metallo, occhiali OEM personalizzati, montature private label lusso, ingrosso occhiali ottici, fabbrica occhiali cinese, montature metallo su misura, fornitore montature ottiche premium"
+seoTitle: "Produttore di Montature Metalliche Tonde a Blocchi di Colore su misura | KMO-251"
+seoDescription: "Montature metalliche tonde a blocchi di colore, cerchi segmentati e aste sottili. Adatta i colori dei segmenti al tuo marchio proprio; 300 paia/modello."
+seoKeywords: "montature ottiche metalliche tonde a blocchi di colore, produttore di montature ottiche metalliche personalizzate, montature metalliche a marchio proprio, occhialeria metallica OEM ODM, occhiali metallici con cerchi segmentati, produttore di occhialeria personalizzata, fabbrica di montature metalliche a blocchi di colore"
 ---
 
 ## Caratteristiche

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Klare Luxus-Acetat-Fassungen | Lieferant für Maßfassungen"
-seoDescription: "Handveredelte Mazzucchelli-Acetatfassungen mit 5-teiligen Scharnieren. OEM/ODM-Wunschmaße und individuelle Metalllogos; 300 Paar/Modell."
-seoKeywords: "Hersteller luxuriöser transparenter Acetat-Brillenfassungen, handveredelte OEM-Fassungen aus Mazzucchelli-Acetat, Korrektionsfassungen mit individuellem Metalllogo, Acetat-Brillenfassungszulieferer in China, Eigenmarken-Fassungen für Modehäuser, Großhandel für Brillenfassungen mit mehrteiligen Scharnieren, ODM-Brillenfassungen in individuellen Maßen, maßgefertigte Brillenfassungen für Einzelhandelsketten"
+seoTitle: "Hersteller von Flat-Top-Acetatbrillenfassungen nach Maß | KAO-015"
+seoDescription: "Rechteckige Flat-Top-Brillenfassungen aus Mazzucchelli-Acetat. Passen Sie den Kontrast zwischen Front und Bügeln für Private Label an; 300 Paar/Modell."
+seoKeywords: "Hersteller von Acetatfassungen nach Maß, Flat-Top-Acetatfassungen, rechteckige Brillenfassungen OEM, Private-Label-Acetatbrillen, Mazzucchelli-Acetatfassungen, Brillenhersteller nach Maß, optische Fassungen OEM ODM"
 ---
 
 ## Eigenschaften

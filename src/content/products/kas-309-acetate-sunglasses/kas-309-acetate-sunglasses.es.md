@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Retro Elegantes KAS-309 | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder de gafas de sol de acetato premium KAS-309. Marcos Mazzucchelli de alta calidad con 300 MOQ y soporte OEM/ODM completo."
-seoKeywords: "fabricante de gafas de sol de acetato, producción de gafas personalizadas China, gafas de sol al por mayor KAS-309, marcos de acetato Mazzucchelli premium, gafas de sol private label OEM, fábrica de gafas a medida, proveedor de gafas de sol China, gafas de acetato personalizables"
+seoTitle: "Fábrica OEM de gafas de sol ojo de gato de acetato Mazzucchelli | KAS-309"
+seoDescription: "Gafas de sol cat-eye angulares de acetato Mazzucchelli, fabricadas para marca propia con borde superior elevado y esquinas exteriores puntiagudas; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol ojo de gato de acetato, gafas de sol ojo de gato personalizadas OEM, fábrica de gafas de sol de acetato Mazzucchelli, gafas de sol ojo de gato de marca propia, proveedor de gafas de sol angulares ojo de gato de acetato, desarrollo de gafas de sol ojo de gato ODM, fabricante de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

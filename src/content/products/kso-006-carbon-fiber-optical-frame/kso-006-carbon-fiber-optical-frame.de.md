@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-006 Luxus-Kohlefaser-Brillenfassung | OEM & ODM Hersteller"
-seoDescription: "KSO-006 Luxus-Kohlefaser-Brillenfassung mit Premium-Metallbügeln. Führender chinesischer Brillendesigner und -hersteller für globale OEM/ODM-Aufträge ab 200 Stk."
-seoKeywords: "kohlefaser brillenfassungen hersteller, individuelle brillen OEM china, eigenmarken kohlefaser fassungen, luxus brillenfassungen fabrik, großhandel kohlefaser brillen, exportqualität brillenfassungen, brillen OEM ODM service china, B2B brillenfassungen lieferant"
+seoTitle: "Fabrik Runder Kohlefaser-Brillenfassungen als Private Label | KSO-006"
+seoDescription: "Runde Brillenfassungen aus Kohlefaser in Ebenholz-Optik mit blauen Metallbügeln; Oberfläche, Farbton und Passform entwickeln wir für ODM-Programme ab 200 Paar/Modell."
+seoKeywords: "individuelle Brillenfassungen aus Kohlefaser, Hersteller runder Kohlefaserfassungen, Fabrik für Brillen mit blauen Metallbügeln, Kohlefaserfassungen als Private Label, Fassungen mit Metallbügeln Lieferant, Kohlefaserbrillen OEM ODM, individuelle runde Brillenfassungen"
 ---
 
 ## Eigenschaften

@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Zarif Lüks Kadın Metal Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KMS-136 lüks kadın metal güneş gözlüğü tedarikçisi. Çift köprü tasarımı ve 2+1 menteşelere sahiptir. 300 adet MOQ ile tam OEM/ODM özelleştirme mevcuttur."
-seoKeywords: "lüks metal güneş gözlüğü üreticisi, özel kadın gözlük OEM, çift köprü metal çerçeve fabrikası, private label güneş gözlüğü Çin, ısmarlama gözlük üretimi, toptan moda güneş gözlüğü tedarikçisi, premium kadın gözlük markaları, özelleştirilebilir metal güneş gözlüğü fabrikası"
+seoTitle: "OEM büyük boy kelebek metal güneş gözlüğü üreticisi | KMS-136"
+seoDescription: "Çift köprü altında genişleyen büyük boy kelebek çerçeveler; çerçeve kenarının genişliğini ve lens rengini markanızın oranlarına uyarlayın. Minimum 300 çift/model."
+seoKeywords: "büyük boy kelebek metal güneş gözlüğü, özel üretim büyük boy güneş gözlüğü üreticisi, kelebek güneş gözlüğü OEM fabrikası, büyük boy güneş gözlüğü özel etiket, çift köprü kelebek güneş gözlüğü, OEM ODM büyük boy güneş gözlüğü üretimi, lüks kelebek güneş gözlüğü tedarikçisi"
 ---
 ## Teknik Özellikler
 - **Premium Metal Çerçeve:** Lüks gözlük koleksiyonları için sofistike, dayanıklı bir temel sağlayan yüksek dereceli metal yapı.

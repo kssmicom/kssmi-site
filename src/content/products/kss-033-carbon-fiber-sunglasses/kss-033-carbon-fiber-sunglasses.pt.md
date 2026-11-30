@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-033 Óculos de Sol de Luxo em Fibra de Carbono | Fabricante OEM"
-seoDescription: "Faça uma parceria com um fabricante chinês líder para os óculos de sol de luxo KSS-033 em fibra de carbono. Armações aeroespaciais de alta resistência com 200 MOQ e serviços OEM/ODM globais completos."
-seoKeywords: "fabricante de óculos de sol de fibra de carbono, óculos de sol OEM personalizados, óculos de marca própria China, armações de fibra de carbono no atacado, fornecedor de óculos de sol de luxo, fábrica de óculos de alta resistência"
+seoTitle: "Fábrica de Óculos de sol quadrados de frente plana em carbono sob medida | KSS-033"
+seoDescription: "Óculos de sol quadrados de frente plana em carbono; escolha acabamento fosco, brilhante ou carbono forjado e o ajuste para marca própria, 200 pares/modelo."
+seoKeywords: "óculos de sol quadrados de frente plana em carbono personalizados, fabricante de óculos de sol quadrados de frente plana em carbono, fábrica de óculos de sol em carbono, óculos de sol de frente plana de marca própria, fornecedor OEM/ODM de óculos de sol em carbono, desenvolvimento de óculos de sol em carbono forjado, fabricante de óculos de sol em carbono personalizados"
 ---
 
 ## Características

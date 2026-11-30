@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-106 Bold Fashion Acetate Sunglasses | Custom Factory Supplier"
-seoDescription: "Elevate your private label portfolio with KAS-106 bold acetate sunglasses. Premium Mazzucchelli hand-finished frames with 300 MOQ and full OEM customization."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, premium acetate frames China, Chinese eyewear factory, bold unisex sunglasses supplier, bespoke acetate frame production, eyewear designer manufacturing"
+seoTitle: "Custom Angular Acetate Sunglasses OEM Factory | KAS-106"
+seoDescription: "Angular sunglasses in Mazzucchelli or JIMEI acetate with nylon lenses; pair the frame colourway with custom lens colours through ODM. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses, angular acetate sunglasses manufacturer, bold acetate sunglasses OEM factory, custom acetate sunglasses supplier, private label acetate sunglasses ODM, nylon lens sunglasses development, acetate and lens color matching"
 ---
 
 ## Technical Features

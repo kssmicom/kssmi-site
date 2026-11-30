@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Bingkai Optik Logam Trendi | Rakan Kongsi Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik logam KMO-251 yang boleh disesuaikan. Kami menawarkan pengeluaran OEM/ODM premium untuk rangkaian optik mewah. 300 MOQ."
-seoKeywords: "pengilang bingkai optik logam, cermin mata OEM tersuai, bingkai label peribadi mewah, borong cermin mata optik, kilang cermin mata China, bingkai logam tempahan, pembekal bingkai optik premium"
+seoTitle: "Pengilang Bingkai Optik Logam Bulat Warna Blok Tersuai | KMO-251"
+seoDescription: "Bingkai optik logam bulat warna blok dengan rim bersegmen dan tangkai nipis. Ubah suai warna setiap segmen untuk label peribadi anda; 300 pasang/model."
+seoKeywords: "bingkai optik logam bulat warna blok, pengilang bingkai optik logam tersuai, bingkai logam label peribadi, cermin mata logam OEM ODM, bingkai logam rim bersegmen, pengilang cermin mata tersuai, kilang bingkai logam warna blok"
 ---
 
 ## Ciri-ciri Utama

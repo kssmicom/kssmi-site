@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Lunettes de Soleil en Titane Uniques | Partenaire de Production"
-seoDescription: "Associez-vous à un fabricant de premier plan de lunettes de soleil en titane de luxe. Offrant une personnalisation OEM/ODM complète pour les marques propres avec un MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil OEM personnalisées, lunettes de luxe marque de distributeur, montures en titane en gros, usine de lunettes en Chine, fournisseur de lunettes de soleil premium"
+seoTitle: "Usine de lunettes de soleil rondes en titane pour marque propre | KTS-021"
+seoDescription: "Développez des lunettes de soleil rondes fines en titane sous votre marque et sélectionnez les verres en nylon pour votre design ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil rondes en titane sur mesure, lunettes de soleil rondes en titane marque privée, production OEM de lunettes de soleil en titane, usine ODM de lunettes en titane, lunettes de soleil rondes en titane personnalisées, développement de lunettes en titane sur mesure"
 ---
 
 ## Caractéristiques

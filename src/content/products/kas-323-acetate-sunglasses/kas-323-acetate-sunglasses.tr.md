@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-323 Trend Unisex Premium Asetat Güneş Gözlüğü | Fabrika"
-seoDescription: "KAS-323 trend unisex asetat güneş gözlüğü ile özel marka portföyünüzü yükseltin. Premium Mazzucchelli asetat, 300 MOQ ve Çin'den tam OEM/ODM desteği."
-seoKeywords: "premium asetat güneş gözlüğü üreticisi, özel OEM gözlük fabrikası, lüks özel marka gözlük Çin, unisex asetat güneş gözlüğü toptan, ısmarlama gözlük üretim ortağı, Mazzucchelli asetat çerçeve tedarikçisi, tasarımcılar için Çin gözlük fabrikası, özelleştirilebilir trend güneş gözlüğü"
+seoTitle: "Özel üretim yuvarlatılmış dikdörtgen asetat güneş gözlüğü fabrikası | KAS-323"
+seoDescription: "İnce saplı, canlı kırmızı veya havana tonlarındaki yuvarlatılmış dikdörtgen Mazzucchelli asetat güneş gözlükleri, özel etiket OEM/ODM serileri olarak üretilir. Minimum 300 çift/model."
+seoKeywords: "yuvarlatılmış dikdörtgen asetat güneş gözlüğü, özel üretim asetat güneş gözlüğü fabrikası, Mazzucchelli asetat güneş gözlüğü üreticisi, yuvarlatılmış güneş gözlüğü özel etiket, asetat güneş gözlüğü OEM ODM üretimi, yuvarlatılmış dikdörtgen gözlük özel üretim, asetat güneş gözlüğü OEM geliştirme"
 ---
 
 ## Özellikler

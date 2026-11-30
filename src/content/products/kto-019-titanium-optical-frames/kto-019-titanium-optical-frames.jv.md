@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Frame Optik Titanium Unisex Mewah | Pabrik Kustom"
-seoDescription: "Frame optik titanium unisex premium sing dirancang kanggo kekiatan lan kenyamanan. Pabrik kita nawakake kustomisasi OEM/ODM lengkap kanti MOQ 300 pcs kanggo merek mewah."
-seoKeywords: "frame optik titanium, produsen kacamata kustom, kacamata label pribadi mewah, pabrik frame titanium OEM, produksi kacamata Cina, grosir frame optik, kustomisasi kacamata bespoke, pemasok kacamata merek premium"
+seoTitle: "Produsen Frame Optik Bunder Titanium Jembatan Dobel Kustom | KTO-019"
+seoDescription: "Frame optik bunder saka titanium kanthi jembatan dobel lan aksen warna ing bar ndhuwur; warna aksen lan finish bisa diatur kanggo label pribadi, wiwit 300 pasang/model."
+seoKeywords: "frame optik titanium kustom, produsen frame bunder titanium, pabrik frame titanium jembatan dobel, frame optik titanium label pribadi, pemasok frame titanium OEM/ODM, frame optik bunder kustom, produksi kacamata titanium kustom"
 ---
 
 ## Fitur

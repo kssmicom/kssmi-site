@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Sang Trọng KMO-227 | Nhà Bán Sỉ"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận axetat và kim loại KMO-227 có thể tùy chỉnh. Cấu trúc hybrid cao cấp, MOQ 300 và hỗ trợ OEM/ODM toàn diện."
-seoKeywords: "gọng kính cận axetat kim loại, nhà sản xuất kính mắt tùy chỉnh, bán sỉ gọng kính cận kim loại, xưởng kính mắt Trung Quốc, gọng kính cận OEM ODM, kính mắt nhãn hiệu riêng sang trọng, sản xuất kính mắt boutique cao cấp, gọng kính unisex tùy chỉnh"
+seoTitle: "Nhà sản xuất gọng kính cận vuông bo tròn axetat kim loại theo yêu cầu | KMO-227"
+seoDescription: "Gọng kính cận vuông bo tròn bằng axetat với càng kim loại mảnh, điều chỉnh theo yêu cầu nhãn riêng của bạn như mẫu phối vật liệu, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat kim loại, gọng kính vuông bo tròn OEM tùy chỉnh, gọng kính axetat kim loại nhãn riêng, nhà máy gọng kính axetat, nhà cung cấp gọng kính càng kim loại, phát triển gọng kính axetat ODM, nhà sản xuất gọng kính tùy chỉnh"
 ---
 
 ## Đặc điểm

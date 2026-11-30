@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Kính mát Titan thời trang xa xỉ độc đáo | Xưởng tùy chỉnh"
-seoDescription: "Hợp tác với xưởng KSSMI hàng đầu cho kính mát Titan cao cấp KTS-020. Hỗ trợ tùy chỉnh OEM/ODM đầy đủ cho các thương hiệu xa xỉ với MOQ 300 cái."
-seoKeywords: "nhà sản xuất kính mát titan, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, xưởng kính mắt titan Trung Quốc, nhà cung cấp kính mát cao cấp, gọng kính titan đặt làm, sản xuất kính mắt Trung Quốc, bán buôn kính mát xa xỉ"
+seoTitle: "Nhà sản xuất kính mát titan tròn OEM theo yêu cầu | KTS-020"
+seoDescription: "Kính mát titan tròn với vành và càng kính mảnh, unisex bằng titan cao cấp, sản xuất theo quy cách OEM với lựa chọn tròng nylon; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan tròn đặt riêng, kính mát titan nhãn hiệu riêng, nhà máy kính mát titan OEM, sản xuất kính titan ODM, kính mát titan tròn tùy chỉnh, nhà sản xuất kính titan"
 ---
 
 ## Đặc điểm

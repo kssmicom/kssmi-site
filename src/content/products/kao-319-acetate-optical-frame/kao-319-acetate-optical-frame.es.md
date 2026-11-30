@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-319 Monturas Ópticas de Acetato Clásico Retro | Fábrica Custom"
-seoDescription: "Monturas ópticas de acetato Mazzucchelli de alta calidad con bisagras de remache 4+3 barrel. Personalización OEM/ODM completa para casas de moda de lujo y diseñadores con MOQ 300."
-seoKeywords: "monturas ópticas de acetato Mazzucchelli, fabricante de gafas personalizadas, gafas de marca propia, producción de gafas en China, monturas personalizables, monturas ópticas OEM, diseñadores independientes de gafas, gafas de acetato a medida"
+seoTitle: "Fabricante de monturas panto de acetato personalizadas | KAO-319"
+seoDescription: "Monturas ópticas panto redondas en acetato Mazzucchelli, JIMEI o JINYU; adaptación de colores y medidas para fabricación de marca propia, 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, fabricante de monturas panto de acetato, monturas oftálmicas panto personalizadas OEM, monturas ópticas de acetato de marca propia, fábrica de monturas panto de acetato, medidas personalizadas para monturas de acetato, proveedor ODM de gafas de acetato"
 ---
 
 ## Características

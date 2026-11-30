@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-016 Lüks Metal & Asetat Optik Çerçeveler | Özel Fabrika"
-seoDescription: "KMO-016 hibrit metal ve asetat çerçevelerle gözlük koleksiyonunuzu geliştirin. 4+3 menteşeler ve renk bloklama özellikli. 300 MOQ ile özel OEM/ODM."
-seoKeywords: "metal asetat optik çerçeveler, özel optik çerçeveler, gözlük OEM üreticisi, Çin optik çerçeve fabrikası, özel marka gözlük markaları, toptan optik çerçeveler, özelleştirilebilir gözlük üretimi, hibrit metal çerçeveler toptan"
+seoTitle: "Metal ve Asetat Yuvarlak Optik Çerçeve ODM Üreticisi | KMO-016"
+seoDescription: "Renk bloklu asetat saplara sahip yuvarlak metal optik çerçeveler, OEM briefinize göre metal ve asetat hibrit tasarım olarak üretilir, minimum 300 çift/model."
+seoKeywords: "metal asetat optik çerçeve üreticisi, özel yuvarlak optik çerçeve OEM, özel etiket metal asetat çerçeve, metal asetat optik çerçeve fabrikası, yuvarlak metal çerçeve tedarikçisi, hibrit optik çerçeve geliştirme, özel gözlük çerçevesi üreticisi"
 ---
 ## Özellikler
 

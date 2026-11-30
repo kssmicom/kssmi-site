@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Gafas de Sol de Titanio de Lujo | Socio de Producción Premium"
-seoDescription: "Eleve su marca con gafas de sol de titanio ultraligeras y lentes de nylon tenaz. Personalización completa OEM/ODM disponible con MOQ de 300."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol OEM personalizadas, gafas de marca privada premium, monturas de titanio al por mayor, fábrica de gafas de lujo china, proveedor de gafas de sol a medida, producción de gafas premium, gafas de sol de titanio personalizables"
+seoTitle: "Fabricante OEM de Gafas de Sol Titanio con Ceja Ancha a medida | KJS-012"
+seoDescription: "Gafas de sol rectangulares de titanio con ceja ancha en gris pistola o plata; desarrollamos ancho de ceja y proporciones de lente para OEM, desde 300 pares/modelo."
+seoKeywords: "gafas de sol rectangulares de titanio con ceja, fabricante de gafas de sol con ceja, gafas de sol con ceja de marca privada OEM, desarrollo de gafas con ceja ancha, fábrica de gafas de sol de titanio con lentes de nailon, suministro de monturas de titanio con ceja, fabricación OEM de gafas de titanio"
 ---
 
 ## Características

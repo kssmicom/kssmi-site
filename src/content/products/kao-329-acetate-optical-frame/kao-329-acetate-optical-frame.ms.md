@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-329 Bingkai Optik Asetat Retro Klasik | Kilang Kustom"
-seoDescription: "Bekerjasama dengan pengeluar terkemuka untuk bingkai optik asetat kustom. Asetat Mazzucchelli mewah, engsel 3+2, dan penyesuaian OEM/ODM penuh. MOQ 300."
-seoKeywords: "bingkai optik asetat kustom, cermin mata asetat borong, pengeluar cermin mata kustom OEM, bingkai optik label peribadi, kilang cermin mata premium China, bingkai asetat boleh suai, cermin mata optik pereka khusus, pembekal bingkai asetat China"
+seoTitle: "Pengilang OEM Bingkai Mata Kucing Asetat Mazzucchelli | KAO-329"
+seoDescription: "Bingkai optik mata kucing lebar daripada asetat Mazzucchelli dengan garis atas terangkat. Sesuaikan siluet dan warna untuk label peribadi; 300 pasang/model."
+seoKeywords: "bingkai optik mata kucing asetat, pengilang cermin mata asetat Mazzucchelli, pengilang bingkai mata kucing tersuai, cermin mata asetat label peribadi ODM, bingkai asetat zaitun dan tortois, kilang cermin mata mata kucing, pembangunan bingkai mata kucing"
 ---
 
 ## Ciri-ciri Utama

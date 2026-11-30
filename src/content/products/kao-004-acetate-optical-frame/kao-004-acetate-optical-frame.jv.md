@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Frame Optik Asetat Bulus Unisex | Pabrik B2B"
-seoDescription: "Kanggo butik optik: frame asetat Mazzucchelli nganggo engsel 7 ruas lan lensa demo sing diganti lensa resep. Logo lan werna OEM/ODM wiwit 300 pasang/model."
-seoKeywords: "produsen frame asetat corak bulus unisex, frame optik asetat OEM siap dipasangi lensa resep, frame optik pesenan ing China, kacamata label pribadi kanggo toko konsep, grosir frame optik nganggo engsel akeh ruas, frame optik nganggo logo laser pesenan, produksi frame asetat Mazzucchelli, frame optik ODM kanthi werna pesenan"
+seoTitle: "Produsen Frame Optik Bunder Tipis Merek Dhewe | KAO-004"
+seoDescription: "Frame optik bunder tipis saka asetat Mazzucchelli, digawé nganggo merek sampeyan dhewe kanthi desain frame dicocogake karo ringkesan kabutuhan merek sampeyan; 300 pasang/model."
+seoKeywords: "produsen kacamata merek dhewe, frame optik bunder tipis, kacamata asetat Mazzucchelli, produsen frame kacamata pesenan, frame asetat bunder OEM, produksi frame merek dhewe, frame optik ODM, pemasok frame optik pesenan"
 ---
 
 ## Fitur

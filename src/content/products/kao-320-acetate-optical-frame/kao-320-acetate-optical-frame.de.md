@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-320 Retro-Luxus-Acetat-Brillenfassungen | Produktionspartner"
-seoDescription: "Partner eines führenden Herstellers für hochwertige Acetat-Brillenfassungen. Vollständiges OEM/ODM für Luxus-Eigenmarken mit einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Hersteller von Acetat-Brillenfassungen, maßgeschneiderte OEM-Brillenfassungen, Luxus-Eigenmarken-Brillen, chinesische Acetat-Brillenfabrik, Produktion für unabhängige Brillendesigner, maßgeschneiderter Acetat-Fassungs-Lieferant, modische Brillenfassungen Großhandel, China Brillen-Produktionspartner"
+seoTitle: "Hersteller zweifarbiger runder Acetatfassungen nach Maß | KAO-320"
+seoDescription: "Runde zweifarbige optische Fassungen aus Mazzucchelli-Acetat mit dunklem Oberteil und Havanna-Rändern. Oberteilfarbe und Maße für OEM anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, individuelle zweifarbige Acetatfassungen, runde optische Acetatfassungen OEM, optische Fassungen Private Label ODM, Lieferant Havanna-Acetat-Brillenfassungen, individuelle Maße für Acetatfassungen, Fabrik für Acetat-Brillenentwicklung"
 ---
 
 ## Eigenschaften

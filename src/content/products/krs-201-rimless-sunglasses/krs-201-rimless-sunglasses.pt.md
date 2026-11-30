@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Metal Rimless de Luxo KRS-201 | Fornecedor Atacadista"
-seoDescription: "Adquira óculos de sol de metal rimless KRS-201 premium de uma fábrica líder de exportação na China. Lentes de nylon de alto desempenho, MOQ de 300 e suporte total à marca OEM/ODM."
-seoKeywords: "fabricante de óculos de sol rimless, atacado de óculos de sol de metal, óculos OEM personalizados China, óculos rimless de marca própria, fábrica de óculos de sol de luxo, óculos de sol MOQ 300, fornecedor de óculos B2B, óculos com lentes de nylon OEM"
+seoTitle: "Fabricante de OEM óculos de sol retangulares sem armação sob medida | KRS-201"
+seoDescription: "Óculos de sol retangulares sem armação, com ponte fina dourada e lentes degradê em quatro tons. Desenvolva a sua própria gama de lentes para produção OEM, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de metal sem armação, óculos de sol retangulares sem armação, óculos de sol sem armação sob medida OEM, óculos de sol degradê de marca própria, fábrica de óculos de sol OEM ODM, fornecedor de óculos de sol de metal sob medida, desenvolvimento de óculos de metal sem armação"
 ---
 
 ## Características

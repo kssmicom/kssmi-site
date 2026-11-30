@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KRS-210 Luxe Rimless en Métal | Fournisseur en Gros"
-seoDescription: "Élevez votre portefeuille de marque propre avec les lunettes de soleil KRS-210 en métal rimless personnalisables. Service OEM/ODM complet, optique en nylon premium et MOQ bas de 300 pièces par modèle."
-seoKeywords: "fabricant lunettes soleil métal rimless, lunettes rimless en gros, production lunettes personnalisées, usine lunettes Chine, lunettes luxe marque propre, fournisseur montures métal sur mesure, lunettes soleil rimless OEM, production lunettes Chine"
+seoTitle: "Usine de Lunettes de Soleil en Métal Carrées sans Monture Marque Privée | KRS-210"
+seoDescription: "Lunettes de soleil carrées sans monture, branches métalliques fines et verres en nylon dégradé; teinte et chaussant développés pour votre marque privée, 300 paires/modèle."
+seoKeywords: "lunettes de soleil carrées sans monture sur mesure, usine de lunettes de soleil carrées en métal, lunettes de soleil carrées en marque privée, lunettes à branches métalliques fines, lunettes de soleil à verres en nylon dégradé, fabricant de lunettes de soleil OEM ODM, fournisseur de lunettes de soleil carrées en métal sur mesure"
 ---
 
 ## Caractéristiques

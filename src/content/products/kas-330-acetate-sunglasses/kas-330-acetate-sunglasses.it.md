@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Audaci Unisex in Acetato KAS-330 | Fabbrica Custom"
-seoDescription: "Collabora con un partner di produzione leader per gli occhiali audaci in acetato KAS-330. Qualità Mazzucchelli premium, personalizzazione OEM/ODM completa con MOQ di 300 unità."
-seoKeywords: "produttore occhiali acetato, occhiali custom OEM, eyewear luxury private label, montature acetato ingrosso, fabbrica occhiali acetato Cina, occhiali moda unisex OEM, produzione eyewear su misura, fornitore premium occhiali Cina"
+seoTitle: "Produttore di occhiali da sole quadrati in acetato dal design deciso su misura | KAS-330"
+seoDescription: "Occhiali da sole quadrati audaci in acetato Mazzucchelli, adattati con sviluppo ODM a tonalità e proporzioni della montatura, con 300 paia/modello."
+seoKeywords: "occhiali da sole audaci in acetato Mazzucchelli, occhiali da sole quadrati audaci su misura, produttore di occhiali da sole private label in acetato, fabbrica ODM di occhiali da sole audaci, lenti da sole in nylon su misura, fornitore OEM di occhialeria in acetato, sviluppo occhialeria in acetato OEM"
 ---
 
 ## Caratteristiche

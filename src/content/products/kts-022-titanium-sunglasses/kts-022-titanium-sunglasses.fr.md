@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Lunettes de Soleil Luxe en Titane | Fabricant sur Mesure"
-seoDescription: "Valorisez votre marque avec les lunettes de soleil en titane personnalisables KTS-022. Dotées de charnières 2+1 et de verres en nylon avec un MOQ de 300 pour les marques de distributeur."
-seoKeywords: "fabricant lunettes de soleil titane, lunettes de soleil OEM personnalisées, lunettes luxe marque de distributeur, usine chinoise lunettes titane, lunettes de soleil verres nylon personnalisables, partenaire production lunettes premium, montures titane gros Chine, lunettes de soleil designer personnalisées OEM"
+seoTitle: "Fabricant de Lunettes de Soleil Carrées aux Angles Arrondis en Titane sur mesure | KTS-022"
+seoDescription: "Lunettes de soleil carrées en titane, cercle et branche légers et fins, menées en développement ODM avec sélection de verres en nylon ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil carrées en titane sur mesure, lunettes de soleil en titane marque privée, usine OEM de lunettes de soleil en titane, production ODM de lunettes en titane, lunettes de soleil carrées en titane personnalisées, fabricant de lunettes en titane"
 ---
 
 ## Caractéristiques

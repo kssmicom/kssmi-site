@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-139 Kính mát kim loại thời trang xa xỉ | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm thương hiệu của bạn với kính mát kim loại xa xỉ KMS-139. Đỉnh cao với gọng kính cấp độ hàng không và bản lề thùng 2+1. MOQ 300 với hỗ trợ tùy chỉnh OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát kim loại, OEM kính mắt xa xỉ tùy chỉnh, nhà máy kính mắt cấp độ hàng không, kính mát kim loại nhãn hiệu riêng, đối tác sản xuất kính mắt Trung Quốc, nhà cung cấp kính thời trang theo yêu cầu, nhà thiết kế gọng kim loại cao cấp, bán buôn kính kim loại có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất kính mát kim loại vuông bo góc theo yêu cầu | KMS-139"
+seoDescription: "Kính mát kim loại vuông bo góc với cầu kim loại xoắn và tròng kính nylon; mặt trước và lớp mạ ion có thể điều chỉnh theo thương hiệu của bạn. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát, nhà sản xuất kính mát tùy chỉnh, nhà sản xuất kính mát nhãn hiệu riêng, kính mát kim loại tùy chỉnh, nhà máy kính mát vuông bo góc, sản xuất kính mắt OEM/ODM, nhà sản xuất kính mắt tùy chỉnh"
 ---
 
 ## Đặc điểm

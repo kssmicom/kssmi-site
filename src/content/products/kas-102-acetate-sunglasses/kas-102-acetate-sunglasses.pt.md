@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-102 Óculos de Sol de Acetato Premium Ousados | Fábrica Personalizada"
-seoDescription: "Parceria com um fabricante chinês de primeira linha para os óculos de sol de acetato ousados KAS-102. Personalização completa OEM/ODM com MOQ de 300 peças."
-seoKeywords: "fabricante óculos de sol acetato, óculos acetato personalizáveis, óculos de sol marca própria, fábrica óculos acetato China, fornecedor óculos moda premium"
+seoTitle: "Fábrica OEM de óculos de sol retangulares em acetato sob medida | KAS-102"
+seoDescription: "Óculos de sol retangulares em acetato com linha reta e lentes AC ou de náilon. Desenvolva tamanhos de marca própria e o tom das lentes neste modelo; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol retangulares em acetato, óculos de sol em acetato Mazzucchelli OEM, fábrica de óculos de sol retangulares sob medida, óculos de sol em acetato com linha superior reta, fornecedor de óculos de sol retangulares de marca própria, desenvolvimento ODM de óculos de sol retangulares grossos, desenvolvimento OEM ODM de óculos em acetato"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Cermin Mata Hitam Asetat Fesyen Trendi | Pembekal Pemborong"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat fesyen KAS-318 yang boleh disesuaikan. Bingkai Mazzucchelli premium, MOQ 300, dan fleksibiliti OEM/ODM sepenuhnya."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, cermin mata label peribadi mewah, bingkai asetat borong, kilang cermin mata China, cermin mata hitam fesyen OEM, pembekal cermin mata premium, pengeluaran cermin mata boleh suai"
+seoTitle: "Kilang OEM cermin mata hitam asetat geometri label peribadi | KAS-318"
+seoDescription: "Cermin mata hitam geometri daripada asetat Mazzucchelli. Bangunkan reka bentuk rim berfaset dan warna kanta untuk pengeluaran label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam geometri asetat, cermin mata hitam geometri asetat OEM tersuai, cermin mata hitam geometri asetat Mazzucchelli, kilang cermin mata hitam geometri label peribadi, pembangunan cermin mata hitam asetat OEM ODM, penyesuaian reka bentuk cermin mata hitam asetat, pembekal cermin mata asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

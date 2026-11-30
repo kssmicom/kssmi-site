@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-133 Luxuriöse Trendy Acetat-Sonnenbrillen | Maßhersteller"
-seoDescription: "Partner mit einer führenden chinesischen Acetat-Fabrik für die KAS-133 Luxus-Sonnenbrillen. Wir bieten volle OEM/ODM-Anpassung mit 300 MOQ für globale Designer."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Luxus Private Label Brillen, Großhandel Acetat-Rahmen, chinesische Brillenfabrik, trendige Unisex-Sonnenbrillen Lieferant, maßgeschneiderte Brillenproduktion, Brillenherstellung China"
+seoTitle: "Fabrik für schlanke rechteckige Acetat-Sonnenbrillen für Eigenmarken | KAS-133"
+seoDescription: "Schlanke rechteckige Sonnenbrillen aus Mazzucchelli-Acetat, entwickelt für OEM-Eigenmarkenlinien, mit Auswahl an Nylon-Gläsern und mindestens 300 Paar/Modell."
+seoKeywords: "Hersteller schlanker Acetat-Sonnenbrillen, individuelle rechteckige Sonnenbrillen OEM, Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Sonnenbrillen aus Mazzucchelli-Acetat, Lieferant schlanker Sonnenbrillen, OEM-Produktion von Acetat-Sonnenbrillen, Hersteller individueller Sonnenbrillen"
 ---
 
 ## Eigenschaften

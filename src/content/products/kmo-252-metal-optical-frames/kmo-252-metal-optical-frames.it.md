@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Metallo Unisex Lusso KMO-252 | Produttore su Misura"
-seoDescription: "Montature ottiche in metallo di lusso KMO-252 ad alte prestazioni con cerniere a molla e lenti in nylon. Personalizzazione OEM/ODM completa per marchi premium con MOQ 300."
-seoKeywords: "produttore montature ottiche metallo, occhiali OEM personalizzati, montature lusso private label, fabbrica occhiali metallo cinese, ingrosso montature ottiche unisex, fornitore occhiali premium, occhiali metallo personalizzabili, produzione occhiali su misura"
+seoTitle: "Fabbrica OEM di montature metalliche tonde sottili private label | KMO-252"
+seoDescription: "Montature metalliche tonde e sottili, con cerchio leggero e aste essenziali. Porta questa forma minimale in produzione OEM o ODM da 300 paia/modello."
+seoKeywords: "montature ottiche metalliche tonde sottili, produttore di montature ottiche metalliche personalizzate, montature ottiche a marchio proprio, montature da vista OEM ODM, fornitore di occhiali metallici tondi minimali, fabbrica di occhialeria personalizzata, fornitore di montature metalliche con cerchio sottile"
 ---
 
 ## Caratteristiche

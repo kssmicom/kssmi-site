@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato di Lusso KAS-133 | Produttore su Misura"
-seoDescription: "Collabora con una primaria fabbrica cinese di acetato per gli occhiali di lusso KAS-133. Offriamo personalizzazione OEM/ODM completa con MOQ di 300 pezzi per designer globali."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali lusso private label, montature acetato ingrosso, fabbrica occhiali cinese, fornitore occhiali sole unisex, produzione occhiali su misura, manifattura occhiali Cina"
+seoTitle: "Fabbrica di occhiali da sole rettangolari sottili in acetato private label | KAS-133"
+seoDescription: "Occhiali da sole rettangolari sottili in acetato Mazzucchelli, sviluppati per linee OEM a marchio privato, con scelta personalizzata di lenti in nylon e minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato sottili, occhiali da sole rettangolari personalizzati OEM, occhiali da sole in acetato a marchio privato, fabbrica di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole sottili, produzione OEM di occhiali da sole in acetato, produttore di occhiali da sole personalizzati"
 ---
 
 ## Caratteristiche

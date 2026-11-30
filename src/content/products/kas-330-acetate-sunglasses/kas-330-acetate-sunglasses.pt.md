@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Ousados Unissex em Acetato KAS-330 | Fábrica Custom"
-seoDescription: "Seja parceiro de um produtor líder para os óculos ousados em acetato KAS-330. Qualidade Mazzucchelli premium, personalização OEM/ODM completa com MOQ de 300 unidades."
-seoKeywords: "fabricante óculos acetato, óculos custom OEM, eyewear luxury private label, armações acetato atacado, fábrica óculos acetato China, óculos moda unissex OEM, produção eyewear sob medida, fornecedor premium óculos China"
+seoTitle: "Fabricante de óculos de sol quadrados de acetato de design marcante sob medida | KAS-330"
+seoDescription: "Óculos de sol quadrados ousados em acetato Mazzucchelli, adaptados por desenvolvimento ODM à sua cor e proporções da armação, com 300 pares/modelo."
+seoKeywords: "óculos de sol ousados de acetato Mazzucchelli, óculos de sol quadrados ousados personalizados, fabricante de óculos de sol de acetato marca própria, fábrica ODM de óculos de sol ousados, lentes de sol de náilon personalizadas, fornecedor OEM de óculos de acetato, desenvolvimento OEM de óculos de acetato"
 ---
 
 ## Características

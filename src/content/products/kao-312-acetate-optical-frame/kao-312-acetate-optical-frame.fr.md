@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Monture Optique en Acétate Luxury Rétro | Partenaire de Production"
-seoDescription: "Améliorez votre portefeuille de marque de distributeur avec la monture optique en acétate KAO-312. Acétate Mazzucchelli personnalisé, MOQ 300 et support complet de marquage OEM/ODM."
-seoKeywords: "acétate Mazzucchelli, montures optiques en acétate, fabricant de lunettes, usine de lunettes Chine, maisons de mode de luxe, lunettes de marque de distributeur, montures optiques personnalisables, lunettes en acétate rétro"
+seoTitle: "Fabricant de Marque Privée : Montures Optiques Épaisses en Acétate | KAO-312"
+seoDescription: "Montures optiques carrées à bord épais en acétate Mazzucchelli, à ligne supérieure marquée. Développez coloris Havana et néon et tailles en OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, montures carrées épaisses en acétate, fabricant de montures en acétate sur mesure, montures marque privée ODM, usine de lunettes en acétate OEM, fournisseur de montures en acétate havane, développement de montures en acétate au style marqué"
 ---
 
 ## Caractéristiques

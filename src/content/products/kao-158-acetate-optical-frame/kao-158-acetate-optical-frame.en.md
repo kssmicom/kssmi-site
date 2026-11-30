@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Unisex Acetate Optical Frames | Wholesale Factory"
-seoDescription: "Launch unisex Mazzucchelli acetate optical frames in black, red or green with 5-barrel rivet hinges. OEM/ODM colors and embossed logos; 300 pairs/model."
-seoKeywords: "unisex acetate optical frames manufacturer, OEM black Mazzucchelli acetate frames, China custom color optical eyewear, private label optical frames for boutiques, wholesale red and green acetate frames, custom embossed logo optical frames, 5-barrel hinge acetate eyewear, luxury optical chain frame supplier"
+seoTitle: "Custom Thick-Rim Acetate Eyeglass Frames Manufacturer | KAO-158"
+seoDescription: "Thick-rim rectangular optical frames in translucent Mazzucchelli acetate. Adapt the bold front proportions for private-label OEM production; 300 pairs/model."
+seoKeywords: "thick rim acetate optical frames, custom eyewear manufacturer, OEM ODM optical frames, private label acetate eyewear, Mazzucchelli acetate frames, bold rectangular eyeglass frames, custom acetate frames manufacturer"
 ---
 
 ## Technical Features

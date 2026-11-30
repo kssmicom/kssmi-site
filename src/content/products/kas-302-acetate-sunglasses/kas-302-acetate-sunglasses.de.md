@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Kühne Unisex Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit der kühnen KAS-302 Unisex-Acetat-Sonnenbrille. Premium-Mazzucchelli-Material und OEM/ODM-Anpassung ab 300 Stück MOQ."
-seoKeywords: "Acetat-Sonnenbrille, Unisex-Sonnenbrille, Brillenhersteller, Brillenfabrik China, Luxusmodemarken, Eigenmarken-Brillen, maßgeschneiderte Brillenproduktion, OEM-Sonnenbrillenlieferant"
+seoTitle: "OEM-Fabrik für markante ovale Sonnenbrillen aus Mazzucchelli-Acetat | KAS-302"
+seoDescription: "Markante ovale Sonnenbrillen mit erhöhter Oberkante aus Mazzucchelli-Acetat. Unisex-Passform und Nylonglas-Tönung für Eigenmarken anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller ovaler Acetat-Sonnenbrillen nach Maß, unisex Acetat-Sonnenbrillen OEM ODM, Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Mazzucchelli-Acetat-Sonnenbrillen, Lieferant breiter ovaler Acetat-Sonnenbrillen, breite Acetat-Sonnenbrillen OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

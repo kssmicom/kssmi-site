@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Frame Optik Asetat Gradien Biru | Pabrik Pesenan"
-seoDescription: "Frame optik asetat Mazzucchelli gradien biru lan ungu nganggo engsel 3 ruas lan ukuran 50-19-145 mm. Ukuran lan logo logam OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat gradien, frame optik OEM biru lan ungu, kacamata asetat Mazzucchelli pesenan ing China, frame label pribadi kanggo desainer mode, grosir frame optik ungu bening, kacamata asetat nganggo logo logam pesenan, frame optik OEM nganggo engsel akeh ruas, pemasok frame optik asetat kanggo butik"
+seoTitle: "Produsen OEM Frame Optik Kothak Asetat | KAO-157"
+seoDescription: "Bingkai optik kothak kanthi garis ndhuwur lurus lan ngarep asetat gradasi. Atur gradasi warna lan ukuran kanggo produksi OEM; 300 pasang/model."
+seoKeywords: "frame optik kothak asetat, produsen kacamata pesenan, frame optik OEM ODM, kacamata asetat merek dhewe, frame asetat Mazzucchelli, produsen frame kothak, frame asetat gradasi"
 ---
 
 ## Fitur

@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Einzigartige Titan-Sonnenbrillen | Produktionspartner"
-seoDescription: "Arbeiten Sie mit einem führenden Hersteller für Luxus-Titan-Sonnenbrillen zusammen. Wir bieten volle OEM/ODM-Individualisierung für Eigenmarken mit einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Hersteller Titan-Sonnenbrillen, maßgeschneiderte OEM-Sonnenbrillen, Luxus-Eigenmarken-Brillen, Titanrahmen Großhandel, Brillenfabrik China, Premium-Sonnenbrillen-Lieferant"
+seoTitle: "Fabrik für runde Titan-Sonnenbrillen für Eigenmarken | KTS-021"
+seoDescription: "Schlanke runde Titan-Sonnenbrillen für Ihre Eigenmarke entwickeln und Nylongläser passend zu Ihrem Design auswählen; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller von Titan-Sonnenbrillen, runde Titan-Sonnenbrillen nach Maß, runde Titan-Sonnenbrillen Private Label, OEM-Fertigung von Titan-Sonnenbrillen, ODM-Fabrik für Titan-Brillen, individuelle runde Titan-Sonnenbrillen, Entwicklung individueller Titan-Brillen"
 ---
 
 ## Eigenschaften

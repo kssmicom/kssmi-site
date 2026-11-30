@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-017 Cermin Mata Hitam Titanium Mewah | Pengeluar OEM Premium"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata titanium gred aeroangkasa. Lensa nilon dan penyesuaian OEM/ODM penuh (300 MOQ)."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata OEM tersuai, cermin mata label peribadi mewah, bingkai titanium, kilang cermin mata premium china"
+seoTitle: "Pengilang cermin mata hitam titanium geometri label peribadi | KJS-017"
+seoDescription: "Cermin mata hitam titanium dengan kanta segi empat tepat bersudut. Hasilkan model berlabel peribadi dan sesuaikan kesesuaian serta kemasan bingkai untuk OEM; minimum 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium geometri, cermin mata hitam geometri tersuai OEM, cermin mata geometri label peribadi, kilang bingkai titanium geometri, pembangunan cermin mata hitam titanium segi empat tepat, pengeluaran cermin mata hitam geometri OEM/ODM, pembekal cermin mata hitam geometri mewah"
 ---
 
 ## Ciri-ciri Utama

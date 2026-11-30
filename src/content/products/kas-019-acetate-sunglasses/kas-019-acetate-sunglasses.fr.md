@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe en Acétate KAS-019 | Fournisseur en Gros"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil de luxe en acétate KAS-019. Dotées d'un acétate Mazzucchelli de qualité supérieure et d'un MOQ de 300 pièces avec personnalisation OEM/ODM complète."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de luxe marque de distributeur, usine de lunettes en acétate Chine, montures en acétate sur mesure, fournisseur de lunettes de soleil haut de gamme, lunettes de soleil unisexes personnalisables, production de lunettes Chine"
+seoTitle: "Usine OEM de lunettes de soleil rondes en acétate Mazzucchelli | KAS-019"
+seoDescription: "Lunettes de soleil rondes en acétate à face épaisse Mazzucchelli et verres en nylon. Développez la couleur d’acétate et la teinte des verres pour l’OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil rondes en acétate Mazzucchelli, lunettes de soleil rondes en acétate sur mesure, lunettes de soleil rondes en acétate OEM, fournisseur de lunettes de soleil rondes en marque propre, usine de lunettes de soleil rondes à monture épaisse, développement ODM de lunettes de soleil rondes, fabricant de lunettes en acétate sur mesure"
 ---
 
 ## Caractéristiques

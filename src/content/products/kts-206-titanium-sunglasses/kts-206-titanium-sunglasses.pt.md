@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Titânio KTS-206 Únicos | Fabricante sob Medida"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol de titânio KTS-206 usinados em CNC. Armações premium de grau aeroespacial com suporte completo de fabricação OEM/ODM a 300 MOQ."
-seoKeywords: "fabricante óculos de sol titânio, óculos luxo marca própria, fábrica óculos personalizados OEM, produção óculos chinesa, armações titânio sob medida, fornecedor óculos premium, atacado óculos titânio, óculos luxo personalizáveis"
+seoTitle: "Fabricante de Óculos de sol hexagonais em titânio sem aro OEM sob medida | KTS-206"
+seoDescription: "Óculos de sol hexagonais em titânio sem aro, com ponte fina e lentes de náilon. Desenvolva o acabamento e a escolha das lentes em OEM/ODM, a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol de titânio sem aro, fabricante de óculos de sol sem aro personalizados, óculos hexagonais sem aro OEM, fábrica de óculos de sol de marca própria, desenvolvimento de óculos sem aro ODM, fornecedor de óculos de sol de titânio"
 ---
 ## Características
 

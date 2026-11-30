@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-019 Kacamata Hitam Asetat Mewah lan Gaya | Supplier Grosir"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat mewah KAS-019. Nampilake asetat Mazzucchelli premium lan 300 MOQ kanthi kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, eyewear label pribadi mewah, pabrik eyewear asetat Cina, frame asetat pesanan, supplier kacamata hitam premium, kacamata hitam unisex sing bisa dikustomisasi, produksi eyewear Cina"
+seoTitle: "Pabrik OEM Kacamata Hitam Bunder Asetat Mazzucchelli | KAS-019"
+seoDescription: "Kacamata hitam bunder asetat kanthi ngarep Mazzucchelli kandel lan lensa nilon. Werna asetat lan werna lensa bisa dikembangake kanggo OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam bunder asetat Mazzucchelli, kacamata hitam bunder asetat pesenan, kacamata hitam bunder asetat OEM, pemasok kacamata hitam bunder label pribadi, pabrik kacamata hitam bunder rangka kandel, pangembangan ODM kacamata hitam bunder, produsen kacamata asetat pesenan"
 ---
 
 ## Fitur

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 Occhiali da Sole Audaci Vintage Unisex | Fabbrica Custom"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole in acetato audaci e vintage KAS-112. Montature premium Mazzucchelli, 300 MOQ. Fabbrica esperta OEM/ODM."
-seoKeywords: "produttore occhiali acetato, occhiali sole OEM personalizzati, occhiali luxury private label, montature acetato ingrosso, fabbrica occhiali cinese, occhiali acetato personalizzabili, fornitore eyewear premium, produzione occhiali Cina"
+seoTitle: "Fabbrica OEM di occhiali da sole rettangolari arrotondati in acetato su misura | KAS-112"
+seoDescription: "Occhiali da sole rettangolari arrotondati havana in acetato Mazzucchelli, JIMEI o JINYU. Adattate misure del frontale e tinta delle lenti per OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole su misura, occhiali da sole in acetato OEM ODM, occhiali da sole in acetato private label, produttore di occhiali da sole in acetato Mazzucchelli, fabbrica di occhiali da sole rettangolari in acetato, fornitore di occhiali da sole in acetato havana, occhiali da sole in acetato su misura OEM"
 ---
 
 ## Caratteristiche

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-005 Armações Ópticas de Titânio de Luxo | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com armações ópticas de luxo personalizáveis em titânio e acetato. Suporte total OEM/ODM com MOQ 300 para marcas globais."
-seoKeywords: "fabricante de armações ópticas de titânio, óculos personalizados de acetato e titânio, armações ópticas de marca própria de luxo, atacado de óculos de luxo China, produção de armações ópticas sob medida, fábrica de óculos OEM China, fornecedor de armações ópticas premium, armações de titânio personalizáveis"
+seoTitle: "OEM Fabricante de Armações quadradas flat-top sob medida em acetato e titânio | KTO-005"
+seoDescription: "Armações ópticas quadradas flat-top em acetato e titânio com frente texturizada; desenvolva a geometria da frente e a mistura de cores para OEM a partir de 300 pares/modelo."
+seoKeywords: "armações ópticas quadradas flat-top em titânio, fabricante de armações em acetato e titânio sob medida, armações ópticas quadradas de marca própria, desenvolvimento de armações ópticas OEM ODM, fornecedor de armações ópticas em acetato e titânio, fabricante de óculos sob medida, fábrica de armações ópticas de acetato"
 ---
 
 ## Características

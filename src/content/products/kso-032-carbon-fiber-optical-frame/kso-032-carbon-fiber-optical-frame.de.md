@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-032 Luxus-Kohlefaser-Brillenrahmen | OEM-Hersteller"
-seoDescription: "Partner mit einem führenden chinesischen Hersteller für KSO-032 Luxus-Kohlefaser- und Titan-Brillenrahmen. Vollständige OEM/ODM-Dienste mit 200er MOQ für Eigenmarken."
-seoKeywords: "kohlefaser brillenrahmen hersteller, individuelle OEM brille China, eigenmarken kohlefaser rahmen, großhandel luxus optische brillen, titan kohlefaser brillen fabrik, ODM brillen großhandel lieferant, export-qualität optische rahmen, B2B kohlefaser brille China"
+seoTitle: "OEM-Hersteller runder Carbonfaser-Brillenfassungen | KSO-032"
+seoDescription: "Runde Brillenfassungen aus Carbonfaser mit Titanbügeln. Passform und Finish für Private Label anpassbar, OEM/ODM-Fertigung ab 200 Paar/Modell."
+seoKeywords: "Brillenfassungen aus Carbonfaser, runde Brillen aus Carbonfaser, individuelle runde Brillen, Carbonfaser-Brillenfassungen Private Label, OEM-Hersteller von Carbonfaser-Brillenfassungen, ODM-Fabrik für Brillenfassungen, Lieferant von Carbon-Titan-Brillen"
 ---
 
 ## Eigenschaften

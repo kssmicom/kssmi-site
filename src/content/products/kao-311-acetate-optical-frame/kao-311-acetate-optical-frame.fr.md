@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique en Acétate de Luxe Rétro KAO-311 | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec les montures optiques en acétate de luxe rétro KAO-311. Avec acétate Mazzucchelli et charnières 4+3 barillets. MOQ 300 OEM."
-seoKeywords: "fabricant de montures optiques en acétate, lunettes OEM personnalisées, montures de marque de distributeur de luxe, lunettes optiques en acétate sur mesure, usine de lunettes en Chine, fournisseur de lunettes haut de gamme, montures en acétate en gros, production optique chinoise"
+seoTitle: "Fabricant de montures cat-eye en acétate sur mesure | KAO-311"
+seoDescription: "Montures optiques œil-de-chat en acétate Mazzucchelli à ligne supérieure relevée aux angles extérieurs. Adaptez coloris et largeurs en OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, montures œil-de-chat en acétate, fabricant de montures œil-de-chat personnalisées, montures en acétate marque privée ODM, usine de lunettes en acétate, fournisseur OEM de montures œil-de-chat, développement de coloris pour montures œil-de-chat"
 ---
 
 ## Caractéristiques

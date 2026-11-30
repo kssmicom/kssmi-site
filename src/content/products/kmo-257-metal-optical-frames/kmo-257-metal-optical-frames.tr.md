@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-257 Lüks Moda Metal Optik Çerçeveler | Üretim Ortağı"
-seoDescription: "İyon kaplama kaplamalı premium asetat ve metal hibrit çerçeveler. Gözlük markaları için 300 MOQ ile tam OEM/ODM kişiselleştirme mevcuttur."
-seoKeywords: "metal optik çerçeveler, hibrit asetat metal çerçeveler, özel gözlük üreticisi, toptan optik çerçeve Çin, OEM ODM gözlük üretimi, premium marka gözlük tedarikçisi, özelleştirilebilir metal çerçeveler, Çin gözlük fabrikası"
+seoTitle: "OEM Üretici Kaş Detaylı Oval Asetat Optik Çerçeve | KMO-257"
+seoDescription: "OEM: Oval çerçeveler asetat kaş detayı ve ince metal halka ile üretilir; kaplumbağa ve yeşil tonları seçin veya kalıbı uyarlayın, minimum 300 çift/model."
+seoKeywords: "özel üretim oval asetat optik çerçeve üreticisi, asetat kaş detaylı optik çerçeve, metal halkalı oval çerçeve fabrikası, özel etiket oval çerçeve, OEM ODM optik çerçeve tedarikçisi, kaplumbağa desenli asetat optik çerçeve, özel üretim asetat metal çerçeve"
 ---
 
 ## Özellikler

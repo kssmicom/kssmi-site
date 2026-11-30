@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-318 Retro Classic Acetate Optical Frames | Custom Factory"
-seoDescription: "Partner with a premier manufacturer for KAO-318 Retro Classic Acetate Optical Frames. Features premium Mazzucchelli acetate & 4+3 hinges. OEM/ODM with 300 PCS MOQ."
-seoKeywords: "acetate frames manufacturer, custom optical frames, boutique eyewear designers, private label eyewear, China eyewear factory, customized acetate frames, wholesale optical frames, OEM ODM eyewear supplier"
+seoTitle: "Custom Geometric Acetate Frames OEM Manufacturer | KAO-318"
+seoDescription: "Compact geometric acetate optical frames in Mazzucchelli, JIMEI or JINYU acetate; adjust sizing and colourways for OEM or ODM development at 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, geometric acetate frames manufacturer, geometric acetate optical frames OEM, private label small acetate frames, China acetate optical frames factory, custom geometric eyeglass frames, ODM acetate eyewear development"
 ---
 
 ## Technical Features

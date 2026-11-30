@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal Unissex de Luxo KMO-253 | Fornecedor Atacadista"
-seoDescription: "Parceria com uma fábrica de óculos chinesa líder para produzir armações ópticas de metal de luxo sob medida. Oferecemos personalização completa OEM e ODM a partir de 300 MOQ."
-seoKeywords: "fábrica de armações ópticas de metal, óculos OEM personalizados, óculos de luxo sob medida, armações de metal no atacado, fabricante chinês de óculos, óculos de marca própria premium, produção de armações ópticas personalizadas"
+seoTitle: "Fábrica de Armações Ópticas Metálicas Redondas Bicolor sob medida | KMO-253"
+seoDescription: "Armações metálicas redondas bicolor: frente azul-marinho, hastes laranja e aro plano texturizado. Desenvolva acabamento e cores em OEM com mínimo de 300 pares/modelo."
+seoKeywords: "armações ópticas metálicas redondas bicolor, fabricante de armações metálicas personalizadas, armações ópticas metálicas de marca própria, armações ópticas metálicas OEM ODM, óculos redondos de aro plano, fábrica de armações ópticas personalizadas, fornecedor de armações metálicas redondas"
 ---
 ## Características
 - **Construção em Metal Premium:** Armação e hastes de metal de alta qualidade que proporcionam integridade estrutural e uma estética de luxo refinada.

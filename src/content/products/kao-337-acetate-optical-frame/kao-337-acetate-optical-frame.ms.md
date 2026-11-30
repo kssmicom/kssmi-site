@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro KAO-337 | Pembekal Borong B2B"
-seoDescription: "Bekerjasama dengan kilang terkemuka untuk bingkai optik retro asetat premium Mazzucchelli. Menampilkan engsel rivet stabil tersuai, MOQ 300 unit, dan perkhidmatan OEM/ODM penuh."
-seoKeywords: "pengilang bingkai optik asetat, bingkai optik OEM tersuai, kacamata label peribadi mewah, bingkai asetat borong, kilang kacamata Cina, bingkai optik boleh suai, pembekal kacamata premium, pengeluaran kacamata China"
+seoTitle: "Pengeluar bingkai optik asetat segi empat dua tona tersuai | KAO-337"
+seoDescription: "Bingkai asetat segi empat dua tona dengan rim atas rata bertingkat, dibuat untuk pesanan OEM dan label peribadi. Sesuaikan gabungan warna dan lebar bingkai; 300 pasang/model."
+seoKeywords: "pengeluar bingkai optik asetat Mazzucchelli, bingkai asetat segi empat dua tona atas pesanan, bingkai segi empat hadapan bertingkat OEM, bingkai ODM label peribadi, pembekal bingkai asetat berjalur, penyesuaian ukuran bingkai asetat, kilang pembangunan cermin mata segi empat dua tona"
 ---
 
 ## Ciri-ciri Utama

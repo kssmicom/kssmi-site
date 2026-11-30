@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Titanio KTO-025 | Fábrica Personalizada"
-seoDescription: "Eleve su colección de lujo con las monturas de titanio premium KTO-025. Durabilidad de grado aeroespacial, bisagras de 3 barriles y producción completa OEM/ODM con MOQ 300."
-seoKeywords: "fabricante monturas ópticas titanio, gafas OEM China, monturas marca propia lujo, proveedor gafas boutique al por mayor, producción gafas titanio a medida, fábrica monturas ópticas alta gama"
+seoTitle: "Fabricante de Monturas Ópticas Redondas en Titanio a medida | KTO-025"
+seoDescription: "Monturas ópticas redondas de titanio con aro y patilla ligeros, adaptadas a sus necesidades de ajuste y talla antes de la producción de marca privada, desde 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de titanio, monturas ópticas redondas de titanio a medida, monturas redondas de titanio de marca privada, monturas oftálmicas de titanio OEM, fábrica de gafas de titanio, gafas oftálmicas redondas de titanio ODM, monturas ópticas de titanio a medida"
 ---
 
 ## Características

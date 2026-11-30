@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Unisex Fesyen KAS-315 | Pengilang Dibuat Khas"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat KAS-315 yang boleh disesuaikan. Menampilkan asetat Mazzucchelli premium dan 300 MOQ untuk OEM/ODM jenama mewah."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai China, cermin mata label peribadi mewah, bingkai asetat borong, kilang cermin mata premium China, pengeluaran cermin mata hitam dibuat khas, cermin mata fesyen boleh disesuaikan, pembekal cermin mata pereka bebas"
+seoTitle: "Pengeluar Cermin Mata Hitam Segi Empat Asetat Label Peribadi | KAS-315"
+seoDescription: "Cermin mata hitam segi empat asetat, bahagian atas rata daripada asetat Mazzucchelli, JIMEI atau JINYU. Siluet dan warna asetat boleh disesuaikan untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam segi empat asetat, cermin mata hitam segi empat asetat label peribadi, cermin mata hitam asetat Mazzucchelli OEM, cermin mata hitam asetat bahagian atas rata tersuai, kilang cermin mata hitam asetat OEM ODM, penyesuaian reka bentuk cermin mata hitam asetat, pembekal cermin mata asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

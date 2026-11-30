@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique en Acétate Classique Rétro KAO-322 | Fabricant sur Mesure"
-seoDescription: "Valorisez votre marque de distributeur avec les montures optiques en acétate haut de gamme KAO-322. Dotées de charnières à 4+3 barillets et de matériaux Mazzucchelli. Service OEM/ODM complet et MOQ de 300."
-seoKeywords: "montures optiques en acétate, lunettes de mode, fabricant de lunettes, usine chinoise de montures en acétate, lunettes de marque de distributeur de luxe, montures optiques en gros, production de montures en acétate personnalisées, fournisseur de lunettes sur mesure"
+seoTitle: "Usine OEM de montures rectangulaires en acétate sur mesure | KAO-322"
+seoDescription: "Montures optiques rectangulaires olive à front plat en acétate Mazzucchelli. Adaptez dimensions et coloris pour des programmes OEM ou ODM ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures rectangulaires en acétate personnalisées, montures en acétate à front plat OEM, usine de montures de vue en marque privée ODM, fournisseur de montures optiques en acétate olive, dimensions de monture en acétate personnalisées, développement de lunettes rectangulaires"
 ---
 
 ## Caractéristiques

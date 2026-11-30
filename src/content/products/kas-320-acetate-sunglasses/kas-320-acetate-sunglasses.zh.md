@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 时尚中性板材太阳镜 | 专属制造商"
-seoDescription: "与领先工厂合作生产 KAS-320 板材太阳镜。采用优质 马祖凯利 板材和 4+3 齿铰链。提供完整 OEM/ODM 服务，300 件起订。立即开启定制！"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 马祖凯利 板材镜框, 中国眼镜工厂, 奢侈品私有品牌眼镜, 中性时尚太阳镜供应商, 定制眼镜生产, 中国优质眼镜制造商"
+seoTitle: "定制圆形Panto板材太阳镜制造商 | KAS-320"
+seoDescription: "采用Mazzucchelli（马祖凯利）板材的圆形Panto太阳镜，配双梁造型。按OEM/ODM与自有品牌生产需求指定尼龙镜片；300付/款起订。"
+seoKeywords: "圆形Panto板材太阳镜, 板材太阳镜定制制造商, 马祖凯利板材太阳镜工厂, 圆框太阳镜OEM ODM, 板材太阳镜自有品牌, 定制Panto太阳镜供应商, 板材眼镜OEM制造"
 ---
 
 ## 特点

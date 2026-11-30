@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Mavi Degrade Asetat Optik Çerçeveler | Özel Fabrika"
-seoDescription: "Mavi ve mor degrade Mazzucchelli asetat optik çerçeveler 3 boğumlu menteşeleri 50-19-145 mm ölçülerle birleştirir. OEM/ODM özel ölçüler ve metal logolar; 300 çift/model."
-seoKeywords: "degrade asetat optik çerçeve üreticisi, mavi ve mor OEM optik çerçeveler, Çin özel Mazzucchelli asetat gözlükler, moda tasarımcıları için özel markalı çerçeveler, şeffaf mor optik çerçeve toptan satışı, özel metal logolu asetat gözlükler, çok boğumlu menteşeli OEM optik çerçeveler, butikler için asetat optik çerçeve tedarikçisi"
+seoTitle: "Kare Asetat Optik Çerçeve OEM Üreticisi | KAO-157"
+seoDescription: "Düz üst hatlı ve degrade asetat ön çerçeveli kare optik çerçeveler. Renk geçişini ve ölçüleri OEM üretimi için uyarlayın; 300 çift/model."
+seoKeywords: "kare asetat optik çerçeveler, siparişe özel gözlük üreticisi, OEM ODM optik çerçeveler, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, kare optik çerçeve üreticisi, degrade asetat çerçeveler"
 ---
 
 ## Özellikler

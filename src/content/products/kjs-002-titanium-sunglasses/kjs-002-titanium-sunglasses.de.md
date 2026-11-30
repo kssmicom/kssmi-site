@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-002 Luxus-Acetat-Titan-Sonnenbrille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit anpassbaren Luxus-Acetat- und Titan-Sonnenbrillen. Premium-Hybrid-Design, maßgeschneiderte Glasoptionen und 300 Stück MOQ."
-seoKeywords: "Hersteller von Acetat-Titan-Sonnenbrillen, Lieferant für kundenspezifische OEM-Sonnenbrillen, Luxus-Eigenmarken-Brillen, chinesische Premium-Sonnenbrillenfabrik, anpassbare Acetat-Brillen, Großhandel mit Luxus-Titan-Sonnenbrillen, maßgeschneiderte Brillenproduktion China"
+seoTitle: "Hersteller quadratischer Acetat-Titan-Sonnenbrillen nach Maß | KJS-002"
+seoDescription: "Quadratische Sonnenbrillen mit Acetatfront, Titanbügeln und Nylonlinsen; wir verfeinern Fassung und Farbauswahl für Private Label, ab 300 Paar/Modell."
+seoKeywords: "quadratische Acetat-Titan-Sonnenbrillen, Hersteller quadratischer Sonnenbrillen nach Maß, OEM für Private-Label-Sonnenbrillen mit Titanbügeln, ODM-Entwicklung quadratischer Sonnenbrillen, Fabrik für Acetat-Titan-Sonnenbrillen mit Nylonlinsen, Beschaffung quadratischer Acetat-Titan-Fassungen, Fertigung hybrider Brillen nach Maß"
 ---
 
 ## Eigenschaften

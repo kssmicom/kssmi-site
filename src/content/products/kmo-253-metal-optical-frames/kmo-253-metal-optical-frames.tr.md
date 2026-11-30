@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-253 Lüks Unisex Metal Optik Çerçeveler | Toptan Tedarikçi"
-seoDescription: "Ismarlama lüks metal optik çerçeveler üretmek için önde gelen bir Çinli gözlük fabrikasıyla ortaklık kurun. 300 MOQ'dan başlayan tam OEM ve ODM özelleştirme sunuyoruz."
-seoKeywords: "metal optik çerçeve fabrikası, özel OEM gözlük, ısmarlama lüks gözlük, toptan metal çerçeveler, Çinli gözlük üreticisi, premium özel marka gözlük, özelleştirilmiş optik çerçeve üretimi"
+seoTitle: "Özel üretim İki Renkli Yuvarlak Metal Optik Çerçeve Fabrikası | KMO-253"
+seoDescription: "İki renkli yuvarlak metal çerçeveler: lacivert ön, turuncu sap kolları ve dokulu düz halka. Kaplama ve renkleri OEM ile minimum 300 çift/modelde geliştirin."
+seoKeywords: "iki renkli yuvarlak metal optik çerçeveler, özel metal çerçeve üreticisi, özel etiket metal optik çerçeveler, OEM ODM metal optik çerçeveler, düz halkalı yuvarlak gözlükler, özel optik çerçeve fabrikası, yuvarlak metal gözlük çerçevesi tedarikçisi"
 ---
 ## Özellikler
 - **Premium Metal Yapı:** Yapısal bütünlük ve rafine, lüks bir estetik sağlayan yüksek kaliteli metal çerçeve ve saplar.

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Metal Rimless de Lujo KRS-203 | Fabricante OEM y ODM"
-seoDescription: "Asóciese con una fábrica china profesional para las gafas de sol sin montura de metal premium KRS-203. MOQ de 300 para marca propia OEM/ODM y lentes de nailon personalizadas."
-seoKeywords: "fabricante de gafas de sol de metal sin montura, producción de gafas premium KRS-203, gafas de marca propia China, venta al por mayor de gafas de sol rimless, gafas de sol con lentes de nailon personalizadas, proveedor de gafas con bisagra de resorte, fábrica de gafas B2B China, fábrica de gafas de lujo para exportación"
+seoTitle: "Fábrica de OEM de gafas de sol de metal sin montura octogonales a medida | KRS-203"
+seoDescription: "Gafas de sol octogonales sin montura con patillas de metal premium y lentes de nailon, con tinte de lente y materiales de marca privada en series OEM, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol sin montura octogonales, gafas de sol de metal personalizadas OEM, fábrica de gafas de sol de marca privada, proveedor ODM de gafas sin montura, fabricante de gafas de sol con lentes de nailon, desarrollo de tintes de lentes personalizados, fabricante de gafas de sol personalizadas"
 ---
 
 ## Características

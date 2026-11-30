@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique de Luxe en Fibre de Carbone KSO-226 | Fabricant OEM"
-seoDescription: "Sourcez des montures optiques de luxe en fibre de carbone KSO-226 avec un grain d'acajou unique auprès d'un fabricant chinois de premier plan. Personnalisation OEM/ODM évolutive avec un MOQ de 200."
-seoKeywords: "fabricant de montures optiques en fibre de carbone, lunettes en fibre de carbone personnalisées KSO-226, vente en gros de montures optiques Chine, lunettes en fibre de carbone marque de distributeur, fournisseur OEM de lunettes de luxe, montures en fibre de carbone grain acajou, usine de montures optiques B2B, lunettes en fibre de carbone ODM"
+seoTitle: "Usine de OEM montures optiques carrées en fibre de carbone | KSO-226"
+seoDescription: "Montures optiques carrées aux angles arrondis en fibre de carbone, finition acajou et branches en titane ; fixez motif et taille pour l'ODM, minimum 200 paires/modèle."
+seoKeywords: "montures optiques carrées en fibre de carbone, fabricant de montures carrées en fibre de carbone, montures en fibre de carbone veinées acajou, montures optiques carrées à branches en titane, montures optiques carrées marque privée, développement de montures en fibre de carbone OEM ODM, montures carrées aux angles arrondis sur mesure"
 ---
 
 ## Caractéristiques

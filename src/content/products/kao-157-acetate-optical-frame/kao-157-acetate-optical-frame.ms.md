@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Bingkai Optik Asetat Biru Gradien | Kilang Tersuai"
-seoDescription: "Bingkai optik asetat Mazzucchelli biru dan ungu gradien menggabungkan engsel 3 ruas dengan saiz 50-19-145 mm. Saiz dan logo logam OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat gradien, bingkai optik OEM biru dan ungu, cermin mata asetat Mazzucchelli tersuai di China, bingkai label peribadi untuk pereka fesyen, borong bingkai optik ungu jernih, cermin mata asetat dengan logo logam tersuai, bingkai optik OEM dengan engsel berbilang ruas, pembekal bingkai optik asetat untuk butik"
+seoTitle: "Pengeluar OEM Bingkai Optik Segi Empat Asetat | KAO-157"
+seoDescription: "Bingkai optik segi empat dengan garis atas lurus dan hadapan asetat bergradasi. Sesuaikan gradasi warna dan dimensi untuk pengeluaran OEM; 300 pasang/model."
+seoKeywords: "bingkai optik segi empat asetat, pengeluar cermin mata tersuai, bingkai optik OEM ODM, cermin mata asetat jenama sendiri, bingkai asetat Mazzucchelli, pengeluar bingkai segi empat, bingkai asetat bergradasi"
 ---
 
 ## Ciri-ciri Utama

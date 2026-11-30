@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Cermin Mata Hitam Logam Fesyen Mewah | Pengilang Tersuai"
-seoDescription: "Tingkatkan portfolio kacamata anda dengan cermin mata hitam logam premium KMS-229. Penyaduran ion canggih dan reka bentuk ergonomik. 300 MOQ dengan perkhidmatan tersuai OEM/ODM penuh."
-seoKeywords: "cermin mata hitam logam premium, pengilang kacamata tersuai, kilang cermin mata hitam China, jenama kacamata mewah, bingkai logam borong, pengeluaran kacamata tersuai, cermin mata fesyen, pereka bebas"
+seoTitle: "Pengeluar cermin mata hitam logam heksagon ODM tersuai | KMS-229"
+seoDescription: "Cermin mata hitam logam heksagon dengan bingkai bersudut dan kanta nilon. Sesuaikan bahagian depan heksagon, kemasan dan kanta untuk label peribadi. 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam, pengeluar cermin mata hitam tersuai, pengeluar cermin mata hitam label peribadi, pengeluar cermin mata hitam heksagon, cermin mata hitam logam tersuai, pengeluar cermin mata hitam mewah, pembuatan cermin mata OEM/ODM"
 ---
 
 ## Ciri-ciri Utama

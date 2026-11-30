@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-208 Fashion Rimless Metall-Sonnenbrille | Großhandel Lieferant"
-seoDescription: "Partner eines führenden chinesischen Herstellers für die Rimless Metall-Sonnenbrille KRS-208. Premium OEM/ODM Individualisierung und 300 Stk MOQ für B2B-Marken."
-seoKeywords: "Rimless Sonnenbrille Hersteller, maßgeschneiderte Metall-Sonnenbrille OEM, Großhandel Rimless Brillen China, Luxusbrillen Fabrik, Private Label Metallrahmen, ODM Brillenlieferant, Exportqualität Rimless Brillen, B2B Brillenhersteller"
+seoTitle: "OEM/ODM-Hersteller randloser Metall-Sonnenbrillen nach Maß | KRS-208"
+seoDescription: "Randlose weich-rechteckige Sonnenbrillen aus Premium-Metall mit Nylongläsern, gefertigt als Private-Label-ODM mit eigenen Glasverläufen, mindestens 300 Paar/Modell."
+seoKeywords: "Hersteller randloser Sonnenbrillen aus Metall, individuelle Sonnenbrillen aus Metall OEM, Hersteller von Private-Label-Sonnenbrillen, ODM-Lieferant randloser Brillen, Hersteller von Sonnenbrillen mit Nylongläsern, Entwicklung von Glasverläufen, Fabrik individueller Sonnenbrillen"
 ---
 
 ## Eigenschaften

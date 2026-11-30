@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Audaci in Acetato KAS-126 | Produttore Personalizzato"
-seoDescription: "Collabora con un produttore leader per occhiali da sole audaci in acetato. Con acetato Mazzucchelli e cerniere 3+2, offriamo OEM/ODM con un MOQ minimo di 300 pz."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali private label lusso, fornitore montature acetato cinese, fabbrica occhiali da sole su misura, occhiali moda all'ingrosso, partner produzione marchi premium, occhiali da sole unisex personalizzabili"
+seoTitle: "Fabbrica OEM di occhiali da sole rettangolari in acetato dai contorni morbidi su misura | KAS-126"
+seoDescription: "Occhiali da sole rettangolari dai contorni morbidi e montatura spessa in acetato Mazzucchelli o JIMEI; adattate il profilo profondo per produzione OEM private label. 300 paia/modello."
+seoKeywords: "occhiali da sole rettangolari in acetato Mazzucchelli, occhiali da sole rettangolari in acetato dai contorni morbidi, produttore di occhiali da sole in acetato con montatura spessa, fabbrica OEM di occhiali da sole in acetato su misura, produttore di occhiali da sole in acetato private label, sviluppo del profilo della montatura in acetato, occhiali da sole con lenti in nylon OEM"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Lunettes de Soleil en Acétate Tendances | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec les lunettes de soleil de luxe en acétate KAS-142 personnalisables. Avec acétate Mazzucchelli et MOQ de 300 pour les marques de mode mondiales."
-seoKeywords: "lunettes de soleil en acétate, fabricant de lunettes de mode, usine de lunettes en Chine, maisons de mode de luxe, montures en acétate personnalisables, lunettes de soleil en gros, production de lunettes OEM ODM"
+seoTitle: "Usine OEM de lunettes de soleil rectangulaires en acétate sur mesure | KAS-142"
+seoDescription: "Lunettes de soleil rectangulaires en acétate Mazzucchelli, développées pour une fabrication OEM et en marque privée, avec choix personnalisé de verres en nylon et 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil rectangulaires en acétate, lunettes de soleil en acétate personnalisées OEM, usine de lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes de soleil en marque privée, production OEM de lunettes de soleil, fournisseur de montures en acétate, fabricant de lunettes de soleil personnalisées"
 ---
 
 ## Caractéristiques

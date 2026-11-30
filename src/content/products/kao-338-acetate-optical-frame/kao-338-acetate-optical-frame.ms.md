@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Bingkai Optik Asetat Mewah Retro | Pembekal Tersuai"
-seoDescription: "Tingkatkan portfolio cermin mata mewah anda dengan bingkai optik asetat Mazzucchelli yang boleh disesuaikan. Kami menawarkan pembuatan OEM/ODM pakar dengan MOQ 300 yang boleh diakses."
-seoKeywords: "pengeluar bingkai optik asetat, kilang cermin mata oem tersuai, cermin mata jenama peribadi mewah, borong bingkai asetat premium, pengeluaran cermin mata china"
+seoTitle: "Kilang OEM Bingkai Asetat Bulat Jambatan Lubang Kunci Tersuai | KAO-338"
+seoDescription: "Bingkai asetat bulat lebar dengan jambatan lubang kunci dan rim havana. Sesuaikan ukuran dan warna untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar bingkai optik asetat Mazzucchelli, bingkai asetat bulat jambatan lubang kunci atas pesanan, bingkai optik bulat asetat OEM, bingkai ODM label peribadi, pembekal bingkai asetat havana, penyesuaian ukuran bingkai asetat, kilang pembangunan cermin mata bulat jambatan lubang kunci"
 ---
 
 ## Ciri-ciri Utama

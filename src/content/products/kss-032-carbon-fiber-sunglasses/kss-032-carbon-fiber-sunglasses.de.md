@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-032 Luxus-Carbonfaser-Sonnenbrille | OEM-Fabrik"
-seoDescription: "Partner mit einem führenden chinesischen Export-Hersteller für KSS-032 Luxus-Carbonfaser-Sonnenbrillen. Wir bieten volle OEM/ODM-Individualisierung mit 200 MOQ für globale Marken."
-seoKeywords: "Carbonfaser-Sonnenbrille Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Eigenmarken-Brillen China, Carbonfaser-Rahmen Großhandel, Luxus-Sonnenbrillen-Lieferant, CNC-Brillenfabrik, Export-Qualität, B2B-Brillenindividualisierung"
+seoTitle: "Hersteller quadratischer Carbonfaser-Sonnenbrillen OEM/ODM | KSS-032"
+seoDescription: "Quadratische Navigator-Sonnenbrillen aus Carbonfaser mit Doppelsteg; legen Sie Webung und Sitz für die OEM/ODM-Fertigung fest, ab 200 Paar/Modell."
+seoKeywords: "quadratische Sonnenbrillen aus Carbonfaser nach Maß, quadratische Sonnenbrillen mit Doppelsteg aus Carbonfaser, Hersteller von Sonnenbrillen aus Carbonfaser, quadratische Private-Label-Sonnenbrillen, Carbonbrillen OEM/ODM, OEM-Fabrik für Sonnenbrillen aus Carbonfaser, Navigator Lieferant quadratischer Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

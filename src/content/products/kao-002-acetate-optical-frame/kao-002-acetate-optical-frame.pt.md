@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Armações de acetato tartaruga | Fornecedor atacadista"
-seoDescription: "Armações de acetato Mazzucchelli, dobradiças rebitadas de 7 segmentos e plaquetas integradas. Almas de cobre e logos a laser a pedido OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato tartaruga, armações ópticas OEM com dobradiças, óculos personalizados de acetato Mazzucchelli na China, armações ópticas prontas para lentes de grau no atacado, armações de marca própria para casas de moda, armações ópticas com almas de fio de cobre personalizadas, fornecedor de óculos de acetato para boutiques, produção ODM de armações ópticas de acetato"
+seoTitle: "Armações ópticas cat-eye Mazzucchelli de marca própria | KAO-002"
+seoDescription: "Armações ópticas cat-eye de marca própria em acetato Mazzucchelli. Adapte o desenho elevado e o ajuste à sua marca com fabricação OEM/ODM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de marca própria, armações ópticas cat-eye sob medida, óculos em acetato Mazzucchelli, armações cat-eye OEM, desenvolvimento de armações ópticas ODM, armações de óculos de marca própria, fabricante de óculos de acetato sob medida, fábrica de armações cat-eye"
 ---
 
 ## Características

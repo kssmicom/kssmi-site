@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Gafas de Sol de Titanio de Lujo Únicas | Socio de Producción"
-seoDescription: "Eleve su marca de gafas con las gafas de sol de titanio premium KTS-212. Con bisagras de barril 2+1 duraderas y lentes de nailon con soporte completo OEM/ODM 300 MOQ."
-seoKeywords: "fabricante de gafas de sol de titanio, proveedor de gafas OEM personalizadas, marcos de titanio de lujo al por mayor, fábrica de gafas de titanio en China, gafas de sol de lujo personalizables, producción de gafas premium China, gafas de sol de diseño a medida OEM, gafas de titanio de marca propia"
+seoTitle: "Fabricante de gafas de sol de titanio con pantalla envolvente a medida | KTS-212"
+seoDescription: "Gafas de sol envolventes con patillas de titanio y pantalla de nailon de una pieza. Desarrolle contorno y tinte de la pantalla mediante ODM; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol envolventes de una pieza personalizadas, gafas de sol de titanio de marca propia, fabricante ODM de gafas de sol envolventes, fábrica OEM de gafas de sol de titanio, desarrollo de gafas de sol de titanio personalizadas, proveedor de gafas de sol de titanio"
 ---
 
 ## Características

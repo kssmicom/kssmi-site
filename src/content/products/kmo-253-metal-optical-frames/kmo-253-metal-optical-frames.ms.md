@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Unisex Mewah KMO-253 | Pembekal Borong"
-seoDescription: "Bekerjasama dengan kilang kacamata terkemuka di China untuk menghasilkan bingkai optik logam mewah tersuai. Kami menyediakan penyesuaian OEM dan ODM penuh bermula dari 300 MOQ."
-seoKeywords: "kilang bingkai optik logam, kacamata OEM tersuai, kacamata mewah tempahan, bingkai logam borong, pengeluar kacamata China, kacamata label peribadi premium, pengeluaran bingkai optik tersuai"
+seoTitle: "Kilang Bingkai Optik Logam Bulat Dua Warna tersuai | KMO-253"
+seoDescription: "Bingkai optik logam bulat dua warna: hadapan navy, tangkai oren dan rim rata bertekstur. Bangunkan kemasan dan warna di bawah OEM dengan minimum 300 pasang/model."
+seoKeywords: "bingkai optik logam bulat dua warna, pengilang bingkai logam tersuai, bingkai optik logam label peribadi, bingkai optik logam OEM ODM, cermin mata bulat rim rata, kilang bingkai optik tersuai, pembekal bingkai logam bulat"
 ---
 ## Ciri-ciri Utama
 - **Binaan Logam Premium:** Bingkai dan temple logam berkualiti tinggi yang memberikan integriti struktur dan estetika mewah yang halus.

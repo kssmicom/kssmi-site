@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Gọng kính axetat vân đồi mồi | Nhà cung cấp bán buôn"
-seoDescription: "Gọng kính quang học axetat Mazzucchelli có bản lề đinh tán 7 chấu và đệm mũi liền. Tùy chỉnh lõi đồng và logo laser qua OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat vân đồi mồi, gọng kính quang học OEM bản lề nhiều chấu, kính axetat Mazzucchelli tùy chỉnh tại Trung Quốc, bán buôn gọng kính quang học lắp được tròng theo đơn, gọng kính nhãn hiệu riêng cho nhà thời trang, gọng kính quang học với lõi dây đồng tùy chỉnh, nhà cung cấp kính axetat cho cửa hàng boutique, sản xuất gọng kính quang học axetat ODM"
+seoTitle: "Gọng kính quang học mắt mèo Mazzucchelli thương hiệu riêng | KAO-002"
+seoDescription: "Gọng kính quang học mắt mèo axetat Mazzucchelli thương hiệu riêng. Điều chỉnh dáng xếch và độ vừa vặn theo thương hiệu qua sản xuất OEM/ODM; 300 cặp/mẫu thiết kế."
+seoKeywords: "nhà sản xuất kính mắt thương hiệu riêng, gọng kính quang học mắt mèo theo yêu cầu, kính axetat Mazzucchelli, gọng mắt mèo OEM, phát triển gọng kính quang học ODM, gọng kính thương hiệu riêng, nhà sản xuất kính axetat theo yêu cầu, nhà máy gọng kính mắt mèo"
 ---
 
 ## Đặc điểm

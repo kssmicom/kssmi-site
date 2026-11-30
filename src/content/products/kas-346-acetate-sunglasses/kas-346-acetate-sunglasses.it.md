@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Unisex KAS-346 | Produttore Su Misura"
-seoDescription: "Collabora con un produttore leader per occhiali da sole in acetato Mazzucchelli KAS-346. Offriamo personalizzazione OEM/ODM completa con MOQ 300."
-seoKeywords: "produttore occhiali da sole acetato, occhiali sole OEM personalizzati, occhiali private label lusso, montature acetato ingrosso, fabbrica occhiali cina, occhiali sole su misura OEM, fornitore occhiali premium, produzione eyewear cina"
+seoTitle: "Produttore Occhiali da Sole Quadrati in Acetato Mazzucchelli | KAS-346"
+seoDescription: "Occhiali da sole quadrati massicci in acetato Mazzucchelli, JIMEI o JINYU; adattiamo profilo a fronte retta e colore per il private label. 300 paia/modello."
+seoKeywords: "occhiali da sole quadrati in acetato Mazzucchelli, produttore di occhiali da sole in acetato quadrati su misura, occhiali da sole quadrati private label OEM, sviluppo ODM di occhiali da sole in acetato, fabbrica di occhiali da sole con lenti in nylon, fornitore di montature da sole in acetato, produzione di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche

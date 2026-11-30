@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Kính Mát Axetat Sang Trọng Thể Thao | Đối Tác Sản Xuất"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát axetat sang trọng thể thao. Gọng Mazzucchelli cao cấp với MOQ 300 và hỗ trợ OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, sản xuất kính mắt tùy chỉnh, kính mắt nhãn hiệu riêng sang trọng, nhà máy gọng axetat Trung Quốc, bán buôn kính mắt thiết kế, sản xuất kính mát theo yêu cầu, nhà cung cấp kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát axetat hình chữ nhật đặt riêng | KAS-131"
+seoDescription: "Kính mát axetat Mazzucchelli hình chữ nhật đậm cá tính, phát triển cho nhãn hiệu riêng, với lựa chọn tròng nylon và tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat, kính mát hình chữ nhật đặt riêng, kính mát axetat Mazzucchelli, nhà sản xuất kính mát nhãn hiệu riêng, nhà máy kính mát axetat OEM, nhà cung cấp kính mát axetat hình chữ nhật, phát triển kính mát đặt riêng"
 ---
 
 ## Đặc điểm

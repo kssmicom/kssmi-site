@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Fesyen Trend KAS-314 | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat KAS-314 yang boleh disesuaikan. Binaan Mazzucchelli premium dengan MOQ 300 dan sokongan OEM/ODM penuh."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, cermin mata label peribadi mewah, bingkai asetat borong, kilang cermin mata China, pembekal cermin mata hitam premium, pengeluaran cermin mata boleh disesuaikan, pengilang cermin mata China"
+seoTitle: "Pengeluar OEM Cermin Mata Hitam Aviator Asetat Tersuai | KAS-314"
+seoDescription: "Cermin mata hitam aviator lebar dengan jambatan berganda daripada Mazzucchelli. Bar atas dan ton kanta boleh dibangunkan untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam aviator asetat, cermin mata hitam jambatan berganda OEM tersuai, cermin mata hitam aviator asetat Mazzucchelli, kilang cermin mata hitam aviator label peribadi, pembangunan cermin mata hitam aviator OEM ODM, pengeluar cermin mata asetat tersuai, penyesuaian reka bentuk cermin mata hitam asetat"
 ---
 
 ## Ciri-ciri Utama

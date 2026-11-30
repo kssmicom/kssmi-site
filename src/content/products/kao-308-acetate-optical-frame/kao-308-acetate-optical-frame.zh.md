@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-308 复古经典板材光学镜架 | 定制工厂"
-seoDescription: "与领先的生产伙伴合作，打造 KAO-308 复古板材光学镜架。手工抛光饰面，300 付起订，全面支持 OEM/ODM 定制。"
-seoKeywords: "板材光学镜架制造商, 中国定制 OEM 眼镜, 奢侈品自有品牌镜架, 复古板材眼镜工厂, 独家光学镜架生产, 批发手工抛光眼镜, 优质设计师眼镜供应商, 中国板材镜架工厂"
+seoTitle: "定制方形板材光学镜架制造商 | KAO-308"
+seoDescription: "方形马祖凯利（Mazzucchelli）板材光学镜架，上角倒角。按OEM/ODM需求调整配色与尺寸；300付/款。"
+seoKeywords: "马祖凯利板材光学镜架, 方形板材眼镜架, 光学镜架定制制造商, 自有品牌板材镜架ODM, 板材眼镜工厂, 方形光学镜架OEM供应商, 复古板材镜架开发"
 ---
 
 ## 特点

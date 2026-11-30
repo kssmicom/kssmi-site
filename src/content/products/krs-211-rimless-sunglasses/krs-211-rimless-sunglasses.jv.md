@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-211 Kacamata Hitam Titanium Rimless Mewah | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam titanium rimless KRS-211 sing bisa dikustomisasi. Lensa nilon premium lan 300 MOQ kanggo merek butik kelas dhuwur."
-seoKeywords: "produsen kacamata hitam titanium tanpa bingkai, pemasok kacamata OEM kustom, kacamata hitam label pribadi mewah, pabrik kacamata titanium China, produksi frame rimless pesanan, mitra merek kacamata butik, pabrik produksi kacamata hitam China"
+seoTitle: "Pabrik OEM Kacamata Hitam Titanium Tanpa Rangka Geometris kustom | KRS-211"
+seoDescription: "Kacamata hitam titanium tanpa rangka geometris, lensa nilon gradasi; werna lensa lan finish titanium bisa dipilih kanggo ODM, 300 pasang/model."
+seoKeywords: "kacamata hitam titanium tanpa rangka kustom, pabrikan kacamata hitam titanium geometris, kacamata hitam titanium label pribadi, pabrik kacamata titanium tanpa rangka, kacamata hitam lensa nilon gradasi, kacamata hitam titanium OEM/ODM, pemasok kacamata hitam geometris kustom"
 ---
 
 ## Fitur

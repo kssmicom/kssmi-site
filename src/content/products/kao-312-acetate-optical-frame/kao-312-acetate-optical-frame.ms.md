@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Bingkai Optik Asetat Retro Mewah | Rakan Kongsi Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan Bingkai Optik Asetat Mewah KAO-312. Asetat Mazzucchelli tersuai, 300 MOQ, dan sokongan penjenamaan OEM/ODM penuh."
-seoKeywords: "asetat Mazzucchelli, bingkai optik asetat, pengeluar kacamata, kilang kacamata China, rumah fesyen mewah, kacamata label peribadi, bingkai optik boleh suai, kacamata asetat retro"
+seoTitle: "Pengilang Label Peribadi Bingkai Optik Asetat Tebal | KAO-312"
+seoDescription: "Bingkai optik segi empat sama tebal dari asetat Mazzucchelli dengan kening jelas. Bangunkan gabungan warna Havana, neon dan saiz untuk OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli, bingkai cermin mata asetat tebal, pengilang bingkai asetat tersuai, bingkai asetat label peribadi ODM, kilang cermin mata asetat OEM, pembekal bingkai asetat Havana, pembangunan bingkai asetat tebal"
 ---
 
 ## Ciri-ciri Utama

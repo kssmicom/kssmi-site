@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Lüks Unisex Asetat Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Premium gözlük koleksiyonunuzu cesur Mazzucchelli asetat güneş gözlüklerimizle yükseltin. Tam özel OEM/ODM özelleştirme ve erişilebilir 300 MOQ sunuyor."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM gözlük fabrikası, lüks özel marka güneş gözlükleri, toptan unisex asetat çerçeveler, Çinli özel gözlük tedarikçisi, premium gözlük üretimi, Çin güneş gözlüğü OEM, özelleştirilebilir asetat gözlük"
+seoTitle: "Özel üretim yeşil mermer desenli asetat güneş gözlüğü OEM üreticisi | KAS-116"
+seoDescription: "Pahlı ön yüze ve geniş sap kollarına sahip yeşil mermer asetat güneş gözlükleri. Desen ve naylon cam tonunu OEM için geliştirin; 300 çift/model."
+seoKeywords: "özel üretim mermer asetat güneş gözlüğü üreticisi, yeşil mermer asetat güneş gözlüğü OEM ODM, asetat güneş gözlüğü özel etiket, Mazzucchelli asetat güneş gözlüğü fabrikası, yeşil mermer asetat güneş gözlüğü tedarikçisi, naylon camlı mermer güneş gözlüğü OEM, özel üretim asetat güneş gözlüğü üreticisi"
 ---
 
 ## Teknik Özellikler

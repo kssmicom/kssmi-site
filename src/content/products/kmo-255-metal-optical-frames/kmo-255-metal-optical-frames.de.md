@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-255 Luxus-Metall-Brillenfassungen | Maßgeschneiderte Fabrik"
-seoDescription: "Partner für hochwertige, maßgeschneiderte KMO-255 Metall-Brillenfassungen. Mit Hybrid-Bauweise aus Acetat/Metall und Ion Plating. 300 MOQ für OEM/ODM."
-seoKeywords: "Metall-Brillenfassungen Hersteller, maßgeschneiderte OEM-Brillen China, Luxus-Eigenmarken-Fassungen, Acetat-Metall-Hybrid-Brillen, Großhandel für Brillenfassungen, anpassbare Brillenproduktion, Premium-Fassungen für Designer, chinesischer Brillenlieferant"
+seoTitle: "Hersteller Geometrischer Metallfassungen Eigenmarke | KMO-255"
+seoDescription: "Violette geometrische Metallfassungen mit glänzender goldfarbener Oberleiste und Acetat-Details. Entwickeln Sie Farben und Finish im ODM auf Basis von 300 Paar/Modell."
+seoKeywords: "geometrische Metallfassungen, hybride Acetat-Metall-Fassungen nach Maß, Hersteller geometrischer Brillen für Eigenmarken, metallene Brillenfassungen OEM ODM, Metallbrillen mit goldener Oberbrücke, Lieferant individueller Metallbrillen, Fabrik für violette Metallfassungen"
 ---
 
 ## Eigenschaften

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Xa Xỉ KMO-234 | Nhà Sản Xuất Kính Mắt Tùy Chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận kim loại xa xỉ KMO-234. Lớp hoàn thiện mạ ion cao cấp với bản lề 2+1. MOQ 300 với dịch vụ OEM/ODM toàn diện."
-seoKeywords: "gọng kính cận kim loại, nhà sản xuất kính mắt OEM, nhà máy gọng kính Trung Quốc, nhà thiết kế thời trang xa xỉ, bán buôn kính mắt nhãn hiệu riêng, gọng kim loại có thể tùy chỉnh, đối tác sản xuất kính mắt, gọng kính cận đặt làm"
+seoTitle: "Nhà sản xuất gọng kính quang học browline kim loại theo yêu cầu | KMO-234"
+seoDescription: "Gọng kính quang học browline bằng kim loại với thanh trên nổi bật và lớp mạ ion bán mờ. Điều chỉnh lớp hoàn thiện và kích thước cho dự án OEM; từ 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học browline kim loại, nhà sản xuất gọng kính browline theo yêu cầu, gọng kính quang học nhãn riêng, gọng kính quang học OEM ODM, nhà cung cấp gọng kính kim loại mờ, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính kim loại"
 ---
 
 ## Đặc điểm

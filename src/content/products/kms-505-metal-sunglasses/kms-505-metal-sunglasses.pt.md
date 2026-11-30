@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Óculos de Sol Unisex Clássicos de Metal | Fabricante sob Medida"
-seoDescription: "Óculos de sol de metal premium com banho de íon, lentes de nylon personalizáveis e dobradiças de barril 2+1. Projetado para marcas de luxo com completo OEM/ODM e 300 MOQ."
-seoKeywords: "óculos de sol de metal personalizáveis, fabricante de óculos de sol de metal, óculos de metal por atacado, óculos marca própria de luxo, fábrica de óculos de sol de metal na China, óculos de sol OEM personalizados, produção de óculos sob medida, fornecedor de óculos de sol com banho iônico"
+seoTitle: "OEM/ODM Fabricante de Óculos de Sol Ovais de Metal sob Medida | KMS-505"
+seoDescription: "Óculos de sol ovais com armação fina em revestimento iônico e lentes de nylon tonalizadas. Escolha a cor para OEM ou marca própria; 300 pares/modelo."
+seoKeywords: "óculos de sol ovais de metal sob medida, fabricante de óculos de sol de metal, óculos de sol ovais de marca própria, fábrica de óculos de sol de metal OEM ODM, fornecedor de armações metálicas com galvanoplastia iônica, fabricante de óculos sob medida, fábrica de óculos de sol ovais OEM"
 ---
 
 ## Características

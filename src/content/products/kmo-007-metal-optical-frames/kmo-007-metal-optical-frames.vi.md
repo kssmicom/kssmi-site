@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Thời Trang Xa Xỉ KMO-007 | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận kim loại KMO-007 có thể tùy chỉnh. Kết cấu kim loại cao cấp với MOQ 300 và hỗ trợ nhà máy OEM/ODM toàn diện."
-seoKeywords: "gọng kính cận kim loại, nhà sản xuất gọng kính, xưởng sản xuất kính mắt tùy chỉnh, nhà cung cấp kính mắt Trung Quốc, thương hiệu kính mắt xa xỉ, bán sỉ gọng kim loại, sản xuất kính mắt bespoke, gọng kim loại tùy chỉnh"
+seoTitle: "Nhà sản xuất gọng kính cận tròn tùy chỉnh | KMO-007"
+seoDescription: "Gọng kính tròn với càng kim loại mảnh, sản xuất dưới nhãn hiệu riêng với điều chỉnh kích thước và độ vừa; tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính cận tròn, gọng kính tròn OEM tùy chỉnh, gọng kính nhãn riêng, nhà máy gọng kính kim loại, nhà cung cấp gọng kính tròn, phát triển gọng kính ODM, nhà sản xuất gọng kính tùy chỉnh"
 ---
 
 ## Đặc điểm

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Kacamata Hitam Asetat Mewah | Pabrikan Kustomisasi"
-seoDescription: "Mitra karo pabrikan kustomisasi utama kanggo kacamata asetat Mazzucchelli sing padhang. Nawakake kustomisasi OEM/ODM lengkap kanthi 300 MOQ kanggo merek mewah."
-seoKeywords: "pabrik kacamata asetat, kacamata oem kustom, kacamata mewah label pribadi, frame asetat grosir, pabrik kacamata kustom china, pemasok kacamata premium, produksi kacamata kustom, oem kacamata china"
+seoTitle: "Produsen kacamata srengenge asetat wolung sisi miturut pesenan | KAS-115"
+seoDescription: "Kacamata srengenge asetat wolung sisi kanthi ngarep berfaset saka asetat Mazzucchelli. Pilih lembar asetat lan atur ukuran frame; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge wolung sisi miturut pesenan, kacamata srengenge asetat wolung sisi OEM ODM, kacamata srengenge asetat wolung sisi label pribadi, produsen kacamata srengenge asetat Mazzucchelli, pabrik kacamata srengenge asetat wolung sisi dipotong, pemasok kacamata srengenge wolung sisi lensa nilon, kacamata srengenge asetat OEM miturut pesenan"
 ---
 
 ## Fitur Teknis

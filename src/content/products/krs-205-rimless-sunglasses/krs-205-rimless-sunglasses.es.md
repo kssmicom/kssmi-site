@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Proveedor mayorista de gafas de sol de metal rimless de lujo KRS-205 | OEM"
-seoDescription: "Asóciese con un fabricante líder de exportación chino para gafas de sol de metal rimless de lujo KRS-205 de alta calidad. Especializado en OEM/ODM con MOQ 300. ¡Consulte ahora!"
-seoKeywords: "fabricante de gafas de sol de metal rimless, venta al por mayor de gafas de lujo China, gafas de sol rimless personalizadas OEM, fábrica de gafas de sol de marca propia, proveedor de gafas de sol KRS-205, gafas rimless de calidad de exportación, gafas de sol de moda ODM China"
+seoTitle: "Fabricante de marca privada de gafas de sol de metal sin montura | KRS-205"
+seoDescription: "Producción para su marca propia. Gafas de sol sin montura con puente metálico de eslabones y patillas de metal premium, adaptadas en calce y tinte de lentes de nailon por encargo OEM/ODM, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol sin montura de metal, gafas de sol personalizadas OEM, fábrica de gafas de sol de marca privada, proveedor ODM de gafas sin montura, fabricante de gafas de sol con lentes de nailon, desarrollo de calce de gafas de sol, fabricante de gafas de sol de metal personalizadas"
 ---
 ## Características
 

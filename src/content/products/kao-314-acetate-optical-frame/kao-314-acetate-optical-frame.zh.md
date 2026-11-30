@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-314 大胆复古醋酸纤维光学镜架 | 专业定制制造商"
-seoDescription: "与领先工厂合作开发 KAO-314 大胆复古醋酸纤维光学镜架。采用马祖凯利板材和 4+3 桶形铰链。全方位 OEM/ODM 服务，300 付起订。"
-seoKeywords: "醋酸纤维光学镜架, 定制光学眼镜, OEM 光学镜架制造商, 中国眼镜工厂, 奢华眼镜品牌, 批发醋酸纤维镜架, 定制眼镜生产, 眼镜 ODM 供应商"
+seoTitle: "定制醒目双梁板材镜架制造商 | KAO-314"
+seoDescription: "醒目双梁板材光学镜架，采用马祖凯利（Mazzucchelli）、JIMEI或JINYU板材；按OEM/ODM调整配色与镜架尺寸，每款300付起订。"
+seoKeywords: "马祖凯利板材光学镜架, 双梁板材镜架制造商, 定制大胆板材眼镜架, 自有品牌板材光学镜架, 板材眼镜OEM工厂, 板材配色定制, 中国板材光学镜架供应商"
 ---
 
 ## 特点

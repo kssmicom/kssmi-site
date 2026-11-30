@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato Retro KAO-334 | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con monturas ópticas de acetato retro personalizables. Acetato Mazzucchelli premium, bisagras de remache 3+2 y MOQ flexible de 300 uds."
-seoKeywords: "fabricante monturas ópticas acetato, gafas OEM personalizadas China, venta al por mayor monturas acetato, monturas ópticas marca propia, proveedor gafas marcas premium, gafas retro personalizables, fábrica china gafas acetato, producción monturas a medida"
+seoTitle: "Fabricante OEM de monturas redondas de acetato a medida | KAO-334"
+seoDescription: "Monturas ópticas redondas compactas de acetato Mazzucchelli, azul cristal y carey, ajustadas a su calce para marca privada; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas ópticas redondas compactas de acetato OEM, desarrollo de monturas de acetato de marca privada, fábrica de monturas redondas graduadas a medida, tallaje de monturas de acetato OEM, proveedor de monturas ópticas de acetato, fabricación de monturas redondas Mazzucchelli"
 ---
 
 ## Características

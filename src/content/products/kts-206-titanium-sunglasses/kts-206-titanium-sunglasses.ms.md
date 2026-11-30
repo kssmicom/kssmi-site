@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Titanium KTS-206 Fesyen Unik | Pengilang Pesanan Khas"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam titanium KTS-206 yang dimesin CNC. Bingkai gred aeroangkasa premium dengan sokongan OEM/ODM penuh pada 300 MOQ."
-seoKeywords: "pengilang cermin mata hitam titanium, kacamata mewah label peribadi, kilang cermin mata hitam OEM tersuai, pengeluaran kacamata China, bingkai titanium pesanan khas, pembekal kacamata premium, borong kacamata titanium, kacamata mewah boleh suai"
+seoTitle: "Pengilang Cermin Mata Hitam Titanium Heksagon Tanpa Bingkai OEM tersuai | KTS-206"
+seoDescription: "Cermin mata hitam titanium heksagon tanpa bingkai dengan jambatan nipis dan kanta nilon. Bangunkan kemasan bingkai dan pilihan kanta melalui OEM/ODM, dari 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam titanium tanpa bingkai, pengilang cermin mata hitam tanpa bingkai tersuai, cermin mata heksagon tanpa bingkai OEM, kilang cermin mata hitam label peribadi, pembangunan cermin mata tanpa bingkai ODM, pembekal cermin mata hitam titanium"
 ---
 ## Ciri-ciri Utama
 

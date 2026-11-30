@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Bold Fashion Asetat Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "Kişiselleştirilebilir cesur asetat güneş gözlükleriyle lüks özel marka portföyünüzü yükseltin. 300 MOQ ile tam OEM/ODM üretimi ve ısmarlama markalama sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlükleri, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, moda güneş gözlükleri OEM, premium gözlük tedarikçisi, ısmarlama asetat üretimi"
+seoTitle: "Özel Kalın Kare Asetat Güneş Gözlüğü OEM Fabrikası | KAS-101"
+seoDescription: "Kalın şeffaf ön panele sahip kare asetat güneş gözlükleri, naylon lenslerle. İri silueti ve lens rengini tasarımınıza uyarlayın; 300 çift/model."
+seoKeywords: "kalın kare asetat güneş gözlüğü üreticisi, Mazzucchelli asetat güneş gözlüğü OEM, özel kalın çerçeveli kare güneş gözlüğü, kare asetat güneş gözlüğü fabrikası, özel markalı asetat güneş gözlüğü tedarikçisi, moda kare güneş gözlüğü ODM, özel asetat gözlük üreticisi"
 ---
 
 ## Özellikler

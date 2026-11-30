@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Logam Tanpa Bingkai Mewah KRS-210 | Pembekal Borong"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam logam tanpa bingkai KRS-210 yang boleh disesuaikan. Perkhidmatan OEM/ODM penuh, optik nilon premium, dan MOQ rendah 300 unit setiap model."
-seoKeywords: "pengilang cermin mata hitam logam tanpa bingkai, cermin mata tanpa bingkai borong, pengeluaran cermin mata tersuai, kilang cermin mata China, cermin mata label peribadi mewah, pembekal bingkai logam tempahan, cermin mata hitam tanpa bingkai OEM, pengeluaran cermin mata China"
+seoTitle: "Kilang Cermin Mata Hitam Logam Tanpa Bingkai Segi Empat label peribadi | KRS-210"
+seoDescription: "Cermin mata hitam logam tanpa bingkai segi empat, tangkai logam nipis dan kanta nilon bergradasi; warna dan padanan dibangunkan untuk label peribadi, 300 pasang/model."
+seoKeywords: "cermin mata hitam tanpa bingkai segi empat tersuai, kilang cermin mata hitam logam tanpa bingkai segi empat, cermin mata hitam segi empat label peribadi, cermin mata bertangkai logam nipis, cermin mata hitam kanta nilon bergradasi, pengilang cermin mata hitam OEM/ODM, pembekal cermin mata hitam logam tanpa bingkai segi empat tersuai"
 ---
 
 ## Ciri-ciri Utama

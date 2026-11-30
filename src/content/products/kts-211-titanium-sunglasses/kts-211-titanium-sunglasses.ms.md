@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Cermin Mata Hitam Titanium Mewah Unik | Pengilang Bespoke"
-seoDescription: "Rakan kongsi dengan kilang cermin mata hitam titanium premium untuk KTS-211. Menawarkan bingkai gred aeroangkasa, MOQ 300, dan penyesuaian OEM/ODM penuh untuk jenama mewah."
-seoKeywords: "pengilang cermin mata hitam titanium, kacamata OEM tersuai, cermin mata hitam label peribadi mewah, kilang bingkai titanium China, pengeluaran pereka kacamata butik, cermin mata hitam titanium boleh suai, pembekal kacamata premium, pembuatan kacamata China"
+seoTitle: "Kilang Cermin Mata Hitam Titanium Tanpa Bingkai Padat ODM | KTS-211"
+seoDescription: "Cermin mata hitam titanium tanpa bingkai padat dengan kanta nipis dan bulat. Pembangunan ODM menyesuaikan kemasan logam dan warna kanta kepada jenama anda, 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam titanium tanpa bingkai, cermin mata hitam tanpa bingkai padat OEM, kilang cermin mata titanium tersuai, cermin mata hitam tanpa bingkai label peribadi, pengilang cermin mata hitam ODM, pembekal cermin mata hitam titanium"
 ---
 
 ## Ciri-ciri Utama

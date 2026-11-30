@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Titanium Mewah KTO-021 | Pengilang Tersuai"
-seoDescription: "Tingkatkan jenama anda dengan bingkai optik titanium premium KTO-021. Menampilkan engsel 3 laras dan alas hidung ergonomik. Penyesuaian OEM/ODM penuh dengan 300 MOQ."
-seoKeywords: "pengilang bingkai optik titanium, pengeluaran kacamata OEM tersuai, bingkai label peribadi mewah, kilang kacamata titanium China, pembekal bingkai optik premium"
+seoTitle: "Pengilang Bingkai Optik Bulat Titanium OEM/ODM | KTO-021"
+seoDescription: "Bingkai optik bulat nipis titanium dalam tona emas dan tortoiseshell; dengan minimum 300 pasang/model, lebar rim dan padanan boleh dilaraskan untuk projek ODM."
+seoKeywords: "bingkai optik bulat titanium, pengilang bingkai titanium tersuai, kilang bingkai titanium rim nipis, pembekal bingkai titanium label peribadi, pengeluaran bingkai optik OEM/ODM, bingkai optik titanium emas tersuai, pengilang cermin mata titanium tersuai"
 ---
 
 ## Ciri-ciri Utama

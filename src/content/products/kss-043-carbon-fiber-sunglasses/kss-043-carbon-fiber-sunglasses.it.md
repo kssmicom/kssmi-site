@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-043 Occhiali da Sole di Lusso in Fibra di Carbonio | Fabbrica OEM"
-seoDescription: "Collabora con una fabbrica cinese leader per gli occhiali da sole di lusso in fibra di carbonio KSS-043. Montature leggere ad alta resistenza con MOQ 200. Esperto OEM/ODM per marchi."
-seoKeywords: "produttore occhiali da sole in fibra di carbonio, vendita all'ingrosso occhiali KSS-043, occhiali personalizzati in fibra di carbonio Cina, fabbrica occhiali private label, montature lusso carbonio OEM, fornitore occhiali alta gamma, occhiali grado aerospaziale ODM, occhiali carbonio qualità esportazione"
+seoTitle: "Produttore di occhiali da sole browline in fibra di carbonio su misura | KSS-043"
+seoDescription: "Occhiali da sole con bordo superiore marcato e cerchio sottile in fibra di carbonio; adatta proporzioni del frontale e finitura per il private label, da 200 paia/modello."
+seoKeywords: "occhiali da sole browline in fibra di carbonio personalizzati, produttore di occhiali da sole browline in fibra di carbonio, fabbrica di occhiali da sole in fibra di carbonio OEM, occhiali da sole in fibra di carbonio private label, fornitore di occhiali da sole in fibra di carbonio OEM/ODM, sviluppo di occhiali da sole in fibra di carbonio, produttore di occhiali da sole browline"
 ---
 
 ## Caratteristiche

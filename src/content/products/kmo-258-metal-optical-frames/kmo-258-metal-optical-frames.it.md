@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Montature Ottiche in Metallo Fashion Uniche | Fornitore all'Ingrosso"
-seoDescription: "Arricchisci il tuo portfolio private label con le montature ottiche in metallo personalizzabili KMO-258. Frontali in acetato premium con aste placcate agli ioni per brand di lusso. MOQ 300."
-seoKeywords: "montature in acetato e metallo, montature ottiche in metallo, produttore di occhiali, fabbrica di occhiali Cina, brand di occhiali private label, montature ottiche all'ingrosso, produzione occhiali personalizzati, occhiali placcati agli ioni"
+seoTitle: "Fabbrica Montature Tonde Acetato con Ponte in Metallo su misura | KMO-258"
+seoDescription: "Produzione per il vostro marchio. Cerchi tondi in acetato blu lago su un ponte e aste in metallo sottile; scegliete tonalità di acetato trasparente e placcatura, da 300 paia/modello."
+seoKeywords: "produttore di montature ottiche tonde in acetato su misura, montature con ponte in metallo e acetato, montature ottiche in acetato trasparente, fabbrica montature ottiche private label, fornitore montature in acetato OEM ODM, montature tonde con ponte in metallo, montature ottiche in acetato su misura"
 ---
 
 ## Caratteristiche

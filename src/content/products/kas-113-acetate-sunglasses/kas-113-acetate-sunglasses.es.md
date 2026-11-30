@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Gafas de Sol Unisex Audaces de Acetato Premium | Fábrica"
-seoDescription: "Eleve su marca con las gafas de sol unisex audaces de acetato KAS-113. Construcción Mazzucchelli premium con personalización completa OEM/ODM y un MOQ flexible de 300 piezas."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca privada de lujo, fábrica china de gafas de acetato, venta al por mayor de gafas de sol de moda unisex, proveedor a medida"
+seoTitle: "Fábrica OEM de gafas de sol ojo de gato suave de acetato para marca propia | KAS-113"
+seoDescription: "Gafas de sol ojo de gato de acetato Mazzucchelli con bordes elevados. Adapte silueta y tono de lente de nailon para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol ojo de gato a medida, gafas de sol ojo de gato de acetato OEM ODM, gafas de sol ojo de gato de acetato marca propia, fábrica de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol ojo de gato de acetato, gafas de sol ojo de gato con lente de nailon OEM, fabricante de gafas de sol de acetato a medida"
 ---
 
 ## Características Técnicas

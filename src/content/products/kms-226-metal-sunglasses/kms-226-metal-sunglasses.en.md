@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Luxury Fashion Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier Chinese manufacturer for KMS-226 metal sunglasses featuring ion plating and precision hinges. Full OEM/ODM customization with 300 MOQ."
-seoKeywords: "metal sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale metal frames, China sunglasses factory, customizable metal sunglasses, bespoke eyewear production, China eyewear supplier"
+seoTitle: "Private Label Round Metal Sunglasses OEM Factory | KMS-226"
+seoDescription: "Round metal sunglasses in slim ion-plated rims with nylon lenses. Private label production lets you set the color and lens for each order. 300 pairs/model."
+seoKeywords: "sunglasses manufacturer, custom metal sunglasses, private label sunglasses manufacturer, custom sunglasses manufacturer, round metal sunglasses factory, private label eyewear manufacturer, OEM/ODM eyewear manufacturing"
 ---
 
 ## Technical Features

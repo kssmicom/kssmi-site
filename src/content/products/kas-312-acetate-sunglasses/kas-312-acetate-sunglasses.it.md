@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Trendy KAS-312 | Partner di Produzione"
-seoDescription: "Eleva il tuo portfolio di occhiali private label con gli occhiali in acetato trendy KAS-312. Materiale Mazzucchelli premium, MOQ 300 e personalizzazione OEM/ODM completa."
-seoKeywords: "produttore occhiali acetato, occhiali moda personalizzati, fabbrica montature acetato Cina, designer occhiali indipendenti, fornitore occhiali all'ingrosso, occhiali acetato personalizzabili, produzione occhiali OEM ODM, fabbrica occhiali premium Cina"
+seoTitle: "Produttore di occhiali da sole wayfarer in acetato dal design deciso su misura | KAS-312"
+seoDescription: "Occhiali da sole wayfarer in acetato con montatura spessa in acetato Mazzucchelli, JIMEI o JINYU. Adatta le proporzioni del frontale per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole wayfarer in acetato dal design deciso, occhiali da sole in acetato con montatura spessa su misura, occhiali da sole in acetato Mazzucchelli OEM, fabbrica di occhiali da sole wayfarer private label, sviluppo OEM ODM di occhiali da sole in acetato, produttore di occhiali in acetato su misura, fornitore di occhiali da sole wayfarer in acetato"
 ---
 
 ## Caratteristiche

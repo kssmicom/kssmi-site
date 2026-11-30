@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-228 Frame Optik Mewah Asetat lan Logam | Produsen"
-seoDescription: "Frame optik premium asetat lan logam karo kustomisasi lengkap. Perangkat keras elektroplating ion lan MOQ 300 pcs saben model kanggo merek mewah."
-seoKeywords: "produsen frame optik asetat logam, frame optik OEM kustom, produksi kacamata mewah label pribadi, frame logam hibrid grosir, pabrik kacamata premium China, frame optik bisa dikustomisasi China, produksi kacamata desainer pesanan, pemasok frame optik kelas atas"
+seoTitle: "Produsen Frame Optik Bundar Asetat lan Logam Pesenan | KMO-228"
+seoDescription: "Ngarep bundar saka asetat kanthi tang kacamata logam emas lancip lan lapisan ion. Rancang pilihan warna lan ukuran saka model iki; 300 pasang/model."
+seoKeywords: "frame optik bundar asetat lan logam, produsen frame asetat pesenan, frame optik label pribadi, frame optik OEM ODM, frame ngarep asetat gagang logam, produsen kacamata pesenan, pabrik frame optik lapisan ion"
 ---
 
 ## Fitur Teknis

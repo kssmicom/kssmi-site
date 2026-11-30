@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal de Luxo KMO-255 | Fábrica Personalizada"
-seoDescription: "Seja parceiro de um fabricante premium para armações ópticas de metal KMO-255. Com construção híbrida de acetato/metal e Ion Plating. MOQ de 300 para OEM/ODM."
-seoKeywords: "fabricante de armações ópticas de metal, óculos OEM personalizados China, armações de luxo marca própria, óculos híbridos acetato metal, fábrica de armações ópticas no atacado, produção de óculos personalizáveis, armações premium para designers, fornecedor de armações ópticas da China"
+seoTitle: "Fabricante de Armações Metálicas Geométricas Marca Própria | KMO-255"
+seoDescription: "Armações metálicas geométricas em roxo com barra dourada brilhante e detalhes em acetato. Desenvolva cores e acabamento em ODM com base em 300 pares/modelo."
+seoKeywords: "armações ópticas metálicas geométricas, armações híbridas de acetato e metal personalizadas, fabricante de óculos geométricos de marca própria, armações ópticas metálicas OEM ODM, óculos metálicos com barra superior dourada, fornecedor de óculos metálicos personalizados, fábrica de armações metálicas roxas"
 ---
 
 ## Características

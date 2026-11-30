@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 Cermin Mata Hitam Asetat Bergaya Premium | Pembekal Borong"
-seoDescription: "Tingkatkan jenama kacamata anda dengan cermin mata hitam asetat Mazzucchelli premium KAS-322. Sokongan pengilangan OEM/ODM pakar dengan 300 unit MOQ dan penyesuaian penuh."
-seoKeywords: "cermin mata hitam asetat Mazzucchelli, pengeluar cermin mata hitam asetat, kilang kacamata China, jenama kacamata label peribadi, cermin mata hitam fesyen borong, kacamata asetat tersuai, pengeluaran cermin mata hitam OEM ODM, kacamata fesyen tempahan"
+seoTitle: "Pengilang cermin mata hitam asetat segi empat tepat OEM/ODM | KAS-322"
+seoDescription: "Cermin mata hitam segi empat tepat asetat Mazzucchelli dengan hadapan dalam dan tangkai lebar, untuk pengeluaran Label Peribadi OEM/ODM. Pesanan dari 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat segi empat tepat, cermin mata hitam asetat Mazzucchelli tersuai, kilang cermin mata hitam segi empat tepat, pengeluaran label peribadi cermin mata asetat, pembekal cermin mata hitam segi empat tepat tersuai, pembangunan OEM cermin mata hitam asetat, kilang cermin mata hitam asetat Mazzucchelli"
 ---
 
 ## Ciri-ciri Utama

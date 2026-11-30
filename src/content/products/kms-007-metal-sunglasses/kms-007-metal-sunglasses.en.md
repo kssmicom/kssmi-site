@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-007 Trendy Hybrid Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable hybrid metal sunglasses. High-quality acetate finishes, spring hinges, and 300 MOQ for premium brands."
-seoKeywords: "hybrid metal sunglasses manufacturer, custom eyewear production China, luxury private label sunglasses, wholesale metal sunglasses supplier, bespoke acetate metal frames, customizable sunglasses OEM, premium eyewear factory China, high end metal sunglasses"
+seoTitle: "Private Label Round Acetate Sunglasses OEM Factory | KMS-007"
+seoDescription: "Round acetate sunglasses with slim metal temples and AC or nylon lenses; 300 pairs/model, with colourway and frame fit developed for your own label."
+seoKeywords: "custom round acetate sunglasses manufacturer, metal temple acetate sunglasses, private label sunglasses factory, OEM ODM sunglasses supplier, ac lens sunglasses manufacturer, custom acetate sunglasses, white acetate round sunglasses"
 ---
 
 ## Technical Features

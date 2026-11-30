@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Gafas de Sol Audaces de Acetato | Fábrica Custom"
-seoDescription: "Eleve su portafolio de marca privada con las audaces gafas de sol unisex KAS-128. En acetato Mazzucchelli, MOQ 300 uds. Personalización OEM/ODM completa."
-seoKeywords: "fabricante gafas acetato premium, gafas OEM personalizadas KAS-128, gafas de sol marca privada lujo, monturas acetato mayoreo China, producción gafas moda a medida, proveedor gafas acetato Mazzucchelli, fábrica gafas China OEM, gafas unisex personalizables"
+seoTitle: "Fabricante de gafas de sol rectangulares biseladas de acetato a medida | KAS-128"
+seoDescription: "Gafas de sol rectangulares biseladas de acetato Mazzucchelli con gruesos aros marcados; combine colores de montura y tonos de lentes de nailon en ODM. 300 pares/modelo."
+seoKeywords: "gafas de sol de acetato Mazzucchelli, gafas de sol rectangulares biseladas de acetato, fabricante de gafas de sol de acetato rectangulares audaces, fábrica de gafas de sol de acetato a medida, gafas de sol de acetato de marca propia ODM, combinación de colores de acetato y lentes de nailon, desarrollo ODM de gafas de sol de acetato"
 ---
 
 ## Características

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Óculos de Sol Acetato de Luxo | Fabricante Sob Medida"
-seoDescription: "Associe-se a um fabricante sob medida premium para óculos de sol vibrantes de acetato Mazzucchelli. Personalização completa OEM/ODM com 300 MOQ para marcas de luxo."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de luxo marca própria, armações de acetato no atacado, fábrica chinesa de óculos sob medida, fornecedor de óculos de sol premium, produção de óculos personalizados, OEM óculos China"
+seoTitle: "Fabricante de óculos de sol octogonais de acetato sob medida | KAS-115"
+seoDescription: "Óculos de sol octogonais com frente facetada em acetato Mazzucchelli. Escolha sua chapa de acetato e ajuste as medidas da armação; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol octogonais sob medida, óculos de sol octogonais de acetato OEM ODM, óculos de sol octogonais de acetato marca própria, fabricante de óculos de sol de acetato Mazzucchelli, fábrica de óculos de sol octogonais facetados de acetato, fornecedor de óculos de sol octogonais com lente de nylon, óculos de sol de acetato sob medida OEM"
 ---
 
 ## Características Técnicas

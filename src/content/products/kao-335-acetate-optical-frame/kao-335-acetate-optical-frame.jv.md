@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Retro KAO-335 | Mitra Produksi"
-seoDescription: "Tingkatake koleksi kacamata merek sampeyan nganggo frame asetat retro sing bisa dikustomisasi. Asetat premium Mazzucchelli, engsel 3+2, OEM/ODM lengkap, MOQ 300 pcs."
-seoKeywords: "frame optik asetat, produsen kacamata OEM China, kacamata label pribadi premium, pabrik frame asetat, grosir frame retro"
+seoTitle: "Produsen Frame Kacamata Asetat Persegi Panjang Kustom | KAO-335"
+seoDescription: "Frame asetat persegi panjang kanthi alis kandel saka Mazzucchelli, warna bulus, ireng lan ijo, digawe miturut ukuran panjenengan, OEM/ODM; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, frame kacamata persegi panjang asetat OEM, frame persegi panjang asetat label pribadi, pangembangan frame asetat alis kandel, pabrik frame optik asetat kustom, produksi frame kacamata asetat OEM, pemasok frame asetat Mazzucchelli"
 ---
 
 ## Fitur

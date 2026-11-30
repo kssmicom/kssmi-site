@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Rimless de Metal de Luxo KRS-204 | Fornecedor de Fábrica OEM"
-seoDescription: "Adquira óculos de sol rimless de metal KRS-204 de alta qualidade de uma importante fábrica OEM/ODM na China. Lentes de nylon de alta qualidade e dobradiças de mola. MOQ 300 para marcas globais B2B."
-seoKeywords: "fabricante de óculos de sol rimless de metal, óculos de sol personalizados OEM China, fornecedor de óculos private label, atacado de armações de luxo rimless, fábrica ODM de óculos de alta gama, atacado de óculos de sol com lentes de nylon, exportador de óculos de metal premium, personalização de óculos B2B"
+seoTitle: "Fabricante ODM de óculos de sol de metal sem aro hexagonais sob medida | KRS-204"
+seoDescription: "Óculos de sol hexagonais sem aro em metal premium, com desenvolvimento de armação ODM e tons de lente de nylon em marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol sem aro hexagonais, óculos de sol de metal personalizados OEM, fábrica de óculos de sol de marca própria, fornecedor ODM de óculos sem aro, fabricante de óculos de sol com lentes de nylon, desenvolvimento de armações ODM, fabricante de óculos de sol personalizados"
 ---
 ## Características
 

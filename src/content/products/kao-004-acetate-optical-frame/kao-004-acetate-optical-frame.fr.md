@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Montures unisexes en acétate écaille | Usine B2B"
-seoDescription: "Montures optiques en acétate Mazzucchelli, charnières à 7 charnons et verres démo à remplacer par des correcteurs. Logos et coloris OEM/ODM; 300 paires/modèle."
-seoKeywords: "fabricant de montures unisexes en acétate écaille, montures optiques OEM en acétate prêtes pour verres correcteurs, montures optiques sur mesure en Chine, lunettes en marque propre pour concept stores, montures optiques avec charnières en gros, montures optiques avec logo laser personnalisé, production de montures en acétate Mazzucchelli, montures optiques ODM aux coloris personnalisés"
+seoTitle: "Fabricant de montures rondes fines en marque propre | KAO-004"
+seoDescription: "Montures optiques rondes fines en acétate Mazzucchelli, fabriquées sous votre marque propre avec un design adapté à votre cahier des charges de marque ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes en marque propre, montures optiques rondes fines, lunettes en acétate Mazzucchelli, fabricant de montures de lunettes sur mesure, montures rondes en acétate OEM, fabrication de montures en marque propre, montures optiques ODM, fournisseur de montures optiques sur mesure"
 ---
 
 ## Caractéristiques

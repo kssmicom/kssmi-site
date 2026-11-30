@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Trendy KAS-502 | Fabbrica Custom"
-seoDescription: "Eleva il tuo portfolio private label con gli occhiali da sole in acetato personalizzabili KAS-502. Montature Mazzucchelli premium, MOQ 300 e supporto OEM/ODM."
-seoKeywords: "produttore occhiali acetato, occhiali OEM personalizzati, occhiali private label lusso, montature acetato ingrosso, fabbrica occhiali cinese, occhiali unisex eleganti, produzione occhiali premium, occhiali acetato personalizzabili"
+seoTitle: "Fabbrica di occhiali da sole ovali stretti in acetato private label | KAS-502"
+seoDescription: "Occhiali da sole ovali stretti in acetato Mazzucchelli con lenti in nylon; sviluppiamo la sagoma compatta e i colori rosa o avana, minimo 300 paia/modello."
+seoKeywords: "occhiali da sole ovali stretti in acetato Mazzucchelli, occhiali da sole ovali stretti in acetato su misura, produttore di occhiali da sole in acetato private label, sviluppo OEM di occhiali da sole in acetato, fabbrica di occhiali da sole con lenti in nylon, fornitore di montature ovali compatte da sole, approvvigionamento di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche

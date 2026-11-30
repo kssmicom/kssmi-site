@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Óculos de Sol em Acetato Elegantes de Luxo | Fabricante Sob Medida"
-seoDescription: "Eleve sua marca com os óculos de sol em acetato de luxo KAS-138. Armações premium Mazzucchelli com MOQ 300. Suporte total de personalização OEM/ODM na China agora."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de marca própria de luxo, fábrica de acetato Mazzucchelli China, fornecedor de óculos de sol de moda unissex, produção de óculos sob medida, armações de acetato de luxo no atacado, óculos de sol personalizáveis China"
+seoTitle: "Fabricante de óculos de sol ovais finos sob medida | KAS-138"
+seoDescription: "Óculos de sol ovais finos com frente de materiais combinados e hastes em acetato Mazzucchelli. Personalize a seleção de lentes de nylon para pedidos de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol ovais, óculos de sol finos personalizados OEM, fábrica de óculos de sol com hastes de acetato Mazzucchelli, óculos de sol ovais de marca própria, fornecedor de óculos de sol, fabricante OEM de óculos de sol, óculos de sol ovais personalizados"
 ---
 
 ## Características

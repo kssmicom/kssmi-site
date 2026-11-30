@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Occhiali da Sole in Metallo Lusso | OEM"
-seoDescription: "Collabora con un produttore cinese di primo livello per occhiali KMS-226 con placcatura ionica e cerniere di precisione. Personalizzazione OEM/ODM con MOQ 300."
-seoKeywords: "produttore occhiali da sole in metallo, OEM occhiali personalizzati, private label occhiali lusso, montature metallo ingrosso, fabbrica occhiali Cina, occhiali personalizzabili, produzione su misura, fornitore occhiali Cina"
+seoTitle: "OEM Fabbrica di occhiali da sole in metallo tondi private label | KMS-226"
+seoDescription: "Occhiali da sole tondi in metallo con montatura sottile a placcatura ionica e lenti in nylon; in private label scegliete colore e lente per ordine. 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole, occhiali da sole in metallo personalizzati, produttore occhiali da sole private label, produttore occhiali da sole su ordinazione, fabbrica occhiali da sole tondi in metallo, produttore occhiali private label, produzione occhiali OEM/ODM"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Rimless de Metal de Lujo KRS-204 | Proveedor de Fábrica OEM"
-seoDescription: "Adquiera gafas de sol rimless de metal KRS-204 de alta calidad de una fábrica líder en OEM/ODM en China. Lentes de nylon de alta calidad y bisagras de resorte. MOQ 300 para marcas B2B."
-seoKeywords: "fabricante de gafas de sol rimless de metal, gafas de sol personalizadas OEM China, proveedor de gafas de marca propia, venta al por mayor de monturas de lujo al aire, fábrica de ODM de gafas de alta gama, venta al por mayor de gafas de sol con lentes de nylon, exportador de gafas de metal premium, personalización de gafas B2B"
+seoTitle: "Fabricante ODM de gafas de sol de metal hexagonales sin montura a medida | KRS-204"
+seoDescription: "Gafas de sol hexagonales sin montura en metal premium, con desarrollo de montura ODM y tintes de lente de nailon en marca privada; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol sin montura hexagonales, gafas de sol de metal personalizadas OEM, fábrica de gafas de sol de marca privada, proveedor ODM de gafas sin montura, fabricante de gafas de sol con lentes de nailon, desarrollo de monturas ODM, fabricante de gafas de sol personalizadas"
 ---
 ## Características
 

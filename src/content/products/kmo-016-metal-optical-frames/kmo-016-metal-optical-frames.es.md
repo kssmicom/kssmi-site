@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas KMO-016 de Metal y Acetato | Fábrica Personalizada"
-seoDescription: "Mejore su colección de gafas con las monturas híbridas KMO-016 de metal y acetato. Con bisagras 4+3 y color-blocking. OEM/ODM personalizado con 300 MOQ."
-seoKeywords: "monturas ópticas de metal y acetato, monturas ópticas personalizadas, fabricante OEM de gafas, fábrica de monturas ópticas de China, marcas de gafas de marca propia, monturas ópticas al por mayor, producción de gafas personalizables, monturas de metal híbridas al por mayor"
+seoTitle: "Fabricante ODM de Monturas Ópticas Redondas de Metal y Acetato | KMO-016"
+seoDescription: "Monturas ópticas redondas de metal con varillas de acetato en bloques de color, creadas según su brief OEM como diseño híbrido, mínimo 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de metal y acetato, monturas ópticas redondas a medida OEM, monturas de metal y acetato de marca propia, fábrica de monturas ópticas de metal y acetato, proveedor de monturas redondas de metal, desarrollo de monturas ópticas híbridas, fabricante de monturas de gafas a medida"
 ---
 ## Características
 

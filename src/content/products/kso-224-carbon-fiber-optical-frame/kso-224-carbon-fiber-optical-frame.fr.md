@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique de Luxe KSO-224 | Fabricant OEM"
-seoDescription: "KSO-224 : Monture optique de luxe en fibre de carbone avec branches en titane et finition acajou. MOQ 200. Personnalisation OEM/ODM premium pour marques mondiales."
-seoKeywords: "montures optiques fibre de carbone, lunettes titane sur mesure, fabricant lunettes luxe Chine, vente en gros montures carbone, usine lunettes OEM"
+seoTitle: "Usine de OEM montures optiques en fibre de carbone acajou pour marque propre | KSO-224"
+seoDescription: "Montures optiques rectangulaires en fibre de carbone, finition acajou à veinure montagne et branches en titane, en marque privée dès 200 paires/modèle."
+seoKeywords: "montures optiques en fibre de carbone acajou, montures rectangulaires en fibre de carbone, lunetterie en carbone effet bois, montures optiques marque privée personnalisées, fabricant de montures en carbone OEM, développement ODM de montures de lunettes, montures optiques à branches en titane"
 ---
 
 ## Caractéristiques

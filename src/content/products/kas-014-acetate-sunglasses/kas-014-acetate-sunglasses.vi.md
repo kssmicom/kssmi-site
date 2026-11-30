@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat sang trọng độc đáo KAS-014 | Nhà máy OEM tùy chỉnh"
-seoDescription: "Hợp tác với Kssmi, nhà sản xuất hàng đầu cho kính mát axetat sang trọng KAS-014. Chúng tôi cung cấp tùy chỉnh OEM/ODM đầy đủ với MOQ 300 cho các thương hiệu thời trang toàn cầu."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt sang trọng tùy chỉnh OEM, nhà máy gọng axetat Trung Quốc, bán buôn kính mát thời trang unisex, nhà cung cấp kính mắt axetat Mazzucchelli, sản xuất kính mát theo yêu cầu, nhãn hiệu riêng kính mắt cao cấp, kính mát axetat có thể tùy chỉnh"
+seoTitle: "Xưởng OEM kính mát không gọng axetat Mazzucchelli | KAS-014"
+seoDescription: "Kính mát không gọng với càng kính axetat Mazzucchelli, phát triển cho dòng nhãn hiệu riêng: chọn tấm axetat và màu tròng kính. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat Mazzucchelli, kính mát không gọng càng axetat OEM, xưởng kính mát không gọng nhãn hiệu riêng, nhà cung cấp kính mát không gọng theo yêu cầu, phát triển kính mát không gọng OEM, kính mát không gọng axetat ODM, sản xuất kính mát không gọng"
 ---
 
 ## Đặc điểm

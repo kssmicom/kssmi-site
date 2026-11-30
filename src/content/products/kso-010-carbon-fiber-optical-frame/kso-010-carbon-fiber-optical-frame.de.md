@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-010 Luxus-Kohlefaser-Optikbrille | OEM-Hersteller"
-seoDescription: "Beziehen Sie hochwertige KSO-010 Luxus-Kohlefaser-Brillenfassungen mit Titanbügeln und Holzakzenten von einer führenden chinesischen OEM-Fabrik. 200 MOQ. Fragen Sie noch heute an!"
-seoKeywords: "Kohlefaser-Optikbrillen Hersteller, kundenspezifische Titan-Kohlefaser-Brillen, Luxus-Optikbrillen OEM China, Großhandel Brillen Holzakzente, Eigenmarken-Kohlefaser-Brillen, Brillenfabrik Shenzhen"
+seoTitle: "Hersteller runder Brillenfassungen aus Carbonfaser nach Maß | KSO-010"
+seoDescription: "Runde Brillenfassungen aus Carbonfaser mit dünnen Rändern an Titanbügeln; die ODM-Entwicklung legt Muster und Passform fest, ab 200 Paar/Modell."
+seoKeywords: "individuelle runde Brillenfassungen aus Carbonfaser, Hersteller runder Brillenfassungen aus Carbonfaser, Fabrik für Carbonfaser-Fassungen mit dünnen Rändern, runde Brillenfassungen Private Label, Brillen mit Titanbügeln OEM, Lieferant optischer Fassungen aus Carbonfaser, ODM-Entwicklung von Carbonfaser-Brillen"
 ---
 
 ## Eigenschaften

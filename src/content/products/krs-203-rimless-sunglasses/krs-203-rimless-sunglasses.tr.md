@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-203 Lüks Çerçevesiz Metal Güneş Gözlükleri | OEM & ODM Üretici"
-seoDescription: "KRS-203 premium metal çerçevesiz güneş gözlükleri için profesyonel bir Çinli fabrika ile ortaklık yapın. Özel marka OEM/ODM ve özel naylon lensler için 300 MOQ sunuyoruz."
-seoKeywords: "çerçevesiz metal güneş gözlüğü üreticisi, KRS-203 premium gözlük üretimi, özel marka gözlük Çin, toptan çerçevesiz güneş gözlüğü, özel naylon lensli güneş gözlüğü, yaylı menteşeli gözlük tedarikçisi, B2B gözlük fabrikası Çin, lüks ihracat gözlük fabrikası"
+seoTitle: "Özel Üretim Sekizgen Çerçevesiz Metal Güneş Gözlüğü OEM Fabrikası | KRS-203"
+seoDescription: "Sekizgen çerçevesiz güneş gözlükleri; premium metal sap ve naylon lenslerle, OEM üretimlerde özel etiket lens tonu ve malzeme seçimi sunar, 300 çift/model."
+seoKeywords: "sekizgen çerçevesiz güneş gözlüğü üreticisi, özel metal güneş gözlüğü OEM, özel etiket güneş gözlüğü fabrikası, çerçevesiz gözlük ODM tedarikçisi, naylon lensli güneş gözlüğü üreticisi, özel lens tonu geliştirme, özel güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

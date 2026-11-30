@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-016 Óculos de Sol de Luxo Modernos em Acetato | Fabricante Sob Medida"
-seoDescription: "Expanda sua marca de óculos de luxo com os óculos de sol de acetato premium Mazzucchelli KAS-016. Oferecemos personalização OEM/ODM completa com MOQ de 300. Seja nosso parceiro hoje."
-seoKeywords: "óculos de sol de acetato Mazzucchelli, fabricante de óculos personalizados, fábrica de óculos OEM, produtor chinês de óculos, fornecedor de marcas de moda de luxo, produção de óculos de marca própria, armações de acetato personalizáveis, produção de óculos de sol sob medida"
+seoTitle: "Fabricante OEM de óculos de sol hexagonais de acetato sob medida | KAS-016"
+seoDescription: "Óculos de sol hexagonais em acetato Mazzucchelli com aro marcante, produzidos na placa de acetato e no tom de lente de nylon que escolher. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol hexagonais em acetato OEM, fábrica de óculos de sol geométricos em acetato, óculos de sol hexagonais marca própria ODM, fornecedor de óculos de sol hexagonais sob medida, desenvolvimento OEM de óculos de sol hexagonais, fabricante de óculos de sol em acetato com aro espesso"
 ---
 
 ## Características

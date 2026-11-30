@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Percées en Métal de Luxe KRS-204 | Fournisseur d'Usine OEM"
-seoDescription: "Commandez des lunettes de soleil percées en métal KRS-204 de haute qualité auprès d'une usine OEM/ODM leader en Chine. Verres en nylon et charnières à ressort. MOQ 300 pour les marques B2B."
-seoKeywords: "fabricant de lunettes de soleil percées en métal, lunettes de soleil personnalisées OEM Chine, fournisseur de lunettes de marque propre, vente en gros de montures de luxe percées, usine de fabrication de lunettes haut de gamme ODM, vente en gros de lunettes de soleil à verres en nylon, exportateur de lunettes en métal premium, personnalisation de lunettes B2B"
+seoTitle: "Fabricant ODM lunettes de soleil en métal sans monture hexagonales sur mesure | KRS-204"
+seoDescription: "Lunettes de soleil hexagonales sans monture en métal premium, développement de monture ODM et teintes de verres nylon en marque privée, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sans monture hexagonales, lunettes de soleil en métal personnalisées OEM, usine de lunettes de soleil marque privée, fournisseur ODM de lunettes sans monture, fabricant de lunettes de soleil à verres nylon, développement de montures ODM, fabricant de lunettes de soleil personnalisées"
 ---
 ## Caractéristiques
 

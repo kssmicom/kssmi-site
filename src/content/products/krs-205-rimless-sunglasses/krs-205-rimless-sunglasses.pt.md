@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fornecedor grossista de óculos de sol em metal rimless de luxo KRS-205 | OEM"
-seoDescription: "Parceria com um principal fabricante de exportação chinês para óculos de sol em metal rimless de luxo KRS-205 de alta qualidade. Especializado em OEM/ODM com MOQ 300. Informe-se agora!"
-seoKeywords: "fabricante de óculos de sol em metal rimless, atacado de óculos de luxo China, óculos de sol rimless personalizados OEM, fábrica de óculos de sol de marca própria, fornecedor de óculos de sol KRS-205, óculos rimless de qualidade de exportação, óculos de sol de moda ODM China"
+seoTitle: "Fabricante de marca própria de óculos de sol de metal sem aro | KRS-205"
+seoDescription: "Produção para sua marca própria. Óculos de sol sem aro com ponte metálica em elos e hastes de metal premium, adaptados em ajuste e tom das lentes de nylon sob encomenda OEM/ODM, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol sem aro de metal, óculos de sol personalizados OEM, fábrica de óculos de sol de marca própria, fornecedor ODM de óculos sem aro, fabricante de óculos de sol com lentes de nylon, desenvolvimento de ajuste de óculos de sol, fabricante de óculos de sol de metal personalizados"
 ---
 ## Características
 

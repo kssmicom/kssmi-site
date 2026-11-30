@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Kính mát Titan Thời trang Xa xỉ | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm thương hiệu của bạn với kính mát titan tùy chỉnh KTS-022. Tính năng bản lề 2+1 và tròng kính nylon với MOQ 300 dành cho các đối tác kính mắt nhãn hiệu riêng."
-seoKeywords: "nhà sản xuất kính mát titan, kính mát OEM tùy chỉnh, kính mắt xa xỉ nhãn hiệu riêng, nhà máy kính titan Trung Quốc, kính mát tròng nylon tùy chỉnh, đối tác sản xuất kính mắt cao cấp, bán sỉ gọng titan Trung Quốc, kính mát thiết kế riêng OEM"
+seoTitle: "Nhà sản xuất kính mát titan vuông bo góc theo yêu cầu | KTS-022"
+seoDescription: "Kính mát titan vuông bo góc với vành và càng kính nhẹ, mảnh, được phát triển qua ODM với lựa chọn tròng nylon; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan vuông bo góc đặt riêng, kính mát titan nhãn hiệu riêng, nhà máy kính mát titan OEM, sản xuất kính titan ODM, kính mát titan vuông bo góc tùy chỉnh, nhà sản xuất kính titan"
 ---
 
 ## Đặc điểm

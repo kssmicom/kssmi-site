@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-003 Kacamata Srengenge Titanium Mewah Kustom | Pemasok Grosir"
-seoDescription: "Tingkatake label pribadi sampeyan karo kacamata srengenge titanium mewah KJS-003 kustom. OEM/ODM lengkap karo finishing plating ion, lapisan lensa canggih, lan MOQ fleksibel 300."
-seoKeywords: "pabrikan kacamata srengenge titanium, kacamata srengenge OEM kustom China, kacamata srengenge label pribadi mewah, pemasok kacamata titanium grosir, kacamata srengenge pigura asetat titanium, pabrik kacamata China, kacamata srengenge OEM kanggo merek mewah, kacamata premium sing bisa dikustomisasi"
+seoTitle: "Produsen kacamata srengenge asetat titanium ndhuwur rata miturut pesenan | KJS-003"
+seoDescription: "Ngarep kothak ndhuwur rata saka asetat karo tangkai titanium, digawe minangka kacamata srengenge label pribadi liwat pesenan OEM lan ODM wiwit 300 pasang/model."
+seoKeywords: "pabrikan kacamata srengenge titanium, kacamata srengenge asetat titanium kustom, pemasok kacamata srengenge persegi ndhuwur rata, pabrikan kacamata srengenge label pribadi, pabrik kacamata srengenge OEM/ODM, kacamata srengenge rangka asetat titanium, pabrikan kacamata srengenge mewah kustom"
 ---
 
 ## Fitur

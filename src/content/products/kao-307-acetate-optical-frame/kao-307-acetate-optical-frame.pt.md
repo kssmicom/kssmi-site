@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Armações ópticas de acetato transparente | Fábrica B2B"
-seoDescription: "Armações de acetato Mazzucchelli transparente com hastes polidas à mão e dobradiças rebitadas 7 segmentos. Logos e cores sob medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato transparente, hastes OEM de acetato polidas à mão, armações personalizadas de acetato Mazzucchelli na China, armações ópticas de marca própria para boutiques, óculos de acetato tartaruga no atacado, armações ópticas com logotipo em relevo personalizado, armações ópticas ODM com cores personalizadas, fabricação de óculos de design"
+seoTitle: "Fabricante OEM de armações ópticas redondas de acetato | KAO-307"
+seoDescription: "Armações ópticas redondas pequenas em acetato Mazzucchelli tartaruga com aro fino. Adapte cores e dimensões para sua linha de marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas redondas de acetato, fabricante de óculos sob medida, armações ópticas OEM ODM, óculos de acetato de marca própria, armações de acetato Mazzucchelli, armações redondas pequenas, fabricante de armações de acetato sob medida"
 ---
 
 ## Características

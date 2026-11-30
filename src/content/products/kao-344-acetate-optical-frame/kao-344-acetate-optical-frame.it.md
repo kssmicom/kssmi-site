@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Montatura Ottica Retrò in Acetato Mazzucchelli | Fabbrica Custom"
-seoDescription: "Arricchisci il tuo portfolio private label con le montature retrò KAO-344 in acetato Mazzucchelli. Caratterizzate da robuste cerniere 4+3 e supporto OEM/ODM completo con MOQ 300."
-seoKeywords: "montature in acetato Mazzucchelli, ingrosso montature ottiche, produttore occhiali Cina, fabbrica occhiali Cina, marchi occhiali di lusso, occhiali in acetato private label, montature ottiche personalizzabili, produzione occhiali su misura"
+seoTitle: "Fabbrica ODM di montature ottiche aviatore in acetato su misura | KAO-344"
+seoDescription: "Montature ottiche aviatore a doppio ponte in acetato Mazzucchelli. Adatta forma del frontale, ponte e calzata tramite sviluppo ODM; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature aviatore in acetato tartarugato OEM, fabbrica di montature aviatore su misura, montature aviatore in acetato private label ODM, sviluppo di montature aviatore retrò in acetato, personalizzazione della calzata di montature aviatore in acetato, fornitore di montature aviatore Mazzucchelli"
 ---
 
 ## Caratteristiche

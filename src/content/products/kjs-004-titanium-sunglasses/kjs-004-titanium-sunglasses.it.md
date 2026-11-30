@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole KJS-004 in Titanio di Lusso | Fornitore Premium"
-seoDescription: "Eleva il portafoglio del tuo marchio privato con occhiali da sole in titanio di lusso personalizzabili. Con cerniere 3+2 e placcatura ionica. MOQ 300 per OEM."
-seoKeywords: "produttore occhiali da sole in titanio, fabbrica occhiali lusso personalizzati, OEM occhiali titanio Cina, fornitore occhiali da sole su misura, montature in titanio private label, ingrosso occhiali sole lusso Cina, produzione occhiali personalizzabili"
+seoTitle: "Fabbrica OEM di occhiali da sole geometrici in acetato e titanio private label | KJS-004"
+seoDescription: "Occhiali da sole geometrici con frontale deciso in acetato e aste in titanio. Produzione sulle vostre specifiche per private label o OEM/ODM; minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, produttore di occhiali da sole geometrici in acetato, occhiali da sole personalizzati in acetato e titanio, fabbrica di occhiali dal design geometrico, occhiali da sole a marchio privato OEM, produttore di occhiali OEM/ODM, fornitore di occhiali da sole in acetato di lusso"
 ---
 
 ## Caratteristiche

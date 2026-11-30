@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-227 Unique Luxury Metal Optical Frames | Wholesale Supplier"
-seoDescription: "Elevate your private label portfolio with customizable KMO-227 acetate and metal optical frames. Premium hybrid construction, 300 MOQ, and full OEM/ODM support."
-seoKeywords: "acetate metal optical frames, custom eyewear manufacturer, wholesale metal optical frames, Chinese eyewear factory, OEM ODM optical frames, luxury private label eyewear, premium boutique eyewear production, customizable unisex frames"
+seoTitle: "Custom Rounded-Square Acetate Metal Frames Manufacturer | KMO-227"
+seoDescription: "Rounded-square acetate optical frames with slim metal temples, adapted to your private label requirements as a mixed-material model, 300 pairs/model."
+seoKeywords: "acetate metal optical frames manufacturer, custom rounded square optical frames OEM, private label acetate metal frames, acetate optical frames factory, metal temple optical frames supplier, ODM acetate frames development, custom optical frames manufacturer"
 ---
 
 ## Technical Features

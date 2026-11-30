@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Lüks Klasik Metal Optik Çerçeveler | Özel Fabrika"
-seoDescription: "Dayanıklı 2+1 menteşelere sahip premium metal optik çerçevelerimizle özel marka yelpazenizi geliştirin. 300 MOQ'da tam OEM/ODM özelleştirme."
-seoKeywords: "metal optik çerçeve üreticisi, özel OEM gözlük, lüks özel marka gözlük, toptan metal çerçeveler, Çin özel gözlük fabrikası, premium marka tedarikçisi, özelleştirilebilir optik çerçeveler"
+seoTitle: "Özel marka optik çerçeve üreticisi | KMO-232"
+seoDescription: "İnce metal saplı optik çerçeveler; özel etiketinizle boyut ve uyum uyarlaması yapılarak üretilir. Minimum 300 çift/model."
+seoKeywords: "optik çerçeve, özel optik çerçeve üreticisi, özel markalı optik çerçeveler, OEM ODM optik çerçeveler, gözlük çerçevesi tedarikçisi, siparişe özel gözlük üreticisi, optik çerçeve fabrikası"
 ---
 
 ## Özellikler

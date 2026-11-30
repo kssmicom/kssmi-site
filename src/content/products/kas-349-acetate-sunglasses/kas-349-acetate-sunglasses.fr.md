@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Unisexe KAS-349 | Fabricant sur Mesure"
-seoDescription: "Enrichissez votre portefeuille de marques avec des lunettes de soleil en acétate unisexes personnalisables. Nous offrons une production OEM/ODM premium, des verres en nylon et des charnières personnalisées avec un MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, marques de lunettes de marque propre, usine de lunettes en Chine, lunettes de soleil en acétate personnalisables, lunettes de mode en gros, fournisseur de lunettes sur mesure"
+seoTitle: "Usine OEM de lunettes de soleil carrées oversize en acétate pour marque propre | KAS-349"
+seoDescription: "Lunettes de soleil oversize carrées en acétate Mazzucchelli avec verres nylon. Nous affinons le front marqué et la finition ; minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil oversize en acétate Mazzucchelli, fabricant de lunettes de soleil carrées oversize, lunettes de soleil en acétate en marque privée OEM, usine de lunettes de soleil à front marqué sur mesure, développement ODM de lunettes de soleil en acétate, fournisseur de lunettes de soleil à verres nylon, approvisionnement en montures de soleil en acétate"
 ---
 
 ## Caractéristiques

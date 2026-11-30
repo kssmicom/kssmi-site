@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Montures Optiques en Métal Fashion Uniques | Fournisseur en Gros"
-seoDescription: "Élevez votre portefeuille de marque propre avec les montures optiques en métal personnalisables KMO-258. Faces en acétate premium avec branches plaquées ioniquement pour les marques de luxe. MOQ 300."
-seoKeywords: "montures acétate métal, montures optiques métal, fabricant de lunettes, usine de lunettes Chine, marques de lunettes de marque propre, montures optiques en gros, production de lunettes personnalisables, lunettes plaquées ioniquement"
+seoTitle: "Usine Montures Rondes Acétate à Pont Métallique sur mesure | KMO-258"
+seoDescription: "Production pour votre marque propre. Cercles ronds en acétate bleu lac sur un pont et des branches métalliques fins; choisissez teintes d'acétate translucide et placage, dès 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques rondes en acétate sur mesure, montures en acétate à pont métallique, montures optiques en acétate translucide, usine de montures optiques en marque privée, fournisseur de montures en acétate OEM ODM, montures rondes à pont métallique, montures optiques en acétate sur mesure"
 ---
 
 ## Caractéristiques

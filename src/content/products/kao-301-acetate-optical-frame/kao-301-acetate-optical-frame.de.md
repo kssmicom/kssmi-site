@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Acetat-Brillenfassungen in Rauchviolett | OEM-Fabrik"
-seoDescription: "Mazzucchelli-Acetatfassungen in Rauchviolett mit genieteten 7-teiligen Scharnieren. OEM/ODM-Wunschmaße und eigene Laserlogos; 100 Paar/Farbe, 300 Paar/Modell."
-seoKeywords: "Hersteller rauchvioletter Acetat-Brillenfassungen, OEM-Brillen aus Mazzucchelli-Acetat, Brillenfassungen mit individuellem Laserlogo, Acetat-Brillenfassungsfabrik in China, Eigenmarken-Fassungen für Boutiquemarken, Großhandel für Unisex-Acetat-Brillen, Brillenfassungsproduktion mit genieteten Scharnieren, ODM-Brillenfassungen in individuellen Größen"
+seoTitle: "Hersteller rechteckiger Acetatfassungen nach Maß | KAO-301"
+seoDescription: "Klassische rechteckige Brillenfassungen aus gestreiftem Mazzucchelli-Acetat mit markanter Oberlinie. Farben und Maße für Private Label anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller rechteckiger Acetatfassungen nach Maß, gestreifte Acetatfassungen, Private-Label-Brillenfassungen, Mazzucchelli-Acetatfassungen, Acetatfassungen OEM ODM, klassische rechteckige Brillen, Brillenhersteller nach Maß"
 ---
 
 ## Eigenschaften

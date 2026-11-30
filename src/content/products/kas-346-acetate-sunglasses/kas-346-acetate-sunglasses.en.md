@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-346 Trendy Unisex Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier bespoke manufacturer for KAS-346 high-quality Mazzucchelli acetate sunglasses. Offering full OEM/ODM customization with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, bespoke sunglasses OEM, premium sunglasses supplier, China eyewear production"
+seoTitle: "Mazzucchelli Square Acetate Sunglasses Manufacturer | KAS-346"
+seoDescription: "Bold square acetate sunglasses in Mazzucchelli, JIMEI or JINYU acetate; adapt the straight-brow profile and colorway for private label. 300 pairs/model."
+seoKeywords: "Mazzucchelli square acetate sunglasses, custom square acetate sunglasses manufacturer, private label bold square sunglasses OEM, ODM acetate sunglasses development, nylon lens sunglasses factory, acetate sunglass frame supplier, custom acetate eyewear manufacturing"
 ---
 
 ## Technical Features

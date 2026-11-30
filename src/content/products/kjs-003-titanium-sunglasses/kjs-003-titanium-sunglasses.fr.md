@@ -32,9 +32,9 @@ gallery:
 customizable: true
 featured: true
 
-seoTitle: "KJS-003 Lunettes de Soleil en Titane de Luxe Personnalisées | Fournisseur en Gros"
-seoDescription: "Élevez votre marque de distributeur avec des lunettes de soleil KJS-003 en titane de luxe personnalisées. OEM/ODM complet avec finitions plaquées ioniques, revêtements de verres avancés et MOQ flexible de 300."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes OEM personnalisées Chine, lunettes de soleil de marque privée de luxe, fournisseur en gros de lunettes en titane, monture de lunettes acétate et titane, usine de lunettes chinoise, lunettes OEM pour marques de luxe, lunettes premium personnalisables"
+seoTitle: "Fabricant de lunettes de soleil en acétate et titane à dessus droit sur mesure | KJS-003"
+seoDescription: "Face carrée en acétate à dessus droit avec branches en titane, fabriquées en lunettes de soleil de marque privée via une production OEM et ODM dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil personnalisées en acétate et titane, fournisseur de lunettes de soleil carrées à dessus droit, fabricant de lunettes de soleil de marque privée, usine de lunettes de soleil OEM/ODM, lunettes de soleil à monture en acétate et titane, fabricant de lunettes de soleil de luxe personnalisées"
 ---
 
 ## Caractéristiques

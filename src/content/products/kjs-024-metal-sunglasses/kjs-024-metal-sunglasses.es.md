@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Gafas de Sol de Metal Personalizadas de Lujo | Fabricante"
-seoDescription: "¿Busca gafas de lujo a medida? Asóciese con nuestra fábrica premium para elegantes gafas de sol de metal con galvanoplastia iónica avanzada. OEM/ODM desde 300 uds."
-seoKeywords: "fabricante gafas de sol metal lujo, gafas OEM personalizadas China, fábrica monturas metal a medida, proveedor gafas sol marca privada, producción gafas boutique venta al por mayor, fabricante chino de gafas de sol personalizadas, gafas de metal premium OEM"
+seoTitle: "Gafas de Sol sin Montura de Metal de Marca Propia, Fábrica OEM | KJS-024"
+seoDescription: "Gafas de sol sin montura de metal con varillas esculpidas tono oro, desarrolladas por ODM para líneas de marca propia de diseño escultórico, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol sin montura de metal, gafas de sol sin montura a medida OEM, fábrica de gafas de sol de metal de marca propia, proveedor de gafas de sol sin montura, desarrollo de diseño de gafas de sol de metal, gafas de sol con varillas esculpidas OEM, fábrica de gafas de sol de metal a medida"
 ---
 
 ## Características

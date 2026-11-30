@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-020 Gafas de Sol de Lujo en Acetato y Titanio | Fabricante OEM"
-seoDescription: "Eleve su marca con gafas de sol premium de acetato y titanio aeroespacial. Ofrecemos personalización OEM/ODM completa y lentes de nylon con un bajo MOQ de 300."
-seoKeywords: "fabricante de gafas de sol de acetato y titanio, gafas de lujo personalizadas OEM, gafas de sol de titanio de marca privada, proveedor mayorista de monturas premium, fábrica china de gafas personalizadas, producción de gafas de sol a medida, OEM de gafas para casas de moda de lujo"
+seoTitle: "Fabricante OEM de gafas de sol oversize acetato y titanio | KJS-020"
+seoDescription: "Gafas de sol oversize cuadradas de acetato con patillas de titanio, listas para adaptar ancho del aro y ajuste a tu marca. Fabricación OEM/ODM desde 300 pares/modelo."
+seoKeywords: "gafas de sol oversize cuadradas de acetato, fabricante de gafas de sol oversize a medida, gafas de sol acetato titanio OEM, gafas de sol oversize marca privada, fábrica de gafas de sol oversize, producción OEM ODM de gafas de sol oversize, proveedor de gafas de sol de acetato de lujo"
 ---
 
 ## Características

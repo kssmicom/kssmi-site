@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-023 Kacamata Hitam Titanium Mewah Wani | Produsen Kustom"
-seoDescription: "Angkat merek label pribadi sampeyan nganggo kacamata ireng titanium sing wani. Nampilake engsel 3+2 laras khusus lan lapisan ion awet. Dhukungan OEM/ODM lengkap karo MOQ 300."
-seoKeywords: "produsen kacamata ireng titanium khusus, pabrik kacamata OEM pesanan, kacamata ireng label pribadi mewah, pigura titanium grosir, produksi kacamata premium Cina, pemasok kacamata merek butik, kacamata ireng titanium sing bisa disesuaikan"
+seoTitle: "Produsen Kacamata Hitam Titanium Ndhuwur Rata Kustom | KJS-023"
+seoDescription: "Kacamata hitam titanium ndhuwur rata kanthi rim kandel warna emas lan gagang titanium, digawe miturut spesifikasi OEM minangka model label pribadi, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium kustom, kacamata hitam titanium ndhuwur rata OEM, pabrik kacamata hitam titanium label pribadi, pemasok kacamata hitam titanium, pangembangan kacamata hitam titanium ODM, produsen kacamata hitam ndhuwur rata gagah, pabrik kacamata hitam logam kustom OEM"
 ---
 
 ## Fitur

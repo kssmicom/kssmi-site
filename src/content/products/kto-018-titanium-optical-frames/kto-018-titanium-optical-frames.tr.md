@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-018 Trend Lüks Titanyum Optik Çerçeveler | Özel Fabrika"
-seoDescription: "Özelleştirilebilir KTO-018 titanyum optik çerçevelerle özel markalı portföyünüzü yükseltin. 300 MOQ OEM için 4+3 menteşe ve havacılık sınıfı titanyum içerir."
-seoKeywords: "titanyum optik çerçeve üreticisi, özel titanyum gözlük OEM, lüks özel markalı optik çerçeveler, Çin titanyum gözlük fabrikası, özelleştirilebilir titanyum çerçeve toptan satış, ısmarlama gözlük üretimi Çin, premium optik çerçeve tedarikçisi, lüks gözlük markası ortağı"
+seoTitle: "Özel Markalı Yuvarlak Titanyum Optik Çerçeve OEM üreticisi | KTO-018"
+seoDescription: "İki renk kombinasyonlarında yuvarlak titanyum optik çerçeveler; çerçeve kenarının genişliğini ve renk karışımını OEM ve özel markalı üretim için uyarlayın, model başına en az 300 çift."
+seoKeywords: "yuvarlak titanyum optik çerçeveler, siparişe özel titanyum optik çerçeve üreticisi, özel markalı titanyum gözlük çerçeveleri, iki renkli titanyum optik çerçeveler, OEM ODM optik çerçeve geliştirme, siparişe özel gözlük üreticisi, titanyum optik çerçeve fabrikası"
 ---
 
 ## Özellikler

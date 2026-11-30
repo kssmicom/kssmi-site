@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol KMS-118 de Luxo em Metal e Acetato | Fábrica"
-seoDescription: "Seja parceiro de um fabricante líder para óculos KMS-118 em metal e acetato. Dobradiças de barril 2+1 e personalização OEM/ODM completa com 300 MOQ."
-seoKeywords: "óculos de sol metal acetato, óculos moda luxo, fabricante óculos OEM, fábrica óculos China, marcas óculos premium, óculos personalizados atacado"
+seoTitle: "Fábrica de OEM óculos de sol retangulares de acetato e metal sob medida | KMS-118"
+seoDescription: "Frentes retangulares de acetato com hastes finas de metal; adapte o tom do acetato, a cor das lentes e o ajuste das hastes à sua marca. A partir de 300 pares/modelo."
+seoKeywords: "óculos de sol retangulares de acetato e metal, fabricante de óculos de sol de acetato personalizados, óculos de sol de acetato e metal OEM, óculos de sol de acetato marca própria, fábrica de óculos de sol de acetato tartaruga, óculos de sol de acetato com hastes de metal, produção OEM ODM de óculos de sol"
 ---
 
 ## Características

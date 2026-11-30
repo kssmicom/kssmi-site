@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Cesur Unisex Titanyum Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Özel havacılık sınıfı titanyum çerçeveler mi arıyorsunuz? Dayanıklı iyon kaplama ve 300 MOQ ile premium OEM/ODM özelleştirmesi için fabrikamızla ortak olun."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel gözlük OEM, özel titanyum güneş gözlüğü, premium bağımsız marka gözlük, Çin CNC gözlük üretimi, özel güneş gözlüğü fabrikası, toptan lüks titanyum çerçeveler, özel marka güneş gözlüğü"
+seoTitle: "OEM Navigator Titanyum Güneş Gözlüğü Üreticisi | KJS-015"
+seoDescription: "İyon kaplama uygulanmış titanyumda iddialı navigator silueti. Modeli ODM geliştirme aşamasından kendi markanızla üretime taşıyın; 300 çift/model."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, navigator güneş gözlüğü OEM fabrikası, özel etiket titanyum güneş gözlüğü, özel navigator gözlük geliştirme, iddialı titanyum çerçeveler, lüks titanyum güneş gözlüğü üretimi, OEM/ODM güneş gözlüğü üretimi"
 ---
 
 ## Özellikler

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Monturas de acetato cebra y carey | Fabricante a medida"
-seoDescription: "Monturas ópticas de acetato Mazzucchelli cebra o carey con bisagras de 7 segmentos. Colores y logos metálicos a medida OEM/ODM desde tan solo 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato cebra, monturas ópticas OEM carey personalizadas, gafas de acetato Mazzucchelli estampado en China, monturas ópticas de diseño de marca privada, gafas de acetato al por mayor para boutiques, gafas ópticas con logotipo metálico personalizado, monturas ópticas con bisagras remachadas, fábrica china de monturas ópticas de acetato"
+seoTitle: "Fábrica OEM de monturas flat-top de acetato a medida | KAO-003"
+seoDescription: "Fabricación OEM a medida de monturas flat-top de aro grueso en acetato Mazzucchelli, adaptadas a sus requisitos de diseño y marca; 300 pares/modelo."
+seoKeywords: "fabricante de monturas de acetato a medida, monturas de gafas flat-top, fábrica OEM de monturas de gafas, monturas de acetato Mazzucchelli, monturas ópticas de aro grueso, fabricación de monturas de marca propia, fabricación de gafas a medida, gafas de acetato ODM"
 ---
 
 ## Características

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Montures luxe acétate transparent | Fabricant sur mesure"
-seoDescription: "Montures acétate Mazzucchelli finies main, charnières à 5 charnons. Tailles et logos métal sur mesure OEM/ODM; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques de luxe en acétate transparent, montures OEM en acétate Mazzucchelli finies à la main, lunettes optiques avec logo métallique personnalisé, fournisseur de montures optiques en acétate en Chine, montures en marque propre pour maisons de mode, montures optiques avec charnières articulées en gros, montures optiques ODM aux dimensions sur mesure, montures optiques sur mesure pour chaînes de magasins"
+seoTitle: "Fabricant de montures flat-top en acétate sur mesure | KAO-015"
+seoDescription: "Montures optiques rectangulaires flat-top en acétate Mazzucchelli. Personnalisez le contraste face-branches en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate sur mesure, montures en acétate flat-top, montures rectangulaires OEM, lunettes en acétate en marque propre, montures en acétate Mazzucchelli, fabricant de lunettes sur mesure, montures optiques OEM ODM"
 ---
 
 ## Caractéristiques

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Titanio KJS-021 | Fabricante OEM Premium"
-seoDescription: "Eleve su marca de gafas con nuestras gafas de sol de titanio de grado aeroespacial. Con lentes de nylon y personalización OEM/ODM completa desde 300 unidades."
-seoKeywords: "fabricante gafas de sol de titanio, fábrica gafas OEM personalizadas, gafas de sol marca privada lujo, marcos de titanio al por mayor, producción de gafas premium china, proveedor de gafas a medida, fabricante de gafas personalizadas"
+seoTitle: "Fabricante de gafas de sol cuadradas titanio marca privada | KJS-021"
+seoDescription: "Gafas de sol cuadradas con montura y patillas de titanio; ajuste y acabado superficial adaptables a tu marca. Producción OEM/ODM desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol cuadradas de titanio, gafas de sol de titanio OEM a medida, gafas de sol de titanio marca privada, fábrica de gafas de sol de titanio, producción OEM de gafas de sol metálicas, desarrollo ODM de gafas de sol de titanio, proveedor de gafas de sol metálicas cuadradas"
 ---
 
 ## Características

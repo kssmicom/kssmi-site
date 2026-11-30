@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-007 Luxury Titanium Sunglasses | Premium OEM Manufacturer"
-seoDescription: "Elevate your private label eyewear portfolio with our luxury titanium sunglasses. Featuring premium ion plating and full OEM/ODM customization with a 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, luxury private label eyewear, custom OEM sunglasses, bespoke titanium frames, Chinese premium eyewear factory, boutique fashion sunglasses supplier, wholesale titanium sunglasses"
+seoTitle: "Bold Double-Bridge Aviator Titanium Sunglasses Factory | KJS-007"
+seoDescription: "Double-bridge square aviator sunglasses in titanium, produced to your order as private label or OEM/ODM work, with 300 pairs/model as the minimum."
+seoKeywords: "titanium sunglasses manufacturer, double bridge aviator sunglasses, square aviator sunglasses factory, custom aviator sunglasses OEM, private label aviator sunglasses, luxury titanium eyewear manufacturer, OEM/ODM sunglasses manufacturer"
 ---
 
 ## Technical Features

@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Occhiali da Sole in Titanio Unici | Partner di Produzione"
-seoDescription: "Collabora con un produttore leader per occhiali da sole in titanio di lusso. Offriamo personalizzazione OEM/ODM completa per marchi privati con un MOQ di 300 pezzi."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali da sole OEM personalizzati, occhiali luxury private label, montature in titanio all'ingrosso, fabbrica occhiali Cina, fornitore occhiali da sole premium, produttore occhiali personalizzati"
+seoTitle: "Fabbrica di occhiali da sole rotondi in titanio private label | KTS-021"
+seoDescription: "Sviluppate occhiali da sole tondi sottili in titanio con il vostro marchio e scegliete le lenti in nylon per il vostro design; minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole rotondi in titanio su misura, occhiali da sole rotondi in titanio private label, produzione OEM di occhiali da sole in titanio, fabbrica ODM di occhiali in titanio, occhiali da sole rotondi in titanio personalizzati, sviluppo di occhiali in titanio su misura"
 ---
 
 ## Caratteristiche

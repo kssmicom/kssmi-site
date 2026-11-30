@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-505 Kính mát kim loại cổ điển Unisex | Nhà sản xuất theo yêu cầu"
-seoDescription: "Kính mát kim loại cao cấp mạ ion, tròng kính nylon có thể tùy chỉnh và bản lề thùng 2+1. Thiết kế dành cho các thương hiệu xa xỉ với dịch vụ OEM/ODM đầy đủ và MOQ 300 cái."
-seoKeywords: "kính mát kim loại tùy chỉnh, nhà sản xuất kính mát kim loại, bán buôn kính mắt kim loại, kính mắt nhãn hiệu riêng cao cấp, nhà máy kính mát kim loại Trung Quốc, kính mát OEM tùy chỉnh, sản xuất kính mắt thiết kế riêng, nhà cung cấp kính mát mạ ion"
+seoTitle: "OEM/ODM Nhà sản xuất kính mát kim loại oval theo yêu cầu | KMS-505"
+seoDescription: "Kính mát kim loại oval cổ điển với gọng mảnh mạ ion và tròng nylon nhuộm màu. Chọn màu sắc cho OEM hoặc nhãn riêng; tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát kim loại oval theo yêu cầu, nhà sản xuất kính mát kim loại, kính mát oval nhãn riêng, nhà máy kính mát kim loại OEM ODM, nhà cung cấp gọng kim loại mạ ion, nhà sản xuất kính mắt theo yêu cầu, nhà máy kính mát oval OEM"
 ---
 
 ## Đặc điểm

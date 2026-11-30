@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Logam Tanpa Rim Mewah KRS-203 | Pengilang OEM & ODM"
-seoDescription: "Rakan kongsi dengan kilang Cina profesional untuk cermin mata hitam tanpa rim logam premium KRS-203. Menawarkan 300 MOQ untuk label peribadi OEM/ODM dan kanta nilon tersuai."
-seoKeywords: "pengilang cermin mata hitam logam tanpa rim, pengeluaran kacamata premium KRS-203, label peribadi kacamata China, borong cermin mata hitam tanpa rim, cermin mata hitam kanta nilon tersuai, pembekal kacamata engsel spring, kilang kacamata B2B China, kilang kacamata eksport mewah"
+seoTitle: "Kilang OEM cermin mata hitam logam tanpa bingkai lapan segi tersuai | KRS-203"
+seoDescription: "Cermin mata hitam tanpa bingkai lapan segi dengan tangkai logam premium dan kanta nilon, serta pewarnaan kanta dan pemilihan bahan label peribadi dalam OEM, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam tanpa bingkai lapan segi, cermin mata hitam logam tersuai OEM, kilang cermin mata hitam label peribadi, pembekal ODM cermin mata tanpa bingkai, pengeluar cermin mata hitam kanta nilon, pembangunan pewarnaan kanta tersuai, pengeluar cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

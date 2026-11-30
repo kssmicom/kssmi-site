@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-348 Frame Optik Asetat Klasik Retro | Pemasok Kustom"
-seoDescription: "Tingkatake rantai optik sampeyan nganggo frame asetat Mazzucchelli premium KAO-348. Kita nawarake kustomisasi OEM/ODM lengkap karo MOQ 300."
-seoKeywords: "produsen frame optik asetat, kacamata oem kustom, kacamata label pribadi mewah, grosir frame asetat kustom"
+seoTitle: "Produsen OEM/ODM Frame Asetat Persegi Kandel | KAO-348"
+seoDescription: "Frame persegi kandel asetat Mazzucchelli kanthi ndhuwur lurus, ireng utawa cangkang. Setel pas lan ngarep kanggo OEM/ODM; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, frame asetat persegi kandel OEM, pabrik frame asetat pinggir kandel kustom, frame optik asetat label pribadi ODM, pangembangan frame asetat ndhuwur lurus, kustomisasi pas frame asetat amba, supplier kacamata asetat Mazzucchelli"
 ---
 
 ## Fitur

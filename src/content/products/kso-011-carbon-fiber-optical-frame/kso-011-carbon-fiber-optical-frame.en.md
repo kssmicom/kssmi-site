@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-011 Luxury Carbon Fiber Optical Frame | Wholesale Supplier"
-seoDescription: "Partner with a premier Chinese manufacturer for KSO-011 luxury carbon fiber optical frames with titanium temples. OEM/ODM for private labels with 200 MOQ."
-seoKeywords: "carbon fiber optical frames manufacturer, custom titanium eyewear China, private label carbon fiber frames, wholesale luxury optical eyewear, OEM carbon fiber glasses factory, B2B optical frame supplier, high-end carbon fiber eyewear OEM, export quality optical frames"
+seoTitle: "Private Label Square Carbon Fiber Optical Frames OEM Factory | KSO-011"
+seoDescription: "Square carbon fiber optical frames with softened corners and titanium temples; tune the front pattern and fit for OEM orders, minimum 200 pairs/model."
+seoKeywords: "custom square carbon fiber optical frames, square carbon fiber eyeglass frames manufacturer, titanium temple square optical frames, private label square frames factory, carbon fiber optical frames OEM supplier, custom square eyeglass frames, ODM optical frame development"
 ---
 
 ## Technical Features

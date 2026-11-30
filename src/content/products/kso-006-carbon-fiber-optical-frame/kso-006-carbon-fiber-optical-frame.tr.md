@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-006 Lüks Karbon Elyaf Optik Çerçeve | OEM & ODM Üreticisi"
-seoDescription: "Premium metal saplara sahip KSO-006 lüks karbon elyaf optik çerçeve. Küresel ihracata hazır 200 MOQ siparişler için lider Çinli OEM/ODM gözlük üreticisi."
-seoKeywords: "karbon elyaf optik çerçeve üreticisi, özel OEM gözlük Çin, özel marka karbon elyaf çerçeveler, lüks optik çerçeve fabrikası, toptan karbon elyaf gözlük, ihracat kalitesinde optik çerçeveler, Çin gözlük OEM ODM servisi, B2B optik çerçeve tedarikçisi"
+seoTitle: "Özel Etiket Yuvarlak Karbon Elyaf Optik Çerçeve Fabrikası | KSO-006"
+seoDescription: "Karbon abanoz renkli yuvarlak karbon elyaf optik çerçeve, mavi metal saplarla üretilir; yüzey, ton ve oturuş ODM programları için geliştirilir, 200 çift/model."
+seoKeywords: "özel üretim karbon elyaf optik çerçeve, yuvarlak karbon elyaf optik çerçeve üreticisi, mavi metal saplı gözlük fabrikası, özel etiket karbon elyaf çerçeve, metal saplı çerçeve tedarikçisi, OEM ODM karbon elyaf gözlük, özel üretim yuvarlak optik çerçeve"
 ---
 
 ## Özellikler

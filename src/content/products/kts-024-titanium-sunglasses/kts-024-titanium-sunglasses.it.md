@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-024 Occhiali da Sole in Titanio Unisex Eleganti | Produttore su Misura"
-seoDescription: "Migliora il tuo portafoglio private label con gli occhiali da sole in titanio personalizzabili KTS-024. Caratterizzati da cerniere a barilotto 2+1 e lenti in nylon premium con un MOQ di 300 unità."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali da sole in titanio all'ingrosso, occhiali private label di lusso, fabbrica occhiali OEM personalizzati, fornitore montature in titanio Cina, produzione occhiali boutique, occhiali da sole unisex personalizzabili, fabbrica occhiali di design cinese"
+seoTitle: "Fabbrica OEM di occhiali da sole quadrati con angoli arrotondati in titanio | KTS-024"
+seoDescription: "Occhiali da sole quadrati arrotondati in titanio su montatura in metallo. ODM e OEM adattano finitura e tonalità delle lenti in nailon; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole quadrati in titanio su misura, occhiali in titanio private label, produttore di occhiali da sole ODM, fabbrica di occhiali da sole in metallo a cerchio completo, sviluppo di occhiali da sole su misura, fornitore di occhiali da sole in titanio"
 ---
 
 ## Caratteristiche

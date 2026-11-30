@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Kính Mát Axetat Unisex Táo Bạo | Nhà Sản Xuất Theo Yêu Cầu"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat unisex táo bạo KAS-302. Chất liệu Mazzucchelli cao cấp và tùy chỉnh OEM/ODM với MOQ 300."
-seoKeywords: "kính mát axetat, kính mát unisex, nhà sản xuất kính mắt, nhà máy kính mắt Trung Quốc, thương hiệu thời trang xa xỉ, kính mắt nhãn hiệu riêng, sản xuất kính mắt tùy chỉnh, nhà cung cấp kính mát OEM"
+seoTitle: "Xưởng OEM kính mát bầu dục kiểu dáng nổi bật bằng axetat Mazzucchelli | KAS-302"
+seoDescription: "Kính mát bầu dục kiểu dáng nổi bật bằng axetat Mazzucchelli với viền trên nhô cao. Điều chỉnh độ vừa unisex và màu tròng nylon cho nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat bầu dục theo yêu cầu, kính mát axetat unisex OEM ODM, kính mát axetat nhãn hiệu riêng, xưởng kính mát axetat Mazzucchelli, nhà cung cấp kính mát axetat bầu dục đậm cá tính, kính mát axetat bản rộng OEM, nhà sản xuất kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

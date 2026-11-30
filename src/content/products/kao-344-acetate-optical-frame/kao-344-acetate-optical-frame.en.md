@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Retro Mazzucchelli Acetate Optical Frame | Custom Factory"
-seoDescription: "Elevate your private label portfolio with KAO-344 retro Mazzucchelli acetate frames. Features robust 4+3 barrel hinges and full OEM/ODM support with 300 MOQ."
-seoKeywords: "Mazzucchelli acetate frames, wholesale optical frames, eyewear manufacturer China, China eyewear factory, luxury eyewear brands, private label acetate eyewear, customizable optical frames, bespoke eyewear production"
+seoTitle: "Custom Aviator Acetate Optical Frames ODM Factory | KAO-344"
+seoDescription: "Double-bridge aviator optical frames in Mazzucchelli acetate. Adapt the front shape, bridge and fit through ODM development; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, aviator tortoise acetate frames OEM, custom aviator eyeglass frames factory, private label aviator acetate frames ODM, retro aviator acetate frame development, aviator acetate frame fit customization, Mazzucchelli aviator frames supplier"
 ---
 
 ## Technical Features

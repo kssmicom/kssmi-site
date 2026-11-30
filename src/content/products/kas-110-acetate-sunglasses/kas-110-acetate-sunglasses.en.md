@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-110 Trendy Unisex Premium Acetate Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier Chinese factory for KAS-110 acetate sunglasses. High-end OEM/ODM production for fashion brands with 300 MOQ. Full custom logo support."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, fashion sunglasses ODM, premium sunglasses supplier, bespoke acetate eyewear production"
+seoTitle: "Custom Sculpted Oval Acetate Sunglasses Manufacturer | KAS-110"
+seoDescription: "Sculpted oval Mazzucchelli acetate sunglasses with a ribbed outer edge; OEM development with tailored colourways in pink tortoise, 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, oval acetate sunglasses OEM, private label acetate sunglasses factory, custom colour acetate sunglasses, sculpted oval sunglasses supplier, OEM eyewear manufacturer, pink tortoise acetate sunglasses"
 ---
 
 ## Technical Features

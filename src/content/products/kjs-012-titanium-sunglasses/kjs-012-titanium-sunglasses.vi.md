@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Kính Mát Titanium Xa Xỉ | Đối tác sản xuất cao cấp"
-seoDescription: "Nâng tầm thương hiệu của bạn với kính mát titanium siêu nhẹ kết hợp tròng kính nylon bền bỉ. Hỗ trợ tùy chỉnh OEM/ODM toàn diện với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát titanium, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, bán buôn gọng kính titanium, nhà máy kính mắt xa xỉ Trung Quốc, nhà cung cấp kính mát theo yêu cầu, sản xuất kính mắt cao cấp, kính mát titanium có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất kính mát titan thanh ngang OEM theo yêu cầu | KJS-012"
+seoDescription: "Kính mát titan hình chữ nhật với thanh ngang phía trước rộng, có vân, màu xám súng hoặc bạc; phát triển độ rộng thanh ngang và tỷ lệ tròng cho OEM, từ 300 cặp/mẫu."
+seoKeywords: "kính mát titan thanh ngang hình chữ nhật, nhà sản xuất kính mát thanh ngang, kính mát thanh ngang nhãn riêng OEM, phát triển kính mát thanh ngang, nhà máy kính mát titan tròng nylon, cung ứng gọng titan thanh ngang, sản xuất OEM kính titan"
 ---
 
 ## Đặc điểm

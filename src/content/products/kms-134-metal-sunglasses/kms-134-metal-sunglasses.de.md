@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Herren Metall-Sonnenbrillen KMS-134 Luxus | Produktionspartner"
-seoDescription: "Arbeiten Sie mit einem führenden Hersteller für KMS-134 Luxus-Metallsonnenbrillen zusammen. Doppelsteg-Design, MOQ 300 und voller OEM/ODM-Service."
-seoKeywords: "Metall-Sonnenbrillen Hersteller, individuelle OEM Metallbrillen, Luxus Eigenmarken Sonnenbrillen, Großhandel Metallrahmen China, Premium Herren Sonnenbrillen Fabrik, maßgeschneiderte Metallbrillen Produktion, chinesischer Sonnenbrillen Lieferant, anpassbare Doppelsteg Sonnenbrillen"
+seoTitle: "Hersteller quadratischer Aviator-Metall-Sonnenbrillen nach Maß | KMS-134"
+seoDescription: "Quadratische Aviatorgläser in einer breiten Metallfassung mit Doppelsteg; passen Sie Breite, Finish und Glasfarbe für Private Label an. MOQ 300 Paar/Modell."
+seoKeywords: "quadratische Aviator-Sonnenbrillen aus Metall, Hersteller individueller Aviator-Sonnenbrillen, Aviator-Sonnenbrillen mit Doppelsteg OEM, Aviator-Sonnenbrillen aus Metall Private Label, Fabrik für Aviator-Sonnenbrillen aus Metall, Hersteller von Sonnenbrillen mit Nylongläsern, OEM ODM Sonnenbrillenproduktion"
 ---
 
 ## Eigenschaften

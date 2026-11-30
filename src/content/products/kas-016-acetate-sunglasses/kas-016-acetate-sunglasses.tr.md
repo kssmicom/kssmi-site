@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-016 Lüks Trend Asetat Güneş Gözlüğü | Özel Üretim Üreticisi"
-seoDescription: "KAS-016 premium Mazzucchelli asetat güneş gözlükleriyle lüks gözlük markanızı büyütün. 300 MOQ ile tam OEM/ODM özelleştirme sunuyoruz. Bugün ortağımız olun."
-seoKeywords: "Mazzucchelli asetat güneş gözlüğü, özel güneş gözlüğü üreticisi, OEM güneş gözlüğü fabrikası, Çinli gözlük üreticisi, lüks moda markası tedarikçisi, özel marka gözlük üretimi, özelleştirilebilir asetat çerçeveler, ısmarlama güneş gözlüğü üretimi"
+seoTitle: "Siparişe Özel Altıgen Asetat Güneş Gözlüğü OEM Üreticisi | KAS-016"
+seoDescription: "Belirgin çerçeve geometrisine sahip altıgen Mazzucchelli asetat güneş gözlükleri, seçtiğiniz asetat levha ve naylon lens tonunda üretilir. Model başına 300 çift."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü üreticisi, altıgen asetat güneş gözlüğü OEM, geometrik asetat güneş gözlüğü fabrikası, özel etiket altıgen güneş gözlüğü ODM, siparişe özel altıgen güneş gözlüğü tedarikçisi, altıgen güneş gözlüğü OEM geliştirme, kalın çerçeveli asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

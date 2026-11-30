@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Kühne Luxus Unisex Acetat Sonnenbrille | Maßgeschneiderter Lieferant"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit maßgeschneiderten Unisex-Mazzucchelli-Acetat-Sonnenbrillen. Wir bieten komplette OEM/ODM-Anpassung und ein zugängliches 300 MOQ."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Luxus-Eigenmarkenbrillen, Großhandel Acetatrahmen, chinesische Brillenfabrik, maßgeschneiderte Unisex-Sonnenbrillen OEM, Premium-Brillenlieferant, China Brillenproduktion"
+seoTitle: "Hersteller markanter rechteckiger Acetat-Sonnenbrillen nach Maß | KAS-119"
+seoDescription: "Markante rechteckige Sonnenbrillen aus Mazzucchelli-, JIMEI- oder JINYU-Acetat. Entwickeln Sie die Mosaikfarbgebung und Frontproportionen für OEM; 300 Paar/Modell."
+seoKeywords: "Hersteller von Acetat-Sonnenbrillen nach Maß, Acetat-Sonnenbrillen OEM ODM, Acetat-Sonnenbrillen für Eigenmarken, Hersteller von Mazzucchelli-Acetat-Sonnenbrillen, Fabrik für rechteckige Acetat-Sonnenbrillen, Lieferant von Mosaik-Acetat-Sonnenbrillen, Fabrik für Sonnenbrillen nach Maß OEM"
 ---
 
 ## Technische Merkmale

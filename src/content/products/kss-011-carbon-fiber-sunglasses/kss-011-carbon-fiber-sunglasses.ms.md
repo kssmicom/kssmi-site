@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Cermin Mata Hitam Gentian Karbon Tersuai | Pembekal OEM"
-seoDescription: "Cermin mata hitam gentian karbon gred aeroangkasa premium daripada pengilang eksport China dengan penyesuaian OEM/ODM penuh dan label peribadi bermula dari 200 MOQ."
-seoKeywords: "pengilang cermin mata hitam gentian karbon, cermin mata hitam OEM tersuai, cermin mata label peribadi China, bingkai gentian karbon borong, kilang cermin mata CNC, cermin mata hitam sukan OEM, pembekal cermin mata mewah, cermin mata kualiti eksport"
+seoTitle: "Pengilang cermin mata hitam segi empat tepat gentian karbon tersuai | KSS-011"
+seoDescription: "Cermin mata hitam segi empat tepat gentian karbon dengan hadapan anyaman karbon matte dan kanta nilon; pilih warna kanta dan padanan untuk OEM, pada 200 pasang/model."
+seoKeywords: "cermin mata hitam segi empat tepat gentian karbon, pengilang cermin mata hitam gentian karbon tersuai, kilang cermin mata hitam anyaman karbon matte, cermin mata hitam kanta nilon OEM, cermin mata hitam segi empat tepat label peribadi, pembangunan cermin mata hitam gentian karbon OEM ODM, pembekal cermin mata hitam gentian karbon bingkai penuh"
 ---
 
 ## Ciri-ciri Utama

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Lunettes de Soleil en Titane de Luxe | Fournisseur en Gros Personnalisé"
-seoDescription: "Améliorez votre portefeuille de luxe avec nos lunettes de soleil en titane premium. Nous proposons une fabrication OEM/ODM sur mesure avec un MOQ flexible de 300 pour les marques B2B mondiales."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes OEM personnalisées, lunettes de soleil de luxe de marque privée, montures en titane en gros, usine chinoise de lunettes sur mesure, fournisseur de lunettes de soleil premium, production de lunettes de soleil personnalisables, fabrication de lunettes de luxe en Chine"
+seoTitle: "Usine OEM de lunettes de soleil géométriques sans monture en titane sur mesure | KJS-010"
+seoDescription: "Lunettes de soleil sans monture en titane à verres angulaires bleu ou violet dégradé ; nous adaptons géométrie et couleurs pour la marque privée, minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil en titane sans monture, fabricant de lunettes de soleil géométriques sans monture, usine OEM de lunettes de soleil sans monture sur mesure, développement du dessin des verres de lunettes de soleil sans monture, fournisseur de lunettes de soleil sans monture à verres nylon, approvisionnement en montures titane sans cerclage, fabrication OEM de lunettes sans monture"
 ---
 
 ## Caractéristiques

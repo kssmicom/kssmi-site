@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Modern Luxury Metal Sunglasses | Wholesale Supplier"
-seoDescription: "Partner with professional manufacturer for customizable KMS-135 metal sunglasses. Precision double bridge design for luxury eyewear brands with 300-piece MOQ."
-seoKeywords: "metal sunglasses manufacturer, wholesale luxury eyewear, customizable sunglasses production, Chinese eyewear factory, premium eyewear brands, OEM sunglasses factory, KMS-135 sunglasses supplier"
+seoTitle: "Private Label Navigator Metal Sunglasses OEM Factory | KMS-135"
+seoDescription: "Navigator metal rims with squared lens corners and a double bridge; choose the nylon tint and metal finish for private label. Orders open at 300 pairs/model."
+seoKeywords: "navigator metal sunglasses, custom navigator sunglasses manufacturer, double bridge navigator sunglasses, private label navigator sunglasses OEM, metal navigator sunglasses factory, OEM ODM metal sunglasses production, nylon lens navigator sunglasses"
 ---
 
 ## Technical Features

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-106 Óculos de Sol Ousados de Acetato | Fornecedor de Fábrica"
-seoDescription: "Eleve seu portfólio de marca própria com os ousados óculos de sol de acetato KAS-106. Armações Mazzucchelli acabadas à mão com 300 MOQ e personalização OEM completa."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de luxo marca própria, armações de acetato premium China, fábrica de óculos chinesa, fornecedor de óculos de sol unissex ousados, produção de armações de acetato sob medida, fabricação para designers de óculos"
+seoTitle: "Fábrica OEM de óculos de sol angulares de acetato sob medida | KAS-106"
+seoDescription: "Óculos de sol angulares em acetato Mazzucchelli ou JIMEI com lentes de nylon; combine a cor da armação com cores de lentes sob medida via ODM. 300 pares/modelo."
+seoKeywords: "óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol angulares de acetato, fábrica OEM de óculos de sol de acetato ousados, fornecedor de óculos de sol de acetato personalizados, óculos de sol de acetato marca própria ODM, desenvolvimento de óculos de sol com lentes de nylon, combinação de cores de acetato e lentes"
 ---
 
 ## Características

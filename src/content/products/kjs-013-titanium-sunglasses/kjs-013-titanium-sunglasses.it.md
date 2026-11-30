@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Occhiali da Sole in Titanio di Lusso | Produttore OEM"
-seoDescription: "Cerchi occhiali di lusso su misura? I nostri occhiali da sole in titanio premium offrono placcatura ionica e lenti in nylon. Personalizzazione OEM/ODM completa con 300 MOQ."
-seoKeywords: "produttore occhiali da sole titanio, occhiali da sole di lusso OEM personalizzati, fabbrica occhiali titanio su misura, fornitore occhiali da sole premium, montature in titanio marchio privato, produzione occhiali da sole personalizzabili, ingrosso occhiali di fascia alta"
+seoTitle: "Produttore Occhiali da Sole Titanio Doppio Ponte su Misura | KJS-013"
+seoDescription: "Montatura squadrata in titanio a doppio ponte con finitura ionica. Adatta design o finitura tramite OEM/ODM, incluso private label, da 300 paia/modello."
+seoKeywords: "produttore occhiali da sole in titanio, occhiali da sole personalizzati a doppio ponte, occhiali da sole in titanio private label, fabbrica di occhiali da sole OEM/ODM, montature squadrate in titanio, sviluppo di occhiali da sole di lusso personalizzati, produzione di occhiali in titanio"
 ---
 
 ## Caratteristiche

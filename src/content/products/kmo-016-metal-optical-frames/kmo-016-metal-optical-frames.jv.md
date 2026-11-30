@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam & Asetat Mewah KMO-016 | Pabrik Kustom"
-seoDescription: "Tingkatake koleksi kacamata sampeyan nganggo frame hibrida logam & asetat KMO-016. Nganggo engsel 4+3 lan color-blocking. OEM/ODM kustom kanthi 300 MOQ."
-seoKeywords: "frame optik logam asetat, frame optik kustom, produsen OEM kacamata, pabrik frame optik China, merek kacamata label pribadi, frame optik grosir, produksi kacamata kustom, frame logam hibrida grosir"
+seoTitle: "Produsen ODM Frame Optik Bunder Logam lan Asetat | KMO-016"
+seoDescription: "Frame optik logam bunder kanthi gagang asetat warna blok, digawe miturut brief OEM panjenengan minangka desain hibrida logam lan asetat, paling sethithik 300 pasang/model."
+seoKeywords: "produsen frame optik logam asetat, frame optik bunder OEM kustom, frame logam asetat label pribadi, pabrik frame optik logam asetat, pemasok frame bunder logam, pangembangan frame optik hibrida, produsen frame kacamata kustom"
 ---
 ## Fitur
 

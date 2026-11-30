@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-029 Gafas de Sol de Lujo en Fibra de Carbono | Fabricante OEM"
-seoDescription: "Adquiera gafas de sol premium KSS-029 de fibra de carbono de un fabricante OEM líder en China. Monturas ligeras y duraderas con bisagras 2+1 y MOQ de 200 unidades."
-seoKeywords: "fabricante gafas de sol fibra de carbono, OEM gafas lujo, gafas de sol marca privada China, monturas fibra de carbono al por mayor, gafas fibra de carbono personalizadas, gafas calidad exportación, proveedor gafas OEM ODM, gafas de sol ligeras fibra de carbono"
+seoTitle: "Flat-Top Fábrica de OEM Gafas de sol redondas de carbono a medida | KSS-029"
+seoDescription: "Gafas de sol redondas de fibra de carbono con línea superior plana; elige acabado mate, tejido de color o carbono forjado para el OEM, 200 pares/modelo."
+seoKeywords: "Flat-Top gafas de sol redondas de carbono personalizadas, fabricante de gafas de sol redondas de carbono, fábrica OEM/ODM de gafas de sol de carbono, gafas de sol de carbono de marca privada, proveedor OEM/ODM de gafas de sol de carbono, desarrollo de gafas de carbono, fabricante de gafas de sol con barra superior plana"
 ---
 
 ## Características

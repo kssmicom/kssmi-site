@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Occhiali da Sole in Acetato Trendy Classic | Partner di Produzione"
-seoDescription: "Eleva il tuo marchio con gli occhiali da sole in acetato Mazzucchelli premium KAS-310. Offriamo personalizzazione OEM/ODM completa per case di moda di lusso con un MOQ di 300 unità."
-seoKeywords: "occhiali da sole in acetato Mazzucchelli, occhiali da sole in acetato personalizzati OEM, produttore di occhiali in Cina, eyewear fashion private label, occhiali da sole di design personalizzabili, occhiali premium all'ingrosso, fabbrica montature in acetato su misura"
+seoTitle: "Produttore OEM di occhiali da sole aviatore in acetato Mazzucchelli | KAS-310"
+seoDescription: "Occhiali da sole aviatore in acetato Mazzucchelli con doppio ponte e aste sottili. Adattate le proporzioni della montatura per produzione OEM private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole aviatore in acetato, occhiali da sole aviatore in acetato su misura OEM, produttore di montature in acetato Mazzucchelli, occhiali da sole aviatore private label, fornitore di occhiali da sole in acetato con doppio ponte, design di occhiali da sole aviatore ODM, produttore di occhiali da sole in acetato personalizzati"
 ---
 
 ## Caratteristiche

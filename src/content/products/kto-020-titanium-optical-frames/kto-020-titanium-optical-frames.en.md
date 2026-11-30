@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-020 Luxury Stylish Titanium Optical Frames | Custom Factory"
-seoDescription: "Partner with Kssmi for KTO-020 luxury titanium optical frames. Features 3-barrel hinges & one-piece nose pads. OEM/ODM ready with 300 MOQ. Full custom factory."
-seoKeywords: "titanium optical frames manufacturer, custom luxury eyewear factory, bespoke titanium frames China, private label optical frames OEM, Chinese eyewear production partner, customizable titanium eyewear, premium optical frames wholesale, luxury eyewear designer supplier"
+seoTitle: "Private Label Round Titanium Optical Frames Factory | KTO-020"
+seoDescription: "Round titanium frames with patterned temples and tortoiseshell tips; adapt the temple pattern and frame fit for OEM production from 300 pairs/model."
+seoKeywords: "custom titanium eyeglass frames, round titanium optical frames manufacturer, patterned temple titanium frames factory, private label round optical frames, OEM/ODM titanium eyewear supplier, custom tortoise titanium frames, titanium frame manufacturing partner"
 ---
 
 ## Technical Features

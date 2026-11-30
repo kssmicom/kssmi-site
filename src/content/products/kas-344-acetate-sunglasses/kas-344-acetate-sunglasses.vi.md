@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat thời trang xu hướng KAS-344 | Nhà sản xuất tùy chỉnh"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với kính mát axetat Mazzucchelli cao cấp KAS-344 có đệm mũi titanium. Tùy chỉnh OEM/ODM đầy đủ với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt thương hiệu riêng xa xỉ, gọng kính axetat Mazzucchelli, nhà máy kính mắt Trung Quốc, bán buôn gọng axetat, sản xuất kính mắt tùy chỉnh, nhà sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất OEM kính mát axetat phi công theo yêu cầu | KAS-344"
+seoDescription: "Kính mát phi công bằng axetat Mazzucchelli với cầu đôi. Phát triển độ vừa và tỷ lệ gọng cho sản xuất nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "kính mát axetat phi công Mazzucchelli, kính mát axetat phi công theo yêu cầu, nhà máy kính mát phi công nhãn hiệu riêng, nhà sản xuất OEM kính mát phi công, nhà cung cấp tròng kính mát nylon theo yêu cầu, nhà cung cấp gọng kính axetat, phát triển độ ôm kính mát axetat"
 ---
 
 ## Đặc điểm

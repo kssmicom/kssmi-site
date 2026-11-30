@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Bold Unisex Premium Acetate Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier custom factory for KAS-105 bold unisex acetate sunglasses. Premium Mazzucchelli frames with 3+2 hinges. Full OEM/ODM service with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, premium Mazzucchelli eyewear, wholesale unisex sunglasses, Chinese acetate eyewear factory, bespoke fashion eyewear production, luxury private label sunglasses, customizable acetate frames"
+seoTitle: "OEM/ODM Thick-Rim Acetate Sunglasses Manufacturer | KAS-105"
+seoDescription: "Hand-polished thick-rim acetate sunglasses in Mazzucchelli or JIMEI acetate; develop matte or glossy finishes under your brand. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses, thick-rim acetate sunglasses manufacturer, hand-polished acetate sunglasses OEM, custom acetate sunglasses factory, private label acetate sunglasses manufacturer, matte acetate sunglasses development, ODM acetate eyewear manufacturing"
 ---
 
 ## Technical Features

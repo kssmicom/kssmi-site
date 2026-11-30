@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-003 Monturas Ópticas de Titanio Clásicas de Lujo | Fábrica a Medida"
-seoDescription: "Asóciese con un fabricante líder para las monturas ópticas de titanio de lujo KTO-003. Titanio de grado aeroespacial con galvanoplastia iónica premium, MOQ de 300 y OEM/ODM completo."
-seoKeywords: "fabricante monturas ópticas titanio, gafas de titanio personalizadas OEM, monturas ópticas lujo marca propia, mayorista monturas gafas titanio, fábrica china gafas titanio, proveedor monturas titanio personalizables, producción gafas titanio premium, fábrica monturas ópticas titanio China"
+seoTitle: "Fábrica de monturas ópticas geométricas de titanio OEM a medida | KTO-003"
+seoDescription: "Monturas ópticas geométricas de titanio con barra superior decorativa; define detalles del frontal y calce con el desarrollo ODM, desde 300 pares/modelo."
+seoKeywords: "monturas ópticas geométricas de titanio personalizadas, fabricante de monturas ópticas geométricas de titanio, fábrica de monturas ópticas de titanio OEM, monturas ópticas de titanio marca propia, proveedor de gafas de titanio OEM/ODM, desarrollo de gafas de titanio con barra superior, fabricante de monturas ópticas cuadradas de titanio"
 ---
 
 ## Características

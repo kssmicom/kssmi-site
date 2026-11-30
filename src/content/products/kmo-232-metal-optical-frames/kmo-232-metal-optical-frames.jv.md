@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Frame Optik Logam Klasik Mewah | Pabrik Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan kanthi frame optik logam premium sing nampilake engsel 2+1 sing awet. Kustomisasi OEM/ODM lengkap ing MOQ 300."
-seoKeywords: "pabrikan frame optik logam, kacamata OEM kustom, kacamata label pribadi mewah, grosir frame logam, pabrik kacamata kustom China, pemasok merek premium"
+seoTitle: "Produsen frame optik label pribadi | KMO-232"
+seoDescription: "Frame optik kanthi gagang logam tipis, diprodhuksi nganggo label pribadi kanthi ukuran lan pas sing dicocogake; minimal 300 pasang/model."
+seoKeywords: "frame optik logam, produsen frame pesenan, frame optik label pribadi, frame optik OEM ODM, pemasok frame kacamata oval, produsen kacamata pesenan, pabrik frame optik logam"
 ---
 
 ## Fitur

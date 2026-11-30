@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-233 Eleganti Montature Ottiche Classiche in Metallo | Fabbrica Personalizzata"
-seoDescription: "Eleva il tuo portafoglio private label con le nostre montature ottiche in metallo personalizzabili KMO-233. Acetato premium Mazzucchelli, MOQ 300 e produzione completa B2B OEM/ODM."
-seoKeywords: "produttore montature ottiche metallo, fabbrica occhiali acetato personalizzati, montature ottiche private label lusso, ingrosso occhiali metallo Cina, produzione occhiali su misura, fornitore montature ottiche Cina, OEM occhiali designer premium, montature ottiche personalizzabili"
+seoTitle: "Produttore di montature rotonde in acetato Mazzucchelli | KMO-233"
+seoDescription: "Frontale rotondo in acetato Mazzucchelli, aste sottili in metallo dorato e due colori. Scegli colori e dimensioni per il private label; 300 paia/modello."
+seoKeywords: "montature rotonde in acetato Mazzucchelli, produttore di montature in acetato su misura, montature ottiche private label, montature ottiche OEM ODM, fornitore di montature in acetato Mazzucchelli, produttore di occhiali su misura, fabbrica di montature ottiche in acetato e metallo"
 ---
 
 ## Caratteristiche

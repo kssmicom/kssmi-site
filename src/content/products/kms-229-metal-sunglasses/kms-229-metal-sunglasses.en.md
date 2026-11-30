@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-229 Luxury Fashion Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your eyewear portfolio with KMS-229 premium metal sunglasses. Advanced ion plating and ergonomic design. 300 MOQ with full OEM/ODM custom services."
-seoKeywords: "premium metal sunglasses, custom eyewear manufacturer, China sunglasses factory, luxury eyewear brands, wholesale metal frames, bespoke eyewear production, fashion eyewear, independent designers"
+seoTitle: "Custom Hexagonal Metal Sunglasses ODM Manufacturer | KMS-229"
+seoDescription: "Hexagonal metal sunglasses with sharp angular rims and nylon lenses. Customize the hexagon front, finish and lens for private label. 300 pairs/model."
+seoKeywords: "sunglasses manufacturer, custom sunglasses manufacturer, private label sunglasses manufacturer, hexagonal sunglasses manufacturer, custom metal sunglasses, luxury sunglasses manufacturer, OEM/ODM eyewear manufacturing"
 ---
 
 ## Technical Features

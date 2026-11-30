@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 大胆奢华中性板材太阳镜 | 定制供应商"
-seoDescription: "用定制的中性马祖凯利板材太阳镜提升您的自有品牌产品线。我们提供完整的OEM/ODM定制服务，起定量300件。"
-seoKeywords: "板材太阳镜制造商, 定制OEM太阳镜, 奢华私有品牌眼镜, 批发板材镜架, 中国眼镜工厂, 定制中性太阳镜OEM, 优质眼镜供应商, 中国眼镜生产"
+seoTitle: "定制醒目长方形板材太阳镜制造商 | KAS-119"
+seoDescription: "造型醒目的长方形板材太阳镜，板材可指定Mazzucchelli（马祖凯利）、JIMEI或JINYU。按OEM生产需求开发马赛克配色与前框比例；300付/款起订。"
+seoKeywords: "定制板材太阳镜制造商, 板材太阳镜OEM ODM, 板材太阳镜自有品牌, 马祖凯利板材太阳镜制造商, 长方形板材太阳镜工厂, 马赛克板材太阳镜供应商, 定制太阳镜OEM工厂"
 ---
 
 ## 技术特点

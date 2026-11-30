@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-115 Bold Luxury Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier bespoke manufacturer for vibrant Mazzucchelli acetate sunglasses. Offering full OEM/ODM customization with 300 MOQ for luxury brands."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese bespoke eyewear factory, premium sunglasses supplier, custom eyewear production, China eyewear OEM"
+seoTitle: "Custom Octagon Acetate Sunglasses Manufacturer | KAS-115"
+seoDescription: "Octagonal acetate sunglasses with a faceted front in Mazzucchelli acetate. Select your acetate sheet and adapt the frame sizing; 300 pairs/model."
+seoKeywords: "custom octagon sunglasses manufacturer, OEM ODM octagonal acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses manufacturer, faceted octagon acetate sunglass factory, nylon lens octagon sunglasses supplier, custom acetate sunglasses OEM"
 ---
 
 ## Technical Features

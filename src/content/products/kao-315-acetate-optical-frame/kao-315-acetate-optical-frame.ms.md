@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Bingkai Optik Asetat Retro Unik | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik asetat premium KAO-315. Menampilkan engsel 4+3 barrel dan MOQ 300 dengan penyesuaian OEM/ODM penuh."
-seoKeywords: "pengeluar bingkai optik asetat, cermin mata OEM tersuai, bingkai label peribadi mewah, borong cermin mata asetat, kilang cermin mata China, bingkai optik tempahan, pembekal cermin mata premium, pengeluaran cermin mata boleh suai"
+seoTitle: "Kilang bingkai asetat segi empat bulat label peribadi | KAO-315"
+seoDescription: "Bingkai optik asetat segi empat bulat daripada asetat Mazzucchelli, JIMEI atau JINYU; bangunkan warna dan saiz untuk label peribadi atau OEM/ODM, 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli, pengeluar bingkai asetat segi empat bulat, bingkai cermin mata asetat label peribadi, bingkai optik asetat Havana OEM, saiz bingkai asetat tersuai, kilang cermin mata asetat ODM, pembekal bingkai asetat"
 ---
 
 ## Ciri-ciri Utama

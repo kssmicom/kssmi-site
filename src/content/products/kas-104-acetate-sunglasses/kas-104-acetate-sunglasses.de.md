@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Mutige Fashion Premium Acetat-Sonnenbrillen | Fabrik"
-seoDescription: "Partner für erstklassige Acetat-Sonnenbrillen aus Mazzucchelli-Acetat. KAS-104 bietet volle OEM/ODM-Anpassung mit einer professionellen Mindestbestellmenge von 300 Stück."
-seoKeywords: "Mazzucchelli Acetat-Brillenhersteller, maßgeschneiderte OEM-Acetatsunbrillen, Eigenmarken-Brillenfabrik China, Großhandel für modische Sonnenbrillen, anpassbare Designer-Brillenproduktion, chinesischer Premium-Brillenhersteller, maßgeschneiderte Acetat-Rahmen-Lieferant, Sonnenbrillen OEM ODM"
+seoTitle: "Private-Label-Hersteller von Cat-Eye-Acetat-Sonnenbrillen | KAS-104"
+seoDescription: "Schmale Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat mit Nylonlinsen; wir passen Profil und Farbstellung für die Private-Label-Produktion an. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Cat-Eye-Acetat-Sonnenbrillen, Hersteller schmaler Cat-Eye-Sonnenbrillen, Cat-Eye-Sonnenbrillen Private Label OEM, Fabrik für Acetat-Sonnenbrillen nach Maß, ODM-Entwicklung von Acetat-Sonnenbrillen, Lieferant von Sonnenbrillen mit Nylonlinsen, Beschaffung von Acetat-Sonnenbrillenfassungen"
 ---
 
 ## Eigenschaften

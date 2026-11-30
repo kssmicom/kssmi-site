@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Kacamata Hitam Logam Fesyen Mewah | Supplier Grosir"
-seoDescription: "Mitra karo produsen kustom terkemuka kanggo kacamata hitam logam mewah KMS-228 kanthi ion plating lan lensa nilon. MOQ 300 kanthi dhukungan OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam logam, kacamata hitam OEM kustom, kacamata label pribadi mewah, bingkai logam grosir, pabrik kacamata China, produsen kacamata hitam bisa dikustomisasi, supplier kacamata premium, produksi kacamata China"
+seoTitle: "Pabrik kacamata hitam logam geometris oversize ODM | KMS-228"
+seoDescription: "Kacamata hitam logam geometris oversize kanthi ngarep amba lan lensa nilon gradien. Kita ngembangake wangun lan finishing liwat proyek ODM. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam, produsen kacamata hitam kustom, produsen kacamata hitam label pribadi, produsen kacamata hitam oversize, pabrik kacamata hitam logam geometris, produsen kacamata kustom, produksi kacamata OEM/ODM"
 ---
 
 ## Fitur

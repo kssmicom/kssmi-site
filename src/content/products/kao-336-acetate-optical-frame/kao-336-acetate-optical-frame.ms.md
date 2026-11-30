@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro KAO-336 | Kilang Kustom"
-seoDescription: "Kembangkan jenama butik anda dengan bingkai optik asetat KAO-336 yang boleh disesuaikan. Menawarkan asetat premium Mazzucchelli, engsel 3+2 barrel, OEM/ODM penuh & MOQ 300 unit."
-seoKeywords: "bingkai optik asetat boleh suai, borong bingkai optik kustom, pengilang cermin mata asetat OEM, kilang cermin mata kustom China, bingkai asetat label peribadi"
+seoTitle: "Pengilang OEM Bingkai Asetat Bulat Mazzucchelli | KAO-336"
+seoDescription: "Bingkai optik bulat daripada asetat Mazzucchelli, hijau jernih dan tortoiseshell, dihasilkan di bawah jenama anda dengan saiz yang dilaras; 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli OEM, pengilang bingkai optik bulat asetat, bingkai bulat asetat label peribadi, kilang bingkai bulat cermin mata tersuai, pembangunan bingkai asetat OEM, pembekal bingkai asetat Mazzucchelli, pembuatan bingkai optik asetat"
 ---
 
 ## Ciri-ciri Utama

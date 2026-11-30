@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-010 Cermin Mata Hitam Asetat Mewah Unik | Pembekal Borong"
-seoDescription: "Bekerjasama dengan pengeluar tersuai utama untuk cermin mata hitam asetat mewah KAS-010. Kami menawarkan perkhidmatan OEM/ODM penuh dengan 300 MOQ untuk kacamata label peribadi."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, kacamata label peribadi mewah, kilang bingkai asetat China, pengeluaran cermin mata hitam tempahan, borong cermin mata hitam mewah, pembekal pereka kacamata premium, cermin mata hitam unisex boleh suai"
+seoTitle: "Kilang OEM Cermin Mata Hitam Asetat Segi Empat Menonjol Tersuai | KAS-010"
+seoDescription: "Cermin mata hitam segi empat berani daripada asetat dengan rim tebal, garis atas lebar dan pemilihan kanta nilon. Sesuaikan warna asetat dan saiz bingkai, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam tersuai, cermin mata hitam asetat OEM ODM, cermin mata hitam asetat label peribadi, pengeluar cermin mata hitam asetat Mazzucchelli, cermin mata hitam asetat segi empat rim tebal, kilang cermin mata hitam segi empat tersuai, cermin mata hitam asetat tersuai OEM"
 ---
 
 ## Ciri-ciri Utama

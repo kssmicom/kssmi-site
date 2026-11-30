@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-139 Occhiali da Sole in Metallo di Lusso | Produttore Su Misura"
-seoDescription: "Eleva il tuo marchio con gli occhiali da sole in metallo di lusso KMS-139. Caratterizzati da montature di grado aerospaziale e cerniere a barilotto 2+1. MOQ 300 con supporto completo per la personalizzazione OEM/ODM."
-seoKeywords: "produttore occhiali da sole in metallo, occhiali di lusso personalizzati OEM, fabbrica occhiali grado aerospaziale, occhiali in metallo private label, partner produzione occhiali Cina, fornitore occhiali moda su misura, designer montature in metallo di alta gamma, ingrosso occhiali in metallo personalizzabili"
+seoTitle: "Produttore occhiali da sole quadrati arrotondati in metallo su misura | KMS-139"
+seoDescription: "Occhiali da sole quadrati arrotondati in metallo con ponte ritorto e lenti in nylon; frontale e finitura ionica adattabili al vostro marchio. 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole, produttore occhiali da sole su ordinazione, produttore occhiali da sole private label, occhiali da sole in metallo personalizzati, fabbrica occhiali da sole quadrati arrotondati, produzione occhiali OEM/ODM, produttore occhiali su ordinazione"
 ---
 
 ## Caratteristiche

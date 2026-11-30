@@ -41,9 +41,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-006 Kính Mát Titan Xa Xỉ | Nhà sản xuất OEM Tùy chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát titan cấp hàng không vũ trụ có thể tùy chỉnh. Chúng tôi cung cấp sản xuất OEM/ODM tùy chỉnh với số lượng đặt hàng tối thiểu linh hoạt là 300."
-seoKeywords: "nhà sản xuất kính mát titan, nhà máy sản xuất kính mắt oem tùy chỉnh, kính mát nhãn hiệu riêng xa xỉ, nhà cung cấp gọng titan cao cấp, sản xuất kính mắt tùy chỉnh trung quốc, bán buôn kính mát xa xỉ, gọng kính quang học tùy chỉnh trung quốc"
+seoTitle: "Nhà sản xuất ODM kính mát titan navigator vuông | KJS-006"
+seoDescription: "Kính mát navigator vuông bằng titan với cầu hai thanh và tròng nylon, phát triển theo ODM hoặc nhãn riêng từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát navigator vuông, kính mát titan cầu đôi, nhà máy kính mát navigator tùy chỉnh, kính mát titan nhãn riêng, nhà cung cấp kính mát tròng nylon, nhà sản xuất kính mắt OEM/ODM"
 ---
 
 ## Đặc điểm

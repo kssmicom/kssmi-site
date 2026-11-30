@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-305 Klassische Retro-Acetat-Sonnenbrille | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der anpassbaren KAS-305 klassischen Retro-Acetat-Sonnenbrille. Premium Mazzucchelli Acetat, 300 Mindestbestellmenge und OEM/ODM-Unterstützung."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelle OEM-Sonnenbrillen, Mazzucchelli-Acetat-Rahmen Großhandel, China Brillenproduktion, Luxus-Private-Label-Sonnenbrillen, anpassbare Acetat-Brillen, chinesische Fabrik für individuelle Brillen, maßgeschneiderter Sonnenbrillen-Hersteller"
+seoTitle: "OEM-Fabrik für Cat-Eye-Acetat-Sonnenbrillen für Eigenmarken | KAS-305"
+seoDescription: "Cat-Eye-Acetat-Sonnenbrillen mit geschwungenen Außenecken aus Mazzucchelli-Acetat. Retro-Silhouette und Glastönung für Eigenmarken entwickeln; 300 Paar/Modell."
+seoKeywords: "Hersteller von Cat-Eye-Acetat-Sonnenbrillen nach Maß, Cat-Eye-Acetat-Sonnenbrillen OEM ODM, Cat-Eye-Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Mazzucchelli-Acetat-Sonnenbrillen, Lieferant von Cat-Eye-Acetat-Sonnenbrillen, Cat-Eye-Sonnenbrillen mit Nylongläsern OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

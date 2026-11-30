@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-016 Cermin Mata Hitam Asetat & Titanium Mewah | Kilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat dan titanium mewah yang boleh disesuaikan. Perkhidmatan kilang OEM/ODM penuh pada 300 MOQ."
-seoKeywords: "pengeluar cermin mata asetat titanium, cermin mata mewah OEM tersuai, cermin mata label peribadi tempahan, bingkai titanium borong, kilang cermin mata premium, pengeluaran cermin mata tersuai"
+seoTitle: "Kilang Cermin Mata Hitam Segi Empat Asetat Titanium Tersuai | KJS-016"
+seoDescription: "Bahagian hadapan asetat segi empat dengan bar atas dan tangkai titanium, corak marmar. Sesuaikan kesesuaian atau kemasan untuk pengeluaran label peribadi, dari 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat titanium, cermin mata hitam asetat segi empat OEM, cermin mata asetat titanium label peribadi, kilang cermin mata hitam asetat titanium dengan bar atas, pembangunan cermin mata segi empat tersuai, pembekal bingkai asetat, pengeluaran cermin mata hitam premium label peribadi"
 ---
 
 ## Ciri-ciri Utama

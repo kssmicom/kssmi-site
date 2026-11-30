@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Clássicos Vintage KAS-107 | Fornecedor Atacadista"
-seoDescription: "Eleve sua coleção de marca própria com nossos óculos de sol em acetato clássicos KAS-107. Armações Mazzucchelli de alta qualidade com MOQ de 300 e personalização OEM/ODM completa."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol OEM personalizados, óculos de luxo de marca própria, armações de acetato clássicas, fábrica de óculos chinesa, fornecedor de óculos premium, produção de óculos de sol na China, óculos de acetato personalizáveis"
+seoTitle: "Fabricante de óculos de sol redondos de acetato de marca própria | KAS-107"
+seoDescription: "Óculos de sol redondos de estilo vintage em acetato Mazzucchelli ou JIMEI com lentes de nylon; desenvolvemos a silhueta clássica na sua cor. 300 pares/modelo."
+seoKeywords: "óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol redondos de acetato, óculos de sol vintage de acetato OEM, fábrica de óculos de sol de acetato personalizados, fornecedor de marca própria de óculos de sol redondos, desenvolvimento ODM de óculos de sol de acetato, desenvolvimento de modelos com lentes de nylon"
 ---
 
 ## Características

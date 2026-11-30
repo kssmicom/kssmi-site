@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Kacamata Hitam Asetat Unisex Mewah | Pabrikan Kustom"
-seoDescription: "Tingkatake koleksi kacamata premium kanthi kacamata hitam asetat Mazzucchelli sing wani. Nawakake kustomisasi OEM/ODM lengkap lan MOQ 300 sing gampang diakses."
-seoKeywords: "pabrik kacamata hitam asetat, pabrik kacamata OEM kustom, kacamata hitam label pribadi mewah, grosir bingkai asetat uniseks, pemasok kacamata pesenan China, produksi kacamata premium, kacamata hitam OEM China, kacamata asetat sing bisa disesuaikan"
+seoTitle: "Produsen OEM kacamata srengenge asetat motif marmer ijo miturut pesenan | KAS-116"
+seoDescription: "Kacamata srengenge asetat motif marmer ijo kanthi ngarep berfaset lan gagang amba. Garap warna motif marmer lan warna lensa nilon kanggo produksi OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat marmer miturut pesenan, kacamata srengenge asetat marmer ijo OEM ODM, kacamata srengenge asetat label pribadi, pabrik kacamata srengenge asetat Mazzucchelli, pemasok kacamata srengenge asetat marmer ijo, kacamata srengenge asetat marmer lensa nilon OEM, produsen kacamata srengenge asetat miturut pesenan"
 ---
 
 ## Fitur Teknis

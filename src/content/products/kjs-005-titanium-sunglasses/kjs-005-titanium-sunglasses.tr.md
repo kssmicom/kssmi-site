@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-005 Lüks Titanyum Güneş Gözlüğü | OEM/ODM Toptan Tedarikçisi"
-seoDescription: "Havacılık sınıfı lüks titanyum güneş gözlüklerimizle kendi markanızın koleksiyonunu yükseltin. 300 gibi düşük bir MOQ'da tam OEM/ODM özel üretim sunuyoruz."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel oem lüks gözlük, toptan titanyum çerçeveler, çinli premium gözlük fabrikası, özel güneş gözlüğü tedarikçisi, özel etiket güneş gözlükleri, özelleştirilebilir titanyum gözlük"
+seoTitle: "Özel üretim ince titanyum kedi gözü güneş gözlüğü OEM fabrikası | KJS-005"
+seoDescription: "İnce titanyum kedi gözü çerçeve ve uyumlu saplar, özel marka serileri için OEM ve ODM üretimiyle 300 çift/modelde uyarlanır."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, ince kedi gözü güneş gözlüğü tedarikçisi, özel titanyum gözlük fabrikası, özel marka kedi gözü güneş gözlüğü, OEM/ODM güneş gözlüğü üreticisi, tamamen titanyum çerçeveli güneş gözlüğü, lüks metal güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

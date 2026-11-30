@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Cermin Mata Hitam Asetat Unisex Trendi | Pengilang Tersuai"
-seoDescription: "Bekerjasama dengan kilang terkemuka untuk cermin mata hitam asetat KAS-320. Menampilkan asetat Mazzucchelli premium dan engsel 4+3 barrel. OEM/ODM penuh dengan MOQ 300. Sesuaikan hari ini!"
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, bingkai asetat Mazzucchelli, kilang kacamata China, kacamata label peribadi mewah, pembekal cermin mata hitam fesyen unisex, pengeluaran kacamata tersuai, pengilang kacamata premium China"
+seoTitle: "Pengilang cermin mata hitam asetat panto bulat tersuai | KAS-320"
+seoDescription: "Cermin mata hitam panto bulat daripada asetat Mazzucchelli dengan jambatan berganda. Tetapkan kanta nilon untuk pengeluaran OEM/ODM dan label peribadi; minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam panto asetat, pengilang cermin mata hitam asetat tersuai, kilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam bulat OEM ODM, cermin mata hitam asetat label peribadi, pembekal cermin mata hitam panto tersuai, pengilangan OEM cermin mata asetat"
 ---
 
 ## Ciri-ciri Utama

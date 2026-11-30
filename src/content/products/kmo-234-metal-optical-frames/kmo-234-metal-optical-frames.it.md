@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Metallo di Lusso KMO-234 | Produttore Occhiali"
-seoDescription: "Eleva il tuo portfolio private label con le montature ottiche in metallo di lusso KMO-234. Finitura ionica premium con cerniere 2+1. MOQ 300 con OEM/ODM completo."
-seoKeywords: "montature ottiche in metallo, produttore occhiali OEM, fabbrica montature ottiche Cina, designer moda lusso, ingrosso occhiali private label, montature metallo personalizzabili, partner produzione occhiali, montature ottiche su misura"
+seoTitle: "Produttore di montature browline in metallo su misura | KMO-234"
+seoDescription: "Montature ottiche browline in metallo con barra superiore marcata e finitura a ioni semiopaca. Adatta finitura e dimensioni per progetti OEM; da 300 paia/modello."
+seoKeywords: "montature ottiche browline in metallo, produttore di montature browline su misura, montature ottiche private label, montature ottiche OEM ODM, fornitore di montature in metallo opaco, produttore di occhiali su misura, fabbrica di montature ottiche in metallo"
 ---
 
 ## Caratteristiche

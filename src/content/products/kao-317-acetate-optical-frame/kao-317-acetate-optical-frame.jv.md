@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-317 Frame Optik Asetat Retro Mewah | Pabrik Kustom"
-seoDescription: "Frame optik asetat premium KAO-317 kanthi bahan Mazzucchelli lan engsel rivet sing kuwat. Kustomisasi OEM/ODM lengkap kanthi MOQ 300 kanggo merek global."
-seoKeywords: "produsen frame optik asetat, supplier kacamata OEM kustom, frame optik label pribadi mewah, produksi kacamata premium China, pabrik frame optik bespoke, mitra desainer kacamata independen, kacamata asetat sing bisa dikustomisasi China, grosir frame optik high-end"
+seoTitle: "Pabrik OEM frame asetat bunder Mazzucchelli | KAO-317"
+seoDescription: "Frame optik asetat bunder tipis saka asetat Mazzucchelli, JIMEI utawa JINYU; ngolah maneh palet warna lan ukuran rangka kanggo OEM/ODM, 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, produsen frame asetat bunder, frame kacamata asetat bunder kustom, frame optik bunder label pribadi, pabrik kacamata asetat lancip OEM, pemasok frame asetat bunder, palet warna asetat kustom"
 ---
 
 ## Fitur

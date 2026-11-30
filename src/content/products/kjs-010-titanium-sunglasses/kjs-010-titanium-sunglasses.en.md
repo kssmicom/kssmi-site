@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Luxury Titanium Sunglasses | Wholesale Custom Supplier"
-seoDescription: "Enhance your luxury portfolio with our premium titanium sunglasses. We provide bespoke OEM/ODM manufacturing with a flexible 300 MOQ for global B2B brands."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM eyewear, luxury private label sunglasses, wholesale titanium frames, Chinese bespoke eyewear factory, premium sunglasses supplier, customizable sunglasses production, China luxury eyewear manufacturing"
+seoTitle: "Custom Rimless Geometric Titanium Sunglasses OEM Factory | KJS-010"
+seoDescription: "Rimless titanium sunglasses with angular lenses in gradient blue or purple; adapt the rimless geometry and color mix for private label; MOQ 300 pairs/model."
+seoKeywords: "rimless titanium sunglasses, geometric rimless sunglasses manufacturer, custom rimless sunglasses OEM factory, rimless sunglass lens design development, nylon lens rimless sunglasses supplier, rimless titanium frame sourcing, OEM rimless eyewear manufacturing"
 ---
 
 ## Technical Features

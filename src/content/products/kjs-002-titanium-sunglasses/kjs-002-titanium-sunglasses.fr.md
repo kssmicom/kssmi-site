@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe en Acétate et Titane KJS-002 | Partenaire de Production"
-seoDescription: "Élevez votre portefeuille de marque propre avec des lunettes de soleil personnalisables en acétate de luxe et en titane. Design hybride haut de gamme, options de verres sur mesure et MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en acétate et titane, fournisseur de lunettes de soleil OEM personnalisées, lunettes de marque propre de luxe, usine chinoise de lunettes de soleil premium, lunettes en acétate personnalisables, vente en gros de lunettes de soleil en titane de luxe, fabrication de lunettes sur mesure en Chine"
+seoTitle: "Fabricant de lunettes de soleil carrées en acétate et titane sur mesure | KJS-002"
+seoDescription: "Lunettes de soleil carrées à face acétate, branches titane et verres nylon ; nous affinons profil carré et coloris pour marque privée, dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil carrées en acétate et titane, fabricant de lunettes de soleil carrées sur mesure, OEM de lunettes de soleil en marque privée à branches en titane, développement ODM de lunettes de soleil carrées, usine de lunettes de soleil en acétate et titane à verres nylon, approvisionnement en montures carrées en acétate et titane, fabrication de lunettes hybrides sur mesure"
 ---
 
 ## Caractéristiques

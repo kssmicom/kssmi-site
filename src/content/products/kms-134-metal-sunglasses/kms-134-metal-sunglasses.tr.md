@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-134 Lüks Moda Erkek Metal Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "KMS-134 lüks metal güneş gözlükleri için birinci sınıf bir özel üretici ile ortak olun. Yapısal çift köprü tasarımı, 300 MOQ ve tam OEM/ODM hizmeti mevcuttur."
-seoKeywords: "metal güneş gözlüğü üreticisi, özel OEM metal gözlük, lüks özel marka güneş gözlüğü, toptan metal çerçeve Çin, premium erkek güneş gözlüğü fabrikası, ısmarlama metal gözlük üretimi, Çinli güneş gözlüğü tedarikçisi, özelleştirilebilir çift köprü güneş gözlüğü"
+seoTitle: "Özel üretim kare aviator metal güneş gözlüğü üreticisi | KMS-134"
+seoDescription: "Geniş çift köprülü metal çerçevede kare aviator lensler; genişlik, metal kaplama ve lens rengini özel etiket için uyarlayın. MOQ 300 çift/model."
+seoKeywords: "kare aviator metal güneş gözlüğü, özel üretim aviator güneş gözlüğü üreticisi, çift köprü aviator güneş gözlüğü OEM, metal aviator güneş gözlüğü özel etiket, metal aviator güneş gözlüğü fabrikası, naylon lensli güneş gözlüğü üreticisi, OEM ODM güneş gözlüğü üretimi"
 ---
 
 ## Özellikler

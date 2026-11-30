@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Bold Vintage Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier manufacturer for KAS-111 bold vintage acetate sunglasses. High-grade Mazzucchelli frames with 3+2 hinges. Full OEM/ODM with 300 MOQ support."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, bold vintage eyewear wholesale, Chinese acetate eyewear factory, private label sunglasses supplier, Mazzucchelli acetate frames China, customizable unisex sunglasses, bespoke eyewear production"
+seoTitle: "Custom Square Acetate Sunglasses OEM Manufacturer | KAS-111"
+seoDescription: "Bold square Mazzucchelli acetate sunglasses with sculpted outer corners; private-label development with adapted widths and lens tint, 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses manufacturer, square acetate sunglasses OEM, private label sunglasses factory, custom acetate eyewear manufacturer, sculpted acetate sunglasses supplier, ODM sunglasses development, bold square sunglasses manufacturer"
 ---
 
 ## Technical Features

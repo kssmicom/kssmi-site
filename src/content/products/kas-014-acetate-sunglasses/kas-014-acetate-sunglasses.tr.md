@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-014 Benzersiz Lüks Asetat Güneş Gözlüğü | Özel OEM Fabrikası"
-seoDescription: "KAS-014 lüks asetat güneş gözlükleri için önde gelen bir üretici olan Kssmi ile ortak olun. Küresel moda markaları için 300 MOQ ile tam OEM/ODM özelleştirme sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel lüks gözlük OEM, Çin asetat çerçeve fabrikası, unisex moda güneş gözlüğü toptan, Mazzucchelli asetat gözlük tedarikçisi, ısmarlama güneş gözlüğü üretimi, premium gözlük özel markası, özelleştirilebilir asetat güneş gözlüğü"
+seoTitle: "Mazzucchelli Asetat Saplı Çerçevesiz Güneş Gözlüğü OEM Fabrikası | KAS-014"
+seoDescription: "Özel etiket serileri için geliştirilen, Mazzucchelli asetat saplı çerçevesiz güneş gözlükleri: asetat levha ve lens tonunu seçin. Model başına 300 çift."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü üreticisi, çerçevesiz asetat saplı güneş gözlüğü OEM, özel etiket çerçevesiz güneş gözlüğü fabrikası, siparişe özel çerçevesiz güneş gözlüğü tedarikçisi, çerçevesiz güneş gözlüğü OEM geliştirme, çerçevesiz asetat güneş gözlüğü ODM, çerçevesiz güneş gözlüğü üretimi"
 ---
 
 ## Özellikler

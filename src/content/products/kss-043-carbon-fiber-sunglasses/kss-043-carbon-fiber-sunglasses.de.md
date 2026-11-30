@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-043 Luxus-Klassik Carbon-Sonnenbrillen | OEM-Fabrik"
-seoDescription: "Partner mit einer führenden chinesischen Fabrik für KSS-043 Luxus-Carbon-Sonnenbrillen. Hochfeste, leichte Rahmen mit 200 MOQ. Experten-OEM/ODM für Marken."
-seoKeywords: "Carbon-Sonnenbrillen Hersteller, KSS-043 Großhandel Sonnenbrillen, maßgeschneiderte Carbon-Brillen China, Private-Label-Sonnenbrillen Fabrik, Luxus-Carbon-Rahmen OEM, High-End-Sonnenbrillen Lieferant, Luft- und Raumfahrt-Brillen ODM, Exportqualität Carbon-Brillen"
+seoTitle: "Hersteller von Sonnenbrillen aus Carbonfaser mit Oberkante nach Maß | KSS-043"
+seoDescription: "Sonnenbrillen aus Carbonfaser mit betonter Oberkante und schlankem Rand; passen Sie Frontproportionen und Finish für Private Label an, ab 200 Paar/Modell."
+seoKeywords: "individuelle Sonnenbrillen mit Oberkante aus Carbonfaser, Hersteller von Sonnenbrillen mit Oberkante aus Carbonfaser, Fabrik für Sonnenbrillen aus Carbonfaser OEM, Sonnenbrillen aus Carbonfaser Private Label, Lieferant von Sonnenbrillen aus Carbonfaser OEM/ODM, Entwicklung von Sonnenbrillen aus Carbonfaser, Hersteller von Sonnenbrillen mit Oberkante"
 ---
 
 ## Eigenschaften

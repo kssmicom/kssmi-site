@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-005 Montura Óptica de Fibra de Carbono de Lujo | Fabricante OEM"
-seoDescription: "Monturas ópticas de fibra de carbono premium KSO-005 para marcas globales de gafas. Construcción híbrida de alta resistencia con varillas de metal. 200 MOQ para personalización OEM/ODM."
-seoKeywords: "fabricante monturas ópticas fibra de carbono, monturas ópticas OEM personalizadas, gafas marca propia China, monturas fibra de carbono al por mayor, fábrica monturas ópticas lujo, gafas gama alta OEM, monturas ópticas calidad exportación, proveedor gafas fibra de carbono"
+seoTitle: "Fabricante de Monturas Ópticas Redondas de Fibra de Carbono a medida | KSO-005"
+seoDescription: "Monturas ópticas redondas de fibra de carbono con acabado efecto madera y varillas metálicas finas; patrón y calce adaptables a su marca privada, 200 pares/modelo."
+seoKeywords: "monturas ópticas de fibra de carbono a medida, fabricante de monturas redondas de fibra de carbono, fábrica de monturas de fibra de carbono efecto madera, monturas ópticas de marca privada, gafas de fibra de carbono con varillas metálicas, proveedor de monturas ópticas OEM ODM, monturas redondas de fibra de carbono a medida"
 ---
 
 ## Características

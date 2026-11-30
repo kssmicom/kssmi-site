@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-132 Flat-top Oversized Acetate Sunglasses | Custom Supplier"
-seoDescription: "Expand your luxury eyewear line with KAS-132 oversized flat-top acetate sunglasses. Premium Mazzucchelli frames, 300 MOQ. Full OEM/ODM bespoke customization."
-seoKeywords: "acetate sunglasses manufacturer, custom flat-top eyewear, oversized sunglasses OEM, Mazzucchelli acetate frames, China eyewear factory, luxury private label sunglasses, bespoke eyewear production, wholesale acetate sunglasses"
+seoTitle: "Custom Flat-Top Mazzucchelli Acetate Sunglasses OEM Factory | KAS-132"
+seoDescription: "Oversized flat-top Mazzucchelli acetate sunglasses adapted for OEM private-label projects, with custom nylon lens selection and a 300 pairs/model minimum."
+seoKeywords: "flat-top sunglasses manufacturer, oversized acetate sunglasses OEM, Mazzucchelli acetate sunglasses factory, custom flat-top sunglasses, private label oversized sunglasses, acetate sunglasses supplier, OEM sunglasses development"
 ---
 
 ## Technical Features

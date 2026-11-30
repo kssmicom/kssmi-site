@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-022 Lunettes de Soleil Audacieuses en Titane | Fabricant Personnalisé"
-seoDescription: "Élevez votre portefeuille de marque privée avec des lunettes de soleil en titane de qualité aérospatiale personnalisables. Offrant une production OEM/ODM haut de gamme complète avec un MOQ flexible de 300."
-seoKeywords: "fabricant lunettes de soleil titane, lunettes de soleil OEM personnalisées, lunettes de luxe marque privée, montures titane sur mesure, usine lunettes chinoise, lunettes de soleil premium en gros, production lunettes sur mesure, fournisseur lunettes de soleil boutique"
+seoTitle: "Fabricant ODM de lunettes de soleil titane double pont | KJS-022"
+seoDescription: "Lunettes de soleil en titane à double pont et bords supérieurs plats. Adaptez barre supérieure et ajustement des branches à votre marque. OEM et ODM ; minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil titane double pont, fabricant de lunettes de soleil titane sur mesure, lunettes de soleil titane à dessus plat OEM, lunettes de soleil métal marque privée, usine de lunettes de soleil titane, production ODM de lunettes de soleil double pont, fournisseur de lunettes de soleil titane de luxe"
 ---
 
 ## Caractéristiques

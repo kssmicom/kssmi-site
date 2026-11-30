@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-349 Classic Unisex Acetate Sunglasses | Custom Manufacturer"
-seoDescription: "Elevate your brand portfolio with customizable unisex acetate sunglasses. We offer premium OEM/ODM production, nylon lenses, and custom hardware with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, private label eyewear brands, Chinese sunglasses factory, customizable acetate sunglasses, wholesale fashion eyewear, bespoke eyewear supplier"
+seoTitle: "Private Label Oversized Square Acetate Sunglasses OEM Factory | KAS-349"
+seoDescription: "Oversized square acetate sunglasses in Mazzucchelli acetate with nylon lenses. Refine the bold brow shape and frame finish; 300 pairs/model minimum."
+seoKeywords: "Mazzucchelli oversized acetate sunglasses, oversized square sunglasses manufacturer, private label acetate sunglasses OEM, custom bold brow sunglasses factory, acetate sunglasses ODM development, nylon lens sunglasses supplier, acetate sunglass frames sourcing"
 ---
 
 ## Technical Features

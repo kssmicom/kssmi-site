@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-044 Luxury Carbon Fiber Sunglasses | Custom OEM Manufacturer"
-seoDescription: "Source premium KSS-044 carbon fiber sunglasses from a leading Chinese OEM manufacturer. We offer full ODM customization for luxury brands with a 200 unit MOQ."
-seoKeywords: "carbon fiber sunglasses manufacturer, custom OEM sunglasses, private label eyewear China, wholesale carbon fiber frames, luxury sunglasses supplier, customized carbon fiber eyewear, B2B sunglasses manufacturer, export-quality eyewear China"
+seoTitle: "Private Label Square Carbon Fiber Sunglasses Factory | KSS-044"
+seoDescription: "Square carbon fiber sunglasses with a soft-cornered full rim; specify the weave finish and frame fit for private label production, 200 pairs/model."
+seoKeywords: "custom square carbon fiber sunglasses, square carbon fiber sunglasses manufacturer, carbon fiber sunglasses OEM/ODM factory, private label square sunglasses, OEM/ODM carbon fiber sunglasses supplier, carbon fiber eyewear development, soft square sunglasses manufacturer"
 ---
 
 ## Technical Features

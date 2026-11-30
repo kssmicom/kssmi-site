@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Monturas ópticas de acetato transparente | Fábrica B2B"
-seoDescription: "Monturas de acetato Mazzucchelli transparente con varillas pulidas a mano y bisagras remachadas de 7 segmentos. Logo y color a medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de acetato transparente, varillas de acetato pulidas a mano OEM, monturas personalizadas de acetato Mazzucchelli en China, monturas ópticas de marca privada para boutiques, gafas de acetato carey al por mayor, monturas ópticas con logotipo en relieve personalizado, monturas ópticas ODM con colores personalizados, fabricación de gafas de diseño"
+seoTitle: "Fabricante OEM de monturas ópticas redondas de acetato | KAO-307"
+seoDescription: "Monturas ópticas redondas pequeñas de acetato Mazzucchelli carey con aro fino. Adapta los colores y dimensiones para tu línea de marca propia; 300 pares/modelo."
+seoKeywords: "monturas ópticas redondas de acetato, fabricante de gafas a medida, monturas ópticas OEM ODM, gafas de acetato de marca propia, monturas de acetato Mazzucchelli, monturas redondas pequeñas, fabricante de monturas de acetato a medida"
 ---
 
 ## Características

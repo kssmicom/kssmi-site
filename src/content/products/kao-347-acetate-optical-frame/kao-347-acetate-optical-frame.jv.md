@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat KAO-347 | Supplier Grosir Kustom"
-seoDescription: "Frame optik asetat KAO-347 kustom kanthi engsel pegas premium lan asetat Mazzucchelli. Kustomisasi merek OEM/ODM lengkap kanthi MOQ mung 300 pcs."
-seoKeywords: "produsen frame optik asetat, frame optik OEM kustom, kacamata asetat kustom, pabrik kacamata cina, kacamata label pribadi mewah, kacamata kustom grosir, supplier frame asetat premium, produksi kacamata kustom"
+seoTitle: "Produsen Frame Optik Asetat Persegi Khusus | KAO-347"
+seoDescription: "Frame persegi asetat Mazzucchelli warna ireng, havana lan abu bening. Kembangake profil dadi gaya label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, frame asetat persegi OEM, pabrik frame persegi khusus, frame persegi asetat label pribadi, pangembangan frame asetat abu bening, kustomisasi ukuran frame persegi, supplier frame asetat Mazzucchelli"
 ---
 
 ## Fitur

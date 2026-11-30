@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-023 Montature Ottiche in Titanio di Lusso | OEM"
-seoDescription: "Montature ottiche in titanio premium progettate per marchi di lusso. Personalizzazione OEM/ODM completa, MOQ 300 pezzi e opzioni logo su misura per designer indipendenti."
-seoKeywords: "produttore di montature ottiche in titanio, montature ottiche OEM personalizzate, eyewear private label di lusso, montature in titanio all'ingrosso, fabbrica cinese di occhiali, fornitore di occhiali premium, OEM occhiali in titanio, personalizzazione montature su misura"
+seoTitle: "Produttore Montature Ottiche Geometriche in Titanio su Misura | KTO-023"
+seoDescription: "Montature ottiche geometriche in titanio con cerchi geometrici; proporzioni del cerchio e colorazione sviluppabili per progetti OEM, minimo 300 paia/modello."
+seoKeywords: "montature ottiche geometriche in titanio su misura, produttore montature in titanio geometriche, montature geometriche private label, fornitore montature ottiche in titanio OEM/ODM, fabbrica occhiali in titanio geometriche, montature in titanio angolari su misura, produzione montature ottiche in titanio geometriche su misura"
 ---
 
 ## Caratteristiche Tecniche

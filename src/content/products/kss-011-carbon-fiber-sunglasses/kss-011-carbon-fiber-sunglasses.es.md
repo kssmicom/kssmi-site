@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-011 Gafas de Sol de Fibra de Carbono Personalizadas | Proveedor OEM"
-seoDescription: "Gafas de sol de fibra de carbono de grado aeroespacial de un fabricante de exportación chino con personalización completa OEM/ODM y marca privada a partir de 200 unidades."
-seoKeywords: "fabricante de gafas de fibra de carbono, gafas OEM personalizadas, marca privada de gafas China, monturas de fibra de carbono al por mayor, fábrica de gafas CNC, gafas de sol OEM, proveedor de gafas de lujo, gafas de calidad de exportación"
+seoTitle: "Fabricante de gafas de sol rectangulares de fibra de carbono a medida | KSS-011"
+seoDescription: "Gafas de sol rectangulares de fibra de carbono con frontal de tejido mate y lentes de nailon; elige tinte de lente y ajuste para pedidos OEM, 200 pares/modelo."
+seoKeywords: "gafas de sol rectangulares de fibra de carbono, fabricante de gafas de sol de fibra de carbono a medida, fábrica de gafas de sol con tejido de carbono mate, gafas de sol con lentes de nailon OEM, gafas de sol rectangulares marca propia, desarrollo de gafas de sol de fibra de carbono OEM ODM, proveedor de gafas de sol de fibra de carbono con montura completa"
 ---
 
 ## Características

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Occhiali da Sole in Acetato alla Moda | Fornitore Personalizzato"
-seoDescription: "Occhiali da sole in acetato premium Mazzucchelli, JIMEI, JINYU disponibili per la completa personalizzazione OEM/ODM. Dimensioni della montatura, colori e opzioni logo su misura. MOQ di 300 per modello."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali in acetato OEM personalizzati, fornitore occhiali da sole private label, montature in acetato all'ingrosso Cina, fabbrica ODM occhiali da sole moda, personalizzazione occhiali da sole su misura, produttore cinese occhiali in acetato, occhiali da sole premium per brand boutique"
+seoTitle: "Fabbrica OEM di occhiali da sole rettangolari in acetato Mazzucchelli su misura | KAS-510"
+seoDescription: "Occhiali da sole rettangolari in acetato Mazzucchelli, JIMEI o JINYU con lenti in nylon; adattiamo montatura dritta e toni avana. MOQ 300 paia/modello."
+seoKeywords: "occhiali da sole rettangolari in acetato Mazzucchelli, produttore di occhiali da sole rettangolari in acetato, OEM di occhiali da sole in acetato su misura, sviluppo di occhiali da sole rettangolari private label, fornitore di occhiali da sole in acetato con lenti in nylon, produzione ODM di occhiali da sole in acetato, approvvigionamento di occhiali da sole rettangolari in acetato"
 ---
 
 ## Caratteristiche

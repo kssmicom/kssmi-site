@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Luxus-Unisex-Acetat-Sonnenbrille | Custom-Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der Luxus-Acetat-Sonnenbrille KAS-018. Premium-Mazzucchelli-Rahmen mit 3+2-Fass-Scharnieren. Volles OEM/ODM mit 300 Stk MOQ."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, Luxus-Eigenmarken-Brillen, maßgeschneiderte Sonnenbrillen China, KAS-018 Acetat-Rahmen, Designer-Sonnenbrillen Großhandel, Brillenfabrik China, maßgeschneiderte Brillenproduktion, anpassbare Sonnenbrillen"
+seoTitle: "Hersteller von Mazzucchelli-Cat-Eye-Sonnenbrillen nach Maß | KAS-018"
+seoDescription: "Kräftige Katzenaugen-Sonnenbrillen aus Mazzucchelli-Acetat mit Nylongläsern. Passen Sie Frontform und Gläserton für Ihr Private Label an; 300 Paar/Modell."
+seoKeywords: "Hersteller von Mazzucchelli-Acetat-Sonnenbrillen, Katzenaugen-Sonnenbrillen aus Acetat nach Maß, Katzenaugen-Sonnenbrillen OEM, Acetat-Sonnenbrillen-Fabrik für Private Label, Unisex-Katzenaugen-Sonnenbrillen-Lieferant, ODM-Entwicklung für Katzenaugen-Sonnenbrillen, Hersteller von Acetatbrillen nach Maß"
 ---
 
 ## Eigenschaften

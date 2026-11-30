@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-114 Kính mát Axetat Unisex cao cấp | Nhà sản xuất theo yêu cầu"
-seoDescription: "Mở rộng danh mục kính mắt xa xỉ của bạn với kính mát unisex tùy chỉnh được chế tác từ axetat Mazzucchelli cao cấp. Chúng tôi cung cấp tùy chỉnh OEM/ODM toàn diện với MOQ từ 300 cái."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát unisex OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, gọng kính axetat cao cấp bán buôn, nhà máy kính mắt theo yêu cầu tại Trung Quốc, kính mát thời trang có thể tùy chỉnh, nhà cung cấp kính mắt độc lập, sản xuất kính mắt xa xỉ tại Trung Quốc"
+seoTitle: "Nhà sản xuất OEM kính mát axetat đỉnh phẳng theo yêu cầu | KAS-114"
+seoDescription: "Kính mát axetat chữ nhật đỉnh phẳng với viền trên thẳng và dày. Phát triển phần trước nổi bật bằng axetat đã chọn và chỉ định màu tròng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát theo yêu cầu, kính mát axetat đỉnh phẳng OEM ODM, xưởng kính mát axetat nhãn hiệu riêng, nhà sản xuất kính mát axetat Mazzucchelli, nhà cung cấp kính mát chữ nhật đỉnh phẳng, kính mát axetat gờ trên thẳng OEM, xưởng kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm kỹ thuật

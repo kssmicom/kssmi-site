@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 Óculos de Sol em Acetato Ousado Vintage Unissex | Fábrica"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol em acetato ousados e vintage KAS-112. Armações premium Mazzucchelli, 300 MOQ. Fábrica especialista em OEM/ODM."
-seoKeywords: "fabricante de óculos de acetato, óculos de sol OEM personalizados, óculos de luxo marca própria, armações de acetato atacado, fábrica de óculos chinesa, óculos de acetato personalizáveis, fornecedor de eyewear premium, produção de óculos China"
+seoTitle: "Fábrica OEM de óculos de sol retangulares arredondados de acetato sob medida | KAS-112"
+seoDescription: "Óculos de sol retangulares arredondados havana em acetato Mazzucchelli, JIMEI ou JINYU. Ajuste medidas da armação e tom das lentes para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol sob medida, óculos de sol de acetato OEM ODM, óculos de sol de acetato marca própria, fabricante de óculos de sol de acetato Mazzucchelli, fábrica de óculos de sol retangulares de acetato, fornecedor de óculos de sol de acetato havana, óculos de sol de acetato sob medida OEM"
 ---
 
 ## Características

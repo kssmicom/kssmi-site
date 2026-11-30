@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Montature Ottiche in Acetato Retro di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Eleva il tuo marchio con le montature ottiche in acetato di lusso personalizzabili KAO-321. Caratterizzate da cerniere a rivetto 4+3 barilotti, MOQ di 300 pezzi e produzione professionale OEM/ODM."
-seoKeywords: "produttore montature ottiche in acetato, fabbrica occhiali personalizzati Cina, vendita all'ingrosso montature di lusso, fornitore montature ottiche OEM, occhiali in acetato personalizzabili, produzione occhiali Cina, fornitore marchi moda boutique, montature ottiche private label"
+seoTitle: "Fabbrica di Montature da vista rotonde in acetato Private Label OEM | KAO-321"
+seoDescription: "Montature rotonde verde scuro in acetato Mazzucchelli con cerchi più spessi. Adatta la colorazione e le dimensioni di calzata per il Private Label; 300 paia/modello."
+seoKeywords: "produttore montature ottiche in acetato Mazzucchelli, montature rotonde in acetato personalizzate OEM, fabbrica occhiali in acetato verde scuro, montature da vista Private Label ODM, fornitore montature ottiche in acetato con bordo spesso, sviluppo colorazione acetato personalizzata, produzione montature ottiche in acetato"
 ---
 
 ## Caratteristiche

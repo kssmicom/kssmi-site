@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato Clássicas Retrô KAO-348 | Fornecedor"
-seoDescription: "Eleve sua cadeia óptica com as armações de acetato premium Mazzucchelli KAO-348. Oferecemos personalização OEM/ODM completa com um baixo MOQ de 300."
-seoKeywords: "fabricante de armações ópticas de acetato, óculos oem personalizados, óculos de luxo marca própria, atacado armações acetato sob medida"
+seoTitle: "Fabricante OEM/ODM de armações retangulares robustas de acetato | KAO-348"
+seoDescription: "Armações de acetato Mazzucchelli com frente retangular e topo reto, em preto ou tartaruga. Adapte o ajuste e a frente para OEM/ODM; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações retangulares robustas de acetato OEM, fábrica de armações de acetato com aro espesso sob medida, armações ópticas de acetato marca própria ODM, desenvolvimento de armações de acetato com topo reto, personalização do ajuste de armações largas, fornecedor de óculos de acetato Mazzucchelli"
 ---
 
 ## Características

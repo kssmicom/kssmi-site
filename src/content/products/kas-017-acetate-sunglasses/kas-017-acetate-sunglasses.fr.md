@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-017 Lunettes de Soleil en Acétate de Luxe | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant personnalisé de premier plan pour les lunettes de soleil en acétate de luxe KAS-017. Nous offrons une personnalisation OEM/ODM complète pour les marques haut de gamme avec un MOQ de 300."
-seoKeywords: "lunettes de soleil en acétate de luxe, fabricant de lunettes personnalisées, montures en acétate sur mesure, usine de lunettes de soleil en Chine, lunettes de marque propre, OEM lunettes de soleil premium, lunettes de soleil unisexe personnalisables, production chinoise de lunettes en acétate"
+seoTitle: "Usine OEM de lunettes de soleil oversize en acétate Mazzucchelli | KAS-017"
+seoDescription: "Lunettes de soleil oversize à monture épaisse en acétate Mazzucchelli : développez un devant large dans votre couleur d’acétate et votre teinte de verres pour un lancement en marque propre. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil oversize en acétate OEM, usine de lunettes de soleil larges en acétate, lunettes de soleil oversize marque privée ODM, fournisseur de lunettes de soleil oversize sur mesure, développement de lunettes de soleil oversize, production de lunettes de soleil en acétate à monture épaisse"
 ---
 
 ## Caractéristiques

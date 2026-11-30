@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Klasik Gaya KAS-501 | Supplier Grosir"
-seoDescription: "Tingkatake koleksi label pribadi sampeyan nganggo kacamata hitam asetat klasik KAS-501. Bahan Mazzucchelli premium, MOQ 300, lan dhukungan kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, pabrik kacamata asetat China, grosir kacamata hitam desainer, supplier kacamata premium China, produksi frame asetat pesenan, kacamata fashion sing bisa disesuaikan"
+seoTitle: "Produsen Kacamata Hitam Oval Tipis asetat Custom | KAS-501"
+seoDescription: "Kacamata hitam oval tipis saka asetat Mazzucchelli lan lensa nilon. Rim oval ciyut lan warna krem utawa havana bisa diatur; 300 pasang/model."
+seoKeywords: "kacamata hitam oval tipis asetat Mazzucchelli, produsen kacamata hitam oval tipis, pabrik kacamata hitam asetat custom OEM, pengembangan kacamata hitam oval label pribadi, supplier kacamata hitam asetat lensa nilon, produksi ODM kacamata hitam asetat, pengadaan frame kacamata hitam oval asetat"
 ---
 
 ## Fitur

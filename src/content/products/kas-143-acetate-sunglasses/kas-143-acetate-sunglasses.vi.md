@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat cổ điển xa xỉ KAS-143 | Đối tác sản xuất"
-seoDescription: "Hợp tác với nhà máy hàng đầu cho kính mát axetat cổ điển xa xỉ KAS-143. Chúng tôi cung cấp dịch vụ tùy chỉnh OEM/ODM đầy đủ và MOQ 300 cho các thương hiệu thời trang cao cấp."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt OEM tùy chỉnh, nhà thời trang xa xỉ, nhà máy kính mát Trung Quốc, sản xuất kính mắt theo yêu cầu, gọng kính axetat bán sỉ, axetat Mazzucchelli cao cấp, nhà cung cấp kính mắt thời trang"
+seoTitle: "Nhà sản xuất kính mát axetat chữ nhật theo yêu cầu | KAS-143"
+seoDescription: "Kính mát chữ nhật cổ điển bằng axetat Mazzucchelli với cầu đôi. Điều chỉnh tỷ lệ và màu mặt trước cho sản xuất ODM nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat tùy chỉnh, kính mát axetat hình chữ nhật OEM, nhà máy kính mát axetat Mazzucchelli, kính mát axetat nhãn riêng, nhà cung cấp kính mát axetat cổ điển, phát triển kính mát axetat ODM, nhà máy kính mát axetat OEM"
 ---
 
 ## Thông số kỹ thuật

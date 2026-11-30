@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe en Acétate et Titane KJS-001 | Partenaire de Production"
-seoDescription: "Sublimez votre marque avec des lunettes de soleil personnalisées en acétate et titane de qualité supérieure. Personnalisation complète OEM/ODM et branding sur mesure avec un faible MOQ de 300 pièces par modèle."
-seoKeywords: "lunettes de soleil en titane personnalisées, fabricant de lunettes en acétate et titane, lunettes de marque privée de luxe, usine de lunettes chinoise, lunettes de soleil de luxe en gros, lunettes de soleil personnalisables OEM, montures en titane sur mesure"
+seoTitle: "Usine OEM de lunettes de soleil œil-de-chat en acétate et titane pour marque propre | KJS-001"
+seoDescription: "Lunettes de soleil œil de chat à face acétate, branches titane et finition ionique ; nous adaptons profil relevé et verres nylon pour l'OEM, minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil œil de chat en acétate et titane, fabricant de lunettes de soleil œil de chat sur mesure, OEM de lunettes de soleil en marque privée à branches en titane, développement ODM de lunettes de soleil œil de chat, fournisseur de lunettes de soleil en acétate et titane à verres nylon, approvisionnement en montures œil de chat à branches en titane, fabrication de lunettes en acétate et titane sur mesure"
 ---
 
 ## Caractéristiques

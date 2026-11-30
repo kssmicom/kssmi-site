@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Lunettes de Soleil Classiques de Luxe en Métal | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant leader de lunettes personnalisées pour des lunettes de soleil en métal plaqué ionique de qualité supérieure. Nous offrons une personnalisation OEM/ODM complète pour les marques de luxe avec un MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en métal, lunettes de soleil OEM personnalisées, lunettes de marque propre de luxe, montures en métal en gros, usine de lunettes chinoise, fournisseur de lunettes de soleil en métal premium, production de lunettes sur mesure, fabrication de lunettes en Chine"
+seoTitle: "OEM Fabricant de lunettes de soleil en métal aviateur à double pont sur mesure | KMS-227"
+seoDescription: "Lunettes de soleil aviateur en métal à double pont et verres en nylon ; notre équipe ODM lance cette face en production OEM pour votre marque. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil aviateur, fabricant de lunettes de soleil, fabricant de lunettes de soleil sur mesure, fabricant de lunettes de soleil en marque propre, lunettes de soleil en métal sur mesure, usine de lunettes aviateur à double pont, fabrication de lunettes OEM/ODM"
 ---
 
 ## Caractéristiques

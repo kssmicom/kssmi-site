@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Gafas de Sol de Lujo en Acetato | Socio de Producción"
-seoDescription: "Asóciese con una fábrica líder para las gafas de sol de lujo en acetato KAS-163. Acetato Mazzucchelli premium, bisagras de remache 3+2 y MOQ de 300 para OEM/ODM a medida."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas personalizadas KAS-163, fábrica de gafas de acetato en China, gafas de sol de marca propia de lujo, monturas de acetato Mazzucchelli al por mayor, socio de producción de gafas a medida, proveedor de gafas para marcas premium, gafas de sol de acetato personalizables China"
+seoTitle: "Fábrica OEM de gafas de sol ojo de gato de acetato para marca propia | KAS-163"
+seoDescription: "Gafas de sol de ojo de gato con rasgado alzado en acetato Mazzucchelli, desarrolladas en ODM para programas de marca propia con frontal alado, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de ojo de gato de acetato, gafas de sol de ojo de gato OEM a medida, gafas de sol de ojo de gato de marca propia, fábrica de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol de ojo de gato, desarrollo de gafas de sol de acetato ODM, fabricante de gafas de sol de acetato personalizadas"
 ---
 
 ## Características

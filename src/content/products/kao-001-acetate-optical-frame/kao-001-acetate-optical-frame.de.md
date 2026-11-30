@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Markante Acetat-Brillenfassungen | OEM/ODM-Fabrik"
-seoDescription: "Mazzucchelli-Acetatfassungen, 7-teilige Scharniere und individuellen Logos. OEM/ODM von der 2D-Zeichnung zum Muster; ab 300 Paar/Modell."
-seoKeywords: "Hersteller markanter Acetat-Brillenfassungen, individuelle OEM-Brillenfassungen aus Acetat, Großhandel für Brillen aus Mazzucchelli-Acetat, Acetat-Brillenfabrik in China, Eigenmarken-Brillenfassungen für Boutiquen, Brillenfassungsproduktion mit individuellem Logo, Acetat-Brillen mit mehrteiligen Scharnieren, ODM-Musterfertigung für Acetat-Fassungen"
+seoTitle: "Hersteller maßgefertigter Mazzucchelli-Brillenfassungen | KAO-001"
+seoDescription: "Runde Mazzucchelli-Acetatfassungen mit Schlüssellochsteg. Senden Sie Ihre Zeichnung zur CAD-Freigabe und Musterfertigung vor der OEM-Produktion; 300 Paar/Modell."
+seoKeywords: "Hersteller maßgefertigter Brillen, Mazzucchelli-Brillenfassungen, Hersteller runder Acetatfassungen, OEM-Brillenfassungen, optische Fassungen mit Schlüssellochsteg, Acetatbrillen für Eigenmarken, Entwicklung individueller Brillenfassungen, Musterfertigung von Acetatfassungen"
 ---
 
 ## Technische Eigenschaften

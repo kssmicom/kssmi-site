@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Benzersiz Moda Metal Optik Çerçeveler | Toptan Tedarikçi"
-seoDescription: "Özelleştirilebilir KMO-258 metal optik çerçevelerle özel marka portföyünüzü yükseltin. Lüks markalar için iyon kaplamalı saplara sahip premium asetat ön kısımlar. 300 MOQ."
-seoKeywords: "asetat metal çerçeveler, metal optik çerçeveler, gözlük üreticisi, Çin gözlük fabrikası, özel marka gözlük markaları, toptan optik çerçeveler, özelleştirilebilir gözlük üretimi, iyon kaplama gözlük"
+seoTitle: "Özel üretim Metal Köprülü Yuvarlak Asetat Optik Çerçeve Fabrikası | KMO-258"
+seoDescription: "Özel etiketiniz için üretim. Göl mavisi asetat yuvarlak halkalar ince metal köprü ve saplar üzerinde; yarı saydam asetat tonlarını ve kaplamayı seçin, 300 çift/modelden itibaren."
+seoKeywords: "özel üretim yuvarlak asetat optik çerçeve üreticisi, metal köprülü asetat çerçeve, yarı saydam asetat optik çerçeve, özel etiket optik çerçeve fabrikası, OEM ODM asetat çerçeve tedarikçisi, metal köprülü yuvarlak çerçeve, özel üretim asetat optik çerçeve"
 ---
 
 ## Özellikler

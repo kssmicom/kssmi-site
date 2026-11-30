@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Occhiali da Sole Premium in Acetato Audaci | Fabbrica Custom"
-seoDescription: "Collabora con un produttore leader per occhiali da sole premium in acetato Mazzucchelli. KAS-104 offre personalizzazione OEM/ODM completa con un MOQ professionale di 300 pezzi."
-seoKeywords: "produttore occhiali in acetato Mazzucchelli, occhiali da sole OEM personalizzati, fabbrica occhiali private label Cina, fornitore occhiali da sole moda all'ingrosso, produzione occhiali di design personalizzabili, produttore cinese occhiali premium, fornitore montature acetato su misura, occhiali da sole OEM ODM"
+seoTitle: "Produttore private label di occhiali da sole cat-eye in acetato | KAS-104"
+seoDescription: "Occhiali da sole cat-eye sottili in acetato Mazzucchelli con lenti in nylon; adattiamo profilo e colorazione per la produzione private label. 300 paia/modello."
+seoKeywords: "occhiali da sole cat-eye in acetato Mazzucchelli, produttore di occhiali da sole cat-eye sottili, occhiali da sole cat-eye private label OEM, fabbrica di occhiali da sole in acetato su misura, sviluppo ODM di occhiali da sole in acetato, fornitore di occhiali da sole con lenti in nylon, ricerca di montature in acetato per occhiali da sole"
 ---
 
 ## Caratteristiche

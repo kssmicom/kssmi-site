@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Titan không gọng xa xỉ KRS-211 | Nhà sản xuất tùy chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát Titan không gọng KRS-211 có thể tùy chỉnh. Tròng kính nylon cao cấp và MOQ 300 cho các thương hiệu boutique cao cấp."
-seoKeywords: "nhà sản xuất kính mát titan không gọng, nhà cung cấp kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng xa xỉ, nhà máy kính mắt titan Trung Quốc, sản xuất gọng kính không gọng đặt riêng, đối tác thương hiệu kính mắt boutique, nhà máy sản xuất kính mát Trung Quốc"
+seoTitle: "Nhà máy OEM kính mát titan không viền hình học theo yêu cầu | KRS-211"
+seoDescription: "Kính mát titan không viền dạng hình học với tròng nylon chuyển sắc; bạn chọn màu tròng và lớp hoàn thiện titan cho chương trình ODM từ 300 cặp/mẫu."
+seoKeywords: "kính mát titan không viền theo yêu cầu, nhà sản xuất kính mát titan hình học, kính mát titan nhãn hiệu riêng, nhà máy kính titan không viền, kính mát tròng nylon chuyển sắc, kính mát titan OEM/ODM, nhà cung cấp kính mát hình học theo yêu cầu"
 ---
 
 ## Đặc điểm

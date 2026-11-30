@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-102 Lunettes de Soleil en Acétate Audacieuses | Usine sur Mesure"
-seoDescription: "Associez-vous à un fabricant chinois de premier plan pour les lunettes de soleil en acétate audacieuses KAS-102. Personnalisation OEM/ODM complète avec un MOQ de 300 pièces."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes acétate personnalisables, lunettes de soleil marque blanche, usine lunettes acétate Chine, fournisseur lunettes mode premium"
+seoTitle: "Usine OEM de lunettes de soleil rectangulaires en acétate sur mesure | KAS-102"
+seoDescription: "Lunettes de soleil rectangulaires en acétate à ligne droite et verres AC ou en nylon. Développez tailles et teinte des verres pour votre marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil rectangulaires en acétate, lunettes de soleil en acétate Mazzucchelli OEM, usine de lunettes de soleil rectangulaires sur mesure, lunettes de soleil en acétate à ligne de sourcil droite, fournisseur de lunettes de soleil rectangulaires en marque propre, développement ODM de lunettes de soleil rectangulaires massives, développement OEM ODM de lunettes en acétate"
 ---
 
 ## Caractéristiques

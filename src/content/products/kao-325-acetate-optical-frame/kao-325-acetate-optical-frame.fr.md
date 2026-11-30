@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Montures Optiques en Acétate de Luxe | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant de lunettes de premier plan pour des montures de luxe en acétate Mazzucchelli. Nous offrons une personnalisation OEM/ODM sur mesure et des charnières à rivet 3+2 avec un MOQ de 300."
-seoKeywords: "fabricant de montures optiques en acétate, usine de lunettes OEM sur mesure, lunettes de luxe de marque privée, montures optiques en acétate en gros, production de lunettes sur mesure en Chine, fournisseur de montures optiques premium, lunettes en acétate personnalisables, OEM pour designers de lunettes indépendants"
+seoTitle: "Fabricant montures carrées épaisses acétate marque privée | KAO-325"
+seoDescription: "Montures carrées épaisses en acétate Mazzucchelli, cercles écaille et branches bordeaux. Adaptez les associations de couleurs et les mesures ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate carrées épaisses personnalisées, montures optiques en acétate épais OEM, montures de vue en marque privée ODM, fournisseur de montures de vue en acétate écaille, usine de dimensions de monture en acétate personnalisées, développement de lunettes carrées épaisses"
 ---
 
 ## Caractéristiques

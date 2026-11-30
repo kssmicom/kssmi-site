@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica di Lusso KSO-224 | Produttore OEM"
-seoDescription: "KSO-224: montatura ottica in fibra di carbonio di lusso con aste in titanio e finitura mogano. MOQ 200 pz. Personalizzazione OEM/ODM premium per brand globali."
-seoKeywords: "montature ottiche fibra carbonio, occhiali titanio su misura, produttore occhiali lusso Cina, ingrosso montature carbonio, fabbrica occhiali OEM, montature brand privato"
+seoTitle: "Fabbrica di OEM montature ottiche in fibra di carbonio mogano private label | KSO-224"
+seoDescription: "Montature ottiche rettangolari in fibra di carbonio, finitura mogano a venatura montana e aste in titanio, per private label da 200 paia/modello."
+seoKeywords: "montature ottiche in fibra di carbonio mogano, montature rettangolari in fibra di carbonio, occhialeria in carbonio effetto legno, montature ottiche private label personalizzate, produttore di montature in carbonio OEM, sviluppo ODM di montature per occhiali, montature ottiche con aste in titanio"
 ---
 
 ## Caratteristiche

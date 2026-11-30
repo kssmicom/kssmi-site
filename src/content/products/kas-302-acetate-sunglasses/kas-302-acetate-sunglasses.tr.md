@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Cesur Unisex Asetat Güneş Gözlüğü | Özel Üretim Üreticisi"
-seoDescription: "KAS-302 cesur unisex asetat güneş gözlükleri ile özel marka portföyünüzü yükseltin. Premium Mazzucchelli malzeme ve 300 MOQ ile OEM/ODM özelleştirme."
-seoKeywords: "asetat güneş gözlüğü, unisex güneş gözlüğü, gözlük üreticisi, Çin gözlük fabrikası, lüks moda markaları, özel marka gözlük, özel gözlük üretimi, OEM güneş gözlüğü tedarikçisi"
+seoTitle: "Mazzucchelli asetat belirgin tasarımlı oval güneş gözlüğü OEM fabrikası | KAS-302"
+seoDescription: "Üst çerçevesi yükseltilmiş, belirgin tasarımlı oval Mazzucchelli asetat güneş gözlükleri. Unisex uyumu ve naylon cam tonunu özel etiket için uyarlayın; 300 çift/model."
+seoKeywords: "özel üretim oval asetat güneş gözlüğü üreticisi, unisex asetat güneş gözlüğü OEM ODM, özel etiket asetat güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü fabrikası, cesur oval asetat güneş gözlüğü tedarikçisi, geniş asetat güneş gözlüğü OEM, özel üretim asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

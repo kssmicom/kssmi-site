@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-005 Luxus Titan-Optikbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit anpassbaren Luxus-Optikbrillen aus Titan und Acetat. Volle OEM/ODM-Unterstützung mit 300 Stück MOQ für globale Marken."
-seoKeywords: "Titan-Optikbrillen Hersteller, individuelle Acetat Titan Brillen, Luxus Eigenmarken Optikbrillen, Großhandel Luxusbrillen China, maßgeschneiderte Optikbrillen Produktion, OEM Brillenfabrik China, Premium Optikbrillen Lieferant, anpassbare Titanbrillen"
+seoTitle: "OEM-Hersteller eckiger Flat-Top-Fassungen aus Acetat und Titan nach Maß | KTO-005"
+seoDescription: "Eckige Flat-Top-Fassungen aus Acetat und Titan mit texturiertem Oberteil; entwickeln Sie Frontgeometrie und Farbmix für die OEM-Fertigung ab 300 Paar/Modell."
+seoKeywords: "eckige Flat-Top-Brillenfassungen aus Titan, Hersteller von Acetat-Titan-Fassungen nach Maß, eckige Brillenfassungen für Eigenmarken, OEM ODM Brillenfassungsentwicklung, Lieferant von Acetat-Titan-Brillenfassungen, Hersteller maßgefertigter Brillen, Fabrik für Acetat-Brillenfassungen"
 ---
 
 ## Eigenschaften

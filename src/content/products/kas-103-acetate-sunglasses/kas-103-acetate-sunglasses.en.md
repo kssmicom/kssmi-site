@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-103 Bold Fashion Acetate Sunglasses | Custom Factory China"
-seoDescription: "Partner with our custom factory for KAS-103 bold acetate sunglasses. Featuring premium Mazzucchelli patterns and 3+2 hinges. Professional OEM/ODM with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, China eyewear factory, bold fashion sunglasses OEM, premium sunglasses supplier, bespoke acetate production"
+seoTitle: "Custom Bold Lattice Acetate Sunglasses Manufacturer | KAS-103"
+seoDescription: "Bold rectangular acetate sunglasses in Mazzucchelli acetate with lattice-pattern fronts; ODM colorway development to your brief. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses, bold lattice acetate sunglasses manufacturer, rectangular acetate sunglasses OEM, custom acetate sunglasses factory, private label acetate sunglasses ODM, acetate colorway development supplier, nylon lens sunglasses development"
 ---
 
 ## Technical Features

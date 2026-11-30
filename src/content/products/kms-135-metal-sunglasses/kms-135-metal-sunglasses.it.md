@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Occhiali da Sole in Metallo di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Collabora con un produttore professionale per occhiali da sole in metallo KMS-135 personalizzabili. Design di precisione a doppio ponte per marchi di occhiali di lusso con MOQ di 300 pezzi."
-seoKeywords: "produttore occhiali da sole metallo, occhiali lusso ingrosso, produzione occhiali personalizzati, fabbrica occhiali cinese, marchi occhiali premium, fabbrica occhiali OEM, fornitore occhiali KMS-135"
+seoTitle: "Fabbrica di OEM occhiali da sole navigator in metallo private label | KMS-135"
+seoDescription: "Montatura navigator in metallo con angoli squadrati e doppio ponte; scegli tonalità nylon e finitura per il private label. Ordini da 300 paia/modello."
+seoKeywords: "occhiali da sole navigator in metallo, produttore di occhiali da sole navigator personalizzati, occhiali da sole navigator con doppio ponte, occhiali da sole navigator private label OEM, fabbrica di occhiali da sole navigator in metallo, produzione OEM ODM di occhiali da sole in metallo, occhiali da sole navigator con lenti in nylon"
 ---
 
 ## Caratteristiche

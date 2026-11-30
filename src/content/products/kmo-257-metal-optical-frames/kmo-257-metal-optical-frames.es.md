@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monturas Ópticas de Metal de Lujo KMO-257 | Socio de Producción"
-seoDescription: "Monturas híbridas de acetato y metal premium con acabado de galvanoplastia iónica. Disponible para personalización completa OEM/ODM con un MOQ de 300 para marcas de gafas."
-seoKeywords: "monturas ópticas de metal, monturas híbridas acetato metal, fabricante de gafas personalizadas, venta al por mayor monturas ópticas China, producción de gafas OEM ODM, proveedor de gafas de marca premium, monturas de metal personalizables, fábrica de gafas China"
+seoTitle: "Fabricante OEM de Monturas Ópticas Ovaladas de Acetato | KMO-257"
+seoDescription: "OEM: Monturas ovaladas con ceja de acetato y fino borde metálico; elija tonos tortuga y verde o adapte el calce, con 300 pares/modelo de mínimo."
+seoKeywords: "fabricante de monturas ópticas ovaladas a medida, monturas ópticas con ceja de acetato, fábrica de monturas ovaladas con borde metálico, monturas ovaladas de marca privada, proveedor de monturas ópticas OEM ODM, monturas ópticas de acetato tortuga, monturas de acetato y metal a medida"
 ---
 
 ## Características

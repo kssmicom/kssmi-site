@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Fesyen Unik KMO-254 | Rakan Produksi"
-seoDescription: "Bekerjasama dengan kilang tersuai terkemuka untuk bingkai optik logam penghalangan warna KMO-254. Menampilkan engsel spring dan alas hidung logam. MOQ 300 untuk sokongan OEM penuh."
-seoKeywords: "pengilang bingkai optik logam, pengeluaran kacamata tersuai China, bingkai optik unisex mewah, pembekal kacamata logam borong, kilang bingkai optik China, pengilang kacamata label peribadi, bingkai logam tempahan OEM, bingkai optik boleh suai"
+seoTitle: "Pengilang Bingkai Optik Logam Heksagon Tersuai | KMO-254"
+seoDescription: "Bingkai logam heksagon berfaset dengan hadapan warna blok. Sesuaikan profil bersudut dan kemasannya untuk label peribadi dengan minimum 300 pasang/model."
+seoKeywords: "bingkai optik logam heksagon, pengilang bingkai logam geometri tersuai, cermin mata heksagon label peribadi, bingkai optik logam OEM ODM, pembekal bingkai logam berfaset, pengilang cermin mata tersuai, kilang bingkai optik logam bersudut"
 ---
 
 ## Ciri-ciri Utama

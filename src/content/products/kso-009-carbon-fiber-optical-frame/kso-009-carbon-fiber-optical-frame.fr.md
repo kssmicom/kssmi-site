@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-009 Monture Optique de Luxe en Fibre de Carbone | Fabricant OEM"
-seoDescription: "Fabricant de montures optiques haut de gamme en fibre de carbone et titane KSO-009. Offrant une personnalisation OEM/ODM de haut niveau pour les marques mondiales. Contactez-nous pour un MOQ de 200."
-seoKeywords: "fabricant montures optiques fibre de carbone, lunettes titane personnalisées Chine, montures fibre de carbone marque propre, fournisseur montures optiques OEM, vente en gros montures luxe, usine lunettes haut de gamme, montures avec plaquettes réglables, ODM lunettes fibre de carbone"
+seoTitle: "Usine de montures optiques rectangulaires en fibre de carbone sur mesure | KSO-009"
+seoDescription: "Montures optiques rectangulaires en fibre de carbone à face effet bois et branches fines en titane ; adaptez le dessin et l’ajustement pour votre marque. Dès 200 paires/modèle."
+seoKeywords: "montures optiques rectangulaires en fibre de carbone personnalisées, fabricant de montures en fibre de carbone effet bois, usine de montures optiques à branches en titane, montures en fibre de carbone marque privée, montures optiques en fibre de carbone OEM, fournisseur de montures optiques rectangulaires, développement de lunettes en fibre de carbone sur mesure"
 ---
 
 ## Caractéristiques

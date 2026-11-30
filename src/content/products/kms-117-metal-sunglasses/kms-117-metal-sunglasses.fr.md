@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Lunettes de Soleil Luxe Acétate-Métal | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec des lunettes de soleil hybrides personnalisables en acétate et métal. Nous offrons une production complète OEM & ODM avec un MOQ de 300."
-seoKeywords: "lunettes de soleil luxe acétate métal, fabricant de lunettes OEM personnalisé, lunettes de soleil marque de distributeur premium, montures mode boutique en gros, usine de lunettes sur mesure Chine, lunettes de soleil hybrides personnalisables, production de lunettes de soleil Chine"
+seoTitle: "Fabricant OEM Lunettes de Soleil Rondes Acétate Écaille | KMS-117"
+seoDescription: "Cercles ronds en acétate écaille sur un pont et des branches métalliques fins; développez verres AC ou nylon pour votre marque, dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil rondes en acétate sur mesure, lunettes de soleil en acétate à pont métallique, usine de lunettes de soleil en acétate écaille, fournisseur de lunettes de soleil en marque privée, lunettes de soleil métalliques OEM ODM, fabricant de lunettes de soleil à verres nylon, lunettes de soleil acétate et métal sur mesure"
 ---
 
 ## Caractéristiques

@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Occhiali da Sole in Titanio di Lusso Unici | Partner di Produzione"
-seoDescription: "Eleva il tuo marchio di occhiali con gli occhiali da sole in titanio premium KTS-212. Dotati di resistenti cerniere a botte 2+1 e lenti in nylon con supporto completo OEM/ODM 300 MOQ."
-seoKeywords: "produttore occhiali da sole in titanio, fornitore occhiali OEM personalizzati, montature in titanio di lusso all'ingrosso, fabbrica cinese occhiali in titanio, occhiali da sole di lusso personalizzabili, produzione occhiali premium Cina, occhiali da sole di design su misura OEM, occhiali in titanio private label"
+seoTitle: "Produttore di occhiali da sole in titanio a visiera avvolgente su misura | KTS-212"
+seoDescription: "Occhiali da sole a visiera avvolgente in nylon monopezzo con aste in titanio. Sviluppate sagoma e tinta della visiera tramite ODM; minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole a visiera unica avvolgente personalizzati, occhiali da sole in titanio private label, produttore ODM di occhiali da sole avvolgenti, fabbrica OEM di occhiali da sole in titanio, sviluppo di occhiali da sole in titanio su misura, fornitore di occhiali da sole in titanio"
 ---
 
 ## Caratteristiche

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Kính râm Axetat Thời trang | Nhà cung cấp Tùy chỉnh"
-seoDescription: "Kính râm axetat cao cấp Mazzucchelli, JIMEI, JINYU có sẵn cho tùy chỉnh OEM/ODM toàn diện. Kích thước gọng, màu sắc và tùy chọn logo theo yêu cầu. MOQ 300 cho mỗi mẫu."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt axetat OEM tùy chỉnh, nhà cung cấp kính mát nhãn hiệu riêng, gọng kính axetat bán sỉ Trung Quốc, nhà máy ODM kính mát thời trang, tùy chỉnh kính mát đặt riêng, nhà sản xuất kính mắt axetat Trung Quốc, kính mát cao cấp cho thương hiệu boutique"
+seoTitle: "Xưởng OEM kính mát chữ nhật axetat Mazzucchelli theo yêu cầu | KAS-510"
+seoDescription: "Kính mát chữ nhật bằng axetat Mazzucchelli, JIMEI hoặc JINYU với tròng nylon; chúng tôi chỉnh gọng thẳng và tông havana. MOQ 300 cặp/mẫu."
+seoKeywords: "kính mát chữ nhật axetat Mazzucchelli, nhà sản xuất kính mát chữ nhật axetat, OEM kính mát axetat theo yêu cầu, phát triển kính mát chữ nhật nhãn riêng, nhà cung cấp kính mát axetat tròng nylon, sản xuất ODM kính mát axetat, tìm nguồn kính mát chữ nhật axetat"
 ---
 
 ## Đặc điểm

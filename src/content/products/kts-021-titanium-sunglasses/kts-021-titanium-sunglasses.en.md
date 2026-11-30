@@ -45,9 +45,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Unique Fashion Titanium Sunglasses | Production Partner"
-seoDescription: "Partner with a premier manufacturer for luxury titanium sunglasses. Offering full OEM/ODM customization for private labels with a 300 MOQ and nylon lenses."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale titanium frames, China eyewear factory, premium sunglasses supplier, custom eyewear manufacturer, bespoke titanium frames"
+seoTitle: "Private Label Round Titanium Sunglasses Factory | KTS-021"
+seoDescription: "Develop slim round titanium sunglasses under your private label, with nylon lens selection to match your design; MOQ 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, custom round titanium sunglasses, private label round titanium sunglasses, OEM titanium sunglasses production, ODM titanium eyewear factory, bespoke round titanium sunglasses, custom titanium eyewear development"
 ---
 
 ## Technical Features

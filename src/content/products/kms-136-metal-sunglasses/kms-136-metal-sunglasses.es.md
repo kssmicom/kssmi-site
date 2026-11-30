@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Gafas de Sol de Metal Mujer Lujo | Fábrica Custom"
-seoDescription: "Proveedor de KMS-136 gafas de sol de metal de lujo para mujer. Diseño de doble puente y bisagras 2+1. Personalización OEM/ODM completa disponible con un MOQ de 300 unidades."
-seoKeywords: "fabricante de gafas de sol de metal de lujo, personalización de gafas de mujer OEM, fábrica de monturas de metal de doble puente, gafas de sol de marca propia China, producción de gafas a medida, proveedor de gafas de moda al por mayor, marcas de gafas de mujer premium, fábrica de gafas de sol de metal personalizables"
+seoTitle: "Fabricante de OEM gafas de sol oversize mariposa de metal | KMS-136"
+seoDescription: "Frentes oversize mariposa bajo un doble puente; adapta la anchura del aro y el color de las lentes a las proporciones de tu marca. Mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol oversize mariposa de metal, fabricante de gafas de sol oversize personalizadas, Fábrica de gafas de sol mariposa OEM, gafas de sol oversize marca propia, gafas de sol mariposa con doble puente, producción OEM ODM de gafas de sol oversize, proveedor de gafas de sol mariposa de lujo"
 ---
 ## Características Técnicas
 - **Montura de Metal Premium:** Construcción de metal de alta calidad que proporciona una base sofisticada y duradera para colecciones de gafas de lujo.

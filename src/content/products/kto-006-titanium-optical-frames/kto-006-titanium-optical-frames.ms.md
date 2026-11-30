@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Bingkai Optik Titanium Retro Mewah | Kilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik titanium retro mewah KTO-006. Bahagian hadapan asetat premium, MOQ 300, dan penyesuaian OEM/ODM penuh."
-seoKeywords: "pengilang bingkai optik titanium, kacamata retro tersuai OEM, borong bingkai titanium asetat mewah, kilang kacamata premium China, pembekal bingkai optik label peribadi, pengeluaran cermin mata titanium boleh suai, pengilang kacamata pereka tempahan, kilang bingkai optik titanium China"
+seoTitle: "Kilang Bingkai Optik Bulat Retro Asetat Titanium Jenama Sendiri OEM | KTO-006"
+seoDescription: "Bingkai optik bulat retro dengan hadapan asetat, jambatan lubang kunci dan tangkai titanium; sesuaikan kedalaman hadapan dan warna di bawah jenama anda dari 300 pasang/model."
+seoKeywords: "bingkai optik bulat retro asetat titanium, pengeluar bingkai optik retro tersuai, cermin mata asetat jenama sendiri, pembangunan bingkai optik OEM ODM, pembekal bingkai bertangkai titanium, pengeluar cermin mata tersuai, kilang bingkai optik jambatan lubang kunci"
 ---
 
 ## Ciri-ciri Utama

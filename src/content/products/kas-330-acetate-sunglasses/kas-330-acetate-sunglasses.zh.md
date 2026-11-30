@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-330 大胆独特中性板材太阳镜 | 定制工厂"
-seoDescription: "与领先的生产伙伴合作，打造 KAS-330 大胆板材太阳镜。优质马祖凯利品质，全方位 OEM/ODM 定制，起订量 300 件。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢侈私人标签眼镜, 批发板材镜架, 中国板材眼镜工厂, 中性时尚太阳镜 OEM, 定制眼镜生产, 中国优质太阳镜供应商"
+seoTitle: "定制醒目方形板材太阳镜制造商 | KAS-330"
+seoDescription: "醒目方形板材太阳镜，采用马祖凯利（Mazzucchelli）板材，通过ODM开发调整为您品牌的配色与镜框比例；300付/款。"
+seoKeywords: "马祖凯利醒目板材太阳镜, 定制醒目方形太阳镜, 自有品牌板材太阳镜制造商, 醒目太阳镜ODM工厂, 定制尼龙太阳镜片, 板材眼镜OEM供应商, OEM板材眼镜开发"
 ---
 
 ## 特点

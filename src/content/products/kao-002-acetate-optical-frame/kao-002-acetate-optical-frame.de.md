@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Acetat-Brillenfassungen in Schildpatt | Großhändler"
-seoDescription: "Mazzucchelli-Acetatfassungen mit genieteten 7-teiligen Scharnieren und Nasenauflagen. Kupferkerne und Laserlogos nach Wunsch per OEM/ODM; ab je 300 Paar/Modell."
-seoKeywords: "Hersteller von Acetat-Brillenfassungen in Schildpatt, OEM-Brillenfassungen mit mehrteiligen Scharnieren, individuelle Mazzucchelli-Acetat-Brillen aus China, Großhandel für Brillenfassungen zur Korrektionsverglasung, Eigenmarken-Brillenfassungen für Modehäuser, Brillenfassungen mit individuellen Kupferdrahteinlagen, Acetat-Brillenzulieferer für Boutiquen, ODM-Produktion von Acetat-Brillenfassungen"
+seoTitle: "Mazzucchelli-Cat-Eye-Brillenfassungen für Eigenmarken | KAO-002"
+seoDescription: "Cat-Eye-Fassungen aus Mazzucchelli-Acetat für Eigenmarken. Passen Sie die nach oben gezogene Form und Passform per OEM/ODM-Fertigung Ihrer Marke an; 300 Paar/Modell."
+seoKeywords: "Eigenmarken-Brillenhersteller, maßgefertigte Cat-Eye-Brillenfassungen, Mazzucchelli-Acetatbrillen, OEM-Cat-Eye-Fassungen, ODM-Entwicklung optischer Fassungen, Brillenfassungen für Eigenmarken, Hersteller maßgefertigter Acetatbrillen, Cat-Eye-Fassungsfabrik"
 ---
 
 ## Eigenschaften

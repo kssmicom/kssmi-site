@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Lunettes de Soleil Acétate Unisexe Rétro | Usine Custom"
-seoDescription: "Associez-vous à une usine leader en Chine pour les lunettes en acétate KAS-308. Matériau Mazzucchelli premium avec personnalisation OEM/ODM complète et MOQ flexible de 300 pièces."
-seoKeywords: "fabricant lunettes acétate, lunettes OEM personnalisées, lunettes marque propre luxe, usine montures acétate chine, lunettes unisexe rétro vente en gros, fournisseur lunettes premium, production eyewear personnalisable, production lunettes chine"
+seoTitle: "Fabricant de lunettes de soleil carrées en acétate pour marque propre | KAS-308"
+seoDescription: "Lunettes de soleil carrées en acétate Mazzucchelli, fabriquées à vos spécifications OEM avec ligne supérieure droite et branches en acétate, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil carrées en acétate, lunettes de soleil carrées en acétate personnalisées OEM, fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil carrées de marque propre, fournisseur de lunettes de soleil carrées larges en acétate, conception de lunettes de soleil en acétate ODM, fabricant de lunettes de soleil en acétate personnalisées"
 ---
 
 ## Caractéristiques

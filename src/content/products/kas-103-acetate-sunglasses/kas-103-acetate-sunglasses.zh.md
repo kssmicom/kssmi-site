@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-103 大胆时尚板材太阳镜 | 中国定制工厂"
-seoDescription: "与我们的定制工厂合作生产 KAS-103 大胆板材太阳镜。采用优质 马祖凯利 图案和 3+2 铰链。专业 OEM/ODM，300 件起订。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢侈私人品牌眼镜, 批发板材镜框, 中国眼镜工厂, 大胆时尚太阳镜 OEM, 优质太阳镜供应商, 定制板材生产"
+seoTitle: "定制粗框格纹板材太阳镜制造商 | KAS-103"
+seoDescription: "采用马祖凯利（Mazzucchelli）板材的长方形格纹太阳镜；支持按需求开展 ODM 配色开发。300付/款。"
+seoKeywords: "马祖凯利板材太阳镜, 格纹板材太阳镜制造商, 长方形板材太阳镜OEM, 定制板材太阳镜工厂, 私有品牌板材太阳镜ODM, 板材配色开发供应商, 尼龙镜片太阳镜开发"
 ---
 
 ## 特点

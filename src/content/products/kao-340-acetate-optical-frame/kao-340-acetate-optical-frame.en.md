@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-340 Classic Retro Acetate Optical Frames | Production Partner"
-seoDescription: "Elevate your brand with the customizable KAO-340 acetate optical frames. Offering premium OEM/ODM services, custom sizing, and logos with a flexible 300 MOQ."
-seoKeywords: "acetate optical frames, eyewear OEM manufacturer, Chinese eyewear factory, private label eyewear brands, wholesale acetate glasses, customizable optical frames, bespoke eyewear production, custom acetate glasses supplier"
+seoTitle: "Private Label Round Acetate Frames Manufacturer | KAO-340"
+seoDescription: "Compact round acetate frames with a raised keyhole bridge and integrated nose pads. Adapt the colourway and fit for private label orders; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom compact round acetate frames, raised keyhole bridge frames OEM, private label acetate eyewear ODM, havana black acetate frames supplier, custom acetate frame fit development, compact round eyewear development"
 ---
 
 ## Technical Features

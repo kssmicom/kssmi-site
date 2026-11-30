@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato Clásica Retro KAO-340 | Socio de Producción"
-seoDescription: "Eleve su marca con las monturas ópticas de acetato personalizables KAO-340. Ofrecemos servicios premium OEM/ODM, tamaños y logotipos personalizados con un MOQ flexible de 300 unidades."
-seoKeywords: "monturas ópticas de acetato, fabricante OEM de gafas B2B, fábrica china de gafas, marcas de gafas de marca propia, gafas de acetato al por mayor, monturas ópticas personalizables, producción de gafas a medida, proveedor de gafas de acetato personalizadas"
+seoTitle: "Fabricante de monturas redondas en acetato para marca privada | KAO-340"
+seoDescription: "Monturas redondas compactas de acetato con puente de cerradura elevado y plaquetas integradas. Adapta color y ajuste para marca privada; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas de acetato redondas compactas a medida, monturas con puente de cerradura elevado OEM, monturas ODM de marca privada en acetato, proveedor de monturas de acetato negras y habana, personalización de ajuste de monturas de acetato, desarrollo de monturas redondas compactas"
 ---
 
 ## Características

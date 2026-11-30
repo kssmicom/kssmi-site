@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Kacamata Hitam Titanium Mewah | Pemasok Kustom Grosir"
-seoDescription: "Nambah portofolio mewah sampeyan nganggo kacamata hitam titanium premium kita. Kita nyedhiyakake produksi OEM/ODM khusus kanthi 300 MOQ fleksibel kanggo merek B2B global."
-seoKeywords: "produsen kacamata hitam titanium, kacamata OEM khusus, kacamata hitam label pribadi mewah, bingkai titanium grosir, pabrik kacamata khusus Cina, pemasok kacamata hitam premium, produksi kacamata hitam sing bisa disesuaikan, produksi kacamata mewah Cina"
+seoTitle: "Pabrik OEM Kacamata Hitam Titanium Tanpa Rangka Geometris miturut pesenan | KJS-010"
+seoDescription: "Kacamata hitam titanium tanpa rangka kanthi lensa sudut biru utawa ungu gradien; geometri lan campuran warna bisa diatur kanggo label pribadi, minimal 300 pasang/model."
+seoKeywords: "kacamata hitam titanium tanpa rangka, produsen kacamata hitam geometris tanpa rangka, pabrik OEM kacamata hitam tanpa rangka custom, pangembangan desain lensa kacamata hitam tanpa rangka, supplier kacamata hitam tanpa rangka lensa nilon, pengadaan rangka titanium tanpa bingkai, produksi OEM kacamata tanpa rangka"
 ---
 
 ## Fitur

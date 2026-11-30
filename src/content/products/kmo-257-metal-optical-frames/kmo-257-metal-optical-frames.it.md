@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Metallo di Lusso KMO-257 | Partner di Produzione"
-seoDescription: "Montature ibride in acetato e metallo premium con finitura in placcatura ionica. Disponibile per personalizzazione completa OEM/ODM con MOQ di 300 per marchi di occhiali."
-seoKeywords: "montature ottiche in metallo, montature ibride acetato metallo, produttore occhiali personalizzati, ingrosso montature ottiche Cina, produzione occhiali OEM ODM, fornitore occhiali marchi premium, montature in metallo personalizzabili, fabbrica occhiali Cina"
+seoTitle: "Produttore OEM Montature Ottiche Ovali in Acetato | KMO-257"
+seoDescription: "OEM: Montature ovali con frontino in acetato e sottile bordo metallico; scegliete toni tartaruga e verde oppure adattate la calzata, con 300 paia/modello minimi."
+seoKeywords: "produttore di produttore montature ottiche ovali su misura, montature ottiche con frontino in acetato, fabbrica montature ovali con bordo in metallo, montature ovali private label, fornitore montature ottiche OEM ODM, montature ottiche in acetato tartaruga, montature in acetato e metallo su misura"
 ---
 
 ## Caratteristiche

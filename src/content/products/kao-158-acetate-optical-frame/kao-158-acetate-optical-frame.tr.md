@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Unisex Asetat Optik Çerçeveler | Toptan Fabrika"
-seoDescription: "Siyah, kırmızı veya yeşil Mazzucchelli asetat unisex optik çerçeveleri 5 boğumlu perçinli menteşelerle sunun. OEM/ODM renkler ve kabartma logolar; 300 çift/model."
-seoKeywords: "unisex asetat optik çerçeve üreticisi, siyah Mazzucchelli asetat OEM çerçeveler, Çin özel renkli optik gözlükler, butikler için özel markalı optik çerçeveler, kırmızı ve yeşil asetat çerçeve toptan satışı, özel kabartma logolu optik çerçeveler, çok boğumlu menteşeli asetat gözlükler, lüks optik zincirleri için çerçeve tedarikçisi"
+seoTitle: "Özel Kalın Kenarlı Asetat Gözlük Çerçevesi Üreticisi | KAO-158"
+seoDescription: "Yarı saydam Mazzucchelli asetattan kalın kenarlı dikdörtgen optik çerçeveler. Belirgin ön çerçeve oranlarını özel marka OEM üretimi için uyarlayın; 300 çift/model."
+seoKeywords: "kalın kenarlı asetat optik çerçeveler, siparişe özel gözlük üreticisi, OEM ODM optik çerçeveler, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, kalın dikdörtgen gözlük çerçeveleri, özel asetat çerçeve üreticisi"
 ---
 
 ## Özellikler

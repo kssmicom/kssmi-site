@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Frame Optik Asetat Corak Garis | Produsen Pesenan"
-seoDescription: "Pesen frame optik asetat Mazzucchelli corak garis nganggo engsel 7 ruas lan ukuran 48-22-145 mm. Ukuran lan logo logam pesenan OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat corak garis, kacamata optik nganggo logo logam pesenan, frame asetat Mazzucchelli OEM ing China, grosir frame optik corak bulus, frame label pribadi kanggo omah mode, kacamata asetat kanthi ukuran pesenan, pemasok frame optik nganggo engsel keling, frame optik ODM kanggo jaringan toko"
+seoTitle: "Pabrik OEM Frame Asetat Persegi Panjang Label Pribadi | KAO-304"
+seoDescription: "Frame optik persegi panjang alus kanthi lensa amba lan tang asetat belang. Warna lan ukuran frame bisa dikembangake kanggo label pribadi; 300 pasang/model."
+seoKeywords: "frame optik asetat persegi panjang, produsen frame asetat label pribadi, frame optik OEM ODM, frame asetat Mazzucchelli, frame persegi panjang lensa amba, produsen kacamata pesenan, pangembangan frame asetat"
 ---
 
 ## Fitur

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Kacamata Hitam Asetat Premium Fashion Kendel | Pabrik Kustom"
-seoDescription: "Mitra karo produsen kustom utama kanggo kacamata hitam asetat Mazzucchelli premium. KAS-104 nawakake kustomisasi OEM/ODM lengkap kanthi MOQ profesional 300 pcs."
-seoKeywords: "produsen kacamata asetat Mazzucchelli, kacamata hitam OEM kustom, pabrik kacamata label pribadi China, pemasok kacamata hitam fashion grosir, produksi kacamata desainer sing bisa dikustomisasi, produsen kacamata premium Cina, pemasok bingkai asetat pesenan, kacamata hitam OEM ODM"
+seoTitle: "Produsen kacamata hitam asetat mripat kucing label pribadi | KAS-104"
+seoDescription: "Kacamata hitam mripat kucing tipis saka asetat Mazzucchelli kanthi lensa nilon; nyesuaikan wujud lan warna kanggo produksi label pribadi. 300 pasang/model."
+seoKeywords: "kacamata hitam asetat mripat kucing Mazzucchelli, produsen kacamata hitam mripat kucing tipis, kacamata hitam mripat kucing OEM label pribadi, pabrik kacamata hitam asetat kustom, pangembangan ODM kacamata hitam asetat, pemasok kacamata hitam lensa nilon, pemasok rangka kacamata asetat"
 ---
 
 ## Fitur

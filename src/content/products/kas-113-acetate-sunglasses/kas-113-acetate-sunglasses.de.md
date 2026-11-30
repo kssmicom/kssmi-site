@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-113 Mutige Unisex Premium-Acetat-Sonnenbrille | Fabrik"
-seoDescription: "Erweitern Sie Ihre Marke mit den mutigen Unisex-Acetat-Sonnenbrillen KAS-113. Premium-Mazzucchelli-Konstruktion mit vollständiger OEM/ODM-Individualisierung."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelle OEM-Sonnenbrillen, Luxus-Eigenmarken-Brillen, chinesische Acetat-Brillenfabrik, maßgeschneiderte Sonnenbrillen Lieferant"
+seoTitle: "OEM-Fabrik für sanfte Cat-Eye-Acetat-Sonnenbrillen für Eigenmarken | KAS-113"
+seoDescription: "Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat mit geschwungenen Oberkanten. Silhouette und Nylonglas-Tönung für Eigenmarken anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller von Cat-Eye-Sonnenbrillen nach Maß, Cat-Eye-Acetat-Sonnenbrillen OEM ODM, Cat-Eye-Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Mazzucchelli-Acetat-Sonnenbrillen, Lieferant von Cat-Eye-Acetat-Sonnenbrillen, Cat-Eye-Sonnenbrillen mit Nylongläsern OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Technische Merkmale

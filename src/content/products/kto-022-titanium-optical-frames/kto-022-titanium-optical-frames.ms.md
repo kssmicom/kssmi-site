@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Titanium Mewah KTO-022 | Pengilang Tempahan"
-seoDescription: "Tingkatkan koleksi kacamata mewah anda dengan bingkai optik titanium KTO-022 yang boleh disesuaikan. Pengeluaran OEM/ODM pakar untuk jenama premium dengan 300 MOQ."
-seoKeywords: "bingkai optik titanium, pembuatan kacamata mewah, kilang OEM kacamata, pembekal cermin mata titanium China, pengeluaran jenama kacamata premium, bingkai optik label peribadi, bingkai titanium boleh disesuaikan, pengilang kacamata China"
+seoTitle: "Pengilang Bingkai Titanium Segi Empat Lembut Tersuai | KTO-022"
+seoDescription: "Bingkai titanium segi empat lembut dalam tona tortoiseshell, hitam dan perak, dengan minimum 300 pasang/model; saiz dan padanan warna boleh disesuaikan untuk label peribadi."
+seoKeywords: "bingkai optik segi empat titanium tersuai, pengilang bingkai titanium segi empat lembut, bingkai cermin mata titanium label peribadi, kilang bingkai titanium OEM/ODM, bingkai optik segi empat bulat tersuai, pembekal pembangunan cermin mata titanium, pengeluaran bingkai titanium tersuai"
 ---
 
 ## Ciri-ciri Utama

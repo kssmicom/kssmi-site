@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận Axetat phong cách KAO-327 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà sản xuất theo yêu cầu hàng đầu cho gọng kính cận axetat cao cấp. Chúng tôi hỗ trợ xây dựng thương hiệu OEM/ODM đầy đủ, bản lề đinh tán 3+2 và MOQ 300 cái linh hoạt."
-seoKeywords: "gọng kính cận axetat phong cách, nhà sản xuất gọng kính axetat theo yêu cầu, gọng kính axetat bán sỉ, nhà máy kính mắt cao cấp Trung Quốc, nhà cung cấp kính mắt axetat tùy chỉnh, sản xuất gọng kính nhãn hiệu riêng, kính unisex tùy chỉnh, sản xuất tùy chỉnh thương hiệu kính mắt"
+seoTitle: "Nhà máy Gọng kính axetat vuông bo góc nhãn riêng OEM | KAO-327"
+seoDescription: "Gọng kính quang học vuông bo góc bằng axetat Mazzucchelli màu đồi mồi. Phát triển độ sâu màu đồi mồi và kích thước gọng kính theo OEM/ODM; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học vuông bo góc axetat, gọng kính quang học axetat Mazzucchelli, nhà sản xuất gọng axetat theo yêu cầu, gọng kính quang học nhãn hiệu riêng ODM, gọng axetat đồi mồi, xưởng kính axetat, phát triển tông màu axetat"
 ---
 
 ## Đặc điểm

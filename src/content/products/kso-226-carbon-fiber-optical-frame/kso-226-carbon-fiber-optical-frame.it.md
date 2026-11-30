@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montatura Ottica in Fibra di Carbonio KSO-226 | Produttore OEM"
-seoDescription: "Acquista montature ottiche di lusso in fibra di carbonio KSO-226 con venatura in mogano unica da un produttore leader in Cina. Personalizzazione OEM/ODM scalabile con MOQ 200."
-seoKeywords: "produttore montature ottiche in fibra di carbonio, occhiali personalizzati KSO-226, commercio all'ingrosso montature ottiche Cina, occhiali in fibra di carbonio private label, fornitore OEM occhiali di lusso, montature in fibra di carbonio venatura mogano, fabbrica montature ottiche B2B, occhiali in fibra di carbonio ODM"
+seoTitle: "Fabbrica di OEM montature ottiche quadrate in fibra di carbonio | KSO-226"
+seoDescription: "Montature ottiche squadrate con angoli arrotondati in fibra di carbonio, finitura mogano e aste in titanio; imposta motivo e vestibilità per l'ODM, minimo 200 paia/modello."
+seoKeywords: "montature ottiche quadrate in fibra di carbonio, produttore di montature quadrate in fibra di carbonio, montature in fibra di carbonio venatura mogano, fabbrica di montature ottiche quadrate con aste in titanio, montature ottiche quadrate private label, sviluppo di montature in fibra di carbonio OEM ODM, montature quadrate con angoli arrotondati su misura"
 ---
 
 ## Caratteristiche

@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Kính mát kim loại sang trọng hiện đại | Nhà cung cấp bán sỉ"
-seoDescription: "Hợp tác với nhà sản xuất chuyên nghiệp cho kính mát kim loại KMS-135 có thể tùy chỉnh. Thiết kế cầu đôi chính xác cho các thương hiệu kính mắt cao cấp với MOQ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát kim loại, bán sỉ kính mắt sang trọng, sản xuất kính mát tùy chỉnh, xưởng kính mắt Trung Quốc, thương hiệu kính mắt cao cấp, xưởng kính mắt OEM, nhà cung cấp kính KMS-135"
+seoTitle: "Nhà máy OEM kính mát navigator kim loại nhãn hiệu riêng | KMS-135"
+seoDescription: "Gọng navigator kim loại với góc tròng vuông vức và cầu đôi; chọn tông nylon và lớp hoàn thiện kim loại cho nhãn riêng. Đặt hàng từ 300 cặp/mẫu."
+seoKeywords: "kính mát navigator kim loại, nhà sản xuất kính mát navigator theo yêu cầu, kính mát navigator cầu đôi, kính mát navigator nhãn riêng OEM, xưởng kính mát navigator kim loại, sản xuất kính mát kim loại OEM ODM, kính mát navigator tròng nylon"
 ---
 
 ## Đặc điểm

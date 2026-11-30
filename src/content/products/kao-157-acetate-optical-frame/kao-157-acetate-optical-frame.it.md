@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Montature in acetato blu sfumato | Fabbrica su misura"
-seoDescription: "Montature ottiche in acetato Mazzucchelli blu e viola sfumati con cerniere a 3 snodi e misure 50-19-145 mm. Misure e loghi metallici OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature ottiche in acetato sfumato, montature ottiche OEM blu e viola, occhiali personalizzati in acetato Mazzucchelli in Cina, montature private label per stilisti, ingrosso montature ottiche viola trasparente, occhiali in acetato con logo metallico personalizzato, montature ottiche OEM con cerniere articolate, fornitore di montature ottiche in acetato per boutique"
+seoTitle: "Produttore OEM di montature ottiche quadrate in acetato | KAO-157"
+seoDescription: "Montature ottiche quadrate con linea superiore diritta e frontale in acetato sfumato. Adatta la sfumatura e le dimensioni per la produzione OEM; 300 paia/modello."
+seoKeywords: "montature ottiche quadrate in acetato, produttore di occhiali su misura, montature ottiche OEM ODM, occhiali in acetato private label, montature in acetato Mazzucchelli, produttore di montature ottiche quadrate, montature in acetato sfumato"
 ---
 
 ## Caratteristiche

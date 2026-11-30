@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Occhiali da Sole in Titanio Unici | Produttore su Misura"
-seoDescription: "Collabora con una fabbrica di occhiali da sole in titanio premium per il modello KTS-211. Offriamo montature di grado aerospaziale, MOQ 300 e personalizzazione OEM/ODM completa per marchi di lusso."
-seoKeywords: "produttore occhiali da sole titanio, occhiali OEM personalizzati, occhiali da sole luxury private label, fabbrica cinese montature titanio, produzione designer occhiali boutique, occhiali da sole titanio personalizzabili, fornitore occhiali premium, produzione occhiali Cina"
+seoTitle: "Fabbrica di Occhiali da sole compatti in titanio senza montatura ODM | KTS-211"
+seoDescription: "Occhiali da sole compatti in titanio senza montatura con lenti sottili e arrotondate. Sviluppo ODM adatta finitura metallica e colore lente al tuo marchio, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole in titanio senza montatura, occhiali da sole compatti senza montatura OEM, fabbrica di occhiali in titanio su misura, occhiali da sole senza montatura private label, produttore di occhiali da sole ODM, fornitore di occhiali da sole in titanio"
 ---
 
 ## Caratteristiche

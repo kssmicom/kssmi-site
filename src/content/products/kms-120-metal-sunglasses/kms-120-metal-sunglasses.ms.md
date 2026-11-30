@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Cermin Mata Hitam Logam Mewah Titi Berkembar | Kilang"
-seoDescription: "Bekerjasama dengan pengeluar tersuai untuk cermin mata hitam logam mewah KMS-120. Menampilkan reka bentuk titi berkembar dan 300 MOQ. Sokongan penuh OEM/ODM."
-seoKeywords: "pengeluar cermin mata hitam logam, cermin mata hitam tersuai OEM, kilang cermin mata China, pembekal cermin mata hitam China, jenama kacamata mewah"
+seoTitle: "Kilang cermin mata hitam segi empat sama jambatan berganda logam tersuai | KMS-120"
+seoDescription: "Cermin mata hitam logam segi empat sama dengan jambatan berganda. Sesuaikan palang atas dan padanan tangkai untuk label peribadi; minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam segi empat sama jambatan berganda logam, pengilang cermin mata hitam logam tersuai, cermin mata hitam jambatan berganda OEM, cermin mata hitam logam label peribadi, kilang cermin mata hitam segi empat sama logam, pembangunan cermin mata hitam OEM ODM, pembekal cermin mata hitam logam"
 ---
 
 ## Ciri-ciri Utama

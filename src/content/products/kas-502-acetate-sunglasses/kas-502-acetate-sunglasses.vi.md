@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat KAS-502 sang trọng & thời thượng | Xưởng tùy chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat KAS-502 sang trọng có thể tùy chỉnh. Gọng Mazzucchelli cao cấp, MOQ 300 và hỗ trợ OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng sang trọng, gọng axetat bán buôn, xưởng kính mắt Trung Quốc, kính mát unisex sang trọng, sản xuất kính mắt cao cấp, kính mắt axetat tùy chỉnh"
+seoTitle: "Nhà máy kính mát oval hẹp bằng axetat nhãn riêng | KAS-502"
+seoDescription: "Kính mát oval hẹp bằng axetat Mazzucchelli với tròng nylon; phát triển dáng gọn và tông hồng hoặc havana, tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát oval hẹp bằng axetat Mazzucchelli, kính mát oval hẹp axetat theo yêu cầu, nhà sản xuất kính mát axetat nhãn riêng, phát triển OEM kính mát axetat, nhà máy kính mát tròng nylon, nhà cung cấp gọng kính mát oval gọn, tìm nguồn kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

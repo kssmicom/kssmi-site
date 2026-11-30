@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-025 Luxuriöse Titan-Brillenfassungen | Maßgeschneiderte Fabrik"
-seoDescription: "Erweitern Sie Ihre Luxuskollektion mit den Premium-Titan-Brillenfassungen KTO-025. Langlebigkeit in Luftfahrtqualität, 3-Zylinder-Scharniere und vollständige OEM/ODM-Produktion mit 300 Mindestbestellmenge."
-seoKeywords: "Titan-Brillenfassungen Hersteller, individuelle OEM-Brillen China, Luxus-Eigenmarken-Fassungen, Großhandel Boutique-Brillen Lieferant, maßgeschneiderte Titan-Brillenproduktion, High-End Brillenfassungen Fabrik"
+seoTitle: "Runde Titan-Brillenfassungen nach Maß vom Hersteller | KTO-025"
+seoDescription: "Runde Titan-Brillenfassungen mit leichtem Rahmen und Bügel, angepasst an Ihre Passform- und Größenanforderungen vor der Private-Label-Produktion ab 300 Paar/Modell."
+seoKeywords: "Hersteller von Titan-Brillenfassungen, runde Titan-Brillenfassungen nach Maß, runde Titan-Brillenfassungen Private Label, Titan-Brillenfassungen OEM, Titan-Brillen Fabrik, runde Titan-Brillen ODM, Titan-Brillenfassungen nach Maß"
 ---
 
 ## Eigenschaften

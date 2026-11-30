@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Klasik Retro KAS-305 | Pengilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat klasik retro KAS-305 yang boleh disesuaikan. Asetat Mazzucchelli premium, MOQ 300, dan sokongan OEM/ODM."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, bingkai asetat Mazzucchelli borong, pengeluaran kacamata China, cermin mata hitam label peribadi mewah, kacamata asetat boleh suai, kilang cermin mata tersuai China, pengilang cermin mata hitam tersuai"
+seoTitle: "Kilang OEM cermin mata hitam asetat mata kucing label peribadi | KAS-305"
+seoDescription: "Cermin mata hitam asetat mata kucing dengan penjuru luar menaik daripada asetat Mazzucchelli. Bangunkan bentuk retro dan tona kanta untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat mata kucing tersuai, cermin mata hitam asetat mata kucing OEM ODM, cermin mata hitam asetat mata kucing label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam asetat mata kucing, cermin mata hitam mata kucing kanta nilon OEM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

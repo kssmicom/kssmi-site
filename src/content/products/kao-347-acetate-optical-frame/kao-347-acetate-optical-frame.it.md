@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Ottica in Acetato KAO-347 | Fornitore all'Ingrosso"
-seoDescription: "Montature ottiche in acetato KAO-347 su misura con cerniere a molla premium e acetato Mazzucchelli. Personalizzazione del marchio OEM/ODM completa con MOQ di soli 300 pezzi."
-seoKeywords: "produttore montature ottiche acetato, montature ottiche OEM personalizzate, occhiali acetato su misura, fabbrica occhiali cinese, occhiali private label lusso, montature personalizzate ingrosso, fornitore montature acetato premium, produzione occhiali personalizzabili"
+seoTitle: "Produttore di Montature Ottiche Rettangolari in Acetato su misura | KAO-347"
+seoDescription: "Montature rettangolari in acetato Mazzucchelli in nero, avana e grigio trasparente. Sviluppa il profilo come stile private label; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature rettangolari in acetato OEM, fabbrica di montature rettangolari personalizzate, montature rettangolari in acetato private label, sviluppo di montature in acetato grigio trasparente, personalizzazione delle dimensioni delle montature rettangolari, fornitore di montature in acetato Mazzucchelli"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-308 Óculos de Sol de Acetato Unisex Retrô | Fábrica Custom"
-seoDescription: "Seja parceiro de uma fábrica líder na China para os óculos de acetato KAS-308. Material Mazzucchelli premium com personalização OEM/ODM completa e um MOQ flexível de 300 peças."
-seoKeywords: "fabricante óculos acetato, óculos OEM personalizados, óculos private label luxo, fábrica armações acetato china, óculos unisex retrò atacado, fornecedor óculos premium, produção eyewear personalizável, produção óculos china"
+seoTitle: "Fabricante de óculos de sol quadrados de acetato para marca própria | KAS-308"
+seoDescription: "Óculos de sol quadrados em acetato Mazzucchelli, fabricados conforme sua especificação OEM com linha superior direita e hastes de acetato, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol quadrados de acetato, óculos de sol quadrados de acetato personalizados OEM, fabricante de óculos de sol de acetato Mazzucchelli, óculos de sol quadrados de marca própria, fornecedor de óculos de sol quadrados amplos de acetato, design de óculos de sol de acetato ODM, fabricante de óculos de sol de acetato personalizados"
 ---
 
 ## Características

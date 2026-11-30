@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận kim loại thời trang xa xỉ KMO-256 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với gọng kính hybrid axetat-kim loại KMO-256. Mạ ion cao cấp, MOQ 300 và tùy chỉnh OEM/ODM toàn diện từ nhà máy Trung Quốc."
-seoKeywords: "gọng kính hybrid kim loại axetat, nhà sản xuất gọng kính tùy chỉnh, kính mắt thương hiệu riêng xa xỉ, bán buôn gọng kính kim loại, nhà máy kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất gọng kính cận tròn axetat kim loại theo yêu cầu | KMO-256"
+seoDescription: "Mặt trước tròn bằng axetat kết hợp càng kính kim loại mạ ion; hai màu và lớp hoàn thiện kim loại có thể điều chỉnh cho nhãn hiệu riêng của bạn. 300 cặp/mẫu."
+seoKeywords: "gọng kính cận tròn axetat theo yêu cầu, nhà sản xuất gọng axetat càng kim loại, nhà máy gọng kính mạ ion, gọng kính nhãn hiệu riêng, kính mắt kết hợp axetat và kim loại, nhà cung cấp gọng kính OEM/ODM, gọng kính kim loại theo yêu cầu"
 ---
 
 ## Đặc điểm

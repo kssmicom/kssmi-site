@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Métal de Luxe KMO-234 | Fabricant de Lunettes"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les montures optiques en métal de luxe KMO-234. Finition ionique premium avec charnières 2+1. MOQ 300 avec OEM/ODM complet."
-seoKeywords: "montures optiques en métal, fabricant de lunettes OEM, usine de montures optiques en Chine, créateurs de mode de luxe, vente en gros de lunettes de marque propre, montures métalliques personnalisables, partenaire de production de lunettes, montures optiques sur mesure"
+seoTitle: "Fabricant de montures browline en métal sur mesure | KMO-234"
+seoDescription: "Montures optiques browline en métal, barre supérieure marquée et finition ion-plaquée satinée. Adaptez finition et dimensions pour OEM ; dès 300 paires/modèle."
+seoKeywords: "montures optiques browline en métal, fabricant de montures browline sur mesure, montures optiques en marque propre, montures optiques OEM ODM, fournisseur de montures métal satinées, fabricant de lunettes sur mesure, usine de montures optiques en métal"
 ---
 
 ## Caractéristiques

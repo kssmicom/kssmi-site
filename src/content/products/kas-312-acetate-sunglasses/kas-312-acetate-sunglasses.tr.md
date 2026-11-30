@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-312 Trend Moda Asetat Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "KAS-312 trend asetat güneş gözlükleriyle özel markalı gözlük portföyünüzü yükseltin. Premium Mazzucchelli malzeme, 300 MOQ ve tam OEM/ODM özelleştirme."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel moda gözlükleri, Çin asetat çerçeve fabrikası, bağımsız gözlük tasarımcıları, toptan güneş gözlüğü tedarikçisi, özelleştirilebilir asetat gözlükler, OEM ODM güneş gözlüğü üretimi, premium gözlük Çin fabrikası"
+seoTitle: "Özel üretim belirgin tasarımlı wayfarer asetat güneş gözlüğü üreticisi | KAS-312"
+seoDescription: "Kalın çerçeveli, Mazzucchelli, JIMEI veya JINYU asetat levhadan Wayfarer güneş gözlükleri. Ön oranları özel markanız için uyarlayın; 300 çift/model."
+seoKeywords: "belirgin tasarımlı wayfarer asetat güneş gözlüğü üreticisi, kalın çerçeveli asetat güneş gözlüğü özel üretim, Mazzucchelli asetat güneş gözlüğü OEM, özel markalı wayfarer güneş gözlüğü fabrikası, OEM ODM asetat güneş gözlüğü geliştirme, özel asetat gözlük üreticisi, wayfarer asetat güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

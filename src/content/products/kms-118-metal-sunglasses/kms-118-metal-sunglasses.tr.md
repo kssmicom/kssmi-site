@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-118 Lüks Metal & Asetat Moda Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KMS-118 metal & asetat güneş gözlüğü için lider bir üreticiyle ortak olun. Dayanıklı 2+1 varil menteşeler ve 300 MOQ ile tam OEM/ODM özelleştirme."
-seoKeywords: "metal asetat güneş gözlüğü, lüks moda gözlükleri, OEM güneş gözlüğü üreticisi, Çin gözlük fabrikası, premium gözlük markaları, toptan özel güneş gözlüğü"
+seoTitle: "OEM Özel üretim dikdörtgen asetat metal güneş gözlüğü fabrikası | KMS-118"
+seoDescription: "İnce metal saplı dikdörtgen asetat ön çerçeveler; asetat tonunu, lens rengini ve sap uyumunu kendi markanız için uyarlayın. 300 çift/modelden itibaren."
+seoKeywords: "dikdörtgen asetat metal güneş gözlüğü, özel üretim asetat güneş gözlüğü üreticisi, asetat metal güneş gözlüğü OEM, asetat güneş gözlüğü özel etiket, kaplumbağa desenli asetat güneş gözlüğü fabrikası, metal saplı asetat güneş gözlüğü, OEM ODM güneş gözlüğü üretimi"
 ---
 
 ## Özellikler

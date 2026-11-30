@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-332 Klassische Retro-Acetat-Brillenfassung | Großhandel Lieferant"
-seoDescription: "Werten Sie Ihre Eigenmarken-Kollektion mit den Premium-Acetat-Brillenfassungen KAO-332 auf. Maßgeschneidertes Mazzucchelli-Acetat, 3+2 Nietenscharniere, OEM/ODM & 300 Stk. MOQ."
-seoKeywords: "Acetat-Brillenfassungen, maßgeschneiderter Brillenhersteller, Eigenmarken-Brillenfassungen, Mazzucchelli-Acetat-Brillen, chinesische Brillenfabrik, Großhandel Unisex-Brillenfassungen, Lieferant für maßgeschneiderte Brillenfassungen"
+seoTitle: "Hersteller quadratischer Acetatfassungen nach Maß | KAO-332"
+seoDescription: "Quadratische, dicke Acetat-Brillenfassungen von Mazzucchelli, zweifarbige Platten, in Ihrer Größe als Private Label gefertigt; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, quadratische Acetat-Brillenfassungen OEM, Private-Label-Acetatfassungen, Entwicklung zweifarbiger Acetatfassungen, Fabrik für Acetat-Brillenfassungen nach Maß, Größenanpassung von Acetatfassungen, Lieferant optischer Acetatfassungen OEM"
 ---
 
 ## Eigenschaften

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Lunettes de Soleil en Titane Uniques | Fabricant sur Mesure"
-seoDescription: "Devenez partenaire d'une usine de lunettes de soleil en titane haut de gamme pour le modèle KTS-211. Nous proposons des montures de qualité aérospatiale, un MOQ de 300 et une personnalisation OEM/ODM complète pour les marques de luxe."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes OEM personnalisées, lunettes de soleil de marque maison de luxe, usine chinoise de montures en titane, production de concepteurs de lunettes boutique, lunettes de soleil en titane personnalisables, fournisseur de lunettes premium, fabrication de lunettes en Chine"
+seoTitle: "Usine de Lunettes de soleil compactes en titane sans monture ODM | KTS-211"
+seoDescription: "Lunettes de soleil compactes en titane sans monture, aux verres fins et arrondis. L'ODM adapte finition métal et couleur de verre à votre marque, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil en titane sans monture, lunettes de soleil compactes sans monture OEM, usine de lunettes en titane sur mesure, lunettes de soleil sans monture marque privée, fabricant de lunettes de soleil ODM, fournisseur de lunettes de soleil en titane"
 ---
 
 ## Caractéristiques

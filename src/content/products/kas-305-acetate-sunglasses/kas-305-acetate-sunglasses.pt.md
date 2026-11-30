@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato Clássico Retrô KAS-305 | Fabricante sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol de acetato clássico retrô KAS-305 personalizáveis. Acetato Mazzucchelli premium, MOQ 300 e suporte OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, armações de acetato Mazzucchelli atacado, produção de óculos na China, óculos de sol de marca própria luxo, óculos de acetato personalizáveis, fábrica chinesa de óculos personalizados, fabricante de óculos de sol sob medida"
+seoTitle: "Fábrica OEM de óculos de sol gatinho de acetato para marca própria | KAS-305"
+seoDescription: "Óculos de sol gatinho em acetato Mazzucchelli com cantos exteriores elevados. Desenvolva a silhueta retrô e o tom das lentes para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol gatinho de acetato sob medida, óculos de sol gatinho de acetato OEM ODM, óculos de sol gatinho de acetato marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol gatinho de acetato, óculos de sol gatinho com lente de nylon OEM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características

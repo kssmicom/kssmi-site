@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Retro Fashion Acetate Sunglasses | Production Partner"
-seoDescription: "Elevate your private label portfolio with customizable KAS-304 retro acetate sunglasses. Featuring Mazzucchelli acetate and 300 MOQ for global fashion brands."
-seoKeywords: "KAS-304 acetate sunglasses manufacturer, custom OEM acetate eyewear, luxury private label sunglasses factory, Chinese premium acetate frames, retro fashion sunglasses supplier, bespoke eyewear production China, wholesale unisex acetate sunglasses, customizable fashion eyewear partner"
+seoTitle: "Custom Retro Square Acetate Sunglasses OEM Manufacturer | KAS-304"
+seoDescription: "Retro square acetate sunglasses with soft corners in Mazzucchelli acetate. Select your acetate sheet and adapt the frame sizing for OEM; 300 pairs/model."
+seoKeywords: "custom square acetate sunglasses manufacturer, OEM ODM retro acetate sunglasses, private label acetate sunglasses factory, Mazzucchelli acetate sunglasses supplier, retro square acetate sunglass supplier, soft corner acetate sunglass OEM, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

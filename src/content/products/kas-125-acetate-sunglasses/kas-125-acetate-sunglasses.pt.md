@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato de Luxo KAS-125 | Fornecedor Atacadista"
-seoDescription: "Seja parceiro de um fabricante premium para óculos de sol de acetato personalizados KAS-125. Com acetato Mazzucchelli, 300 MOQ e serviços completos de branding OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos personalizados OEM, óculos de sol de marca própria de luxo, armações de acetato no atacado, fábrica de óculos chinesa, produção de óculos personalizados, fornecedor de óculos premium, produção de armações de acetato na China"
+seoTitle: "Fabricante de óculos de sol geométricos de acetato sob medida | KAS-125"
+seoDescription: "Óculos de sol geométricos em acetato Mazzucchelli com frente facetada e armação espessa; desenvolvimento ODM de cores para marca própria. 300 pares/modelo."
+seoKeywords: "óculos de sol geométricos de acetato Mazzucchelli, óculos de sol geométricos de acetato, fabricante de óculos de sol de acetato geométricos, óculos de sol de acetato sob medida OEM, óculos de sol de acetato marca própria ODM, desenvolvimento de cores em acetato, fornecedor de óculos de sol com lentes de nylon"
 ---
 ## Características
 

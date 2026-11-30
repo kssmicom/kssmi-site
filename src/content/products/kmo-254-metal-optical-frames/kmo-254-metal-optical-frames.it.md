@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Metallo alla Moda KMO-254 | Partner di Produzione"
-seoDescription: "Collabora con una fabbrica leader per le montature ottiche in metallo color-blocked KMO-254. Caratterizzate da cerniere a molla e naselli in metallo. MOQ 300 per supporto OEM completo."
-seoKeywords: "produttore montature ottiche in metallo, produzione occhiali personalizzati Cina, montature ottiche unisex lusso, fornitore occhiali in metallo all'ingrosso, fabbrica cinese montature ottiche, produttore occhiali private label, montature in metallo su misura OEM, montature ottiche personalizzabili"
+seoTitle: "Produttore di Montature Ottiche Metalliche Esagonali su misura | KMO-254"
+seoDescription: "Montature metalliche esagonali sfaccettate con fronti a blocchi di colore. Adatta fronte angolare e finitura al tuo marchio; ordine minimo 300 paia/modello."
+seoKeywords: "montature ottiche metalliche esagonali, produttore di montature metalliche geometriche personalizzate, occhiali esagonali a marchio proprio, montature ottiche metalliche OEM ODM, fornitore di montature metalliche sfaccettate, produttore di occhialeria personalizzata, fabbrica di montature metalliche angolari"
 ---
 
 ## Caratteristiche

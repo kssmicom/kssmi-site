@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-001 Montature Ottiche in Titanio di Lusso | Produttore su Misura"
-seoDescription: "Valorizza il tuo portfolio private label con le montature in titanio KTO-001 personalizzabili. Qualità aerospaziale per marchi di lusso con MOQ 300 e supporto OEM."
-seoKeywords: "produttore montature ottiche titanio, occhiali OEM Cina, montature private label lusso, ingrosso occhiali titanio, fabbrica montature ottiche Cina, occhiali titanio su misura, produzione ottica marchi premium, produttore occhiali personalizzati"
+seoTitle: "OEM Produttore di montature ottiche senza cerchi in titanio su misura | KTO-001"
+seoDescription: "Montature ottiche senza cerchi in titanio con lente angolare; sviluppa forma della lente e vestibilità per la tua linea ottica, minimo 300 paia/modello."
+seoKeywords: "montature ottiche senza cerchi in titanio personalizzate, produttore di montature ottiche senza cerchi in titanio, fabbrica di montature ottiche in titanio OEM, montature da vista in titanio private label, fornitore di occhiali in titanio OEM/ODM, sviluppo di occhiali senza cerchi, produttore di montature ottiche geometriche in titanio"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-309 Stylish Retro Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a leading manufacturer for KAS-309 premium acetate sunglasses. High-grade Mazzucchelli frames with 300 MOQ and full OEM/ODM custom support."
-seoKeywords: "acetate sunglasses manufacturer, custom eyewear production China, KAS-309 wholesale sunglasses, premium Mazzucchelli acetate frames, private label sunglasses OEM, bespoke eyewear factory, China sunglasses supplier, customizable acetate eyewear"
+seoTitle: "Mazzucchelli Cat-Eye Acetate Sunglasses OEM Factory | KAS-309"
+seoDescription: "Angular cat-eye acetate sunglasses in Mazzucchelli acetate, built as a private label model with a raised brow and pointed outer corners, 300 pairs/model."
+seoKeywords: "cat eye acetate sunglasses manufacturer, custom cat eye sunglasses OEM, Mazzucchelli acetate sunglasses factory, private label cat eye sunglasses, angular cat eye acetate sunglasses supplier, ODM cat eye sunglasses development, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

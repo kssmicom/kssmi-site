@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-014 Lüks Asetat ve Titanyum Güneş Gözlükleri | Üretici"
-seoDescription: "Özelleştirilebilir lüks asetat ve titanyum güneş gözlükleri ile özel marka portföyünüzü geliştirin. 300 adetten başlayan OEM/ODM üretiminde uzmanız."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, özel gözlük üretimi"
+seoTitle: "Özel etiket için sekizgen asetat titanyum güneş gözlüğü OEM fabrikası | KJS-014"
+seoDescription: "Titanyum saplı sekizgen asetat ön yüz. Şekli özel etiketle üretin veya uyum ve finişi OEM/ODM ekibimizle birlikte geliştirin; 300 çift/model."
+seoKeywords: "asetat titanyum güneş gözlüğü üreticisi, sekizgen asetat güneş gözlüğü OEM, özel etiket asetat gözlük, titanyum saplı güneş gözlüğü fabrikası, özel sekizgen güneş gözlüğü geliştirme, asetat çerçeve tedarikçisi, lüks gözlük özel etiket üretimi"
 ---
 
 ## Özellikler

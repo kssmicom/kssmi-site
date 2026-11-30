@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Cermin Mata Hitam Asetat Mewah Sukan | Rakan Kongsi Pengeluaran"
-seoDescription: "Bekerjasama dengan pengeluar tersuai terkemuka untuk cermin mata hitam asetat mewah sukan. Bingkai Mazzucchelli gred tinggi dengan 300 MOQ dan sokongan OEM/ODM penuh."
-seoKeywords: "pengeluar cermin mata hitam asetat, pengeluar kacamata tersuai, kacamata label peribadi mewah, kilang bingkai asetat China, borong kacamata pereka, pengeluaran cermin mata hitam tempahan, pembekal kacamata China"
+seoTitle: "Pengilang cermin mata hitam asetat segi empat tepat bergaya menonjol tersuai | KAS-131"
+seoDescription: "Cermin mata hitam asetat Mazzucchelli segi empat berani, dibangunkan untuk label peribadi, dengan pemilihan kanta nilon dan minimum 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam segi empat tersuai, cermin mata hitam asetat Mazzucchelli, pengeluar cermin mata hitam label peribadi, kilang cermin mata hitam asetat OEM, pembekal cermin mata hitam asetat segi empat, pembangunan cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

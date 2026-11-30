@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-143 Vintage Lüks Asetat Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "KAS-143 vintage lüks asetat güneş gözlükleri için lider bir fabrika ile ortaklık kurun. Premium moda markaları için tam OEM/ODM özelleştirme ve 300 MOQ sağlıyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM gözlük, lüks moda evleri, Çin güneş gözlüğü fabrikası, ısmarlama gözlük üretimi, toptan asetat çerçeveler, premium Mazzucchelli asetat, moda gözlük tedarikçisi"
+seoTitle: "Özel Dikdörtgen Asetat Güneş Gözlüğü Üreticisi | KAS-143"
+seoDescription: "Çift köprülü vintage dikdörtgen Mazzucchelli asetat güneş gözlükleri. Ön gövde oranlarını ve renklerini özel etiket ODM üretimi için uyarlayın; 300 çift/model."
+seoKeywords: "özel asetat güneş gözlüğü üreticisi, dikdörtgen asetat güneş gözlüğü OEM, Mazzucchelli asetat güneş gözlüğü fabrikası, özel etiket asetat güneş gözlüğü, vintage asetat güneş gözlüğü tedarikçisi, asetat güneş gözlüğü ODM geliştirme, asetat güneş gözlüğü OEM fabrikası"
 ---
 
 ## Özellikler

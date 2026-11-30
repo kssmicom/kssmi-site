@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole KAS-344 in Acetato alla Moda | Produttore Personalizzato"
-seoDescription: "Migliora il tuo portfolio private label con gli occhiali da sole premium KAS-344 in acetato Mazzucchelli con naselli in titanio. Personalizzazione OEM/ODM completa con MOQ 300."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali private label di lusso, montature in acetato Mazzucchelli, fabbrica di occhiali cinese, montature in acetato all'ingrosso, produzione occhiali personalizzabili, produttore occhiali Cina"
+seoTitle: "Produttore OEM di occhiali da sole aviatore in acetato su misura | KAS-344"
+seoDescription: "Occhiali da sole aviatore in acetato Mazzucchelli con doppio ponte. Sviluppate calzata e proporzioni della montatura per produzione private label; 300 paia/modello."
+seoKeywords: "occhiali da sole aviatore in acetato Mazzucchelli, occhiali da sole in acetato aviatore su misura, fabbrica di occhiali da sole aviatore private label, produttore OEM di occhiali da sole aviatore, fornitore di lenti da sole in nylon su misura, fornitore di occhialeria in acetato, sviluppo della calzata di occhiali da sole in acetato"
 ---
 
 ## Caratteristiche Tecniche

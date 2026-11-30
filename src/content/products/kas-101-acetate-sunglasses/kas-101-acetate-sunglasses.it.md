@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Occhiali da Sole in Acetato Bold Fashion | Partner di Produzione"
-seoDescription: "Elevate il vostro portfolio private label di lusso con occhiali da sole in acetato audaci e personalizzabili. Offriamo produzione OEM/ODM completa e branding su misura con MOQ 300 pz."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali private label lusso, montature acetato ingrosso, fabbrica occhiali cinese, occhiali da sole moda OEM, fornitore occhiali premium, produzione acetato su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole quadrati in acetato su misura | KAS-101"
+seoDescription: "Occhiali da sole quadrati massicci in acetato con frontale trasparente spesso e lenti in nylon. Adatta la silhouette e il colore delle lenti al tuo design; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole quadrati massicci in acetato, occhiali da sole in acetato Mazzucchelli OEM, occhiali da sole quadrati con montatura spessa su misura, fabbrica di occhiali da sole quadrati in acetato, fornitore di occhiali da sole in acetato private label, sviluppo ODM di occhiali da sole quadrati fashion, produttore di occhiali in acetato su misura"
 ---
 
 ## Caratteristiche

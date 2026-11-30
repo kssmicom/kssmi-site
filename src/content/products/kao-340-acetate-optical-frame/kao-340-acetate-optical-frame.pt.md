@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato Clássica Retrô KAO-340 | Parceiro de Produção"
-seoDescription: "Eleve sua marca com as armações ópticas de acetato personalizáveis KAO-340. Oferecemos serviços premium OEM/ODM, tamanhos e logotipos personalizados com um MOQ flexível de 300 peças."
-seoKeywords: "armações ópticas de acetato, fabricante OEM de óculos B2B, fábrica chinesa de óculos, marcas de óculos de marca própria, óculos de acetato no atacado, armações ópticas personalizáveis, produção de óculos sob medida, fornecedor de óculos de acetato personalizados"
+seoTitle: "Fabricante de armações redondas em acetato para marca própria | KAO-340"
+seoDescription: "Armações redondas compactas em acetato com ponte de fechadura elevada e plaquetas integradas. Adapte cor e ajuste para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato redondas compactas sob medida, armações com ponte de fechadura elevada OEM, armações ODM de marca própria em acetato, fornecedor de armações de acetato pretas e havana, personalização de ajuste de armações de acetato, desenvolvimento de armações redondas compactas"
 ---
 
 ## Características

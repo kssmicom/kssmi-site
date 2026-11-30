@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Kim Loại Unisex Sang Trọng KMO-253 | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Hợp tác với nhà máy kính mắt hàng đầu Trung Quốc để sản xuất gọng kính cận kim loại sang trọng theo thiết kế riêng. Chúng tôi cung cấp dịch vụ tùy chỉnh OEM và ODM toàn diện với MOQ từ 300 sản phẩm."
-seoKeywords: "nhà máy gọng kính kim loại, kính mắt OEM tùy chỉnh, kính mắt sang trọng thiết kế riêng, bán sỉ gọng kim loại, nhà sản xuất kính mắt Trung Quốc, kính mắt thương hiệu riêng cao cấp, sản xuất gọng kính tùy chỉnh"
+seoTitle: "Nhà Máy Gọng Kính Kim Loại Tròn Hai Tông Màu theo yêu cầu | KMO-253"
+seoDescription: "Gọng kính cận kim loại tròn hai tông màu: mặt trước xanh navy, càng kính cam và viền phẳng có vân. Phát triển lớp hoàn thiện và màu sắc theo OEM với mức tối thiểu 300 cặp/mẫu."
+seoKeywords: "gọng kính kim loại tròn hai tông màu, nhà sản xuất gọng kính kim loại theo yêu cầu, gọng kính kim loại nhãn hiệu riêng, gọng kính kim loại OEM ODM, kính tròn viền phẳng, nhà máy gọng kính theo yêu cầu, nhà cung cấp gọng kính kim loại tròn"
 ---
 ## Đặc điểm
 - **Chế tác kim loại cao cấp:** Gọng và càng kính bằng kim loại chất lượng cao mang lại sự chắc chắn về cấu trúc và thẩm mỹ sang trọng, tinh tế.

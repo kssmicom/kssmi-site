@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-309 Montature Ottiche Classiche Retrò in Acetato | Fabbrica Custom"
-seoDescription: "Collabora con un produttore custom leader per montature ottiche retrò in acetato KAO-309. Con cerniere a 4+3 barili e acetato Mazzucchelli con MOQ di 300 pz."
-seoKeywords: "produttore montature ottiche acetato, occhiali custom OEM, occhiali luxury private label, fabbrica occhiali Cina, montature acetato su misura, ingrosso montature ottiche, fornitore montature ottiche premium, produzione occhiali acetato retrò"
+seoTitle: "Produttore OEM di montature rettangolari in acetato su misura | KAO-309"
+seoDescription: "Montature ottiche rettangolari in acetato Mazzucchelli con linea sopracciliare dritta. Sviluppate colori e misure per OEM/ODM; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, montature rettangolari in acetato, produttore di montature ottiche personalizzate, montature in acetato private label ODM, fabbrica di occhiali in acetato, fornitore OEM di montature rettangolari, sviluppo del design di montature rettangolari"
 ---
 
 ## Caratteristiche

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát kim loại cổ điển sang trọng KMS-507 | Nhà sản xuất B2B"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát kim loại KMS-507 có thể tùy chỉnh. Chúng tôi cung cấp dịch vụ OEM/ODM toàn diện, tròng kính nylon cao cấp và MOQ thấp chỉ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát kim loại, kính mát kim loại tùy chỉnh, bán buôn kính mát kim loại, kính mát kim loại OEM, nhà máy kính mắt Trung Quốc, nhãn hiệu kính mát riêng, kính mát tùy chỉnh B2B, nhà cung cấp kính mát"
+seoTitle: "Nhà sản xuất kính mát không viền mảnh theo yêu cầu | KMS-507"
+seoDescription: "Kính mát kim loại không viền với cầu mảnh. Phát triển tông tròng chuyển sắc và hoàn thiện kim loại qua sản xuất ODM; tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát kim loại không viền, kính mát không viền tùy chỉnh, kính mát không viền mảnh OEM, kính không viền nhãn riêng, nhà cung cấp kính mát kim loại OEM ODM, nhà máy kính mát tùy chỉnh, phát triển kính mắt kim loại không viền"
 ---
 
 ## Đặc điểm

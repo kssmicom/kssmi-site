@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Óculos de Sol Unisex Clássicos em Acetato | Fabricante Sob Medida"
-seoDescription: "Parceria com um fabricante de ponta para óculos de sol de acetato KAS-311. Apresentando armações Mazzucchelli e dobradiças de 4+3 barris. Suporte OEM/ODM completo com 300 MOQ."
-seoKeywords: "fabricante óculos de sol acetato, óculos unisex personalizados, armações acetato Mazzucchelli, fábrica óculos China, atacado óculos sol acetato, óculos marca própria luxo, produção óculos sol sob medida, fornecedor óculos premium"
+seoTitle: "Fábrica de óculos de sol quadrados gatinho de acetato sob medida | KAS-311"
+seoDescription: "Óculos de sol quadrados gatinho em acetato Mazzucchelli, produzidos sob a sua marca própria com linha superior plana e lentes quadradas, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol quadrados gatinho de acetato, óculos de sol quadrados gatinho personalizados OEM, fornecedor de óculos de sol de acetato Mazzucchelli, óculos de sol gatinho de marca própria, fornecedor de óculos de sol de acetato com linha plana, desenvolvimento de óculos de sol de acetato ODM, fabricante de óculos de sol de acetato personalizados"
 ---
 
 ## Características

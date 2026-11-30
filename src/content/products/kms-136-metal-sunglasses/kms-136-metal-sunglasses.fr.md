@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Lunettes de Soleil Métal Femme Luxe | Usine Custom"
-seoDescription: "Sourcez KMS-136 lunettes de soleil en métal de luxe pour femmes. Design à double pont et charnières 2+1. Personnalisation OEM/ODM complète disponible avec un MOQ de 300 pièces."
-seoKeywords: "fabricant de lunettes de soleil en métal de luxe, personnalisation de lunettes pour femmes OEM, usine de montures en métal à double pont, lunettes de soleil en marque propre Chine, production de lunettes sur mesure, fournisseur de lunettes de mode en gros, marques de lunettes pour femmes premium, usine de lunettes de soleil en métal personnalisables"
+seoTitle: "Fabricant de OEM lunettes de soleil oversize papillon en métal | KMS-136"
+seoDescription: "Faces oversize papillon sous un double pont ; adaptez la largeur du cerclage et la teinte des verres aux proportions de votre marque. Minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil oversize papillon en métal, fabricant de lunettes de soleil oversize sur mesure, Usine de lunettes de soleil papillon OEM, lunettes de soleil oversize marque privée, lunettes de soleil papillon double pont, production OEM ODM de lunettes de soleil oversize, fournisseur de lunettes de soleil papillon de luxe"
 ---
 ## Caractéristiques Techniques
 - **Monture en Métal Premium :** Construction en métal de haute qualité offrant une base sophistiquée et durable pour les collections de lunettes de luxe.

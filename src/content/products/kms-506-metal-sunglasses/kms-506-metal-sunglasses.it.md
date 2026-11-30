@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Occhiali da Sole Classici di Lusso in Metallo | Produttore su Misura"
-seoDescription: "Valorizza il tuo marchio private label con i nostri occhiali da sole personalizzati in metallo con placcatura ionica. Cerniere a barilotto 2+1 di alta qualità, naselli in silicone e opzioni OEM/ODM con MOQ di 300 pezzi."
-seoKeywords: "produttore di occhiali da sole in metallo personalizzati, occhiali da sole in metallo con placcatura ionica all'ingrosso, fabbrica di occhiali in metallo premium, fornitore di occhiali da sole in metallo private label, fabbrica di occhiali da sole OEM ODM in Cina, occhiali da sole alla moda unisex personalizzabili, produzione di occhiali in metallo su misura, fornitore di occhiali da sole premium in Cina"
+seoTitle: "Fabbrica di OEM occhiali da sole ovali sottili in metallo private label | KMS-506"
+seoDescription: "Occhiali da sole ovali sottili in gunmetal lucido, oro rosa o oro chiaro. Scegli il tono lenti e il colore per la tua linea a marchio proprio; 300 paia/modello."
+seoKeywords: "occhiali da sole ovali sottili in metallo, produttore di occhiali da sole in metallo su misura, fabbrica di occhiali da sole a marchio proprio, occhiali da sole in metallo oro rosa OEM, fornitore di occhiali da sole OEM ODM, sviluppo occhiali in metallo, produttore di occhiali da sole in metallo lucido"
 ---
 
 ## Caratteristiche

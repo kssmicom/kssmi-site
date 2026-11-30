@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Titan Cao cấp KJS-022 | Nhà sản xuất Tùy chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính râm titan cấp hàng không vũ trụ có thể tùy chỉnh. Cung cấp sản xuất OEM/ODM cao cấp đầy đủ với MOQ linh hoạt là 300."
-seoKeywords: "nhà sản xuất kính mát titan, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, gọng titan đặt làm riêng, nhà máy sản xuất kính mắt trung quốc, kính mát cao cấp bán buôn, sản xuất kính mắt may đo, nhà cung cấp kính mát boutique"
+seoTitle: "Nhà sản xuất ODM kính mát titan cầu đôi | KJS-022"
+seoDescription: "Kính mát titan cầu đôi với viền trên phẳng; điều chỉnh thanh ngang phía trên và độ ôm càng cho nhãn hiệu riêng. Sản xuất OEM và ODM, tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát titan cầu đôi, nhà sản xuất kính mát titan theo yêu cầu, kính mát titan phần trên phẳng OEM, kính mát kim loại nhãn riêng, xưởng sản xuất kính mát titan, sản xuất kính mát cầu đôi ODM, nhà cung cấp kính mát titan cao cấp"
 ---
 
 ## Đặc điểm

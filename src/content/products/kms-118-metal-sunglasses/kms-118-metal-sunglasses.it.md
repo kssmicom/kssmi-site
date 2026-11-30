@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole KMS-118 Luxury in Metallo e Acetato | Fabbrica"
-seoDescription: "Partner con un produttore leader per occhiali KMS-118 in metallo e acetato. Cerniere a barile 2+1 e personalizzazione OEM/ODM completa con MOQ 300."
-seoKeywords: "occhiali da sole metallo acetato, occhiali moda lusso, produttore occhiali OEM, fabbrica occhiali Cina, marchi occhiali premium, occhiali personalizzati ingrosso"
+seoTitle: "Fabbrica di OEM occhiali da sole rettangolari in acetato e metallo su misura | KMS-118"
+seoDescription: "Frontali rettangolari in acetato con aste sottili in metallo; adatta tonalità dell'acetato, colore lenti e calzata delle aste al tuo marchio. Da 300 paia/modello."
+seoKeywords: "occhiali da sole rettangolari in acetato e metallo, produttore di occhiali da sole in acetato personalizzati, occhiali da sole in acetato e metallo OEM, occhiali da sole in acetato private label, fabbrica di occhiali da sole in acetato tartaruga, occhiali da sole in acetato con aste in metallo, produzione OEM ODM di occhiali da sole"
 ---
 
 ## Caratteristiche

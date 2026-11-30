@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-116 Luxury Unisex Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your premium eyewear collection with our bold Mazzucchelli acetate sunglasses. Offering full bespoke OEM/ODM customization and an accessible 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM eyewear factory, luxury private label sunglasses, wholesale unisex acetate frames, Chinese bespoke eyewear supplier, premium eyewear production, China sunglasses OEM, customizable acetate eyewear"
+seoTitle: "Custom Green Marble Acetate Sunglasses OEM Manufacturer | KAS-116"
+seoDescription: "Green marble acetate sunglasses with a faceted front and wide temples. Develop the marble colourway and nylon lens tint for OEM production; 300 pairs/model."
+seoKeywords: "custom marble acetate sunglasses manufacturer, OEM ODM green marble acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses factory, green marble acetate sunglass supplier, nylon lens marble sunglasses OEM, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

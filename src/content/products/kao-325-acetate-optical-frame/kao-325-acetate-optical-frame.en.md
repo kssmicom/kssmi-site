@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Luxury Acetate Optical Frames | Custom Manufacturer"
-seoDescription: "Partner with a premier eyewear manufacturer for luxury Mazzucchelli acetate frames. We offer bespoke OEM/ODM customization and 3+2 rivet hinges at a 300 MOQ."
-seoKeywords: "acetate optical frames manufacturer, custom OEM eyewear factory, luxury private label glasses, wholesale acetate optical frames, Chinese bespoke eyewear production, premium optical frames supplier, customizable acetate glasses, independent designer eyewear OEM"
+seoTitle: "Private Label Chunky Square Acetate Frames Manufacturer | KAO-325"
+seoDescription: "Chunky square acetate frames with tortoise rims and burgundy temples in Mazzucchelli acetate. Adapt colour combinations and frame dimensions; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom chunky square acetate frames, thick acetate optical frames OEM, private label eyeglass frames ODM, tortoise acetate spectacle frames supplier, custom acetate frame dimensions factory, bold square eyewear development"
 ---
 
 ## Technical Features

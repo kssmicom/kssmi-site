@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-109 Lunettes de Soleil en Acétate Audacieuses Vintage | Partenaire de Production"
-seoDescription: "Développez votre collection de luxe avec les lunettes de soleil en acétate audacieuses vintage KAS-109. Montures premium Mazzucchelli avec charnières 3+2, MOQ de 300 et services OEM/ODM complets."
-seoKeywords: "fabricant de lunettes de soleil en acétate premium, usine de lunettes OEM personnalisées, fournisseur chinois de lunettes en acétate, lunettes de soleil de marque propre de luxe, lunettes de soleil audacieuses vintage en gros, production de lunettes de mode personnalisables, lunettes en acétate Mazzucchelli Chine, lunettes de soleil sur mesure pour marques de luxe"
+seoTitle: "Usine OEM/ODM de lunettes de soleil rondes en acétate sur mesure | KAS-109"
+seoDescription: "Lunettes de soleil rondes en acétate Mazzucchelli à monture épaisse et coins relevés; teinte de verres nylon sur mesure en marque propre, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rondes en acétate OEM, lunettes de soleil rondes en acétate marque propre, lunettes de soleil à verres en nylon teintés sur mesure, usine de lunettes de soleil OEM, fournisseur de lunettes en acétate à monture épaisse, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

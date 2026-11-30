@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-206 Einzigartige Modische Titan-Brillen | Auftragshersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit CNC-gefertigten Titan-Sonnenbrillen KTS-206. Premium-Rahmen in Luft- und Raumfahrtqualität mit vollem OEM/ODM-Support ab 300 MOQ."
-seoKeywords: "Titan-Brillen Hersteller, Luxus-Eigenmarken-Optik, maßgeschneiderte OEM-Sonnenbrillen Fabrik, chinesische Brillenproduktion, individuelle Titan-Rahmen, Premium-Sonnenbrillen Lieferant, Großhandel Titan-Brillen, anpassbare Luxus-Sonnenbrillen"
+seoTitle: "OEM-Hersteller randloser sechseckiger Titan-Sonnenbrillen nach Maß | KTS-206"
+seoDescription: "Randlose sechseckige Sonnenbrillen aus Titan mit schmalem Steg und Nylongläsern. Entwickeln Sie Finish und Glasauswahl im OEM/ODM, ab 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, randlose Sonnenbrillen aus Titan, Hersteller individueller randloser Sonnenbrillen, sechseckige randlose Sonnenbrillen OEM, Private-Label-Sonnenbrillenfabrik, ODM-Entwicklung randloser Brillen, Lieferant von Sonnenbrillen aus Titan"
 ---
 ## Eigenschaften
 

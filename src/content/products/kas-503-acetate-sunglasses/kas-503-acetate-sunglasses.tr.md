@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Şık Premium Asetat Güneş Gözlükleri | OEM Üreticisi"
-seoDescription: "Premium Mazzucchelli asetat güneş gözlükleri ile özel marka portföyünüzü yükseltin. Küresel markalar için tam OEM/ODM özelleştirmesi ve güvenilir 300 MOQ sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlükleri, premium özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, özelleştirilmiş güneş gözlüğü tedarikçisi, butik gözlük üretimi, ısmarlama güneş gözlüğü üretimi"
+seoTitle: "İnce Kedi Gözü Asetat Güneş Gözlüğü OEM Üreticisi | KAS-503"
+seoDescription: "Mazzucchelli asetat ve naylon lensli ince kedi gözü güneş gözlükleri; yukarı kıvrılan formu ve kaplumbağa kabuğu bitişini özelleştiriyoruz, 300 çift/model MOQ."
+seoKeywords: "Mazzucchelli ince kedi gözü asetat güneş gözlüğü, ince kedi gözü güneş gözlüğü üreticisi, özel üretim asetat kedi gözü güneş gözlüğü OEM, özel etiket kedi gözü güneş gözlüğü geliştirme, naylon lensli kedi gözü güneş gözlüğü tedarikçisi, asetat güneş gözlüğü çerçevesi ODM fabrikası, kedi gözü asetat gözlük tedariki"
 ---
 
 ## Özellikler

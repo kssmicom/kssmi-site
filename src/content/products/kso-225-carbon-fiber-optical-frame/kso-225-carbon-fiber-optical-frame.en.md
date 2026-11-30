@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Luxury Mahogany Grain Carbon Fiber Optical Frame | OEM"
-seoDescription: "Partner with a premier Chinese manufacturer for KSO-225 mahogany-grain carbon fiber optical frames. Expert OEM/ODM services with low 200 MOQ for global brands."
-seoKeywords: "carbon fiber optical frames manufacturer, custom mahogany grain eyewear, OEM optical frame factory China, wholesale luxury carbon fiber frames, private label titanium eyewear, B2B optical frame supplier, premium carbon fiber glasses OEM, customized eyewear ODM China"
+seoTitle: "Custom Wood-Grain Round Carbon Fiber Optical Frames OEM Factory | KSO-225"
+seoDescription: "Round carbon fiber optical frames with a mahogany wood-grain front and titanium temples; adapt the finish and fit for private label runs from 200 pairs/model."
+seoKeywords: "round carbon fiber optical frames, custom carbon fiber eyeglass frames manufacturer, wood-grain carbon fiber frames, titanium temple optical frames factory, private label round optical frames, OEM ODM carbon fiber eyewear development, mahogany carbon fiber frames supplier"
 ---
 
 ## Technical Features

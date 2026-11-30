@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 Kacamata Hitam Asetat Wani Vintage Unisex | Pabrik Custom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat vintage wani KAS-112 sing bisa dicocokake. Frame Mazzucchelli premium, MOQ 300. Pabrik spesialis OEM/ODM."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM custom, eyewear label pribadi mewah, frame asetat grosir, pabrik kacamata China, kacamata asetat bisa dicocokake, supplier eyewear premium, produksi kacamata China"
+seoTitle: "Pabrik OEM kacamata srengenge asetat persegi dawa pojok bunder miturut pesenan | KAS-112"
+seoDescription: "Kacamata srengenge asetat persegi dawa pojok bunder warna havana saka Mazzucchelli, JIMEI utawa JINYU. Atur ukuran frame lan warna lensa kanggo produksi OEM; 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge miturut pesenan, kacamata srengenge asetat OEM ODM, kacamata srengenge asetat label pribadi, produsen kacamata srengenge asetat Mazzucchelli, pabrik kacamata srengenge asetat persegi dawa, pemasok kacamata srengenge asetat havana, kacamata srengenge asetat OEM miturut pesenan"
 ---
 
 ## Fitur

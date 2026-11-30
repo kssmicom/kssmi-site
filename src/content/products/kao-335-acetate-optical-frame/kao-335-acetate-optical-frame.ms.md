@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro KAO-335 | Rakan Pengilang"
-seoDescription: "Tingkatkan koleksi kacamata jenama anda dengan bingkai asetat retro yang boleh disesuaikan. Asetat premium Mazzucchelli, engsel 3+2, OEM/ODM penuh, MOQ 300 unit."
-seoKeywords: "bingkai optik asetat, pengilang kacamata OEM China, kacamata label peribadi premium, kilang bingkai asetat, borong bingkai retro"
+seoTitle: "Pengilang Bingkai Cermin Mata Asetat Segi Empat Tersuai | KAO-335"
+seoDescription: "Bingkai asetat segi empat berkening tebal daripada Mazzucchelli, tortoiseshell, hitam dan hijau, dihasilkan ikut dimensi anda secara OEM/ODM; 300 pasang/model."
+seoKeywords: "pengilang bingkai optik asetat Mazzucchelli, bingkai cermin mata segi empat asetat OEM, bingkai segi empat asetat label peribadi, pembangunan bingkai asetat berkening tebal, kilang bingkai optik asetat tersuai, pengeluaran bingkai cermin mata asetat OEM, pembekal bingkai asetat Mazzucchelli"
 ---
 
 ## Ciri-ciri Utama

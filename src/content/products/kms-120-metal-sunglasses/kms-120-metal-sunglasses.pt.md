@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Óculos de Sol de Metal Luxury com Ponte Dupla | Fábrica"
-seoDescription: "Parceria com um fabricante personalizado para os óculos de sol de metal luxury KMS-120. Design de ponte dupla e MOQ de 300 pçs. Suporte completo OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de metal, óculos de sol personalizados OEM, fábrica de óculos China, fornecedor chinês de óculos de sol, marcas de eyewear de luxo"
+seoTitle: "Fábrica de óculos de sol quadrados de metal com ponte dupla sob medida | KMS-120"
+seoDescription: "Óculos de sol quadrados de metal com ponte dupla. Adapte a barra superior e o ajuste das hastes para produção de marca própria; mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol quadrados de metal com ponte dupla, fabricante de óculos de sol de metal personalizados, óculos de sol com ponte dupla OEM, óculos de sol de metal marca própria, fábrica de óculos de sol quadrados de metal, desenvolvimento OEM ODM de óculos de sol, fornecedor de óculos de sol de metal"
 ---
 
 ## Características

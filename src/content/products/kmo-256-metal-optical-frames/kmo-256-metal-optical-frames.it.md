@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Metallo KMO-256 | Produttore Su Misura"
-seoDescription: "Eleva il tuo portfolio private label con le montature ibride acetato-metallo KMO-256. Placcatura ionica premium, MOQ 300 e personalizzazione OEM/ODM completa."
-seoKeywords: "montature ibride metallo acetato, produttore montature ottiche personalizzate, occhiali private label lusso, ingrosso montature metallo, fabbrica occhiali Cina"
+seoTitle: "Produttore Montature Tonde Acetato e Metallo su Misura | KMO-256"
+seoDescription: "Frontali tondi in acetato con aste in metallo a placcatura ionica; colori e finitura metallica adattabili al vostro private label. 300 paia/modello."
+seoKeywords: "montature ottiche tonde in acetato su misura, produttore montature acetato con aste in metallo, fabbrica montature ottiche placcate a ioni, montature ottiche private label, occhiali ibridi acetato e metallo, fornitore montature ottiche OEM ODM, montature ottiche in metallo su misura"
 ---
 
 ## Caratteristiche Tecniche

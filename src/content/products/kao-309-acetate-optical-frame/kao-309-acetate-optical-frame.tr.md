@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-309 Klasik Retro Asetat Optik Çerçeveler | Özel Fabrika"
-seoDescription: "KAO-309 retro asetat optik çerçeveler için lider bir özel üretici ile ortak olun. 4+3 barrel menteşeler ve Mazzucchelli asetat, 300 adet MOQ ile."
-seoKeywords: "asetat optik çerçeve üreticisi, özel gözlük OEM, lüks özel marka gözlük, Çin gözlük fabrikası, ısmarlama asetat çerçeveler, toptan optik çerçeveler, premium optik çerçeve tedarikçisi, retro asetat gözlük üretimi"
+seoTitle: "Özel Dikdörtgen Asetat Optik Çerçeve OEM Üreticisi | KAO-309"
+seoDescription: "Mazzucchelli asetat dikdörtgen optik çerçeveler, düz kaş hattıyla. OEM/ODM için renk kombinasyonlarını ve ölçüleri geliştirin; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeveler, dikdörtgen asetat gözlük çerçeveleri, özel optik çerçeve üreticisi, özel etiket asetat çerçeve ODM, asetat gözlük fabrikası, OEM dikdörtgen optik çerçeve tedarikçisi, dikdörtgen çerçeve tasarım geliştirme"
 ---
 
 ## Özellikler

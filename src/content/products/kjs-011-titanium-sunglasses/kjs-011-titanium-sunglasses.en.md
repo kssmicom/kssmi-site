@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-011 Luxury Titanium Sunglasses | Bespoke OEM Manufacturer"
-seoDescription: "Elevate your bespoke eyewear portfolio with aerospace-grade titanium sunglasses featuring tenacious nylon lenses. Full OEM/ODM capabilities from 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, bespoke OEM eyewear, luxury private label sunglasses, aerospace titanium frames factory, Chinese custom sunglasses supplier, premium eyewear production China, wholesale unisex titanium sunglasses"
+seoTitle: "Private Label Shield Titanium Sunglasses Manufacturer | KJS-011"
+seoDescription: "Rimless shield sunglasses in titanium with a one-piece nylon lens and gold or silver finish; adapt the shield profile for OEM production at 300 pairs/model MOQ."
+seoKeywords: "rimless shield titanium sunglasses, shield sunglasses manufacturer, private label shield sunglasses OEM, one-piece lens sunglass development, nylon lens shield sunglasses factory, titanium shield frame sourcing, custom shield eyewear manufacturing"
 ---
 
 ## Technical Features

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Mewah Unik KAS-014 | Pabrik OEM Kustom"
-seoDescription: "Mitra karo Kssmi, produsen utama kanggo kacamata hitam asetat mewah KAS-014. Kita nawakake kustomisasi OEM / ODM lengkap karo 300 MOQ kanggo merek fashion global."
-seoKeywords: "produsen kacamata hitam asetat, kacamata mewah kustom OEM, pabrik frame asetat Cina, grosir kacamata hitam fashion unisex, supplier kacamata asetat Mazzucchelli, produksi kacamata hitam pesenan, label pribadi kacamata premium, kacamata hitam asetat bisa dicocokake"
+seoTitle: "Pabrik OEM Kacamata Hitam Tanpa Bingkai Asetat Mazzucchelli | KAS-014"
+seoDescription: "Kacamata hitam tanpa bingkai kanthi gagang asetat Mazzucchelli, dikembangake kanggo lini label pribadi: pilih lembaran asetat lan warna lensa. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat Mazzucchelli, kacamata hitam tanpa bingkai gagang asetat OEM, pabrik kacamata hitam tanpa bingkai label pribadi, supplier kacamata hitam tanpa bingkai pesenan, pangembangan kacamata hitam tanpa bingkai OEM, kacamata hitam tanpa bingkai asetat ODM, produksi kacamata hitam tanpa bingkai"
 ---
 
 ## Fitur

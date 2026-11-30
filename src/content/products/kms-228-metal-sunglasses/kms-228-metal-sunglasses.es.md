@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Gafas de Sol de Metal de Lujo | Proveedor al por Mayor"
-seoDescription: "Asóciese con un fabricante líder para las gafas de sol de metal de lujo KMS-228 con chapado iónico y lentes de nylon. MOQ 300 con soporte OEM/ODM completo."
-seoKeywords: "fabricante de gafas de sol de metal, gafas de sol OEM personalizadas, gafas de marca propia de lujo, monturas de metal al por mayor, fábrica de gafas china, fabricante de gafas personalizables, proveedor de gafas premium, producción de gafas en China"
+seoTitle: "ODM Fábrica de gafas de sol de metal geométricas oversize | KMS-228"
+seoDescription: "Gafas de sol geométricas oversize de metal con frontal ancho y lentes de nailon degradadas; desarrollamos forma y acabado en un proyecto ODM. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol, fabricante de gafas de sol personalizadas, fabricante de gafas de sol de marca propia, fabricante de gafas de sol oversize, fábrica de gafas de sol geométricas de metal, fabricante de gafas personalizadas, fabricación de gafas OEM/ODM"
 ---
 
 ## Características

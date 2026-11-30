@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-022 Cesur Lüks Titanyum Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Özelleştirilebilir havacılık sınıfı titanyum güneş gözlükleriyle özel marka portföyünüzü yükseltin. Esnek 300 MOQ ile tam premium OEM/ODM üretimi sunuyoruz."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, ısmarlama titanyum çerçeveler, Çin gözlük fabrikası, toptan premium güneş gözlüğü, özel gözlük üretimi, butik güneş gözlüğü tedarikçisi"
+seoTitle: "ODM Çift Köprülü Titanyum Güneş Gözlüğü Üreticisi | KJS-022"
+seoDescription: "Düz üst kenarlı çift köprülü titanyum güneş gözlükleri; üst barı ve sap oturuşunu kendi markanıza uyarlayın. OEM ve ODM üretim; minimum 300 çift/model."
+seoKeywords: "çift köprülü titanyum güneş gözlüğü, özel titanyum güneş gözlüğü üreticisi, düz üstlü titanyum güneş gözlüğü OEM, özel etiket metal güneş gözlüğü, titanyum güneş gözlüğü fabrikası, ODM çift köprülü güneş gözlüğü üretimi, lüks titanyum güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

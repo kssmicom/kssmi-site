@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Sportliche Luxus-Acetat-Sonnenbrillen | Produktionspartner"
-seoDescription: "Partner eines führenden Herstellers für sportliche Luxus-Acetat-Sonnenbrillen. Hochwertige Mazzucchelli-Rahmen mit 300er MOQ und vollem OEM/ODM-Support."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, maßgeschneiderte Brillen Hersteller, Luxus-Eigenmarkenbrillen, China Acetatrahmen-Fabrik, Designer-Brillen Großhandel, maßgeschneiderte Sonnenbrillenproduktion, Brillenlieferant China"
+seoTitle: "Hersteller markanter rechteckiger Acetat-Sonnenbrillen nach Maß | KAS-131"
+seoDescription: "Markante rechteckige Sonnenbrillen aus Mazzucchelli-Acetat für die Eigenmarken-Entwicklung, mit Auswahl an Nylon-Gläsern und mindestens 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Acetat, individuelle rechteckige Sonnenbrillen, Sonnenbrillen aus Mazzucchelli-Acetat, Hersteller von Eigenmarken-Sonnenbrillen, OEM-Fabrik für Acetat-Sonnenbrillen, Lieferant rechteckiger Acetat-Sonnenbrillen, Entwicklung individueller Sonnenbrillen"
 ---
 
 ## Eigenschaften

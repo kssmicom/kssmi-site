@@ -41,9 +41,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-006 Lunettes de Soleil en Titane de Luxe | Fabricant OEM Sur Mesure"
-seoDescription: "Élevez votre portefeuille de marques privées avec des lunettes de soleil en titane de qualité aérospatiale personnalisables. Nous offrons une fabrication OEM/ODM sur mesure avec un MOQ flexible de 300."
-seoKeywords: "fabricant lunettes de soleil titane, usine lunettes OEM sur mesure, lunettes soleil luxe marque privée, fournisseur montures titane premium, production lunettes personnalisées Chine, vente en gros lunettes soleil luxe, montures optiques personnalisées Chine"
+seoTitle: "Fabricant ODM de lunettes de soleil navigator carrées en titane | KJS-006"
+seoDescription: "Lunettes de soleil carrées en titane à double pont et verres en nylon, développées en ODM ou marque privée dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil navigator carrées, lunettes de soleil en titane à double pont, usine de lunettes de soleil navigator sur mesure, lunettes de soleil en titane de marque privée, fournisseur de lunettes de soleil à verres en nylon, fabricant de lunettes OEM/ODM"
 ---
 
 ## Caractéristiques

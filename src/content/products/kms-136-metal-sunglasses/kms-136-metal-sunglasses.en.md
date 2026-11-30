@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Exquisite Luxury Women Metal Sunglasses | Custom Factory"
-seoDescription: "Source KMS-136 luxury metal sunglasses for women. Features a double-bridge design & 2+1 hinges. Full OEM/ODM customization is available with a 300 piece MOQ."
-seoKeywords: "luxury metal sunglasses manufacturer, custom women's eyewear OEM, double bridge metal frames factory, private label sunglasses China, bespoke eyewear production, wholesale fashion sunglasses supplier, premium women's eyewear brands, customizable metal sunglasses factory"
+seoTitle: "Oversized Butterfly Metal Sunglasses OEM Manufacturer | KMS-136"
+seoDescription: "Oversized butterfly rims spread wide under a double bridge; adapt the rim width and lens tint to the proportions your label needs. Minimum 300 pairs/model."
+seoKeywords: "oversized butterfly metal sunglasses, custom oversized sunglasses manufacturer, butterfly sunglasses OEM factory, private label oversized sunglasses, double bridge butterfly sunglasses, OEM ODM oversized sunglasses production, luxury butterfly sunglasses supplier"
 ---
 ## Technical Features
 - **Premium Metal Frame:** High-grade metal construction providing a sophisticated, durable foundation for luxury eyewear collections.

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Armações Ópticas de Metal de Moda | Parceiro de Produção"
-seoDescription: "Eleve seu portfólio de marca própria com as armações de metal personalizáveis KMO-251. Oferecemos produção OEM/ODM premium para cadeias ópticas de alto padrão. 300 MOQ."
-seoKeywords: "fabricante armações ópticas metal, óculos OEM personalizados, armações marca própria luxo, atacado óculos ópticos, fábrica de óculos chinesa, armações de metal sob medida, fornecedor de armações ópticas premium"
+seoTitle: "Fabricante de Armações Metálicas Redondas Bloco de Cor sob medida | KMO-251"
+seoDescription: "Armações metálicas redondas com bloco de cor, aros segmentados e hastes finas. Adapte as cores dos segmentos à sua marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas metálicas redondas bloco de cor, fabricante de armações ópticas metálicas personalizadas, armações metálicas de marca própria, óculos metálicos OEM ODM, óculos metálicos com aros segmentados, fabricante de óculos personalizados, fábrica de armações metálicas bloco de cor"
 ---
 
 ## Características

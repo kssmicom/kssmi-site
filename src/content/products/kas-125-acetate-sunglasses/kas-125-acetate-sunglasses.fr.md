@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe KAS-125 | Fournisseur en Gros"
-seoDescription: "Associez-vous à un fabricant premium pour les lunettes de soleil personnalisées en acétate KAS-125. Acétate Mazzucchelli, MOQ 300 et services complets de branding OEM/ODM."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes personnalisées OEM, lunettes de soleil de luxe marque propre, montures en acétate en gros, usine de lunettes en Chine, production de lunettes sur mesure, fournisseur de lunettes premium, production de montures en acétate en Chine"
+seoTitle: "Fabricant de lunettes de soleil géométriques en acétate sur mesure | KAS-125"
+seoDescription: "Lunettes de soleil géométriques en acétate Mazzucchelli aux épais cercles chanfreinés ; développement ODM de coloris pour la production en marque propre. 300 paires/modèle."
+seoKeywords: "lunettes de soleil géométriques en acétate Mazzucchelli, lunettes de soleil géométriques en acétate, fabricant de lunettes de soleil en acétate géométriques, lunettes de soleil en acétate sur mesure OEM, lunettes de soleil en acétate marque privée ODM, développement de coloris en acétate, fournisseur de lunettes de soleil à verres nylon"
 ---
 ## Caractéristiques
 

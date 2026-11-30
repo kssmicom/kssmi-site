@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Cermin Mata Hitam Asetat Unisex Berani | Pengilang Tempahan"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat unisex berani KAS-302. Bahan Mazzucchelli premium dan penyesuaian OEM/ODM dengan 300 MOQ."
-seoKeywords: "cermin mata hitam asetat, cermin mata hitam unisex, pengilang cermin mata, kilang cermin mata China, jenama fesyen mewah, cermin mata label peribadi, pengeluaran cermin mata tersuai, pembekal cermin mata hitam OEM"
+seoTitle: "Kilang OEM cermin mata hitam bujur bergaya menonjol daripada asetat Mazzucchelli | KAS-302"
+seoDescription: "Cermin mata hitam bujur bergaya menonjol daripada asetat Mazzucchelli dengan rim atas terangkat. Sesuaikan kesesuaian uniseks dan tona kanta nilon untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat bujur tersuai, cermin mata hitam asetat uniseks OEM ODM, cermin mata hitam asetat label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam asetat bujur berani, cermin mata hitam asetat lebar OEM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

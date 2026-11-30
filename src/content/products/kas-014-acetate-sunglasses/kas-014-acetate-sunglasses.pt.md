@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato de Luxo KAS-014 | Fábrica OEM Personalizada"
-seoDescription: "Seja parceiro da Kssmi, um fabricante de destaque para óculos de sol em acetato de luxo KAS-014. Oferecemos personalização completa OEM/ODM com MOQ de 300 para marcas de moda globais."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de luxo personalizados OEM, fábrica de armações em acetato chinesa, atacado de óculos de sol da moda unissex, fornecedor de óculos em acetato Mazzucchelli, produção de óculos de sol sob medida, marca própria de óculos premium, óculos de sol em acetato personalizáveis"
+seoTitle: "Fábrica OEM de óculos de sol sem armação em acetato Mazzucchelli | KAS-014"
+seoDescription: "Óculos de sol sem armação com hastes em acetato Mazzucchelli para linhas de marca própria: escolha a placa de acetato e o tom das lentes. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol sem armação com hastes de acetato OEM, fábrica de óculos de sol sem armação marca própria, fornecedor de óculos de sol sem armação sob medida, desenvolvimento OEM de óculos de sol sem armação, óculos de sol sem armação em acetato ODM, produção de óculos de sol sem armação"
 ---
 
 ## Características

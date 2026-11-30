@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-308 Retro Classic Acetate Optical Frames | Custom Factory"
-seoDescription: "Partner with a premier production partner for KAO-308 retro acetate optical frames. Hand-polished finishes, 300 MOQ, and full OEM/ODM customization support."
-seoKeywords: "acetate optical frames manufacturer, custom OEM eyewear China, luxury private label frames, retro acetate glasses factory, bespoke optical frame production, wholesale hand-polished eyewear, premium designer eyewear supplier, Chinese acetate frames factory"
+seoTitle: "Custom Square Acetate Optical Frames Manufacturer | KAO-308"
+seoDescription: "Square Mazzucchelli acetate optical frames with chamfered top corners. Adapt colourways and frame dimensions under OEM/ODM; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, square acetate eyeglass frames, custom optical frames manufacturer, private label acetate frames ODM, acetate eyewear factory, OEM square optical frames supplier, retro acetate optical frame development"
 ---
 
 ## Technical Features

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Klasik Geometrik Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KAS-306 premium Mazzucchelli asetat güneş gözlükleriyle gözlük koleksiyonunuzu yükseltin. 300 MOQ ve tam özel tasarım desteği ile uzman OEM/ODM üretimi."
-seoKeywords: "premium asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü fabrikası, Mazzucchelli asetat gözlük toptan satışı, Çinli premium gözlük üreticisi, lüks marka özel etiket güneş gözlüğü, özelleştirilebilir asetat çerçeve üretimi, özel tasarım gözlük imalatı Çin, bağımsız tasarımcı güneş gözlüğü tedarikçisi"
+seoTitle: "Özel üretim geometrik kare asetat güneş gözlüğü üreticisi | KAS-306"
+seoDescription: "Düz üst çerçeveli kompakt geometrik kare Mazzucchelli asetat güneş gözlükleri. Çerçeve uyumunu ve cam tonunu OEM üretimi için uyarlayın; 300 çift/model."
+seoKeywords: "özel üretim geometrik asetat güneş gözlüğü üreticisi, kompakt asetat güneş gözlüğü OEM ODM, özel etiket asetat güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü fabrikası, düz üst çerçeveli kare güneş gözlüğü tedarikçisi, kompakt kare asetat güneş gözlüğü OEM, özel üretim asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

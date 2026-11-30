@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-023 Luxury Fashion Titanium Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier custom manufacturer for luxury KTS-023 titanium sunglasses. Specializing in high-end OEM/ODM production for global brands with 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM eyewear, luxury private label frames, designer titanium sunglasses, Chinese eyewear factory, wholesale titanium sunglasses, customizable eyewear production, premium eyewear supplier"
+seoTitle: "Custom Geometric Titanium Sunglasses Manufacturer | KTS-023"
+seoDescription: "Custom geometric titanium sunglasses on a slim full-rim frame. OEM and private label development covers metal finish and color selection; MOQ 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, custom geometric titanium sunglasses, private label sunglasses supplier, OEM ODM sunglasses factory, full rim titanium eyewear, custom metal sunglasses development, titanium sunglasses supplier"
 ---
 
 ## Technical Features

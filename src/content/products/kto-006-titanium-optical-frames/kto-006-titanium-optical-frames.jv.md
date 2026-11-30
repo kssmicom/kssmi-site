@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Frame Optik Titanium Retro Mewah | Pabrik Kustom"
-seoDescription: "Ningkatake portofolio label pribadi sampeyan nganggo frame optik titanium retro mewah KTO-006. Ngarep asetat premium, MOQ 300, lan kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen frame optik titanium, kacamata retro kustom OEM, grosir frame asetat titanium mewah, pabrik kacamata premium China, pemasok frame optik label pribadi, produksi kacamata titanium bisa disesuaiake, produsen kacamata desainer pesenan, pabrik frame titanium China"
+seoTitle: "Pabrik Frame Optik Bunder Retro Asetat Titanium Merek Dhewe OEM | KTO-006"
+seoDescription: "Frame optik bunder retro kanthi ngarep asetat, kreteg bolongan kunci, lan tangkai titanium; cocogake ambane ngarep lan werna ing merek sampeyan wiwit 300 pasang/model."
+seoKeywords: "frame optik bunder retro asetat titanium, produsen frame optik retro pesenan, kacamata asetat merek dhewe, pangembangan frame optik OEM ODM, supplier frame kanthi tangkai titanium, produsen kacamata pesenan, pabrik frame optik kreteg bolongan kunci"
 ---
 
 ## Fitur

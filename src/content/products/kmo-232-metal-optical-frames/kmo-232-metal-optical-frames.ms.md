@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Klasik Mewah KMO-232 | Kilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik logam premium kami yang menampilkan engsel 2+1 yang tahan lama. Penyesuaian penuh OEM/ODM pada MOQ 300."
-seoKeywords: "pengeluar bingkai optik logam, kacamata OEM tersuai, kacamata label peribadi mewah, bingkai logam borong, kilang kacamata tersuai China, pembekal jenama premium"
+seoTitle: "Pengilang bingkai optik label peribadi | KMO-232"
+seoDescription: "Bingkai optik dengan tangkai logam nipis, dihasilkan di bawah label peribadi dengan penyesuaian saiz dan padanan; minimum 300 pasang/model."
+seoKeywords: "bingkai optik logam, pengeluar bingkai tersuai, bingkai optik label peribadi, bingkai optik OEM ODM, pembekal bingkai cermin mata oval, pengeluar cermin mata tersuai, kilang bingkai optik logam"
 ---
 
 ## Ciri-ciri Utama

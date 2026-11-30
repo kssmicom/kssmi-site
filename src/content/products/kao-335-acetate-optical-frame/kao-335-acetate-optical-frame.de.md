@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-335 Retro Luxus Acetat-Brille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihre Brillenkollektion mit anpassbaren Retro-Luxusrahmen. Premium-Mazzucchelli-Acetat, 3+2-Zylinder-Scharniere, voller OEM/ODM-Service, 300 Stk. MOQ."
-seoKeywords: "acetat brillenrahmen, OEM brillenhersteller China, premium eigenmarken brillen, acetatbrillen fabrik, retro brillen großhandel, designerbrillen OEM"
+seoTitle: "Hersteller rechteckiger Acetatfassungen nach Maß | KAO-335"
+seoDescription: "Rechteckige Acetatfassungen von Mazzucchelli mit breiter Oberkante, Schildpatt, Schwarz und Grün, in Ihren Maßen als OEM/ODM gefertigt; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, rechteckige Acetat-Brillenfassungen OEM, rechteckige Private-Label-Acetatfassungen, Entwicklung von Acetatfassungen mit breiter Oberkante, Fabrik für Acetat-Brillenfassungen nach Maß, Fertigung rechteckiger Acetatfassungen OEM, Lieferant von Mazzucchelli-Acetatfassungen"
 ---
 
 ## Eigenschaften

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Occhiali da Sole in Acetato Audaci e di Lusso | Produttore Su Misura"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole audaci in acetato KAS-301 personalizzabili. Materiale Mazzucchelli premium, cerniere 4+3 e MOQ di 300 per OEM/ODM."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali private label di lusso, fabbrica montature in acetato cinese, produzione occhiali da sole su misura, fornitore occhiali in acetato Mazzucchelli, partner marchi di occhiali premium, produzione occhiali Cina"
+seoTitle: "Produttore di occhiali da sole rettangolari in acetato dal design deciso su misura | KAS-301"
+seoDescription: "Occhiali da sole rettangolari dal design deciso con cerchi spessi in acetato Mazzucchelli, JIMEI o JINYU. Adattate il frontale massiccio e la tinta delle lenti per OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato rettangolari su misura, occhiali da sole in acetato decisi OEM ODM, occhiali da sole in acetato private label, fabbrica di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole in acetato con bordo spesso, occhiali da sole rettangolari massicci OEM, produttore di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche

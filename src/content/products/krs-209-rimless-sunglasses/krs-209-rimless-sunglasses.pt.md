@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Rimless de Metal de Luxo KRS-209 | Fornecedor Atacadista"
-seoDescription: "Parceria com um fabricante personalizado de primeira linha para óculos de sol rimless de metal premium KRS-209. Serviços profissionais de OEM/ODM para marcas de luxo com MOQ de 300."
-seoKeywords: "fabricante de óculos de sol sem aro, óculos de sol de metal personalizados, óculos de marca própria de luxo, armações rimless no atacado, óculos de sol China OEM, fábrica de óculos 300 MOQ, fornecedor chinês premium, produção de óculos boutique"
+seoTitle: "Fabricante de Óculos de Sol de Metal Facetados sem Armação sob medida | KRS-209"
+seoDescription: "Óculos de sol facetados sem armação, hastes metálicas de revestimento iônico e lentes de náilon degradê; tom e cor ajustáveis para OEM, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol sem armação sob medida, óculos de sol facetados em metal sem armação, fábrica de óculos de sol com revestimento iônico, óculos de sol sem armação de marca própria, óculos de sol com lentes de náilon degradê, fornecedor de óculos de sol OEM ODM, óculos de sol metálicos sob medida"
 ---
 
 ## Características

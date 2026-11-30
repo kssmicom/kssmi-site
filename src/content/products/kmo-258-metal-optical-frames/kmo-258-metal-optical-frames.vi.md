@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-258 Gọng Kính Cận Kim Loại Thời Trang Độc Đáo | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với gọng kính cận kim loại KMO-258 có thể tùy chỉnh. Mặt trước bằng axetat cao cấp với càng kính mạ ion cho các thương hiệu xa xỉ. MOQ 300."
-seoKeywords: "gọng kim loại axetat, gọng kính cận kim loại, nhà sản xuất kính mắt, nhà máy kính mắt Trung Quốc, thương hiệu kính mắt nhãn hiệu riêng, bán sỉ gọng kính cận, sản xuất kính mắt tùy chỉnh, kính mắt mạ ion"
+seoTitle: "Nhà máy gọng kính cận tròn axetat cầu kim loại theo yêu cầu | KMO-258"
+seoDescription: "Sản xuất cho nhãn hiệu riêng của bạn. Viền tròn axetat xanh hồ trên cầu và càng kim loại mảnh; chọn tông axetat trong suốt và lớp mạ, từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính cận tròn axetat theo yêu cầu, gọng axetat cầu kim loại, gọng kính axetat trong suốt, nhà máy gọng kính nhãn hiệu riêng, nhà cung cấp gọng axetat OEM/ODM, gọng tròn cầu kim loại, gọng kính axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

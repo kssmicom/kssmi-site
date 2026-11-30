@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Unisex Retro Acetate Optical Frame | Wholesale Supplier"
-seoDescription: "Premium Mazzucchelli acetate optical frames with custom 3+2 hinges. Leverage our wholesale OEM/ODM service to customize for your eyewear brand. 300 PCS MOQ."
-seoKeywords: "custom acetate optical frames, wholesale acetate glasses, Chinese eyewear manufacturer, OEM ODM optical frame factory, luxury private label eyewear, bespoke eyeglasses production, premium designers optical frames, China eyewear supplier"
+seoTitle: "Rectangular Acetate Optical Frames OEM Manufacturer | KAO-328"
+seoDescription: "Rectangular Mazzucchelli acetate optical frames with a straight browline. Adapt the black and blue colourways plus frame width for OEM/ODM; 300 pairs/model."
+seoKeywords: "rectangular acetate optical frames, Mazzucchelli acetate frames supplier, custom rectangular frames manufacturer, private label acetate frames ODM, black and blue acetate frames, acetate optical frame factory, rectangular frame development"
 ---
 
 ## Technical Features

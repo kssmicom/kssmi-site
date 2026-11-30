@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique Unisex en Acétate KAO-343 | Fournisseur Sur Mesure"
-seoDescription: "Sublimez votre marque avec nos montures optiques unisexes en acétate personnalisables. Conçues en acétate Mazzucchelli de première qualité avec un MOQ de 300 pcs et un support d'usine OEM/ODM complet."
-seoKeywords: "fabricant de montures optiques en acétate, lunettes unisexes personnalisables, lunettes de marque propre de luxe, usine chinoise de montures optiques, montures en acétate en gros, production de lunettes sur mesure, fournisseur de montures optiques haut de gamme, lunettes OEM personnalisées Chine"
+seoTitle: "Usine OEM de Montures Cat-Eye Roses en Acétate en marque propre | KAO-343"
+seoDescription: "Montures optiques cat-eye en acétate Mazzucchelli. Développez ce modèle rose, kaki ou noir pour une production en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures cat-eye roses en acétate OEM, usine de montures cat-eye personnalisées, montures optiques en acétate marque privée ODM, développement de montures cat-eye en acétate, personnalisation des tailles de montures cat-eye, fournisseur de montures en acétate Mazzucchelli"
 ---
 
 ## Caractéristiques

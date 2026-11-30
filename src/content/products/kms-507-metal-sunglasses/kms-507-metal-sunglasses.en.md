@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-507 Luxury Classic Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable KMS-507 metal sunglasses. We offer full OEM/ODM services, premium nylon lenses, and a low 300 MOQ."
-seoKeywords: "metal sunglasses manufacturer, custom metal sunglasses, wholesale metal sunglasses, OEM metal sunglasses, China eyewear factory, private label sunglasses brand, customizable sunglasses, Chinese sunglasses supplier"
+seoTitle: "Custom Slim Rimless Metal Sunglasses Manufacturer | KMS-507"
+seoDescription: "Rimless metal sunglasses with a slim bridge. Develop gradient lens tints and the metal finish through ODM production; MOQ 300 pairs/model."
+seoKeywords: "rimless metal sunglasses manufacturer, custom rimless sunglasses, slim rimless sunglasses OEM, private label rimless eyewear, OEM ODM metal sunglasses supplier, custom sunglasses factory, rimless metal eyewear development"
 ---
 
 ## Technical Features

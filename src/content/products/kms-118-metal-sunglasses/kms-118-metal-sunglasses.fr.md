@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KMS-118 de Luxe en Métal et Acétate | Usine"
-seoDescription: "Partenaire d'un fabricant de premier plan pour les lunettes KMS-118 en métal et acétate. Charnières à barillet 2+1 et personnalisation OEM/ODM complète avec 300 MOQ."
-seoKeywords: "lunettes de soleil métal acétate, lunettes mode luxe, fabricant lunettes OEM, usine lunettes Chine, marques lunettes premium, lunettes personnalisées en gros"
+seoTitle: "Usine de OEM lunettes de soleil rectangulaires en acétate et métal sur mesure | KMS-118"
+seoDescription: "Faces rectangulaires en acétate sur branches en métal ; adaptez le ton de l'acétate, la teinte des verres et l’ajustement des branches à votre marque. Dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil rectangulaires en acétate et métal, fabricant de lunettes de soleil en acétate sur mesure, lunettes de soleil en acétate et métal OEM, lunettes de soleil en acétate marque privée, usine de lunettes de soleil en acétate écaille, lunettes de soleil en acétate à branches métal, production OEM ODM de lunettes de soleil"
 ---
 
 ## Caractéristiques

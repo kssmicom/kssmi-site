@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques de Luxe en Fibre de Carbone KSO-033 | Grossiste"
-seoDescription: "Montures optiques de luxe KSO-033 en fibre de carbone avec branches en titane pour les marques de lunettes. Fabrication OEM/ODM haute performance avec 200 MOQ et précision CNC."
-seoKeywords: "fabricant de montures optiques en fibre de carbone, lunettes en titane sur mesure Chine, vente en gros de montures optiques de luxe, montures en fibre de carbone marque propre, usine de lunettes OEM, fabricant de montures optiques CNC, fournisseur de lunettes qualité export, OEM lunettes professionnel"
+seoTitle: "Usine de Montures Optiques Rondes Fines en Carbone OEM | KSO-033"
+seoDescription: "Montures optiques rondes fines en fibre de carbone avec branches en titane. Adaptation ODM du cerclage et de la finition, marque privée dès 200 paires/modèle."
+seoKeywords: "montures rondes fines en fibre de carbone, fabricant de montures optiques en carbone, montures fines personnalisées, montures optiques marque privée, développement ODM de lunetterie en carbone, usine OEM de montures de lunettes, montures en carbone à branches en titane"
 ---
 
 ## Caractéristiques

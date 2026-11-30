@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-226 Luxury Carbon Fiber Optical Frame | OEM Manufacturer"
-seoDescription: "Source KSO-226 luxury carbon fiber optical frames with unique mahogany grain from a leading Chinese manufacturer. Scalable OEM/ODM customization with 200 MOQ."
-seoKeywords: "carbon fiber optical frames manufacturer, KSO-226 custom carbon fiber eyewear, wholesale optical frames China, private label carbon fiber glasses, luxury eyewear OEM supplier, mahogany grain carbon fiber frames, B2B optical frame factory, custom carbon fiber glasses ODM"
+seoTitle: "Rounded Square Carbon Fiber Optical Frames OEM Factory | KSO-226"
+seoDescription: "Rounded square carbon fiber optical frames in a mahogany mountain-grain finish with titanium temples; set your pattern and fit for ODM, 200 pairs/model minimum."
+seoKeywords: "rounded square carbon fiber optical frames, square carbon fiber eyeglass frames manufacturer, mahogany grain carbon fiber frames, titanium temple square optical frames, private label square eyeglass frames, OEM ODM carbon fiber frame development, custom rounded square eyeglass frames"
 ---
 
 ## Technical Features

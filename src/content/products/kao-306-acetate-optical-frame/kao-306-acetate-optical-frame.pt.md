@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Armações ópticas unissex de acetato cinza | OEM/ODM"
-seoDescription: "Armações de acetato Mazzucchelli 46-23-145 mm: dobradiças de 7 segmentos e plaquetas integradas. Medidas e logos a laser sob medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas unissex de acetato cinza, armações ópticas OEM de acetato Mazzucchelli, fábrica de armações ópticas personalizadas na China, armações de marca própria para estilistas, óculos de acetato oliva no atacado, armações ópticas com logotipo a laser personalizado, ajuste de medidas ODM para armações de acetato, fornecedor de óculos com dobradiças rebitadas"
+seoTitle: "Fabricante de armações de acetato transparente sob medida | KAO-306"
+seoDescription: "Produção OEM/ODM sob medida de armações ópticas retangulares de acetato transparente. Adapte proporções e cores da frente ao seu design; 300 pares/modelo."
+seoKeywords: "armações ópticas de acetato transparente, fabricante de armações de acetato sob medida, armações ópticas OEM ODM, óculos de acetato de marca própria, armações de acetato Mazzucchelli, armações retangulares OEM, fabricante de óculos sob medida"
 ---
 
 ## Características

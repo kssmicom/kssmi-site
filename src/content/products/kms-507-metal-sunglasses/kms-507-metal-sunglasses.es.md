@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Metal Clásicas de Lujo KMS-507 | Fabricante B2B"
-seoDescription: "Eleve su catálogo private label con las gafas de sol de metal personalizables KMS-507. Ofrecemos servicios OEM/ODM completos, lentes de nylon premium y MOQ de 300 unidades."
-seoKeywords: "fabricante de gafas de sol de metal, gafas de sol de metal personalizadas, gafas de sol de metal al por mayor, gafas de sol metálicas OEM, fábrica de gafas en China, marca de gafas de sol marca propia, gafas personalizables B2B, proveedor de gafas de sol"
+seoTitle: "Fabricante de gafas de sol finas sin montura a medida | KMS-507"
+seoDescription: "Gafas de sol sin montura de metal con puente fino. Desarrolle tintes degradados de lentes y acabado metálico mediante producción ODM; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol sin montura de metal, gafas de sol sin montura a medida, gafas de sol finas sin montura OEM, gafas sin montura de marca propia, proveedor de gafas de sol de metal OEM ODM, fábrica de gafas de sol a medida, desarrollo de gafas de metal sin montura"
 ---
 
 ## Características

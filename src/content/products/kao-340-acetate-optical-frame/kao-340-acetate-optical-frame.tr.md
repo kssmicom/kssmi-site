@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-340 Klasik Retro Asetat Optik Gözlük Çerçeveleri | Üretim Ortağı"
-seoDescription: "Özelleştirilebilir KAO-340 asetat optik çerçevelerle markanızı yükseltin. Premium OEM/ODM hizmetleri, özel boyutlandırma ve logoları 300 adet esnek MOQ ile sunuyoruz."
-seoKeywords: "asetat optik çerçeveler, gözlük OEM üreticisi, Çin gözlük fabrikası, özel etiket gözlük markaları, toptan asetat gözlükler, özelleştirilebilir optik çerçeveler, butik gözlük üretimi, özel asetat gözlük tedarikçisi"
+seoTitle: "Kompakt yuvarlak asetat çerçeve özel etiket üreticisi | KAO-340"
+seoDescription: "Yükseltilmiş anahtar deliği köprülü ve entegre burun pedli kompakt yuvarlak asetat çerçeveler. Özel marka siparişleri için renk ve uyumu uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, özel üretim kompakt yuvarlak asetat çerçeve, yükseltilmiş anahtar deliği köprülü çerçeve OEM, özel etiket için asetat ODM, siyah havana asetat çerçeve tedarikçisi, özel üretim asetat çerçeve uyum geliştirme, kompakt yuvarlak gözlük geliştirme fabrikası"
 ---
 
 ## Özellikler

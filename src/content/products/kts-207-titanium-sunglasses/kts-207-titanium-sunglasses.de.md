@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-207 Luxus-Mode-Titan-Sonnenbrillen | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit anpassbaren Titan-Sonnenbrillen in Luftfahrtqualität. Premium KTS-207 Rahmen mit Nylon-Gläsern und 300 MOQ für OEM/ODM."
-seoKeywords: "Titan-Sonnenbrillen Hersteller, individuelle OEM-Sonnenbrillen Fabrik, Luxus-Eigenmarken-Brillen, chinesischer Titanrahmen-Lieferant, maßgeschneiderte Sonnenbrillenproduktion, Großhandel Unisex-Brillen China, anpassbare Premium-Sonnenbrillen, Brillen für Luxusmarken"
+seoTitle: "Fabrik für Randlose Private-Label-Sonnenbrillen aus Titan | KTS-207"
+seoDescription: "Randlose Sonnenbrillen aus Titan mit geometrischem Glasprofil und flacher Oberkante. Private Label und OEM passen Finish und Passform an; ab 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, randlose Sonnenbrillen aus Titan, Hersteller individueller geometrischer Sonnenbrillen, randlose Sonnenbrillenfabrik OEM, Private-Label-Sonnenbrillen aus Titan, ODM-Entwicklung von Brillen, Lieferant von Sonnenbrillen aus Titan"
 ---
 
 ## Eigenschaften

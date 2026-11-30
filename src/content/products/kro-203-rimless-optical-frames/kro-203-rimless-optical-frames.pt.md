@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante de Armações Óticas KRO-203 de Metal Sem Aro | OEM"
-seoDescription: "Encomende armações óticas premium KRO-203 sem aro de uma fábrica líder de óculos na China. Com dobradiças de mola flexíveis e MOQ 300 para marcas OEM/ODM."
-seoKeywords: "fabricante armações óticas sem aro, óculos de metal personalizados OEM, atacado óculos sem aro China, armações óticas marca própria, fábrica óculos metal premium, fornecedor armações KRO-203, fabricante óculos OEM China"
+seoTitle: "Fábrica de OEM armações sem aro quadradas suaves | KRO-203"
+seoDescription: "Armações ópticas sem aro, com lentes quadradas suaves e frente aberta. Defina formato e acabamento das lentes para a sua marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas de metal sem aro, fabricante de armações ópticas sob medida, armações ópticas de metal de marca própria, armações sem aro quadradas suaves OEM, fornecedor de armações ópticas OEM ODM, fábrica de armações ópticas sob medida, fabricante de armações sem aro"
 ---
 
 ## Características

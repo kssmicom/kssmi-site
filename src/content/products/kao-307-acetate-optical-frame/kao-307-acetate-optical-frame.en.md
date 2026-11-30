@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Clear Acetate Optical Frames | B2B Factory"
-seoDescription: "Launch clear Mazzucchelli acetate optical frames with hand-polished temples and 7-barrel rivet hinges. OEM/ODM custom logos and colors; 300 pairs/model."
-seoKeywords: "clear acetate optical frames manufacturer, OEM hand polished acetate temples, China custom Mazzucchelli acetate frames, private label optical frames for boutiques, wholesale tortoise acetate eyewear, custom embossed logo optical frames, ODM custom color optical frames, designer eyewear manufacturing"
+seoTitle: "Round Acetate Optical Frames OEM Manufacturer | KAO-307"
+seoDescription: "Small round optical frames in tortoise Mazzucchelli acetate with a slim rim. Adapt the colourway and dimensions for your private label line; 300 pairs/model."
+seoKeywords: "round acetate optical frames, custom eyewear manufacturer, OEM ODM optical frames, private label acetate eyewear, Mazzucchelli acetate frames, small round eyeglass frames, custom acetate frames manufacturer"
 ---
 
 ## Technical Features

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-125 Occhiali da Sole in Acetato di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Collabora con un produttore premium per occhiali da sole in acetato personalizzati KAS-125. Acetato Mazzucchelli, MOQ 300 e servizi completi di branding OEM/ODM."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali personalizzati OEM, occhiali da sole luxury private label, montature in acetato all'ingrosso, fabbrica occhiali cinese, produzione occhiali personalizzati, fornitore occhiali premium, produzione montature acetato Cina"
+seoTitle: "Produttore di occhiali da sole geometrici in acetato su misura | KAS-125"
+seoDescription: "Occhiali da sole geometrici in acetato Mazzucchelli con frontale sfaccettato e montatura spessa; sviluppo ODM colori per il private label. 300 paia/modello."
+seoKeywords: "occhiali da sole geometrici in acetato Mazzucchelli, occhiali da sole geometrici in acetato, produttore di occhiali da sole in acetato geometrici, occhiali da sole in acetato su misura OEM, occhiali da sole in acetato private label ODM, sviluppo colorazioni in acetato, fornitore di occhiali da sole con lenti in nylon"
 ---
 ## Caratteristiche
 

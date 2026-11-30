@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-206 Occhiali da Sole in Titanio Unici | Produttore su Misura"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali in titanio KTS-206 lavorati a CNC. Montature premium in grado aerospaziale con supporto OEM/ODM completo a 300 MOQ."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali luxury private label, fabbrica occhiali customized OEM, produzione occhiali cinesi, montature titanio su misura, fornitore occhiali premium, ingrosso occhiali titanio, occhiali lusso personalizzabili"
+seoTitle: "OEM Produttore di Occhiali da sole esagonali senza montatura in titanio su misura | KTS-206"
+seoDescription: "Occhiali da sole esagonali in titanio senza montatura con ponte sottile e lenti in nailon. Sviluppa finitura e scelta delle lenti in OEM/ODM, da 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole in titanio senza montatura, produttore di occhiali da sole senza montatura su misura, occhiali esagonali senza montatura OEM, fabbrica di occhiali da sole private label, sviluppo di occhiali senza montatura ODM, fornitore di occhiali da sole in titanio"
 ---
 ## Caratteristiche
 

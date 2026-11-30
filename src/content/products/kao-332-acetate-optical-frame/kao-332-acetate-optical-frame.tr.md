@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-332 Klasik Retro Asetat Optik Çerçeve | Toptan Tedarikçi"
-seoDescription: "Özel markalı koleksiyonunuzu KAO-332 birinci sınıf asetat optik çerçevelerle yükseltin. Özel Mazzucchelli asetat, 3+2 perçinli menteşeler, OEM/ODM ve 300 MOQ desteği."
-seoKeywords: "asetat optik çerçeveler, özel gözlük üreticisi, özel marka optik çerçeveler, Mazzucchelli asetat gözlükler, Çin gözlük fabrikası, toptan unisex çerçeveler, özel yapım optik çerçeve tedarikçisi"
+seoTitle: "Özel Ölçü Kare Asetat Optik Çerçeve Üreticisi | KAO-332"
+seoDescription: "Kalın kare Mazzucchelli asetat optik çerçeveler, ve iki tonlu levhalarla özel markanız için kendi ölçünüzde üretilir; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, kare kalın çerçeve asetat optik çerçeve OEM, özel marka asetat gözlük çerçevesi, iki tonlu asetat çerçeve geliştirme, özel ölçü asetat optik çerçeve fabrikası, asetat çerçeve ölçü özelleştirme, OEM asetat optik çerçeve tedarikçisi"
 ---
 
 ## Özellikler

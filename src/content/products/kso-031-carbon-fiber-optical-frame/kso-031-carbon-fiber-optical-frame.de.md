@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-031 Luxus-Brillenfassung aus Kohlefaser und Titan Hersteller"
-seoDescription: "KSO-031: Maßgeschneiderte Luxus-Brillenfassungen aus Kohlefaser und Titan für B2B. Premium-Material aus der Luft- und Raumfahrt mit 200 Mindestbestellmenge. Erfahrene OEM/ODM-Dienste für Eigenmarken."
-seoKeywords: "Kohlefaser-Brillenfassungen, Luxus-Brillenfassungen, Brillenhersteller China, maßgeschneiderte Eigenmarkenbrillen, Großhandel Kohlefaserfassungen, Brillen OEM ODM Service, Kohlefaserbrillen-Lieferant, Premium-Brillenfabrik China"
+seoTitle: "Hersteller abgerundet-quadratischer Carbonfaser-Brillenfassungen nach Maß für OEM | KSO-031"
+seoDescription: "Abgerundet quadratische Brillenfassungen aus Carbonfaser mit Titanbügeln. Ab 200 Paar/Modell in Twill, glatt oder Holzmaserung für Private Label OEM/ODM."
+seoKeywords: "Brillenfassungen aus Carbonfaser, abgerundet quadratische Carbonfaser-Brillenfassungen, individuelle Brillen aus Carbonfaser, Brillenfassungen Private Label OEM, Hersteller von Carbonfaser-Brillenfassungen, ODM-Brillenlieferant, Brillenfassungen mit Titanbügeln"
 ---
 
 ## Eigenschaften

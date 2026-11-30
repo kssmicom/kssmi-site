@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 Kacamata Hitam Asetat Gaya Premium | Supplier Grosir"
-seoDescription: "Tingkatake merek kacamata sampeyan nganggo kacamata hitam asetat Mazzucchelli premium KAS-322. Dhukungan produksi OEM/ODM ahli kanthi MOQ 300 pcs lan kustomisasi lengkap."
-seoKeywords: "kacamata hitam asetat Mazzucchelli, produsen kacamata hitam asetat, pabrik kacamata China, merek kacamata label pribadi, kacamata hitam fesyen grosir, kacamata asetat kustom, produksi kacamata hitam OEM ODM, kacamata fesyen pesanan"
+seoTitle: "Produsen kacamata srengenge asetat persegi panjang OEM/ODM | KAS-322"
+seoDescription: "Kacamata srengenge persegi panjang asetat Mazzucchelli kanthi ngarep jero lan gagang amba, dikembangake kanggo produksi Label Pribadi OEM/ODM. Pesenan saka 300 pasang/model."
+seoKeywords: "produsen kacamata srengenge asetat persegi panjang, kacamata srengenge asetat Mazzucchelli miturut pesenan, pabrik kacamata srengenge persegi panjang, produksi label pribadi kacamata asetat, pemasok kacamata srengenge persegi panjang miturut pesenan, pangembangan OEM kacamata srengenge asetat, pabrik kacamata srengenge asetat Mazzucchelli"
 ---
 
 ## Fitur

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Lunettes de Soleil en Acétate de Luxe Uniques | Partenaire de Production"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil en acétate KAS-020 personnalisables. Dotées de montures Mazzucchelli premium et d'un MOQ de 300 pour les marques de lunettes de luxe."
-seoKeywords: "fabricant de lunettes de soleil en acétate, OEM lunettes de luxe personnalisées, montures Mazzucchelli premium, vente en gros lunettes de soleil unisexe, usine de fabrication de lunettes en Chine, lunettes de mode personnalisables, fournisseur de lunettes en acétate sur mesure, lunettes de marque de distributeur Chine"
+seoTitle: "Fabricant de lunettes de soleil carrées en acétate en marque propre | KAS-020"
+seoDescription: "Lunettes de soleil carrées en acétate Mazzucchelli à face compacte et verres en nylon. Ajustez les dimensions et la teinte des verres pour l’OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil carrées en acétate Mazzucchelli, lunettes de soleil carrées en acétate sur mesure, usine OEM de lunettes de soleil carrées, lunettes de soleil carrées en acétate en marque propre, fournisseur de lunettes de soleil en acétate compactes, développement ODM de lunettes de soleil carrées, fabricant de lunettes de soleil en acétate en marque propre"
 ---
 
 ## Caractéristiques

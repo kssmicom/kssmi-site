@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produsen Frame Optik Serat Karbon & Titanium Mewah KSO-031"
-seoDescription: "KSO-031: Frame optik serat karbon & titanium mewah kustom kanggo B2B. Bahan kelas aeroangkasa premium kanthi 200 MOQ. Layanan OEM/ODM pakar kanggo merek label pribadi."
-seoKeywords: "frame optik serat karbon, frame optik mewah, produsen kacamata China, kacamata label pribadi kustom, grosir frame serat karbon, layanan OEM ODM kacamata, supplier kacamata serat karbon, pabrik kacamata China premium"
+seoTitle: "Produsen OEM frame kothak bunder serat karbon kustom | KSO-031"
+seoDescription: "Frame optik kothak bunder saka serat karbon kanthi tangkai titanium. Ing 200 pasang/model, pilih rupa twill, polos utawa serat kayu kanggo produksi label pribadi OEM/ODM."
+seoKeywords: "frame optik serat karbon, frame kothak bunder serat karbon, kacamata serat karbon kustom, frame optik label pribadi OEM, pabrikan frame serat karbon, pemasok frame kacamata ODM, frame optik tangkai titanium"
 ---
 
 ## Fitur

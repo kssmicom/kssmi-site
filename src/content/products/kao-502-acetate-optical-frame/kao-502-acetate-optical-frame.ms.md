@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Mewah KAO-502 | Pengeluar Tempahan"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik asetat premium KAO-502. Penyesuaian OEM/ODM penuh untuk jenama mewah dengan 300 MOQ. Tanya sekarang!"
-seoKeywords: "pengeluar bingkai optik asetat, pengeluaran cermin mata OEM tersuai, bingkai optik label peribadi mewah, borong bingkai asetat China, kilang cermin mata China OEM, pembekal bingkai optik tempahan, pembuatan cermin mata butik premium, pengeluaran cermin mata asetat boleh suai"
+seoTitle: "Kilang Bingkai Optik Bujur Nipis Asetat Label Peribadi OEM | KAO-502"
+seoDescription: "Bingkai optik bujur nipis daripada asetat Mazzucchelli, dengan kontur digilap tangan dan struktur ringan. Sesuaikan warna dan kesesuaian dalam ODM, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata tersuai, bingkai optik OEM ODM, cermin mata asetat label peribadi, bingkai optik asetat Mazzucchelli, bingkai bujur nipis asetat, pengeluar bingkai asetat digilap tangan, bingkai asetat tersuai OEM"
 ---
 ## Ciri-ciri Utama
 

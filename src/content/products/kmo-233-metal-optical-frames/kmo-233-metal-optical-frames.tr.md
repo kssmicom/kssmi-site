@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-233 Şık Klasik Metal Optik Çerçeveler | Özel Fabrika"
-seoDescription: "Özelleştirilebilir KMO-233 metal optik çerçevelerimizle fason üretim portföyünüzü yükseltin. Premium Mazzucchelli asetat, 300 MOQ ve tam B2B OEM/ODM üretimi."
-seoKeywords: "metal optik çerçeve üreticisi, özel asetat gözlük fabrikası, lüks fason üretim optik çerçeveler, toptan metal gözlük Çin, özel gözlük üretimi, Çin optik çerçeve tedarikçisi, premium tasarımcı gözlük OEM, özelleştirilebilir optik çerçeveler"
+seoTitle: "Mazzucchelli Yuvarlak Asetat Optik Çerçeve Üreticisi | KMO-233"
+seoDescription: "Mazzucchelli asetat yuvarlak ön yüz, ince altın metal saplar ve iki renk. Özel marka için asetat renklerini ve ölçüleri seçin; 300 çift/model."
+seoKeywords: "Mazzucchelli yuvarlak asetat optik çerçeve, özel asetat optik çerçeve üreticisi, özel markalı optik çerçeveler, OEM ODM optik çerçeveler, Mazzucchelli asetat çerçeveler tedarikçisi, siparişe özel gözlük üreticisi, asetat metal optik çerçeve fabrikası"
 ---
 
 ## Özellikler

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-344 Modische Acetat-Sonnenbrillen | Individueller Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit der Premium-Sonnenbrille KAS-344 aus Mazzucchelli-Acetat mit Titan-Nasenpads. Volle OEM/ODM-Anpassung ab 300 Stück."
-seoKeywords: "Hersteller von Acetat-Sonnenbrillen, individuelle OEM-Sonnenbrillen, Luxus-Eigenmarken-Brillen, Mazzucchelli-Acetat-Rahmen, chinesische Brillenfabrik, Großhandel mit Acetat-Rahmen, anpassbare Brillenproduktion, China Brillenhersteller"
+seoTitle: "OEM-Hersteller für Acetat-Piloten-Sonnenbrillen nach Maß | KAS-344"
+seoDescription: "Piloten-Sonnenbrillen aus Mazzucchelli-Acetat mit Doppelsteg. Entwickeln Sie Rahmenpassform und Proportionen für Eigenmarkenproduktion; 300 Paar/Modell."
+seoKeywords: "Piloten-Sonnenbrillen aus Mazzucchelli-Acetat, individuelle Piloten-Acetat-Sonnenbrillen, Fabrik für Piloten-Sonnenbrillen für Eigenmarken, OEM-Hersteller von Piloten-Sonnenbrillen, Lieferant individueller Nylon-Sonnenbrillengläser, Acetat-Brillenlieferant, Passformentwicklung für Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

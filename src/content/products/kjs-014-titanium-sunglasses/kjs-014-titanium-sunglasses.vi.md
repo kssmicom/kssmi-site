@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính râm Axetat & Titanium KJS-014 | Nhà sản xuất OEM"
-seoDescription: "Nâng cao danh mục thương hiệu riêng của bạn với kính râm bằng Axetat và Titanium xa xỉ có thể tùy chỉnh. Chúng tôi chuyên sản xuất OEM/ODM theo yêu cầu với MOQ từ 300 chiếc."
-seoKeywords: "nhà sản xuất kính râm titanium, kính râm OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, bán buôn gọng axetat, nhà máy kính mắt Trung Quốc"
+seoTitle: "Xưởng OEM kính mát bát giác axetat titan nhãn hiệu riêng | KJS-014"
+seoDescription: "Mặt trước axetat bát giác kết hợp càng titan. Sản xuất hình dáng theo nhãn hiệu riêng hoặc phát triển độ vừa và bề mặt với đội ngũ OEM/ODM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat titan, kính mát axetat bát giác OEM, kính mát axetat nhãn hiệu riêng, nhà máy kính mát càng titan, phát triển kính mát bát giác tùy chỉnh, nhà cung cấp gọng axetat, sản xuất kính cao cấp nhãn hiệu riêng"
 ---
 
 ## Đặc điểm

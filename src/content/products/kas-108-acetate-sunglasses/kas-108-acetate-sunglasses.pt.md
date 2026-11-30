@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-108 Óculos de Sol em Acetato Vintage Ousados | Fabricante Sob Medida"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol vintage personalizáveis KAS-108 em acetato. Armações Mazzucchelli premium, MOQ 300 e suporte OEM/ODM completo."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol OEM personalizados, óculos private label premium, armações em acetato por atacado, fábrica de óculos chinesa, óculos de sol vintage OEM, óculos em acetato personalizáveis, parceiro de produção de óculos de luxo"
+seoTitle: "Fabricante de óculos de sol quadrados de acetato de marca própria | KAS-108"
+seoDescription: "Óculos de sol quadrados largos em acetato Mazzucchelli com cantos escalonados em oliva translúcido; adaptação de armação ODM e seleção de lentes de nylon, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol quadrados em acetato OEM, óculos de sol em acetato de marca própria, fornecedor de óculos em acetato translúcido, fábrica de óculos de sol OEM, fabricante de óculos em acetato personalizados, desenvolvimento ODM de óculos de sol"
 ---
 
 ## Características

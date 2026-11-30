@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Mewah KAS-125 | Pembekal Pemborong"
-seoDescription: "Bekerjasama dengan pengilang premium untuk cermin mata hitam asetat tersuai KAS-125. Menampilkan asetat Mazzucchelli, 300 MOQ, dan perkhidmatan penjenamaan OEM/ODM yang lengkap."
-seoKeywords: "pengilang cermin mata hitam asetat, kacamata OEM tersuai, cermin mata hitam label peribadi mewah, bingkai asetat borong, kilang kacamata China, pengeluaran kacamata tersuai, pembekal cermin mata hitam premium, pengeluaran bingkai asetat China"
+seoTitle: "Pengilang cermin mata hitam asetat geometri tersuai | KAS-125"
+seoDescription: "Cermin mata hitam geometri daripada asetat Mazzucchelli dengan bingkai hadapan tebal berfaset; pembangunan warna ODM untuk pengeluaran label peribadi. 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat geometri Mazzucchelli, cermin mata hitam asetat geometri, pengilang cermin mata hitam asetat geometri, cermin mata hitam asetat tersuai OEM, cermin mata hitam asetat label peribadi ODM, pembangunan warna asetat, pembekal cermin mata hitam kanta nilon"
 ---
 ## Ciri-ciri Utama
 

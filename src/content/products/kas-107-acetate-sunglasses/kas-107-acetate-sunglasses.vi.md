@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat cổ điển KAS-107 | Nhà cung cấp bán sỉ"
-seoDescription: "Nâng tầm bộ sưu tập nhãn hiệu riêng của bạn với kính mát axetat cổ điển KAS-107 của chúng tôi. Gọng kính Mazzucchelli cao cấp với MOQ 300 và tùy chỉnh OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng cao cấp, gọng axetat cổ điển, nhà máy kính mắt Trung Quốc, nhà cung cấp kính mắt cao cấp, sản xuất kính mát Trung Quốc, kính mắt axetat có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất kính mát axetat tròn nhãn hiệu riêng | KAS-107"
+seoDescription: "Kính mát tròn phong cách cổ điển bằng axetat Mazzucchelli hoặc JIMEI với tròng nylon; phát triển phom dáng kinh điển theo màu của bạn. 300 cặp/mẫu."
+seoKeywords: "kính mát axetat Mazzucchelli, nhà sản xuất kính mát axetat tròn, kính mát axetat cổ điển OEM, xưởng sản xuất kính mát axetat theo yêu cầu, nhà cung cấp kính mát tròn nhãn hiệu riêng, phát triển ODM kính mát axetat, phát triển mẫu kính mát tròng nylon"
 ---
 
 ## Đặc điểm

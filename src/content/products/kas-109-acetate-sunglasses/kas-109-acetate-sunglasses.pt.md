@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-109 Óculos de Sol de Acetato Ousados Vintage | Parceiro de Produção"
-seoDescription: "Amplie sua coleção de luxo com os óculos de sol de acetato ousados vintage KAS-109. Armações premium Mazzucchelli com dobradiças 3+2, MOQ de 300 e serviços completos de OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de acetato premium, fábrica de óculos OEM personalizados, fornecedor chinês de óculos de acetato, óculos de sol de marca própria de luxo, óculos de sol ousados vintage no atacado, produção de óculos de moda personalizáveis, óculos em acetato Mazzucchelli China, óculos de sol sob medida para marcas de luxo"
+seoTitle: "Fábrica OEM/ODM de óculos de sol redondos de acetato sob medida | KAS-109"
+seoDescription: "Óculos de sol redondos em acetato Mazzucchelli com armação espessa e cantos elevados; tingimento de lentes de nylon a medida para marca própria, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em acetato Mazzucchelli, óculos de sol redondos em acetato OEM, óculos de sol redondos em acetato marca própria, óculos de sol com lentes de nylon tingidas sob medida, fábrica de óculos de sol OEM, fornecedor de óculos em acetato de armação espessa, fabricante de óculos de sol em acetato a medida"
 ---
 
 ## Características

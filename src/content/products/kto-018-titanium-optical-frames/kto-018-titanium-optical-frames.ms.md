@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-018 Bingkai Optik Titanium Mewah Trendi | Kilang Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik titanium KTO-018 yang boleh disesuaikan. Menampilkan engsel 4+3 dan titanium gred aeroangkasa untuk OEM MOQ 300."
-seoKeywords: "pengilang bingkai optik titanium, cermin mata titanium tersuai OEM, bingkai optik label peribadi mewah, kilang cermin mata titanium China, borong bingkai titanium boleh disesuaikan, pengeluaran cermin mata tempahan China, pembekal bingkai optik premium, rakan kongsi jenama cermin mata mewah"
+seoTitle: "Pengilang Bingkai Cermin Mata Bulat Titanium Jenama Sendiri OEM | KTO-018"
+seoDescription: "Bingkai optik bulat titanium dalam warna dua tona; sesuaikan lebar rim dan campuran warna untuk pengeluaran OEM dan jenama sendiri, minimum 300 pasang/model."
+seoKeywords: "bingkai optik bulat titanium, pengeluar bingkai optik titanium tersuai, bingkai optik titanium jenama sendiri, bingkai optik titanium dua tona, pembangunan bingkai optik OEM ODM, pengeluar cermin mata tersuai, kilang bingkai optik titanium"
 ---
 
 ## Ciri-ciri Utama

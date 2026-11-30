@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-308 Retro Klasik Asetat Optik Çerçeveler | Özel Fabrika"
-seoDescription: "KAO-308 retro asetat optik çerçeveler için öncü bir üretim ortağıyla çalışın. El yapımı polisajlı yüzeyler, 300 MOQ ve tam OEM/ODM özelleştirme desteği."
-seoKeywords: "asetat optik çerçeve üreticisi, özel OEM gözlük Çin, lüks özel marka çerçeveler, retro asetat gözlük fabrikası, ısmarlama optik çerçeve üretimi, toptan el cilalı gözlükler, premium tasarım gözlük tedarikçisi, Çin asetat çerçeve fabrikası"
+seoTitle: "Özel Kare Asetat Optik Çerçeve Üreticisi | KAO-308"
+seoDescription: "Mazzucchelli asetat kare optik çerçeveler, pahlı üst köşelerle. OEM/ODM için renk varyasyonlarını ve ölçüleri uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeveler, kare asetat gözlük çerçeveleri, özel optik çerçeve üreticisi, özel etiket asetat çerçeve ODM, asetat gözlük fabrikası, OEM kare optik çerçeve tedarikçisi, retro asetat çerçeve geliştirme"
 ---
 
 ## Özellikler

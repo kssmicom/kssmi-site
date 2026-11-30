@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 Kacamata Hitam Asetat Unisex Apik | Pabrik Kustom"
-seoDescription: "Kacamata hitam asetat sertifikasi Mazzucchelli, JIMEI, JINYU. OEM & ODM lengkap, wolung cara logo, MOQ 300 pcs. Cocok kanggo label pribadi lan merek butik."
-seoKeywords: "produsen kacamata hitam asetat, OEM kacamata asetat kustom, label pribadi kacamata asetat, grosir kacamata hitam asetat China, pabrik kacamata asetat China, pemasok ODM kacamata butik, kacamata asetat bisa dikustomisasi, produksi kacamata fesyen kustom"
+seoTitle: "Pabrik OEM Kacamata Hitam Bunder asetat Mazzucchelli | KAS-508"
+seoDescription: "Kacamata hitam bunder saka asetat Mazzucchelli, JIMEI utawa JINYU; rim bunder lan tangkai tipis dikembangake kanggo label pribadi, minimal 300 pasang/model."
+seoKeywords: "kacamata hitam bunder asetat Mazzucchelli, produsen kacamata hitam bunder asetat, OEM kacamata hitam asetat label pribadi, pangembangan kacamata hitam bunder custom, pabrik kacamata hitam asetat lensa nilon, produksi ODM kacamata hitam asetat, pengadaan frame kacamata hitam bunder asetat"
 ---
 
 ## Fitur

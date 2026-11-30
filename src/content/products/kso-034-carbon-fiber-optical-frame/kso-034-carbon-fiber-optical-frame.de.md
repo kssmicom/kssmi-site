@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-034 Luxus-Carbon-Optikfassungshersteller | OEM"
-seoDescription: "Partner eines führenden chinesischen Herstellers für Carbon-Optikfassungen für KSO-034. Luft- und Raumfahrtmaterial mit Titanbügeln. 200 MOQ für OEM/ODM."
-seoKeywords: "Carbon-Optikfassungshersteller, maßgefertigte Carbon-Brillen China, Carbon-Fassungen Großhandel, Titan-Carbon-Brillen OEM, Luxus-Brillenhersteller, Private Label Carbon-Brillen, High-End Brillen ODM-Lieferant"
+seoTitle: "Hersteller quadratischer Carbonfaser-Brillenfassungen nach Maß | KSO-034"
+seoDescription: "Schwarze quadratische Brillenfassungen aus Carbonfaser mit Titanbügeln. Unsere Fabrik fertigt das Modell im OEM- und Private-Label-Auftrag ab 200 Paar/Modell."
+seoKeywords: "quadratische Brillenfassungen aus Carbonfaser, individuelle Carbonfaser-Brillenfassungen, schwarze Carbonfaser-Brillenfassungen, Hersteller optischer Brillen Private Label, OEM-Fabrik für Carbonfaser-Brillenfassungen, ODM-Entwicklung quadratischer Brillen, Lieferant von Brillen mit Titanbügeln"
 ---
 
 ## Technische Eigenschaften

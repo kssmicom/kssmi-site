@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-030 Luxus-Kohlefaser-Brillenrahmen | OEM-Hersteller"
-seoDescription: "Bestellen Sie individuelle KSO-030 Kohlefaser-Brillenrahmen bei einem führenden Hersteller. Luft- und Raumfahrtqualität mit Holzmaserungstexturen, 200 Mindestbestellmenge für Eigenmarken-OEM/ODM."
-seoKeywords: "Hersteller von Kohlefaser-Brillenrahmen, individuelle Kohlefaser-Brillen China, Eigenmarken-Brillenrahmen OEM, Großhandel für Luxus-Kohlefaserrrahmen, KSO-030 Kohlefaserrahmen-Fabrik, Anbieter von Titan-Kohlefaser-Brillen, Premium-Brillenrahmen ODM-Individualisierung, Exportqualität Kohlefaser-Brillen"
+seoTitle: "OEM-Fabrik für Carbonfaser-Brillenfassungen mit Metall-Obersteg nach Maß | KSO-030"
+seoDescription: "Rechteckige Brillenfassungen aus Carbonfaser mit Metallstrebe über der Front und schlanken Bügeln; Proportionen und Passform für ODM-Projekte anpassen, ab 200 Paar/Modell."
+seoKeywords: "individuelle rechteckige Brillenfassungen mit Metallstrebe, Hersteller rechteckiger Brillenfassungen aus Carbonfaser, Fabrik für optische Fassungen aus Carbonfaser, rechteckige Brillenfassungen Private Label, Carbonfaser-Brillen mit Titanbügeln OEM, Brillenfassungen aus Carbonfaser nach Maß, ODM-Entwicklung von Carbonfaser-Fassungen"
 ---
 
 ## Eigenschaften

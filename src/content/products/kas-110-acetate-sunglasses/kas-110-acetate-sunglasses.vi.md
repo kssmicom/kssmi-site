@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat cao cấp Unisex KAS-110 | Nhà máy tùy chỉnh"
-seoDescription: "Hợp tác với nhà máy hàng đầu Trung Quốc cho kính mát axetat KAS-110. Sản xuất OEM/ODM cao cấp cho các thương hiệu thời trang với MOQ 300. Hỗ trợ logo tùy chỉnh đầy đủ."
-seoKeywords: "nhà sản xuất kính axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, gọng axetat bán buôn, nhà máy kính mắt Trung Quốc, kính mát thời trang ODM, nhà cung cấp kính mắt cao cấp, sản xuất kính axetat theo yêu cầu"
+seoTitle: "Nhà sản xuất kính mát oval axetat tạo hình khối theo yêu cầu | KAS-110"
+seoDescription: "Kính mát oval điêu khắc bằng acetate Mazzucchelli với viền ngoài gân nổi; phát triển OEM theo từng màu và màu đồi mồi hồng, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát acetate Mazzucchelli, kính mát oval acetate OEM, nhà máy kính mát axetat nhãn hiệu riêng, kính mát acetate phối màu đặt riêng, nhà cung cấp kính oval điêu khắc, nhà sản xuất kính OEM, kính mát acetate đồi mồi hồng"
 ---
 
 ## Đặc điểm

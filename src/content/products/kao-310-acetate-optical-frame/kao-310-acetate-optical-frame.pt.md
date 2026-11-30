@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas Clássicas Retrô em Acetato KAO-310 | Fábrica de Personalização"
-seoDescription: "Faça uma parceria com uma fábrica de elite para as armações ópticas premium de acetato KAO-310. Com acetato Mazzucchelli e dobradiças 4+3. OEM/ODM completo com MOQ 300."
-seoKeywords: "armações de acetato Mazzucchelli, armações ópticas em acetato, fabricante de óculos OEM ODM, fábrica de óculos na China, produção para casas de moda de luxo, armações ópticas marca própria, fabricante de óculos sob medida"
+seoTitle: "Fábrica OEM de armações redondas de acetato Mazzucchelli | KAO-310"
+seoDescription: "Armações ópticas redondas em acetato Mazzucchelli em tons claros. Adapte combinações de cor e dimensões para produção ODM marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas em acetato Mazzucchelli, armações redondas em acetato, armações transparentes em acetato, fabricante de armações ópticas personalizadas, armações redondas marca própria ODM, fábrica de óculos em acetato OEM, desenvolvimento de armações em acetato translúcido"
 ---
 
 ## Características

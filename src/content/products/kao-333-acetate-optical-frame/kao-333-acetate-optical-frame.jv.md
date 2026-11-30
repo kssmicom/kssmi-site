@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Klasik KAO-333 | Supplier Kustom"
-seoDescription: "Importir frame optik asetat Mazzucchelli premium kanthi engsel keling 3+2 sing kuwat. Produksi OEM/ODM kustomisasi lengkap kanggo merek kacamata mewah. MOQ 300 pcs."
-seoKeywords: "frame optik asetat, frame asetat kustom, produsen kacamata China, grosir frame optik, merek kacamata mewah, frame optik OEM kustom, pabrik kacamata asetat"
+seoTitle: "Pabrik OEM Frame Asetat Bunder Label Pribadi | KAO-333"
+seoDescription: "Frame optik bunder gaya retro saka asetat Mazzucchelli, warna bulus lan madu, digawe saka lembaran asetat pilihan panjenengan kanthi ODM; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, frame optik bunder retto asetat OEM, frame kacamata bunder asetat label pribadi, pangembangan frame asetat kustom, pamilihing bahan asetat OEM, pabrik frame bunder kacamata, pemasok frame asetat Mazzucchelli"
 ---
 
 ## Fitur

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Monturas Ópticas de Acetato Retro Elegantes | Socio de Producción"
-seoDescription: "Asóciese con una fábrica china líder para monturas ópticas de acetato retro elegantes KAO-323. Personalización completa OEM/ODM a medida con MOQ de 300 para etiquetas de moda de lujo."
-seoKeywords: "monturas ópticas de acetato, fabricante de monturas de acetato personalizadas, fábrica de gafas china, gafas para marcas de moda de lujo, producción de monturas de acetato a medida, monturas ópticas de marca propia, gafas retro elegantes al por mayor, proveedor de gafas de China"
+seoTitle: "Fábrica monturas de acetato rectángulo redondeado a medida | KAO-323"
+seoDescription: "Monturas ópticas rectángulo redondeado rojo traslúcido de acetato Mazzucchelli. Ajusta la coloración y las proporciones para desarrollo ODM; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas de acetato rectángulo redondeado personalizadas, monturas de acetato rojo traslúcido OEM, fábrica de monturas ópticas de marca privada ODM, proveedor de monturas de vista de acetato personalizadas, personalización de coloración de montura de acetato, desarrollo de gafas de acetato redondeadas"
 ---
 
 ## Características

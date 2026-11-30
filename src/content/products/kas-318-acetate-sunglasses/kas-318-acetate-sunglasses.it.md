@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Occhiali da Sole in Acetato di Tendenza | Fornitore all'Ingrosso"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole in acetato personalizzabili KAS-318. Montature Mazzucchelli premium, MOQ 300 pz e piena flessibilità OEM/ODM."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole personalizzati OEM, occhiali private label di lusso, montature in acetato all'ingrosso, fabbrica occhiali cinese, occhiali da sole fashion OEM, fornitore occhiali premium, produzione occhiali personalizzabili"
+seoTitle: "Fabbrica OEM di occhiali da sole geometrici in acetato private label | KAS-318"
+seoDescription: "Occhiali da sole geometrici in acetato Mazzucchelli. Sviluppate il design dei cerchi sfaccettati e il colore delle lenti per produzione private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole geometrici in acetato, occhiali da sole geometrici in acetato su misura OEM, occhiali da sole geometrici in acetato Mazzucchelli, fabbrica di occhiali da sole geometrici private label, sviluppo OEM ODM di occhiali da sole in acetato, adattamento del design di occhiali da sole in acetato, fornitore di occhiali in acetato su misura"
 ---
 
 ## Caratteristiche

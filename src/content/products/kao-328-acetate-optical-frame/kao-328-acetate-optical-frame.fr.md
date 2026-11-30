@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Monture Optique en Acétate Rétro Unisexe | Fournisseur en Gros"
-seoDescription: "Montures optiques en acétate Mazzucchelli premium avec charnières personnalisées 3+2. Tirez parti de notre service de vente en gros OEM/ODM pour personnaliser votre marque de lunettes. MOQ de 300 pcs."
-seoKeywords: "fabricant de montures optiques en acétate, usine de lunettes OEM sur mesure, lunettes de luxe de marque privée, montures optiques en acétate en gros, production de lunettes sur mesure en Chine, fournisseur de montures optiques premium, lunettes en acétate personnalisables, OEM pour designers de lunettes indépendantans"
+seoTitle: "Fabricant OEM de montures optiques rectangulaires en acétate | KAO-328"
+seoDescription: "Montures optiques rectangulaires en acétate Mazzucchelli à ligne supérieure droite. Adaptez les coloris noir et bleu et la largeur en OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques rectangulaires en acétate, fournisseur de montures en acétate Mazzucchelli, fabricant de montures rectangulaires sur mesure, montures en acétate en marque propre ODM, montures en acétate noires et bleues, usine de montures optiques en acétate, développement de montures rectangulaires"
 ---
 
 ## Caractéristiques

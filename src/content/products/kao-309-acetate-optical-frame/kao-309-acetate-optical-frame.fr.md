@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-309 Montures Optiques en Acétate Classiques Rétro | Usine Custom"
-seoDescription: "Partenaire fabricant de montures optiques en acétate rétro KAO-309. Charnières à 4+3 barillets et acétate Mazzucchelli avec MOQ de 300 pcs."
-seoKeywords: "fabricant montures optiques acétate, lunettes personnalisées OEM, lunettes luxe marque blanche, usine lunettes Chine, montures acétate sur mesure, vente en gros montures optiques, fournisseur montures optiques premium, production lunettes acétate rétro"
+seoTitle: "Fabricant OEM de montures rectangulaires en acétate sur mesure | KAO-309"
+seoDescription: "Montures optiques rectangulaires en acétate Mazzucchelli à ligne de sourcil droite. Développez coloris et tailles pour l'OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, montures rectangulaires en acétate, fabricant de montures optiques personnalisées, montures en acétate marque privée ODM, usine de lunettes en acétate, fournisseur OEM de montures rectangulaires, développement de montures rectangulaires"
 ---
 
 ## Caractéristiques

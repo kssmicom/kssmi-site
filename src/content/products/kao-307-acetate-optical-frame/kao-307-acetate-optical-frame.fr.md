@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Montures optiques en acétate transparent | Usine B2B"
-seoDescription: "Montures acétate Mazzucchelli transparent, branches polies main et charnières rivetées à 7 charnons. Logos et coloris sur mesure OEM/ODM ; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate transparent, branches OEM en acétate polies à la main, montures en acétate Mazzucchelli sur mesure en Chine, montures optiques en marque propre pour boutiques, lunettes en acétate écaille en gros, montures optiques avec logo en relief personnalisé, montures optiques ODM aux coloris personnalisés, fabrication de lunettes de créateur"
+seoTitle: "Fabricant OEM de montures optiques rondes en acétate | KAO-307"
+seoDescription: "Montures optiques rondes de petite taille en acétate Mazzucchelli écaille, cercle fin. Adaptez couleurs et dimensions pour votre ligne en marque propre ; 300 paires/modèle."
+seoKeywords: "montures optiques rondes en acétate, fabricant de lunettes sur mesure, montures optiques OEM ODM, lunettes en acétate en marque propre, montures en acétate Mazzucchelli, montures rondes de petite taille, fabricant de montures en acétate sur mesure"
 ---
 
 ## Caractéristiques

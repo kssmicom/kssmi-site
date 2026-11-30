@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Logam Rimless Fesyen KRS-208 | Pembekal Pemborong"
-seoDescription: "Bekerjasama dengan pengeluar terkemuka China untuk cermin mata hitam logam rimless KRS-208. Menawarkan penyesuaian OEM/ODM premium og 300 MOQ untuk jenama B2B global."
-seoKeywords: "pengeluar cermin mata hitam rimless, cermin mata hitam logam tersuai OEM, pemborong cermin mata rimless China, kilang cermin mata mewah, bingkai logam label peribadi, pembekal cermin mata ODM, cermin mata rimless kualiti eksport, pengeluar cermin mata B2B"
+seoTitle: "Pengeluar cermin mata hitam logam tanpa bingkai OEM/ODM tersuai | KRS-208"
+seoDescription: "Cermin mata hitam tanpa bingkai segi empat tepat lembut, logam premium dengan kanta nilon, ODM label peribadi dan kanta berperingkat tersuai, minimum 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam tanpa bingkai logam, cermin mata hitam logam tersuai OEM, pengeluar cermin mata hitam label peribadi, pembekal ODM cermin mata tanpa bingkai, pengeluar cermin mata hitam kanta nilon, pembangunan kanta berperingkat, kilang cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

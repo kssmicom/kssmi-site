@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole di Lusso in Fibra di Carbonio KSS-012 | Produttore OEM"
-seoDescription: "Collabora con un produttore cinese leader per gli occhiali da sole di lusso in fibra di carbonio KSS-012. Occhiali in carbonio di grado aerospaziale CNC con servizi OEM/ODM e MOQ 200."
-seoKeywords: "produttore occhiali da sole in fibra di carbonio, montature in carbonio personalizzate, OEM occhiali di lusso Cina, occhiali da sole in fibra di carbonio all'ingrosso, occhiali in carbonio lavorati a CNC, occhiali da sole di lusso private label, montature ad alto rapporto resistenza-peso, occhiali in carbonio aerospaziale premium"
+seoTitle: "Fabbrica di occhiali da sole flat-top in fibra di carbonio private label | KSS-012"
+seoDescription: "Occhiali da sole flat-top in fibra di carbonio con bordo superiore marcato e lenti in nylon; sviluppa trama e tinta lenti per il private label; lotto minimo 200 paia/modello."
+seoKeywords: "occhiali da sole flat-top in fibra di carbonio, produttore di occhiali da sole flat-top su misura, fabbrica di occhiali da sole in carbonio con fronte alta, occhiali da sole con lenti in nylon ODM, occhiali da sole flat-top private label, sviluppo di occhiali in fibra di carbonio OEM ODM, occhiali da sole in carbonio con fronte alta e profonda"
 ---
 
 ## Caratteristiche

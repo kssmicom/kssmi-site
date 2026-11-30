@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Frame Optik Asetat Unisex | Pabrik Grosir"
-seoDescription: "Luncurake frame optik asetat Mazzucchelli unisex ireng, abang utawa ijo nganggo engsel keling 5 ruas. Werna lan logo timbul OEM/ODM; 300 pasang/model."
-seoKeywords: "produsen frame optik asetat unisex, frame asetat Mazzucchelli OEM ireng, kacamata optik kanthi werna pesenan ing China, frame optik label pribadi kanggo butik, grosir frame asetat abang lan ijo, frame optik nganggo logo timbul pesenan, kacamata asetat nganggo engsel akeh ruas, pemasok frame kanggo jaringan optik mewah"
+seoTitle: "Produsen Frame Kacamata Asetat Kandel Pesenan | KAO-158"
+seoDescription: "Bingkai optik persegi dawa pinggir kandel saka asetat Mazzucchelli semi bening. Atur proporsi ngarep sing kandel kanggo produksi OEM label pribadi; 300 pasang/model."
+seoKeywords: "frame kacamata asetat rim kandel, produsen kacamata pesenan, frame optik OEM ODM, kacamata asetat merek dhewe, frame asetat Mazzucchelli, frame persegi panjang rim kandel, produsen frame asetat pesenan"
 ---
 
 ## Fitur

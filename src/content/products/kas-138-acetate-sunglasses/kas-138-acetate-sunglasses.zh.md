@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 奢华时尚板材太阳镜 | 定制制造商"
-seoDescription: "使用 KAS-138 奢华板材太阳镜提升您的品牌。优质马祖凯利镜框，起订量 300 件。现提供中国 OEM/ODM 全方位定制支持。"
-seoKeywords: "板材太阳镜制造商, 定制 OEM 太阳镜, 奢华私有品牌眼镜, 中国马祖凯利板材工厂, 中性时尚太阳镜供应商, 定制眼镜生产, 批发奢华板材镜框, 中国定制太阳镜"
+seoTitle: "定制细框椭圆太阳镜制造商 | KAS-138"
+seoDescription: "细框椭圆太阳镜，前框采用组合结构，镜腿采用Mazzucchelli（马祖凯利）板材。按自有品牌订单需求选定尼龙镜片；300付/款起订。"
+seoKeywords: "椭圆太阳镜制造商, 定制细框太阳镜OEM, Mazzucchelli板材镜腿太阳镜工厂, 自有品牌椭圆太阳镜, 太阳镜供应商, OEM太阳镜制造商, 定制椭圆太阳镜"
 ---
 
 ## 特点

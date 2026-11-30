@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-133 Luxury Trendy Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premier China acetate factory for the KAS-133 Luxury Trendy Sunglasses. Offering full OEM/ODM customization with 300 MOQ for global designers."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, trendy unisex sunglasses supplier, bespoke eyewear production, China eyewear manufacturing"
+seoTitle: "Private Label Slim Rectangular Acetate Sunglasses Factory | KAS-133"
+seoDescription: "Slim rectangular Mazzucchelli acetate sunglasses developed for OEM private-label lines, with custom nylon lens selection and a 300 pairs/model minimum."
+seoKeywords: "slim acetate sunglasses manufacturer, custom rectangular sunglasses OEM, private label acetate sunglasses, Mazzucchelli acetate sunglasses factory, slim sunglasses supplier, OEM acetate sunglasses production, custom sunglasses manufacturer"
 ---
 
 ## Technical Features

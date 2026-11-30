@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Luxury Titanium Sunglasses | Premium Production Partner"
-seoDescription: "Elevate your brand with ultra-lightweight titanium sunglasses featuring tenacious nylon lenses. Full OEM/ODM bespoke customization available with a 300 MOQ."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM sunglasses, premium private label eyewear, wholesale titanium frames, Chinese luxury eyewear factory, bespoke sunglasses supplier, premium eyewear production, customizable titanium sunglasses"
+seoTitle: "Custom Brow-Bar Titanium Sunglasses OEM Manufacturer | KJS-012"
+seoDescription: "Rectangular titanium sunglasses with a wide textured brow bar in gunmetal or silver; develop the bar width and lens proportions for OEM; from 300 pairs/model."
+seoKeywords: "rectangular brow-bar titanium sunglasses, brow-bar sunglasses manufacturer, private label brow-bar sunglasses OEM, brow-bar sunglass development, nylon lens titanium sunglasses factory, titanium brow-bar frame sourcing, OEM titanium eyewear manufacturing"
 ---
 
 ## Technical Features

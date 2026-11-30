@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Luxus-Titan-Sonnenbrillen | Großhandel Custom Supplier"
-seoDescription: "Erweitern Sie Ihr Luxus-Portfolio mit unseren Premium-Titan-Sonnenbrillen. Wir bieten maßgeschneiderte OEM/ODM-Fertigung mit einem flexiblen MOQ von 300 für globale B2B-Marken."
-seoKeywords: "Hersteller von Titan-Sonnenbrillen, individuelle OEM-Brillen, Luxus-Sonnenbrillen mit Private Label, Großhandel für Titanrahmen, chinesische Fabrik für maßgeschneiderte Brillen, Lieferant von Premium-Sonnenbrillen, anpassbare Sonnenbrillenproduktion, Luxus-Brillenherstellung in China"
+seoTitle: "OEM-Fabrik für rahmenlose geometrische Titan-Sonnenbrillen nach Maß | KJS-010"
+seoDescription: "Rahmenlose Titan-Sonnenbrillen mit eckigen Linsen in Blau- oder Violettverlauf; wir passen Geometrie und Farbkombination fürs Private Label an, mindestens 300 Paar/Modell."
+seoKeywords: "rahmenlose Titan-Sonnenbrillen, Hersteller rahmenloser geometrischer Sonnenbrillen, OEM-Fabrik für kundenspezifische rahmenlose Sonnenbrillen, Entwicklung des Glasdesigns rahmenloser Sonnenbrillen, Lieferant rahmenloser Sonnenbrillen mit Nylonlinsen, Beschaffung rahmenloser Titanfassungen, OEM-Fertigung rahmenloser Sonnenbrillen"
 ---
 
 ## Eigenschaften

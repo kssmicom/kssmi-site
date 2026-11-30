@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Retro Lüks Asetat Optik Çerçeveler | Tedarikçi"
-seoDescription: "Lüks gözlük portföyünüzü özelleştirilebilir Mazzucchelli asetat optik çerçevelerle zenginleştirin. 300 MOQ ile uzman OEM/ODM üretimi sunuyoruz."
-seoKeywords: "asetat optik çerçeve üreticisi, özel oem gözlük fabrikası, lüks özel marka gözlük, toptan premium asetat çerçeve, özel tasarım gözlük üretimi"
+seoTitle: "Özel Anahtar Deliği Köprülü Yuvarlak Asetat Çerçeve OEM Fabrikası | KAO-338"
+seoDescription: "Anahtar deliği köprülü ve havana halkalı geniş yuvarlak asetat çerçeveler. Ölçü ve renkleri özel etiket için uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, özel üretim anahtar deliği köprülü yuvarlak asetat çerçeve, yuvarlak asetat optik çerçeve OEM, özel etiket için ODM çerçeve, havana asetat çerçeve tedarikçisi, asetat çerçeve ölçü özelleştirme, anahtar deliği köprülü yuvarlak gözlük geliştirme fabrikası"
 ---
 
 ## Özellikler

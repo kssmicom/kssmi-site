@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-210 Occhiali da Sole Luxury Rimless in Metallo | Fornitore all'Ingrosso"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole rimless KRS-210 personalizzabili. Servizio OEM/ODM completo, ottica in nylon premium e MOQ ridotto di 300 pezzi per modello."
-seoKeywords: "produttore occhiali da sole metallo rimless, occhiali rimless ingrosso, produzione occhiali personalizzati, fabbrica occhiali Cina, occhiali lusso private label, fornitore montature metallo su misura, occhiali da sole rimless OEM, produzione occhiali Cina"
+seoTitle: "Fabbrica Occhiali da Sole in Metallo Quadrati Senza Montatura Private Label | KRS-210"
+seoDescription: "Occhiali da sole quadrati senza montatura, aste in metallo sottili e lenti in nylon sfumate; sviluppiamo tinta e calzata per il private label, 300 paia/modello."
+seoKeywords: "occhiali da sole quadrati senza montatura su misura, fabbrica occhiali da sole quadrati in metallo, occhiali da sole quadrati private label, occhiali con aste sottili in metallo, occhiali da sole con lenti in nylon sfumate, produttore occhiali da sole OEM ODM, fornitore occhiali da sole quadrati in metallo su misura"
 ---
 
 ## Caratteristiche

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-202 Luxury Fashion Rimless Metal Sunglasses | OEM Factory"
-seoDescription: "Source KRS-202 luxury rimless metal sunglasses from a leading Chinese OEM manufacturer. Premium nylon lenses and durable hinges with 300 MOQ. Contact us for ODM."
-seoKeywords: "rimless metal sunglasses manufacturer, luxury fashion eyewear wholesale, custom OEM sunglasses China, private label sunglasses supplier, unisex rimless eyewear factory, high-end sunglasses ODM, premium metal frame sunglasses, export-quality eyewear wholesale"
+seoTitle: "Custom Flat-Top Rimless Metal Sunglasses Manufacturer | KRS-202"
+seoDescription: "Flat-top rectangular rimless sunglasses built in premium metal with nylon gradient lenses, adapted through private-label ODM design work; 300 pairs/model."
+seoKeywords: "rectangular rimless sunglasses manufacturer, custom metal sunglasses OEM, private label sunglasses factory, rimless eyewear ODM supplier, nylon lens sunglasses manufacturer, sunglasses design development, custom sunglasses manufacturer"
 ---
 
 ## Technical Features

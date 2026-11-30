@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Moda Trendi Asetat Güneş Gözlüğü | Özel Tedarikçi"
-seoDescription: "Tam OEM/ODM özelleştirmesi için mevcut birinci sınıf Mazzucchelli, JIMEI, JINYU asetat güneş gözlükleri. Özel çerçeve boyutları, renk yolları ve logo seçenekleri. Model başına 300 MOQ."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM asetat gözlük, özel etiketli güneş gözlüğü tedarikçisi, toptan asetat çerçeveler Çin, moda güneş gözlüğü ODM fabrikası, ısmarlama güneş gözlüğü özelleştirme, Çinli asetat gözlük üreticisi, butik markalar için premium güneş gözlüğü"
+seoTitle: "Özel üretim Mazzucchelli asetat dikdörtgen güneş gözlüğü OEM fabrikası | KAS-510"
+seoDescription: "Mazzucchelli, JIMEI veya JINYU asetatlı, naylon lensli dikdörtgen güneş gözlükleri. Düz çerçeve ve havana tonlarını uyarlıyoruz. MOQ 300 çift/model."
+seoKeywords: "Mazzucchelli dikdörtgen asetat güneş gözlüğü, dikdörtgen asetat güneş gözlüğü üreticisi, özel üretim asetat güneş gözlüğü OEM, özel etiket dikdörtgen güneş gözlüğü geliştirme, naylon lensli asetat güneş gözlüğü tedarikçisi, asetat güneş gözlüğü ODM üretimi, dikdörtgen asetat güneş gözlüğü tedariki"
 ---
 
 ## Özellikler

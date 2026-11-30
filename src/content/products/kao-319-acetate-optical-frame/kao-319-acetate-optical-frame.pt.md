@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Acetato Retrô Clássico KAO-319 | Fábrica Customizada"
-seoDescription: "Armações ópticas em acetato Mazzucchelli de alta qualidade com dobradiças de rebite 4+3 barrel. Personalização OEM/ODM completa para casas de moda de luxo e designers com MOQ 300."
-seoKeywords: "armações ópticas de acetato Mazzucchelli, fabricante de óculos personalizados, óculos de marca própria, produção de óculos na China, armações personalizáveis, armações ópticas OEM, designers de óculos independentes, óculos de acetato sob medida"
+seoTitle: "Fabricante de armações panto de acetato personalizadas | KAO-319"
+seoDescription: "Armações ópticas panto redondas em acetato Mazzucchelli, JIMEI ou JINYU; adaptação de cores e medidas para fabricação em marca própria, 300 pares/modelo."
+seoKeywords: "armações ópticas de acetato Mazzucchelli, fabricante de armações panto de acetato, armações de grau panto personalizadas OEM, armações ópticas de acetato de marca própria, fábrica de armações panto de acetato, medidas personalizadas para armações de acetato, fornecedor ODM de óculos de acetato"
 ---
 
 ## Características

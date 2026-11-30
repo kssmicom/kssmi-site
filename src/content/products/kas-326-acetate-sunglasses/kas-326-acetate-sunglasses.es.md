@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato con Remaches Clásicos KAS-326 | Proveedor al por Mayor"
-seoDescription: "Adquiera gafas de sol de acetato con remaches clásicos personalizadas de una fábrica OEM/ODM líder. Monturas Mazzucchelli de alta calidad con MOQ de 300 y soporte de personalización completo."
-seoKeywords: "gafas de sol de acetato personalizadas, venta de gafas de acetato al por mayor, fabricante de gafas de sol de marca propia, fábrica de gafas personalizada de China, OEM de gafas de sol premium, gafas de sol con remaches personalizables, producción de gafas de diseño a medida"
+seoTitle: "Fábrica de Gafas de Sol Redondas de Acetato Marca Privada | KAS-326"
+seoDescription: "Gafas de sol redondas de acetato Mazzucchelli, desarrolladas para marca privada con un tinte de lente de nailon elegido para su paleta, desde 300 pares/modelo."
+seoKeywords: "gafas de sol redondas de acetato Mazzucchelli, gafas de sol de acetato redondas personalizadas, gafas de sol redondas marca privada, fabricante OEM de gafas de sol redondas, tintes de lente de nailon personalizados, fábrica de gafas de acetato, desarrollo de gafas de sol de marca propia"
 ---
 
 ## Características

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-108 Occhiali da Sole in Acetato Vintage Audace | Produttore su Misura"
-seoDescription: "Eleva il tuo portfolio private label con gli occhiali da sole in acetato vintage KAS-108 personalizzabili. Montature Mazzucchelli premium, MOQ 300 e supporto OEM/ODM completo."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali private label premium, montature in acetato all'ingrosso, fabbrica occhiali cinese, occhiali da sole vintage OEM, occhiali in acetato personalizzabili, partner produzione occhiali lusso"
+seoTitle: "Produttore private label di occhiali da sole quadrati in acetato | KAS-108"
+seoDescription: "Occhiali da sole quadrati ampi in acetato Mazzucchelli con angoli esterni a gradini color oliva traslucido; adattamento del telaio ODM e scelta lenti in nylon, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole quadrati in acetato OEM, occhiali da sole in acetato private label, fornitore di occhiali in acetato traslucido, fabbrica di occhiali da sole OEM, produttore di occhiali in acetato su misura, sviluppo ODM di occhiali da sole"
 ---
 
 ## Caratteristiche

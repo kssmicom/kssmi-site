@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Luxury Retro Acetate Optical Frames | Wholesale Supplier"
-seoDescription: "Elevate your brand with KAO-321 customizable luxury acetate optical frames. Features 4+3 barrel rivet hinges, 300 MOQ, and professional OEM/ODM production."
-seoKeywords: "acetate optical frames manufacturer, custom eyewear factory China, wholesale luxury frames, OEM optical frame supplier, customizable acetate eyewear, China eyewear production, boutique fashion brand supplier, private label optical frames"
+seoTitle: "Private Label Round Acetate Spectacle Frames OEM Factory | KAO-321"
+seoDescription: "Deep green round acetate frames with thicker rims in Mazzucchelli acetate. Adapt the colourway and fit dimensions for private label orders; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom round acetate frames OEM, deep green acetate eyewear factory, private label spectacle frames ODM, thick rim acetate optical frames supplier, custom acetate colourway development, acetate optical frame manufacturing"
 ---
 
 ## Technical Features

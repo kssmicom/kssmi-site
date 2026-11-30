@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Kính mát Axetat-Kim loại cao cấp | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát kết hợp axetat và kim loại sang trọng có thể tùy chỉnh. Chúng tôi cung cấp sản xuất theo yêu cầu OEM & ODM đầy đủ với MOQ 300."
-seoKeywords: "kính mát axetat kim loại cao cấp, nhà sản xuất kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng cao cấp, gọng kính thời trang boutique bán sỉ, nhà máy kính mắt theo yêu cầu Trung Quốc, kính mát hybrid có thể tùy chỉnh, sản xuất kính mát Trung Quốc"
+seoTitle: "Nhà sản xuất OEM kính mát tròn axetat đồi mồi và kim loại | KMS-117"
+seoDescription: "Viền tròn axetat đồi mồi trên cầu và càng kim loại mảnh; phát triển lựa chọn tròng AC hoặc nylon cho nhãn hiệu riêng, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát tròn axetat theo yêu cầu, kính mát axetat cầu kim loại, nhà máy kính mát axetat đồi mồi, nhà cung cấp kính mát nhãn hiệu riêng, kính mát kim loại OEM/ODM, nhà sản xuất kính mát tròng nylon, kính mát axetat kim loại theo yêu cầu"
 ---
 
 ## Đặc điểm

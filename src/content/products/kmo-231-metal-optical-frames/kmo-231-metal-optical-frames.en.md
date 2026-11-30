@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-231 Classic Luxury Metal Optical Frames | Custom Factory"
-seoDescription: "Partner with a leading factory for KMO-231 metal optical frames. Premium ion-plated metal with 2+1 barrel hinges. 300 MOQ for full bespoke OEM/ODM production!"
-seoKeywords: "metal optical frames manufacturer, custom OEM optical frames, Chinese eyewear factory, luxury bespoke eyewear production, private label metal frames wholesale, customizable metal eyewear supplier, China metal optical frames supplier, independent designer eyewear OEM"
+seoTitle: "Custom Rimless Metal Optical Frames OEM Factory | KMO-231"
+seoDescription: "Rimless metal optical frames in glossy gold with a flat, light temple profile. Adapt the lens shape and finish for OEM or ODM, MOQ 300 pairs/model."
+seoKeywords: "rimless metal optical frames, custom rimless frames manufacturer, private label optical frames, OEM ODM optical frames, rimless eyeglass frames supplier, custom eyewear manufacturer, gold metal optical frames factory"
 ---
 
 ## Technical Features

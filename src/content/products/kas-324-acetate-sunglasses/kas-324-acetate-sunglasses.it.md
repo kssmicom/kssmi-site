@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole KAS-324 in Acetato Unisex | Produttore su Misura"
-seoDescription: "Collabora con un produttore leader per occhiali da sole KAS-324 in acetato. Montature Mazzucchelli ad alta vibrazione con MOQ di 300 per boutique di designer indipendenti."
-seoKeywords: "occhiali da sole in acetato premium, occhiali moda in acetato, produttore OEM occhiali, fabbrica occhiali Cina, marchi occhiali lusso, montature in acetato all'ingrosso, produzione occhiali da sole personalizzabili, produttore occhiali su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole quadrati in acetato Mazzucchelli | KAS-324"
+seoDescription: "Occhiali da sole quadrati e massicci in acetato Mazzucchelli, pronti per la produzione private label con tonalità abbinata sulla montatura; 300 paia/modello."
+seoKeywords: "occhiali da sole quadrati in acetato Mazzucchelli, occhiali da sole in acetato quadrati su misura, occhiali da sole private label in acetato, fabbrica OEM di occhiali da sole quadrati, lenti da sole in nylon su misura, fornitore di occhialeria in acetato, tonalità acetato su misura"
 ---
 
 ## Caratteristiche

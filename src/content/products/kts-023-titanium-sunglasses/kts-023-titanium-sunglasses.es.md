@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Lujo KTS-023 de Titanio | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder de gafas de sol de titanio KTS-023 de lujo. Especializados en producción OEM/ODM de alta gama para marcas globales con MOQ 300."
-seoKeywords: "fabricante gafas titanio, gafas OEM a medida, monturas lujo marca propia, gafas diseñador titanio, fábrica gafas China, gafas titanio al por mayor, producción gafas personalizadas, proveedor gafas premium"
+seoTitle: "Fabricante de gafas de sol geométricas de titanio a medida | KTS-023"
+seoDescription: "Gafas de sol geométricas de titanio con montura fina de cerco completo. El desarrollo OEM y de marca privada cubre acabado metálico y colores; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol geométricas de titanio a medida, proveedor de gafas de sol de marca privada, fábrica de gafas de sol OEM ODM, gafas de titanio de cerco completo, desarrollo de gafas de sol metálicas a medida, proveedor de gafas de sol de titanio"
 ---
 
 ## Características

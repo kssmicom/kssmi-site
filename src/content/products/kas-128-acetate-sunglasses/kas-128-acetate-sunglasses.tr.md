@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Benzersiz Cesur Lüks Asetat Gözlük | Özel Fabrika"
-seoDescription: "Özel markalı portföyünüzü cesur uniseks asetat güneş gözlüğü KAS-128 ile yükseltin. Mazzucchelli asetat ve 300 MOQ. Tam OEM/ODM özelleştirme."
-seoKeywords: "premium asetat güneş gözlüğü üreticisi, KAS-128 özel OEM gözlük, lüks özel marka güneş gözlüğü, toptan asetat çerçeveler Çin, ısmarlama moda gözlük üretimi, Mazzucchelli asetat gözlük tedarikçisi, Çin gözlük fabrikası OEM, özelleştirilebilir uniseks güneş gözlüğü"
+seoTitle: "Özel üretim pahlı dikdörtgen asetat güneş gözlüğü üreticisi | KAS-128"
+seoDescription: "Mazzucchelli asetattan kalın çerçeveli pahlı dikdörtgen güneş gözlükleri; ODM kapsamında çerçeve renkleri naylon lens tonlarıyla eşleştirilir. 300 çift/model."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü, pahlı dikdörtgen asetat güneş gözlüğü, iddialı dikdörtgen asetat güneş gözlüğü üreticisi, özel asetat güneş gözlüğü fabrikası, özel etiket asetat güneş gözlüğü ODM, asetat ve naylon lens renk eşleştirme, ODM asetat güneş gözlüğü geliştirme"
 ---
 
 ## Özellikler

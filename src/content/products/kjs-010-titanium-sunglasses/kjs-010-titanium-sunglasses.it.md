@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Occhiali da Sole in Titanio di Lusso | Fornitore all'Ingrosso Personalizzato"
-seoDescription: "Migliora il tuo portafoglio di lusso con i nostri occhiali da sole in titanio premium. Offriamo produzione OEM/ODM su misura con un MOQ flessibile di 300 pezzi per marchi B2B globali."
-seoKeywords: "produttore di occhiali da sole in titanio, occhiali OEM personalizzati, occhiali da sole di lusso a marchio privato, montature in titanio all'ingrosso, fabbrica cinese di occhiali su misura, fornitore di occhiali da sole premium, produzione di occhiali da sole personalizzabili, produzione di occhiali di lusso in Cina"
+seoTitle: "Fabbrica OEM di occhiali da sole geometrici senza montatura in titanio su misura | KJS-010"
+seoDescription: "Occhiali da sole senza montatura in titanio con lenti angolari blu o viola sfumate; adattiamo geometria e colori per il private label, ordine minimo 300 paia/modello."
+seoKeywords: "occhiali da sole in titanio senza montatura, produttore di occhiali da sole geometrici senza montatura, fabbrica OEM di occhiali da sole senza montatura su misura, sviluppo del design delle lenti per occhiali da sole senza montatura, fornitore di occhiali da sole senza montatura con lenti in nylon, fornitura di occhiali da sole in titanio senza montatura, produzione OEM di occhiali senza montatura"
 ---
 
 ## Caratteristiche

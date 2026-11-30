@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-328 Frame Optik Asetat Retro Unisex | Supplier Grosir"
-seoDescription: "Frame optik asetat Mazzucchelli premium dengan engsel kustom 3+2. Manfaatake layanan grosir OEM/ODM kita kanggo ngatur merek kacamata sampeyan. MOQ 300 pcs."
-seoKeywords: "pabrikan frame optik asetat, pabrik kacamata OEM kustom, kacamata label pribadi mewah, frame optik asetat grosir, produksi kacamata kustom China, supplier frame optik premium, kacamata asetat sing bisa dikustomisasi, desainer kacamata independen OEM"
+seoTitle: "Produsen OEM frame optik persegi panjang asetat | KAO-328"
+seoDescription: "Frame optik persegi panjang saka asetat Mazzucchelli kanthi garis dhuwur lurus. Selarasake warna ireng lan biru sarta jembaré frame liwat OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik persegi panjang asetat, pemasok frame asetat Mazzucchelli, produsen frame persegi panjang miturut pesenan, frame asetat label pribadi ODM, frame asetat ireng lan biru, pabrik frame optik asetat, pangembangan frame persegi panjang"
 ---
 
 ## Fitur

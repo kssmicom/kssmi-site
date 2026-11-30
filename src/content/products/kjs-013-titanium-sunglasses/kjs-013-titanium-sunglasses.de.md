@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Luxus-Titan-Sonnenbrillen | Maßgeschneiderter OEM-Hersteller"
-seoDescription: "Suchen Sie maßgeschneiderte Luxusbrillen? Unsere Premium-Titan-Sonnenbrillen verfügen über Ionenbeschichtung und Nylongläser. Volle OEM/ODM-Individualisierung ab 300 Stk."
-seoKeywords: "Titan-Sonnenbrillen-Hersteller, maßgeschneiderte OEM Luxus-Sonnenbrillen, maßgeschneiderte Titan-Brillenfabrik, Premium-Sonnenbrillen Lieferant, Eigenmarken-Titanrahmen, anpassbare Sonnenbrillen-Produktion, High-End-Brillen Großhandel"
+seoTitle: "Hersteller individueller Doppelsteg-Titan-Sonnenbrillen | KJS-013"
+seoDescription: "Eckige Titanfassung mit Doppelsteg und Ionenbeschichtung. Passen Sie Design oder Oberfläche im OEM/ODM an, auch als Private Label, ab 300 Paar/Modell."
+seoKeywords: "Titan-Sonnenbrillen Hersteller, individuelle Sonnenbrillen mit Doppelsteg, Titan-Sonnenbrillen als Private Label, OEM/ODM Sonnenbrillen Fabrik, eckige Titan-Brillenfassungen, Entwicklung individueller Luxus-Sonnenbrillen, Titan-Brillen Fertigung"
 ---
 
 ## Eigenschaften

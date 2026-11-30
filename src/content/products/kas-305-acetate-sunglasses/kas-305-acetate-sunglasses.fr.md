@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Acétate Classique Rétro KAS-305 | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec les lunettes de soleil en acétate classique rétro KAS-305 personnalisables. Acétate Mazzucchelli premium, MOQ 300 et support OEM/ODM."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées, montures acétate Mazzucchelli en gros, production lunettes Chine, lunettes de soleil de marque propre luxe, lunettes acétate personnalisables, usine chinoise lunettes sur mesure, fabricant lunettes de soleil sur mesure"
+seoTitle: "Usine OEM de lunettes de soleil œil-de-chat en acétate pour marque propre | KAS-305"
+seoDescription: "Lunettes de soleil œil-de-chat en acétate Mazzucchelli aux coins extérieurs relevés. Développez la silhouette rétro et la teinte des verres pour votre marque ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil œil-de-chat en acétate sur mesure, lunettes de soleil œil-de-chat en acétate OEM ODM, lunettes de soleil œil-de-chat en acétate marque privée, usine de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil œil-de-chat en acétate, lunettes de soleil œil-de-chat à verres nylon OEM, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

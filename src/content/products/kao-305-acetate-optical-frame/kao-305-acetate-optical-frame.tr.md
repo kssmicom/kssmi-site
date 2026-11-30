@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-305 Zeytin Rengi Asetat Optik Çerçeveler | Toptan Tedarikçi"
-seoDescription: "Butik markalar için zeytin rengi Mazzucchelli asetat çerçeveler 7 boğumlu menteşeler sunar. OEM/ODM özel ölçüler ve baskı logolar 300 çift/modelden başlar."
-seoKeywords: "zeytin rengi asetat optik çerçeve üreticisi, havana renkli OEM optik çerçeveler, özel baskı logolu gözlükler, Çin Mazzucchelli asetat çerçeve tedarikçisi, butik markalar için özel markalı çerçeveler, çizgili asetat optik çerçeve toptan satışı, özel ölçülü ODM optik çerçeveler, optik zincirleri için özel üretim gözlükler"
+seoTitle: "Mazzucchelli Cat-Eye Asetat Çerçeve OEM Üreticisi | KAO-305"
+seoDescription: "Zeytin renkli Mazzucchelli asetattan küçük cat-eye optik çerçeveler, ince üst hat. Kendi özel marka seriniz için renkleri ve ölçüleri uyarlayın; 300 çift/model."
+seoKeywords: "cat-eye asetat çerçeve üreticisi, siparişe özel gözlük üreticisi, Mazzucchelli asetat çerçeveler, zeytin renkli asetat optik çerçeveler, özel markalı asetat gözlükler, OEM ODM optik çerçeveler, ince cat-eye gözlükler"
 ---
 
 ## Özellikler

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Gentian Karbon Mewah KSS-031 | Kilang OEM Borong"
-seoDescription: "KSS-031: Cermin mata hitam gentian karbon gred aeroangkasa premium yang menampilkan ketepatan CNC & engsel 2+1 tong. Perkhidmatan pakar OEM/ODM. MOQ 200."
-seoKeywords: "pengilang cermin mata hitam gentian karbon, cermin mata hitam OEM tersuai China, bingkai gentian karbon borong, pembekal kacamata label peribadi, kilang borong cermin mata hitam mewah, kacamata gentian karbon CNC, pengilang cermin mata hitam B2B, OEM kacamata kualiti eksport"
+seoTitle: "Kilang OEM Cermin Mata Hitam Bulat Jambatan Berganda Gentian Karbon tersuai | KSS-031"
+seoDescription: "Cermin mata hitam bulat daripada gentian karbon dengan jambatan berganda; bangunkan kemasan tenunan dan padanan untuk projek ODM, pengeluaran dari 200 pasang/model."
+seoKeywords: "cermin mata hitam bulat jambatan berganda gentian karbon tersuai, cermin mata hitam bulat jambatan berganda gentian karbon, pengeluar cermin mata hitam gentian karbon, cermin mata hitam gentian karbon label peribadi, pembangunan cermin mata hitam gentian karbon OEM/ODM, kilang OEM cermin mata hitam jambatan berganda, pembekal cermin mata gentian karbon tersuai"
 ---
 
 ## Ciri-ciri Utama

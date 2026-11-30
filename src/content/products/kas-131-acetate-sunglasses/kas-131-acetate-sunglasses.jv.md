@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Kacamata Hitam Asetat Mewah Sporty | Mitra Produksi"
-seoDescription: "Mitra karo produsen kustom terkemuka kanggo kacamata hitam asetat mewah sporty. Frame Mazzucchelli kualitas dhuwur kanthi 300 MOQ lan dhukungan OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, produsen kacamata kustom, kacamata private label mewah, pabrik frame asetat China, grosir kacamata desainer, produksi kacamata hitam pesenan, pemasok kacamata China"
+seoTitle: "Produsen kacamata hitam asetat persegi dawa desain kandel miturut pesenan | KAS-131"
+seoDescription: "Kacamata hitam asetat Mazzucchelli persegi panjang sing gagah, dikembangake kanggo label pribadi, kanthi pilihan lensa nilon lan minimal 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat, kacamata hitam persegi panjang kustom, kacamata hitam asetat Mazzucchelli, produsen kacamata hitam label pribadi, pabrik kacamata hitam asetat OEM, pemasok kacamata hitam asetat persegi panjang, pangembangan kacamata hitam kustom"
 ---
 
 ## Fitur

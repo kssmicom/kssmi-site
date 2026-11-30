@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Fesyen Mewah KMO-256 | Pengilang Berpesan"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai hibrid asetat-logam KMO-256. Penyaduran ion premium, MOQ 300, dan penyesuaian OEM/ODM sepenuhnya dari kilang China."
-seoKeywords: "bingkai hibrid logam asetat, pengilang bingkai optik tersuai, cermin mata label peribadi mewah, borong bingkai cermin mata logam, kilang cermin mata China"
+seoTitle: "Pengilang Bingkai Optik Bulat Asetat dan Logam Tersuai | KMO-256"
+seoDescription: "Bingkai hadapan bulat asetat dipadankan dengan tangkai logam bersalut ion; kedua-dua warna dan kemasan logam boleh diubah suai untuk label peribadi anda. 300 pasang/model."
+seoKeywords: "bingkai optik bulat asetat tersuai, pengilang bingkai asetat tangkai logam, kilang bingkai optik bersalut ion, bingkai optik label peribadi, cermin mata campuran asetat dan logam, pembekal bingkai cermin mata OEM/ODM, bingkai optik logam tersuai"
 ---
 
 ## Ciri-ciri Utama

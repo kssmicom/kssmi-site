@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-307 Kacamata Hitam Asetat Retro Gaya | Produsen Kustom"
-seoDescription: "Ningkatake merek sampeyan nganggo kacamata hitam asetat premium KAS-307. Frame Mazzucchelli kelas dhuwur, kustomisasi OEM/ODM lengkap, lan 300 MOQ saka produsen utama."
-seoKeywords: "produsen kacamata hitam asetat, kacamata kustom OEM, grosir kacamata hitam asetat Mazzucchelli, pabrik kacamata Cina, produsen kacamata hitam label pribadi, produksi kacamata kustom, supplier kacamata hitam asetat desainer, kacamata premium sing bisa dikustomisasi"
+seoTitle: "Produsen Kacamata Hitam Asetat Bunder Kustom OEM | KAS-307"
+seoDescription: "Kacamata hitam bunder saka asetat Mazzucchelli, dikembangake minangka model ODM label pribadi kanthi rangka ngarep kebak lan gagang asetat, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat bunder, kacamata hitam asetat bunder kustom OEM, pabrik kacamata hitam asetat Mazzucchelli, kacamata hitam bunder label pribadi, pemasok kacamata hitam asetat bunder retro, pangembangan kacamata hitam asetat bunder ODM, produsen kacamata hitam asetat kustom"
 ---
 
 ## Fitur

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "kto-019 Armações Ópticas de Titânio Unisex de Luxo | Fábrica Personalizada"
-seoDescription: "Armações ópticas de titânio unissex premium projetadas para durabilidade e conforto. Nossa fábrica oferece personalização OEM/ODM completa com um MOQ de 300 peças para marcas de luxo."
-seoKeywords: "armações ópticas de titânio, fabricante de óculos personalizados, óculos de luxo marca própria, fábrica de armações de titânio OEM, produção de óculos na China, atacado de armações ópticas, personalização de óculos sob medida, fornecedor de óculos de marca premium"
+seoTitle: "Fabricante de Armações Ópticas Redondas de Titânio Sob Medida | KTO-019"
+seoDescription: "Armações ópticas redondas de titânio com ponte dupla e detalhes coloridos na barra; detalhes e acabamento adaptáveis à marca própria, a partir de 300 pares/modelo."
+seoKeywords: "armações ópticas de titânio sob medida, fabricante de armações redondas de titânio, fábrica de armações de titânio com ponte dupla, armações ópticas de titânio marca própria, fornecedor de armações de titânio OEM/ODM, armações ópticas redondas sob medida, fabricação de óculos de titânio sob medida"
 ---
 
 ## Características

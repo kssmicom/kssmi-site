@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-255 Luxury Fashion Metal Optical Frames | Custom Factory"
-seoDescription: "Partner with a premium custom manufacturer for KMO-255 metal optical frames. Featuring hybrid acetate/metal build and Ion Plating. 300 MOQ for OEM/ODM."
-seoKeywords: "metal optical frames manufacturer, custom OEM eyewear China, luxury private label frames, acetate metal hybrid glasses, wholesale optical frames factory, customizable eyewear production, premium frames for designers, China optical frame supplier"
+seoTitle: "Private Label Geometric Metal Frames Manufacturer | KMO-255"
+seoDescription: "Purple geometric metal optical frames with a glossy gold top bar and acetate detailing. Develop colors and finish under ODM on a 300 pairs/model basis."
+seoKeywords: "geometric metal optical frames, custom acetate metal hybrid frames, private label geometric eyewear manufacturer, OEM ODM metal optical frames, gold top bar metal spectacles, custom metal eyewear supplier, purple metal optical frames factory"
 ---
 
 ## Technical Features

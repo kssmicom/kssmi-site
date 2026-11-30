@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil KAS-344 en Acétate Tendance | Fabricant sur Mesure"
-seoDescription: "Enrichissez votre portefeuille de marque propre avec les lunettes de soleil haut de gamme KAS-344 en acétate Mazzucchelli avec plaquettes en titane. Personnalisation OEM/ODM complète avec un MOQ de 300."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM sur mesure, lunettes de marque propre de luxe, montures en acétate Mazzucchelli, usine de lunettes chinoise, montures en acétate en gros, production de lunettes personnalisables, fabricant de lunettes en Chine"
+seoTitle: "Fabricant OEM de lunettes de soleil aviateur en acétate sur mesure | KAS-344"
+seoDescription: "Lunettes de soleil aviateur en acétate Mazzucchelli à double pont. Développez le porté et les proportions de monture pour une production en marque propre ; 300 paires/modèle."
+seoKeywords: "lunettes de soleil aviateur en acétate Mazzucchelli, lunettes de soleil en acétate aviateur sur mesure, usine de lunettes de soleil aviateur marque privée, fabricant OEM de lunettes de soleil aviateur, fournisseur de verres de soleil en nylon sur mesure, fournisseur de lunettes en acétate, développement du porté des lunettes de soleil en acétate"
 ---
 
 ## Caractéristiques Techniques

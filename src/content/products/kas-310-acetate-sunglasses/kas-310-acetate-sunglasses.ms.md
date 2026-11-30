@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Cermin Mata Hitam Asetat Klasik Trendi | Rakan Pengeluaran"
-seoDescription: "Tingkatkan jenama anda dengan cermin mata hitam asetat Mazzucchelli premium KAS-310. Kami menawarkan penyesuaian OEM/ODM sepenuhnya untuk rumah fesyen mewah dengan MOQ 300 unit."
-seoKeywords: "cermin mata hitam asetat Mazzucchelli, cermin mata hitam asetat tersuai OEM, pengilang kacamata China, kacamata fesyen label peribadi, cermin mata hitam pereka boleh suai, borong kacamata premium, kilang bingkai asetat tempahan"
+seoTitle: "Pengilang OEM cermin mata hitam aviator daripada asetat Mazzucchelli | KAS-310"
+seoDescription: "Cermin mata hitam aviator daripada asetat Mazzucchelli dengan jambatan berganda dan tangkai nipis. Sesuaikan perkadaran bingkai untuk OEM label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat aviator, cermin mata hitam asetat aviator tersuai OEM, pengilang bingkai asetat Mazzucchelli, cermin mata hitam aviator label peribadi, pembekal cermin mata hitam asetat jambatan berganda, reka bentuk cermin mata hitam aviator ODM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

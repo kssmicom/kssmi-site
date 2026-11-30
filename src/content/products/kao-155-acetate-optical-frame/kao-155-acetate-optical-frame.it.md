@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Montature audaci in acetato floreale | OEM/ODM"
-seoDescription: "Montature in acetato Mazzucchelli floreale giallo o verde petrolio con cerniere a 3 snodi e misure 51-18-140 mm. Misure e loghi laser OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature ottiche audaci in acetato floreale, montature ottiche OEM floreali gialle, montature personalizzate in acetato Mazzucchelli verde petrolio in Cina, montature ottiche private label per designer, ingrosso occhiali in acetato floreale, produzione di montature ottiche con logo laser personalizzato, montature in acetato con cerniere articolate, fornitore di occhiali in acetato per catene ottiche"
+seoTitle: "Produttore di montature cat-eye in acetato Mazzucchelli | KAO-155"
+seoDescription: "Montature ottiche cat-eye rialzate con frontale in acetato decorato. Sviluppa la combinazione cromatica e le misure per il private label; 300 paia/modello."
+seoKeywords: "produttore di montature cat-eye in acetato, produttore di occhiali su misura, montature ottiche cat-eye rialzate, occhiali in acetato private label, montature in acetato Mazzucchelli, montature ottiche OEM ODM, montature in acetato decorato"
 ---
 
 ## Caratteristiche

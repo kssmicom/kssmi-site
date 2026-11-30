@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Gọng kính axetat cá tính | Nhà máy OEM/ODM"
-seoDescription: "Xây dựng thương hiệu với gọng kính quang học bằng axetat Mazzucchelli, bản lề 7 chấu và logo tùy chỉnh. OEM/ODM từ bản vẽ 2D đến mẫu; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat cá tính, gọng kính quang học axetat OEM tùy chỉnh, bán buôn kính axetat Mazzucchelli, nhà máy kính axetat Trung Quốc, gọng kính quang học nhãn hiệu riêng cho cửa hàng boutique, sản xuất gọng kính quang học với logo tùy chỉnh, kính axetat bản lề nhiều chấu, làm mẫu gọng kính axetat ODM"
+seoTitle: "Nhà sản xuất gọng kính Mazzucchelli theo yêu cầu | KAO-001"
+seoDescription: "Gọng kính tròn axetat Mazzucchelli với cầu mũi lỗ khóa. Gửi bản vẽ để duyệt CAD và làm mẫu trước khi sản xuất OEM; MOQ 300 cặp/mẫu thiết kế."
+seoKeywords: "nhà sản xuất kính mắt theo yêu cầu, gọng kính Mazzucchelli, nhà sản xuất gọng axetat tròn, gọng kính OEM, gọng kính quang học cầu mũi lỗ khóa, kính axetat thương hiệu riêng, phát triển gọng kính quang học theo yêu cầu, làm mẫu gọng kính axetat"
 ---
 
 ## Đặc Điểm Kỹ Thuật

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Kính mát sợi carbon cổ điển sang trọng | Nhà sản xuất OEM"
-seoDescription: "Hợp tác với nhà sản xuất xuất khẩu hàng đầu Trung Quốc cho kính mát sợi carbon cấp hàng không vũ trụ KSS-028. Chuyên về OEM/ODM để mở rộng thương hiệu nhãn hiệu riêng. MOQ 200."
-seoKeywords: "nhà sản xuất kính mát sợi carbon, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng Trung Quốc, bán buôn gọng kính sợi carbon, nhà cung cấp kính mát sang trọng, kính mát chất lượng xuất khẩu, tùy chỉnh kính mát OEM ODM, nhà máy kính mắt KSS-028"
+seoTitle: "Nhà sản xuất kính mát tròn sợi carbon OEM tùy chỉnh | KSS-028"
+seoDescription: "Kính mát tròn sợi carbon với vân carbon mịn và tròng nylon; đưa bề mặt vân carbon forged hoặc mờ vào sản xuất ODM. Đơn hàng từ 200 cặp/mẫu."
+seoKeywords: "kính mát tròn sợi carbon, nhà sản xuất kính mát tròn tùy chỉnh, kính mát vân carbon mịn, kính mát carbon forged OEM, kính mát tròn nhãn riêng, phát triển kính mát sợi carbon OEM ODM, nhà cung cấp kính mát sợi carbon nhẹ"
 ---
 
 ## Đặc điểm

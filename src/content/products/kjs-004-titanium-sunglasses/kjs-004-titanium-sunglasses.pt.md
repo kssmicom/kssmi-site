@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol KJS-004 de Titânio de Luxo | Fornecedor Premium"
-seoDescription: "Eleve o portfólio da sua marca própria com óculos de sol de titânio de luxo personalizáveis. Com dobradiças 3+2 e eletrodeposição iônica. MOQ de 300."
-seoKeywords: "fabricante óculos de sol de titânio, fábrica óculos luxo personalizados, OEM óculos titânio China, fornecedor óculos de sol sob medida, armações em titânio marca própria, atacado óculos sol luxo China, produção óculos personalizáveis"
+seoTitle: "Fábrica OEM de óculos de sol geométricos de acetato e titânio para marca própria | KJS-004"
+seoDescription: "Óculos de sol geométricos com frente marcante de acetato e hastes de titânio. Produção conforme suas especificações para marca própria ou OEM/ODM; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, fabricante de óculos de sol geométricos de acetato, óculos de sol personalizados de acetato e titânio, fábrica de óculos de design geométrico, óculos de sol de marca própria OEM, fabricante de óculos OEM/ODM, fornecedor de óculos de sol de acetato de luxo"
 ---
 
 ## Características

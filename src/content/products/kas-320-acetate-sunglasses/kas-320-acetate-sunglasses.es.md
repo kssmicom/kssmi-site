@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-320 Gafas de Sol de Acetato Unisex Trendy | Fabricante a Medida"
-seoDescription: "Asóciese con una fábrica líder para las gafas de sol de acetato KAS-320. Con acetato Mazzucchelli premium y bisagras de 4+3 barriles. OEM/ODM completo con MOQ 300. ¡Personalice hoy!"
-seoKeywords: "fabricante gafas de sol acetato, gafas de sol OEM personalizadas, monturas de acetato Mazzucchelli, fábrica gafas china, gafas marca propia lujo, proveedor gafas de sol moda unisex, producción gafas a medida, fabricante gafas premium China"
+seoTitle: "Fabricante de gafas de sol panto de acetato a medida | KAS-320"
+seoDescription: "Gafas de sol panto redondas de acetato Mazzucchelli con doble puente. Especifique lentes de nailon para producción OEM/ODM y marca propia; mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol panto de acetato, fabricante de gafas de sol de acetato a medida, fábrica de gafas de sol de acetato Mazzucchelli, gafas de sol redondas OEM ODM, gafas de sol de acetato marca privada, proveedor de gafas de sol panto a medida, fabricación OEM de gafas de acetato"
 ---
 
 ## Características

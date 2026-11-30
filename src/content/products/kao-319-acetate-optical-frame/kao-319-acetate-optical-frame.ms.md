@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Klasik KAO-319 | Kilang Tersuai"
-seoDescription: "Bingkai optik asetat Mazzucchelli gred tinggi dengan engsel rivet 4+3 barrel. Penyesuaian OEM/ODM penuh untuk rumah fesyen mewah dan pereka dengan MOQ 300."
-seoKeywords: "bingkai optik asetat Mazzucchelli, pengilang kacamata tersuai, kacamata label peribadi, pengeluaran kacamata China, bingkai boleh suai, bingkai optik OEM, pereka kacamata bebas, kacamata asetat tempahan"
+seoTitle: "Pengeluar bingkai optik asetat panto tersuai | KAO-319"
+seoDescription: "Bingkai optik asetat panto bulat daripada asetat Mazzucchelli, JIMEI atau JINYU; sesuaikan warna dan saiz untuk pengeluaran label peribadi, 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli, pengeluar bingkai asetat panto, bingkai cermin mata panto tersuai OEM, bingkai optik asetat label peribadi, kilang bingkai asetat panto, saiz bingkai asetat tersuai, pembekal cermin mata asetat ODM"
 ---
 
 ## Ciri-ciri Utama

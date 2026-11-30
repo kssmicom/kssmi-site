@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate Tendance KAS-312 | Partenaire de Production"
-seoDescription: "Enrichissez votre catalogue de lunettes en marque propre avec les lunettes en acétate tendance KAS-312. Matériau Mazzucchelli premium, MOQ 300 et personnalisation OEM/ODM complète."
-seoKeywords: "fabricant lunettes acétate, lunettes mode personnalisées, usine montures acétate Chine, designers lunettes indépendants, fournisseur lunettes en gros, lunettes acétate personnalisables, production lunettes OEM ODM, usine lunettes premium Chine"
+seoTitle: "Fabricant de lunettes de soleil wayfarer en acétate au style affirmé sur mesure | KAS-312"
+seoDescription: "Lunettes de soleil wayfarer en acétate à monture épaisse en acétate Mazzucchelli, JIMEI ou JINYU. Adaptez les proportions de la face en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil wayfarer en acétate au style affirmé, lunettes de soleil en acétate à monture épaisse sur mesure, lunettes de soleil en acétate Mazzucchelli OEM, usine de lunettes de soleil wayfarer en marque propre, développement OEM ODM de lunettes de soleil en acétate, fabricant de lunettes en acétate sur mesure, fournisseur de lunettes de soleil wayfarer en acétate"
 ---
 
 ## Caractéristiques

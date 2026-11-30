@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Klasik Vintage Asetat Güneş Gözlüğü | Özel Tedarikçi"
-seoDescription: "Birinci sınıf vintage esintili Mazzucchelli asetat güneş gözlüklerimizle lüks özel markanızı yükseltin. 300 MOQ ile tam OEM/ODM özel üretim sunuyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin asetat gözlük fabrikası, kişiye özel güneş gözlüğü OEM, bağımsız tasarımcı gözlük tedarikçisi, Çin güneş gözlüğü üretimi"
+seoTitle: "Mazzucchelli asetat yuvarlak güneş gözlüğü OEM üreticisi | KAS-121"
+seoDescription: "Kompakt lensli ve geniş köprülü Mazzucchelli asetat yuvarlak güneş gözlükleri. Vintage ön yüzü ve cam tonunu özel etiket için uyarlayın; 300 çift/model."
+seoKeywords: "yuvarlak asetat güneş gözlüğü üreticisi, vintage yuvarlak güneş gözlüğü OEM, yuvarlak asetat güneş gözlüğü özel etiket, yuvarlak Mazzucchelli asetat güneş gözlüğü, özel üretim asetat güneş gözlüğü fabrikası, OEM ODM yuvarlak güneş gözlüğü geliştirme, özel üretim güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

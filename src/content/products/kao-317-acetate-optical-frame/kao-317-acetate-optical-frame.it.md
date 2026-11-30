@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-317 Montature Ottiche in Acetato Retro di Lusso | Fabbrica Custom"
-seoDescription: "Montature ottiche in acetato premium KAO-317 con materiali Mazzucchelli e robuste cerniere a rivetto. Personalizzazione OEM/ODM completa con MOQ 300 per marchi globali."
-seoKeywords: "produttore montature ottiche acetato, fornitore occhiali OEM custom, montature ottiche lusso private label, produzione occhiali premium Cina, fabbrica montature ottiche su misura, partner designer occhiali indipendenti, occhiali acetato personalizzabili Cina, vendita ingrosso montature ottiche alta gamma"
+seoTitle: "Fabbrica OEM di montature rotonde in acetato Mazzucchelli | KAO-317"
+seoDescription: "Montature ottiche rotonde e sottili in acetato Mazzucchelli, JIMEI o JINYU; revisione della palette colori e delle dimensioni per OEM/ODM, 300 paia/modello."
+seoKeywords: "montature ottiche in acetato Mazzucchelli, produttore di montature rotonde in acetato, montature da vista rotonde in acetato personalizzate, montature ottiche rotonde a marchio privato, fabbrica OEM di occhiali in acetato sottili, fornitore di montature rotonde in acetato, palette colori personalizzata per acetato"
 ---
 
 ## Caratteristiche

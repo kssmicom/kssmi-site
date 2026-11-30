@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Titânio KJS-021 | Fabricante OEM Premium"
-seoDescription: "Eleve sua marca de óculos com nossos óculos de sol de titânio de grau aeroespacial. Com lentes de nylon e personalização OEM/ODM completa a partir de 300 peças."
-seoKeywords: "fabricante de óculos de sol de titânio, fábrica de óculos OEM personalizada, óculos de sol marca própria de luxo, armações de titânio no atacado, produção chinesa de óculos premium, fornecedor de óculos de sol sob medida, fabricante de óculos personalizados"
+seoTitle: "Fabricante de óculos de sol quadrados de titânio marca própria | KJS-021"
+seoDescription: "Óculos de sol quadrados com armação e hastes em titânio; ajuste e acabamento superficial adaptáveis à sua marca. OEM/ODM a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol quadrados de titânio, óculos de sol de titânio OEM personalizados, óculos de sol de titânio marca própria, fábrica de óculos de sol de titânio, produção OEM de óculos de sol de metal, desenvolvimento ODM de óculos de sol de titânio, fornecedor de óculos de sol de metal quadrados"
 ---
 
 ## Características

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Óculos de Sol de Metal de Lujo | Fornecedor Atacadista"
-seoDescription: "Seja parceiro de um fabricante personalizado líder para os óculos de sol de metal de luxo KMS-228 com revestimento iônico e lentes de nylon. MOQ de 300 com suporte OEM/ODM completo."
-seoKeywords: "fabricante de óculos de sol de metal, óculos de sol OEM personalizados, óculos de marca própria de luxo, armações de metal no atacado, fábrica de óculos chinesa, fabricante de óculos personalizáveis, fornecedor de óculos premium, produção de óculos na China"
+seoTitle: "ODM Fábrica de óculos de sol de metal geométricos oversize | KMS-228"
+seoDescription: "Óculos de sol geométricos oversize em metal, frente ampla e lentes de náilon degradê. Desenvolvemos forma e acabamento em projeto ODM. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol, fabricante de óculos de sol personalizados, fabricante de óculos de sol de marca própria, fabricante de óculos de sol oversize, fábrica de óculos de sol geométricos de metal, fabricante de óculos personalizados, fabricação de óculos OEM/ODM"
 ---
 
 ## Características

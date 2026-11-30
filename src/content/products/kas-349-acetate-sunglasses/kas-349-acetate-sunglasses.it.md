@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Unisex KAS-349 | Produttore Su Misura"
-seoDescription: "Migliora il portafoglio del tuo marchio con occhiali da sole unisex in acetato personalizzabili. Offriamo produzione OEM/ODM premium, lenti in nylon e hardware personalizzato con MOQ 300."
-seoKeywords: "produttore occhiali da sole acetato, occhiali sole OEM personalizzati, marchi occhiali private label, fabbrica occhiali cina, occhiali sole acetato personalizzabili, vendita occhiali moda ingrosso, fornitore occhiali su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole quadrati oversize in acetato private label | KAS-349"
+seoDescription: "Occhiali da sole quadrati oversize in acetato Mazzucchelli con lenti in nylon. Rifiniamo fronte e finitura; minimo 300 paia/modello."
+seoKeywords: "occhiali da sole oversize in acetato Mazzucchelli, produttore di occhiali da sole quadrati oversize, occhiali da sole in acetato private label OEM, fabbrica di occhiali da sole con fronte marcata su misura, sviluppo ODM di occhiali da sole in acetato, fornitore di occhiali da sole con lenti in nylon, approvvigionamento di montature da sole in acetato"
 ---
 
 ## Caratteristiche

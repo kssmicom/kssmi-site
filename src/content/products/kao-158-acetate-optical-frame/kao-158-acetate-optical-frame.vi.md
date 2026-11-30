@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Gọng kính quang học axetat unisex | Nhà máy bán buôn"
-seoDescription: "Ra mắt gọng kính quang học axetat Mazzucchelli unisex màu đen, đỏ hoặc xanh lá với bản lề đinh tán 5 chấu. Tùy chỉnh màu và logo dập nổi OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat unisex, gọng axetat Mazzucchelli OEM màu đen, kính quang học tùy chỉnh màu tại Trung Quốc, gọng kính quang học nhãn hiệu riêng cho cửa hàng boutique, bán buôn gọng axetat đỏ và xanh lá, gọng kính quang học với logo dập nổi tùy chỉnh, kính axetat bản lề nhiều chấu, nhà cung cấp gọng kính cho chuỗi cửa hàng kính cao cấp"
+seoTitle: "Nhà sản xuất gọng kính axetat viền dày theo yêu cầu | KAO-158"
+seoDescription: "Gọng kính quang học chữ nhật viền dày bằng axetat Mazzucchelli bán trong suốt. Điều chỉnh tỷ lệ mặt trước đậm nét cho sản xuất OEM nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "gọng kính axetat viền dày, nhà sản xuất kính mắt theo yêu cầu, gọng kính quang học OEM ODM, kính axetat nhãn hiệu riêng, gọng axetat Mazzucchelli, gọng kính chữ nhật viền dày, nhà sản xuất gọng kính axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

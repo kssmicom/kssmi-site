@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat KAS-130 Mewah & Berani | Pengilang Khas"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat KAS-130 yang boleh disesuaikan. Menampilkan bahan Mazzucchelli dan engsel 4+3. Sokongan OEM/ODM dengan 300 MOQ."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai China, kacamata mewah label peribadi, kilang cermin mata asetat Mazzucchelli, pengeluaran kacamata khas, pembekal cermin mata hitam pereka borong, kilang kacamata China premium, bingkai asetat boleh suai"
+seoTitle: "Kilang OEM cermin mata hitam asetat bulat kompak label peribadi | KAS-130"
+seoDescription: "Cermin mata hitam bulat kompak daripada asetat Mazzucchelli. Sesuaikan dimensi bingkai dan padanan kanta untuk pesanan label peribadi; minimum 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat Mazzucchelli, cermin mata hitam asetat bulat padat, pengilang cermin mata hitam asetat bulat, cermin mata hitam asetat tersuai OEM, cermin mata hitam bulat label peribadi ODM, pembangunan reka bentuk cermin mata hitam asetat, pembekal cermin mata hitam kanta nilon"
 ---
 
 ## Ciri-ciri Utama

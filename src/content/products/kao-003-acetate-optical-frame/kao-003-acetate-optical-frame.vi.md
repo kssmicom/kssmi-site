@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Gọng axetat ngựa vằn và đồi mồi | Sản xuất theo yêu cầu"
-seoDescription: "Đặt gọng kính quang học axetat Mazzucchelli họa tiết ngựa vằn hoặc đồi mồi với bản lề 7 chấu. Phối màu và logo kim loại tùy chỉnh OEM/ODM từ 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat ngựa vằn, gọng kính quang học vân đồi mồi OEM tùy chỉnh, kính axetat Mazzucchelli có họa tiết tại Trung Quốc, gọng kính quang học thiết kế nhãn hiệu riêng, bán buôn kính axetat cho cửa hàng boutique, kính quang học với logo kim loại tùy chỉnh, gọng kính quang học bản lề đinh tán nhiều chấu, nhà máy gọng kính quang học axetat Trung Quốc"
+seoTitle: "Nhà máy OEM gọng kính axetat đỉnh phẳng theo yêu cầu | KAO-003"
+seoDescription: "Sản xuất OEM theo yêu cầu gọng kính axetat Mazzucchelli viền dày đỉnh phẳng, tùy chỉnh theo yêu cầu thiết kế và nhận diện thương hiệu; 300 cặp/mẫu thiết kế."
+seoKeywords: "nhà sản xuất gọng axetat theo yêu cầu, gọng kính đỉnh phẳng, nhà máy OEM gọng kính, gọng axetat Mazzucchelli, gọng kính quang học viền dày, sản xuất gọng kính thương hiệu riêng, sản xuất kính mắt theo yêu cầu, kính axetat ODM"
 ---
 
 ## Đặc điểm

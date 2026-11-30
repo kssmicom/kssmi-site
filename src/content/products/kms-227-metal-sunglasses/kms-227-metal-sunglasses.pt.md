@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-227 Óculos de Sol Clássicos de Luxo em Metal | Fabricante sob Medida"
-seoDescription: "Parceria com um fabricante líder de óculos personalizados para óculos de sol de metal banhados a ião premium. Oferecemos personalização OEM/ODM completa para marcas de luxo com um MOQ de 300 unidades."
-seoKeywords: "fabricante de óculos de sol de metal, óculos de sol OEM personalizados, óculos de marca própria de luxo, armações de metal por atacado, fábrica de óculos chinesa, fornecedor de óculos de sol de metal premium, produção de óculos sob medida, fabricação de óculos na China"
+seoTitle: "OEM Fabricante de óculos de sol de metal aviador de ponte dupla sob medida | KMS-227"
+seoDescription: "Óculos de sol aviador em metal com ponte dupla e lentes de náilon. Nossa equipe ODM leva esta frente aviador à produção OEM para sua marca. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol aviador, fabricante de óculos de sol, fabricante de óculos de sol personalizados, fabricante de óculos de sol de marca própria, óculos de sol de metal personalizados, fábrica de óculos aviador de ponte dupla, fabricação de óculos OEM/ODM"
 ---
 
 ## Características

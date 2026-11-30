@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-335 Retro Luxury Acetate Optical Frame | Production Partner"
-seoDescription: "Elevate your brand's optical collection with customizable retro luxury frames. Premium Mazzucchelli acetate, 3+2 barrel rivet hinges, full OEM/ODM, 300 MOQ."
-seoKeywords: "custom acetate optical frames, OEM eyewear manufacturer China, premium private label opticals, bespoke acetate frame factory, wholesale retro optical frames, independent designer eyewear OEM, Chinese custom glasses supplier, customizable hand-polished eyewear"
+seoTitle: "Custom Rectangular Acetate Eyeglass Frames Manufacturer | KAO-335"
+seoDescription: "Rectangular thick-brow Mazzucchelli acetate frames in tortoise, black and green, produced to your dimensions under OEM/ODM; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, rectangular acetate eyeglass frames OEM, private label rectangular acetate frames, thick-brow acetate frame development, custom acetate optical frames factory, OEM acetate spectacle frames production, Mazzucchelli acetate frames supplier"
 ---
 
 ## Technical Features

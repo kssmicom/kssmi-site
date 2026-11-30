@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-130 Luxury Bold Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with customizable KAS-130 acetate sunglasses. Featuring Mazzucchelli material and 4+3 hinges. OEM/ODM support with 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses China, luxury private label eyewear, Mazzucchelli acetate sunglasses factory, bespoke eyewear production, wholesale designer sunglasses supplier, premium Chinese eyewear factory, customizable acetate frames"
+seoTitle: "Private Label Compact Round Acetate Sunglasses OEM Factory | KAS-130"
+seoDescription: "Compact round sunglasses in Mazzucchelli acetate. Adapt frame dimensions and lens pairing for private-label orders, with a minimum of 300 pairs per model."
+seoKeywords: "Mazzucchelli acetate sunglasses, compact round acetate sunglasses, round acetate sunglasses manufacturer, custom acetate sunglasses OEM, private label round sunglasses ODM, acetate sunglasses design development, nylon lens sunglasses supplier"
 ---
 
 ## Technical Features

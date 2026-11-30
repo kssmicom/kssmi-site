@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Logam Rimless Mewah KRS-204 | Pembekal Kilang OEM"
-seoDescription: "Dapatkan cermin mata hitam logam rimless KRS-204 berkualiti tinggi dari kilang OEM/ODM terkemuka di China. Lensa nilon gred tinggi dan engsel spring. MOQ 300 untuk jenama B2B global."
-seoKeywords: "pengilang cermin mata hitam logam rimless, cermin mata hitam OEM tersuai China, pembekal kacamata label peribadi, borong bingkai rimless mewah, kilang ODM kacamata mewah, borong cermin mata hitam lensa nilon, pengeksport kacamata logam premium, penyesuaian kacamata B2B"
+seoTitle: "Pengeluar ODM cermin mata hitam logam tanpa bingkai enam segi tersuai | KRS-204"
+seoDescription: "Cermin mata hitam tanpa bingkai enam segi daripada logam premium, menyokong pembangunan bingkai ODM dan pewarnaan kanta nilon tersuai dalam label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam tanpa bingkai enam segi, cermin mata hitam logam tersuai OEM, kilang cermin mata hitam label peribadi, pembekal ODM cermin mata tanpa bingkai, pengeluar cermin mata hitam kanta nilon, pembangunan bingkai ODM, pengeluar cermin mata hitam tersuai"
 ---
 ## Ciri-ciri Utama
 

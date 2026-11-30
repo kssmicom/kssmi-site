@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-317 Montures Optiques en Acétate Rétro de Luxe | Usine Custom"
-seoDescription: "Montures optiques en acétate premium KAO-317 avec matériaux Mazzucchelli et charnières à rivets robustes. Personnalisation OEM/ODM complète avec un MOQ de 300 pour les marques mondiales."
-seoKeywords: "fabricant montures optiques acétate, fournisseur lunettes OEM custom, montures optiques luxe marque propre, production lunettes premium Chine, usine montures optiques sur mesure, partenaire designers lunettes indépendants, lunettes acétate personnalisables Chine, vente en gros montures optiques haut de gamme"
+seoTitle: "Usine OEM de montures rondes en acétate Mazzucchelli | KAO-317"
+seoDescription: "Montures optiques rondes et fines en acétate Mazzucchelli, JIMEI ou JINYU ; refonte de la palette de coloris et des dimensions en OEM/ODM, 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, fabricant de montures rondes en acétate, montures de vue rondes en acétate personnalisées, montures optiques rondes en marque privée, usine OEM de lunettes fines en acétate, fournisseur de montures rondes en acétate, palette de coloris personnalisée en acétate"
 ---
 
 ## Caractéristiques

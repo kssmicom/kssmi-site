@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato di Lusso KAS-019 | Fornitore all'Ingrosso"
-seoDescription: "Arricchisci il tuo portfolio private label con gli occhiali da sole di lusso in acetato KAS-019. Realizzati in pregiato acetato Mazzucchelli, con MOQ di 300 pezzi e completa personalizzazione OEM/ODM."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, occhiali private label lusso, fabbrica occhiali acetato Cina, montature acetato su misura, fornitore occhiali da sole premium, occhiali da sole unisex personalizzabili, produzione occhiali Cina"
+seoTitle: "Fabbrica OEM di occhiali da sole rotondi in acetato Mazzucchelli | KAS-019"
+seoDescription: "Occhiali da sole rotondi in acetato con frontale spesso Mazzucchelli e lenti in nylon. Sviluppa il colore dell'acetato e il tono delle lenti per l'OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole rotondi in acetato Mazzucchelli, occhiali da sole rotondi in acetato su misura, occhiali da sole rotondi in acetato OEM, fornitore di occhiali da sole rotondi private label, fabbrica di occhiali da sole rotondi con montatura spessa, sviluppo ODM di occhiali da sole rotondi, produttore di occhiali in acetato su misura"
 ---
 
 ## Caratteristiche

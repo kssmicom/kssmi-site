@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-023 Frame Optik Titanium Mewah | OEM"
-seoDescription: "Frame optik titanium premium sing dirancang kanggo merek mewah. Kustomisasi OEM/ODM lengkap, MOQ 300 pcs, lan pilihan logo khusus kanggo desainer independen."
-seoKeywords: "produsen frame optik titanium, frame optik OEM kustom, kacamata label pribadi mewah, grosir frame titanium, pabrik kacamata Cina, pemasok kacamata hitam premium, OEM kacamata titanium, kustomisasi frame khusus"
+seoTitle: "Produsen Frame Optik Geometris Titanium Kustom | KTO-023"
+seoDescription: "Frame optik geometris saka titanium kanthi rim geometris tipis; proporsi rim lan warna bisa dikembangake kanggo proyek OEM, minimal 300 pasang/model."
+seoKeywords: "frame optik geometris titanium kustom, produsen frame titanium geometris, frame geometris label pribadi, pemasok frame optik titanium OEM/ODM, pabrik kacamata titanium geometris, frame titanium sudut kustom, produksi frame optik titanium geometris kustom"
 ---
 
 ## Fitur

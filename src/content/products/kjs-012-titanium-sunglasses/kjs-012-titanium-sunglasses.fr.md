@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Lunettes de Soleil en Titane de Luxe | Partenaire de Production Premium"
-seoDescription: "Élevez votre marque avec des lunettes de soleil en titane ultra-légères et des verres en nylon tenace. Personnalisation OEM/ODM complète disponible avec un MOQ de 300."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil OEM personnalisées, lunettes de marque privée premium, montures en titane en gros, usine de lunettes de luxe chinoise, fournisseur de lunettes de soleil sur mesure, production de lunettes premium, lunettes de soleil en titane personnalisables"
+seoTitle: "Fabricant OEM de Lunettes de Soleil Titane à Barre Frontale sur mesure | KJS-012"
+seoDescription: "Lunettes de soleil rectangulaires en titane à large barre frontale texturée en gris canon ou argent ; nous développons largeur de barre et proportions des verres pour l'OEM, dès 300 paires/modèle."
+seoKeywords: "lunettes de soleil rectangulaires en titane à barre frontale, fabricant de lunettes de soleil à barre frontale, lunettes de soleil à barre frontale en marque privée OEM, développement de lunettes à barre frontale, usine de lunettes de soleil en titane à verres nylon, approvisionnement en montures titane à barre frontale, fabrication OEM de lunettes en titane"
 ---
 
 ## Caractéristiques

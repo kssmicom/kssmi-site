@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-157 Montures en acétate bleu dégradé | Usine sur mesure"
-seoDescription: "Montures acétate Mazzucchelli bleu et violet dégradés, charnières à 3 charnons et taille 50-19-145 mm. Tailles et logos métalliques OEM/ODM; 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques en acétate dégradé, montures optiques OEM bleues et violettes, lunettes en acétate Mazzucchelli sur mesure en Chine, montures en marque propre pour stylistes, montures optiques violet transparent en gros, lunettes en acétate avec logo métallique personnalisé, montures optiques OEM avec charnières articulées, fournisseur de montures optiques en acétate pour boutiques"
+seoTitle: "Fabricant OEM de montures optiques carrées en acétate | KAO-157"
+seoDescription: "Montures optiques carrées à ligne supérieure droite et face en acétate dégradé. Adaptez le dégradé et les dimensions pour la production OEM ; 300 paires/modèle."
+seoKeywords: "montures optiques carrées en acétate, fabricant de lunettes sur mesure, montures optiques OEM ODM, lunettes en acétate en marque propre, montures en acétate Mazzucchelli, fabricant de montures carrées, montures en acétate dégradé"
 ---
 
 ## Caractéristiques

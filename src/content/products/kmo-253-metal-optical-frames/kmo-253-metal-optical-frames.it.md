@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Metallo Unisex Lusso KMO-253 | Fornitore all'Ingrosso"
-seoDescription: "Collabora con una fabbrica di occhiali cinese leader per produrre montature ottiche in metallo di lusso su misura. Offriamo personalizzazione OEM e ODM completa a partire da 300 MOQ."
-seoKeywords: "fabbrica montature ottiche metallo, occhiali OEM personalizzati, occhiali lusso su misura, montature metallo ingrosso, produttore occhiali cinese, occhiali private label premium, produzione montature ottiche personalizzate"
+seoTitle: "Fabbrica di Montature Ottiche Metalliche Tonde Bicolore su misura | KMO-253"
+seoDescription: "Montature metalliche tonde bicolore: fronte blu navy, aste arancioni e cerchio piatto texturizzato. Sviluppa finitura e colori in OEM con minimo 300 paia/modello."
+seoKeywords: "montature ottiche metalliche tonde bicolore, produttore di montature metalliche personalizzate, montature ottiche metalliche a marchio proprio, montature ottiche metalliche OEM ODM, occhiali tondi con cerchio piatto, fabbrica di montature ottiche personalizzate, fornitore di montature metalliche tonde"
 ---
 ## Caratteristiche
 - **Costruzione in Metallo Premium:** Montatura e aste in metallo di alta qualità che garantiscono integrità strutturale e un'estetica di lusso raffinata.

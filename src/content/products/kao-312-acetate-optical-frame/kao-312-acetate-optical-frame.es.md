@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Montura Óptica de Acetato Luxury Retro | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con la montura óptica de acetato KAO-312. Acetato Mazzucchelli personalizado, MOQ 300 y soporte de marca OEM/ODM completo."
-seoKeywords: "acetato Mazzucchelli, monturas ópticas de acetato, fabricante de gafas, fábrica de gafas China, casas de moda de lujo, gafas de marca propia, monturas ópticas personalizables, gafas de acetato retro"
+seoTitle: "Fabricante de Marca Privada: Monturas Ópticas Gruesas de Acetato | KAO-312"
+seoDescription: "Monturas ópticas cuadradas de acetato Mazzucchelli con ceja marcada. Desarrolle combinaciones de color Havana y neón y tallas para OEM/ODM; 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, monturas cuadradas gruesas de acetato, fabricante de monturas de acetato a medida, monturas marca privada ODM, fábrica de gafas de acetato OEM, proveedor de monturas de acetato habana, desarrollo de monturas de acetato de diseño marcado"
 ---
 
 ## Características

@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-005 Montature Ottiche in Titanio di Lusso | Produttore su Misura"
-seoDescription: "Eleva il tuo portfolio private label con montature ottiche di lusso personalizzabili in titanio e acetato. Supporto completo OEM/ODM con MOQ 300 per marchi globali."
-seoKeywords: "produttore montature ottiche in titanio, occhiali personalizzati in acetato e titanio, montature ottiche private label di lusso, ingrosso occhiali di lusso Cina, produzione montature ottiche su misura, fabbrica occhiali OEM Cina, fornitore montature ottiche premium, montature in titanio personalizzabili"
+seoTitle: "Produttore di Montature quadrate flat-top su misura in acetato e titanio OEM | KTO-005"
+seoDescription: "Montature ottiche quadrate flat-top in acetato e titanio con frontale texturizzato; sviluppa geometria del frontale e mix colori per la produzione OEM da 300 paia/modello."
+seoKeywords: "montature ottiche quadrate flat-top in titanio, produttore di montature in acetato e titanio su misura, montature ottiche quadrate a marchio privato, sviluppo di montature ottiche OEM ODM, fornitore di montature ottiche in acetato e titanio, produttore di occhiali su misura, fabbrica di montature ottiche in acetato"
 ---
 
 ## Caratteristiche

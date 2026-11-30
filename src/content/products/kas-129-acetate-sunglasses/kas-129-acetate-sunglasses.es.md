@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Gafas de Sol de Acetato de Lujo Audaces | Proveedor Custom"
-seoDescription: "Asóciese con un fabricante líder de gafas de sol de acetato audaces. Especializado en OEM/ODM de lujo para marcas de marca propia con MOQ 300. Logos personalizados."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca propia de lujo, monturas de acetato al por mayor, fábrica de gafas premium en China, gafas de sol unisex personalizables, producción de gafas a medida, proveedor de gafas en China"
+seoTitle: "Fabricante OEM de gafas de sol cat-eye puntiagudas de acetato Mazzucchelli | KAS-129"
+seoDescription: "Gafas de sol cat-eye puntiagudas de acetato Mazzucchelli con ceja elevada; frente esculpido adaptado para marca propia. 300 pares/modelo."
+seoKeywords: "gafas de sol cat-eye de acetato Mazzucchelli, fabricante de gafas de sol cat-eye puntiagudas, gafas de sol cat-eye de acetato OEM, fábrica de gafas de sol de acetato a medida, gafas de sol cat-eye de marca propia ODM, adaptación del diseño del frente de acetato, proveedor de gafas de sol con lentes de nailon"
 ---
 
 ## Características

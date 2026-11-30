@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Monturas Ópticas de Acetato Retro Únicas | Socio de Producción"
-seoDescription: "Eleve su cartera de marca propia con las monturas ópticas de acetato premium KAO-315. Con bisagras 4+3 barrel y MOQ de 300 con personalización completa OEM/ODM."
-seoKeywords: "fabricante monturas ópticas acetato, gafas OEM personalizadas, monturas marca propia lujo, gafas acetato al por mayor, fábrica gafas China, monturas ópticas a medida, proveedor gafas premium, producción gafas personalizables"
+seoTitle: "Fábrica de monturas de acetato cuadradas redondeadas de marca propia | KAO-315"
+seoDescription: "Monturas ópticas cuadradas redondeadas de acetato Mazzucchelli, JIMEI o JINYU; desarrollo de colores y medidas para marca propia u OEM/ODM, 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato Mazzucchelli, fabricante de monturas de acetato cuadradas, monturas oftálmicas de acetato de marca propia, monturas ópticas de acetato habana OEM, medidas personalizadas para monturas de acetato, fábrica ODM de gafas de acetato, proveedor de monturas de acetato"
 ---
 
 ## Características

@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-342 Lüks Asetat Optik Çerçeveler | Özel Tasarım Üretici"
-seoDescription: "Özel asetat optik çerçeve üretimi mi arıyorsunuz? Tam B2B OEM/ODM desteği ve 300 adetlik düşük MOQ ile özelleştirilebilir Mazzucchelli, JIMEI, JINYU çerçeveler sunuyoruz."
-seoKeywords: "asetat optik çerçeve üreticisi, özel OEM optik çerçeveler, lüks özel marka gözlükler, toptan asetat çerçeveler, Çin asetat gözlük fabrikası, özelleştirilebilir gözlük tedarikçisi, özel optik çerçeve üretimi, Çin gözlük üreticisi"
+seoTitle: "Özel Çiçek Desenli Asetat Optik Çerçeve Üreticisi | KAO-342"
+seoDescription: "Mazzucchelli asetat çerçeveler; yeşil çiçekli veya siyah kaplumbağa desenli, kontrast saplı. çerçeve tasarımını özel etiket için uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, iki tonlu çiçekli asetat çerçeve OEM, özel asetat gözlük çerçevesi fabrikası, özel etiket asetat optik çerçeve, çiçekli asetat çerçeve geliştirme, asetat optik çerçeve ölçü özelleştirme, Mazzucchelli asetat gözlük tedarikçisi"
 ---
 
 ## Özellikler

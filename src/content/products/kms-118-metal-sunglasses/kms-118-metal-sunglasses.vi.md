@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát thời trang KMS-118 Kim loại & Axetat sang trọng | Nhà máy tùy chỉnh"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu cho kính mát kim loại & axetat KMS-118. Với bản lề 2+1 bền bỉ và tùy chỉnh OEM/ODM đầy đủ với MOQ 300."
-seoKeywords: "kính mát kim loại axetat, kính mắt thời trang cao cấp, nhà sản xuất kính mát OEM, nhà máy kính mắt Trung Quốc, thương hiệu kính mắt cao cấp, bán buôn kính mát tùy chỉnh"
+seoTitle: "Nhà máy OEM kính mát chữ nhật axetat kim loại theo yêu cầu | KMS-118"
+seoDescription: "Mặt kính chữ nhật bằng axetat với càng kim loại mảnh; điều chỉnh tông axetat, màu tròng và độ vừa của càng theo nhãn riêng. Từ 300 cặp/mẫu."
+seoKeywords: "kính mát chữ nhật axetat kim loại, nhà sản xuất kính mát axetat theo yêu cầu, kính mát axetat kim loại OEM, kính mát axetat nhãn riêng, xưởng kính mát axetat đồi mồi, kính mát axetat càng kim loại, sản xuất kính mát OEM ODM"
 ---
 
 ## Đặc điểm

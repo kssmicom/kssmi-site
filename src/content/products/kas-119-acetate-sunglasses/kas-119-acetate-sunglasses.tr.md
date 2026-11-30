@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Cesur Lüks Unisex Asetat Güneş Gözlüğü | Özel Tedarikçi"
-seoDescription: "Ismarlama unisex Mazzucchelli asetat güneş gözlükleri ile özel marka portföyünüzü yükseltin. Eksiksiz OEM/ODM özelleştirmesi ve 300 minimum sipariş miktarı sağlıyoruz."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, toptan asetat çerçeveler, Çin gözlük fabrikası, ısmarlama unisex güneş gözlüğü OEM, premium gözlük tedarikçisi, Çin gözlük üretimi"
+seoTitle: "Özel üretim belirgin tasarımlı dikdörtgen asetat güneş gözlüğü üreticisi | KAS-119"
+seoDescription: "Belirgin tasarımlı dikdörtgen güneş gözlükleri Mazzucchelli, JIMEI veya JINYU asetattan üretilir. Mozaik renk düzenini ve ön gövde oranlarını OEM için geliştirin; 300 çift/model."
+seoKeywords: "özel üretim asetat güneş gözlüğü üreticisi, asetat güneş gözlüğü OEM ODM, asetat güneş gözlüğü özel etiket, Mazzucchelli asetat güneş gözlüğü üreticisi, dikdörtgen asetat güneş gözlüğü fabrikası, mozaik asetat güneş gözlüğü tedarikçisi, özel üretim güneş gözlüğü OEM fabrikası"
 ---
 
 ## Özellikler

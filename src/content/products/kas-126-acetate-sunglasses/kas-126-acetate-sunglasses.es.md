@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol Audaces de Acetato KAS-126 | Fabricante Personalizado"
-seoDescription: "Asóciese con un fabricante líder de gafas de sol de acetato audaces. Con acetato Mazzucchelli y bisagras 3+2, ofrecemos OEM/ODM con un MOQ bajo de 300 uds."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca privada de lujo, proveedor chino de monturas de acetato, fábrica de gafas de sol a medida, gafas de moda al por mayor, socio de producción de marcas premium, gafas de sol unisex personalizables"
+seoTitle: "Fábrica OEM de gafas de sol rectangulares de acetato de contorno suave a medida | KAS-126"
+seoDescription: "Gafas de sol rectangulares de contorno suave y montura gruesa en acetato Mazzucchelli o JIMEI; adapte el perfil profundo para producción OEM de marca propia. 300 pares/modelo."
+seoKeywords: "gafas de sol rectangulares de acetato Mazzucchelli, gafas de sol rectangulares de acetato de contorno suave, fabricante de gafas de sol de acetato de montura gruesa, fábrica OEM de gafas de sol de acetato a medida, fabricante de gafas de sol de acetato de marca propia, desarrollo del perfil de montura de acetato, gafas de sol con lentes de nailon OEM"
 ---
 
 ## Características

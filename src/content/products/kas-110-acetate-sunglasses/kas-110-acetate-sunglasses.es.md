@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Premium Unisex KAS-110 | Fábrica a Medida"
-seoDescription: "Asóciese con una fábrica china líder para las gafas de acetato KAS-110. Producción OEM/ODM de alta gama para marcas de moda con MOQ de 300. Soporte completo de logotipo personalizado."
-seoKeywords: "fabricante de gafas de acetato, gafas OEM personalizadas, gafas de lujo de marca propia, monturas de acetato al por mayor, fábrica de gafas china, gafas de sol de moda ODM, proveedor de gafas premium, producción de gafas de acetato a medida"
+seoTitle: "Fabricante de Gafas de Sol Ovaladas Esculpidas de Acetato a medida | KAS-110"
+seoDescription: "Gafas de sol ovaladas esculpidas de acetato Mazzucchelli con borde exterior acanalado; desarrollo OEM con colores a medida y carey rosa, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol ovaladas de acetato OEM, fábrica de gafas de sol de acetato para marca propia, gafas de sol de acetato en colores a medida, proveedor de gafas ovaladas esculpidas, fabricante de gafas de sol OEM, gafas de sol de acetato carey rosa"
 ---
 
 ## Características Técnicas

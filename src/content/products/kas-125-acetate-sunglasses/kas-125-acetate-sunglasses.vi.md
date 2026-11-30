@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat cao cấp KAS-125 | Nhà cung cấp bán buôn"
-seoDescription: "Hợp tác với nhà sản xuất cao cấp cho kính mát axetat tùy chỉnh KAS-125. Sử dụng axetat Mazzucchelli, MOQ 300 và dịch vụ thương hiệu OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng cao cấp, gọng kính axetat bán buôn, nhà máy kính mắt Trung Quốc, sản xuất kính mắt tùy chỉnh, nhà cung cấp kính mát cao cấp, sản xuất gọng axetat Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát axetat hình học theo yêu cầu | KAS-125"
+seoDescription: "Kính mát hình học bằng axetat Mazzucchelli với viền trước vát dày; phát triển màu sắc theo ODM cho sản xuất nhãn hiệu riêng. 300 cặp/mẫu."
+seoKeywords: "kính mát axetat hình học Mazzucchelli, kính mát hình học bằng axetat, nhà sản xuất kính mát axetat hình học, kính mát axetat theo yêu cầu OEM, kính mát axetat nhãn hiệu riêng ODM, phát triển màu sắc axetat, nhà cung cấp kính mát tròng nylon"
 ---
 ## Đặc điểm
 

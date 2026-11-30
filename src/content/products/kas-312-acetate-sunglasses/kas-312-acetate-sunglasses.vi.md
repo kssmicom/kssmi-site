@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Axetat Thời Trang Trendy KAS-312 | Đối Tác Sản Xuất"
-seoDescription: "Nâng tầm danh mục kính mắt nhãn hiệu riêng của bạn với kính mát axetat trendy KAS-312. Chất liệu Mazzucchelli cao cấp, MOQ 300 và tùy chỉnh OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt thời trang tùy chỉnh, nhà máy gọng kính axetat Trung Quốc, nhà thiết kế kính mắt độc lập, nhà cung cấp kính mát bán sỉ, kính axetat có thể tùy chỉnh, sản xuất kính mát OEM ODM, nhà máy kính mắt cao cấp Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát axetat wayfarer kiểu dáng nổi bật theo yêu cầu | KAS-312"
+seoDescription: "Kính mát wayfarer gọng dày bằng axetat Mazzucchelli, JIMEI hoặc JINYU. Điều chỉnh tỷ lệ mặt trước theo nhãn riêng của bạn; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat wayfarer kiểu dáng nổi bật, kính mát axetat gọng dày theo yêu cầu, kính mát axetat Mazzucchelli OEM, xưởng kính mát wayfarer nhãn riêng, phát triển kính mát axetat OEM ODM, nhà sản xuất kính axetat theo yêu cầu, nhà cung cấp kính mát wayfarer axetat"
 ---
 
 ## Đặc điểm

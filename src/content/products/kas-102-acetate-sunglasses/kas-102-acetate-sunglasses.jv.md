@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-102 Kacamata Hitam Asetat Premium Fashion Kendel | Pabrik Kustom"
-seoDescription: "Partner karo produsen Cina terkemuka kanggo kacamata hitam asetat kendel KAS-102. Kustomisasi OEM/ODM lengkap kanti MOQ 300 unit kanggo merek kacamata fashion."
-seoKeywords: "produsen kacamata hitam asetat, kacamata asetat kustom, kacamata hitam label pribadi, pabrik kacamata asetat Cina, pemasok kacamata fashion premium"
+seoTitle: "Produsen OEM Kacamata Hitam Asetat Persegi Dawa Pesenan | KAS-102"
+seoDescription: "Kacamata hitam persegi panjang asetat, garis ndhuwur lurus, lensa AC utawa nilon. Ukuran label pribadi lan werna lensa bisa dikembangake kanggo model iki; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam persegi panjang asetat, kacamata hitam asetat Mazzucchelli OEM, pabrik kacamata hitam persegi panjang pesenan, kacamata hitam asetat garis ndhuwur lurus, pemasok kacamata hitam persegi panjang label pribadi, pangembangan ODM kacamata hitam persegi panjang kandel, pangembangan OEM ODM kacamata asetat"
 ---
 
 ## Fitur

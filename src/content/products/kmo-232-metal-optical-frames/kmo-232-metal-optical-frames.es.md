@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-232 Monturas Ópticas de Metal Clásicas de Lujo | Fábrica"
-seoDescription: "Mejore su línea de marca privada con nuestras monturas ópticas de metal premium con bisagras 2+1. Personalización OEM/ODM completa con MOQ de 300."
-seoKeywords: "fabricante de monturas ópticas de metal, gafas OEM personalizadas, gafas de marca privada de lujo, monturas de metal al por mayor, fábrica china de gafas a medida, proveedor de marcas premium, monturas ópticas personalizables"
+seoTitle: "Fabricante de monturas ópticas para marca propia | KMO-232"
+seoDescription: "Monturas ópticas con patillas finas de metal, fabricadas bajo su marca propia con adaptación de tamaño y ajuste; mínimo 300 pares/modelo."
+seoKeywords: "monturas ópticas, fabricante de monturas a medida, monturas ópticas de marca propia, monturas ópticas OEM ODM, proveedor de monturas ovaladas, fabricante de gafas a medida, fábrica de monturas ópticas"
 ---
 
 ## Características

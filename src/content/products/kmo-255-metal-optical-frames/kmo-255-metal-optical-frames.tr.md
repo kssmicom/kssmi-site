@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-255 Lüks Moda Metal Optik Çerçeveler | Özel Fabrika"
-seoDescription: "KMO-255 metal optik çerçeveler için birinci sınıf özel bir üreticiyle ortak olun. Hibrit asetat/metal yapı ve Ion Plating özelliğine sahiptir. OEM/ODM için 300 MOQ."
-seoKeywords: "metal optik çerçeve üreticisi, özel OEM gözlük Çin, lüks özel marka çerçeveler, asetat metal hibrit gözlükler, toptan optik çerçeve fabrikası, özelleştirilebilir gözlük üretimi, tasarımcılar için birinci sınıf çerçeveler, Çin optik çerçeve tedarikçisi"
+seoTitle: "Özel Etiket Geometrik Metal Çerçeve Üreticisi | KMO-255"
+seoDescription: "Parlak altın üst bara ve asetat detaylara sahip mor geometrik metal çerçeveler. 300 çift/model esasına göre ODM ile renk ve kaplama geliştirin."
+seoKeywords: "geometrik metal optik çerçeveler, özel asetat metal hibrit çerçeveler, özel etiket geometrik gözlük üreticisi, OEM ODM metal optik çerçeveler, altın üst barlı metal gözlükler, özel metal gözlük tedarikçisi, mor metal optik çerçeve fabrikası"
 ---
 
 ## Özellikler

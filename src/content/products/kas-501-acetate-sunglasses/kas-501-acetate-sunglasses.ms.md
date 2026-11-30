@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Klasik Bergaya KAS-501 | Pembekal Borong"
-seoDescription: "Tingkatkan koleksi label peribadi anda dengan cermin mata hitam asetat klasik KAS-501. Bahan Mazzucchelli premium, MOQ 300, dan sokongan penyesuaian OEM/ODM penuh."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, kacamata label peribadi mewah, kilang kacamata asetat China, pemborong cermin mata hitam pereka, pembekal kacamata premium China, pengeluaran bingkai asetat tempahan, kacamata fesyen boleh suai"
+seoTitle: "Pengilang Cermin Mata Hitam Oval Ramping asetat Tersuai | KAS-501"
+seoDescription: "Cermin mata hitam oval ramping daripada asetat Mazzucchelli dengan kanta nilon. Bingkai oval sempit dan tona krim atau havana disesuaikan; 300 pasang/model."
+seoKeywords: "cermin mata hitam oval ramping asetat Mazzucchelli, pengilang cermin mata hitam oval ramping, kilang cermin mata hitam asetat tersuai OEM, pembangunan cermin mata hitam oval label peribadi, pembekal cermin mata hitam asetat kanta nilon, pembuatan ODM cermin mata hitam asetat, perolehan bingkai cermin mata hitam oval asetat"
 ---
 
 ## Ciri-ciri Utama

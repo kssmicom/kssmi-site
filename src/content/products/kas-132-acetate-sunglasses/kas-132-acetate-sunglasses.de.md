@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-132 Flat-top Oversized Acetat-Sonnenbrille | Custom Lieferant"
-seoDescription: "Erweitern Sie Ihre Luxusbrillen-Linie mit der KAS-132 Oversized Flat-top Acetat-Sonnenbrille. Premium-Mazzucchelli-Rahmen, 300 MOQ. Vollständige OEM/ODM-Bespoke-Anpassung."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelle Flat-top Brillen, Oversized-Sonnenbrillen OEM, Mazzucchelli-Acetat-Rahmen, Brillenfabrik China, Luxus-Private-Label-Sonnenbrillen, maßgeschneiderte Brillenproduktion, Großhandel Acetat-Sonnenbrillen"
+seoTitle: "OEM-Fabrik für Sonnenbrillen mit gerader Oberkante aus Mazzucchelli-Acetat nach Maß | KAS-132"
+seoDescription: "Übergroße Sonnenbrillen mit flacher Oberkante aus Mazzucchelli-Acetat, angepasst an OEM-Eigenmarkenprojekte, mit Nylon-Gläsern nach Kundenvorgabe und 300 Paar/Modell."
+seoKeywords: "Hersteller von Sonnenbrillen mit flacher Oberkante, übergroße Acetat-Sonnenbrillen OEM, Fabrik für Sonnenbrillen aus Mazzucchelli-Acetat, individuelle Sonnenbrillen mit flacher Oberkante, übergroße Eigenmarken-Sonnenbrillen, Lieferant von Acetat-Sonnenbrillen, OEM-Entwicklung von Sonnenbrillen"
 ---
 
 ## Eigenschaften

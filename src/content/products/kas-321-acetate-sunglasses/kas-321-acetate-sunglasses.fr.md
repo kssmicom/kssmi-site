@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-321 Lunettes de Soleil en Acétate Classiques et Mode | Partenaire de Production"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil en acétate KAS-321 personnalisables. Matériaux Mazzucchelli premium et MOQ de 300 pour les marques mondiales."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil personnalisées OEM, lunettes de marque privée de luxe, montures en acétate Mazzucchelli en gros, usine de lunettes en Chine, production de lunettes sur mesure, fournisseur de lunettes de soleil unisexe haut de gamme, production de lunettes en acétate en Chine"
+seoTitle: "Usine OEM de lunettes de soleil carrées en acétate pour marque propre | KAS-321"
+seoDescription: "Lunettes de soleil carrées en acétate Mazzucchelli à bord supérieur droit et pont large, adaptées à la marque privée OEM/ODM. Production dès 300 paires/modèle."
+seoKeywords: "usine de lunettes de soleil carrées en acétate, lunettes de soleil en acétate Mazzucchelli sur mesure, fabricant de lunettes de soleil marque privée, lunettes carrées en acétate OEM ODM, production marque privée de lunettes de soleil carrées, développement de lunettes de soleil en acétate sur mesure, lunettes de soleil carrées Mazzucchelli OEM"
 ---
 
 ## Caractéristiques

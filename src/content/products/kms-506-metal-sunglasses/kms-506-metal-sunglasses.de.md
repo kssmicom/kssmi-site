@@ -32,9 +32,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-506 Klassische Luxus-Metallsonnenbrille | Custom-Hersteller"
-seoDescription: "Werten Sie Ihre Eigenmarke mit unserer maßgeschneiderten ionenplattierten Metallsonnenbrille auf. Premium 2+1 Fassscharniere, Silikon-Nasenpads und OEM/ODM-Optionen bei einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Hersteller von maßgeschneiderten Metallsonnenbrillen, Großhandel mit ionenplattierten Metallsonnenbrillen, Premium-Metallrahmen-Brillenfabrik, Lieferant von Eigenmarken-Metallsonnenbrillen, chinesische OEM-ODM-Sonnenbrillenfabrik, anpassbare Unisex-Modesonnenbrillen, maßgeschneiderte Metallrahmen-Brillenproduktion, China Premium-Sonnenbrillenlieferant"
+seoTitle: "Fabrik für OEM schmale ovale Metall-Sonnenbrillen für Eigenmarken | KMS-506"
+seoDescription: "Schmale ovale Sonnenbrillen aus Metall in glänzendem Gunmetal, Roségold oder Hellgold. Wählen Sie Glastönung und Farbgebung für Ihre Eigenmarkenserie; 300 Paar/Modell."
+seoKeywords: "schmale ovale Metall-Sonnenbrillen, Hersteller von Metall-Sonnenbrillen nach Maß, Sonnenbrillen-Fabrik für Eigenmarken, roségoldene Metall-Sonnenbrillen OEM, OEM ODM Sonnenbrillen-Lieferant, Entwicklung von Metallbrillen, Hersteller glänzender Metall-Sonnenbrillen"
 ---
 
 ## Eigenschaften

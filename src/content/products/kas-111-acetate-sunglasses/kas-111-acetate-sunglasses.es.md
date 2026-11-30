@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Gafas de Sol Audaces Vintage | Fabricante a Medida"
-seoDescription: "Asóciese con un fabricante líder para las gafas de sol de acetato audaces y vintage KAS-111. Marcos Mazzucchelli de alta calidad con bisagras 3+2. OEM/ODM completo con soporte MOQ 300."
-seoKeywords: "fabricante gafas de sol acetato, gafas de sol OEM personalizadas, venta al por mayor gafas audaces vintage, fábrica gafas acetato China, proveedor gafas marca propia, marcos acetato Mazzucchelli China, gafas de sol unisex personalizables, producción gafas a medida"
+seoTitle: "Fabricante OEM de gafas de sol cuadradas de acetato a medida | KAS-111"
+seoDescription: "Gafas de sol cuadradas de estilo marcado en acetato Mazzucchelli con esquinas exteriores esculpidas; desarrollo de marca propia con anchos adaptados y tinte de lentes, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato Mazzucchelli, gafas de sol cuadradas de acetato OEM, fábrica de gafas de sol de acetato para marca propia, fabricante de gafas de sol de acetato a medida, proveedor de gafas de sol de acetato esculpido, desarrollo ODM de gafas de sol, fabricante de gafas de sol cuadradas de diseño audaz"
 ---
 
 ## Características

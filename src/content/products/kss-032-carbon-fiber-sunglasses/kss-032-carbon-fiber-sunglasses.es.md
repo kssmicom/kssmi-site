@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Lujo KSS-032 de Fibra de Carbono | Fábrica OEM"
-seoDescription: "Asóciese con un fabricante líder en exportación de China para las gafas de sol de lujo KSS-032 de fibra de carbono. Ofrecemos personalización OEM/ODM completa con 200 MOQ para marcas globales."
-seoKeywords: "fabricante de gafas de sol de fibra de carbono, gafas de sol OEM personalizadas, gafas de marca propia China, monturas de fibra de carbono al por mayor, proveedor de gafas de lujo, fábrica de gafas CNC, gafas de calidad de exportación, personalización de gafas B2B"
+seoTitle: "Fabricante de gafas de sol cuadradas de carbono OEM/ODM | KSS-032"
+seoDescription: "Gafas de sol cuadradas de estilo navigator de fibra de carbono con doble puente ; define el tejido y el calce para la producción OEM/ODM desde 200 pares/modelo."
+seoKeywords: "gafas de sol cuadradas de carbono personalizadas, gafas de sol cuadradas con doble puente de carbono, fabricante de gafas de sol de carbono, gafas de sol cuadradas de marca privada, gafas de carbono OEM/ODM, fábrica OEM de gafas de sol de carbono, Navigator proveedor de gafas de sol cuadradas a medida"
 ---
 
 ## Características

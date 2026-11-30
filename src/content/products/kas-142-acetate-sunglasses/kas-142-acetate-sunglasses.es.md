@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-142 Gafas de Sol de Acetato Elegantes | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de lujo en acetato KAS-142 personalizables. Con acetato Mazzucchelli y MOQ de 300 para marcas de moda globales."
-seoKeywords: "gafas de sol de acetato, fabricante de gafas de moda, fábrica de gafas en China, casas de moda de lujo, monturas de acetato personalizables, gafas de sol al por mayor, producción de gafas OEM ODM"
+seoTitle: "Fábrica OEM de gafas de sol rectangulares de acetato a medida | KAS-142"
+seoDescription: "Gafas de sol rectangulares de acetato Mazzucchelli, desarrolladas para fabricación OEM y de marca propia, con selección personalizada de lentes de nailon y 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol rectangulares de acetato, gafas de sol de acetato personalizadas OEM, fábrica de gafas de sol de acetato Mazzucchelli, fabricante de gafas de sol de marca propia, producción OEM de gafas de sol, proveedor de monturas de acetato, fabricante de gafas de sol personalizadas"
 ---
 
 ## Características

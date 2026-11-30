@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Kính Mát Titan Xa Xỉ Độc Đáo | Đối Tác Sản Xuất"
-seoDescription: "Nâng tầm thương hiệu kính mắt của bạn với kính mát titan cao cấp KTS-212. Với bản lề thùng 2+1 bền bỉ và tròng kính nylon với hỗ trợ OEM/ODM đầy đủ 300 MOQ."
-seoKeywords: "nhà sản xuất kính mát titan, nhà cung cấp kính mắt OEM tùy chỉnh, gọng kính titan xa xỉ bán buôn, nhà máy kính mắt titan Trung Quốc, kính mát xa xỉ có thể tùy chỉnh, sản xuất kính mắt cao cấp Trung Quốc, kính mát thiết kế riêng OEM, kính mắt titan nhãn hiệu riêng"
+seoTitle: "Nhà sản xuất kính mát titan tròng liền dạng khiên ôm cong theo yêu cầu | KTS-212"
+seoDescription: "Kính mát càng titan với tròng nylon liền dạng khiên ôm cong. Phát triển đường viền khiên và tông tròng qua ODM; tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát tròng liền kiểu khiên tùy chỉnh, kính mát titan nhãn riêng, nhà sản xuất kính mát tròng liền ODM, xưởng kính mát titan OEM, phát triển kính mát titan tùy chỉnh, nhà cung cấp kính mát titan"
 ---
 
 ## Đặc điểm

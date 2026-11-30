@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Montures optiques de luxe en acétate floral | Usine OEM"
-seoDescription: "Pour marques boutique: montures acétate Mazzucchelli floral bleu et magenta, charnières à 3 charnons et logos sur mesure. Lots OEM/ODM dès 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques de luxe en acétate floral, montures OEM en acétate bleu et magenta, usine de montures optiques sur mesure en Chine, lunettes en marque propre pour marques boutique, acétate Mazzucchelli poli à la main en gros, montures optiques florales avec logo personnalisé, lunettes optiques ODM avec charnières articulées, fournisseur de montures optiques florales prêtes pour verres correcteurs"
+seoTitle: "Usine OEM de montures acétate color-block sur mesure | KAO-156"
+seoDescription: "Montures optiques en acétate carrées arrondies, face à motifs et bord supérieur contrasté. Adaptez ce design color-block en OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate color-block, fabricant de montures en acétate sur mesure, montures optiques OEM ODM, lunettes en acétate en marque propre, montures en acétate Mazzucchelli, montures arrondies en acétate, fabricant de lunettes sur mesure"
 ---
 
 ## Caractéristiques

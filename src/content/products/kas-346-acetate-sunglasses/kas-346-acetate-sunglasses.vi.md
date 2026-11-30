@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat Unisex KAS-346 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu cho kính mát axetat Mazzucchelli chất lượng cao KAS-346. Cung cấp tùy chỉnh OEM/ODM đầy đủ với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, gọng axetat bán sỉ, nhà máy kính mắt Trung Quốc, kính mát theo yêu cầu OEM, nhà cung cấp kính mát cao cấp, sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát vuông bằng axetat Mazzucchelli | KAS-346"
+seoDescription: "Kính mát vuông bản dày bằng axetat Mazzucchelli, JIMEI hoặc JINYU; điều chỉnh dáng gọng ngang phẳng và màu sắc cho sản xuất nhãn riêng. 300 cặp/mẫu."
+seoKeywords: "kính mát vuông axetat Mazzucchelli, nhà sản xuất kính mát vuông axetat theo yêu cầu, kính mát vuông nhãn riêng OEM, phát triển ODM kính mát axetat, nhà máy kính mát tròng nylon, nhà cung cấp gọng kính mát axetat, sản xuất kính mát axetat theo yêu cầu"
 ---
 
 ## Đặc điểm

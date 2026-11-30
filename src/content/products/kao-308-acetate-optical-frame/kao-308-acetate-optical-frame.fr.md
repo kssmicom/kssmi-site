@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Acétate Classique Rétro KAO-308 | Usine sur Mesure"
-seoDescription: "Associez-vous à un partenaire de production de premier plan pour les montures optiques en acétate rétro KAO-308. Finitions polies à la main, MOQ 300 et support complet pour la personnalisation OEM/ODM."
-seoKeywords: "fabricant montures optiques acétate, lunettes OEM personnalisées Chine, montures luxury private label, usine lunettes acétate rétro, production montures optiques sur mesure, lunettes polies à la main en gros, fournisseur lunettes de créateur premium, usine chinoise montures en acétate"
+seoTitle: "Fabricant de montures carrées en acétate sur mesure | KAO-308"
+seoDescription: "Montures optiques carrées en acétate Mazzucchelli aux angles supérieurs biseautés. Adaptez coloris et dimensions pour l'OEM/ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, montures carrées en acétate, fabricant de montures optiques personnalisées, montures en acétate marque privée ODM, usine de lunettes en acétate, fournisseur OEM de montures carrées, développement de montures optiques en acétate rétro"
 ---
 
 ## Caractéristiques

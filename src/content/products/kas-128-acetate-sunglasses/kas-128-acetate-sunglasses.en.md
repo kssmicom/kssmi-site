@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Unique Bold Luxury Acetate Sunglasses | Custom Factory"
-seoDescription: "Elevate your private label portfolio with KAS-128 bold unisex acetate sunglasses. Featuring Mazzucchelli acetate and 300 MOQ. Full OEM/ODM customization."
-seoKeywords: "premium acetate sunglasses manufacturer, KAS-128 custom OEM eyewear, luxury private label sunglasses, wholesale acetate frames China, bespoke fashion eyewear production, Mazzucchelli acetate sunglasses supplier, Chinese eyewear factory OEM, customizable unisex sunglasses"
+seoTitle: "Custom Beveled Rectangle Acetate Sunglasses Manufacturer | KAS-128"
+seoDescription: "Beveled rectangular acetate sunglasses in Mazzucchelli acetate with bold slab rims; pair frame colorways with nylon lens tones under ODM. 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate sunglasses, beveled rectangle acetate sunglasses, bold rectangular acetate sunglasses manufacturer, custom acetate sunglasses factory, private label acetate sunglasses ODM, acetate and nylon lens color matching, ODM acetate sunglasses development"
 ---
 
 ## Technical Features

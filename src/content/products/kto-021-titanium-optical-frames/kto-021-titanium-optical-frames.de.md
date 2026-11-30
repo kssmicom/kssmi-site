@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-021 Stilvolle Luxus-Titan-Brillenfassungen | Maßgeschneidert"
-seoDescription: "Werten Sie Ihre Marke mit KTO-021 Premium-Titan-Brillenfassungen auf. Mit 3-Zylinder-Scharnieren und ergonomischen Nasenpads. Volle OEM/ODM-Anpassung, MOQ 300."
-seoKeywords: "Hersteller Titan-Brillenfassungen, kundenspezifische OEM-Brillenproduktion, Luxus-Eigenmarkenfassungen, chinesische Titanbrillenfabrik, Lieferant von Premium-Brillenfassungen"
+seoTitle: "Hersteller Runder Titan-Brillenfassungen OEM/ODM | KTO-021"
+seoDescription: "Schlanke runde Brillenfassungen aus Titan in Gold- und Schildpatt-Tönen; mit mindestens 300 Paar/Modell sind Ringbreite und Passform für ODM-Projekte anpassbar."
+seoKeywords: "runde Brillenfassungen aus Titan, Hersteller individueller Titanfassungen, Fabrik für schlanke Titanfassungen, Lieferant für Titanfassungen als Private Label, Brillenfassungsproduktion OEM/ODM, individuelle goldene Titanfassungen, Hersteller von Brillenfassungen aus Titan nach Maß"
 ---
 
 ## Eigenschaften

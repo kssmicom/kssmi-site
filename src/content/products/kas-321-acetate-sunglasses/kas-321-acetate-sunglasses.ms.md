@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-321 Cermin Mata Hitam Asetat Klasik Fesyen | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam asetat KAS-321 yang boleh disesuaikan. Menampilkan bahan Mazzucchelli premium dan 300 MOQ untuk jenama global."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, cermin mata label peribadi mewah, borong bingkai asetat Mazzucchelli, kilang cermin mata China, pengeluaran cermin mata tempahan, pembekal cermin mata hitam unisex premium, pengeluaran cermin mata asetat China"
+seoTitle: "Kilang OEM cermin mata hitam asetat segi empat sama label peribadi | KAS-321"
+seoDescription: "Cermin mata hitam segi empat asetat Mazzucchelli dengan rim atas rata dan jambatan lebar, untuk kerja Label Peribadi OEM/ODM. Pengeluaran bermula pada 300 pasang/model."
+seoKeywords: "kilang cermin mata hitam segi empat asetat, cermin mata hitam asetat Mazzucchelli tersuai, pengilang cermin mata hitam label peribadi, cermin mata segi empat asetat OEM ODM, pengeluaran label peribadi cermin mata hitam segi empat, pembangunan cermin mata hitam asetat tersuai, cermin mata hitam segi empat Mazzucchelli OEM"
 ---
 
 ## Ciri-ciri Utama

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Bingkai Optik Asetat Uniseks | Kilang Borong"
-seoDescription: "Lancarkan bingkai optik asetat Mazzucchelli uniseks hitam, merah atau hijau dengan engsel rivet 5 ruas. Warna dan logo timbul OEM/ODM; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat uniseks, bingkai asetat Mazzucchelli OEM hitam, cermin mata optik warna tersuai di China, bingkai optik label peribadi untuk butik, borong bingkai asetat merah dan hijau, bingkai optik dengan logo timbul tersuai, cermin mata asetat dengan engsel berbilang ruas, pembekal bingkai untuk rangkaian optik mewah"
+seoTitle: "Pengeluar Bingkai Cermin Mata Asetat Tebal Tersuai | KAO-158"
+seoDescription: "Bingkai optik segi empat tepat berim tebal daripada asetat Mazzucchelli separa lut sinar. Sesuaikan perkadaran hadapan yang tebal untuk OEM label peribadi; 300 pasang/model."
+seoKeywords: "bingkai cermin mata asetat rim tebal, pengeluar cermin mata tersuai, bingkai optik OEM ODM, cermin mata asetat jenama sendiri, bingkai asetat Mazzucchelli, bingkai segi empat tepat rim tebal, pengeluar bingkai asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

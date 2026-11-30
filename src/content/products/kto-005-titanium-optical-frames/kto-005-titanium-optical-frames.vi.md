@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận Titan cao cấp KTO-005 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với gọng kính titan và axetat sang trọng có thể tùy chỉnh. Hỗ trợ OEM/ODM đầy đủ với MOQ 300 cho các thương hiệu toàn cầu."
-seoKeywords: "nhà sản xuất gọng kính titan, kính mắt axetat titan tùy chỉnh, gọng kính thương hiệu riêng xa xỉ, bán sỉ kính mắt cao cấp Trung Quốc, sản xuất gọng kính theo yêu cầu, nhà máy kính mắt OEM Trung Quốc, nhà cung cấp gọng kính cao cấp, gọng titan tùy chỉnh"
+seoTitle: "Nhà sản xuất Gọng kính vuông đỉnh phẳng axetat titan theo yêu cầu OEM | KTO-005"
+seoDescription: "Gọng kính quang học vuông đỉnh phẳng bằng axetat và titan với phần trên có vân; phát triển hình dáng mặt trước và phối màu cho sản xuất OEM từ 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học vuông đỉnh phẳng titan, nhà sản xuất gọng kính axetat titan theo yêu cầu, gọng kính vuông thương hiệu riêng, phát triển gọng kính quang học OEM ODM, nhà cung cấp gọng kính axetat titan, nhà sản xuất kính mắt theo yêu cầu, nhà máy gọng kính axetat"
 ---
 
 ## Đặc điểm

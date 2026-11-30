@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Frame Optik Asetat Mewah | Pabrikan Kustom"
-seoDescription: "Mitra karo pabrikan kacamata utama kanggo frame asetat Mazzucchelli sing mewah. Kita nawakake kustomisasi OEM/ODM kustom lan engsel rivet 3+2 ing 300 MOQ."
-seoKeywords: "pabrikan frame optik asetat, pabrik kacamata OEM kustom, kacamata label pribadi mewah, frame optik asetat grosir, produksi kacamata kustom China, supplier frame optik premium, kacamata asetat sing bisa dikustomisasi, desainer kacamata independen OEM"
+seoTitle: "Produsen bingkai asetat persegi kandel label pribadi | KAO-325"
+seoDescription: "Bingkai asetat Mazzucchelli persegi kandel kanthi rim bulus lan gagang bordeaux. Iyolah kombinasi werna lan ukuran bingkai; 300 pasang/model."
+seoKeywords: "produsen bingkai optik asetat Mazzucchelli, bingkai asetat persegi kandel manut pesenan, bingkai optik asetat kandel OEM, bingkai kacamata label pribadi ODM, supplier bingkai kacamata asetat bulus, pabrik ukuran bingkai asetat manut pesenan, pangembangan kacamata persegi kandel"
 ---
 
 ## Fitur

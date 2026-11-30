@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng Kính Cận Axetat Cổ Điển Sang Trọng KAO-321 | Nhà Cung Cấp Bán Sỉ"
-seoDescription: "Nâng tầm thương hiệu của bạn với gọng kính cận axetat sang trọng có thể tùy chỉnh KAO-321. Đặc điểm bản lề đinh tán 4+3, MOQ 300 và sản xuất OEM/ODM chuyên nghiệp."
-seoKeywords: "nhà sản xuất gọng kính axetat, xưởng kính mắt tùy chỉnh Trung Quốc, bán sỉ gọng kính sang trọng, nhà cung cấp gọng kính OEM, kính mắt axetat tùy chỉnh, sản xuất kính mắt Trung Quốc, nhà cung cấp nhãn hàng thời trang boutique, gọng kính nhãn hiệu riêng"
+seoTitle: "Nhà máy Gọng kính axetat tròn nhãn hiệu riêng OEM | KAO-321"
+seoDescription: "Gọng kính tròn xanh lá đậm bằng axetat Mazzucchelli với vành dày. Điều chỉnh màu sắc và kích thước ôm mặt cho đơn nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng axetat tròn tùy chỉnh OEM, nhà máy kính axetat xanh lá đậm, gọng kính nhãn hiệu riêng ODM, nhà cung cấp gọng kính axetat vành dày, phát triển màu axetat tùy chỉnh, sản xuất gọng kính axetat"
 ---
 
 ## Đặc điểm

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-301 Gafas de Sol de Acetato Atrevidas y de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las atrevidas gafas de sol de acetato KAS-301 personalizables. Material Mazzucchelli premium, bisagras 4+3 y MOQ de 300 para OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de lujo de marca propia, fábrica de monturas de acetato de China, producción de gafas de sol a medida, proveedor de gafas de acetato Mazzucchelli, socio de marcas de gafas premium, fabricación de gafas en China"
+seoTitle: "Fabricante de gafas de sol rectangulares de acetato de diseño marcado a medida | KAS-301"
+seoDescription: "Gafas de sol rectangulares de diseño marcado con aros gruesos en acetato Mazzucchelli, JIMEI o JINYU. Adapte el frente macizo y el tono de lentes para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato rectangulares a medida, gafas de sol de acetato audaces OEM ODM, gafas de sol de acetato marca propia, fábrica de gafas de sol de acetato Mazzucchelli, proveedor de gafas de sol de acetato con montura gruesa, gafas de sol rectangulares macizas OEM, fabricante de gafas de sol de acetato a medida"
 ---
 
 ## Características

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-337 Retro Acetate Optical Frames | Wholesale B2B Supplier"
-seoDescription: "Partner with a leading factory for premium Mazzucchelli acetate retro optical frames. Features custom stable rivet hinges, 300 MOQ, and full OEM/ODM services."
-seoKeywords: "acetate optical frames manufacturer, custom OEM optical frames, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, customizable optical frames, premium eyewear supplier, China eyewear production"
+seoTitle: "Custom Two-Tone Square Acetate Frames Manufacturer | KAO-337"
+seoDescription: "Two-tone square acetate frames with a stepped flat brow, built for OEM and private label orders. Adapt the colour pairing and frame width; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom two-tone square acetate frames, stepped brow square frames OEM, private label acetate eyewear ODM, striped acetate optical frames supplier, custom acetate frame dimensions, two-tone eyewear development factory"
 ---
 
 ## Technical Features

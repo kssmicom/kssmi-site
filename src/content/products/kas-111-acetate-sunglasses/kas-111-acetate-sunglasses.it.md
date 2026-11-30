@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-111 Occhiali da Sole Audaci Vintage | Produttore su Misura"
-seoDescription: "Collabora con un produttore leader per gli occhiali da sole in acetato audaci e vintage KAS-111. Montature Mazzucchelli di alta qualità con cerniere 3+2. OEM/ODM completo con MOQ 300."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, ingrosso occhiali vintage audaci, fabbrica occhiali acetato Cina, fornitore occhiali private label, montature acetato Mazzucchelli Cina, occhiali da sole unisex personalizzabili, produzione occhiali su misura"
+seoTitle: "Produttore OEM di occhiali da sole quadrati in acetato su misura | KAS-111"
+seoDescription: "Occhiali da sole quadrati marcati in acetato Mazzucchelli con angoli esterni sagomati; sviluppo private label con larghezze adattate e tinta lenti, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole quadrati in acetato OEM, fabbrica di occhiali da sole in acetato private label, produttore di occhiali in acetato su misura, fornitore di occhiali da sole in acetato sagomato, sviluppo ODM di occhiali da sole, produttore di occhiali quadrati dal design deciso"
 ---
 
 ## Caratteristiche

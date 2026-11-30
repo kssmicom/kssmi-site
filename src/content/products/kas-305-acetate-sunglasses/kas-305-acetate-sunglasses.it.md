@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Classico Retrò KAS-305 | Produttore su Misura"
-seoDescription: "Migliora il tuo portafoglio private label con gli occhiali da sole in acetato classico retrò KAS-305 personalizzabili. Acetato premium Mazzucchelli, MOQ 300 e supporto OEM/ODM."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole OEM personalizzati, montature acetato Mazzucchelli all'ingrosso, produzione occhiali Cina, occhiali da sole private label lusso, occhiali acetato personalizzabili, fabbrica occhiali personalizzati cinese, produttore occhiali da sole su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole cat-eye in acetato private label | KAS-305"
+seoDescription: "Occhiali da sole in acetato occhio di gatto con angoli rialzati in Mazzucchelli. Sviluppate il profilo retrò e la tonalità delle lenti per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato occhio di gatto su misura, occhiali da sole in acetato occhio di gatto OEM ODM, occhiali da sole in acetato occhio di gatto private label, fabbrica di occhiali da sole in acetato Mazzucchelli, fornitore di occhiali da sole in acetato occhio di gatto, occhiali da sole occhio di gatto con lenti in nylon OEM, produttore di occhiali da sole in acetato su misura"
 ---
 
 ## Caratteristiche

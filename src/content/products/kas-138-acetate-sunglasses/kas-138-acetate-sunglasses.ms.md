@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-138 Cermin Mata Hitam Asetat Mewah Bergaya | Pengilang Tempahan"
-seoDescription: "Tingkatkan jenama anda dengan cermin mata hitam asetat mewah KAS-138. Bingkai Mazzucchelli premium dengan MOQ 300. Sokongan penyesuaian tempahan OEM/ODM China sepenuhnya sekarang."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, eyewear label peribadi mewah, kilang asetat Mazzucchelli China, pembekal cermin mata hitam fesyen unisex, pengeluaran eyewear tempahan, borong bingkai asetat mewah, cermin mata hitam boleh suai China"
+seoTitle: "Pengilang cermin mata hitam bujur nipis tersuai | KAS-138"
+seoDescription: "Cermin mata hitam bujur nipis dengan hadapan gabungan bahan dan tangkai asetat Mazzucchelli. Sesuaikan pemilihan kanta nilon untuk pesanan label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam bujur, cermin mata hitam nipis tersuai OEM, kilang cermin mata hitam dengan tangkai asetat Mazzucchelli, cermin mata hitam bujur label peribadi, pembekal cermin mata hitam, pengeluar cermin mata hitam OEM, cermin mata hitam bujur tersuai"
 ---
 
 ## Ciri-ciri Utama

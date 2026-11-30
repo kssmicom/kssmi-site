@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-007 Kacamata Hitam Titanium Mewah | Pabrikan OEM Premium"
-seoDescription: "Mundhakaken portofolio kacamata label pribadi sampeyan karo kacamata hitam titanium mewah kita. Nampilake plating ion premium lan kustomisasi OEM/ODM lengkap karo MOQ 300."
-seoKeywords: "pabrikan kacamata hitam titanium, kacamata label pribadi mewah, kacamata hitam oem kustom, frame titanium pesenan, pabrik kacamata premium cina, supplier kacamata hitam busana butik, kacamata hitam titanium grosir"
+seoTitle: "Pabrik kacamata srengenge titanium aviator desain kandel jembatan dobel | KJS-007"
+seoDescription: "Kacamata srengenge aviator persegi jembatan ganda saka titanium, diprodhuksi minangka label pribadi utawa OEM/ODM, paling sithik 300 pasang/model."
+seoKeywords: "pabrikan kacamata srengenge titanium, kacamata srengenge aviator jembatan ganda, pabrik kacamata srengenge aviator persegi, kacamata srengenge aviator kustom OEM, kacamata srengenge aviator label pribadi, pabrikan kacamata titanium mewah, pabrikan kacamata srengenge OEM/ODM"
 ---
 
 ## Fitur

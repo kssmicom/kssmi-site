@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-224 Luxury Carbon Fiber Optical Frame | OEM Manufacturer"
-seoDescription: "KSO-224: A luxury carbon fiber optical frame with titanium temples and a unique mahogany finish. 200 MOQ. Premium OEM/ODM customization for global eyewear brands."
-seoKeywords: "carbon fiber optical frames, custom titanium eyewear, luxury glasses manufacturer China, wholesale carbon fiber frames, OEM eyewear factory, private label optical frames, carbon fiber eyewear supplier, bespoke luxury frames"
+seoTitle: "Private Label Mahogany Carbon Fiber Optical Frames OEM Factory | KSO-224"
+seoDescription: "Rectangular carbon fiber optical frames in a mahogany mountain-grain finish with titanium temples, carried into private label production at 200 pairs/model."
+seoKeywords: "mahogany carbon fiber optical frames, rectangular carbon fiber frames, wood grain carbon fiber eyewear, custom private label optical frames, carbon fiber frame manufacturer OEM, ODM eyeglass frame development, titanium temple optical frames"
 ---
 
 ## Technical Features

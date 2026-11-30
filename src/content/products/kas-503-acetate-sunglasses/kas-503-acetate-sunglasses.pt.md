@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Óculos de Sol em Acetato Premium Elegantes | Fabricante OEM"
-seoDescription: "Eleve o seu portfólio de marca própria com óculos de sol em acetato Mazzucchelli premium. Oferecendo personalização OEM/ODM completa e MOQ confiável de 300 para marcas globais."
-seoKeywords: "fabricante de óculos de sol em acetato, óculos de sol oem personalizados, óculos de marca própria premium, armações de acetato no atacado, fábrica de óculos chinesa, fornecedor de óculos de sol personalizados, fabricação de óculos boutique, produção de óculos de sol sob medida"
+seoTitle: "Fabricante OEM de Óculos de Sol Cat-Eye Slim em Acetato | KAS-503"
+seoDescription: "Óculos de sol cat-eye slim em acetato Mazzucchelli com lentes de nylon; personalizamos o perfil erguido e o acabamento tartaruga, mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol cat-eye slim em acetato Mazzucchelli, fabricante de óculos de sol cat-eye slim, óculos de sol cat-eye em acetato personalizados OEM, desenvolvimento de óculos de sol cat-eye de marca própria, fornecedor de óculos de sol cat-eye com lentes de nylon, fábrica de armações de sol em acetato ODM, fornecimento de óculos de sol cat-eye em acetato"
 ---
 
 ## Características

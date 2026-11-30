@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-101 Bold Fashion Cermin Mata Hitam Asetat | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio label peribadi mewah anda dengan cermin mata hitam asetat yang berani dan boleh disesuaikan. Kami menawarkan pengeluaran OEM/ODM penuh dan penjenamaan tersuai dengan 300 MOQ."
-seoKeywords: "pengilang cermin mata hitam asetat, cermin mata hitam OEM tersuai, kacamata label peribadi mewah, bingkai asetat borong, kilang kacamata China, cermin mata hitam fesyen OEM, pembekal kacamata premium, pengeluaran asetat tersuai"
+seoTitle: "Kilang OEM Cermin Mata Hitam Asetat Segi Empat Tebal Tersuai | KAS-101"
+seoDescription: "Cermin mata hitam segi empat asetat dengan hadapan lutsinar tebal dan kanta nilon. Siluet tebal dan warna kanta boleh disesuaikan dengan reka bentuk anda; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam segi empat tebal asetat, cermin mata hitam asetat Mazzucchelli OEM, cermin mata hitam segi empat bingkai tebal tersuai, kilang cermin mata hitam segi empat asetat, pembekal cermin mata hitam asetat label peribadi, pembangunan ODM cermin mata hitam segi empat fesyen, pengeluar cermin mata asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

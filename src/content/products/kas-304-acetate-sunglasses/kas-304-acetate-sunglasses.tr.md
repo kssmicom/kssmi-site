@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Retro Moda Asetat Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "Özelleştirilebilir KAS-304 retro asetat güneş gözlükleri ile özel marka portföyünüzü yükseltin. Küresel moda markaları için Mazzucchelli asetat ve 300 MOQ özelliği."
-seoKeywords: "KAS-304 asetat gözlük üreticisi, özel OEM asetat gözlük, lüks özel marka gözlük fabrikası, Çinli premium asetat çerçeveler, retro moda güneş gözlüğü tedarikçisi, Çin'de ısmarlama gözlük üretimi, toptan unisex asetat güneş gözlüğü, özelleştirilebilir moda gözlük ortağı"
+seoTitle: "Özel üretim retro kare asetat güneş gözlüğü OEM üreticisi | KAS-304"
+seoDescription: "Yumuşak köşeli retro kare asetat güneş gözlükleri; Mazzucchelli asetat. Asetat levhanızı seçin ve OEM için çerçeve ölçülerini uyarlayın; 300 çift/model."
+seoKeywords: "özel üretim kare asetat güneş gözlüğü üreticisi, retro asetat güneş gözlüğü OEM ODM, özel etiket asetat güneş gözlüğü fabrikası, Mazzucchelli asetat güneş gözlüğü tedarikçisi, retro kare asetat güneş gözlüğü tedarikçisi, yumuşak köşeli asetat güneş gözlüğü OEM, özel üretim asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

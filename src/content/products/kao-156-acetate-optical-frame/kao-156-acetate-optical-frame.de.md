@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Florale Luxus-Acetat-Brillenfassungen | OEM-Fabrik"
-seoDescription: "Für Boutiquemarken: florale Mazzucchelli-Acetatfassungen in Blau & Magenta mit 3-teiligen Scharnieren und Logos. OEM/ODM-Bestellungen ab 300 Paar/Modell."
-seoKeywords: "Hersteller floraler Luxus-Acetat-Brillenfassungen, blaue und magentafarbene OEM-Acetat-Fassungen, Fabrik für individuelle Brillenfassungen in China, Eigenmarken-Brillen für Boutiquemarken, Großhandel für handpoliertes Mazzucchelli-Acetat, florale Brillenfassungen mit individuellem Logo, ODM-Korrektionsfassungen mit mehrteiligen Scharnieren, Zulieferer floraler Brillenfassungen zur Korrektionsverglasung"
+seoTitle: "OEM-Fabrik für Colour-Block-Acetatbrillenfassungen nach Maß | KAO-156"
+seoDescription: "Abgerundet quadratische Acetat-Brillenfassungen mit gemusterter Front und kontrastierendem Oberrand. Passen Sie das Colour-Block-Design per OEM/ODM an; 300 Paar/Modell."
+seoKeywords: "Colour-Block-Acetatbrillenfassungen, Hersteller von Acetatfassungen nach Maß, optische Fassungen OEM ODM, Private-Label-Acetatbrillen, Mazzucchelli-Acetatfassungen, abgerundete Acetatfassungen, Brillenhersteller nach Maß"
 ---
 
 ## Eigenschaften

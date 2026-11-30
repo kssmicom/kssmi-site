@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Occhiali da Sole in Metallo Luxury a Doppio Ponte | Fabbrica"
-seoDescription: "Collabora con un produttore personalizzato per gli occhiali da sole in metallo luxury KMS-120. Design a doppio ponte e MOQ di 300 pz. Supporto completo OEM/ODM."
-seoKeywords: "produttore occhiali da sole in metallo, occhiali da sole personalizzati OEM, fabbrica occhiali Cina, fornitore occhiali da sole cinese, marchi eyewear di lusso, montature in metallo private label, occhiali doppio ponte personalizzabili"
+seoTitle: "Fabbrica di occhiali da sole quadrati in metallo con doppio ponte su misura | KMS-120"
+seoDescription: "Occhiali da sole quadrati in metallo con doppio ponte. Adattate barra superiore e calzata delle aste per produrre con il vostro marchio; minimo 300 paia/modello."
+seoKeywords: "occhiali da sole quadrati in metallo con doppio ponte, produttore di occhiali da sole in metallo personalizzati, occhiali da sole con doppio ponte OEM, occhiali da sole in metallo private label, fabbrica di occhiali da sole quadrati in metallo, sviluppo OEM ODM di occhiali da sole, fornitore di occhiali da sole in metallo"
 ---
 
 ## Caratteristiche

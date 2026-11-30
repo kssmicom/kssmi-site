@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-007 Óculos de Sol de Titânio de Luxo | Fabricante OEM Premium"
-seoDescription: "Eleve seu portfólio de óculos de marca própria com nossos óculos de sol de titânio de luxo. Com eletrodeposição iônica e personalização OEM/ODM total com MOQ de 300."
-seoKeywords: "fabricante de óculos de sol de titânio, óculos marca própria de luxo, óculos de sol OEM personalizados, armações de titânio sob medida, fábrica de óculos premium chinesa, fornecedor de óculos de sol de moda boutique, óculos de sol de titânio atacado"
+seoTitle: "Fábrica de óculos de sol aviador de titânio de design marcante com ponte dupla | KJS-007"
+seoDescription: "Óculos de sol aviador quadrados de ponte dupla em titânio, produzidos sob encomenda como marca própria ou OEM/ODM, com mínimo de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol aviador com ponte dupla, fábrica de óculos de sol aviador quadrados, óculos de sol aviador personalizados OEM, óculos de sol aviador de marca própria, fabricante de óculos de titânio de luxo, fabricante de óculos de sol OEM/ODM"
 ---
 
 ## Características

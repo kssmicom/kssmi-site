@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Montature ottiche in acetato trasparente | Fabbrica B2B"
-seoDescription: "Montature in acetato Mazzucchelli trasparente con aste lucidate a mano e cerniere rivettate a 7 snodi. Loghi e colori su misura OEM/ODM; da 300 paia/modello."
-seoKeywords: "produttore di montature ottiche in acetato trasparente, aste in acetato lucidate a mano OEM, montature personalizzate in acetato Mazzucchelli in Cina, montature ottiche private label per boutique, ingrosso occhiali in acetato tartarugato, montature ottiche con logo a rilievo personalizzato, montature ottiche ODM con colori personalizzati, produzione di occhiali di design"
+seoTitle: "Produttore OEM di montature ottiche tonde in acetato | KAO-307"
+seoDescription: "Montature ottiche tonde piccole in acetato Mazzucchelli tartaruga con cerchio sottile. Adatta colori e dimensioni per la tua linea private label; 300 paia/modello."
+seoKeywords: "montature ottiche tonde in acetato, produttore di occhiali su misura, montature ottiche OEM ODM, occhiali in acetato private label, montature in acetato Mazzucchelli, montature tonde piccole, produttore di montature in acetato su misura"
 ---
 
 ## Caratteristiche

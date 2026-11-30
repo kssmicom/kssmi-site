@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-322 Classic Retro Acetate Optical Frame | Bespoke Manufacturer"
-seoDescription: "Elevate your private label with KAO-322 premium acetate optical frames. Features 4+3 barrel rivet hinges and Mazzucchelli materials. Full OEM/ODM & 300 MOQ."
-seoKeywords: "acetate optical frames, fashion eyewear, eyewear manufacturer, Chinese acetate frame factory, luxury private label eyewear, wholesale optical frames, custom acetate frame production, bespoke eyewear supplier"
+seoTitle: "Custom Rectangular Acetate Optical Frames OEM Factory | KAO-322"
+seoDescription: "Olive flat-brow rectangular acetate optical frames in Mazzucchelli acetate. Adapt frame dimensions and colourways for OEM or ODM programs; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom rectangular acetate frames, flat brow acetate frames OEM, private label eyeglass frames ODM factory, olive acetate optical frames supplier, custom acetate frame dimensions, rectangular eyewear development"
 ---
 
 ## Technical Features

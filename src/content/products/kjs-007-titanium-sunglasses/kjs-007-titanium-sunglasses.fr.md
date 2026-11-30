@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Titane de Luxe KJS-007 | Fabricant OEM"
-seoDescription: "Élevez votre portefeuille de lunettes de marque de distributeur avec nos lunettes de soleil en titane de luxe. Placage ionique de qualité et personnalisation complète avec un MOQ de 300."
-seoKeywords: "fabricant lunettes de soleil en titane, lunettes marque de distributeur luxe, lunettes de soleil OEM personnalisées, montures en titane sur mesure, usine lunettes premium chinoise, fournisseur lunettes de soleil mode boutique, lunettes de soleil en titane gros"
+seoTitle: "Usine de lunettes de soleil aviateur en titane au style affirmé à double pont | KJS-007"
+seoDescription: "Lunettes de soleil aviateur carrées à double pont en titane, fabriquées à la commande en marque privée ou OEM/ODM, avec un minimum de 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil aviateur à double pont, usine de lunettes de soleil aviateur carrées, lunettes de soleil aviateur personnalisées OEM, lunettes de soleil aviateur de marque privée, fabricant de lunettes en titane de luxe, fabricant de lunettes de soleil OEM/ODM"
 ---
 
 ## Caractéristiques

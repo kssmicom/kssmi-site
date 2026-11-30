@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-319 时尚经典醋酸纤维太阳镜 | 定制工厂"
-seoDescription: "通过可定制的 KAS-319 醋酸纤维太阳镜提升您的私有品牌组合。优质 马祖凯利 结构，300 起订量，全方位 OEM/ODM 制造。"
-seoKeywords: "优质醋酸纤维太阳镜制造商, 定制 OEM 眼镜生产, 奢侈私有品牌太阳镜, 中国板材眼镜工厂, 马祖凯利 醋酸纤维太阳镜批发, 定制时尚眼镜供应商, 可定制的中性太阳镜中国, 高端精品眼镜制造"
+seoTitle: "定制马祖凯利圆形板材太阳镜OEM工厂 | KAS-319"
+seoDescription: "纤细镜框搭配透明、粉色或哈瓦那色的圆形太阳镜，采用马祖凯利（Mazzucchelli）板材，可按自有品牌OEM/ODM批量生产。起订量300付/款。"
+seoKeywords: "板材太阳镜定制制造商, 马祖凯利圆形板材太阳镜, 圆形板材太阳镜工厂, 圆形太阳镜自有品牌, 板材眼镜OEM ODM生产, 定制Mazzucchelli板材太阳镜, 板材太阳镜开发伙伴"
 ---
 
 ## 技术特点

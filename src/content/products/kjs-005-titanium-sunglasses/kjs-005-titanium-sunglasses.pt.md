@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Titânio KJS-005 | Fornecedor Atacadista OEM/ODM"
-seoDescription: "Eleve sua coleção de marca própria com nossos óculos de sol de luxo em titânio de grau aeroespacial. Oferecemos personalização sob medida OEM/ODM completa com um baixo MOQ de 300."
-seoKeywords: "fabricante de óculos de sol em titânio, óculos de luxo oem personalizados, armações de titânio no atacado, fábrica de óculos premium chinesa, fornecedor de óculos de sol sob medida, óculos de sol de marca própria, óculos de titânio personalizáveis"
+seoTitle: "Fábrica OEM de óculos de sol gatinho finos de titânio sob medida | KJS-005"
+seoDescription: "Armação de olho de gato fina em titânio com hastes combinando, adaptável a linhas de marca própria via produção OEM e ODM a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, fornecedor de óculos de sol de olho de gato finos, fábrica de óculos personalizados de titânio, óculos de sol de olho de gato de marca própria, fabricante de óculos de sol OEM/ODM, óculos de sol com armação totalmente de titânio, fabricante de óculos de sol de metal de luxo"
 ---
 
 ## Características

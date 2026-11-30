@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Luxo KTS-023 em Titânio | Fabricante Sob Medida"
-seoDescription: "Faça parceria com um fabricante líder para óculos de sol de titânio de luxo KTS-023. Especializado em produção OEM/ODM de alto padrão para marcas globais com MOQ 300."
-seoKeywords: "fabricante de óculos de titânio, óculos OEM sob medida, armações de marca própria de luxo, óculos de titânio de designer, fábrica de óculos na China, óculos de titânio no atacado, produção de óculos personalizáveis, fornecedor de óculos premium"
+seoTitle: "Fabricante de óculos de sol geométricas de titânio sob medida | KTS-023"
+seoDescription: "Óculos de sol geométricas em titânio com armação fina de aro completo. O desenvolvimento OEM e de marca própria cobre acabamento metálico e cores; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol geométricas de titânio personalizados, fornecedor de óculos de sol de marca própria, fábrica de óculos de sol OEM ODM, óculos de titânio com aro completo, desenvolvimento de óculos de sol metálicos personalizados, fornecedor de óculos de sol de titânio"
 ---
 
 ## Características

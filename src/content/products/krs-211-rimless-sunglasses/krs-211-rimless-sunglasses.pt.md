@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Luxo KRS-211 em Titânio Rimless | Fabricante Personalizado"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol rimless em titânio KRS-211 personalizáveis. Lentes de nylon premium e MOQ de 300 para marcas boutique de alto padrão."
-seoKeywords: "fabricante de óculos de sol de titânio sem aro, fornecedor de óculos OEM personalizado, óculos de sol de luxo de marca própria, fábrica chinesa de óculos de titânio, produção de armações rimless sob medida, parceiro de marca de óculos boutique, fábrica de produção de óculos de sol na China"
+seoTitle: "Fábrica OEM de óculos de sol geométricos de titânio sem armação sob medida | KRS-211"
+seoDescription: "Óculos de sol geométricos de titânio sem armação, com lentes de náilon degradê; escolha tom e acabamento do titânio para programas ODM, 300 pares/modelo."
+seoKeywords: "óculos de sol de titânio sem armação sob medida, fabricante de óculos de sol geométricos de titânio, óculos de sol de titânio de marca própria, fábrica de óculos de titânio sem armação, óculos de sol com lentes de náilon degradê, óculos de sol de titânio OEM ODM, fornecedor de óculos de sol geométricos sob medida"
 ---
 
 ## Características

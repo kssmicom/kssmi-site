@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-345 Lunettes de Soleil en Acétate Tendance Unisexe | Partenaire de Production"
-seoDescription: "Sublimez votre portefeuille de marque propre avec les lunettes de soleil en acétate tendance unisexe KAS-345. Matériau Mazzucchelli premium, MOQ de 300 et personnalisation OEM/ODM complète."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes unisexe premium, usine de montures en acétate chinoise, lunettes de soleil de marque propre de luxe, lunettes en acétate personnalisables, partenaire de production de lunettes en Chine, lunettes de mode sur mesure"
+seoTitle: "Fabricant OEM de lunettes de soleil rectangulaires en acétate sur mesure | KAS-345"
+seoDescription: "Lunettes de soleil rectangulaires en acétate Mazzucchelli, fabriquées en OEM avec ajustement selon vos spécifications et coloris; à partir de 300 paires/modèle."
+seoKeywords: "lunettes de soleil rectangulaires en acétate Mazzucchelli, lunettes de soleil en acétate rectangulaires sur mesure, lunettes de soleil en acétate marque privée OEM, usine de lunettes de soleil rectangulaires, verres de soleil en nylon sur mesure, fabricant de lunettes en acétate, développement OEM de lunettes de soleil en acétate"
 ---
 
 ## Caractéristiques

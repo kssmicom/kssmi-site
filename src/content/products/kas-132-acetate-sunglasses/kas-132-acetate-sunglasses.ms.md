@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Flat-top Oversized KAS-132 | Pembekal Custom"
-seoDescription: "Luaskan rangkaian kacamata mewah anda dengan cermin mata hitam asetat flat-top oversized KAS-132. Bingkai Mazzucchelli premium, MOQ 300. Penyesuaian penuh OEM/ODM."
-seoKeywords: "pengilang cermin mata hitam asetat, kacamata flat-top tersuai, cermin mata hitam oversized OEM, bingkai asetat Mazzucchelli, kilang kacamata China, cermin mata hitam label peribadi mewah, pengeluaran kacamata tempahan, borong cermin mata hitam asetat"
+seoTitle: "Kilang OEM cermin mata hitam asetat Mazzucchelli atas rata tersuai | KAS-132"
+seoDescription: "Cermin mata hitam asetat Mazzucchelli atas rata bersaiz besar, disesuaikan untuk projek OEM label peribadi, dengan kanta nilon dan 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam atas rata, cermin mata hitam asetat besar OEM, kilang cermin mata hitam asetat Mazzucchelli, cermin mata hitam atas rata tersuai, cermin mata hitam besar label peribadi, pembekal cermin mata hitam asetat, pembangunan cermin mata hitam OEM"
 ---
 
 ## Ciri-ciri Utama

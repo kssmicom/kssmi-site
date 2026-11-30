@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-204 Luxury Rimless Metal Sunglasses | OEM Factory Supplier"
-seoDescription: "Source premium KRS-204 rimless metal sunglasses from a top Chinese OEM/ODM factory. High-grade nylon lenses and spring hinges. 300 MOQ for global B2B brands."
-seoKeywords: "rimless metal sunglasses manufacturer, custom OEM sunglasses China, private label eyewear supplier, wholesale luxury rimless frames, high-end eyewear ODM factory, nylon lens sunglasses wholesale, premium metal eyewear exporter, B2B sunglasses customization"
+seoTitle: "Custom Hexagon Rimless Metal Sunglasses ODM Manufacturer | KRS-204"
+seoDescription: "Hexagon rimless sunglasses in premium metal frames, supporting ODM frame development and custom nylon lens tints in private-label production; 300 pairs/model."
+seoKeywords: "hexagon rimless sunglasses manufacturer, custom metal sunglasses OEM, private label sunglasses factory, rimless eyewear ODM supplier, nylon lens sunglasses manufacturer, ODM frame development, custom sunglasses manufacturer"
 ---
 ## Technical Features
 

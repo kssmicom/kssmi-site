@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Logam Klasik Mewah KMS-507 | Pengilang B2B"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan cermin mata hitam logam KMS-507 yang boleh disesuaikan. Kami menawarkan perkhidmatan OEM/ODM lengkap, kanta nilon premium dan MOQ rendah 300 unit."
-seoKeywords: "pengilang cermin mata hitam logam, cermin mata hitam logam tersuai, cermin mata hitam logam borong, cermin mata hitam logam OEM, kilang cermin mata China, jenama cermin mata hitam label peribadi, cermin mata hitam boleh suai B2B, pembekal cermin mata hitam"
+seoTitle: "Pengilang cermin mata hitam tanpa bingkai nipis tersuai | KMS-507"
+seoDescription: "Cermin mata hitam logam tanpa bingkai dengan jambatan nipis. Bangunkan tona kanta gradien dan kemasan logam melalui pengeluaran ODM; minimum 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam logam tanpa bingkai, cermin mata hitam tanpa bingkai tersuai, cermin mata hitam tanpa bingkai nipis OEM, cermin mata tanpa bingkai label peribadi, pembekal cermin mata hitam logam OEM ODM, kilang cermin mata hitam tersuai, pembangunan cermin mata logam tanpa bingkai"
 ---
 
 ## Ciri-ciri Utama

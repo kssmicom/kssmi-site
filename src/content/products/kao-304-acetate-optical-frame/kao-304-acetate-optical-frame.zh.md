@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 条纹板材光学镜架 | 定制制造商"
-seoDescription: "采购条纹马祖凯利（Mazzucchelli）板材光学镜架，搭载7牙铰链，尺寸为48-22-145mm。支持OEM/ODM尺寸定制与金属Logo，300付/款起订。"
-seoKeywords: "条纹板材光学镜架制造商, 定制金属Logo光学眼镜, 中国OEM马祖凯利板材镜架, 玳瑁纹光学镜架批发, 时装品牌私有品牌镜架, 定制尺寸板材眼镜, 铆钉铰链光学镜架供应商, 零售连锁ODM光学镜架"
+seoTitle: "自有品牌长方形板材镜架OEM工厂 | KAO-304"
+seoDescription: "宽镜片、条纹板材镜腿的柔和长方形光学镜架。可按自有品牌开发配色与镜架尺寸；300付/款。"
+seoKeywords: "长方形板材光学镜架, 自有品牌板材镜架制造商, OEM ODM光学镜架, 马祖凯利板材镜架, 宽镜片长方形眼镜架, 定制眼镜制造商, 板材镜架开发"
 ---
 
 ## 特点

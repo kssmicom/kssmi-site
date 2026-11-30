@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Unisex Mewah KMO-252 | Pengilang Tempahan"
-seoDescription: "Bingkai optik logam mewah KMO-252 berprestasi tinggi yang menampilkan engsel spring dan kanta nilon. Penyesuaian OEM/ODM penuh untuk jenama premium dengan 300 MOQ."
-seoKeywords: "pengilang bingkai optik logam, kacamata OEM tersuai, bingkai label peribadi mewah, kilang kacamata logam China, borong bingkai optik unisex, pembekal kacamata premium, kacamata logam boleh suai, pengeluaran kacamata tempahan"
+seoTitle: "Kilang OEM bingkai optik logam bulat nipis label peribadi | KMO-252"
+seoDescription: "Bingkai optik logam bulat nipis dengan rim ringan dan tangkai ringkas. Bawa bentuk minimal ini ke pengeluaran OEM atau ODM dari 300 pasang/model."
+seoKeywords: "bingkai optik logam bulat nipis, pengilang bingkai optik logam tersuai, bingkai optik label peribadi, bingkai cermin mata OEM ODM, pembekal cermin mata logam bulat minimal, kilang cermin mata tersuai, pembekal bingkai logam rim nipis"
 ---
 
 ## Ciri-ciri Utama

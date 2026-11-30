@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Kacamata Hitam Titanium Fesyen Unik | Mitra Produksi"
-seoDescription: "Partner karo produsen utama kacamata hitam titanium mewah. Nawakake kustomisasi OEM / ODM lengkap kanggo label pribadi kanti 300 MOQ lan lensa nilon."
-seoKeywords: "produsen kacamata hitam titanium, kacamata hitam OEM kustom, kacamata label pribadi mewah, frame titanium grosir, pabrik kacamata China, supplier kacamata hitam premium"
+seoTitle: "Pabrik Kacamata Hitam Titanium Bunder Label Pribadi | KTS-021"
+seoDescription: "Kembangna kacamata hitam titanium bunder tipis kanggo label pribadi lan pilih lensa nilon sing cocog karo desain sampeyan; minimal 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium bunder kustom, kacamata hitam titanium bunder label pribadi, produksi kacamata hitam titanium OEM, pabrik kacamata titanium ODM, kacamata hitam titanium bunder khusus, pangembangan kacamata titanium kustom"
 ---
 
 ## Fitur Utama

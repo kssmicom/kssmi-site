@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol de Acetato Ousados KAS-126 | Fabricante Personalizado"
-seoDescription: "Parceria com um fabricante líder para óculos de sol ousados em acetato. Com acetato Mazzucchelli e dobradiças 3+2, oferecemos OEM/ODM com um baixo MOQ de 300 pçs."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de marca própria de luxo, fornecedor de armações de acetato chinês, fábrica de óculos de sol sob medida, atacado de óculos de moda, parceiro de produção de marcas premium, óculos de sol unissex personalizáveis"
+seoTitle: "Fábrica OEM de óculos de sol retangulares de acetato de contornos suaves sob medida | KAS-126"
+seoDescription: "Óculos de sol retangulares de contornos suaves e armação espessa em acetato Mazzucchelli ou JIMEI; adapte o perfil profundo para produção OEM de marca própria. 300 pares/modelo."
+seoKeywords: "óculos de sol retangulares de acetato Mazzucchelli, óculos de sol retangulares de acetato de contornos suaves, fabricante de óculos de sol de acetato com armação espessa, fábrica OEM de óculos de sol de acetato sob medida, fabricante de óculos de sol de acetato marca própria, desenvolvimento do perfil da armação em acetato, óculos de sol com lentes de nylon OEM"
 ---
 
 ## Características

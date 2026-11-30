@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-348 Klasik Retro Asetat Optik Çerçeveler | Özel Tedarikçi"
-seoDescription: "Optik zincirinizi KAO-348 premium Mazzucchelli asetat çerçevelerle yükseltin. 300 MOQ ile tam OEM/ODM özelleştirme sunuyoruz."
-seoKeywords: "asetat optik çerçeve üreticisi, özel oem gözlük, lüks özel marka gözlükler, toptan özel asetat çerçeveler"
+seoTitle: "OEM/ODM Kalın Dikdörtgen Asetat Çerçeve Üreticisi | KAO-348"
+seoDescription: "Siyah veya kaplumbağa desenli, düz üst hatlı kalın dikdörtgen Mazzucchelli asetat çerçeveler. uyumunu ve ön yüzü OEM/ODM için uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, kalın dikdörtgen asetat çerçeve OEM, özel üretim kalın asetat gözlük çerçevesi fabrikası, özel etiket asetat optik çerçeve ODM, düz üst hatlı asetat çerçeve geliştirme, geniş asetat çerçeve uyum özelleştirme, Mazzucchelli asetat gözlük tedarikçisi"
 ---
 
 ## Özellikler

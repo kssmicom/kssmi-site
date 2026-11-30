@@ -41,9 +41,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-006 Luxus-Titan-Sonnenbrille | Maßgeschneiderter OEM-Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit individualisierbaren Sonnenbrillen aus Titan in Luft- und Raumfahrtqualität. Wir bieten maßgeschneiderte OEM/ODM-Fertigung mit einer flexiblen MOQ von 300."
-seoKeywords: "titan sonnenbrillen hersteller, maßgeschneiderte oem brillenfabrik, luxus eigenmarken sonnenbrillen, lieferant von premium-titanrahmen, chinesische brillenproduktion nach maß, großhandel luxus-sonnenbrillen, optische fassungen china"
+seoTitle: "ODM-Hersteller quadratischer Navigator-Sonnenbrillen aus Titan | KJS-006"
+seoDescription: "Eckige Titan-Navigator-Sonnenbrille mit Doppelsteg und Nylonlinsen, im ODM- oder Private-Label-Verfahren ab 300 Paar/Modell entwickelt."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, quadratische Navigator-Sonnenbrillen, Sonnenbrillen aus Titan mit Doppelsteg, Fabrik für Navigator-Sonnenbrillen nach Maß, Titan-Sonnenbrillen als Private Label, Lieferant von Sonnenbrillen mit Nylonlinsen, Hersteller von Brillen für OEM/ODM"
 ---
 
 ## Eigenschaften

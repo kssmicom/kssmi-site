@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Luxury Retro Acetate Optical Frame | Production Partner"
-seoDescription: "Elevate your private label portfolio with the KAO-312 Luxury Acetate Optical Frame. Custom Mazzucchelli acetate, 300 MOQ, and full OEM/ODM branding support."
-seoKeywords: "Mazzucchelli acetate, acetate optical frames, eyewear manufacturer, China eyewear factory, luxury fashion houses, private label eyewear, customizable optical frames, retro acetate eyewear"
+seoTitle: "Private Label Thick-Rim Acetate Frames Manufacturer | KAO-312"
+seoDescription: "Thick-rim square Mazzucchelli acetate optical frames with a bold brow. Develop Havana and neon colourways plus sizes for OEM/ODM; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, thick-rim square eyeglass frames, custom acetate frames manufacturer, private label optical frames ODM, acetate eyewear OEM factory, Havana acetate frames supplier, bold acetate frame development"
 ---
 
 ## Technical Features

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Fashion KAS-103 | Fábrica Custom China"
-seoDescription: "Asóciese con nuestra fábrica para las audaces gafas de sol de acetato KAS-103. Con patrones Mazzucchelli premium y bisagras 3+2. OEM/ODM profesional con MOQ 300."
-seoKeywords: "fabricante gafas de sol acetato, gafas sol OEM personalizadas, eyewear marca propia lujo, monturas acetato mayorista, fábrica gafas China, gafas sol fashion OEM, proveedor eyewear premium, producción acetato a medida"
+seoTitle: "Fabricante de gafas de sol de acetato a cuadros a medida | KAS-103"
+seoDescription: "Gafas de sol rectangulares de acetato Mazzucchelli con motivo a cuadros; desarrollo de color ODM según sus necesidades. 300 pares/modelo."
+seoKeywords: "gafas de sol de acetato Mazzucchelli, fabricante de gafas de sol de acetato a cuadros, gafas de sol rectangulares de acetato OEM, fábrica de gafas de sol de acetato personalizadas, gafas de sol de acetato de marca privada ODM, proveedor de desarrollo de colores de acetato, desarrollo de gafas de sol con lentes de nylon"
 ---
 
 ## Características

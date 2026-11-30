@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Rimless in Metallo di Lusso KRS-204 | Fornitore OEM"
-seoDescription: "Acquista occhiali da sole rimless in metallo KRS-204 di alta qualità da una fabbrica OEM/ODM leader in Cina. Lenti in nylon e cerniere a molla. MOQ 300 per marchi B2B."
-seoKeywords: "produttore occhiali da sole rimless in metallo, occhiali da sole personalizzati OEM Cina, fornitore occhiali private label, ingrosso montature lusso rimless, fabbrica ODM occhiali alta gamma, occhiali da sole lenti nylon ingrosso, esportatore occhiali metallo premium, personalizzazione occhiali B2B"
+seoTitle: "Produttore ODM occhiali da sole in metallo esagonali senza montatura su misura | KRS-204"
+seoDescription: "Occhiali da sole esagonali senza montatura in metallo premium, con sviluppo telaio ODM e tinte lenti in nylon su misura in private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole senza montatura esagonali, occhiali da sole in metallo personalizzati OEM, fabbrica di occhiali da sole private label, fornitore ODM di occhiali senza montatura, produttore di occhiali da sole con lenti in nylon, sviluppo telaio ODM, produttore di occhiali da sole personalizzati"
 ---
 ## Caratteristiche
 

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-106 Kühne Mode-Acetat-Sonnenbrillen | Custom-Fabrikant"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit den kühnen KAS-106 Acetat-Sonnenbrillen. Handgefertigte Mazzucchelli-Rahmen mit 300er MOQ und voller OEM-Individualisierung."
-seoKeywords: "Acetat Sonnenbrillen Hersteller, Custom OEM Sonnenbrillen, Luxus Private Label Brillen, Premium Acetat Rahmen China, chinesische Brillenfabrik, kühne Unisex Sonnenbrillen Lieferant, maßgeschneiderte Acetat Rahmen Produktion, Brillen-Designer Fertigung"
+seoTitle: "OEM-Fabrik für kantige Acetat-Sonnenbrillen nach Maß | KAS-106"
+seoDescription: "Kantige Sonnenbrillen aus Mazzucchelli- oder JIMEI-Acetat mit Nylongläsern; stimmen Sie Rahmenfarbe und individuelle Glasfarben per ODM ab. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat Sonnenbrillen, Hersteller kantiger Acetat-Sonnenbrillen, OEM-Fabrik für markante Acetat-Sonnenbrillen, Lieferant für Acetat-Sonnenbrillen nach Maß, Private Label Acetat-Sonnenbrillen ODM, Entwicklung von Sonnenbrillen mit Nylonlinsen, Farbabstimmung von Acetat und Linsen"
 ---
 
 ## Eigenschaften

@@ -41,9 +41,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-006 Óculos de Sol de Titânio de Luxo | Fabricante OEM Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com óculos de sol de titânio de grau aeroespacial personalizáveis. Oferecemos fabricação OEM/ODM sob medida com um MOQ flexível de 300 peças."
-seoKeywords: "fabricante óculos de sol titânio, fábrica óculos OEM sob medida, óculos de sol luxo marca própria, fornecedor armações titânio premium, produção óculos personalizados China, atacado óculos de sol luxo, armações ópticas personalizadas China"
+seoTitle: "Fabricante ODM de óculos de sol navigator quadrados de titânio | KJS-006"
+seoDescription: "Óculos de sol quadrados em titânio com ponte de barra dupla e lentes de nylon, desenvolvidos em ODM ou marca própria a partir de 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de titânio, óculos de sol navigator quadrados, óculos de sol de titânio com ponte dupla, fábrica de óculos de sol navigator sob medida, óculos de sol de titânio de marca própria, fornecedor de óculos de sol com lentes de nylon, fabricante de óculos OEM/ODM"
 ---
 
 ## Características

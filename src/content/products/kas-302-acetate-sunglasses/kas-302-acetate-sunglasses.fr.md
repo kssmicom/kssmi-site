@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Lunettes de Soleil Unisexe en Acétate Audacieuses | Fabricant Sur Mesure"
-seoDescription: "Améliorez votre portefeuille de marque de distributeur avec les lunettes de soleil unisexe en acétate audacieuses KAS-302. Matériau Mazzucchelli premium et personnalisation OEM/ODM avec un MOQ de 300."
-seoKeywords: "lunettes de soleil en acétate, lunettes de soleil unisexe, fabricant de lunettes, usine de lunettes en Chine, marques de mode de luxe, lunettes de marque de distributeur, production de lunettes personnalisées, fournisseur de lunettes OEM"
+seoTitle: "Usine OEM de lunettes de soleil ovales au style affirmé en acétate Mazzucchelli | KAS-302"
+seoDescription: "Lunettes de soleil ovales au style affirmé en acétate Mazzucchelli à bord supérieur relevé. Adaptez le porté unisexe et la teinte des verres nylon pour votre marque ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate ovales sur mesure, lunettes de soleil en acétate unisexes OEM ODM, lunettes de soleil en acétate marque privée, usine de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil en acétate ovales audacieuses, lunettes de soleil en acétate amples OEM, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

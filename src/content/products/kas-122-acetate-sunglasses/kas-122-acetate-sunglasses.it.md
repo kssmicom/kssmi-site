@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Vintage Classici KAS-122 | Fabbrica B2B Personalizzata"
-seoDescription: "Collabora con la nostra fabbrica per occhiali da sole in acetato premium Mazzucchelli KAS-122. Offriamo personalizzazione OEM/ODM completa con MOQ di 300 pezzi per marchi di lusso."
-seoKeywords: "produttore occhiali da sole acetato, occhiali OEM su misura, occhiali da sole private label lusso, fabbrica montature acetato Cina, fornitore occhiali vintage, produzione occhiali acetato personalizzati, produttore occhiali marchi premium, montature acetato all'ingrosso"
+seoTitle: "Fabbrica OEM di occhiali da sole cat-eye in acetato private label | KAS-122"
+seoDescription: "Occhiali da sole occhio di gatto in acetato Mazzucchelli con bordi rialzati. Adattate la silhouette e il colore delle lenti in nylon per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole occhio di gatto in acetato, occhiali da sole occhio di gatto private label OEM, occhiali da sole occhio di gatto in acetato Mazzucchelli, fabbrica di occhiali da sole occhio di gatto, occhiali da sole in acetato OEM ODM, fornitore di occhiali da sole occhio di gatto su misura, adattamento del design di occhiali da sole in acetato"
 ---
 
 ## Caratteristiche

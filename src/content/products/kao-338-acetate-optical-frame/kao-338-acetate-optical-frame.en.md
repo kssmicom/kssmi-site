@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Retro Luxury Acetate Optical Frames | Custom Supplier"
-seoDescription: "Elevate your luxury eyewear portfolio with customizable Mazzucchelli acetate optical frames. We offer expert OEM/ODM manufacturing with an accessible 300 MOQ."
-seoKeywords: "acetate optical frames manufacturer, custom OEM eyewear factory, luxury private label opticals, wholesale premium acetate frames, Chinese bespoke eyewear production, custom eyewear for designers, luxury optical frame supplier, China acetate glasses factory"
+seoTitle: "Custom Keyhole Round Acetate Frames OEM Factory | KAO-338"
+seoDescription: "Wide round acetate frames with a keyhole bridge and havana rims. Adapt the fit dimensions and acetate colourways for private label production; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, custom keyhole round acetate frames, round acetate optical frames OEM, private label optical frames ODM, havana acetate spectacle frames supplier, custom acetate frame sizing, round eyewear development factory"
 ---
 
 ## Technical Features

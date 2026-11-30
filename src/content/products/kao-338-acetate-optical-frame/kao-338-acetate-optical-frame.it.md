@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Montature Ottiche in Acetato Lusso Retrò | Fornitore"
-seoDescription: "Migliora il tuo portafoglio di occhiali di lusso con montature ottiche in acetato Mazzucchelli personalizzabili. Offriamo produzione OEM/ODM con MOQ di 300."
-seoKeywords: "produttore montature ottiche in acetato, fabbrica occhiali OEM, occhiali di lusso private label, ingrosso montature acetato premium, produzione occhiali cina, occhiali personalizzati designer, fornitore montature ottiche lusso, fabbrica occhiali acetato cina"
+seoTitle: "Fabbrica OEM di montature tonde in acetato a ponte a serratura su misura | KAO-338"
+seoDescription: "Montature rotonde larghe in acetato con ponte a serratura e frontali havana. Adatta misure e colori per il marchio privato; 300 paia/modello."
+seoKeywords: "produttore di montature ottiche in acetato Mazzucchelli, montature in acetato rotonde a serratura su misura, montature ottiche rotonde in acetato OEM, montature ODM per marchio privato, fornitore di montature in acetato havana, personalizzazione misure montature in acetato, fabbrica per lo sviluppo di occhiali rotondi"
 ---
 
 ## Caratteristiche

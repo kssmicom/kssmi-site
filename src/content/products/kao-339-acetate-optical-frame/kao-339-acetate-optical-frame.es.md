@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Acetato Retro Clásica KAO-339 | Proveedor Personalizado"
-seoDescription: "Monturas ópticas retro de acetato premium diseñadas para marcas personalizadas. Fabricadas con acetato Mazzucchelli, MOQ de 300 unidades y producción B2B OEM/ODM."
-seoKeywords: "fabricante de monturas ópticas de acetato, gafas de acetato personalizables, monturas ópticas retro al por mayor, proveedor de gafas de marca propia, fábrica de monturas ópticas en China, gafas de acetato Mazzucchelli, producción de gafas a medida, proveedor de gafas personalizadas de China"
+seoTitle: "Fabricante OEM de monturas cuadradas suaves en acetato a medida | KAO-339"
+seoDescription: "Monturas cuadradas suaves de acetato con aros gruesos y borde inferior redondeado. Desarrolla proporciones y color para programas ODM; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas de acetato cuadradas suaves a medida, monturas cuadradas con aros gruesos OEM, monturas de marca privada en acetato, proveedor de gafas habana de forma cuadrada suave, personalización de medidas de monturas de acetato, desarrollo de gafas de acetato cuadradas"
 ---
 
 ## Características

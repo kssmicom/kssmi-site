@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Mewah Retro KAO-311 | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame optik asetat mewah retro KAO-311. Nganggo asetat Mazzucchelli lan engsel 4+3 barrel. MOQ 300 OEM."
-seoKeywords: "produsen frame optik asetat, kacamata OEM kustom, frame label pribadi mewah, kacamata optik asetat kustom, pabrik kacamata China, supplier kacamata premium, grosir frame asetat, produksi optik China"
+seoTitle: "Produsen Bingkai Optik Asetat Cat-Eye Pesenan | KAO-311"
+seoDescription: "Frame optik mata kucing saka asetat Mazzucchelli kanthi alis njaba munggah. Nyesuaikake kombinasi warna lan amba kanggo OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, frame kacamata asetat mata kucing, produsen frame mata kucing kustom, frame asetat label pribadi ODM, pabrik kacamata asetat, supplier frame mata kucing OEM, pangembangan warna frame mata kucing"
 ---
 
 ## Fitur

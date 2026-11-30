@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Acetato Classici ed Eleganti KAS-319 | Fabbrica su Misura"
-seoDescription: "Arricchisci il tuo portafoglio private label con gli occhiali da sole in acetato personalizzabili KAS-319. Costruzione premium Mazzucchelli, MOQ 300 e produzione completa OEM/ODM."
-seoKeywords: "produttore occhiali da sole in acetato premium, produzione occhiali OEM personalizzati, occhiali da sole private label di lusso, fabbrica cinese occhiali in acetato, occhiali da sole in acetato Mazzucchelli all'ingrosso, fornitore occhiali moda su misura, occhiali da sole unisex personalizzabili Cina, produzione occhiali boutique di alta gamma"
+seoTitle: "Fabbrica OEM di occhiali da sole tondi in acetato Mazzucchelli su misura | KAS-319"
+seoDescription: "Occhiali da sole tondi in acetato Mazzucchelli con montatura sottile, in tonalità trasparente, rosa o avana, prodotti per private label OEM/ODM. Minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato su misura, occhiali da sole tondi in acetato Mazzucchelli, fabbrica di occhiali da sole in acetato tondi, occhiali da sole tondi private label, produzione occhiali in acetato OEM ODM, occhiali da sole in acetato Mazzucchelli su misura, partner di sviluppo di occhiali da sole in acetato"
 ---
 
 ## Caratteristiche Tecniche

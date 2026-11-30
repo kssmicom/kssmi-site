@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Classic Vintage Acetate Sunglasses | Custom Supplier"
-seoDescription: "Elevate your luxury private label with our premium vintage-inspired Mazzucchelli acetate sunglasses. We offer full OEM/ODM bespoke customization at a 300 MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese acetate eyewear factory, bespoke sunglasses OEM, independent designer eyewear supplier, China sunglasses production"
+seoTitle: "Mazzucchelli Round Acetate Sunglasses OEM Manufacturer | KAS-121"
+seoDescription: "Round acetate sunglasses with a compact lens and wide bridge in Mazzucchelli acetate. Adapt the vintage front and lens tint for private label; 300 pairs/model."
+seoKeywords: "round acetate sunglass manufacturer, vintage round sunglasses OEM, private label round acetate sunglasses, Mazzucchelli round acetate sunglasses, custom acetate sunglass factory, OEM ODM round sunglass development, custom sunglasses manufacturer"
 ---
 
 ## Technical Features

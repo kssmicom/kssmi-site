@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Kacamata Hitam Asetat Premium Unisex Kendel | Pabrik Kustom"
-seoDescription: "Kerjasama karo pabrik kustom utama kanggo kacamata hitam asetat unisex kendel KAS-105. Frame Mazzucchelli premium nganggo engsel 3+2. Layanan OEM/ODM lengkap kanthi 300 MOQ."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata Mazzucchelli premium, grosir kacamata hitam unisex, pabrik kacamata asetat China, produksi kacamata fesyen kustom, kacamata hitam mewah label pribadi, frame asetat bisa dikustom"
+seoTitle: "Produsen kacamata hitam asetat rangka kandel OEM/ODM | KAS-105"
+seoDescription: "Kacamata hitam rim kandel saka asetat Mazzucchelli utawa JIMEI sing dipoles tangan; ngembangake permukaan matte utawa mengilap kanggo merek sampeyan. 300 pasang/model."
+seoKeywords: "kacamata hitam asetat Mazzucchelli, produsen kacamata hitam asetat rangka kandel, kacamata hitam asetat dipoles tangan OEM, pabrik kacamata hitam asetat kustom, produsen kacamata hitam asetat label pribadi, pangembangan kacamata hitam asetat matte, produksi ODM kacamata asetat"
 ---
 
 ## Fitur

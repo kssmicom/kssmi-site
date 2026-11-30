@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-329 Gọng Kính Cận Axetat Cổ Điển Retro | Nhà Máy Tùy Chỉnh"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu cho gọng kính cận axetat tùy chỉnh. Axetat Mazzucchelli cao cấp, bản lề 3+2, và dịch vụ OEM/ODM đầy đủ. MOQ 300 cái."
-seoKeywords: "gọng kính cận axetat tùy chỉnh, bán sỉ kính axetat, nhà sản xuất kính mắt OEM tùy chỉnh, gọng kính cận nhãn hiệu riêng, nhà máy kính mắt cao cấp Trung Quốc, gọng axetat có thể tùy chỉnh, kính mắt thiết kế riêng biệt, nhà cung cấp gọng axetat Trung Quốc"
+seoTitle: "Nhà sản xuất OEM gọng kính mắt mèo axetat Mazzucchelli | KAO-329"
+seoDescription: "Gọng kính quang học mắt mèo bản rộng bằng axetat Mazzucchelli với phần trên hếch lên. Tùy chỉnh dáng kính và màu sắc cho nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học mắt mèo bằng axetat, nhà sản xuất kính axetat Mazzucchelli, nhà sản xuất gọng mắt mèo theo yêu cầu, kính axetat nhãn hiệu riêng ODM, gọng axetat ô liu và đồi mồi, xưởng kính mắt mèo, phát triển gọng mắt mèo"
 ---
 
 ## Đặc điểm

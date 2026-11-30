@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-329 Montura Óptica Retro de Acetato | Fábrica de Personalización"
-seoDescription: "Asóciese con un fabricante líder para monturas ópticas de acetato personalizadas. Acetato Mazzucchelli de alta gama, bisagras 3+2 y personalización OEM/ODM completa. 300 MOQ."
-seoKeywords: "monturas ópticas de acetato personalizadas, gafas de acetato al por mayor, fabricante de gafas OEM personalizadas, monturas ópticas de marca propia, fábrica de gafas premium en China, monturas de acetato personalizables, gafas ópticas de diseño a medida, proveedor de monturas de acetato de China"
+seoTitle: "Fabricante OEM de monturas cat-eye de acetato Mazzucchelli | KAO-329"
+seoDescription: "Monturas ópticas ojo de gato anchas de acetato Mazzucchelli con ceja elevada. Adapta la silueta elevada y el color a la marca privada; 300 pares/modelo."
+seoKeywords: "monturas ópticas ojo de gato de acetato, fabricante de gafas de acetato Mazzucchelli, fabricante de monturas ojo de gato a medida, gafas de acetato de marca privada ODM, monturas de acetato oliva y carey, fábrica de gafas ojo de gato, desarrollo de monturas ojo de gato"
 ---
 
 ## Características

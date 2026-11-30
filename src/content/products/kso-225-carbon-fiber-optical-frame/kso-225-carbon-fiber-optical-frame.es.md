@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-225 Montura Óptica de Fibra de Carbono Caoba | OEM"
-seoDescription: "Asóciese con un fabricante chino líder para monturas ópticas KSO-225 de fibra de carbono con veta de caoba. Servicios profesionales OEM/ODM con MOQ de 200."
-seoKeywords: "fabricante de monturas ópticas de fibra de carbono, gafas personalizadas de caoba, fábrica de monturas ópticas OEM China, venta al por mayor de monturas de fibra de carbono de lujo"
+seoTitle: "Fábrica de OEM monturas ópticas redondas de fibra de carbono con efecto madera a medida | KSO-225"
+seoDescription: "Monturas ópticas redondas de fibra de carbono con frontal en veta de caoba y patillas de titanio; adapta acabado y ajuste para marca propia, desde 200 pares/modelo."
+seoKeywords: "monturas ópticas redondas de fibra de carbono, fabricante de monturas de fibra de carbono a medida, monturas de fibra de carbono veta de caoba, fábrica de monturas ópticas con patillas de titanio, monturas ópticas redondas marca propia, desarrollo de gafas de fibra de carbono OEM ODM, proveedor de monturas de fibra de carbono caoba"
 ---
 
 ## Características Técnicas

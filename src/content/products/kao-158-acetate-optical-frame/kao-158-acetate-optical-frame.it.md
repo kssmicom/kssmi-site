@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Montature unisex in acetato | Fabbrica all'ingrosso"
-seoDescription: "Crea montature ottiche unisex in acetato Mazzucchelli nero, rosso o verde con cerniere rivettate a 5 snodi. Colori e loghi a rilievo OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature ottiche unisex in acetato, montature OEM in acetato Mazzucchelli nero, occhiali ottici con colori personalizzati in Cina, montature ottiche private label per boutique, ingrosso montature in acetato rosse e verdi, montature ottiche con logo a rilievo personalizzato, occhiali in acetato con cerniere articolate, fornitore di montature per catene ottiche di lusso"
+seoTitle: "Produttore di montature spesse in acetato su misura | KAO-158"
+seoDescription: "Montature ottiche rettangolari a bordo spesso in acetato Mazzucchelli traslucido. Adatta le proporzioni marcate del frontale per OEM private label; 300 paia/modello."
+seoKeywords: "montature ottiche in acetato spesse, produttore di occhiali su misura, montature ottiche OEM ODM, occhiali in acetato private label, montature in acetato Mazzucchelli, montature rettangolari massicce, produttore di montature in acetato su misura"
 ---
 
 ## Caratteristiche

@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Fesyen Wani KAS-103 | Pabrik Kustom China"
-seoDescription: "Mitra karo pabrik kustom kita kanggo kacamata hitam asetat wani KAS-103. Nampilake pola Mazzucchelli premium lan engsel 3+2. OEM/ODM profesional kanthi 300 MOQ."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, eyewear label pribadi mewah, frame asetat grosir, pabrik eyewear China, kacamata hitam fesyen wani OEM, supplier eyewear premium, produksi asetat pesenan"
+seoTitle: "Produsen kacamata hitam asetat kotak-kotak kustom | KAS-103"
+seoDescription: "Kacamata hitam persegi panjang saka asetat Mazzucchelli kanthi motif kotak-kotak; pangembangan warna ODM miturut kabutuhan sampeyan. 300 pasang/model."
+seoKeywords: "kacamata hitam asetat Mazzucchelli, produsen kacamata hitam asetat kotak-kotak, kacamata hitam asetat persegi panjang OEM, pabrik kacamata hitam asetat kustom, kacamata hitam asetat label pribadi ODM, pemasok pangembangan warna asetat, pangembangan kacamata hitam lensa nilon"
 ---
 
 ## Fitur

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-121 Cermin Mata Hitam Asetat Klasik Vintaj | Pembekal Tersuai"
-seoDescription: "Tingkatkan label peribadi mewah anda dengan cermin mata hitam asetat Mazzucchelli premium berinspirasikan vintaj kami. Kami menawarkan penyesuaian OEM/ODM penuh pada MOQ 300 unit."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, cermin mata mewah label peribadi, bingkai asetat borong, kilang cermin mata asetat China, cermin mata hitam bespoke OEM, pembekal cermin mata pereka bebas, pengeluaran cermin mata hitam China"
+seoTitle: "Pengilang OEM cermin mata hitam bulat daripada asetat Mazzucchelli | KAS-121"
+seoDescription: "Cermin mata hitam asetat bulat daripada Mazzucchelli dengan kanta padat dan jambatan lebar. Sesuaikan hadapan vintage dan tona kanta untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam bulat asetat, cermin mata hitam bulat vintage OEM, cermin mata hitam bulat asetat label peribadi, cermin mata hitam bulat asetat Mazzucchelli, kilang cermin mata hitam asetat tersuai, pembangunan cermin mata hitam bulat OEM ODM, pengilang cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

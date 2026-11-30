@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-307 Şık Retro Asetat Güneş Gözlüğü | Özel Tasarım Üreticisi"
-seoDescription: "KAS-307 premium asetat güneş gözlükleri ile markanızı yükseltin. Lider bir üreticiden üst düzey Mazzucchelli çerçeveler, tam OEM/ODM özelleştirme ve 300 MOQ."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel gözlük OEM, Mazzucchelli asetat güneş gözlüğü toptan, Çin gözlük fabrikası, özel marka güneş gözlüğü üreticisi, ısmarlama gözlük üretimi, tasarımcı asetat güneş gözlüğü tedarikçisi, kişiselleştirilebilir premium gözlük"
+seoTitle: "Özel Yuvarlak Asetat Güneş Gözlüğü OEM Üreticisi | KAS-307"
+seoDescription: "Mazzucchelli asetatlı yuvarlak güneş gözlükleri, özel etiket ODM modeli olarak tam çerçeve ön ve asetat saplarla geliştirilir, 300 çift/model."
+seoKeywords: "yuvarlak asetat güneş gözlüğü üreticisi, özel yuvarlak asetat güneş gözlüğü OEM, Mazzucchelli asetat güneş gözlüğü fabrikası, özel etiket yuvarlak güneş gözlüğü, retro yuvarlak asetat güneş gözlüğü tedarikçisi, yuvarlak asetat güneş gözlüğü ODM geliştirme, özel asetat güneş gözlüğü üreticisi"
 ---
 
 ## Özellikler

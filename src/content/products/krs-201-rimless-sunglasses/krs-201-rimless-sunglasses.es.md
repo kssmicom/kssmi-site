@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Metal Rimless de Lujo KRS-201 | Proveedor Mayorista"
-seoDescription: "Adquiera gafas de sol de metal rimless KRS-201 premium de una fábrica de exportación líder en China. Lentes de nailon de alto rendimiento, MOQ de 300 e soporte completo de marca OEM/ODM."
-seoKeywords: "fabricante de gafas de sol rimless, venta al por mayor de gafas de sol de metal, gafas OEM personalizadas China, gafas rimless de marca propia, fábrica de gafas de sol de lujo, gafas de sol MOQ 300, proveedor de gafas B2B, gafas de lentes de nailon OEM"
+seoTitle: "Fabricante de OEM gafas de sol rectangulares sin montura a medida | KRS-201"
+seoDescription: "Gafas de sol rectangulares sin montura, con puente fino dorado y lentes degradadas en cuatro tonos. Desarrolla tu gama de lentes para producción OEM, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de metal sin montura, gafas de sol rectangulares sin montura, gafas de sol sin montura a medida OEM, gafas de sol degradadas de marca propia, fábrica de gafas de sol OEM ODM, proveedor de gafas de sol de metal a medida, desarrollo de gafas de metal sin montura"
 ---
 
 ## Características

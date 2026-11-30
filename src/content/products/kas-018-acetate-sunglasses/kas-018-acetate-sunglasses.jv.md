@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-018 Kacamata Hitam Asetat Unisex Mewah | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo kacamata hitam asetat mewah KAS-018. Frame premium Mazzucchelli nganggo engsel 3+2 tong. OEM/ODM lengkap kanthi MOQ 300 pcs."
-seoKeywords: "produsen kacamata hitam asetat, kacamata label pribadi mewah, kacamata hitam kustom China, frame asetat KAS-018, grosir kacamata desainer, pabrik kacamata China, produksi kacamata pesenan, kacamata sing bisa dikustomisasi"
+seoTitle: "Produsen Kacamata Hitam Cat-Eye Mazzucchelli Pesenan | KAS-018"
+seoDescription: "Kacamata hitam cat-eye asetat Mazzucchelli kanthi lensa nilon. Wangun ngarep lan werna lensa bisa dicocogake kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat Mazzucchelli, kacamata hitam cat-eye asetat pesenan, kacamata hitam cat-eye OEM, pabrik kacamata hitam asetat label pribadi, pemasok kacamata hitam cat-eye unisex, pangembangan ODM kacamata hitam cat-eye, produsen kacamata asetat pesenan"
 ---
 
 ## Fitur

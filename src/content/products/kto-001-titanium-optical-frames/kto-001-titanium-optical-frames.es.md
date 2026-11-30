@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-001 Monturas Ópticas de Titanio de Lujo | Fabricante a Medida"
-seoDescription: "Eleve su catálogo de marca blanca con las monturas de titanio KTO-001 personalizables. Calidad aeroespacial para marcas de lujo con MOQ de 300 y soporte OEM."
-seoKeywords: "fabricante monturas ópticas titanio, gafas OEM China, monturas marca propia lujo, mayorista gafas titanio, fábrica monturas ópticas China, gafas titanio a medida, producción óptica marcas premium, fabricante gafas personalizadas"
+seoTitle: "OEM Fabricante de monturas ópticas sin aro de titanio a medida | KTO-001"
+seoDescription: "Monturas ópticas sin aro de titanio con lente angular y frontal abierto; desarrolla forma de la lente y calce para tu línea óptica, mínimo 300 pares/modelo."
+seoKeywords: "monturas ópticas sin aro de titanio personalizadas, fabricante de monturas ópticas sin aro de titanio, fábrica de monturas ópticas de titanio OEM, monturas oftálmicas de titanio marca propia, proveedor de gafas de titanio OEM/ODM, desarrollo de gafas sin aro, fabricante de monturas ópticas geométricas de titanio"
 ---
 
 ## Características

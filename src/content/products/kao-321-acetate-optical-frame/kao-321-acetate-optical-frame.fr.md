@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-321 Montures Optiques en Acétate Rétro de Luxe | Fournisseur en Gros"
-seoDescription: "Valorisez votre marque avec les montures optiques en acétate de luxe personnalisables KAO-321. Équipées de charnières à rivets 4+3 barillets, MOQ de 300 et production professionnelle OEM/ODM."
-seoKeywords: "fabricant de montures optiques en acétate, usine de lunettes personnalisées Chine, vente en gros de montures de luxe, fournisseur de montures optiques OEM, lunettes en acétate personnalisables, production de lunettes en Chine, fournisseur de marques de mode boutique, montures optiques marque de distributeur"
+seoTitle: "Usine de Montures de vue rondes en acétate marque privée OEM | KAO-321"
+seoDescription: "Montures rondes vert foncé en acétate Mazzucchelli à cercles plus épais. Adaptez la teinte et les dimensions de port pour la marque privée ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures rondes en acétate personnalisées OEM, usine de lunettes en acétate vert foncé, montures de vue en marque privée ODM, fournisseur de montures optiques en acétate à bord épais, développement de teinte en acétate personnalisée, fabrication de montures optiques en acétate"
 ---
 
 ## Caractéristiques

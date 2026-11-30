@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Kühne Unisex Premium-Acetat-Sonnenbrille | Custom-Fabrik"
-seoDescription: "Partner einer führenden Custom-Fabrik für die kühne KAS-105 Unisex-Acetat-Sonnenbrille. Premium-Mazzucchelli-Rahmen mit 3+2 Scharnieren. Voller OEM/ODM-Service mit 300 MOQ."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, Custom OEM Sonnenbrillen, Premium Mazzucchelli Brillen, Großhandel Unisex Sonnenbrillen, chinesische Acetat-Brillenfabrik, maßgeschneiderte Modebrillen-Produktion, Luxus-Eigenmarken-Sonnenbrillen, anpassbare Acetat-Rahmen"
+seoTitle: "OEM/ODM-Hersteller dicker Acetat-Sonnenbrillen | KAS-105"
+seoDescription: "Handpolierte Sonnenbrillen aus Mazzucchelli- oder JIMEI-Acetat; wir entwickeln matte oder glänzende Oberflächen für Ihre Marke. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat Sonnenbrillen, Hersteller von Acetat-Sonnenbrillen mit dickem Rahmen, handpolierte Acetat-Sonnenbrillen OEM, Fabrik für Acetat-Sonnenbrillen nach Maß, Private-Label-Hersteller von Acetat-Sonnenbrillen, Entwicklung matter Acetat-Sonnenbrillen, ODM-Fertigung von Acetat-Brillen"
 ---
 
 ## Eigenschaften

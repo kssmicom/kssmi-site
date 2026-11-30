@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Gafas de Sol de Acetato Audaces Unisex de Lujo | Proveedor Personalizado"
-seoDescription: "Eleve su cartera de marca privada con gafas de sol unisex a medida de acetato Mazzucchelli. Ofrecemos personalización completa OEM/ODM y un MOQ accesible de 300 piezas."
-seoKeywords: "fabricante de gafas de sol de acetato, gafas de sol OEM personalizadas, gafas de marca privada de lujo, marcos de acetato al por mayor, fábrica de gafas china, gafas de sol unisex a medida OEM, proveedor de gafas premium, producción de gafas en China"
+seoTitle: "Fabricante de gafas de sol rectangulares de acetato de diseño marcado a medida | KAS-119"
+seoDescription: "Gafas de sol rectangulares de diseño marcado en acetato Mazzucchelli, JIMEI o JINYU. Desarrolle los colores de mosaico y las proporciones del frontal para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de acetato a medida, gafas de sol de acetato OEM ODM, gafas de sol de acetato de marca propia, fabricante de gafas de sol de acetato Mazzucchelli, fábrica de gafas de sol rectangulares de acetato, proveedor de gafas de sol de acetato mosaico, fábrica de gafas de sol a medida OEM"
 ---
 
 ## Características Técnicas

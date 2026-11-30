@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Armações de acetato floral arrojadas | OEM/ODM"
-seoDescription: "Armações de acetato Mazzucchelli floral amarelo ou verde-petróleo: dobradiças de 3 segmentos e 51-18-140 mm. Medidas e logos a laser OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato floral arrojadas, armações ópticas OEM florais amarelas, armações personalizadas de acetato Mazzucchelli verde-petróleo na China, armações ópticas de marca própria para designers, óculos de acetato floral no atacado, produção de armações ópticas com logotipo a laser personalizado, armações de acetato com dobradiças articuladas, fornecedor de óculos de acetato para redes de ópticas"
+seoTitle: "Fabricante de armações cat-eye de acetato Mazzucchelli | KAO-155"
+seoDescription: "Armações ópticas cat-eye elevadas com frente de acetato estampado. Desenvolva a combinação de cores e as medidas para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações cat-eye de acetato, fabricante de óculos sob medida, armações ópticas cat-eye elevadas, óculos de acetato de marca própria, armações de acetato Mazzucchelli, armações ópticas OEM ODM, armações de acetato estampado"
 ---
 
 ## Características

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-104 Kính Mát Axetat Cao Cấp Thời Trang Táo Bạo | Xưởng Tùy Chỉnh"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát axetat Mazzucchelli cao cấp. KAS-104 cung cấp tùy chỉnh OEM/ODM đầy đủ với MOQ chuyên nghiệp 300 cái."
-seoKeywords: "nhà sản xuất kính mắt axetat Mazzucchelli, kính mát OEM tùy chỉnh, xưởng kính mắt nhãn hiệu riêng Trung Quốc, nhà cung cấp kính mát thời trang bán sỉ, sản xuất kính mắt thiết kế có thể tùy chỉnh, nhà sản xuất kính mắt cao cấp Trung Quốc, nhà cung cấp gọng axetat đặt riêng, kính mát OEM ODM"
+seoTitle: "Nhà sản xuất kính mát axetat mắt mèo nhãn hiệu riêng | KAS-104"
+seoDescription: "Kính mát mắt mèo gọng mảnh bằng axetat Mazzucchelli với tròng nylon; điều chỉnh phom dáng và màu sắc cho sản xuất nhãn hiệu riêng. 300 cặp/mẫu."
+seoKeywords: "kính mát axetat mắt mèo Mazzucchelli, nhà sản xuất kính mát mắt mèo gọng mảnh, kính mát mắt mèo OEM nhãn hiệu riêng, xưởng sản xuất kính mát axetat theo yêu cầu, phát triển ODM kính mát axetat, nhà cung cấp kính mát tròng nylon, tìm nguồn gọng kính axetat"
 ---
 
 ## Đặc điểm

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-304 Armações de acetato listrado | Fabricante sob medida"
-seoDescription: "Armações de acetato Mazzucchelli listrado com dobradiças de 7 segmentos e tamanho 48-22-145 mm. Medidas e logos metálicos sob medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de acetato listrado, óculos ópticos com logotipo metálico personalizado, armações OEM de acetato Mazzucchelli na China, armações ópticas tartaruga no atacado, armações de marca própria para casas de moda, óculos de acetato com medidas personalizadas, fornecedor de armações ópticas com dobradiças rebitadas, armações ópticas ODM para redes varejistas"
+seoTitle: "Fábrica OEM de armações retangulares de acetato de marca própria | KAO-304"
+seoDescription: "Armações ópticas retangulares suaves com lente ampla e hastes de acetato listrado. Desenvolva suas cores e dimensões de armação para marca própria; 300 pares/modelo."
+seoKeywords: "armações ópticas retangulares de acetato, fabricante de armações de acetato para marca própria, armações ópticas OEM ODM, armações de acetato Mazzucchelli, armações retangulares de lente ampla, fabricante de óculos sob medida, desenvolvimento de armações de acetato"
 ---
 
 ## Características

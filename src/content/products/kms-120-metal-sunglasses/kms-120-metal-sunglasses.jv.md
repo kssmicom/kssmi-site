@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Kacamata Hitam Logam Mewah Titi Ganda | Pabrik"
-seoDescription: "Mitra karo produsen kustom kanggo kacamata hitam logam mewah KMS-120. Fitur desain titi ganda lan 300 MOQ. Dhukungan OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam logam, kacamata hitam kustom OEM, pabrik kacamata China, supplier kacamata hitam China, merek eyewear mewah"
+seoTitle: "Pabrik kacamata hitam persegi kreteg dobel logam kustom | KMS-120"
+seoDescription: "Kacamata hitam logam persegi kanthi kreteg dobel. Atur palang ndhuwur lan pas gagang kanggo produksi label pribadi; minimal 300 pasang/model."
+seoKeywords: "kacamata hitam persegi kreteg dobel logam, produsen kacamata hitam logam kustom, kacamata hitam kreteg dobel OEM, kacamata hitam logam label pribadi, pabrik kacamata hitam persegi logam, pangembangan kacamata hitam OEM ODM, pemasok kacamata hitam logam"
 ---
 
 ## Fitur

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Titan xa xỉ KJS-011 | Nhà sản xuất OEM thiết kế riêng"
-seoDescription: "Nâng tầm danh mục kính mắt thiết kế riêng của bạn với kính mát bằng titan cấp hàng không vũ trụ trang bị tròng kính nylon bền bỉ. Năng lực OEM/ODM toàn diện từ mức MOQ 300 cái."
-seoKeywords: "nhà sản xuất kính mát titan, kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng cao cấp, nhà máy gọng titan hàng không, nhà cung cấp kính mát tùy chỉnh Trung Quốc, sản xuất kính mắt cao cấp Trung Quốc, bán buôn kính mát titan unisex"
+seoTitle: "Nhà sản xuất kính mát titan dạng khiên nhãn riêng | KJS-011"
+seoDescription: "Kính mát dạng khiên không gọng bằng titan với tròng nylon liền khối và lớp hoàn thiện vàng hoặc bạc; điều chỉnh dáng khiên cho sản xuất OEM với 300 cặp/mẫu tối thiểu."
+seoKeywords: "kính mát titan dạng khiên không gọng, nhà sản xuất kính mát dạng khiên, kính mát dạng khiên nhãn riêng OEM, phát triển kính tròng liền khối, nhà máy kính mát dạng khiên tròng nylon, cung ứng gọng khiên titan, sản xuất kính dạng khiên theo yêu cầu"
 ---
 
 ## Đặc điểm

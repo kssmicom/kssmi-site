@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Élégantes en Acétate Premium KAS-322 | Fournisseur en Gros"
-seoDescription: "Élevez votre marque de lunettes avec les lunettes de soleil en acétate Mazzucchelli premium KAS-322. Support de fabrication OEM/ODM expert avec un MOQ de 300 pcs et une personnalisation complète."
-seoKeywords: "lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes de soleil en acétate, usine de lunettes en Chine, marques de lunettes de marque propre, lunettes de soleil de mode en gros, lunettes en acétate personnalisées, production de lunettes OEM ODM, lunettes de mode sur mesure"
+seoTitle: "Fabricant de lunettes de soleil rectangulaires en acétate OEM/ODM | KAS-322"
+seoDescription: "Lunettes de soleil rectangulaires en acétate Mazzucchelli à face profonde et branches larges, développées pour marque privée OEM/ODM. Commande dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil rectangulaires en acétate, lunettes de soleil en acétate Mazzucchelli sur mesure, usine de lunettes de soleil rectangulaires, production marque privée de lunettes en acétate, fournisseur de lunettes de soleil rectangulaires sur mesure, développement OEM de lunettes de soleil en acétate, usine de lunettes de soleil en acétate Mazzucchelli"
 ---
 
 ## Caractéristiques

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-030 Kính Mát Sợi Carbon Xa Xỉ | Nhà sản xuất OEM & ODM"
-seoDescription: "KSS-030 là gọng kính sợi carbon cao cấp cho các thương hiệu kính mắt xa xỉ. Tùy chỉnh OEM & ODM đầy đủ với MOQ 200. Đối tác với nhà máy xuất khẩu hàng đầu Trung Quốc."
-seoKeywords: "nhà sản xuất kính mát sợi carbon, kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng Trung Quốc, bán buôn gọng kính sợi carbon, nhà cung cấp kính mát xa xỉ"
+seoTitle: "Nhà sản xuất OEM kính mát sợi carbon vuông bo góc nhãn hiệu riêng | KSS-030"
+seoDescription: "Kính mát gọng vuông mềm bằng sợi carbon với phần trên hơi nhô lên; điều chỉnh độ vừa vặn và lớp hoàn thiện carbon cho sản xuất nhãn hiệu riêng, 200 cặp/mẫu."
+seoKeywords: "kính mát gọng vuông mềm sợi carbon theo yêu cầu, nhà sản xuất kính mát gọng vuông sợi carbon, nhà máy OEM kính mát sợi carbon, kính mát gọng vuông nhãn hiệu riêng, nhà cung cấp kính sợi carbon OEM/ODM, phát triển kính mát sợi carbon, nhà máy kính mát gọng vuông sợi carbon theo yêu cầu"
 ---
 
 ## Đặc điểm

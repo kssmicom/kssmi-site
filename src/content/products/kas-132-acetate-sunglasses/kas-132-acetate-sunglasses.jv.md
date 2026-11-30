@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Flat-top Oversized KAS-132 | Supplier Custom"
-seoDescription: "Expand lini kacamata mewah sampeyan nganggo kacamata hitam asetat flat-top oversized KAS-132. Frame Mazzucchelli premium, MOQ 300. Kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata flat-top custom, kacamata hitam oversized OEM, frame asetat Mazzucchelli, pabrik kacamata China, kacamata hitam label pribadi mewah, produksi kacamata pesanan, grosir kacamata hitam asetat"
+seoTitle: "Pabrik OEM kacamata hitam asetat Mazzucchelli ndhuwur rata miturut pesenan | KAS-132"
+seoDescription: "Kacamata hitam asetat Mazzucchelli ndhuwur rata ukuran gedhe, dicocogake kanggo proyek OEM label pribadi, kanthi pilihan lensa nilon lan 300 pasang/model."
+seoKeywords: "produsen kacamata hitam ndhuwur rata, kacamata hitam asetat gedhe OEM, pabrik kacamata hitam asetat Mazzucchelli, kacamata hitam ndhuwur rata kustom, kacamata hitam gedhe label pribadi, pemasok kacamata hitam asetat, pangembangan kacamata hitam OEM"
 ---
 
 ## Fitur

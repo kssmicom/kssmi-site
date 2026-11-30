@@ -42,9 +42,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Titan thời trang sang trọng KTS-207 | Đối tác sản xuất"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với kính mát titan cấp hàng không có thể tùy chỉnh. Gọng KTS-207 cao cấp với tròng kính nylon và MOQ 300 cho OEM/ODM."
-seoKeywords: "nhà sản xuất kính mát titan, nhà máy kính mát OEM tùy chỉnh, kính mắt thương hiệu riêng sang trọng, nhà cung cấp gọng titan Trung Quốc, sản xuất kính mát theo yêu cầu, bán buôn kính mắt unisex Trung Quốc, kính mát cao cấp có thể tùy chỉnh, kính mắt cho thương hiệu xa xỉ"
+seoTitle: "Nhà máy kính mát titan không viền nhãn hiệu riêng | KTS-207"
+seoDescription: "Kính mát titan không viền với biên dạng tròng hình học đỉnh phẳng. Phát triển nhãn hiệu riêng và OEM điều chỉnh lớp hoàn thiện kim loại và độ ôm; tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan không viền, nhà sản xuất kính mát hình học tùy chỉnh, nhà máy kính mát không viền OEM, kính mát titan nhãn hiệu riêng, phát triển kính ODM, nhà cung cấp kính mát titan"
 ---
 
 ## Đặc điểm

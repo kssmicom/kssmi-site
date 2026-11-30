@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-322 Occhiali da Sole in Acetato Eleganti Premium | Fornitore all'Ingrosso"
-seoDescription: "Eleva il tuo brand di occhiali con gli occhiali da sole in acetato Mazzucchelli premium KAS-322. Supporto esperto nella produzione OEM/ODM con MOQ di 300 pz e personalizzazione completa."
-seoKeywords: "occhiali da sole in acetato Mazzucchelli, produttore occhiali da sole in acetato, fabbrica occhiali Cina, brand occhiali private label, occhiali da sole moda all'ingrosso, occhiali in acetato personalizzati, produzione occhiali OEM ODM, occhiali moda su misura"
+seoTitle: "Produttore di occhiali da sole rettangolari in acetato OEM/ODM | KAS-322"
+seoDescription: "Occhiali da sole rettangolari in acetato Mazzucchelli con fronte profondo e aste larghe, sviluppati per produzione private label OEM/ODM. Ordine da 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole rettangolari in acetato, occhiali da sole in acetato Mazzucchelli su misura, fabbrica di occhiali da sole rettangolari, produzione private label di occhiali in acetato, fornitore di occhiali da sole rettangolari su misura, sviluppo occhiali da sole in acetato OEM, fabbrica di occhiali da sole in acetato Mazzucchelli"
 ---
 
 ## Caratteristiche

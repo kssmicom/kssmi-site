@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-012 Klassische Luxus-Kohlefaser-Sonnenbrillen | OEM-Hersteller"
-seoDescription: "Partner mit einem führenden chinesischen Hersteller für KSS-012 Luxus-Kohlefaser-Sonnenbrillen. CNC-gefräste Brillen aus Luftfahrt-Carbon mit OEM/ODM-Service und 200 MOQ."
-seoKeywords: "kohlefaser sonnenbrillen hersteller, individuelle carbon brillengestelle, luxus brillen OEM china, großhandel kohlefaser sonnenbrillen, CNC gefräste carbon brillen, private label luxus sonnenbrillen, hochfeste brillengestelle, premium luftfahrt carbon brillen"
+seoTitle: "Fabrik für Flat-Top-Sonnenbrillen aus Carbonfaser für Eigenmarken | KSS-012"
+seoDescription: "Flat-Top-Sonnenbrillen aus Carbonfaser mit kräftigem oberen Rand und Nylon-Gläsern; Gewebe und Tönung für Private Label entwickeln; Mindestmenge 200 Paar/Modell."
+seoKeywords: "Flat-Top-Sonnenbrillen aus Carbonfaser, Hersteller individueller Flat-Top-Sonnenbrillen, Fabrik für Sonnenbrillen aus Carbonfaser mit oberem Rand, Sonnenbrillen mit Nylon-Gläsern ODM, Flat-Top-Sonnenbrillen als Private Label, Entwicklung von Sonnenbrillen aus Carbonfaser OEM ODM, Sonnenbrillen aus Carbonfaser mit kräftigem oberen Rand"
 ---
 
 ## Eigenschaften

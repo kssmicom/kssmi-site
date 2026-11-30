@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-322 Klassische Retro-Acetat-Brillenfassung | Maßgeschneiderter Hersteller"
-seoDescription: "Werten Sie Ihre Eigenmarke mit den Premium-Acetat-Brillenfassungen KAO-322 auf. Mit 4+3-Fass-Nietscharnieren und Mazzucchelli-Materialien. Volles OEM/ODM & 300 Mindestbestellmenge."
-seoKeywords: "Acetat-Brillenfassungen, Modebrillen, Brillenhersteller, chinesische Acetat-Rahmenfabrik, Luxus-Eigenmarkenbrillen, Großhandel für Brillenfassungen, kundenspezifische Acetat-Rahmenproduktion, maßgeschneiderter Brillenlieferant"
+seoTitle: "OEM-Fabrik für individuelle rechteckige Acetatfassungen | KAO-322"
+seoDescription: "Olivfarbene rechteckige optische Fassungen mit flacher Oberlinie aus Mazzucchelli-Acetat. Maße und Farbstellungen für OEM- oder ODM-Programme anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, individuelle rechteckige Acetatfassungen, Acetatfassungen mit flacher Oberlinie OEM, Fabrik für Brillenfassungen Private Label ODM, Lieferant olivfarbener optischer Acetatfassungen, individuelle Maße für Acetatfassungen, Entwicklung rechteckiger Brillen"
 ---
 
 ## Eigenschaften

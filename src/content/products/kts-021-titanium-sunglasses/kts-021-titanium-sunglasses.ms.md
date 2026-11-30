@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-021 Cermin Mata Hitam Titanium Fesyen Unik | Rakan Pengeluaran"
-seoDescription: "Bekerjasama dengan pengeluar utama untuk cermin mata hitam titanium mewah. Menawarkan penyesuaian OEM/ODM penuh untuk label peribadi dengan 300 MOQ dan lensa nilon."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata hitam OEM tersuai, label peribadi mewah, bingkai titanium borong, kilang cermin mata China, pembekal cermin mata hitam premium"
+seoTitle: "Kilang Cermin Mata Hitam Titanium Bulat Label Peribadi | KTS-021"
+seoDescription: "Bangunkan cermin mata hitam titanium bulat nipis untuk label peribadi dan pilih kanta nilon mengikut reka bentuk anda; minimum 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam titanium bulat tersuai, cermin mata hitam titanium bulat label peribadi, pengeluaran cermin mata hitam titanium OEM, kilang ODM cermin mata titanium, cermin mata hitam titanium bulat tempahan, pembangunan cermin mata titanium tersuai"
 ---
 
 ## Ciri-ciri Utama

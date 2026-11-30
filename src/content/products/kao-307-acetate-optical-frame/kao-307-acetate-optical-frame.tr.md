@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-307 Şeffaf Asetat Optik Çerçeveler | B2B Fabrikası"
-seoDescription: "Şeffaf Mazzucchelli asetat optik çerçeveleri elle parlatılmış saplar ve 7 boğumlu perçinli menteşelerle sunun. OEM/ODM özel logo ve renkler; 300 çift/model."
-seoKeywords: "şeffaf asetat optik çerçeve üreticisi, elle parlatılmış OEM asetat gözlük sapları, Çin özel Mazzucchelli asetat çerçeveler, butikler için özel markalı optik çerçeveler, havana desenli asetat gözlük toptan satışı, özel kabartma logolu optik çerçeveler, özel renkli ODM optik çerçeveler, tasarımcı gözlük üretimi"
+seoTitle: "Yuvarlak Asetat Optik Çerçeve OEM Üreticisi | KAO-307"
+seoDescription: "İnce kenarlı, küçük yuvarlak optik çerçeveler; kaplumbağa desenli Mazzucchelli asetat. Kendi özel marka seriniz için renkleri ve ölçüleri uyarlayın; 300 çift/model."
+seoKeywords: "yuvarlak asetat optik çerçeveler, siparişe özel gözlük üreticisi, OEM ODM optik çerçeveler, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, küçük yuvarlak gözlük çerçeveleri, özel asetat çerçeve üreticisi"
 ---
 
 ## Özellikler

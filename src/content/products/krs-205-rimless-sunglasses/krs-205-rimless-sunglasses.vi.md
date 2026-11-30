@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Nhà cung cấp sỉ kính mát kim loại không gọng sang trọng KRS-205 | OEM"
-seoDescription: "Hợp tác với nhà sản xuất xuất khẩu hàng đầu Trung Quốc cho sản phẩm kính mát kim loại không gọng sang trọng KRS-205 chất lượng cao. Chuyên về OEM/ODM với MOQ 300. Liên hệ ngay!"
-seoKeywords: "nhà sản xuất kính mát kim loại không gọng, bán sỉ kính mắt sang trọng Trung Quốc, kính mát không gọng tùy chỉnh OEM, xưởng kính mát nhãn hiệu riêng, nhà cung cấp kính mát KRS-205, kính mắt không gọng chất lượng xuất khẩu, kính mát thời trang ODM Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát kim loại không gọng nhãn riêng | KRS-205"
+seoDescription: "Sản xuất cho nhãn hiệu riêng của bạn. Kính mát không gọng với cầu kim loại dạng xích và càng kim loại cao cấp, điều chỉnh độ ôm và phối màu tròng nylon theo đơn OEM/ODM, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát không gọng kim loại, kính mát đặt riêng OEM, xưởng kính mát nhãn riêng, nhà cung cấp ODM kính không gọng, nhà sản xuất kính mát tròng nylon, phát triển độ ôm kính mát, nhà sản xuất kính mát kim loại đặt riêng"
 ---
 ## Đặc điểm
 

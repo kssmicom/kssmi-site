@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-503 Stilvolle Premium Acetat-Sonnenbrillen | OEM-Hersteller"
-seoDescription: "Werten Sie Ihr Private-Label-Portfolio mit hochwertigen Mazzucchelli Acetat-Sonnenbrillen auf. Bietet vollständige OEM/ODM-Anpassung und zuverlässigen MOQ von 300 für globale Marken."
-seoKeywords: "acetat sonnenbrillen hersteller, maßgeschneiderte oem sonnenbrillen, premium private label brillen, großhandel acetat rahmen, chinesische brillenfabrik, maßgeschneiderte sonnenbrillen lieferant, boutique brillenherstellung, maßgeschneiderte sonnenbrillen produktion"
+seoTitle: "OEM-Hersteller schmaler Cat-Eye-Acetat-Sonnenbrillen | KAS-503"
+seoDescription: "Schmale Cat-Eye-Sonnenbrillen aus Mazzucchelli-Acetat mit Nylonlinsen; aufgeschwungenes Profil und Havanna-Oberfläche nach Ihren Vorgaben, ab 300 Paar/Modell."
+seoKeywords: "schmale Cat-Eye-Acetat-Sonnenbrillen Mazzucchelli, Hersteller schmaler Cat-Eye-Sonnenbrillen, kundenspezifische Cat-Eye-Acetat-Sonnenbrillen OEM, Entwicklung von Cat-Eye-Sonnenbrillen für Private Label, Lieferant von Cat-Eye-Sonnenbrillen mit Nylonlinsen, ODM-Fabrik für Acetat-Sonnenbrillenfassungen, Beschaffung von Cat-Eye-Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Audazes em Acetato KAS-130 | Fabricante Sob Medida"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol em acetato personalizáveis KAS-130. Com material Mazzucchelli e dobradiças 4+3. Suporte OEM/ODM com 300 MOQ."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados China, óculos de luxo de marca própria, fábrica de óculos de acetato Mazzucchelli, produção de óculos sob medida, fornecedor atacadista de óculos de design, fábrica de óculos chinesa premium, armações de acetato personalizáveis"
+seoTitle: "Fábrica OEM de óculos de sol redondos compactos de acetato para marca própria | KAS-130"
+seoDescription: "Óculos de sol redondos compactos em acetato Mazzucchelli. Adapte medidas da armação e combinação de lentes para pedidos de marca própria; mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol de acetato Mazzucchelli, óculos de sol redondos compactos de acetato, fabricante de óculos de sol de acetato redondos, óculos de sol de acetato sob medida OEM, óculos de sol redondos marca própria ODM, desenvolvimento de design de óculos de sol de acetato, fornecedor de óculos de sol com lentes de nylon"
 ---
 
 ## Características

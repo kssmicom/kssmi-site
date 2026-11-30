@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-508 Occhiali da Sole Acetato Unisex | Fabbrica Custom"
-seoDescription: "Occhiali da sole in acetato certificato Mazzucchelli, JIMEI, JINYU. OEM & ODM completo, otto metodi logo, MOQ 300 pz. Ideale per marchi private label e boutique."
-seoKeywords: "produttore occhiali sole acetato, OEM occhiali sole acetato personalizzati, private label occhiali acetato, occhiali sole acetato all'ingrosso Cina, fabbrica occhiali acetato cinese, fornitore ODM occhiali boutique, occhiali sole acetato personalizzabili, produzione occhiali moda su misura"
+seoTitle: "Fabbrica OEM di occhiali da sole rotondi in acetato Mazzucchelli | KAS-508"
+seoDescription: "Occhiali da sole rotondi in acetato Mazzucchelli, JIMEI o JINYU; sviluppiamo montatura tonda e asta sottile per private label, minimo 300 paia/modello."
+seoKeywords: "occhiali da sole rotondi in acetato Mazzucchelli, produttore di occhiali da sole rotondi in acetato, OEM di occhiali da sole in acetato private label, sviluppo di occhiali da sole rotondi su misura, fabbrica di occhiali da sole in acetato con lenti in nylon, produzione ODM di occhiali da sole in acetato, approvvigionamento di montature rotonde da sole in acetato"
 ---
 
 ## Caratteristiche

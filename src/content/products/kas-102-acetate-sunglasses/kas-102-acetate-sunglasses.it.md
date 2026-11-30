@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-102 Occhiali da Sole in Acetato Audaci | Fabbrica Su Misura"
-seoDescription: "Collabora con un primario produttore cinese per gli occhiali da sole audaci in acetato KAS-102. Personalizzazione completa OEM/ODM con MOQ di 300 pezzi."
-seoKeywords: "produttore occhiali da sole acetato, occhiali acetato personalizzabili, occhiali da sole private label, fabbrica occhiali acetato Cina, fornitore occhiali moda premium, ingrosso occhiali sole acetato, produzione occhiali sole OEM"
+seoTitle: "Produttore OEM di occhiali da sole rettangolari in acetato su misura | KAS-102"
+seoDescription: "Occhiali da sole rettangolari in acetato con bordo superiore dritto e lenti AC o in nylon. Sviluppa le dimensioni e il tono delle lenti per il private label; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole rettangolari in acetato, occhiali da sole in acetato Mazzucchelli OEM, fabbrica di occhiali da sole rettangolari su misura, occhiali da sole in acetato con fronte dritto, fornitore di occhiali da sole rettangolari private label, sviluppo ODM di occhiali da sole rettangolari massicci, sviluppo OEM ODM di occhiali in acetato"
 ---
 
 ## Caratteristiche

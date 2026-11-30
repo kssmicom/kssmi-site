@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique en Acétate Rétro Élégante KAO-511 | Fabricant Sur Mesure"
-seoDescription: "Achetez des montures optiques en acétate Mazzucchelli personnalisées directement auprès du premier fabricant chinois. Options complètes de personnalisation OEM/ODM, MOQ 300."
-seoKeywords: "fabricant de montures optiques en acétate, montures optiques OEM personnalisées, lunettes en acétate en gros, usine chinoise de lunettes, lunettes de marque de distributeur haut de gamme, montures unisexes personnalisables, fournisseur de montures sur mesure, production de montures en Chine"
+seoTitle: "Fabricant de montures en acétate rose transparent sur mesure | KAO-511"
+seoDescription: "Montures optiques en acétate rose transparent, à branches fines effilées et structure légère. Adaptez coloris et tailles en marque privée ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes sur mesure, montures optiques OEM ODM, lunettes en acétate en marque privée, montures optiques en acétate Mazzucchelli, fabricant de montures optiques en acétate translucide, fournisseur de montures en acétate rose, montures en acétate personnalisées OEM"
 ---
 
 ## Caractéristiques

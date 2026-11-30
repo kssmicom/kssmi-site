@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-102 Cesur Moda Premium Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KAS-102 cesur asetat güneş gözlüğü için önde gelen bir Çinli üreticiyle ortak olun. Moda gözlük markaları için 300 MOQ ile tam OEM/ODM kişiselleştirme."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özelleştirilebilir asetat gözlük, özel etiketli asetat güneş gözlüğü, Çin asetat gözlük fabrikası, premium moda gözlük tedarikçisi"
+seoTitle: "Özel Dikdörtgen Asetat Güneş Gözlüğü OEM Üreticisi | KAS-102"
+seoDescription: "Düz üst çizgili, AC veya naylon lensli kalın dikdörtgen asetat güneş gözlükleri. Bu modelde özel marka ölçüleri ve lens tonu geliştirin; 300 çift/model."
+seoKeywords: "dikdörtgen asetat güneş gözlüğü üreticisi, Mazzucchelli asetat güneş gözlüğü OEM, özel dikdörtgen güneş gözlüğü fabrikası, düz üst çizgili asetat güneş gözlüğü, özel markalı dikdörtgen güneş gözlüğü tedarikçisi, kalın dikdörtgen güneş gözlüğü ODM, asetat gözlük OEM ODM geliştirme"
 ---
 
 ## Özellikler

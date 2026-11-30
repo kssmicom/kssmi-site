@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica Acetato Retro KAO-335 | Socio de Producción"
-seoDescription: "Eleve su colección de gafas con monturas de acetato retro personalizables. Acetato premium Mazzucchelli, bisagras de 3+2 barriles, servicio OEM/ODM completo y MOQ de 300 uds."
-seoKeywords: "monturas ópticas de acetato, fabricante de gafas OEM China, gafas premium de marca propia, fábrica de monturas de acetato, monturas retro al por mayor, OEM de gafas de diseñador, proveedor chino de gafas"
+seoTitle: "Fabricante de monturas rectangulares de acetato a medida | KAO-335"
+seoDescription: "Monturas rectangulares de acetato Mazzucchelli con ceja gruesa, carey, negro y verde, fabricadas a su medida bajo OEM/ODM; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato Mazzucchelli, monturas oftálmicas rectangulares de acetato OEM, monturas rectangulares de acetato de marca privada, desarrollo de monturas de acetato con ceja gruesa, fábrica de monturas ópticas de acetato a medida, producción de monturas oftálmicas de acetato OEM, proveedor de monturas de acetato Mazzucchelli"
 ---
 
 ## Características

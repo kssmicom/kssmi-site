@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Acétate Unisexe Mode KAS-315 | Fabricant sur Mesure"
-seoDescription: "Améliorez votre portefeuille de marque propre avec les lunettes de soleil en acétate personnalisables KAS-315. Avec acétate Mazzucchelli premium et MOQ de 300 pour OEM/ODM de marques de luxe."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées Chine, lunettes de marque de distributeur de luxe, montures en acétate en gros, usine de lunettes premium chinoise, production de lunettes de soleil sur mesure, lunettes de mode personnalisables, fournisseur de lunettes de designer indépendant"
+seoTitle: "Fabricant de lunettes de soleil carrées en acétate pour marque propre | KAS-315"
+seoDescription: "Lunettes de soleil carrées en acétate à dessus plat en acétate Mazzucchelli, JIMEI ou JINYU. Adaptez silhouette et couleur de l'acétate en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil carrées en acétate, lunettes de soleil carrées en acétate en marque propre, lunettes de soleil en acétate Mazzucchelli OEM, lunettes de soleil en acétate à dessus plat sur mesure, usine OEM ODM de lunettes de soleil en acétate, adaptation de design de lunettes de soleil en acétate, fournisseur de lunettes en acétate sur mesure"
 ---
 
 ## Caractéristiques

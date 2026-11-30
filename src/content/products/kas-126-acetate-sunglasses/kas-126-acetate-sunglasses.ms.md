@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Fesyen Berani KAS-126 | Pengeluar Tersuai"
-seoDescription: "Rakan kongsi dengan pengeluar tersuai terkemuka untuk cermin mata hitam asetat yang berani. Menampilkan asetat Mazzucchelli dan engsel 3+2, kami menawarkan OEM/ODM dengan MOQ rendah 300 unit."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata hitam OEM tersuai, peranti mata label peribadi mewah, pembekal bingkai asetat China, kilang cermin mata hitam tempahan, peranti mata fesyen borong, rakan pengeluaran jenama premium, cermin mata hitam unisex boleh suai"
+seoTitle: "Kilang OEM cermin mata hitam asetat segi empat tepat berpenjuru bulat tersuai | KAS-126"
+seoDescription: "Cermin mata hitam asetat segi empat tepat berpenjuru bulat dengan rim tebal daripada Mazzucchelli atau JIMEI; sesuaikan profil rim mendalam untuk OEM label peribadi. 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat segi empat Mazzucchelli, cermin mata hitam asetat segi empat tepat berpenjuru bulat, pengilang cermin mata hitam asetat berbingkai tebal, kilang OEM cermin mata hitam asetat tersuai, pengilang cermin mata hitam asetat label peribadi, pembangunan profil bingkai asetat, cermin mata hitam kanta nilon OEM"
 ---
 
 ## Ciri-ciri Utama

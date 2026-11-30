@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-308 Frame Optik Asetat Klasik Retro | Pabrik Kustom"
-seoDescription: "Partner karo mitra produksi utama kanggo frame optik asetat retro KAO-308. Hasil polesan tangan, MOQ 300, lan dhukungan kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen frame optik asetat, kacamata OEM kustom China, frame label pribadi mewah, pabrik kacamata asetat retro, produksi frame optik pesenan, grosir kacamata polesan tangan, pemasok kacamata desainer premium, pabrik frame asetat China"
+seoTitle: "Produsen Bingkai Optik Asetat Kothak Pesenan | KAO-308"
+seoDescription: "Frame optik kotak saka asetat Mazzucchelli kanthi pojok ndhuwur miring. Nyesuaikake kombinasi warna lan ukuran kanggo OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, frame kacamata asetat kotak, produsen frame optik kustom, frame asetat label pribadi ODM, pabrik kacamata asetat, supplier frame kotak OEM, pangembangan frame asetat retro"
 ---
 
 ## Fitur

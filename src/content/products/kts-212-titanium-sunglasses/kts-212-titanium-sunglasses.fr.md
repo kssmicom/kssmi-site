@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Lunettes de Soleil en Titane de Luxe Uniques | Partenaire de Production"
-seoDescription: "Élevez votre marque de lunettes avec les lunettes de soleil en titane premium KTS-212. Dotées de charnières 2+1 durables et de verres en nylon avec support complet OEM/ODM 300 MOQ."
-seoKeywords: "fabricant lunettes de soleil titane, fournisseur lunettes OEM personnalisées, montures titane luxe gros, usine chinoise lunettes titane, lunettes de soleil luxe personnalisables, production lunettes premium Chine, lunettes de soleil design sur mesure OEM, lunettes titane marque blanche"
+seoTitle: "Fabricant de lunettes de soleil en titane à écran enveloppant sur mesure | KTS-212"
+seoDescription: "Lunettes de soleil à écran enveloppant en nylon d’une pièce et branches en titane. Développez contour et teinte de l’écran en ODM ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, lunettes de soleil à écran unique enveloppant personnalisées, lunettes de soleil en titane marque privée, fabricant ODM de lunettes de soleil enveloppantes, usine OEM de lunettes de soleil en titane, développement de lunettes de soleil en titane personnalisées, fournisseur de lunettes de soleil en titane"
 ---
 
 ## Caractéristiques

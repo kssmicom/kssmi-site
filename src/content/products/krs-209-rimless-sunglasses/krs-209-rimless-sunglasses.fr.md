@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Rimless en Métal de Luxe KRS-209 | Fournisseur en Gros"
-seoDescription: "Associez-vous à un fabricant personnalisé de premier plan pour les lunettes de soleil rimless en métal haut de gamme KRS-209. Services professionnels OEM/ODM pour les marques de luxe avec un MOQ de 300."
-seoKeywords: "fabricant de lunettes de soleil sans monture, lunettes de soleil en métal personnalisées, lunettes de marque privée de luxe, montures rimless en gros, lunettes de soleil Chine OEM, usine de lunettes 300 MOQ, fournisseur chinois premium, production de lunettes de boutique"
+seoTitle: "Fabricant de Lunettes de Soleil en Métal Facettées sans Monture sur mesure | KRS-209"
+seoDescription: "Lunettes de soleil facettées sans monture, branches en métal à placage ionique et verres en nylon dégradé; teintes adaptables en OEM, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sans monture sur mesure, lunettes de soleil facettées en métal sans monture, usine de lunettes de soleil à placage ionique, lunettes de soleil sans monture en marque privée, lunettes de soleil à verres en nylon dégradé, fournisseur de lunettes de soleil OEM ODM, lunettes de soleil en métal sur mesure"
 ---
 
 ## Caractéristiques

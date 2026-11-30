@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Gentian Karbon Mewah Klasik KSS-012 | Pengilang OEM"
-seoDescription: "Bekerjasama dengan pengilang terkemuka China untuk cermin mata hitam gentian karbon mewah KSS-012. Cermin mata karbon gred aeroangkasa CNC dengan perkhidmatan OEM/ODM dan 200 MOQ."
-seoKeywords: "pengilang cermin mata hitam gentian karbon, bingkai karbon tersuai, OEM cermin mata mewah China, borong cermin mata hitam gentian karbon, cermin mata karbon mesin CNC, cermin mata hitam mewah label peribadi, bingkai nisbah kekuatan-ke-berat tinggi, cermin mata karbon aeroangkasa premium"
+seoTitle: "Kilang cermin mata hitam atas rata gentian karbon label peribadi | KSS-012"
+seoDescription: "Cermin mata hitam atas rata gentian karbon dengan bingkai atas tebal dan kanta nilon; bangunkan anyaman dan warna kanta untuk label peribadi; lot minimum 200 pasang/model."
+seoKeywords: "cermin mata hitam atas rata gentian karbon, pengilang cermin mata hitam atas rata tersuai, kilang cermin mata hitam gentian karbon berbrow, cermin mata hitam kanta nilon ODM, cermin mata hitam atas rata label peribadi, pembangunan cermin mata gentian karbon OEM ODM, cermin mata hitam gentian karbon bingkai atas tebal"
 ---
 
 ## Ciri-ciri Utama

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Unique Luxury Titanium Sunglasses | Bespoke Manufacturer"
-seoDescription: "Partner with a premium titanium sunglasses factory for KTS-211. Offering aerospace-grade frames, 300 MOQ, and full OEM/ODM customization for luxury brands."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM eyewear, luxury private label sunglasses, Chinese titanium frames factory, boutique eyewear designer production, customizable titanium sunglasses, premium eyewear supplier, China eyewear manufacturing"
+seoTitle: "ODM Compact Rimless Titanium Sunglasses Factory | KTS-211"
+seoDescription: "Compact rimless titanium sunglasses with slender rounded lenses. ODM development adapts the metal finish and lens color to your label at 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, rimless titanium sunglasses, compact rimless sunglasses OEM, custom titanium eyewear factory, private label rimless sunglasses, ODM sunglasses manufacturer, titanium sunglasses supplier"
 ---
 
 ## Technical Features

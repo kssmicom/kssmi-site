@@ -48,9 +48,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-501 Monture Optique en Acétate Rétro de Luxe | Fabricant sur Mesure"
-seoDescription: "Élevez votre portefeuille de marque propre avec les montures optiques en acétate premium KAO-501. Dotées de charnières à 4+3 barillets et d'un MOQ de 300 pour une production OEM/ODM personnalisée."
-seoKeywords: "fabricant montures optiques acétate, montures optiques OEM personnalisées, lunettes de marque de distributeur de luxe, montures en acétate en gros, usine de lunettes chinoise, fournisseur de lunettes boutique, fabrication de montures optiques sur mesure, fabricant de lunettes Chine"
+seoTitle: "Fabricant de montures ovales sur mesure en acétate Mazzucchelli | KAO-501"
+seoDescription: "Montures optiques ovales classiques en acétate Mazzucchelli brillant, à branches fines sculptées. Adaptez coloris et dimensions en OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes sur mesure, montures optiques OEM ODM, lunettes en acétate en marque privée, montures optiques en acétate Mazzucchelli, fabricant de montures ovales en acétate, montures en acétate à branches fines sculptées, montures en acétate personnalisées OEM"
 ---
 
 ## Caractéristiques

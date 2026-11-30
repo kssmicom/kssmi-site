@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Kính mát kim loại nữ xa xỉ tinh tế | Xưởng tùy chỉnh"
-seoDescription: "Nhập sỉ kính mát kim loại xa xỉ KMS-136 cho nữ. Thiết kế cầu đôi và bản lề 2+1. Hỗ trợ tùy chỉnh OEM/ODM toàn diện với MOQ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát kim loại xa xỉ, tùy chỉnh kính mắt nữ OEM, xưởng gọng kim loại cầu đôi, kính mát nhãn hiệu riêng Trung Quốc, sản xuất kính mắt theo yêu cầu, nhà cung cấp kính mát thời trang bán sỉ, thương hiệu kính mắt nữ cao cấp, xưởng kính mát kim loại tùy chỉnh"
+seoTitle: "Nhà sản xuất OEM kính mát bướm quá khổ kim loại | KMS-136"
+seoDescription: "Mặt kính bướm quá khổ trải rộng dưới cầu đôi; điều chỉnh độ rộng viền gọng và màu tròng theo tỷ lệ thương hiệu của bạn. Tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát bướm quá khổ kim loại, nhà sản xuất kính mát quá khổ theo yêu cầu, Nhà máy kính mát bướm OEM, kính mát quá khổ nhãn riêng, kính mát bướm cầu đôi, sản xuất kính mát quá khổ OEM ODM, nhà cung cấp kính mát bướm cao cấp"
 ---
 ## Đặc điểm kỹ thuật
 - **Gọng kim loại cao cấp:** Cấu trúc kim loại cấp cao cung cấp nền tảng tinh tế, bền bỉ cho các bộ sưu tập kính mắt xa xỉ.

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-010 Lunettes de Soleil de Luxe Uniques en Acétate | Fournisseur en Gros"
-seoDescription: "Associez-vous à un fabricant de premier plan pour les lunettes de soleil de luxe en acétate KAS-010. Nous offrons des services OEM/ODM complets avec un MOQ de 300 pour les marques de lunettes privées."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de luxe de marque propre, usine chinoise de montures en acétate, production de lunettes de soleil sur mesure, vente en gros de lunettes de soleil de luxe, fournisseur de designers de lunettes haut de gamme, lunettes de soleil unisexes personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil carrées affirmées en acétate sur mesure | KAS-010"
+seoDescription: "Lunettes de soleil carrées audacieuses en acétate, cerclages épais, ligne supérieure large et choix de verres en nylon. Adaptez coloris et dimensions ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sur mesure, lunettes de soleil en acétate OEM ODM, lunettes de soleil en acétate en marque privée, fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil carrées en acétate à cerclages épais, usine de lunettes de soleil carrées personnalisées, lunettes de soleil en acétate personnalisées OEM"
 ---
 
 ## Caractéristiques

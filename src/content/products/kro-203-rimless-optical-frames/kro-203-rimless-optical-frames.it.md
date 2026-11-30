@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produttore di Montature Ottiche KRO-203 in Metallo a Giorno | OEM"
-seoDescription: "Ordina montature ottiche premium KRO-203 a giorno da una fabbrica leader in Cina. Cerniere a molla flessibili e MOQ 300 per marchi OEM/ODM personalizzati."
-seoKeywords: "produttore montature ottiche a giorno, occhiali in metallo personalizzati OEM, ingrosso occhiali a giorno Cina, montature ottiche private label, fabbrica occhiali in metallo premium, fornitore montature KRO-203, produttore occhiali OEM Cina"
+seoTitle: "Fabbrica di OEM montature senza cerchi squadrate morbide | KRO-203"
+seoDescription: "Montature ottiche in metallo senza cerchi, lenti squadrate morbide e frontale aperto. Definisci forma lenti e finitura per il tuo marchio; 300 paia/modello."
+seoKeywords: "montature ottiche in metallo senza cerchi, produttore di montature ottiche su misura, montature ottiche in metallo a marchio proprio, montature senza cerchi squadrate morbide OEM, fornitore di montature ottiche OEM ODM, fabbrica di montature ottiche su misura, produttore di montature senza cerchi"
 ---
 
 ## Caratteristiche

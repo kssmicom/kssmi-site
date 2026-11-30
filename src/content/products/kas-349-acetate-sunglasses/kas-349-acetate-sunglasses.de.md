@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-349 Klassische Unisex Acetat-Sonnenbrille | Custom Hersteller"
-seoDescription: "Erweitern Sie Ihr Markenportfolio mit anpassbaren Unisex-Acetat-Sonnenbrillen. Wir bieten erstklassige OEM/ODM-Produktion, Nylon-Gläser und maßgeschneiderte Beschläge mit einer Mindestbestellmenge von 300 Stück."
-seoKeywords: "Acetat-Sonnenbrillen Hersteller, maßgeschneiderte OEM-Sonnenbrillen, Private-Label-Brillenmarken, chinesische Sonnenbrillenfabrik, anpassbare Acetat-Sonnenbrillen, Großhandel für Modebrillen, maßgeschneiderter Brillenlieferant"
+seoTitle: "OEM-Fabrik für quadratische Oversize-Acetat-Sonnenbrillen für Eigenmarken | KAS-349"
+seoDescription: "Oversize-Sonnenbrillen aus Mazzucchelli-Acetat mit Nylonlinsen. Wir verfeinern Frontform und Oberfläche; ab 300 Paar/Modell."
+seoKeywords: "Oversize-Acetat-Sonnenbrillen Mazzucchelli, Hersteller quadratischer Oversize-Sonnenbrillen, Acetat-Sonnenbrillen Private Label OEM, Fabrik für Sonnenbrillen mit markanter oberer Rahmenlinie nach Maß, ODM-Entwicklung von Acetat-Sonnenbrillen, Lieferant von Sonnenbrillen mit Nylonlinsen, Beschaffung von Acetat-Sonnenbrillenfassungen"
 ---
 
 ## Eigenschaften

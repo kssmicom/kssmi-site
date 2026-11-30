@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-158 Montures optiques unisexes en acétate | Usine de gros"
-seoDescription: "Montures unisexes en acétate Mazzucchelli noir, rouge ou vert, charnières rivetées à 5 charnons. Coloris et logos en relief OEM/ODM; dès 300 paires/modèle."
-seoKeywords: "fabricant de montures optiques unisexes en acétate, montures OEM en acétate Mazzucchelli noir, lunettes optiques aux coloris sur mesure en Chine, montures optiques en marque propre pour boutiques, montures en acétate rouges et vertes en gros, montures optiques avec logo en relief personnalisé, lunettes en acétate avec charnières articulées, fournisseur de montures pour chaînes optiques de luxe"
+seoTitle: "Fabricant de montures optiques en acétate épais sur mesure | KAO-158"
+seoDescription: "Montures optiques rectangulaires à bord épais en acétate Mazzucchelli translucide. Adaptez les proportions affirmées de la face en OEM marque propre ; 300 paires/modèle."
+seoKeywords: "montures optiques en acétate épais, fabricant de lunettes sur mesure, montures optiques OEM ODM, lunettes en acétate en marque propre, montures en acétate Mazzucchelli, montures rectangulaires à bord épais, fabricant de montures en acétate sur mesure"
 ---
 
 ## Caractéristiques

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-007 Óculos de Sol Ousados em Acetato | Fabricante Sob Medida"
-seoDescription: "Seja parceiro de um fabricante líder para os óculos de sol ousados em acetato KAS-007. Oferecemos personalização OEM/ODM completa e MOQ de 300 unidades para marcas de óculos premium."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de luxo personalizados OEM, armações de acetato ousadas atacado, fábrica de óculos na China, produção de óculos de sol marca própria, fornecedor de óculos de acetato sob medida, óculos unissex personalizáveis, fabricante de óculos premium da China"
+seoTitle: "Fabricante de óculos de sol octogonais de acetato sob medida | KAS-007"
+seoDescription: "Óculos de sol octogonais marcantes em acetato vermelho translúcido com lentes de nylon. Selecione as especificações das lentes e adapte as cores do acetato; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol personalizados, óculos de sol de acetato OEM ODM, óculos de sol de acetato de marca própria, fabricante de óculos de sol de acetato Mazzucchelli, fábrica de óculos de sol octogonais de acetato, óculos de sol personalizados com lentes de nylon, óculos de sol de acetato personalizados OEM"
 ---
 
 ## Características

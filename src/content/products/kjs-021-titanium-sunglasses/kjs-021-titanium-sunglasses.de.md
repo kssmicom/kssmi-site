@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-021 Luxus-Titan-Sonnenbrillen | Premium OEM-Hersteller"
-seoDescription: "Heben Sie Ihre Brillenmarke mit unseren Titan-Sonnenbrillen in Luftfahrtqualität auf ein neues Level. Mit Nylon-Linsen und umfassender OEM/ODM-Anpassung ab 300 Stk."
-seoKeywords: "Hersteller von Titan-Sonnenbrillen, individuelle OEM-Brillenfabrik, Luxus-Eigenmarken-Sonnenbrillen, Großhandel mit Titanfassungen, chinesische Premium-Brillenproduktion, Anbieter von maßgeschneiderten Sonnenbrillen, Hersteller von individuellen Brillen"
+seoTitle: "Hersteller quadratischer Titan-Sonnenbrillen für Eigenmarken | KJS-021"
+seoDescription: "Quadratische Titan-Sonnenbrille mit Titanrahmen und -bügeln; Passform und Oberflächenfinish für Ihre Marke anpassbar. OEM/ODM ab 300 Paar/Modell."
+seoKeywords: "Hersteller quadratischer Titan-Sonnenbrillen, Titan-Sonnenbrille OEM nach Maß, Private-Label-Titan-Sonnenbrille, Titan-Sonnenbrillen-Fabrik, OEM-Fertigung von Metall-Sonnenbrillen, ODM-Titan-Sonnenbrillenentwicklung, Lieferant quadratischer Metall-Sonnenbrillen"
 ---
 
 ## Eigenschaften

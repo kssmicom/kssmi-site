@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Gentian Karbon Mewah KSO-224 | Pengilang OEM"
-seoDescription: "KSO-224: Bingkai optik gentian karbon mewah dengan gagang titanium dan kemasan mahogani unik. MOQ 200. Penyesuaian OEM/ODM premium untuk jenama kacamata global."
-seoKeywords: "bingkai optik gentian karbon, kacamata titanium tersuai, pengilang kacamata mewah China, borong bingkai karbon, kilang kacamata OEM"
+seoTitle: "Kilang OEM bingkai optik gentian karbon mahogani label peribadi | KSO-224"
+seoDescription: "Bingkai optik segi empat panjang daripada gentian karbon dengan kemasan mahogani urat gunung dan tangkai titanium, dibawa ke pengeluaran label peribadi pada 200 pasang/model."
+seoKeywords: "bingkai optik gentian karbon mahogani, bingkai segi empat panjang gentian karbon, cermin mata gentian karbon urat kayu, bingkai optik label peribadi tersuai, pengeluar bingkai gentian karbon OEM, pembangunan bingkai cermin mata ODM, bingkai optik tangkai titanium"
 ---
 
 ## Ciri-ciri Utama

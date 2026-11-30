@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-033 奢华碳纤维光学镜架 | 批发供应商"
-seoDescription: "为眼镜品牌打造的 KSO-033 奢华碳纤维钛镜腿光学镜架。高水准 OEM/ODM 生产，200 付起订，CNC 精密工艺。"
-seoKeywords: "碳纤维光学镜架厂家, 中国定制钛眼镜, 批发奢华光学镜架, 私有品牌碳纤维镜框, 眼镜 OEM 工厂, CNC 光学镜架生产商, 出口品质眼镜供应商, 专业眼镜 OEM"
+seoTitle: "细框圆形碳纤维光学镜架OEM工厂 | KSO-033"
+seoDescription: "细框圆形碳纤维光学镜架，配钛金属镜腿。通过ODM方式调整镜圈与饰面，支持自有品牌生产，最低200付/款。"
+seoKeywords: "细框圆形碳纤维镜架, 碳纤维光学镜架制造商, 定制细框眼镜架, 自有品牌光学镜架, ODM碳纤维眼镜开发, OEM眼镜架工厂, 钛金属镜腿碳纤维镜架"
 ---
 
 ## 特点

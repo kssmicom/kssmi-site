@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-155 Bold Floral Acetate Optical Frames | OEM/ODM"
-seoDescription: "Floral yellow or teal Mazzucchelli acetate optical frames bring 3-barrel hinges and a 51-18-140mm fit. OEM/ODM sizing and laser logos; 300 pairs/model."
-seoKeywords: "bold floral acetate optical frames manufacturer, OEM floral yellow optical frames, custom teal Mazzucchelli frames China, private label optical frames for designers, wholesale floral acetate eyewear, custom laser logo optical frame production, 3-barrel hinge acetate frames, optical chain acetate eyewear supplier"
+seoTitle: "Cat-Eye Mazzucchelli Acetate Frames Manufacturer | KAO-155"
+seoDescription: "Upswept cat-eye optical frames with a patterned acetate front. Develop the colour combination and frame dimensions for private label; 300 pairs/model."
+seoKeywords: "cat eye acetate frames manufacturer, custom eyewear manufacturer, upswept cat eye optical frames, private label acetate eyewear, Mazzucchelli acetate frames, OEM ODM optical frames, patterned acetate frames"
 ---
 
 ## Technical Features

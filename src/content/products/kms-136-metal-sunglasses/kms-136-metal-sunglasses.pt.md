@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-136 Óculos de Sol de Metal Feminino de Luxo | Fábrica Custom"
-seoDescription: "Adquira KMS-136 óculos de sol de metal de luxo para mulheres. Possui design de ponte dupla e dobradiças 2+1. Personalização OEM/ODM completa disponível com um MOQ de 300 peças."
-seoKeywords: "fabricante de óculos de sol de metal de luxo, personalização de óculos femininos OEM, fábrica de armações de metal com ponte dupla, óculos de sol de marca própria China, produção de óculos sob medida, fornecedor de óculos de moda no atacado, marcas de óculos femininos premium, fábrica de óculos de sol de metal personalizáveis"
+seoTitle: "Fabricante de OEM óculos de sol oversize borboleta de metal | KMS-136"
+seoDescription: "Frentes oversize borboleta sob uma ponte dupla; adapte a largura do aro e a cor das lentes às proporções da sua marca. Mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol oversize borboleta de metal, fabricante de óculos de sol oversize personalizados, Fábrica de óculos de sol borboleta OEM, óculos de sol oversize marca própria, óculos de sol borboleta com ponte dupla, produção OEM ODM de óculos de sol oversize, fornecedor de óculos de sol borboleta de luxo"
 ---
 ## Características Técnicas
 - **Armação de Metal Premium:** Construção de metal de alta qualidade que fornece uma base sofisticada e durável para coleções de óculos de luxo.

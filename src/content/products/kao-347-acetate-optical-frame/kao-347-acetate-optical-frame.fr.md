@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Monture Optique en Acétate KAO-347 | Grossiste Lunettes"
-seoDescription: "Montures optiques en acétate KAO-347 sur mesure avec charnières à ressort premium et acétate Mazzucchelli. Personnalisation de marque OEM/ODM complète avec un MOQ de 300 pcs."
-seoKeywords: "fabricant de montures optiques en acétate, montures optiques OEM personnalisées, lunettes en acétate sur mesure, usine chinoise de lunettes, lunettes de marque de distributeur de luxe, lunettes personnalisées en gros, fournisseur de montures en acétate de qualité premium, production de lunettes personnalisables"
+seoTitle: "Fabricant de Montures Optiques Rectangulaires en Acétate sur mesure | KAO-347"
+seoDescription: "Montures rectangulaires en acétate Mazzucchelli en noir, havane et gris clair. Développez le profil en style de marque privée ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures rectangulaires en acétate OEM, usine de montures rectangulaires personnalisées, montures rectangulaires en acétate marque privée, développement de montures en acétate gris clair, personnalisation des tailles de montures rectangulaires, fournisseur de montures en acétate Mazzucchelli"
 ---
 
 ## Caractéristiques

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-231 Montures Optiques en Métal de Luxe Classique | Usine Personnalisée"
-seoDescription: "Associez-vous à une usine de premier plan pour les montures optiques en métal KMO-231. Métal de qualité supérieure avec placage ionique et charnières 2+1. MOQ de 300 pour une production OEM/ODM sur mesure !"
-seoKeywords: "fabricant de montures optiques en métal, montures optiques OEM personnalisées, usine de lunettes chinoise, production de lunettes de luxe sur mesure, vente en gros de montures en métal de marque propre, fournisseur de lunettes en métal personnalisables, fournisseur de montures optiques en métal Chine, OEM lunettes de créateur indépendant"
+seoTitle: "Usine OEM de montures optiques sans cerclage en métal sur mesure | KMO-231"
+seoDescription: "Montures optiques sans cerclage en métal doré brillant, branches plates et légères. Adaptez la forme des verres et la finition en OEM ou ODM ; 300 paires/modèle."
+seoKeywords: "montures optiques sans cerclage en métal, fabricant de montures sans cerclage sur mesure, montures optiques en marque propre, montures optiques OEM ODM, fournisseur de montures sans cerclage, fabricant de lunettes sur mesure, usine de montures optiques en métal doré"
 ---
 
 ## Caractéristiques

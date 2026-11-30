@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-117 Gafas de Sol Lujo Acetato-Metal | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con gafas de sol híbridas de acetato y metal personalizables. Ofrecemos producción completa OEM y ODM con MOQ 300."
-seoKeywords: "gafas de sol lujo acetato metal, fabricante gafas OEM personalizadas, gafas de sol marca propia premium, monturas moda boutique al por mayor, fábrica gafas a medida China, gafas de sol híbridas personalizables, producción gafas de sol China"
+seoTitle: "Fabricante OEM Gafas de Sol Redondas Acetato Tortuga | KMS-117"
+seoDescription: "Aros redondos de acetato tortuga sobre puente y varillas metálicas finas; desarrolle lentes AC o de nailon para su marca privada, desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol redondas de acetato a medida, gafas de sol de acetato con puente metálico, fábrica de gafas de sol de acetato tortuga, proveedor de gafas de sol de marca privada, gafas de sol metálicas OEM ODM, fabricante de gafas de sol con lentes de nailon, gafas de sol de acetato y metal a medida"
 ---
 
 ## Características

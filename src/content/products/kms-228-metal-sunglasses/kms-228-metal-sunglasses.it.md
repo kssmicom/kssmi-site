@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-228 Occhiali da Sole in Metallo di Lusso | Fornitore all'Ingrosso"
-seoDescription: "Collabora con un produttore leader per gli occhiali da sole in metallo di lusso KMS-228 con placcatura ionica e lenti in nylon. MOQ 300 con supporto OEM/ODM completo."
-seoKeywords: "produttore occhiali da sole in metallo, occhiali da sole OEM personalizzati, occhiali luxury private label, montature in metallo all'ingrosso, fabbrica occhiali cinese, produttore occhiali personalizzabili, fornitore occhiali premium, produzione occhiali Cina"
+seoTitle: "Fabbrica di occhiali da sole in metallo oversize geometrici ODM | KMS-228"
+seoDescription: "Occhiali da sole geometrici oversize in metallo con frontale ampio e lenti in nylon sfumate. Sviluppiamo forma e finitura con un progetto ODM. 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole, produttore occhiali da sole su ordinazione, produttore occhiali da sole private label, produttore occhiali da sole oversize, fabbrica occhiali da sole geometrici in metallo, produttore occhiali su ordinazione, produzione occhiali OEM/ODM"
 ---
 
 ## Caratteristiche

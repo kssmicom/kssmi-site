@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Kacamata Hitam Asetat Fashion Trendy | Supplier Grosir"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan kanthi kacamata hitam asetat fashion KAS-318 sing bisa dikustomisasi. Frame Mazzucchelli premium, MOQ 300, lan fleksibilitas OEM/ODM lengkap."
-seoKeywords: "produsen kacamata hitam asetat, kacamata hitam OEM kustom, kacamata label pribadi mewah, frame asetat grosir, pabrik kacamata Cina, kacamata hitam fashion OEM, supplier kacamata premium, produksi kacamata sing bisa dikustomisasi"
+seoTitle: "Pabrik OEM kacamata hitam asetat geometris kanggo label pribadi | KAS-318"
+seoDescription: "Kacamata hitam asetat geometris saka Mazzucchelli. Garap desain rim berfaset lan warna lensa kanggo produksi label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam geometris asetat, kacamata hitam geometris asetat OEM pesenan, kacamata hitam geometris asetat Mazzucchelli, pabrik kacamata hitam geometris label pribadi, pangembangan kacamata hitam asetat OEM ODM, adaptasi desain kacamata hitam asetat, pemasok kacamata asetat pesenan"
 ---
 
 ## Fitur

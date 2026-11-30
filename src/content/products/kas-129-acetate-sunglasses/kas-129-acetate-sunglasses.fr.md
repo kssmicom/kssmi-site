@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-129 Lunettes de Soleil Acétate Luxe Audacieuses | Fournisseur Custom"
-seoDescription: "Associez-vous à un fabricant de premier plan de lunettes de soleil en acétate audacieuses. Spécialisé dans l'OEM/ODM de luxe pour les marques de distributeur avec un MOQ de 300. Logos personnalisés."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes de soleil OEM personnalisées, lunettes marque de distributeur luxe, montures acétate en gros, usine lunettes premium chine, lunettes de soleil unisexe personnalisables, production lunettes sur mesure, fournisseur lunettes chine"
+seoTitle: "Fabricant OEM de lunettes de soleil cat-eye pointues en acétate Mazzucchelli | KAS-129"
+seoDescription: "Lunettes de soleil cat-eye pointues en acétate Mazzucchelli à ligne de sourcil relevée ; devant sculpté adapté à la marque privée. 300 paires/modèle."
+seoKeywords: "lunettes de soleil cat-eye en acétate Mazzucchelli, fabricant de lunettes de soleil cat-eye pointues, lunettes de soleil cat-eye en acétate OEM, usine de lunettes de soleil en acétate sur mesure, lunettes de soleil cat-eye marque privée ODM, adaptation du dessin du devant en acétate, fournisseur de lunettes de soleil à verres nylon"
 ---
 
 ## Caractéristiques

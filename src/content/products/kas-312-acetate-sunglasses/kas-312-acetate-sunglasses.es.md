@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Acetato Trendy KAS-312 | Socio de Producción"
-seoDescription: "Mejore su cartera de gafas de marca propia con las gafas de sol de acetato de tendencia KAS-312. Material Mazzucchelli premium, MOQ de 300 y personalización completa OEM/ODM."
-seoKeywords: "fabricante de gafas de acetato, gafas de moda personalizadas, fábrica de monturas de acetato en China, diseñadores de gafas independientes, proveedor de gafas al por mayor, gafas de acetato personalizables, producción de gafas OEM ODM, fábrica de gafas premium en China"
+seoTitle: "Fabricante de gafas de sol wayfarer de acetato de diseño marcado a medida | KAS-312"
+seoDescription: "Gafas de sol wayfarer de acetato con montura gruesa en acetato Mazzucchelli, JIMEI o JINYU. Adapta las proporciones del frontal para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol wayfarer de acetato de diseño marcado, gafas de sol de acetato de montura gruesa a medida, gafas de sol de acetato Mazzucchelli OEM, fábrica de gafas de sol wayfarer de marca propia, desarrollo OEM ODM de gafas de sol de acetato, fabricante de gafas de acetato a medida, proveedor de gafas de sol wayfarer de acetato"
 ---
 
 ## Características

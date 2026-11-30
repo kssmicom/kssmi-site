@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Vintaj Klasik KAS-122 | Kilang B2B Tersuai"
-seoDescription: "Bekerjasama dengan kilang tersuai kami untuk cermin mata hitam asetat Mazzucchelli premium KAS-122. Menawarkan penyesuaian OEM/ODM penuh dengan 300 MOQ untuk jenama mewah."
-seoKeywords: "pengilang cermin mata hitam asetat, eyewear OEM tersuai, cermin mata hitam label peribadi mewah, kilang bingkai asetat China, pembekal eyewear vintaj, pengeluaran eyewear asetat tersuai, pengilang cermin mata hitam jenama premium, bingkai asetat borong"
+seoTitle: "Kilang OEM cermin mata hitam asetat mata kucing label peribadi | KAS-122"
+seoDescription: "Cermin mata hitam asetat mata kucing daripada Mazzucchelli dengan bingkai melengkung ke atas. Sesuaikan siluet dan tona kanta nilon untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam mata kucing asetat, cermin mata hitam mata kucing label peribadi OEM, cermin mata hitam mata kucing asetat Mazzucchelli, kilang cermin mata hitam mata kucing, cermin mata hitam asetat OEM ODM, pembekal cermin mata hitam mata kucing tersuai, penyesuaian reka bentuk cermin mata hitam asetat"
 ---
 
 ## Ciri-ciri Utama

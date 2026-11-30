@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát kim loại không gọng xa xỉ KRS-204 | Nhà cung cấp OEM"
-seoDescription: "Đặt hàng kính mát kim loại không gọng KRS-204 chất lượng cao từ nhà máy OEM/ODM hàng đầu tại Trung Quốc. Tròng kính nylon cao cấp và bản lề lò xo. MOQ 300 cho các thương hiệu B2B toàn cầu."
-seoKeywords: "nhà sản xuất kính mát kim loại không gọng, kính mát OEM tùy chỉnh Trung Quốc, nhà cung cấp kính mắt thương hiệu riêng, bán buôn gọng kính không gọng xa xỉ, nhà máy ODM kính mắt cao cấp, bán buôn kính mát tròng nylon, nhà xuất khẩu kính mắt kim loại cao cấp, tùy chỉnh kính mắt B2B"
+seoTitle: "Nhà sản xuất ODM kính mát kim loại không gọng lục giác theo yêu cầu | KRS-204"
+seoDescription: "Kính mát không gọng lục giác bằng kim loại cao cấp, hỗ trợ phát triển gọng ODM và phối màu tròng nylon theo yêu cầu trong sản xuất nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát không gọng lục giác, kính mát kim loại đặt riêng OEM, xưởng kính mát nhãn riêng, nhà cung cấp ODM kính không gọng, nhà sản xuất kính mát tròng nylon, phát triển gọng ODM, nhà sản xuất kính mát đặt riêng"
 ---
 ## Đặc điểm
 

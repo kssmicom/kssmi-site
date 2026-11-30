@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-301 Montature ottiche acetato viola fumé | Fabbrica OEM"
-seoDescription: "Montature ottiche in acetato Mazzucchelli viola fumé con cerniere rivettate a 7 snodi. Misure ad hoc e loghi laser OEM/ODM; 100 paia/colore, 300 paia/modello."
-seoKeywords: "produttore di montature ottiche in acetato viola fumé, occhiali OEM in acetato Mazzucchelli, montature ottiche con logo laser personalizzato, fabbrica di montature ottiche in acetato in Cina, montature private label per marchi boutique, ingrosso occhiali unisex in acetato, produzione di montature ottiche con cerniere rivettate, montature ottiche ODM con misure personalizzate"
+seoTitle: "Produttore di montature rettangolari in acetato su misura | KAO-301"
+seoDescription: "Montature ottiche rettangolari classiche in acetato Mazzucchelli a righe con linea superiore definita. Adatta colori e dimensioni per il private label; 300 paia/modello."
+seoKeywords: "produttore di montature rettangolari in acetato su misura, montature in acetato a righe, montature ottiche private label, montature in acetato Mazzucchelli, montature in acetato OEM ODM, occhiali rettangolari classici, produttore di occhiali su misura"
 ---
 
 ## Caratteristiche

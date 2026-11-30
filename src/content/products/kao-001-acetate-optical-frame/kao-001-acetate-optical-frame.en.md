@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Bold Acetate Optical Frames | OEM/ODM Factory"
-seoDescription: "Build your eyewear line with Mazzucchelli acetate optical frames, 7-barrel hinges and custom logos. 2D-to-sample OEM/ODM support; 300 pairs/model."
-seoKeywords: "bold acetate optical frames manufacturer, custom OEM acetate optical frames, Mazzucchelli acetate eyewear wholesale, China acetate eyewear factory, private label optical frames for boutiques, custom logo optical frame production, 7-barrel hinge acetate eyewear, ODM acetate frame sampling"
+seoTitle: "Custom Mazzucchelli Eyeglass Frames Manufacturer | KAO-001"
+seoDescription: "Round Mazzucchelli acetate eyeglass frames with a keyhole bridge. Send your drawing for CAD approval and sampling before OEM production; 300 pairs/model."
+seoKeywords: "custom eyewear manufacturer, Mazzucchelli eyeglass frames, round acetate frames manufacturer, OEM eyeglass frames, keyhole bridge optical frames, private label acetate eyewear, custom optical frame development, acetate frame sampling"
 ---
 
 

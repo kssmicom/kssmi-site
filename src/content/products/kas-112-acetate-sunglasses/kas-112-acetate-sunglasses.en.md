@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 Bold Vintage Unisex Acetate Sunglasses | Custom Factory"
-seoDescription: "Elevate your private label portfolio with customizable KAS-112 bold vintage acetate sunglasses. Premium Mazzucchelli frames, 300 MOQ. Expert OEM/ODM factory."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese eyewear factory, customizable acetate sunglasses, premium eyewear supplier, China eyewear production"
+seoTitle: "Custom Rounded Rectangle Acetate Sunglasses OEM Factory | KAS-112"
+seoDescription: "Havana rounded rectangle acetate sunglasses in Mazzucchelli, JIMEI or JINYU acetate. Adapt frame dimensions and lens tint for OEM production; 300 pairs/model."
+seoKeywords: "custom sunglasses manufacturer, OEM ODM acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses manufacturer, rounded rectangle acetate sunglasses factory, havana acetate sunglass supplier, custom acetate sunglasses OEM"
 ---
 
 ## Technical Features

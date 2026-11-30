@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 Frame Asetat Zebra lan Bulus | Produsen Pesenan"
-seoDescription: "Pesen frame optik asetat Mazzucchelli corak zebra utawa bulus nganggo engsel 7 ruas. Werna lan logo logam pesenan OEM/ODM wiwit 300 pasang/model."
-seoKeywords: "produsen frame optik asetat corak zebra, frame optik OEM corak bulus pesenan, kacamata asetat Mazzucchelli corak ing China, frame optik desainer label pribadi, grosir kacamata asetat kanggo butik, kacamata optik nganggo logo logam pesenan, frame optik nganggo engsel keling akeh ruas, pabrik frame optik asetat China"
+seoTitle: "Pabrik OEM Frame Asetat Ndhuwur Rata Pesenan | KAO-003"
+seoDescription: "Produksi OEM pesenan frame kacamata asetat Mazzucchelli pinggiran kandel lan ndhuwur rata, dicocogake karo kabutuhan desain lan merek sampeyan; 300 pasang/model."
+seoKeywords: "produsen frame asetat pesenan, frame kacamata ndhuwur rata, pabrik OEM frame kacamata, frame asetat Mazzucchelli, frame optik pinggiran kandel, produksi frame merek dhewe, produksi kacamata pesenan, kacamata asetat ODM"
 ---
 
 ## Fitur

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Bingkai Optik Logam Fesyen Mewah | Pembekal Pemborong"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik logam KMO-007 yang boleh disesuaikan. Binaan logam premium dengan 300 MOQ dan sokongan kilang OEM/ODM penuh."
-seoKeywords: "bingkai optik logam, pengeluar bingkai optik, kilang cermin mata tersuai, pembekal cermin mata China, jenama cermin mata mewah, bingkai logam borong, pengeluaran optik bespoke, bingkai logam boleh disesuaikan"
+seoTitle: "Pengilang Bingkai Optik Logam Bulat Tersuai | KMO-007"
+seoDescription: "Bingkai optik bulat dengan tangkai logam nipis, dihasilkan di bawah label peribadi dengan penyesuaian saiz dan padanan; minimum 300 pasang/model."
+seoKeywords: "pengilang bingkai optik bulat, bingkai optik bulat OEM tersuai, bingkai cermin mata label peribadi, kilang bingkai optik logam, pembekal bingkai cermin mata bulat, pembangunan bingkai optik ODM, pengilang bingkai tersuai"
 ---
 
 ## Ciri-ciri Utama

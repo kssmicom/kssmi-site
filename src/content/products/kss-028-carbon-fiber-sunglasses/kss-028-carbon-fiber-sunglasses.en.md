@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-028 Luxury Classic Carbon Fiber Sunglasses | OEM Manufacturer"
-seoDescription: "Partner with a premier Chinese export manufacturer for KSS-028 aerospace-grade carbon fiber sunglasses. Specializing in OEM/ODM for private-label brand scaling. 200 MOQ."
-seoKeywords: "carbon fiber sunglasses manufacturer, custom OEM sunglasses, private label eyewear China, wholesale carbon fiber frames, luxury sunglasses supplier, export-quality sunglasses, OEM ODM sunglasses customization, KSS-028 sunglasses factory"
+seoTitle: "Custom Round Carbon Fiber Sunglasses OEM Manufacturer | KSS-028"
+seoDescription: "Round carbon fiber sunglasses with a fine carbon weave and nylon lenses; carry forged-carbon or matte finishes into ODM production. Orders from 200 pairs/model."
+seoKeywords: "round carbon fiber sunglasses, custom round sunglasses manufacturer, fine carbon weave sunglasses, forged carbon sunglasses OEM, private label round sunglasses, OEM ODM carbon fiber sunglasses development, lightweight carbon fiber sunglasses supplier"
 ---
 
 ## Technical Features

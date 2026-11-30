@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Audacieuses en Acétate KAS-126 | Fabricant Personnalisé"
-seoDescription: "Associez-vous à un fabricant leader de lunettes de soleil audacieuses en acétate. Dotées d'acétate Mazzucchelli et de charnières 3+2, nous proposons l'OEM/ODM avec un faible MOQ de 300 pcs."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de marque propre de luxe, fournisseur de montures en acétate chinois, usine de lunettes de soleil sur mesure, lunettes de mode en gros, partenaire de production de marque premium, lunettes de soleil unisexe personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil rectangulaires en acétate aux contours adoucis sur mesure | KAS-126"
+seoDescription: "Lunettes de soleil rectangulaires aux contours adoucis et monture épaisse en acétate Mazzucchelli ou JIMEI ; adaptez le profil profond pour l’OEM en marque propre. 300 paires/modèle."
+seoKeywords: "lunettes de soleil rectangles en acétate Mazzucchelli, lunettes de soleil rectangulaires en acétate aux contours adoucis, fabricant de lunettes de soleil en acétate à monture épaisse, usine OEM de lunettes de soleil en acétate sur mesure, fabricant de lunettes de soleil en acétate marque privée, développement du profil de monture en acétate, lunettes de soleil à verres nylon OEM"
 ---
 
 ## Caractéristiques

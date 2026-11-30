@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Logam Rimless Mewah KRS-203 | Produsen OEM & ODM"
-seoDescription: "Partner karo pabrik China profesional kanggo kacamata hitam rimless logam premium KRS-203. Nawakake 300 MOQ kanggo label pribadi OEM/ODM lan lensa nilon kustom."
-seoKeywords: "produsen kacamata hitam logam tanpa rim, produksi kacamata premium KRS-203, label pribadi kacamata China, grosir kacamata hitam rimless, kacamata hitam lensa nilon kustom, supplier kacamata engsel pegas, pabrik kacamata B2B China, pabrik kacamata ekspor mewah"
+seoTitle: "Pabrik OEM kacamata hitam logam tanpa rangka wolung sisi kustom | KRS-203"
+seoDescription: "Kacamata hitam tanpa rangka wolung sisi kanthi gagang logam premium lan lensa nilon, sarta pewarnaan lensa lan pilihan bahan label pribadi ing produksi OEM, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam tanpa rangka wolung sisi, kacamata hitam logam pesenan khusus OEM, pabrik kacamata hitam label pribadi, supplier ODM kacamata tanpa rangka, produsen kacamata hitam lensa nilon, pangembangan pewarnaan lensa kustom, produsen kacamata hitam pesenan khusus"
 ---
 
 ## Fitur

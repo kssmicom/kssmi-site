@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat Unisex Cổ điển KAS-349 | Nhà sản xuất tùy chỉnh"
-seoDescription: "Nâng tầm danh mục thương hiệu của bạn với kính mát axetat unisex có thể tùy chỉnh. Chúng tôi cung cấp sản xuất OEM/ODM cao cấp, tròng kính nylon và phụ kiện tùy chỉnh với MOQ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, thương hiệu kính mắt nhãn hiệu riêng, nhà máy kính mát Trung Quốc, kính mát axetat tùy chỉnh, bán sỉ kính mắt thời trang, nhà cung cấp kính mắt thiết kế riêng"
+seoTitle: "Xưởng OEM kính mát axetat vuông quá khổ nhãn hiệu riêng | KAS-349"
+seoDescription: "Kính mát vuông quá khổ bằng axetat Mazzucchelli với tròng nylon. Chúng tôi tinh chỉnh dáng gọng trước và lớp hoàn thiện; tối thiểu 300 cặp/mẫu."
+seoKeywords: "kính mát quá khổ axetat Mazzucchelli, nhà sản xuất kính mát vuông quá khổ, kính mát axetat nhãn riêng OEM, nhà máy kính mát gọng dày theo yêu cầu, phát triển ODM kính mát axetat, nhà cung cấp kính mát tròng nylon, tìm nguồn gọng kính mát axetat"
 ---
 
 ## Đặc điểm

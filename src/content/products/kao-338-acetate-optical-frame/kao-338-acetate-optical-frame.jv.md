@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Frame Optik Asetat Mewah Retro | Supplier Kustom"
-seoDescription: "Tingkatake portofolio kacamata mewah sampeyan karo frame optik asetat Mazzucchelli sing bisa disesuaikan. Kita nawarake produksi OEM/ODM ahli kanthi MOQ 300."
-seoKeywords: "pabrik frame optik asetat, pabrik kacamata oem kustom, kacamata label pribadi mewah, grosir frame asetat premium, produksi kacamata china"
+seoTitle: "Pabrik OEM Bingkai Asetat Bunder Kreteg Bolongan Kunci Pesenan | KAO-338"
+seoDescription: "Bingkai asetat bunder amba kanthi kreteg wangun kunci lan rim hawana. Iyolah ukuran lan warna kanggo label pribadi; 300 pasang/model."
+seoKeywords: "pabrikan bingkai optik asetat Mazzucchelli, bingkai asetat bunder kreteg kunci manut pesenan, bingkai optik bunder asetat OEM, bingkai ODM label pribadi, panyedhiya bingkai asetat hawana, kustomisasi ukuran bingkai asetat, pabrik pangembangan kacamata bunder kreteg kunci"
 ---
 
 ## Fitur

@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-024 Kính mát Titanium Unisex thời trang | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm thương hiệu riêng của bạn với kính mát titanium KTS-024 tùy chỉnh. Bản lề 2+1 và tròng kính nylon cao cấp với MOQ 300 sản phẩm."
-seoKeywords: "nhà sản xuất kính mát titanium, bán sỉ kính mát titanium, kính mát thương hiệu riêng xa xỉ, xưởng kính mắt OEM tùy chỉnh, nhà cung cấp gọng titanium Trung Quốc, sản xuất kính mắt boutique, kính mát unisex tùy chỉnh, xưởng kính mắt thiết kế Trung Quốc"
+seoTitle: "Nhà máy kính mát titan vuông bo góc OEM | KTS-024"
+seoDescription: "Kính mát titan vuông bo góc trên gọng kim loại viền toàn phần. Sản xuất ODM và OEM điều chỉnh lớp hoàn thiện và tông màu tròng nylon; từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan vuông tùy chỉnh, kính titan nhãn hiệu riêng, nhà sản xuất kính mát ODM, nhà máy kính mát kim loại viền toàn phần, phát triển kính mát tùy chỉnh, nhà cung cấp kính mát titan"
 ---
 
 ## Đặc điểm

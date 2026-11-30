@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-020 Luxury Acetate & Titanium Sunglasses | OEM Manufacturer"
-seoDescription: "Elevate your brand with premium acetate and aerospace-grade titanium sunglasses. We offer full OEM/ODM customization and nylon lenses at a low 300 MOQ limit."
-seoKeywords: "acetate and titanium sunglasses manufacturer, custom OEM luxury eyewear, private label titanium sunglasses, wholesale premium frames supplier, Chinese custom eyewear factory, tailored sunglasses production, luxury fashion houses eyewear OEM"
+seoTitle: "Oversized Acetate & Titanium Sunglasses OEM Manufacturer | KJS-020"
+seoDescription: "Oversized square acetate sunglasses on titanium temples, ready for private-label adaptation of rim width and fit. OEM/ODM production at 300 pairs/model minimum."
+seoKeywords: "oversized square acetate sunglasses, custom oversized sunglasses manufacturer, acetate titanium sunglasses OEM, private label oversized sunglasses, oversized sunglasses factory, OEM ODM oversized sunglasses production, luxury acetate sunglasses supplier"
 ---
 
 ## Technical Features

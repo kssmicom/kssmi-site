@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-312 Lüks Retro Asetat Optik Çerçeve | Üretim Ortağı"
-seoDescription: "KAO-312 Lüks Asetat Optik Çerçeve ile özel etiket portföyünüzü yükseltin. Özel Mazzucchelli asetat, 300 MOQ ve tam OEM/ODM markalama desteği."
-seoKeywords: "Mazzucchelli asetat, asetat optik çerçeveler, gözlük üreticisi, Çin gözlük fabrikası, lüks moda evleri, özel etiketli gözlükler, özelleştirilebilir optik çerçeveler, retro asetat gözlükler"
+seoTitle: "Özel Etiket Kalın Asetat Optik Çerçeve üreticisi | KAO-312"
+seoDescription: "Mazzucchelli asetat kare optik çerçeveler, belirgin kaş hattıyla. OEM/ODM için Havana ve neon renk kombinasyonlarını ve ölçüleri geliştirin; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeveler, kalın kare asetat gözlük çerçeveleri, asetat çerçeve üreticisi Özel üretim, özel etiket asetat çerçeve ODM, asetat gözlük fabrikası OEM, Havana asetat çerçeve tedarikçisi, kalın asetat çerçeve geliştirme"
 ---
 
 ## Özellikler

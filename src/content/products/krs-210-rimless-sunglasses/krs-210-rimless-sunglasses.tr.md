@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-210 Lüks Çerçevesiz Metal Güneş Gözlüğü | Toptan Tedarikçi"
-seoDescription: "Kişiselleştirilebilir KRS-210 çerçevesiz metal güneş gözlükleri ile özel marka portföyünüzü yükseltin. Tam OEM/ODM hizmeti, premium naylon optikler ve model başına 300 adet düşük MOQ."
-seoKeywords: "çerçevesiz metal güneş gözlüğü üreticisi, toptan çerçevesiz gözlük, özel gözlük üretimi, Çin gözlük fabrikası, lüks özel marka gözlük, ısmarlama metal çerçeve tedarikçisi, OEM çerçevesiz güneş gözlüğü, Çin gözlük üretimi"
+seoTitle: "Kare Çerçevesiz Metal Güneş Gözlüğü Özel Etiket Fabrikası | KRS-210"
+seoDescription: "Kare çerçevesiz metal güneş gözlüğü; ince metal saplar ve gradyan naylon camlar. Cam rengi ve oturuşu özel etiketiniz için geliştiriyoruz, 300 çift/model."
+seoKeywords: "özel üretim kare çerçevesiz güneş gözlüğü, kare metal çerçevesiz güneş gözlüğü fabrikası, özel etiket kare güneş gözlüğü, ince metal saplı gözlük, gradyan naylon camlı güneş gözlüğü, OEM ODM güneş gözlüğü üreticisi, özel üretim kare metal çerçevesiz güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Gafas de Sol de Titanio Únicas | Fabricante a Medida"
-seoDescription: "Asóciese con una fábrica de gafas de sol de titanio premium para el KTS-211. Ofrecemos monturas de grado aeroespacial, MOQ de 300 y personalización OEM/ODM completa para marcas de lujo."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas OEM personalizadas, gafas de sol de marca propia de lujo, fábrica china de monturas de titanio, producción de diseñadores de gafas boutique, gafas de sol de titanio personalizables, proveedor de gafas premium, fabricación de gafas en China"
+seoTitle: "Fábrica de Gafas de sol compactas de titanio sin montura ODM | KTS-211"
+seoDescription: "Gafas de sol compactas de titanio sin montura con lentes finas y redondeadas. El desarrollo ODM adapta acabado metálico y color de lente a su marca, 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol de titanio sin montura, gafas de sol compactas sin montura OEM, fábrica de gafas de titanio a medida, gafas de sol sin montura de marca privada, fabricante de gafas de sol ODM, proveedor de gafas de sol de titanio"
 ---
 
 ## Características

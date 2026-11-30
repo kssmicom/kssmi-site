@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-015 Occhiali da Sole Unisex di Lusso in Acetato | Fabbrica su Misura"
-seoDescription: "Collabora con un produttore leader di occhiali da sole di lusso in acetato. Offriamo servizi OEM/ODM completi per marchi di moda premium con un MOQ flessibile di 300 pezzi."
-seoKeywords: "produttore occhiali da sole lusso acetato, fabbrica occhiali personalizzati OEM, produzione occhiali acetato Mazzucchelli, fornitore occhiali premium Cina, produzione occhiali private label, montature acetato personalizzabili, vendita ingrosso occhiali lusso Cina, produttore occhiali su misura"
+seoTitle: "Produttore Private Label di Occhiali da Sole Tondi in Acetato | KAS-015"
+seoDescription: "Occhiali da sole tondi tartaruga in acetato Mazzucchelli per gamme private label: ordina il frontale tondo nel tuo colore di acetato e tonalità lenti. 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato Mazzucchelli, occhiali da sole tondi in acetato OEM, fabbrica di occhiali da sole tondi private label, fornitore di occhiali da sole tartaruga in acetato, occhiali da sole tondi in acetato su misura ODM, sviluppo OEM di occhiali da sole tondi, produzione di occhiali da sole tondi"
 ---
 
 

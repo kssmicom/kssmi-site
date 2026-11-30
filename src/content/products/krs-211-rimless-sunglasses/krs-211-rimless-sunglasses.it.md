@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole KRS-211 in Titanio Rimless di Lusso | Produttore Personalizzato"
-seoDescription: "Migliora il tuo portfolio private label con gli occhiali da sole rimless in titanio KRS-211 personalizzabili. Lenti in nylon premium e MOQ 300 per marchi boutique di alto livello."
-seoKeywords: "produttore occhiali da sole in titanio senza montatura, fornitore occhiali OEM personalizzati, occhiali da sole lusso private label, fabbrica cinese occhiali titanio, produzione montature rimless su misura, partner marchio occhiali boutique, fabbrica produzione occhiali da sole cina"
+seoTitle: "Fabbrica OEM di occhiali da sole geometrici in titanio senza montatura su misura | KRS-211"
+seoDescription: "Occhiali da sole geometrici in titanio senza montatura, con lenti in nylon sfumate; scegliete tinta e finitura del titanio per programmi ODM, 300 paia/modello."
+seoKeywords: "occhiali da sole in titanio senza montatura su misura, produttore occhiali da sole geometrici in titanio, occhiali da sole in titanio private label, fabbrica occhiali in titanio senza montatura, occhiali da sole con lenti in nylon sfumate, occhiali da sole in titanio OEM ODM, fornitore occhiali da sole geometrici su misura"
 ---
 
 ## Caratteristiche

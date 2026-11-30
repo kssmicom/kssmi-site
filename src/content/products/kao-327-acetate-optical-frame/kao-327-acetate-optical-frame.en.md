@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-327 Stylish Acetate Optical Frames | Bespoke Manufacturer"
-seoDescription: "Partner with a premier custom manufacturer for premium acetate optical frames. We support full OEM/ODM branding, 3+2 rivet hinges, and a flexible 300 MOQ."
-seoKeywords: "stylish acetate optical frames, custom acetate optical frame manufacturer, wholesale acetate optical frames, China premium eyewear factory, bespoke acetate eyewear supplier, private label optical frame production, customizable unisex glasses, eyewear brand custom manufacturing"
+seoTitle: "Private Label Rounded Square Acetate Frames OEM Factory | KAO-327"
+seoDescription: "Rounded square Mazzucchelli acetate optical frames in Havana tortoise. Develop the Havana colour depth and frame dimensions under OEM/ODM; 300 pairs/model."
+seoKeywords: "rounded square acetate optical frames, Mazzucchelli acetate optical frames, custom acetate frames manufacturer, private label optical frames ODM, havana tortoise acetate frames, acetate eyewear factory, colour depth development for acetate frames"
 ---
 
 ## Technical Features

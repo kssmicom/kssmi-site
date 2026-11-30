@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-256 Frame Optik Logam Fesyen Mewah | Produsen Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame hibrida asetat-logam KMO-256. Plating ion premium, MOQ 300, lan kustomisasi OEM/ODM lengkap saka pabrik China."
-seoKeywords: "frame hibrida logam asetat, produsen frame optik kustom, kacamata label pribadi mewah, grosir frame kacamata logam, pabrik kacamata China"
+seoTitle: "Produsen Frame Optik Bunder Asetat lan Logam Kustom | KMO-256"
+seoDescription: "Rangka ngarep bunder saka asetat dipasangake tangkai logam lapisan ion; loro warna lan finish logam bisa diatur kanggo label pribadi. 300 pasang/model."
+seoKeywords: "frame optik bunder asetat kustom, pabrikan frame asetat tangkai logam, pabrik frame optik lapisan ion, frame optik label pribadi, kacamata campuran asetat lan logam, pemasok frame kacamata OEM/ODM, frame optik logam kustom"
 ---
 
 ## Fitur

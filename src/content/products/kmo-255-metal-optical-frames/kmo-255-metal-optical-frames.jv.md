@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-255 Frame Optik Logam Mewah & Fesyen | Pabrik Kustom"
-seoDescription: "Partner karo produsen kustom premium kanggo frame optik logam KMO-255. Fitur bangunan hibrida asetat/logam lan Ion Plating. 300 MOQ kanggo OEM/ODM."
-seoKeywords: "produsen frame optik logam, kacamata OEM kustom China, frame label pribadi mewah, kacamata hibrida asetat logam, pabrik frame optik grosir, produksi kacamata kustom, frame premium kanggo desainer, pemasok frame optik China"
+seoTitle: "Produsen Frame Logam Geometris Label Pribadi | KMO-255"
+seoDescription: "Frame optik logam geometris warna wungu kanthi bar ndhuwur emas mengkilap lan detail asetat. Kembangna warna lan finishing ing ODM kanthi dhasar 300 pasang/model."
+seoKeywords: "frame optik logam geometris, frame hibrida asetat logam kustom, produsen kacamata geometris label pribadi, frame optik logam OEM ODM, kacamata logam bar ndhuwur emas, supplier kacamata logam kustom, pabrik frame logam warna wungu"
 ---
 
 ## Fitur

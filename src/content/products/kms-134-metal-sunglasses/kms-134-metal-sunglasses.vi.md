@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Nam Kim Loại Xa Xỉ KMS-134 | Đối Tác Sản Xuất"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát kim loại xa xỉ KMS-134. Thiết kế cầu kép cấu trúc, MOQ 300, và dịch vụ OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất kính mát kim loại, kính mắt kim loại tùy chỉnh OEM, kính mát nhãn hiệu riêng xa xỉ, bán buôn gọng kính kim loại Trung Quốc, nhà máy kính mát nam cao cấp, sản xuất kính mắt kim loại theo yêu cầu, nhà cung cấp kính mát Trung Quốc, kính mát cầu kép có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất kính mát phi công vuông kim loại theo yêu cầu | KMS-134"
+seoDescription: "Tròng phi công vuông trong gọng kim loại cầu đôi bản rộng; điều chỉnh độ rộng, lớp hoàn thiện kim loại và màu tròng cho nhãn riêng. MOQ 300 cặp/mẫu."
+seoKeywords: "kính mát phi công vuông kim loại, nhà sản xuất kính mát phi công theo yêu cầu, kính mát phi công cầu đôi OEM, kính mát phi công kim loại nhãn riêng, xưởng kính mát phi công kim loại, nhà sản xuất kính mát tròng nylon, sản xuất kính mát OEM ODM"
 ---
 
 ## Đặc điểm

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-253 Luxury Unisex Metal Optical Frames | Wholesale Supplier"
-seoDescription: "Partner with a leading Chinese eyewear factory to produce bespoke luxury metal optical frames. We deliver full OEM and ODM customization starting at 300 MOQ."
-seoKeywords: "metal optical frames factory, custom OEM eyewear, bespoke luxury glasses, wholesale metal frames, Chinese eyewear manufacturer, premium private label eyewear, customized optical frames production"
+seoTitle: "Custom Two-Tone Round Metal Optical Frames Factory | KMO-253"
+seoDescription: "Two-tone round metal optical frames: navy front, orange temples and a flat textured rim. Develop the finish and colors under OEM with a 300 pairs/model minimum."
+seoKeywords: "two-tone round metal optical frames, custom metal frames manufacturer, private label metal optical frames, OEM ODM metal optical frames, flat rim round spectacles, custom optical frames factory, round metal eyeglass frames supplier"
 ---
 ## Technical Features
 - **Premium Metal Build:** High-quality metal frame and temples providing structural integrity and a refined, luxury aesthetic.

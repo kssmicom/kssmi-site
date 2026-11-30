@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Nhà Sản Xuất Gọng Kính Quang Học Sợi Carbon & Titan Xa Xỉ KSO-031"
-seoDescription: "KSO-031: Gọng kính quang học sợi carbon & titan xa xỉ được thiết kế riêng cho B2B. Vật liệu cấp hàng không cao cấp với MOQ 200. Dịch vụ OEM/ODM chuyên nghiệp cho các thương hiệu nhãn hiệu riêng."
-seoKeywords: "gọng kính sợi carbon, gọng kính xa xỉ, nhà sản xuất kính mắt Trung Quốc, kính mắt nhãn hiệu riêng tùy chỉnh, bán buôn gọng kính sợi carbon, dịch vụ OEM ODM kính mắt, nhà cung cấp kính sợi carbon, nhà máy kính mắt Trung Quốc cao cấp"
+seoTitle: "Nhà sản xuất OEM gọng kính vuông bo góc sợi carbon theo yêu cầu | KSO-031"
+seoDescription: "Gọng kính cận vuông bo góc bằng sợi carbon với càng kính titan. Với 200 cặp/mẫu, chọn bề mặt chéo, trơn hoặc vân gỗ để sản xuất nhãn hiệu riêng OEM/ODM."
+seoKeywords: "gọng kính cận sợi carbon, gọng kính vuông bo góc sợi carbon, kính sợi carbon tùy chỉnh, gọng kính nhãn hiệu riêng OEM, nhà sản xuất gọng kính sợi carbon, nhà cung cấp gọng kính ODM, gọng kính cận càng titan"
 ---
 
 ## Đặc điểm

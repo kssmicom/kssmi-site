@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Retro Anggun KAO-511 | Pengilang Tersuai"
-seoDescription: "Dapatkan bingkai optik asetat Mazzucchelli tersuai terus daripada pengilang terkemuka di China. Pilihan penjenamaan OEM/ODM yang lengkap dengan MOQ 300."
-seoKeywords: "pengilang bingkai optik asetat, bingkai optik OEM tersuai, cermin mata asetat borong, kilang cermin mata China, cermin mata label peribadi premium, bingkai unisex boleh disesuaikan, pembekal bingkai optik tersuai, pengeluaran bingkai optik China"
+seoTitle: "Pengeluar Bingkai Optik Asetat Merah Jambu Lutsinar Tersuai | KAO-511"
+seoDescription: "Bingkai optik daripada asetat merah jambu lut sinar, dengan tangkai nipis dan struktur ringan. Sesuaikan warna dan saiz untuk label peribadi, 300 pasang/model."
+seoKeywords: "pengeluar cermin mata tersuai, bingkai optik OEM ODM, cermin mata asetat label peribadi, bingkai optik asetat Mazzucchelli, pengeluar bingkai optik asetat lut sinar, pembekal bingkai asetat merah jambu, bingkai asetat tersuai OEM"
 ---
 
 ## Ciri-ciri

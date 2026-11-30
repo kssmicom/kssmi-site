@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-211 Lüks Çerçevesiz Titanyum Güneş Gözlüğü | Özel Üretici"
-seoDescription: "Özelleştirilebilir KRS-211 çerçevesiz titanyum güneş gözlükleriyle özel marka portföyünüzü yükseltin. Üst düzey butik markalar için premium naylon lensler ve 300 MOQ."
-seoKeywords: "çerçevesiz titanyum güneş gözlüğü üreticisi, özel OEM gözlük tedarikçisi, lüks özel marka güneş gözlüğü, Çin titanyum gözlük fabrikası, ısmarlama çerçevesiz çerçeve üretimi, butik gözlük markası ortağı, Çin güneş gözlüğü üretim fabrikası"
+seoTitle: "Özel üretim Geometrik Titanyum Çerçevesiz Güneş Gözlüğü OEM Fabrikası | KRS-211"
+seoDescription: "Geometrik titanyum çerçevesiz güneş gözlüğü, gradyan naylon camlarla; cam rengi ve titanyum yüzeyi ODM için seçebilirsiniz, 300 çift/model."
+seoKeywords: "özel üretim titanyum çerçevesiz güneş gözlüğü, geometrik titanyum güneş gözlüğü üreticisi, özel etiket titanyum güneş gözlüğü, titanyum çerçevesiz gözlük fabrikası, gradyan naylon camlı güneş gözlüğü, OEM ODM titanyum güneş gözlüğü, özel üretim geometrik güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

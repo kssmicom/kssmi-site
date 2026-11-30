@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Kính Mát Kim Loại Cao Cấp | Nhà Sản Xuất OEM"
-seoDescription: "Hợp tác với nhà sản xuất hàng đầu Trung Quốc cho kính KMS-226 với mạ ion và bản lề chính xác. Tùy chỉnh OEM/ODM đầy đủ từ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát kim loại, OEM kính tùy chỉnh, nhãn hiệu riêng kính mắt cao cấp, gọng kim loại bán sỉ, nhà máy kính Trung Quốc, kính mát kim loại có thể tùy chỉnh, sản xuất theo đơn đặt hàng, nhà cung cấp kính Trung Quốc"
+seoTitle: "OEM Nhà máy kính mát kim loại tròn nhãn hiệu riêng | KMS-226"
+seoDescription: "Kính mát kim loại tròn với gọng mảnh mạ ion và tròng kính nylon. Sản xuất nhãn hiệu riêng cho phép bạn chọn màu và tròng cho từng đơn hàng. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát, kính mát kim loại tùy chỉnh, nhà sản xuất kính mát nhãn hiệu riêng, nhà sản xuất kính mát tùy chỉnh, nhà máy kính mát kim loại tròn, nhà sản xuất kính mắt nhãn hiệu riêng, sản xuất kính mắt OEM/ODM"
 ---
 
 ## Đặc điểm

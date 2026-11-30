@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Métal Rimless Luxe KRS-203 | Fabricant OEM & ODM"
-seoDescription: "Associez-vous à une usine chinoise professionnelle pour les lunettes de soleil sans monture en métal premium KRS-203. MOQ de 300 pour marque propre OEM/ODM et verres en nylon personnalisés."
-seoKeywords: "fabricant de lunettes de soleil en métal sans monture, production de lunettes premium KRS-203, lunettes de marque propre Chine, vente en gros de lunettes de soleil rimless, lunettes de soleil avec verres en nylon personnalisés, fournisseur de lunettes charnière à ressort, usine de lunettes B2B Chine, usine de lunettes de luxe pour l'exportation"
+seoTitle: "Usine de OEM lunettes de soleil en métal sans monture octogonales sur mesure | KRS-203"
+seoDescription: "Lunettes de soleil octogonales sans monture, branches en métal premium et verres nylon, teinte des verres et matériaux en marque privée OEM, 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil sans monture octogonales, lunettes de soleil en métal personnalisées OEM, usine de lunettes de soleil marque privée, fournisseur ODM de lunettes sans monture, fabricant de lunettes de soleil à verres nylon, développement de teintes de verres personnalisées, fabricant de lunettes de soleil personnalisées"
 ---
 
 ## Caractéristiques

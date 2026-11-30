@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montures Optiques en Acétate Classique Rétro KAO-319 | Usine Personnalisée"
-seoDescription: "Montures optiques en acétate Mazzucchelli de haute qualité avec charnières rivetées 4+3 barrel. Personnalisation OEM/ODM complète pour les maisons de mode de luxe et les designers avec un MOQ de 300."
-seoKeywords: "montures optiques en acétate Mazzucchelli, fabricant de lunettes sur mesure, lunettes de marque privée, production de lunettes en Chine, montures personnalisables, montures optiques OEM, designers de lunettes indépendants, lunettes en acétate sur mesure"
+seoTitle: "Fabricant de montures panto en acétate personnalisées | KAO-319"
+seoDescription: "Montures optiques panto rondes en acétate Mazzucchelli, JIMEI ou JINYU ; adaptation des coloris et dimensions pour fabrication en marque privée, 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, fabricant de montures panto en acétate, montures de vue panto personnalisées OEM, montures optiques en acétate en marque privée, usine de montures panto en acétate, dimensions personnalisées pour montures en acétate, fournisseur ODM de lunettes en acétate"
 ---
 
 ## Caractéristiques

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-311 Retro-Luxus-Acetat-Brillenfassung | Maßgeschneiderter Hersteller"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den KAO-311 Retro-Luxus-Acetat-Brillenfassungen. Mit Mazzucchelli-Acetat und 4+3-Barrel-Scharnieren. 300 MOQ OEM."
-seoKeywords: "Hersteller von Acetat-Brillenfassungen, maßgeschneiderte OEM-Brillen, Luxus-Eigenmarken-Fassungen, maßgeschneiderte Acetat-Brillen, Brillenfabrik China, Premium-Brillenlieferant, Acetat-Fassungen Großhandel, chinesische Optikproduktion"
+seoTitle: "Hersteller von Cat-Eye-Acetatfassungen nach Maß | KAO-311"
+seoDescription: "Cat-Eye-Fassungen aus Mazzucchelli-Acetat mit angehobener äußerer Braue. Farbvarianten und Breiten für OEM/ODM anpassen; 300 Paar/Modell."
+seoKeywords: "optische Fassungen aus Mazzucchelli-Acetat, Cat-Eye-Acetatfassungen, Hersteller individueller Cat-Eye-Fassungen, Private-Label-Acetatfassungen ODM, Acetat-Brillenfabrik, OEM-Anbieter von Cat-Eye-Fassungen, Farbentwicklung für Cat-Eye-Fassungen"
 ---
 
 ## Eigenschaften

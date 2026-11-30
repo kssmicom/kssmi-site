@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-139 Lüks Moda Metal Güneş Gözlükleri | Ismarlama Üretici"
-seoDescription: "KMS-139 lüks metal güneş gözlükleri ile markanızı yükseltin. Havacılık sınıfı çerçeveler ve 2+1 varil menteşeye sahiptir. Tam OEM/ODM özelleştirme desteği ile 300 MOQ."
-seoKeywords: "metal güneş gözlüğü üreticisi, özel lüks gözlük OEM, havacılık sınıfı gözlük fabrikası, özel etiketli metal güneş gözlüğü, Çin gözlük üretim ortağı, ısmarlama moda gözlük tedarikçisi, üst segment metal çerçeve tasarımcısı, özelleştirilebilir metal gözlük toptan"
+seoTitle: "Özel üretim Yuvarlak hatlı kare metal güneş gözlüğü üreticisi | KMS-139"
+seoDescription: "Yuvarlak hatlı kare metal güneş gözlüğü; burgulu metal köprü ve naylon lenslerle üretilir, ön yüz ve iyon kaplama markanıza uyarlanabilir. 300 çift/model."
+seoKeywords: "güneş gözlüğü üreticisi, özel üretim güneş gözlüğü üreticisi, özel etiket güneş gözlüğü üreticisi, özel üretim metal güneş gözlüğü, yuvarlak hatlı kare güneş gözlüğü fabrikası, OEM/ODM gözlük üretimi, özel gözlük üreticisi"
 ---
 
 ## Özellikler

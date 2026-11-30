@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-019 Luxury Acetate Titanium Sunglasses | OEM Manufacturer"
-seoDescription: "Elevate your private label brand with customizable luxury acetate and titanium sunglasses. Precision ion plating and OEM/ODM capabilities with 300 unit MOQ."
-seoKeywords: "acetate titanium sunglasses OEM, luxury private label eyewear, custom acetate frames manufacturer, Chinese titanium sunglasses factory, bespoke sunglasses supplier, China premium eyewear production"
+seoTitle: "Custom Acetate Cat-Eye Titanium Sunglasses Manufacturer | KJS-019"
+seoDescription: "Angular cat-eye acetate front on titanium temples, made for private-label editions; choose the acetate tone and lens tint. Runs start at 300 pairs/model."
+seoKeywords: "cat-eye acetate titanium sunglasses, custom cat-eye sunglasses manufacturer, acetate cat-eye sunglasses OEM, private label cat-eye sunglasses, titanium temple sunglasses factory, OEM ODM sunglasses development, luxury cat-eye sunglasses supplier"
 ---
 
 ## Technical Features

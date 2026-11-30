@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-015 Lunettes de Soleil Unisexe de Luxe en Acétate | Usine sur Mesure"
-seoDescription: "Associez-vous à un fabricant de premier plan pour des lunettes de soleil de luxe en acétate. Nous offrons des services OEM/ODM complets pour les marques de mode premium avec un MOQ flexible de 300 unités."
-seoKeywords: "fabricant lunettes de soleil luxe acétate, usine lunettes personnalisées OEM, production lunettes acétate Mazzucchelli, fournisseur lunettes premium Chine, production lunettes marque de distributeur, montures acétate personnalisables, vente en gros lunettes luxe Chine, fabricant lunettes sur mesure"
+seoTitle: "Fabricant de lunettes de soleil rondes en acétate en marque propre | KAS-015"
+seoDescription: "Lunettes de soleil écaille en acétate Mazzucchelli pour marque privée : commandez le devant rond dans votre couleur d’acétate et votre teinte de verres. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil rondes en acétate OEM, usine de lunettes de soleil rondes marque privée, fournisseur de lunettes de soleil écaille en acétate, lunettes de soleil rondes en acétate sur mesure ODM, développement OEM de lunettes de soleil rondes, production de lunettes de soleil rondes"
 ---
 
 

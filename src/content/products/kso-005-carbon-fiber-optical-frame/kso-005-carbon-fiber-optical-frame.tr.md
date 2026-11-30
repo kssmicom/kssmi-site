@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-005 Lüks Karbon Fiber Optik Çerçeve | OEM Üreticisi"
-seoDescription: "Küresel gözlük markaları için premium KSO-005 karbon fiber optik çerçeveler. Metal saplı yüksek mukavemetli hibrit yapı. OEM/ODM özelleştirmesi için 200 MOQ."
-seoKeywords: "karbon fiber optik çerçeve üreticisi, özel OEM optik çerçeveler, özel markalı gözlük Çin, toptan karbon fiber çerçeveler, lüks optik çerçeve fabrikası, üst düzey gözlük OEM, ihracat kalitesinde optik çerçeveler, karbon fiber gözlük tedarikçisi"
+seoTitle: "Özel Üretim Yuvarlak Karbon Elyaf Optik Çerçeve Üreticisi | KSO-005"
+seoDescription: "Ahşap görünümlü yuvarlak karbon elyaf optik çerçeve, ince metal saplarla üretilir; desen ve oturuş özel etiketiniz için uyarlanabilir, 200 çift/model."
+seoKeywords: "özel üretim karbon elyaf optik çerçeve, yuvarlak karbon elyaf çerçeve üreticisi, ahşap desenli karbon elyaf çerçeve fabrikası, özel etiket optik çerçeve, metal saplı karbon elyaf gözlük, OEM ODM optik çerçeve tedarikçisi, özel üretim yuvarlak karbon elyaf çerçeve"
 ---
 
 ## Özellikler

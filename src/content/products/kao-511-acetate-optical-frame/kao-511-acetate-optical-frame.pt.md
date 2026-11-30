@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato Retro Elegante KAO-511 | Fabricante Sob Encomenda"
-seoDescription: "Adquira armações ópticas de acetato Mazzucchelli personalizadas direto do principal fabricante da China. Opções completas de marca própria OEM/ODM com MOQ de 300."
-seoKeywords: "fabricante de armações ópticas de acetato, armações ópticas OEM personalizadas, óculos de acetato no atacado, fábrica de óculos chinesa, óculos de marca própria premium, armações unissex personalizáveis, fornecedor de armações sob encomenda, produção de armações na China"
+seoTitle: "Fabricante de armações de acetato rosa transparente sob medida | KAO-511"
+seoDescription: "Armações ópticas em acetato rosa transparente, com hastes finas e estrutura leve. Adapte cores e tamanhos para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos personalizados, armações ópticas OEM ODM, óculos de acetato de marca própria, armações ópticas de acetato Mazzucchelli, fabricante de armações ópticas em acetato translúcido, fornecedor de armações de acetato rosa, armações de acetato personalizadas OEM"
 ---
 
 ## Características

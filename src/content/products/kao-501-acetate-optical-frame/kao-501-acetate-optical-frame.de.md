@@ -48,9 +48,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-501 Luxus-Retro-Acetat-Brillenfassung | Maßgeschneiderter Hersteller"
-seoDescription: "Werten Sie Ihr Eigenmarken-Portfolio mit den Premium-Acetat-Brillenfassungen KAO-501 auf. Mit 4+3 Fass-Niet-Scharnieren und 300 MOQ für kundenspezifische OEM/ODM-Produktion."
-seoKeywords: "Acetat-Brillenfassungen Hersteller, kundenspezifische OEM-Brillenfassungen, Luxus-Eigenmarken-Brillen, Acetat-Fassungen Großhandel, chinesische Brillenfabrik, Boutique-Brillenlieferant, maßgeschneiderte Brillenfassungsproduktion, China Brillenhersteller"
+seoTitle: "Hersteller ovaler Fassungen aus Mazzucchelli-Acetat nach Maß | KAO-501"
+seoDescription: "Klassische ovale Brillenfassungen aus glänzendem Mazzucchelli Acetat mit schlanken, skulptierten Bügeln. Farben und Maße für OEM anpassen, 300 Paar/Modell."
+seoKeywords: "Hersteller individueller Brillen, optische Brillenfassungen OEM ODM, Acetat-Brillen als Eigenmarke, optische Fassungen aus Mazzucchelli Acetat, Hersteller ovaler Acetatfassungen, Acetatfassungen mit schlanken skulptierten Bügeln, individuelle Acetatfassungen OEM"
 ---
 
 ## Eigenschaften

@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Kacamata Hitam Titanium Mewah Trendi Unik | Pabrik Kustom"
-seoDescription: "Mitra karo pabrik KSSMI utama kanggo kacamata hitam titanium premium KTS-020. Kustomisasi OEM/ODM lengkap didukung kanggo merek mewah ing 300 MOQ."
-seoKeywords: "produsen kacamata hitam titanium, kacamata hitam OEM kustom, kacamata private label mewah, pabrik kacamata titanium China, pemasok kacamata hitam premium, frame titanium pesanan, produksi kacamata China, grosir kacamata hitam mewah"
+seoTitle: "Produsen Kacamata Hitam Titanium Bunder OEM kustom | KTS-020"
+seoDescription: "Kacamata hitam titanium bunder kanthi rim lan gagang tipis unisex saka titanium premium, diprodhuksi miturut spesifikasi OEM kanthi pilihan lensa nilon; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium bunder kustom, kacamata hitam titanium label pribadi, pabrik kacamata hitam titanium OEM, produksi kacamata titanium ODM, kacamata hitam titanium bunder pesenan, produsen kacamata titanium"
 ---
 
 ## Fitur

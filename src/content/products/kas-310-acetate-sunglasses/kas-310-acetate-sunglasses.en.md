@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-310 Trendy Classic Acetate Sunglasses | Production Partner"
-seoDescription: "Elevate your brand with KAS-310 premium Mazzucchelli acetate sunglasses. We offer full OEM/ODM customization for luxury fashion houses with a 300 unit MOQ."
-seoKeywords: "Mazzucchelli acetate sunglasses, custom acetate sunglasses OEM, China eyewear manufacturer, private label fashion eyewear, customizable designer sunglasses, wholesale premium eyewear, bespoke acetate frames factory"
+seoTitle: "Mazzucchelli Acetate Aviator Sunglasses OEM Manufacturer | KAS-310"
+seoDescription: "Mazzucchelli acetate aviator sunglasses with a double bridge and slim temples. Adapt frame proportions for private-label OEM production; 300 pairs/model."
+seoKeywords: "acetate aviator sunglasses manufacturer, custom acetate aviator sunglasses OEM, Mazzucchelli acetate frame manufacturer, private label aviator sunglasses, double bridge acetate sunglasses supplier, ODM aviator sunglasses design, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

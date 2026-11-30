@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Cermin Mata Hitam Asetat Geometrik Klasik | Kilang Tersuai"
-seoDescription: "Tingkatkan koleksi kacamata anda dengan cermin mata hitam asetat Mazzucchelli premium KAS-306. Pengeluaran OEM/ODM pakar dengan 300 MOQ dan sokongan reka bentuk tersuai penuh."
-seoKeywords: "pengeluar cermin mata hitam asetat premium, kilang cermin mata hitam OEM tersuai, borong kacamata asetat Mazzucchelli, pengeluar kacamata premium China, cermin mata hitam label peribadi jenama mewah, pengeluaran bingkai asetat boleh suai, pembuatan kacamata tempahan China, pembekal cermin mata hitam pereka bebas"
+seoTitle: "Pengilang cermin mata hitam asetat segi empat sama geometri tersuai | KAS-306"
+seoDescription: "Cermin mata hitam asetat segi empat sama geometri kompak daripada Mazzucchelli dengan rim atas rata. Sesuaikan kesesuaian bingkai dan tona kanta untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat geometri tersuai, cermin mata hitam asetat kompak OEM ODM, cermin mata hitam asetat label peribadi, kilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam segi empat sama rim atas rata, cermin mata hitam asetat segi empat padat OEM, pengilang cermin mata hitam asetat tersuai"
 ---
 
 ## Ciri-ciri Utama

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Kacamata Ireng Logam Mewah | Produsen OEM"
-seoDescription: "Mitra karo produsen China terkemuka kanggo kacamata KMS-226 karo lapisan ion lan engsel presisi. Kustomisasi OEM/ODM lengkap saka 300 unit."
-seoKeywords: "produsen kacamata ireng logam, OEM kacamata kustom, label pribadi kacamata mewah, bingkai logam grosir, pabrik kacamata China, kacamata logam bisa dikustom, produksi pesanan, supplier kacamata China"
+seoTitle: "OEM Pabrik kacamata hitam logam bunder label pribadi | KMS-226"
+seoDescription: "Kacamata hitam logam bunder kanthi rim tipis plating ion lan lensa nilon. Produksi label pribadi ngidini sampeyan milih warna lan lensa saben pesenan. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam, kacamata hitam logam kustom, produsen kacamata hitam label pribadi, produsen kacamata hitam kustom, pabrik kacamata hitam logam bunder, produsen kacamata label pribadi, produksi kacamata OEM/ODM"
 ---
 
 ## Fitur

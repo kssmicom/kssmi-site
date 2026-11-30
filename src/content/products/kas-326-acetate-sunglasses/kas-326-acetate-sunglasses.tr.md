@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-326 Klasik Perçin Asetat Güneş Gözlüğü | Toptan Satış Tedarikçisi"
-seoDescription: "Önde gelen bir OEM/ODM fabrikasından özel yapım klasik perçin asetat güneş gözlüğü tedarik edin. Yüksek kaliteli Mazzucchelli çerçeveler, 300 MOQ ve tam özelleştirme desteği."
-seoKeywords: "özel asetat güneş gözlüğü, toptan asetat gözlük, özel marka güneş gözlüğü üreticisi, Çin özel gözlük fabrikası, premium güneş gözlüğü OEM, özelleştirilebilir perçinli güneş gözlüğü, ısmarlama tasarımcı gözlük üretimi"
+seoTitle: "Özel Etiket Yuvarlak Asetat Güneş Gözlüğü Fabrikası | KAS-326"
+seoDescription: "Mazzucchelli asetat yuvarlak güneş gözlüğü; özel etiket çalışması için paletinize göre seçilen naylon cam tonuyla, 300 çift/modelden itibaren."
+seoKeywords: "Mazzucchelli yuvarlak asetat güneş gözlüğü, özel üretim yuvarlak asetat güneş gözlüğü, özel etiket yuvarlak güneş gözlüğü, yuvarlak güneş gözlüğü OEM üreticisi, özel naylon cam tonları, asetat gözlük fabrikası, özel etiket güneş gözlüğü geliştirme"
 ---
 
 ## Özellikler

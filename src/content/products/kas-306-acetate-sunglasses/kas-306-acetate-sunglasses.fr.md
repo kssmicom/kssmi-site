@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Lunettes de Soleil Géométriques en Acétate | Usine Custom"
-seoDescription: "Sublimez votre collection de lunettes avec les lunettes de soleil en acétate Mazzucchelli premium KAS-306. Production experte OEM/ODM avec un MOQ de 300 pièces et support complet du design."
-seoKeywords: "fabricant lunettes soleil acétate premium, usine lunettes soleil OEM personnalisées, vente en gros lunettes acétate Mazzucchelli, producteur lunettes premium chinois, lunettes soleil marque de distributeur luxe, production montures acétate personnalisables, fabrication lunettes sur mesure Chine, fournisseur lunettes designer indépendant"
+seoTitle: "Fabricant de lunettes de soleil carrées géométriques en acétate sur mesure | KAS-306"
+seoDescription: "Lunettes de soleil carrées géométriques compactes en acétate Mazzucchelli à dessus droit. Ajustez le porté de la monture et la teinte des verres pour OEM ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en acétate géométriques sur mesure, lunettes de soleil en acétate compactes OEM ODM, lunettes de soleil en acétate marque privée, usine de lunettes de soleil en acétate Mazzucchelli, fournisseur de lunettes de soleil carrées à dessus droit, lunettes de soleil en acétate carrées compactes OEM, fabricant de lunettes de soleil en acétate sur mesure"
 ---
 
 ## Caractéristiques

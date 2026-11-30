@@ -59,9 +59,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-119 Occhiali da Sole Unisex in Acetato Lusso Audace | Fornitore Personalizzato"
-seoDescription: "Eleva il tuo portfolio private label con occhiali da sole unisex su misura in acetato Mazzucchelli. Offriamo completa personalizzazione OEM/ODM e un MOQ accessibile di 300 pezzi."
-seoKeywords: "produttore occhiali da sole in acetato, occhiali da sole OEM personalizzati, occhiali private label di lusso, montature in acetato all'ingrosso, fabbrica di occhiali cinese, occhiali da sole unisex su misura OEM, fornitore di occhiali premium, produzione occhiali Cina"
+seoTitle: "Produttore di occhiali da sole rettangolari in acetato dal design deciso su misura | KAS-119"
+seoDescription: "Occhiali da sole rettangolari dal design deciso in acetato Mazzucchelli, JIMEI o JINYU. Sviluppate colori del mosaico e proporzioni del frontale per OEM; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in acetato su misura, occhiali da sole in acetato OEM ODM, occhiali da sole in acetato private label, produttore di occhiali da sole in acetato Mazzucchelli, fabbrica di occhiali da sole rettangolari in acetato, fornitore di occhiali da sole in acetato mosaico, fabbrica di occhiali da sole su misura OEM"
 ---
 
 ## Caratteristiche Tecniche

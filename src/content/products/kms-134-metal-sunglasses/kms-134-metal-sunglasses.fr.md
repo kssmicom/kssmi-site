@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil Homme Métal KMS-134 Luxe | Partenaire de Production"
-seoDescription: "Collaborez avec un fabricant leader pour les lunettes de soleil en métal KMS-134. Design à double pont, MOQ 300 et service complet OEM/ODM."
-seoKeywords: "fabricant lunettes de soleil métal, lunettes métal personnalisées OEM, lunettes de soleil marque privée luxe, grossiste montures métal Chine, usine lunettes de soleil homme premium, production lunettes métal sur mesure, fournisseur chinois lunettes de soleil, lunettes soleil double pont personnalisables"
+seoTitle: "Fabricant de lunettes de soleil aviateur carrées en métal sur mesure | KMS-134"
+seoDescription: "Verres aviateur carrés dans une monture métallique à double pont ; adaptez largeur, finition et teinte pour votre marque. MOQ 300 paires/modèle."
+seoKeywords: "lunettes de soleil aviateur carrées en métal, fabricant de lunettes de soleil aviateur sur mesure, lunettes de soleil aviateur double pont OEM, lunettes de soleil aviateur en métal marque privée, usine de lunettes de soleil aviateur en métal, fabricant de lunettes de soleil à verres nylon, production OEM ODM de lunettes de soleil"
 ---
 
 ## Caractéristiques

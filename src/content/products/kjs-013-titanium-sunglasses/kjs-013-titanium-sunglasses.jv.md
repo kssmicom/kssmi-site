@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-013 Kacamata Hitam Titanium Mewah | Pabrikan OEM"
-seoDescription: "Golek kacamata mewah khusus? Kacamata hitam titanium premium kita duwe elektroplating ion lan lensa nilon. Kustomisasi OEM/ODM lengkap kanthi MOQ 300."
-seoKeywords: "produsen kacamata hitam titanium, kacamata hitam mewah OEM khusus, pabrik kacamata titanium khusus, supplier kacamata hitam premium, pigura titanium label pribadi, produksi kacamata hitam sing bisa disesuaikan, grosir kacamata mewah"
+seoTitle: "Pabrikan Kacamata Hitam Titanium Kotak Kreteg Dobel Khusus | KJS-013"
+seoDescription: "Pigura titanium kotak kreteg dobel kanthi lapisan ion. Setel desain utawa finishing lumantar OEM/ODM, kalebu label pribadi, wiwit 300 pasang/model."
+seoKeywords: "pabrikan kacamata hitam titanium, kacamata hitam kreteg dobel khusus, kacamata hitam titanium label pribadi, pabrik kacamata hitam OEM/ODM, pigura titanium kotak, pangembangan kacamata hitam mewah khusus, produksi kacamata titanium"
 ---
 
 ## Fitur

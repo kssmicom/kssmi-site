@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-315 Montures Optiques en Acétate Rétro Uniques | Partenaire de Production"
-seoDescription: "Améliorez votre portefeuille de marque privée avec les montures optiques en acétate haut de gamme KAO-315. Dotées de charnières 4+3 barrel et d'un MOQ de 300 avec personnalisation OEM/ODM complète."
-seoKeywords: "fabricant montures optiques acétate, lunettes OEM personnalisées, montures marque privée luxe, lunettes acétate en gros, usine lunettes Chine, montures optiques sur mesure, fournisseur lunettes premium, production lunettes personnalisable"
+seoTitle: "Usine de montures acétate carrées arrondies en marque propre | KAO-315"
+seoDescription: "Montures optiques carrées arrondies en acétate Mazzucchelli, JIMEI ou JINYU ; coloris et dimensions à développer pour marque privée ou OEM/ODM, 300 paires/modèle."
+seoKeywords: "montures optiques en acétate Mazzucchelli, fabricant de montures en acétate carrées, montures de vue en acétate en marque privée, montures optiques en acétate havane OEM, dimensions personnalisées pour montures en acétate, usine ODM de lunettes en acétate, fournisseur de montures en acétate"
 ---
 
 ## Caractéristiques

@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Modische Acetat-Sonnenbrillen | Maßgeschneiderter Lieferant"
-seoDescription: "Premium Mazzucchelli, JIMEI, JINYU Acetat-Sonnenbrillen für vollständige OEM/ODM-Anpassung. Maßgeschneiderte Rahmengrößen, Farben und Logo-Optionen. 300 MOQ pro Modell."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, maßgeschneiderte OEM-Acetatbrillen, Private-Label-Sonnenbrillen-Lieferant, Großhandel Acetatfassungen China, Mode-Sonnenbrillen-ODM-Fabrik, maßgeschneiderte Sonnenbrillen-Individualisierung, chinesischer Acetatbrillen-Produzent, Premium-Sonnenbrillen für Boutique-Marken"
+seoTitle: "OEM-Fabrik für rechteckige Sonnenbrillen aus Mazzucchelli-Acetat nach Maß | KAS-510"
+seoDescription: "Rechteckige Sonnenbrillen aus Mazzucchelli-, JIMEI- oder JINYU-Acetat mit Nylonlinsen; wir passen die gerade Fassung und Havanna-Töne an. MOQ 300 Paar/Modell."
+seoKeywords: "rechteckige Mazzucchelli-Acetat-Sonnenbrillen, Hersteller rechteckiger Acetat-Sonnenbrillen, OEM für Acetat-Sonnenbrillen nach Maß, Entwicklung rechteckiger Sonnenbrillen für Private Label, Lieferant von Acetat-Sonnenbrillen mit Nylonlinsen, ODM-Fertigung von Acetat-Sonnenbrillen, Beschaffung rechteckiger Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

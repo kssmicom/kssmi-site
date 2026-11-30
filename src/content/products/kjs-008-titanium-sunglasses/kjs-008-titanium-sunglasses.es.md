@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-008 Gafas de Sol de Titanio de Lujo | Fabricante OEM Personalizado"
-seoDescription: "Eleve sus colecciones a medida con nuestras gafas de sol de titanio ultraligeras. Con lentes de nylon premium, galvanoplastia iónica y personalización OEM desde 300 MOQ."
-seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol OEM personalizadas, gafas de lujo, marcos de titanio al por mayor, fábrica de gafas premium china, proveedor de gafas de sol personalizables, producción de gafas en China"
+seoTitle: "Fabricante de gafas de sol aviador de titanio con borde superior recto a medida | KJS-008"
+seoDescription: "Gafas de sol aviador de frente plana en titanio con lentes de nailon y recubrimiento iónico dorado o plateado; adaptamos la barra superior marcada para su marca privada. 300 pares/modelo."
+seoKeywords: "gafas de sol aviador de titanio de frente plana, fabricante de gafas de sol de titanio personalizadas, gafas de sol de titanio de marca privada OEM, desarrollo de gafas aviador de frente plana, fábrica de gafas de sol de titanio con lentes de nailon, suministro de monturas aviador de titanio, fabricación de gafas de sol de titanio personalizadas"
 ---
 
 ## Características

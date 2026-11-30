@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-343 Fashion Unisex Acetate Optical Frame | Custom Supplier"
-seoDescription: "Elevate your brand with customizable unisex acetate optical frames. Crafted from premium Mazzucchelli acetate with 300 MOQ and full OEM/ODM factory support."
-seoKeywords: "acetate optical frames manufacturer, customizable unisex eyewear, luxury private label eyewear, Chinese optical frame factory, wholesale acetate frames, bespoke eyewear production, premium optical frame supplier, custom OEM eyewear China"
+seoTitle: "Private Label Pink Cat-Eye Acetate Frames OEM Factory | KAO-343"
+seoDescription: "Mazzucchelli acetate cat-eye optical frames. Develop this pink, khaki or black model for private-label production; 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames manufacturer, pink cat-eye acetate frames OEM, custom cat-eye eyeglass frames factory, private label acetate optical frames ODM, acetate cat-eye frame development, cat-eye frame size customization, Mazzucchelli acetate frames supplier"
 ---
 
 ## Technical Features

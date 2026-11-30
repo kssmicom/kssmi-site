@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-014 Montature ottiche classiche in acetato | Fabbrica OEM"
-seoDescription: "Montature ottiche in acetato Mazzucchelli 53-18-140 mm con cerniere rivettate a 5 snodi e naselli integrati. Misure e loghi incisi OEM/ODM; 300 paia/modello."
-seoKeywords: "produttore di montature ottiche classiche in acetato, montature ottiche OEM in acetato con misure personalizzate, produzione di montature ottiche in Cina, montature ottiche private label per designer, ingrosso montature in acetato trasparenti e rosse, occhiali con logo inciso personalizzato, sviluppo di montature ottiche con cerniere, fornitore di occhiali in acetato Mazzucchelli"
+seoTitle: "Produttore OEM/ODM occhiali tondi in acetato su misura | KAO-014"
+seoDescription: "Produzione OEM/ODM su misura di montature ottiche tonde sottili in acetato. Specifica materiale Mazzucchelli e dimensioni secondo il tuo design; 300 paia/modello."
+seoKeywords: "produttore di occhiali su misura, montature ottiche OEM ODM, occhiali tondi in acetato, produttore di montature in acetato Mazzucchelli, montature per occhiali a marchio privato, produzione di montature in acetato su misura, montature per occhiali tonde sottili, montature ottiche con dimensioni su misura"
 ---
 
 ## Caratteristiche

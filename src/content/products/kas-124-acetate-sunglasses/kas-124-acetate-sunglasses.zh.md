@@ -39,9 +39,9 @@ gallery:
 customizable: true
 featured: true
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-124 大胆复古中性醋酸纤维太阳镜 | 定制工厂"
-seoDescription: "与领先的工厂合作，获取 KAS-124 复古醋酸纤维太阳镜。我们为奢侈时尚品牌提供全方位的 OEM/ODM 定制服务，起订量 300 付。"
-seoKeywords: "醋酸纤维太阳镜制造商, 定制 OEM 太阳镜工厂, 奢侈私有品牌眼镜, 复古醋酸纤维镜架批发, 中国优质眼镜供应商, 中性醋酸纤维太阳镜生产, 中国定制眼镜制造商, 可定制时尚太阳镜"
+seoTitle: "定制厚框板材太阳镜OEM制造商 | KAS-124"
+seoDescription: "厚框大胆长方形板材太阳镜，采用马祖凯利（Mazzucchelli）板材。可按OEM调整镜框比例与镜片色调；每型号300付起。"
+seoKeywords: "厚框板材太阳镜制造商, 长方形板材太阳镜工厂, 马祖凯利板材太阳镜, 长方形太阳镜自有品牌OEM, 板材太阳镜OEM ODM, 定制板材太阳镜供应商, 定制太阳镜制造商"
 ---
 
 ## 特点

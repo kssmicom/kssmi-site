@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Monturas ópticas unisex de acetato gris | OEM/ODM"
-seoDescription: "Monturas de acetato Mazzucchelli 46-23-145 mm con bisagras de 7 segmentos y plaquetas integradas. Tallas y logo láser a medida OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas unisex de acetato gris, monturas ópticas OEM de acetato Mazzucchelli, fábrica de monturas ópticas personalizadas en China, monturas de marca privada para diseñadores de moda, gafas de acetato oliva al por mayor, monturas ópticas con logotipo láser personalizado, ajuste de medidas ODM para monturas de acetato, proveedor de gafas con bisagras remachadas"
+seoTitle: "Fabricante de monturas de acetato transparente a medida | KAO-306"
+seoDescription: "Producción OEM/ODM a medida de monturas ópticas rectangulares de acetato transparente. Adapta las proporciones y el color del frontal a tu diseño; 300 pares/modelo."
+seoKeywords: "monturas ópticas de acetato transparente, fabricante de monturas de acetato a medida, monturas ópticas OEM ODM, gafas de acetato de marca propia, monturas de acetato Mazzucchelli, monturas rectangulares OEM, fabricante de gafas a medida"
 ---
 
 ## Características Técnicas

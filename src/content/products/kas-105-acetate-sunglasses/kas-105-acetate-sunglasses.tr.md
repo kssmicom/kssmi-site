@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-105 Cesur Unisex Premium Asetat Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "KAS-105 cesur unisex asetat güneş gözlüğü için lider bir özel fabrika ile ortaklık kurun. 3+2 menteşeli premium Mazzucchelli çerçeveler. 300 MOQ ile tam OEM/ODM hizmeti."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, premium Mazzucchelli gözlük, toptan unisex güneş gözlüğü, Çin asetat gözlük fabrikası, ısmarlama moda gözlük üretimi, lüks özel marka güneş gözlüğü, özelleştirilebilir asetat çerçeveler"
+seoTitle: "OEM/ODM kalın çerçeveli asetat güneş gözlüğü üreticisi | KAS-105"
+seoDescription: "Mazzucchelli veya JIMEI asetattan elde işlenmiş kalın çerçeveli güneş gözlükleri; markanız için mat veya parlak yüzeyler geliştiriyoruz. 300 çift/model."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü, kalın çerçeveli asetat güneş gözlüğü üreticisi, elde işlenmiş asetat güneş gözlüğü OEM, özel asetat güneş gözlüğü fabrikası, özel etiket asetat güneş gözlüğü üreticisi, mat asetat güneş gözlüğü geliştirme, asetat gözlük ODM üretimi"
 ---
 
 ## Özellikler

@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-135 Kacamata Hitam Logam Mewah Modern | Supplier Grosir"
-seoDescription: "Mitra karo produsen profesional kanggo kacamata hitam logam KMS-135 sing bisa dikustomisasi. Desain jembatan ganda presisi kanggo merek kacamata mewah kanthi MOQ 300 pcs."
-seoKeywords: "produsen kacamata hitam logam, grosir kacamata mewah, produksi kacamata hitam sing bisa dikustomisasi, pabrik kacamata China, merek kacamata premium, pabrik kacamata OEM, supplier kacamata KMS-135"
+seoTitle: "Pabrik OEM kacamata hitam navigator logam label pribadi | KMS-135"
+seoDescription: "Rangka navigator logam kanthi pojok lensa persegi lan kreteg dobel; pilih werna nilon lan finish logam kanggo label pribadi. Pesen saka 300 pasang/model."
+seoKeywords: "kacamata hitam navigator logam, produsen kacamata hitam navigator kustom, kacamata hitam navigator kreteg dobel, kacamata hitam navigator label pribadi OEM, pabrik kacamata hitam navigator logam, produksi kacamata hitam logam OEM ODM, kacamata hitam navigator lensa nilon"
 ---
 
 ## Fitur

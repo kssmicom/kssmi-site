@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-318 Lunettes de Soleil en Acétate Tendance | Fournisseur en Gros"
-seoDescription: "Élevez votre portefeuille de marque de distributeur avec les lunettes de soleil en acétate tendance personnalisables KAS-318. Montures Mazzucchelli premium, MOQ 300 et totale flexibilité OEM/ODM."
-seoKeywords: "fabricant de lunettes de soleil en acétate, lunettes de soleil OEM personnalisées, lunettes de luxe marque de distributeur, montures en acétate en gros, usine de lunettes chinoise, lunettes de soleil mode OEM, fournisseur de lunettes premium, production de lunettes personnalisables"
+seoTitle: "Usine OEM de lunettes de soleil géométriques en acétate pour marque propre | KAS-318"
+seoDescription: "Lunettes de soleil géométriques en acétate Mazzucchelli. Développez le dessin des cercles facettés et la couleur des verres pour une production en marque propre ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil géométriques en acétate, lunettes de soleil géométriques en acétate sur mesure OEM, lunettes de soleil géométriques en acétate Mazzucchelli, usine de lunettes de soleil géométriques en marque propre, développement OEM ODM de lunettes de soleil en acétate, adaptation de design de lunettes de soleil en acétate, fournisseur de lunettes en acétate sur mesure"
 ---
 
 ## Caractéristiques

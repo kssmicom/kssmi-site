@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Lüks Asetat Optik Çerçeveler | Özel Üretici"
-seoDescription: "Lüks Mazzucchelli asetat çerçeveler için birinci sınıf bir gözlük üreticisiyle çalışın. 300 MOQ'da ısmarlama OEM/ODM özelleştirme ve 3+2 perçin menteşeleri sunuyoruz."
-seoKeywords: "asetat optik çerçeve üreticisi, özel OEM gözlük fabrikası, lüks özel etiket gözlükler, toptan asetat optik çerçeveler, Çin ısmarlama gözlük üretimi, premium optik çerçeve tedarikçisi, özelleştirilebilir asetat gözlükler, bağımsız tasarımcı gözlük OEM"
+seoTitle: "Özel etiket kalın kare asetat çerçeve üreticisi | KAO-325"
+seoDescription: "Kaplumbağa desenli rim ve bordo saplı kalın kare Mazzucchelli asetat çerçeveler. Renk kombinasyonlarını ve çerçeve ölçülerini uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, özel kalın kare asetat çerçeveler, kalın asetat optik çerçeve OEM, özel etiket gözlük çerçevesi ODM, kaplumbağa desenli asetat gözlük çerçevesi tedarikçisi, özel asetat çerçeve ölçüleri fabrikası, kalın kare gözlük geliştirme"
 ---
 
 ## Özellikler

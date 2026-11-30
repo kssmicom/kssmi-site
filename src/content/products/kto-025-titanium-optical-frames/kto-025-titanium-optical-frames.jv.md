@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Titanium Mewah KTO-025 | Pabrik Kustom"
-seoDescription: "Tingkatake koleksi mewah sampeyan nganggo frame titanium premium KTO-025. Kekuatan kelas aerospace, engsel 3 tong, lan produksi OEM/ODM lengkap kanthi MOQ 300."
-seoKeywords: "produsen frame optik titanium, kacamata OEM China, frame label pribadi mewah, pemasok kacamata butik grosir, produksi kacamata titanium kustom"
+seoTitle: "Produsen Frame Optik Titanium Bunder Kustom | KTO-025"
+seoDescription: "Frame optik titanium bunder kanthi rim lan gagang entheng, dicocogake karo kebutuhan pas lan ukuran sadurunge produksi label pribadi, wiwit 300 pasang/model."
+seoKeywords: "produsen frame optik titanium, frame optik titanium bunder kustom, frame titanium bunder label pribadi, frame kacamata titanium OEM, pabrik kacamata titanium, kacamata titanium bunder ODM, frame optik titanium kustom"
 ---
 
 ## Fitur

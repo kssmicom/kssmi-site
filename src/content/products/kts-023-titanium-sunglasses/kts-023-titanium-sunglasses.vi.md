@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Titanium thời trang sang trọng KTS-023 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho kính mát titanium sang trọng KTS-023. Chuyên sản xuất OEM/ODM cao cấp cho các thương hiệu toàn cầu với MOQ 300."
-seoKeywords: "nhà sản xuất kính mát titanium, kính mắt OEM tùy chỉnh, gọng kính nhãn hiệu riêng sang trọng, kính mát titanium thiết kế, xưởng kính mắt Trung Quốc, bán buôn kính mát titanium, sản xuất kính mắt có thể tùy chỉnh, nhà cung cấp kính mắt cao cấp"
+seoTitle: "Nhà sản xuất kính mát titan hình học tùy chỉnh | KTS-023"
+seoDescription: "Kính mát titan hình học với gọng mảnh viền toàn phần. Phát triển OEM và nhãn hiệu riêng bao gồm lớp hoàn thiện kim loại và lựa chọn màu; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan hình học tùy chỉnh, nhà cung cấp kính mát nhãn hiệu riêng, nhà máy kính mát OEM ODM, kính titan viền toàn phần, phát triển kính mát kim loại tùy chỉnh, nhà cung cấp kính mát titan"
 ---
 
 ## Đặc điểm

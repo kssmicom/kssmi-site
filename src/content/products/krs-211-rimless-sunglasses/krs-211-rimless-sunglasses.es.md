@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol KRS-211 de Titanio Rimless de Lujo | Fabricante Personalizado"
-seoDescription: "Mejore su cartera de marca propia con las gafas de sol rimless de titanio KRS-211 personalizables. Lentes de nylon premium y MOQ de 300 para marcas boutique de alta gama."
-seoKeywords: "fabricante de gafas de sol de titanio sin montura, proveedor de gafas OEM personalizadas, gafas de sol de lujo de marca propia, fábrica china de gafas de titanio, producción de monturas rimless a medida, socio de marca de gafas boutique, fábrica de producción de gafas de sol en China"
+seoTitle: "Fábrica OEM de gafas de sol geométricas de titanio sin montura a medida | KRS-211"
+seoDescription: "Gafas de sol geométricas de titanio sin montura, con lentes de nailon degradadas; elija tinte y acabado del titanio para programas ODM, 300 pares/modelo."
+seoKeywords: "gafas de sol de titanio sin montura a medida, fabricante de gafas de sol geométricas de titanio, gafas de sol de titanio de marca privada, fábrica de gafas de titanio sin montura, gafas de sol con lentes de nailon degradadas, gafas de sol de titanio OEM ODM, proveedor de gafas de sol geométricas a medida"
 ---
 
 ## Características

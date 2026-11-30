@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil de Luxe KSS-044 en Fibre de Carbone | Fabricant OEM"
-seoDescription: "Commandez des lunettes de soleil premium KSS-044 en fibre de carbone auprès d'un fabricant OEM leader en Chine. Nous offrons une personnalisation ODM complète pour les marques de luxe avec un MOQ de 200 unités."
-seoKeywords: "fabricant de lunettes de soleil en fibre de carbone, lunettes de soleil OEM personnalisées, lunettes de marque privée Chine, montures en fibre de carbone en gros, fournisseur de lunettes de soleil de luxe, lunettes en fibre de carbone personnalisées, fabricant de lunettes de soleil B2B, lunettes de qualité export Chine"
+seoTitle: "Usine de lunettes de soleil carrées en fibre de carbone pour marque propre | KSS-044"
+seoDescription: "Lunettes de soleil carrées à cerclage complet et angles adoucis en fibre de carbone ; fixez finition de la trame et ajustement pour votre marque, 200 paires/modèle."
+seoKeywords: "lunettes de soleil carrées en fibre de carbone personnalisées, fabricant de lunettes de soleil carrées en fibre de carbone, usine de lunettes de soleil en fibre de carbone OEM/ODM, lunettes de soleil carrées marque privée, fournisseur de lunettes de soleil en fibre de carbone OEM/ODM, développement de lunettes en fibre de carbone, fabricant de lunettes de soleil carrées"
 ---
 
 ## Caractéristiques

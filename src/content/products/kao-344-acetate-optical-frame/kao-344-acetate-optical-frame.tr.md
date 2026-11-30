@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-344 Retro Mazzucchelli Asetat Optik Çerçeve | Özel Fabrika"
-seoDescription: "Private label portföyünüzü KAO-344 retro Mazzucchelli asetat çerçevelerle yükseltin. Sağlam 4+3 barrel menteşeler ve 300 MOQ ile tam OEM/ODM desteği."
-seoKeywords: "Mazzucchelli asetat çerçeveler, toptan optik çerçeveler, gözlük üreticisi Çin, Çin gözlük fabrikası, lüks gözlük markaları, private label asetat gözlükler, özelleştirilebilir optik çerçeveler, butik gözlük üretimi"
+seoTitle: "Özel Aviator Asetat Optik Çerçeve ODM Fabrikası | KAO-344"
+seoDescription: "Mazzucchelli asetattan çift köprülü aviator optik çerçeveler. ODM geliştirmesiyle ön şekli, köprüyü ve uyumu uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeve üreticisi, kaplumbağa desenli aviator asetat çerçeveler OEM, özel aviator gözlük çerçevesi fabrikası, özel markalı aviator asetat çerçeveler ODM, retro aviator asetat çerçeve geliştirme, aviator asetat çerçeve uyum özelleştirme, Mazzucchelli aviator çerçeve tedarikçisi"
 ---
 
 ## Özellikler

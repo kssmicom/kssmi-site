@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole in Titanio di Lusso KTS-023 | Produttore su Misura"
-seoDescription: "Collabora con un produttore leader di occhiali da sole in titanio KTS-023 di lusso. Specializzati in produzione OEM/ODM di fascia alta per marchi globali con MOQ 300."
-seoKeywords: "produttore occhiali titanio, occhiali OEM su misura, montature lusso private label, occhiali designer titanio, fabbrica occhiali Cina, occhiali titanio ingrosso, produzione occhiali personalizzati, fornitore occhiali premium"
+seoTitle: "Produttore di occhiali da sole geometriche in titanio su misura | KTS-023"
+seoDescription: "Occhiali da sole geometriche in titanio con montatura sottile a cerchio completo. Lo sviluppo OEM e private label copre finitura del metallo e colori; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole geometriche in titanio su misura, fornitore di occhiali da sole private label, fabbrica di occhiali da sole OEM ODM, occhiali in titanio a cerchio completo, sviluppo di occhiali da sole in metallo su misura, fornitore di occhiali da sole in titanio"
 ---
 
 ## Caratteristiche

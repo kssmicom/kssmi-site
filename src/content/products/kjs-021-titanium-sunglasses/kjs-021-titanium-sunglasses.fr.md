@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Lunettes de Soleil en Titane KJS-021 | Fabricant OEM Premium"
-seoDescription: "Élevez votre marque de lunettes avec nos lunettes de soleil en titane de qualité aérospatiale. Avec des verres en nylon et une personnalisation OEM/ODM complète dès 300 pcs."
-seoKeywords: "fabricant lunettes de soleil en titane, usine lunettes OEM personnalisées, lunettes de soleil de luxe marque privée, montures en titane en gros, production lunettes premium chine, fournisseur lunettes sur mesure, fabricant lunettes personnalisées"
+seoTitle: "Fabricant de lunettes de soleil carrées titane marque privée | KJS-021"
+seoDescription: "Lunettes de soleil carrées à monture et branches en titane ; ajustement et finition de surface adaptables à votre marque. OEM/ODM dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil carrées en titane, lunettes de soleil en titane OEM sur mesure, lunettes de soleil en titane marque privée, usine de lunettes de soleil en titane, production OEM de lunettes de soleil métal, développement ODM de lunettes de soleil en titane, fournisseur de lunettes de soleil métal carrées"
 ---
 
 ## Caractéristiques

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Gọng kính axetat hoa văn cao cấp | Nhà máy OEM"
-seoDescription: "Trang bị cho nhãn hiệu boutique gọng axetat Mazzucchelli hoa văn xanh dương và magenta với bản lề 3 chấu cùng logo tùy chỉnh. Đơn OEM/ODM từ 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat hoa văn cao cấp, gọng axetat OEM xanh dương và magenta, nhà máy gọng kính quang học tùy chỉnh tại Trung Quốc, kính nhãn hiệu riêng cho thương hiệu boutique, bán buôn axetat Mazzucchelli đánh bóng thủ công, gọng kính quang học hoa văn với logo tùy chỉnh, kính quang học ODM bản lề nhiều chấu, nhà cung cấp gọng kính quang học hoa văn lắp được tròng theo đơn"
+seoTitle: "Xưởng OEM gọng kính axetat phối mảng màu theo yêu cầu | KAO-156"
+seoDescription: "Gọng kính quang học axetat vuông bo góc, mặt trước có hoa văn và viền trên tương phản. Điều chỉnh thiết kế phối mảng màu qua OEM/ODM; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học axetat phối mảng màu, nhà sản xuất gọng kính axetat theo yêu cầu, gọng kính quang học OEM ODM, kính axetat nhãn hiệu riêng, gọng axetat Mazzucchelli, gọng kính tròn bằng axetat, nhà sản xuất kính mắt theo yêu cầu"
 ---
 
 ## Đặc điểm

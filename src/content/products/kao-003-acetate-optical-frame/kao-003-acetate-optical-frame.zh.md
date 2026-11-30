@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-003 斑马纹与玳瑁纹板材镜架 | 定制制造商"
-seoDescription: "采购斑马纹或玳瑁纹马祖凯利板材光学镜架，搭载7牙铰链。支持OEM/ODM定制配色与金属Logo，300付/款起订。"
-seoKeywords: "斑马纹板材光学镜架制造商, 定制玳瑁纹OEM光学镜架, 中国花纹马祖凯利板材眼镜, 私有品牌设计师光学镜架, 精品店板材眼镜批发, 定制金属Logo光学眼镜, 多牙铆钉铰链光学镜架, 中国板材光学镜架工厂"
+seoTitle: "定制平顶板材眼镜架OEM工厂 | KAO-003"
+seoDescription: "马祖凯利（Mazzucchelli）板材厚框平顶眼镜架的OEM定制制造，按您的设计和品牌要求定制；300付/款起订。"
+seoKeywords: "定制板材镜架制造商, 平顶眼镜架, OEM眼镜架工厂, 马祖凯利板材镜架, 厚框光学镜架, 自有品牌镜架制造, 眼镜定制制造, ODM板材眼镜"
 ---
 
 ## 特点

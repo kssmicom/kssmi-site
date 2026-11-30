@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Unisex KAO-343 | Supplier Kustom"
-seoDescription: "Tingkatake merek sampeyan nganggo frame optik asetat unisex sing bisa disesuaikan. Digawe saka asetat Mazzucchelli premium kanði MOQ 300 pcs lan dhukungan pabrik OEM/ODM lengkap."
-seoKeywords: "produsen frame optik asetat, kacamata unisex kustom, kacamata merek pribadi mewah, pabrik frame optik cina, grosir frame asetat, produksi kacamata kustom, supplier frame optik premium, kacamata OEM kustom China"
+seoTitle: "Pabrik OEM Frame Asetat Mata Kucing Jambon Label Pribadi | KAO-343"
+seoDescription: "Bingkai optik cat-eye saka asetat Mazzucchelli. Kembangake model jambon, khaki utawa ireng iki kanggo produksi label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, frame asetat mata kucing jambon OEM, pabrik frame mata kucing khusus, frame optik asetat label pribadi ODM, pangembangan frame asetat mata kucing, kustomisasi ukuran frame mata kucing, supplier frame asetat Mazzucchelli"
 ---
 
 ## Fitur

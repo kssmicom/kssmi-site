@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-163 Kacamata Hitam Asetat Klasik Mewah | Mitra Produksi"
-seoDescription: "Mitra karo pabrik terkemuka kanggo kacamata hitam asetat mewah KAS-163. Fitur asetat Mazzucchelli premium, engsel rivet 3+2, lan MOQ 300 kanggo OEM/ODM kustom."
-seoKeywords: "produsen kacamata hitam asetat, kacamata kustom KAS-163, pabrik kacamata asetat China, kacamata hitam label pribadi mewah, grosir frame asetat Mazzucchelli, mitra produksi kacamata kustom, supplier kacamata merek premium, kacamata hitam asetat kustom China"
+seoTitle: "Pabrik OEM kacamata srengenge asetat mata kucing kanggo label pribadi | KAS-163"
+seoDescription: "Kacamata hitam mata kucing kanthi pojok munggah saka asetat Mazzucchelli, dikembangake liwat ODM kanggo program label pribadi kanthi ngarep sayap, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat mata kucing, kacamata hitam asetat mata kucing OEM kustom, kacamata hitam mata kucing label pribadi, pabrik kacamata hitam asetat Mazzucchelli, pemasok kacamata hitam mata kucing, pangembangan kacamata hitam asetat ODM, produsen kacamata hitam asetat kustom"
 ---
 
 ## Fitur

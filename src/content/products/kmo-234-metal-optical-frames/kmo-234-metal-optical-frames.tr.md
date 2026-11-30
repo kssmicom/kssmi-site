@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-234 Lüks Metal Optik Çerçeveler | Özel Gözlük Üreticisi"
-seoDescription: "KMO-234 lüks metal optik çerçevelerle özel marka portföyünüzü yükseltin. 2+1 menteşeli premium iyon kaplama kaplama. Tam OEM/ODM ile 300 MOQ."
-seoKeywords: "metal optik çerçeveler, OEM gözlük üreticisi, Çin optik çerçeve fabrikası, lüks moda tasarımcıları, özel marka gözlük toptan satışı, özelleştirilebilir metal çerçeveler, gözlük üretim ortağı, ısmarlama optik çerçeveler"
+seoTitle: "Özel Üretim Browline Metal Optik Çerçeve Üreticisi | KMO-234"
+seoDescription: "Belirgin üst çubuklu ve yarı mat iyon kaplama finişli browline metal optik çerçeveler. OEM için finiş ve ölçüleri uyarlayın; 300 çift/model ve üzeri."
+seoKeywords: "browline metal optik çerçeve, browline metal çerçeve üreticisi Özel üretim, özel markalı optik çerçeveler, OEM ODM optik çerçeveler, yarı mat metal çerçeve tedarikçisi, siparişe özel gözlük üreticisi, metal optik çerçeve fabrikası"
 ---
 
 ## Özellikler

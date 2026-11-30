@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-006 Monturas Ópticas Retro de Lujo en Titanio | Fábrica Custom"
-seoDescription: "Eleve su cartera de marca propia con las monturas ópticas retro de lujo KTO-006 en titanio. Frontales de acetato premium, MOQ 300 y personalización OEM/ODM completa."
-seoKeywords: "fabricante monturas ópticas titanio, gafas retro personalizadas OEM, venta al por mayor monturas lujo acetato titanio, fábrica gafas premium china, proveedor monturas ópticas marca propia, producción gafas titanio personalizables, fabricante gafas diseñador a medida, fábrica monturas titanio china"
+seoTitle: "OEM Fábrica de Monturas retro redondas de acetato y titanio de marca propia | KTO-006"
+seoDescription: "Monturas ópticas redondas retro con frente de acetato, puente de llave y varillas de titanio; adapte la profundidad y los colores bajo su marca desde 300 pares/modelo."
+seoKeywords: "monturas ópticas redondas retro de acetato y titanio, fabricante de monturas ópticas retro a medida, gafas de acetato de marca propia, desarrollo de monturas ópticas OEM ODM, proveedor de monturas con varillas de titanio, fabricante de gafas a medida, fábrica de monturas ópticas con puente de llave"
 ---
 
 ## Características

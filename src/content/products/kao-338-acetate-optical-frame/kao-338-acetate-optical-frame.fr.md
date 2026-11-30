@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-338 Montures Optiques en Acétate Luxe Rétro | Fournisseur"
-seoDescription: "Améliorez votre portefeuille de lunettes de luxe avec des montures optiques en acétate Mazzucchelli personnalisables. Fabrication OEM/ODM avec MOQ de 300."
-seoKeywords: "fabricant montures optiques acétate, usine lunettes OEM, lunettes luxe marque privée, montures acétate premium gros, production lunettes chine, lunettes personnalisées designers, fournisseur montures optiques luxe, usine lunettes acétate chine"
+seoTitle: "Usine OEM de montures rondes acétate à pont trou de serrure sur mesure | KAO-338"
+seoDescription: "Montures rondes larges en acétate à pont trou de serrure et cercles havana. Adaptez mesures et couleurs pour votre marque; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate rondes à pont trou de serrure sur mesure, montures optiques rondes en acétate OEM, montures ODM en marque privée, fournisseur de montures en acétate havana, personnalisation des mesures de montures en acétate, usine de développement de lunettes rondes"
 ---
 
 ## Caractéristiques

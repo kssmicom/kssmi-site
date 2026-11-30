@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-211 Kacamata Hitam Titanium Mewah Unik | Produsen Bespoke"
-seoDescription: "Partneran karo pabrik kacamata hitam titanium premium kanggo KTS-211. Nawakake frame kelas aeroangkasa, MOQ 300, lan kustomisasi OEM/ODM lengkap kanggo merek mewah."
-seoKeywords: "produsen kacamata hitam titanium, kacamata OEM kustom, kacamata hitam label pribadi mewah, pabrik frame titanium China, produksi desainer kacamata butik, kacamata hitam titanium bisa disuai, pemasok kacamata premium, manufaktur kacamata China"
+seoTitle: "Pabrik Kacamata Hitam Titanium Tanpa Bingkai Kompak ODM | KTS-211"
+seoDescription: "Kacamata hitam titanium tanpa bingkai kompak kanthi lensa tipis lan bunder. Pangembangan ODM nyesuaikake finishing logam lan werna lensa kanggo merek, 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium tanpa bingkai, kacamata hitam tanpa bingkai kompak OEM, pabrik kacamata titanium kustom, kacamata hitam tanpa bingkai label pribadi, produsen kacamata hitam ODM, pemasok kacamata hitam titanium"
 ---
 
 ## Fitur

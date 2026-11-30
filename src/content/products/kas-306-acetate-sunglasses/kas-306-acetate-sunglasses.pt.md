@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-306 Óculos de Sol de Acetato Geométricos Clássicos | Fábrica Custom"
-seoDescription: "Eleve sua coleção de óculos com os óculos de sol de acetato Mazzucchelli premium KAS-306. Produção especializada OEM/ODM com MOQ de 300 peças e suporte total ao design personalizado."
-seoKeywords: "fabricante de óculos de sol de acetato premium, fábrica de óculos de sol OEM personalizados, atacado de óculos de acetato Mazzucchelli, produtor chinês de óculos premium, óculos de sol marca própria de luxo, produção de armações de acetato personalizáveis, fabricação de óculos sob medida China, fornecedor de óculos de designer independente"
+seoTitle: "Fabricante de óculos de sol quadrados geométricos de acetato sob medida | KAS-306"
+seoDescription: "Óculos de sol quadrados geométricos compactos em acetato Mazzucchelli com borda superior reta. Ajuste o caimento da armação e o tom das lentes para OEM; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato geométricos sob medida, óculos de sol de acetato compactos OEM ODM, óculos de sol de acetato marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol quadrados com borda superior reta, óculos de sol de acetato quadrados compactos OEM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características

@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Lüks Çift Köprü Metal Güneş Gözlüğü | Fabrika"
-seoDescription: "KMS-120 lüks metal güneş gözlükleri için özel bir üreticiyle ortaklık kurun. Çift köprü tasarımı ve 300 MOQ. Tam OEM/ODM desteği."
-seoKeywords: "metal güneş gözlüğü üreticisi, özel güneş gözlüğü OEM, gözlük fabrikası Çin, Çinli güneş gözlüğü tedarikçisi, lüks gözlük markaları"
+seoTitle: "Özel üretim kare çift köprü metal güneş gözlüğü fabrikası | KMS-120"
+seoDescription: "Çift köprülü kare metal güneş gözlükleri. Özel etiket üretimi için üst barı ve sap uyumunu uyarlayın; minimum 300 çift/model."
+seoKeywords: "kare çift köprü metal güneş gözlüğü, özel üretim metal güneş gözlüğü üreticisi, çift köprü güneş gözlüğü OEM, metal güneş gözlüğü özel etiket, kare metal güneş gözlüğü fabrikası, OEM ODM güneş gözlüğü geliştirme, metal güneş gözlüğü tedarikçisi"
 ---
 
 ## Özellikler

@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Logam Klasik Sleek KMO-233 | Pabrik Kustom"
-seoDescription: "Tingkatake portofolio label pribadi sampeyan nganggo frame optik logam KMO-233 sing bisa dikustomisasi. Asetat Mazzucchelli premium, MOQ 300, lan produksi B2B OEM/ODM lengkap."
-seoKeywords: "produsen frame optik logam, pabrik kacamata asetat kustom, frame optik label pribadi mewah, grosir kacamata logam Cina, produksi kacamata bespoke, pemasok frame optik Cina, OEM kacamata desainer premium, frame optik sing bisa dikustomisasi"
+seoTitle: "Produsen Frame Optik Bundar Asetat Mazzucchelli | KMO-233"
+seoDescription: "Ngarep bundar saka asetat Mazzucchelli kanthi tang logam emas lancip, rong kombinasi warna. Pilih warna asetat lan ukuran kanggo label pribadi; 300 pasang/model."
+seoKeywords: "frame optik bundar asetat Mazzucchelli, produsen frame asetat pesenan, frame optik label pribadi, frame optik OEM ODM, pemasok frame asetat Mazzucchelli, produsen kacamata pesenan, pabrik frame optik asetat logam"
 ---
 
 ## Fitur

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-012 Cermin Mata Hitam Titanium Mewah | Rakan Pengeluaran Premium"
-seoDescription: "Tingkatkan jenama anda dengan cermin mata hitam titanium ultra ringan yang menampilkan lensa nilon yang tahan lasak. Penyesuaian OEM/ODM penuh tersedia dengan MOQ 300."
-seoKeywords: "pengeluar cermin mata hitam titanium, cermin mata hitam OEM tersuai, cermin mata label peribadi premium, bingkai titanium borong, kilang cermin mata mewah China, pembekal cermin mata hitam tersuai, pengeluaran cermin mata premium, cermin mata hitam titanium boleh disesuaikan"
+seoTitle: "Pengilang OEM Cermin Mata Hitam Titanium Bar Hadapan tersuai | KJS-012"
+seoDescription: "Cermin mata hitam titanium segi empat dengan bar hadapan lebar bertekstur warna gunmetal atau perak; lebar bar dan nisbah kanta dibangunkan untuk OEM, daripada 300 pasang/model."
+seoKeywords: "cermin mata hitam titanium bar hadapan segi empat, pengilang cermin mata hitam bar hadapan, cermin mata hitam bar hadapan label peribadi OEM, pembangunan cermin mata hitam bar hadapan, kilang cermin mata hitam titanium kanta nilon, perolehan bingkai titanium bar hadapan, pembuatan OEM cermin mata titanium"
 ---
 
 ## Ciri-ciri Utama

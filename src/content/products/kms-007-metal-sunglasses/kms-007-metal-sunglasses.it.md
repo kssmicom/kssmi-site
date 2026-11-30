@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Hybrid Metal KMS-007 | Produttore su Misura"
-seoDescription: "Eleva il tuo portfolio private label con occhiali da sole in metallo ibrido personalizzabili. Finiture in acetato di alta qualità, cerniere a molla e MOQ 300 per marchi premium."
-seoKeywords: "produttore occhiali da sole metallo ibrido, produzione occhiali personalizzati Cina, occhiali da sole private label lusso, fornitore occhiali metallo ingrosso, montature metallo acetato su misura, occhiali da sole personalizzabili OEM, fabbrica occhiali premium Cina, occhiali da sole metallo alta gamma"
+seoTitle: "Fabbrica OEM Private Label Occhiali da Sole Tondi Acetato | KMS-007"
+seoDescription: "Occhiali da sole tondi in acetato con aste in metallo sottili e lenti AC o nylon; 300 paia/modello, con colori e calzata sviluppati per il vostro marchio."
+seoKeywords: "produttore occhiali da sole tondi in acetato su misura, occhiali da sole in acetato con aste in metallo, fabbrica occhiali da sole private label, fornitore occhiali da sole OEM ODM, produttore occhiali da sole con lenti AC, occhiali da sole in acetato su misura, occhiali da sole tondi in acetato bianco"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-323 Armações Ópticas de Acetato Retrô Elegantes | Parceiro de Produção"
-seoDescription: "Faça parceria com uma importante fábrica chinesa para armações ópticas de acetato retrô elegantes KAO-323. Personalização completa OEM/ODM sob medida com MOQ de 300 para marcas de moda de luxo."
-seoKeywords: "armações ópticas de acetato, fabricante de armações de acetato personalizadas, fábrica de óculos chinesa, óculos para marcas de moda de luxo, produção de armações de acetato sob medida, armações ópticas de marca própria, atacado de óculos retrô elegantes, fornecedor de óculos da China"
+seoTitle: "Fábrica armações acetato retângulo arredondado sob medida | KAO-323"
+seoDescription: "Armações retângulo arredondado vermelho translúcido de acetato Mazzucchelli. Ajuste a coloração e as proporções para desenvolvimento ODM; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato retângulo arredondado personalizadas, armações de acetato vermelho translúcido OEM, fábrica de armações ópticas de marca própria ODM, fornecedor de armações de grau de acetato personalizadas, personalização de coloração de armação de acetato, desenvolvimento de óculos de acetato arredondados"
 ---
 
 ## Características

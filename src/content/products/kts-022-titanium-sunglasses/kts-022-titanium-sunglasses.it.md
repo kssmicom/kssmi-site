@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Occhiali da Sole Lusso in Titanio | Produttore su Misura"
-seoDescription: "Eleva il tuo marchio con gli occhiali da sole in titanio personalizzabili KTS-022. Caratterizzati da cerniere a barilotto 2+1 e lenti in nylon con MOQ di 300 per partner eyewear private label."
-seoKeywords: "produttore occhiali da sole in titanio, occhiali da sole OEM personalizzati, eyewear lusso private label, fabbrica cinese occhiali titanio, occhiali lenti nylon personalizzabili, partner produzione eyewear premium, montature titanio ingrosso Cina, occhiali da sole designer OEM"
+seoTitle: "Produttore di Occhiali da Sole Quadrati con Angoli Arrotondati in Titanio su misura | KTS-022"
+seoDescription: "Occhiali da sole squadrati in titanio con frontale e asta leggeri e sottili, seguiti nello sviluppo ODM con selezione di lenti in nylon; 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole in titanio, occhiali da sole squadrati in titanio su misura, occhiali da sole in titanio private label, fabbrica OEM di occhiali da sole in titanio, produzione ODM di occhiali in titanio, occhiali da sole squadrati in titanio personalizzati, produttore di occhiali in titanio"
 ---
 
 ## Caratteristiche

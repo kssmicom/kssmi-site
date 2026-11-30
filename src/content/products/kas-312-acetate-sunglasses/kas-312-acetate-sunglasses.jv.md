@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-312 Kacamata Hitam Asetat Tren Fesyen | Mitra Produksi"
-seoDescription: "Tingkatake portofolio kacamata label pribadi sampeyan nganggo kacamata hitam asetat tren KAS-312. Bahan Mazzucchelli premium, MOQ 300, lan kustomisasi OEM/ODM lengkap."
-seoKeywords: "produsen kacamata asetat, kacamata fesyen kustom, pabrik bingkai asetat China, desainer kacamata independen, supplier kacamata hitam grosir, kacamata asetat sing bisa disesuaikan, produksi kacamata hitam OEM ODM, pabrik kacamata premium China"
+seoTitle: "Produsen kacamata hitam asetat wayfarer desain kandel miturut pesenan | KAS-312"
+seoDescription: "Kacamata hitam wayfarer asetat kanthi frame kandel saka asetat Mazzucchelli, JIMEI utawa JINYU. Proporsi ngarep bisa dicocogake kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat wayfarer desain kandel, kacamata hitam asetat frame kandel pesenan, kacamata hitam asetat Mazzucchelli OEM, pabrik kacamata hitam wayfarer label pribadi, pangembangan kacamata hitam asetat OEM ODM, produsen kacamata asetat pesenan, pemasok kacamata hitam wayfarer asetat"
 ---
 
 ## Fitur

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-001 Bingkai Optik Asetat Berani | Kilang OEM/ODM"
-seoDescription: "Bina jenama anda dengan bingkai optik asetat Mazzucchelli, engsel 7 ruas dan logo tersuai. OEM/ODM daripada lukisan 2D hingga sampel; 300 pasang/model."
-seoKeywords: "pengeluar bingkai optik asetat reka bentuk berani, bingkai optik asetat OEM tersuai, borong cermin mata asetat Mazzucchelli, kilang cermin mata asetat China, bingkai optik label peribadi untuk butik, pengeluaran bingkai optik dengan logo tersuai, cermin mata asetat dengan engsel berbilang ruas, pembuatan sampel bingkai asetat ODM"
+seoTitle: "Pengeluar Bingkai Cermin Mata Mazzucchelli Tersuai | KAO-001"
+seoDescription: "Bingkai bulat asetat Mazzucchelli dengan jambatan lubang kunci. Hantar lukisan untuk kelulusan CAD dan pembuatan sampel sebelum pengeluaran OEM; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata tersuai, bingkai cermin mata Mazzucchelli, pengeluar bingkai asetat bulat, bingkai cermin mata OEM, bingkai optik jambatan lubang kunci, cermin mata asetat jenama sendiri, pembangunan bingkai optik tersuai, pembuatan sampel bingkai asetat"
 ---
 
 ## Ciri-ciri Teknikal

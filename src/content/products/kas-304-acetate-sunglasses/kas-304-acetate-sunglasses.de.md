@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-304 Retro Fashion Acetat-Sonnenbrillen | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den anpassbaren KAS-304 Retro-Acetat-Sonnenbrillen. Mit Mazzucchelli-Acetat und 300 MOQ für globale Modemarken."
-seoKeywords: "KAS-304 Acetat-Brillenhersteller, individuelle OEM-Acetat-Brillen, Luxus-Eigenmarken-Brillenfabrik, chinesische Premium-Acetat-Rahmen, Retro-Fashion-Sonnenbrillen-Lieferant, maßgeschneiderte Brillenproduktion China, Großhandel Unisex-Acetat-Sonnenbrillen, anpassbarer Modemarken-Partner"
+seoTitle: "OEM-Hersteller für quadratische Retro-Acetat-Sonnenbrillen nach Maß | KAS-304"
+seoDescription: "Retro-eckige Acetat-Sonnenbrillen mit gerundeten Ecken aus Mazzucchelli-Acetat. Wählen Sie Ihr Acetatplatte und passen Sie die Fassungsmaße für OEM an; 300 Paar/Modell."
+seoKeywords: "Hersteller eckiger Acetat-Sonnenbrillen nach Maß, Retro-Acetat-Sonnenbrillen OEM ODM, Fabrik für Acetat-Sonnenbrillen für Eigenmarken, Lieferant von Sonnenbrillen aus Mazzucchelli-Acetat, Lieferant eckiger Retro-Acetat-Sonnenbrillen, Acetat-Sonnenbrillen mit gerundeten Ecken OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
 ---
 
 ## Eigenschaften

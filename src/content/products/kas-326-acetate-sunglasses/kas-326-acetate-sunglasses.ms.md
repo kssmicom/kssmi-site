@@ -37,9 +37,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kacamata Hitam Asetat Rivet Klasik KAS-326 | Pembekal Borong"
-seoDescription: "Dapatkan kacamata hitam asetat rivet klasik tersuai daripada kilang OEM/ODM terkemuka. Bingkai Mazzucchelli berkualiti tinggi dengan MOQ 300 dan sokongan penyesuaian penuh."
-seoKeywords: "kacamata hitam asetat tersuai, cermin mata asetat borong, pengeluar kacamata hitam jenama sendiri, kilang cermin mata tersuai China, OEM kacamata hitam premium, kacamata hitam rivet boleh suai, pengeluaran cermin mata reka bentuk khas"
+seoTitle: "Kilang Cermin Mata Hitam Asetat Bulat Label Peribadi | KAS-326"
+seoDescription: "Cermin mata hitam bulat daripada asetat Mazzucchelli, dikembangkan untuk label peribadi dengan warna kanta nilon dipilih mengikut palet anda, daripada 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat bulat Mazzucchelli, cermin mata hitam asetat bulat tersuai, cermin mata hitam bulat label peribadi, pengeluar OEM cermin mata hitam bulat, warna kanta nilon tersuai, kilang cermin mata asetat, pembangunan cermin mata hitam label peribadi"
 ---
 
 ## Ciri-ciri Utama

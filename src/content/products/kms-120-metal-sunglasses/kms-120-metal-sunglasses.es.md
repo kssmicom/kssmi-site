@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Gafas de Sol de Metal Luxury con Doble Puente | Fábrica"
-seoDescription: "Asóciese con un fabricante personalizado para las gafas de sol de metal luxury KMS-120. Diseño de doble puente y MOQ de 300 uds. Soporte completo OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de metal, gafas de sol personalizadas OEM, fábrica de gafas China, proveedor chino de gafas de sol, marcas de eyewear de lujo, monturas de metal de marca propia"
+seoTitle: "Fábrica de gafas de sol cuadradas de metal con doble puente a medida | KMS-120"
+seoDescription: "Gafas de sol cuadradas de metal con doble puente. Adapte la barra superior y el ajuste de las patillas para producción de marca propia; mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol cuadradas de metal con doble puente, fabricante de gafas de sol de metal personalizadas, gafas de sol con doble puente OEM, gafas de sol de metal marca propia, fábrica de gafas de sol cuadradas de metal, desarrollo OEM ODM de gafas de sol, proveedor de gafas de sol de metal"
 ---
 
 ## Características

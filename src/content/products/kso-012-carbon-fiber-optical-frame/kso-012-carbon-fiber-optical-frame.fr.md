@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-012 Monture Optique en Fibre de Carbone de Luxe | Fournisseur en Gros"
-seoDescription: "Achetez des montures optiques KSO-012 en fibre de carbone ultra-légères avec branches en titane auprès d'une usine d'exportation chinoise de premier plan. Personnalisation OEM/ODM complète avec MOQ de 200 pièces."
-seoKeywords: "montures optiques en fibre de carbone, fabricant de lunettes personnalisées, lunettes en titane et fibre de carbone, vente en gros de montures optiques Chine, usine de lunettes sous marque de distributeur, montures en fibre de carbone de luxe OEM, fournisseur de lunettes usinées CNC, fabricant d'exportation de montures optiques"
+seoTitle: "Fabricant de Montures carrées à profil plat en fibre de carbone OEM sur mesure | KSO-012"
+seoDescription: "Montures carrées à bord plat en fibre de carbone et branches fines ; développez la finition du cercle et l’ajustement pour votre marque, 200 paires/modèle par style."
+seoKeywords: "montures optiques carrées à profil plat en fibre de carbone personnalisées, fabricant de montures carrées en fibre de carbone, usine de lunettes en fibre de carbone à branches fines, montures optiques à profil plat marque privée, montures en fibre de carbone OEM, montures carrées en fibre de carbone sur mesure, développement de montures ODM en fibre de carbone"
 ---
 
 ## Caractéristiques

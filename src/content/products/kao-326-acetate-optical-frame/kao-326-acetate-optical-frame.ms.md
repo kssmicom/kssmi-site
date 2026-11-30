@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Asetat Klasik Retro KAO-326 | Rakan Kongsi Pengeluaran"
-seoDescription: "Kembangkan label peribadi mewah anda dengan bingkai optik asetat retro tersuai. Sokongan OEM/ODM penuh, engsel rivet 3+2 yang kukuh, penjenamaan tersuai & MOQ 300 unit setiap model."
-seoKeywords: "bingkai optik asetat retro, pengeluar kacamata asetat tersuai, bingkai optik premium borong, cermin mata asetat label peribadi, kilang cermin mata OEM China, bingkai optik boleh suai borong, pengeluaran kacamata pereka bebas, pembekal bingkai asetat tersuai"
+seoTitle: "Pengilang bingkai optik bulat asetat tersuai | KAO-326"
+seoDescription: "Bingkai optik bulat kecil daripada asetat Mazzucchelli dengan hadapan hijau kebiruan dan tangkai tortois. Sesuaikan kontras dua nada untuk label peribadi; 300 pasang/model."
+seoKeywords: "bingkai optik bulat asetat, bingkai cermin mata asetat Mazzucchelli, pengilang bingkai asetat tersuai, bingkai bulat label peribadi OEM, bingkai asetat hijau kebiruan dan tortois, kilang cermin mata asetat, pembangunan warna bingkai asetat"
 ---
 
 ## Ciri-ciri Utama

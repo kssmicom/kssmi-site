@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Cermin Mata Hitam Asetat Fesyen Trendi KAS-312 | Rakan Pengeluaran"
-seoDescription: "Tingkatkan portfolio kacamata label peribadi anda dengan cermin mata hitam asetat trendi KAS-312. Bahan Mazzucchelli premium, MOQ 300, dan penyesuaian OEM/ODM penuh."
-seoKeywords: "pengeluar cermin mata asetat, kacamata fesyen tersuai, kilang bingkai asetat China, pereka kacamata bebas, pembekal cermin mata hitam borong, kacamata asetat boleh suai, pengeluaran cermin mata hitam OEM ODM, kilang kacamata premium China"
+seoTitle: "Pengilang cermin mata hitam asetat wayfarer bergaya menonjol tersuai | KAS-312"
+seoDescription: "Cermin mata hitam wayfarer asetat dengan bingkai tebal daripada asetat Mazzucchelli, JIMEI atau JINYU. Nisbah hadapan boleh disesuaikan untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam asetat wayfarer bergaya menonjol, cermin mata hitam asetat bingkai tebal tersuai, cermin mata hitam asetat Mazzucchelli OEM, kilang cermin mata hitam wayfarer label peribadi, pembangunan cermin mata hitam asetat OEM ODM, pengeluar cermin mata asetat tersuai, pembekal cermin mata hitam wayfarer asetat"
 ---
 
 ## Ciri-ciri Utama

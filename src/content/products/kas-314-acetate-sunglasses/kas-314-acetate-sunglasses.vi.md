@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat thời trang xu hướng KAS-314 | Đối tác sản xuất"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với kính mát axetat KAS-314 có thể tùy chỉnh. Cấu trúc Mazzucchelli cao cấp với MOQ 300 và hỗ trợ OEM/ODM đầy đủ."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mát OEM tùy chỉnh, kính mắt thương hiệu riêng xa xỉ, gọng kính axetat bán buôn, xưởng kính mắt Trung Quốc, nhà cung cấp kính mát cao cấp, sản xuất kính mắt tùy chỉnh, nhà sản xuất kính mắt Trung Quốc"
+seoTitle: "Nhà sản xuất OEM kính mát aviator axetat theo yêu cầu | KAS-314"
+seoDescription: "Kính mát aviator bản rộng có cầu đôi bằng axetat Mazzucchelli. Phát triển thanh trên và tông tròng theo nhãn riêng của bạn; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát aviator axetat, kính mát cầu đôi theo yêu cầu OEM, kính mát aviator axetat Mazzucchelli, xưởng kính mát aviator nhãn riêng, phát triển kính mát aviator OEM ODM, nhà sản xuất kính axetat theo yêu cầu, điều chỉnh thiết kế kính mát axetat"
 ---
 
 ## Đặc điểm

@@ -95,9 +95,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát Axetat cao cấp thời trang KAS-102 | Nhà máy tùy chỉnh"
-seoDescription: "Hợp tác với nhà sản xuất Trung Quốc hàng đầu cho kính mát axetat táo bạo KAS-102. Tùy chỉnh OEM/ODM đầy đủ với MOQ 300 cái cho các thương hiệu kính thời trang."
-seoKeywords: "nhà sản xuất kính mát axetat, kính axetat có thể tùy chỉnh, kính mát nhãn hiệu riêng, nhà máy kính axetat Trung Quốc, nhà cung cấp kính thời trang cao cấp"
+seoTitle: "Nhà sản xuất OEM kính mát chữ nhật axetat theo yêu cầu | KAS-102"
+seoDescription: "Kính mát chữ nhật dày bằng axetat với đường viền trên thẳng, tròng AC hoặc nylon. Phát triển kích thước nhãn riêng và tông màu tròng trên mẫu này; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát chữ nhật axetat, kính mát axetat Mazzucchelli OEM, xưởng kính mát chữ nhật theo yêu cầu, kính mát axetat viền trên thẳng, nhà cung cấp kính mát chữ nhật nhãn riêng, phát triển ODM kính mát chữ nhật dày, phát triển OEM ODM kính axetat"
 ---
 
 ## Đặc điểm

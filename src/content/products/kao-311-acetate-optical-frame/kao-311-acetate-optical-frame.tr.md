@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-311 Retro Lüks Asetat Optik Çerçeve | Özel Üretici"
-seoDescription: "KAO-311 retro lüks asetat optik çerçevelerle özel marka portföyünüzü yükseltin. Mazzucchelli asetat ve 4+3 barrel menteşeler. 300 MOQ OEM."
-seoKeywords: "asetat optik çerçeve üreticisi, özel OEM gözlük, lüks özel marka çerçeveler, ısmarlama asetat optik gözlükler, Çin gözlük fabrikası, premium gözlük tedarikçisi, toptan asetat çerçeveler, Çin optik üretimi"
+seoTitle: "Özel Kedi Gözü Asetat Optik Çerçeve Üreticisi | KAO-311"
+seoDescription: "Mazzucchelli asetat kedi gözü optik çerçeveler, yükseltilmiş dış kaş hattıyla. OEM/ODM için renkleri ve genişlikleri uyarlayın; 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeveler, kedi gözü asetat gözlük çerçeveleri, özel kedi gözü çerçeve üreticisi, özel etiket asetat çerçeve ODM, asetat gözlük fabrikası, OEM kedi gözü optik çerçeve tedarikçisi, kedi gözü çerçeve renk geliştirme"
 ---
 
 ## Özellikler

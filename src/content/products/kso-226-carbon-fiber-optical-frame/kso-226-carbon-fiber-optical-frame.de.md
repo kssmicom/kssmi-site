@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-226 Luxus-Kohlefaser-Brillenfassung | OEM-Hersteller"
-seoDescription: "Beziehen Sie KSO-226 Luxus-Kohlefaser-Brillenfassungen mit einzigartiger Mahagoni-Maserung von einem führenden chinesischen Hersteller. Skalierbare OEM/ODM-Anpassung mit 200 MOQ."
-seoKeywords: "Kohlefaser-Brillenfassungen Hersteller, KSO-226 maßgeschneiderte Kohlefaser-Brillen, Großhandel Brillenfassungen China, Eigenmarken Kohlefaser-Brillen, Luxusbrillen OEM-Lieferant, Mahagoni-Maserung Kohlefaser-Fassungen, B2B Brillenfassungs-Fabrik, maßgeschneiderte Kohlefaser-Brillen ODM"
+seoTitle: "Fabrik für OEM quadratische Brillenfassungen aus Carbonfaser | KSO-226"
+seoDescription: "Quadratische Brillenfassungen aus Carbonfaser mit abgerundeten Ecken und Titanbügeln; Mahagoni-Finish, Muster und Passform für ODM, mindestens 200 Paar/Modell."
+seoKeywords: "quadratische Brillenfassungen aus Carbonfaser, Hersteller quadratischer Brillenfassungen aus Carbonfaser, Brillenfassungen aus Carbonfaser mit Mahagoni-Maserung, quadratische optische Fassungen mit Titanbügeln, quadratische Brillenfassungen als Private Label, Entwicklung von Carbonfaser-Fassungen OEM ODM, quadratische Fassungen mit abgerundeten Ecken nach Maß"
 ---
 
 ## Eigenschaften

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-321 Occhiali da Sole in Acetato Classici e di Moda | Partner di Produzione"
-seoDescription: "Eleva il tuo portafoglio private label con gli occhiali da sole in acetato KAS-321 personalizzabili. Materiali premium Mazzucchelli e MOQ di 300 per marchi globali."
-seoKeywords: "produttore occhiali da sole acetato, occhiali da sole personalizzati OEM, occhiali private label lusso, ingrosso montature acetato Mazzucchelli, fabbrica occhiali Cina, produzione occhiali su misura, fornitore occhiali da sole unisex premium, produzione occhiali acetato Cina"
+seoTitle: "Fabbrica OEM di occhiali da sole quadrati in acetato private label | KAS-321"
+seoDescription: "Occhiali da sole quadrati in acetato Mazzucchelli con bordo superiore dritto e ponte largo, adattati a lavorazioni private label OEM/ODM. Produzione da 300 paia/modello."
+seoKeywords: "fabbrica di occhiali da sole quadrati in acetato, occhiali da sole in acetato Mazzucchelli su misura, produttore di occhiali da sole private label, occhiali quadrati in acetato OEM ODM, produzione private label di occhiali da sole quadrati, sviluppo di occhiali da sole in acetato su misura, occhiali da sole quadrati Mazzucchelli OEM"
 ---
 
 ## Caratteristiche

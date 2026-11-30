@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Gentian Karbon Mewah KSO-033 | Pembekal Borong"
-seoDescription: "Bingkai optik gentian karbon mewah KSO-033 dengan batang titanium untuk jenama kacamata. Pengilangan OEM/ODM berprestasi tinggi dengan 200 MOQ dan ketepatan CNC."
-seoKeywords: "pengeluar bingkai optik gentian karbon, kacamata titanium tersuai China, borong bingkai optik mewah, bingkai gentian karbon label peribadi, kilang kacamata OEM, pengeluar bingkai optik CNC, pembekal kacamata kualiti eksport, OEM kacamata profesional"
+seoTitle: "Kilang Bingkai Optik Bulat Nipis Gentian Karbon OEM | KSO-033"
+seoDescription: "Bingkai optik bulat nipis daripada gentian karbon dengan tangkai titanium. Penyesuaian ODM bingkai dan kemasan menyokong pengeluaran label peribadi; minimum 200 pasang/model."
+seoKeywords: "bingkai bulat nipis gentian karbon, pengeluar bingkai optik gentian karbon, bingkai nipis tersuai, bingkai optik label peribadi, pembangunan cermin mata gentian karbon ODM, kilang bingkai cermin mata OEM, bingkai gentian karbon tangkai titanium"
 ---
 
 ## Ciri-ciri Utama

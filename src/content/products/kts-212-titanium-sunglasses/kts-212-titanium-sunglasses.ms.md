@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Kacamata Hitam Titanium Mewah Unik | Rakan Pengeluaran"
-seoDescription: "Tingkatkan jenama kacamata anda dengan kacamata hitam titanium premium KTS-212. Menampilkan engsel tong 2+1 yang tahan lama dan kanta nilon dengan sokongan penuh OEM/ODM 300 MOQ."
-seoKeywords: "pengilang kacamata hitam titanium, pembekal kacamata OEM tersuai, pemborong bingkai titanium mewah, kilang kacamata titanium China, kacamata hitam mewah boleh suai, pengeluaran kacamata premium China, kacamata hitam pereka tempahan OEM, kacamata titanium label peribadi"
+seoTitle: "Pengilang cermin mata hitam titanium satu bahagian tersuai | KTS-212"
+seoDescription: "Cermin mata hitam dengan tangkai titanium dan kanta nilon perisai melengkung satu keping. Bangunkan kontur perisai dan tona kanta melalui ODM; minimum 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam titanium, cermin mata hitam satu bahagian tersuai, cermin mata hitam titanium label peribadi, pengilang cermin mata hitam satu bahagian ODM, kilang cermin mata hitam titanium OEM, pembangunan cermin mata hitam titanium tersuai, pembekal cermin mata hitam titanium"
 ---
 
 ## Ciri-ciri Utama

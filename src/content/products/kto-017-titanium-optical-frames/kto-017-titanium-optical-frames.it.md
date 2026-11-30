@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montature Ottiche in Titanio di Lusso KTO-017 | Produttore su Misura"
-seoDescription: "Le montature ottiche in titanio premium KTO-017 offrono durata di grado aerospaziale e comfort leggero. Collabora con noi per una personalizzazione OEM/ODM completa con un MOQ di 300 pz."
-seoKeywords: "produttore montature ottiche titanio, montature ottiche OEM personalizzate, occhiali luxury private label, fornitore montature titanio su misura, fabbrica occhiali titanio cinese, OEM montature ottiche premium, occhiali titanio personalizzabili, partner produzione occhiali Cina"
+seoTitle: "Produttore di montature ottiche tonde in titanio su misura OEM | KTO-017"
+seoDescription: "Montature ottiche tonde in titanio con frontale sottile; definisci profilo del frontale, calzata e colori per la produzione private label; minimo 300 paia/modello."
+seoKeywords: "montature ottiche tonde in titanio, produttore di montature ottiche in titanio su misura, montature ottiche in titanio a marchio privato, fornitore di montature sottili in titanio, sviluppo di montature ottiche OEM ODM, produttore di occhiali su misura, fabbrica di montature ottiche interamente in titanio"
 ---
 
 ## Caratteristiche

@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Occhiali da Sole Rimless in Metallo KRS-208 | Fornitore all'Ingrosso"
-seoDescription: "Collabora con un produttore cinese leader per gli occhiali da sole rimless KRS-208. Offriamo personalizzazione OEM/ODM premium e MOQ di 300 pz per brand B2B globali."
-seoKeywords: "produttore occhiali da sole rimless, occhiali da sole in metallo custom OEM, occhiali rimless all'ingrosso Cina, fabbrica occhiali lusso, montature in metallo private label, fornitore occhiali ODM, occhiali rimless qualità export, produttore occhiali B2B"
+seoTitle: "Produttore OEM/ODM di occhiali da sole in metallo senza montatura su misura | KRS-208"
+seoDescription: "Occhiali da sole rettangolari morbidi senza montatura in metallo premium con lenti in nylon, ODM private label con sfumature lenti dedicate, minimo 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole senza montatura in metallo, occhiali da sole in metallo personalizzati OEM, produttore di occhiali da sole private label, fornitore ODM di occhiali senza montatura, produttore di occhiali da sole con lenti in nylon, sviluppo di lenti sfumate, fabbrica di occhiali da sole personalizzati"
 ---
 
 ## Caratteristiche

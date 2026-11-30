@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol em Acetato Retro Elegantes KAS-309 | Fabricante sob Medida"
-seoDescription: "Seja parceiro de um fabricante líder de óculos de sol em acetato premium KAS-309. Armações Mazzucchelli de alta qualidade com 300 MOQ e suporte OEM/ODM completo."
-seoKeywords: "fabricante de óculos de sol em acetato, produção de óculos personalizados China, óculos de sol atacado KAS-309, armações de acetato Mazzucchelli premium, óculos de sol private label OEM, fábrica de óculos sob medida, fornecedor de óculos de sol China, óculos de acetato personalizáveis"
+seoTitle: "Fábrica OEM de óculos de sol gatinho de acetato Mazzucchelli | KAS-309"
+seoDescription: "Óculos de sol gatinho angulares em acetato Mazzucchelli, fabricados em marca própria com linha superior elevada e cantos externos pontiagudos, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol gatinho de acetato, óculos de sol gatinho personalizados OEM, fábrica de óculos de sol de acetato Mazzucchelli, óculos de sol gatinho de marca própria, fornecedor de óculos de sol gatinho angulares de acetato, desenvolvimento de óculos de sol gatinho ODM, fabricante de óculos de sol de acetato personalizados"
 ---
 
 ## Características

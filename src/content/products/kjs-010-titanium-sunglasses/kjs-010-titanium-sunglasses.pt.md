@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-010 Óculos de Sol de Titânio de Luxo | Fornecedor Atacadista Personalizado"
-seoDescription: "Melhore o seu portfólio de luxo com os nossos óculos de sol de titânio premium. Oferecemos fabricação OEM/ODM sob medida com um MOQ flexível de 300 para marcas B2B globais."
-seoKeywords: "fabricante de óculos de sol de titânio, óculos OEM personalizados, óculos de sol de luxo de marca privada, armações de titânio no atacado, fábrica chinesa de óculos sob medida, fornecedor de óculos de sol premium, produção de óculos de sol personalizáveis, fabricação de óculos de luxo na China"
+seoTitle: "Fábrica OEM de Óculos de Sol Titânio Sem Armação Geométricos sob medida | KJS-010"
+seoDescription: "Óculos de sol sem armação em titânio com lentes angulares em azul ou violeta degradê; adaptamos geometria e combinação de cores para marca própria, mínimo 300 pares/modelo."
+seoKeywords: "óculos de sol de titânio sem armação, fabricante de óculos de sol geométricos sem armação, fábrica OEM de óculos de sol sem armação personalizados, desenvolvimento do design das lentes de óculos de sol sem armação, fornecedor de óculos de sol sem armação com lentes de nylon, fornecimento de armações de titânio sem aro, fabrico OEM de óculos sem armação"
 ---
 
 ## Características

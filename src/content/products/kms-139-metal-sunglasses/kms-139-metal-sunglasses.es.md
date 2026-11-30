@@ -52,9 +52,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Metal de Lujo KMS-139 | Fabricante a Medida"
-seoDescription: "Eleve su marca con las gafas de sol de metal de lujo KMS-139. Con marcos de grado aeroespacial y bisagras de barril 2+1. MOQ de 300 con soporte completo de personalización OEM/ODM."
-seoKeywords: "fabricante de gafas de sol de metal, gafas de lujo personalizadas OEM, fábrica de gafas de grado aeroespacial, gafas de metal de marca propia, socio de producción de gafas en China, proveedor de gafas de moda a medida, diseñador de marcos de metal de alta gama, venta al por mayor de gafas de metal personalizables"
+seoTitle: "Fabricante de gafas de sol cuadradas redondeadas de metal a medida | KMS-139"
+seoDescription: "Gafas de sol cuadradas redondeadas de metal con puente torsionado y lentes de nailon; el frontal y el acabado iónico se adaptan a su marca. 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol, fabricante de gafas de sol personalizadas, fabricante de gafas de sol de marca propia, gafas de sol de metal personalizadas, fábrica de gafas de sol cuadradas redondeadas, fabricación de gafas OEM/ODM, fabricante de gafas personalizadas"
 ---
 
 ## Características

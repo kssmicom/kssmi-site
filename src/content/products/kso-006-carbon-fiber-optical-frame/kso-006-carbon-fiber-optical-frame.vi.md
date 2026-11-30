@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gọng kính cận sợi carbon xa xỉ KSO-006 | Nhà sản xuất OEM & ODM"
-seoDescription: "Gọng kính cận sợi carbon xa xỉ KSO-006 với càng kính kim loại cao cấp. Nhà sản xuất kính mắt OEM/ODM hàng đầu Trung Quốc cho các đơn hàng 200 MOQ toàn cầu."
-seoKeywords: "nhà sản xuất gọng kính sợi carbon, kính mắt tùy chỉnh OEM Trung Quốc, gọng kính sợi carbon nhãn hiệu riêng, nhà máy gọng kính xa xỉ, bán buôn kính sợi carbon, gọng kính chất lượng xuất khẩu, dịch vụ kính mắt OEM ODM Trung Quốc, nhà cung cấp gọng kính B2B"
+seoTitle: "Nhà máy gọng kính cận tròn sợi carbon nhãn hiệu riêng | KSO-006"
+seoDescription: "Gọng kính cận tròn sợi carbon màu mun với càng kim loại xanh dương; lớp hoàn thiện, tông màu và độ vừa vặn được phát triển cho chương trình ODM từ 200 cặp/mẫu."
+seoKeywords: "gọng kính cận sợi carbon theo yêu cầu, nhà sản xuất gọng kính tròn sợi carbon, nhà máy kính càng kim loại xanh dương, gọng kính sợi carbon nhãn hiệu riêng, nhà cung cấp gọng kính càng kim loại, gọng kính sợi carbon OEM/ODM, gọng kính cận tròn theo yêu cầu"
 ---
 
 ## Đặc điểm

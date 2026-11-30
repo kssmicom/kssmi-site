@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-311 Lunettes de Soleil Unisexe Classiques en Acétate | Fabricant sur Mesure"
-seoDescription: "Associez-vous à un fabricant de premier plan pour les lunettes de soleil en acétate KAS-311. Montures Mazzucchelli et charnières à 4+3 barillets. Support OEM/ODM complet avec un MOQ de 300."
-seoKeywords: "fabricant lunettes de soleil acétate, lunettes unisexe personnalisées, montures acétate Mazzucchelli, usine lunettes Chine, vente en gros lunettes soleil acétate, lunettes de marque propre luxe, production lunettes soleil sur mesure, fournisseur lunettes premium"
+seoTitle: "Usine de lunettes de soleil carrées œil-de-chat en acétate sur mesure | KAS-311"
+seoDescription: "Lunettes de soleil carrées œil-de-chat en acétate Mazzucchelli, produites sous votre marque avec bord supérieur large et plat et verres carrés ; 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil carrées œil-de-chat en acétate, lunettes de soleil carrées œil-de-chat personnalisées OEM, fournisseur de lunettes de soleil en acétate Mazzucchelli, lunettes de soleil œil-de-chat de marque propre, fournisseur de lunettes de soleil en acétate à dessus droit, développement de lunettes de soleil en acétate ODM, fabricant de lunettes de soleil en acétate personnalisées"
 ---
 
 ## Caractéristiques

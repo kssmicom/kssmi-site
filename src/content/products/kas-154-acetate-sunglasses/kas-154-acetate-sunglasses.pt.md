@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol KAS-154 de Acetato Clássico de Luxo | Parceiro de Produção"
-seoDescription: "Eleve o seu portfólio de marca própria com os óculos de sol de acetato personalizáveis KAS-154. Material Mazzucchelli premium, dobradiças de 4+3 rebites, MOQ 300. Suporte OEM/ODM."
-seoKeywords: "fabricante de óculos de sol de acetato, óculos de sol OEM personalizados, óculos de marca própria de luxo, fábrica de óculos de acetato na China, produção de óculos de sol sob medida, fornecedor de óculos premium na China, óculos unissex personalizáveis, fabricante de óculos boutique"
+seoTitle: "Fabricante OEM de óculos de sol redondos de acetato Mazzucchelli | KAS-154"
+seoDescription: "Óculos de sol redondos em acetato Mazzucchelli, produzidos sob a sua marca própria com frente redonda clássica e hastes em acetato, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol redondos de acetato, óculos de sol redondos de acetato personalizados OEM, óculos de sol redondos de marca própria, fábrica de óculos de sol de acetato Mazzucchelli, óculos de sol redondos clássicos de acetato, desenvolvimento da conceção de óculos de sol de acetato, fornecedor de óculos de sol personalizados"
 ---
 
 ## Características

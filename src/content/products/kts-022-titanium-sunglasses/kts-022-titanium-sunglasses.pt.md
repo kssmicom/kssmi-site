@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-022 Óculos de Sol de Luxo em Titânio | Fabricante Sob Medida"
-seoDescription: "Eleve sua marca com os óculos de sol em titânio personalizáveis KTS-022. Com dobradiças de barril 2+1 e lentes de nylon com MOQ de 300 para parceiros de marca própria."
-seoKeywords: "fabricante de óculos de sol em titânio, óculos de sol OEM personalizados, eyewear de luxo marca própria, fábrica chinesa de óculos de titânio, óculos de sol com lentes de nylon personalizáveis, parceiro de produção de eyewear premium, armações de titânio atacado China, óculos de sol de designer personalizados OEM"
+seoTitle: "Fabricante de Óculos de Sol Quadrados de Cantos Arredondados em Titânio sob medida | KTS-022"
+seoDescription: "Óculos de sol quadrados em titânio, com aro e haste leves e finos, conduzidos em desenvolvimento ODM com seleção de lentes de nylon; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol em titânio, óculos de sol quadrados em titânio sob medida, óculos de sol em titânio marca própria, fábrica OEM de óculos de sol em titânio, produção ODM de óculos em titânio, óculos de sol quadrados em titânio personalizados, fabricante de óculos em titânio"
 ---
 
 ## Características

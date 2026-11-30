@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-024 Luxury Custom Metal Sunglasses | Bespoke Manufacturer"
-seoDescription: "Looking for bespoke luxury eyewear? Partner with our premium custom factory for sleek metal sunglasses featuring advanced ion plating. OEM/ODM at 300 MOQ."
-seoKeywords: "luxury metal sunglasses manufacturer, custom OEM eyewear China, bespoke metal frames factory, private label sunglasses supplier, wholesale boutique eyewear production, Chinese custom sunglasses manufacturer, premium metal eyewear OEM"
+seoTitle: "Private Label Rimless Metal Sunglasses OEM Factory | KJS-024"
+seoDescription: "Rimless metal sunglasses with sculpted gold-tone temples, developed through ODM for private label lines that want a sculptural sun design, 300 pairs/model."
+seoKeywords: "rimless metal sunglasses manufacturer, custom rimless sunglasses OEM, private label metal sunglasses factory, rimless sunglasses supplier, metal sunglasses design development, sculpted temple sunglasses OEM, custom metal sunglasses factory"
 ---
 
 ## Technical Features

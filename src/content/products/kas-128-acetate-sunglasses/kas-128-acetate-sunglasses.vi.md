@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-128 Kính mát Axetat sang trọng táo bạo | Nhà máy tùy chỉnh"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát axetat unisex táo bạo KAS-128. Sử dụng axetat Mazzucchelli và MOQ 300 cái. Tùy chỉnh OEM/ODM toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat cao cấp, kính mắt OEM tùy chỉnh KAS-128, kính mát nhãn hiệu riêng sang trọng, gọng kính axetat bán sỉ Trung Quốc, sản xuất kính mắt thời trang theo yêu cầu, nhà cung cấp axetat Mazzucchelli, nhà máy kính mắt Trung Quốc OEM, kính mát unisex có thể tùy chỉnh"
+seoTitle: "Nhà sản xuất kính mát axetat chữ nhật vát cạnh theo yêu cầu | KAS-128"
+seoDescription: "Kính mát chữ nhật vát cạnh bằng axetat Mazzucchelli với gọng dày; màu gọng được phối với tông tròng nylon theo ODM. 300 cặp/mẫu."
+seoKeywords: "kính mát axetat Mazzucchelli, kính mát axetat chữ nhật vát cạnh, nhà sản xuất kính mát axetat chữ nhật ấn tượng, xưởng kính mát axetat theo yêu cầu, kính mát axetat nhãn hiệu riêng ODM, phối màu axetat và tròng nylon, phát triển ODM kính mát axetat"
 ---
 
 ## Đặc điểm

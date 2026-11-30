@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-131 Sportif Lüks Asetat Güneş Gözlüğü | Üretim Ortağı"
-seoDescription: "Sportif lüks asetat güneş gözlükleri için lider bir özel üretici ile ortak olun. 300 MOQ ve tam OEM/ODM desteği ile yüksek kaliteli Mazzucchelli çerçeveler."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel gözlük üreticisi, lüks özel markalı gözlük, Çin asetat çerçeve fabrikası, tasarımcı gözlük toptan, sipariş üzerine güneş gözlüğü üretimi, Çin gözlük tedarikçisi"
+seoTitle: "Özel Cesur Dikdörtgen Asetat Güneş Gözlüğü Üreticisi | KAS-131"
+seoDescription: "Cesur dikdörtgen Mazzucchelli asetat güneş gözlükleri, özel etiket geliştirme için naylon lens seçimi ve 300 çift/model minimumla üretilir."
+seoKeywords: "asetat güneş gözlüğü üreticisi, özel dikdörtgen güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü, özel etiket güneş gözlüğü üreticisi, OEM asetat güneş gözlüğü fabrikası, dikdörtgen asetat güneş gözlüğü tedarikçisi, özel güneş gözlüğü geliştirme"
 ---
 
 ## Özellikler

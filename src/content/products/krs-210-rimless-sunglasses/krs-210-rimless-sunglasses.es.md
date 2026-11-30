@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol KRS-210 de Lujo Rimless en Metal | Proveedor Mayorista"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol KRS-210 de metal rimless personalizables. Servicio OEM/ODM completo, óptica de nylon premium y MOQ bajo de 300 unidades por modelo."
-seoKeywords: "fabricante gafas sol metal rimless, gafas rimless al por mayor, producción gafas personalizadas, fábrica gafas China, gafas lujo marca propia, proveedor monturas metal a medida, gafas sol rimless OEM, producción gafas China"
+seoTitle: "Fábrica de Gafas de Sol de Metal Cuadradas sin Montura Marca Privada | KRS-210"
+seoDescription: "Gafas de sol cuadradas sin montura, varillas metálicas finas y lentes de nailon degradadas; desarrollamos tinte y calce para su marca privada, 300 pares/modelo."
+seoKeywords: "gafas de sol cuadradas sin montura a medida, fábrica de gafas de sol cuadradas metálicas, gafas de sol cuadradas de marca privada, gafas con varillas metálicas finas, gafas de sol con lentes de nailon degradadas, fabricante de gafas de sol OEM ODM, proveedor de gafas de sol cuadradas metálicas a medida"
 ---
 
 ## Características

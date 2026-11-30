@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính Mát Titan Xa Xỉ KJS-005 | Nhà Cung Cấp Sỉ OEM/ODM"
-seoDescription: "Nâng tầm bộ sưu tập nhãn hiệu riêng của bạn với kính râm titan cao cấp dùng trong hàng không vũ trụ của chúng tôi. Chúng tôi cung cấp khả năng tùy chỉnh OEM/ODM toàn diện với MOQ thấp là 300."
-seoKeywords: "nhà sản xuất kính mát titan, kính mắt xa xỉ oem tùy chỉnh, gọng titan bán buôn, nhà máy kính mắt cao cấp trung quốc, nhà cung cấp kính mát theo yêu cầu, kính mát nhãn hiệu riêng, kính mắt titan có thể tùy chỉnh"
+seoTitle: "Xưởng OEM kính mát titan mắt mèo mảnh theo yêu cầu | KJS-005"
+seoDescription: "Gọng mắt mèo mảnh bằng titan với càng đồng bộ, có thể điều chỉnh cho dòng nhãn riêng qua sản xuất OEM và ODM từ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, nhà cung cấp kính mát mắt mèo mảnh, nhà máy kính mắt titan tùy chỉnh, kính mát mắt mèo nhãn riêng, nhà sản xuất kính mát OEM/ODM, kính mát có gọng hoàn toàn bằng titan, nhà sản xuất kính mát kim loại cao cấp"
 ---
 
 ## Đặc điểm

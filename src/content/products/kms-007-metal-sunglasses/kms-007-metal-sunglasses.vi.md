@@ -44,9 +44,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát kim loại Hybrid KMS-007 | Nhà sản xuất theo yêu cầu"
-seoDescription: "Nâng tầm danh mục nhãn hiệu riêng của bạn với kính mát kim loại hybrid có thể tùy chỉnh. Lớp hoàn thiện axetat chất lượng cao, bản lề lò xo và MOQ 300 cho các thương hiệu cao cấp."
-seoKeywords: "nhà sản xuất kính mát kim loại hybrid, sản xuất kính mắt tùy chỉnh Trung Quốc, kính mát nhãn hiệu riêng xa xỉ, nhà cung cấp kính mát kim loại bán sỉ, gọng kính kim loại axetat theo yêu cầu, kính mát tùy chỉnh OEM, nhà máy kính mắt cao cấp Trung Quốc, kính mát kim loại cao cấp"
+seoTitle: "Nhà máy OEM kính mát tròn axetat nhãn hiệu riêng | KMS-007"
+seoDescription: "Kính mát tròn axetat với càng kim loại mảnh và tròng AC hoặc nylon; 300 cặp/mẫu, màu sắc và độ vừa được phát triển cho thương hiệu của bạn."
+seoKeywords: "nhà sản xuất kính mát tròn axetat theo yêu cầu, kính mát axetat càng kim loại, nhà máy kính mát nhãn hiệu riêng, nhà cung cấp kính mát OEM/ODM, nhà sản xuất kính mát tròng AC, kính mát axetat theo yêu cầu, kính mát tròn axetat trắng"
 ---
 
 ## Đặc điểm

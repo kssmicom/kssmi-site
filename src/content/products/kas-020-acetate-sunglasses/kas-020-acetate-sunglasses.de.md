@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-020 Einzigartige Luxus-Acetat-Sonnenbrille | Produktionspartner"
-seoDescription: "Erweitern Sie Ihr Private-Label-Portfolio mit der anpassbaren Acetat-Sonnenbrille KAS-020. Mit hochwertigen Mazzucchelli-Rahmen und 300 MOQ für Luxus-Brillenmarken."
-seoKeywords: "Acetat-Sonnenbrillen-Hersteller, individuelles Luxusbrillen-OEM, Premium-Mazzucchelli-Rahmen, Großhandel Unisex-Sonnenbrillen, China Brillen-Produktionsstätte, anpassbare Modebrillen, maßgeschneiderter Acetat-Brillenlieferant, Private-Label-Sonnenbrillen China"
+seoTitle: "Hersteller quadratischer Acetat-Sonnenbrillen für Private Label | KAS-020"
+seoDescription: "Eckige Mazzucchelli-Acetat-Sonnenbrillen mit kompakter Front und Nylongläsern. Passen Sie Maße und Gläserton für ein OEM-Projekt an; 300 Paar/Modell."
+seoKeywords: "Hersteller von eckigen Mazzucchelli-Acetat-Sonnenbrillen, eckige Acetat-Sonnenbrillen nach Maß, OEM-Fabrik für eckige Sonnenbrillen, eckige Acetat-Sonnenbrillen für Private Label, Lieferant kompakter Acetat-Sonnenbrillen, ODM-Entwicklung eckiger Sonnenbrillen, Hersteller von Private-Label-Acetat-Sonnenbrillen"
 ---
 
 ## Eigenschaften

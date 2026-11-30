@@ -53,9 +53,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-120 Luxury Double Bridge Metal Sunglasses | Custom Factory"
-seoDescription: "Partner with a custom manufacturer for KMS-120 luxury metal sunglasses. Features a double bridge design and 300 MOQ. Full OEM/ODM customization supported."
-seoKeywords: "metal sunglasses manufacturer, custom sunglasses OEM, eyewear factory China, Chinese sunglasses supplier, luxury eyewear brands, private label metal frames, customizable double bridge sunglasses, bespoke eyewear production"
+seoTitle: "Custom Double-Bridge Square Metal Sunglasses Factory | KMS-120"
+seoDescription: "Double-bridge square metal sunglasses. Adapt the upper bar and temple fit for private label production; MOQ 300 pairs/model."
+seoKeywords: "square double bridge metal sunglasses, custom metal sunglasses manufacturer, double bridge sunglasses OEM, private label metal sunglasses, square metal sunglasses factory, OEM ODM sunglasses development, metal sunglasses supplier"
 ---
 
 ## Technical Features

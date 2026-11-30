@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-020 Óculos de Sol Luxo em Acetato e Titânio | Fabricante OEM"
-seoDescription: "Eleve sua marca com óculos de sol premium de acetato e titânio aeroespacial. Oferecemos personalização OEM/ODM completa e lentes de nylon com baixo MOQ de 300."
-seoKeywords: "fabricante de óculos de sol de acetato e titânio, óculos de luxo personalizados OEM, óculos de sol de titânio de marca própria, fornecedor atacadista de armações premium, fábrica chinesa de óculos personalizados, produção de óculos de sol sob medida, OEM de óculos para casas de moda de luxo"
+seoTitle: "Fabricante OEM de óculos de sol oversize acetato e titânio | KJS-020"
+seoDescription: "Óculos de sol oversize quadrados em acetato com hastes de titânio, prontos para adaptar largura do aro e ajuste à sua marca. OEM/ODM a partir de 300 pares/modelo."
+seoKeywords: "óculos de sol oversize quadrados de acetato, fabricante de óculos de sol oversize personalizados, óculos de sol acetato titânio OEM, óculos de sol oversize marca própria, fábrica de óculos de sol oversize, produção OEM ODM de óculos de sol oversize, fornecedor de óculos de sol de acetato de luxo"
 ---
 
 ## Características

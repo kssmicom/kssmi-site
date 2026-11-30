@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Armações luxo acetato transparente | Fornecedor à medida"
-seoDescription: "Armações de acetato Mazzucchelli acabadas à mão com dobradiças de 5 segmentos. Medidas e logos metálicos via OEM/ODM; 300 pares/modelo."
-seoKeywords: "fabricante de armações ópticas de luxo de acetato transparente, armações OEM de acetato Mazzucchelli acabadas à mão, óculos ópticos com logotipo metálico personalizado, fornecedor de armações ópticas de acetato na China, armações de marca própria para casas de moda, armações ópticas com dobradiças articuladas no atacado, armações ópticas ODM com medidas personalizadas, armações ópticas sob medida para redes varejistas"
+seoTitle: "Fabricante de armações ópticas flat-top de acetato sob medida | KAO-015"
+seoDescription: "Armações ópticas retangulares flat-top em acetato Mazzucchelli. Personalize o contraste entre frente e hastes para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato sob medida, armações de acetato flat-top, armações retangulares OEM, óculos de acetato de marca própria, armações de acetato Mazzucchelli, fabricante de óculos sob medida, armações ópticas OEM ODM"
 ---
 
 ## Características

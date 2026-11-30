@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Bingkai Optik Logam Mewah KMO-234 | Pengeluar Kacamata Tersuai"
-seoDescription: "Tingkatkan portfolio label peribadi anda dengan bingkai optik logam mewah KMO-234. Kemasan saduran ion premium dengan engsel 2+1. MOQ 300 dengan OEM/ODM penuh."
-seoKeywords: "bingkai optik logam, pengeluar kacamata OEM, kilang bingkai optik China, pereka fesyen mewah, borong kacamata label peribadi, bingkai logam boleh suai, rakan pengeluaran kacamata, bingkai optik tempahan"
+seoTitle: "Pengeluar Bingkai Optik Logam Browline Tersuai | KMO-234"
+seoDescription: "Bingkai optik logam browline dengan bar atas yang jelas dan kemasan saduran ion separa matte. Sesuaikan kemasan dan dimensi untuk projek OEM; bermula 300 pasang/model."
+seoKeywords: "bingkai optik logam browline, pengeluar bingkai browline tersuai, bingkai optik label peribadi, bingkai optik OEM ODM, pembekal bingkai logam separa matte, pengeluar cermin mata tersuai, kilang bingkai optik logam"
 ---
 
 ## Ciri-ciri Utama

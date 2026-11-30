@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-015 Monturas lujo acetato transparente | Proveedor a medida"
-seoDescription: "Monturas de acetato Mazzucchelli acabadas a mano con bisagras de 5 segmentos. Medidas y logos metálicos OEM/ODM; desde 300 pares/modelo."
-seoKeywords: "fabricante de monturas ópticas de lujo de acetato transparente, monturas OEM de acetato Mazzucchelli acabadas a mano, gafas ópticas con logotipo metálico personalizado, proveedor de monturas ópticas de acetato en China, monturas de marca privada para casas de moda, monturas ópticas con bisagras articuladas al por mayor, monturas ópticas ODM con medidas personalizadas, monturas ópticas a medida para cadenas de tiendas"
+seoTitle: "Fabricante de monturas ópticas flat-top de acetato a medida | KAO-015"
+seoDescription: "Monturas ópticas rectangulares flat-top de acetato Mazzucchelli. Personaliza el contraste entre frontal y varillas para marca propia; 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de acetato a medida, monturas de acetato flat-top, monturas rectangulares OEM, gafas de acetato de marca propia, monturas de acetato Mazzucchelli, fabricante de gafas a medida, monturas ópticas OEM ODM"
 ---
 
 ## Características

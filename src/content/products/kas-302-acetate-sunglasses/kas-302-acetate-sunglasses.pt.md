@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Óculos de Sol Unissex Ousados em Acetato | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com os óculos de sol unissex ousados em acetato KAS-302. Material Mazzucchelli premium e personalização OEM/ODM com MOQ de 300."
-seoKeywords: "óculos de sol em acetato, óculos de sol unissex, fabricante de óculos, fábrica de óculos na China, marcas de moda de luxo, óculos de marca própria, produção de óculos personalizada, fornecedor de óculos OEM"
+seoTitle: "Fábrica OEM de óculos de sol ovais de design marcante em acetato Mazzucchelli | KAS-302"
+seoDescription: "Óculos de sol ovais de design marcante com borda superior elevada em acetato Mazzucchelli. Ajuste o caimento unissex e o tom das lentes de nylon para marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol de acetato ovais sob medida, óculos de sol de acetato unissex OEM ODM, óculos de sol de acetato marca própria, fábrica de óculos de sol de acetato Mazzucchelli, fornecedor de óculos de sol de acetato ovais ousados, óculos de sol de acetato amplos OEM, fabricante de óculos de sol de acetato sob medida"
 ---
 
 ## Características

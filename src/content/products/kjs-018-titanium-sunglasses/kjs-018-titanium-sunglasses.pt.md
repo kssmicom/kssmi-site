@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-018 Óculos de Sol de Luxo em Acetato e Titânio | Fábrica"
-seoDescription: "Eleve seu portfólio de marca própria com óculos de sol personalizáveis de acetato premium e titânio. OEM/ODM com MOQ de 300."
-seoKeywords: "fabricante óculos de sol acetato titânio, óculos de sol OEM personalizados, óculos marca própria luxo, fábrica óculos premium china, produção óculos de sol personalizados, fornecedor atacado óculos china, OEM óculos marcas premium"
+seoTitle: "Fábrica de óculos de sol de acetato e titânio de topo plano sob medida | KJS-018"
+seoDescription: "Armação quadrada de acetato com topo plano e hastes de titânio; perfil e ajuste adaptáveis à sua marca. OEM e ODM a partir de 300 pares/modelo."
+seoKeywords: "óculos de sol acetato e titânio topo plano, fabricante de óculos de sol de titânio personalizados, óculos de sol acetato titânio OEM, óculos de sol topo plano marca própria, fábrica de óculos de sol de acetato, produção de óculos de sol OEM ODM, fornecedor de óculos de sol com hastes de titânio"
 ---
 
 ## Características

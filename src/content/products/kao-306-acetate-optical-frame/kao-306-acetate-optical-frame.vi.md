@@ -51,9 +51,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-306 Gọng kính axetat xám unisex | OEM/ODM"
-seoDescription: "Gọng kính quang học axetat Mazzucchelli 46-23-145 mm kết hợp bản lề 7 chấu với đệm mũi liền. Tùy chỉnh kích thước và logo laser OEM/ODM; 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng kính quang học axetat xám unisex, gọng kính quang học axetat Mazzucchelli OEM, nhà máy gọng kính quang học tùy chỉnh tại Trung Quốc, gọng kính nhãn hiệu riêng cho nhà thiết kế thời trang, bán buôn kính axetat màu ô liu, gọng kính quang học với logo laser tùy chỉnh, điều chỉnh kích thước gọng axetat ODM, nhà cung cấp kính bản lề đinh tán"
+seoTitle: "Nhà sản xuất gọng kính axetat chữ nhật trong suốt theo yêu cầu | KAO-306"
+seoDescription: "Sản xuất OEM/ODM theo yêu cầu gọng kính quang học chữ nhật bằng axetat trong suốt. Điều chỉnh tỷ lệ và màu mặt trước theo thiết kế gọng của bạn; 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học axetat trong suốt, nhà sản xuất gọng kính axetat theo yêu cầu, gọng kính quang học OEM ODM, kính axetat nhãn hiệu riêng, gọng axetat Mazzucchelli, gọng chữ nhật OEM, nhà sản xuất kính mắt theo yêu cầu"
 ---
 
 ## Đặc điểm

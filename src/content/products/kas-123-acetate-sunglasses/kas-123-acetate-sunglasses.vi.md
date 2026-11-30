@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Kính mát Axetat Thời trang Rực rỡ | Nhà máy Tùy chỉnh Trung Quốc"
-seoDescription: "Hợp tác với nhà sản xuất tùy chỉnh hàng đầu cho dòng kính mát axetat KAS-123 rực rỡ. Chúng tôi chuyên về OEM/ODM cho các thương hiệu xa xỉ với MOQ 300 và khả năng tùy chỉnh toàn diện."
-seoKeywords: "nhà sản xuất kính mát axetat, kính mắt OEM tùy chỉnh, kính mát nhãn hiệu riêng xa xỉ, gọng kính axetat bán sỉ, nhà máy kính mắt Trung Quốc, kính mát thời trang rực rỡ OEM, nhà cung cấp kính mắt cao cấp, sản xuất kính mát Trung Quốc"
+seoTitle: "Xưởng OEM kính mát axetat vuông viền trên phẳng theo yêu cầu | KAS-123"
+seoDescription: "Kính mát vuông bằng axetat Mazzucchelli, JIMEI hoặc JINYU với viền trên phẳng. Phát triển đường viền trên vuông và chọn màu tròng cho OEM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát vuông axetat, xưởng kính mát axetat phần trên phẳng, kính mát axetat nhãn hiệu riêng OEM, nhà cung cấp kính mát axetat Mazzucchelli, kính mát vuông OEM ODM, phát triển kính mát axetat theo yêu cầu, nhà sản xuất kính mát theo yêu cầu"
 ---
 
 ## Đặc điểm

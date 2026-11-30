@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-015 Kacamata Hitam Asetat Unisex Mewah | Pabrik Kustom"
-seoDescription: "Partner karo produsen kustom utama kanggo kacamata hitam asetat mewah. Kita nyedyakake layanan OEM/ODM lengkap kanggo merek fashion premium kanthi MOQ 300 sing fleksibel."
-seoKeywords: "produsen kacamata hitam asetat mewah, pabrik kacamata hitam OEM kustom, OEM kacamata asetat Mazzucchelli, supplier kacamata premium China, produksi kacamata hitam label pribadi, frame asetat sing bisa dikustomisasi, grosir kacamata mewah China, produsen kacamata hitam desain khusus"
+seoTitle: "Produsen Kacamata Hitam Bunder Asetat Label Pribadi | KAS-015"
+seoDescription: "Kacamata hitam bunder motif bulus saka asetat Mazzucchelli kanggo lini label pribadi: pesen ngarep bunder nganggo warna asetat lan warna lensa sampeyan. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat Mazzucchelli, kacamata hitam bunder asetat OEM, pabrik kacamata hitam bunder label pribadi, supplier kacamata hitam motif bulus asetat, kacamata hitam bunder asetat pesenan ODM, pangembangan kacamata hitam bunder OEM, produksi kacamata hitam bunder"
 ---
 
 

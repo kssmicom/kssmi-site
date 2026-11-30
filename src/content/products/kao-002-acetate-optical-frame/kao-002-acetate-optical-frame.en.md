@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-002 Tortoise Acetate Optical Frames | Wholesale Supplier"
-seoDescription: "Mazzucchelli acetate optical frames pair 7-barrel rivet hinges with integrated nose pads. Tailor copper cores and laser logos via OEM/ODM; 300 pairs/model."
-seoKeywords: "tortoise acetate optical frames manufacturer, OEM optical frames with 7-barrel hinges, Mazzucchelli acetate eyewear China, wholesale RX-ready optical frames, private label frames for fashion houses, custom copper wire core optical frames, boutique acetate eyewear supplier, ODM acetate optical frame production"
+seoTitle: "Private Label Mazzucchelli Cat-Eye Optical Frames | KAO-002"
+seoDescription: "Private label cat-eye optical frames in Mazzucchelli acetate. Adapt the upswept design and fit to your brand through OEM/ODM manufacturing; 300 pairs/model."
+seoKeywords: "private label eyewear manufacturer, custom cat-eye optical frames, Mazzucchelli acetate eyewear, OEM cat-eye frames, ODM optical frame development, private label eyeglass frames, custom acetate eyewear manufacturer, cat-eye frames factory"
 ---
 
 ## Technical Features

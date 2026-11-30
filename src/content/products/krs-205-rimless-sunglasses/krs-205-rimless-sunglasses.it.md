@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fornitore all'ingrosso di occhiali da sole in metallo rimless di lusso KRS-205 | OEM"
-seoDescription: "Collabora con un primario produttore esportatore cinese per occhiali da sole rimless in metallo di lusso KRS-205 di alta qualità. Specializzato in OEM/ODM con MOQ 300. Contattaci!"
-seoKeywords: "produttore occhiali da sole rimless in metallo, occhiali di lusso all'ingrosso Cina, occhiali da sole rimless personalizzati OEM, fabbrica occhiali da sole private label, fornitore occhiali KRS-205, occhiali rimless di qualità export, occhiali da sole moda ODM Cina"
+seoTitle: "Produttore private label occhiali da sole in metallo senza montatura | KRS-205"
+seoDescription: "Produzione per il vostro marchio. Occhiali da sole senza montatura con ponte in metallo a catena e aste in metallo premium, adattati in calzata e tinta delle lenti in nylon su commessa OEM/ODM, 300 paia/modello."
+seoKeywords: "produttore di occhiali da sole senza montatura in metallo, occhiali da sole personalizzati OEM, fabbrica di occhiali da sole private label, fornitore ODM di occhiali senza montatura, produttore di occhiali da sole con lenti in nylon, sviluppo calzata occhiali da sole, produttore di occhiali da sole in metallo personalizzati"
 ---
 ## Caratteristiche
 

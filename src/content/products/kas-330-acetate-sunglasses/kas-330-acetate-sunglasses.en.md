@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-330 Bold Unique Unisex Acetate Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier production partner for KAS-330 bold acetate sunglasses. Premium Mazzucchelli quality, full OEM/ODM customization with 300 unit MOQ."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM sunglasses, luxury private label eyewear, wholesale acetate frames, Chinese acetate eyewear factory, unisex fashion sunglasses OEM, bespoke eyewear production, premium sunglasses supplier China"
+seoTitle: "Custom Bold Square Acetate Sunglasses Manufacturer | KAS-330"
+seoDescription: "Bold square acetate sunglasses in Mazzucchelli material, adapted through ODM development to your brand's colorway and frame proportions, with 300 pairs/model."
+seoKeywords: "Mazzucchelli bold acetate sunglasses, custom bold square sunglasses, private label acetate sunglasses manufacturer, bold sunglasses ODM factory, custom nylon sunglass lenses, acetate eyewear OEM supplier, OEM acetate eyewear development"
 ---
 
 ## Technical Features

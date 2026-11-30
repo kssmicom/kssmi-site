@@ -52,9 +52,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-139 Luxus-Fashon-Metallsonnenbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Werten Sie Ihre Marke mit der KMS-139 Luxus-Metallsonnenbrille auf. Mit Rahmen in Luft- und Raumfahrtqualität und 2+1 Fass-Scharnieren. 300 Mindestbestellmenge mit voller OEM/ODM-Individualisierung."
-seoKeywords: "Metallsonnenbrillen Hersteller, kundenspezifische Luxus-Brillen OEM, Fabrik für Brillen in Luft- und Raumfahrtqualität, Eigenmarken-Metallsonnenbrillen, Brillenproduktionspartner China, Lieferant für maßgeschneiderte Modebrillen, hochwertiger Designer für Metallrahmen, anpassbare Metallbrillen Großhandel"
+seoTitle: "Hersteller abgerundet-quadratischer Metall-Sonnenbrillen nach Maß | KMS-139"
+seoDescription: "Quadratische Metall-Sonnenbrillen mit abgerundeten Ecken, gedrehter Brücke und Nylongläsern; Front und Ionenplattierung passen wir an Ihre Marke an. 300 Paar/Modell."
+seoKeywords: "Sonnenbrillenhersteller, Sonnenbrillenhersteller für Sonderanfertigungen, Private-Label-Sonnenbrillenhersteller, individuelle Sonnenbrillen aus Metall, Fabrik für quadratische Sonnenbrillen mit abgerundeten Ecken, OEM/ODM-Brillenfertigung, Hersteller individueller Brillen"
 ---
 
 ## Eigenschaften

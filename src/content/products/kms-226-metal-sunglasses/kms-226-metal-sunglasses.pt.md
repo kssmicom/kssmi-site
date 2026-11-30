@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-226 Óculos de Sol Metal Luxo | Fabricante OEM"
-seoDescription: "Parceria com fabricante chinês premier para óculos KMS-226 com deposição iônica e dobradiças de precisão. Personalização OEM/ODM completa com MOQ de 300 pçs."
-seoKeywords: "fabricante óculos de sol metal, OEM óculos personalizados, marca própria óculos luxo, armações metálicas atacado, fábrica óculos China, óculos personalizáveis, produção sob medida, fornecedor óculos China"
+seoTitle: "OEM Fábrica de óculos de sol de metal redondos de marca própria | KMS-226"
+seoDescription: "Óculos de sol redondos em metal, armação fina com banho iônico e lentes de náilon; em marca própria você define cor e lente por pedido. 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol, óculos de sol de metal personalizados, fabricante de óculos de sol de marca própria, fabricante de óculos de sol personalizados, fábrica de óculos de sol redondos de metal, fabricante de óculos de marca própria, fabricação de óculos OEM/ODM"
 ---
 
 ## Características

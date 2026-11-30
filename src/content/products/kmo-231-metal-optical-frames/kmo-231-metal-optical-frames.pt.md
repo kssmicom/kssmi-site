@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-231 Armações Ópticas de Metal de Luxo Clássico | Fábrica Personalizada"
-seoDescription: "Seja parceiro de uma fábrica líder para armações ópticas de metal KMO-231. Metal premium com eletrodeposição iônica e dobradiças 2+1. MOQ de 300 para produção OEM/ODM sob medida!"
-seoKeywords: "fabricante de armações ópticas de metal, armações ópticas OEM personalizadas, fábrica de óculos chinesa, produção de óculos de luxo sob medida, atacado de armações de metal marca própria, fornecedor de óculos de metal personalizáveis, fornecedor de armações ópticas de metal China, OEM óculos de designer independente"
+seoTitle: "Fábrica OEM de armações ópticas de metal sem aro sob medida | KMO-231"
+seoDescription: "Armações ópticas sem aro em metal dourado brilhante, com hastes planas e leves. Adapte o formato das lentes e o acabamento para OEM ou ODM; 300 pares/modelo."
+seoKeywords: "armações ópticas de metal sem aro, fabricante de armações sem aro sob medida, armações ópticas de marca própria, armações ópticas OEM ODM, fornecedor de armações sem aro, fabricante de óculos sob medida, fábrica de armações ópticas de metal dourado"
 ---
 
 ## Características

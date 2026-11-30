@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal de Luxo KMO-257 | Parceiro de Produção"
-seoDescription: "Armações híbridas de acetato e metal premium com acabamento em placagem iônica. Disponível para personalização completa OEM/ODM com MOQ de 300 para marcas de óculos."
-seoKeywords: "armações ópticas de metal, armações híbridas acetato metal, fabricante de óculos personalizado, atacado de armações ópticas China, produção de óculos OEM ODM, fornecedor de óculos de marca premium, armações de metal personalizáveis, fábrica de óculos China"
+seoTitle: "Fabricante OEM de Armações Ópticas Ovais em Acetato | KMO-257"
+seoDescription: "OEM: Armações ovais com sobrancelha em acetato e aro metálico fino; escolha tons tartaruga e verde ou adapte o ajuste, com mínimo de 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas ovais sob medida, armações ópticas com sobrancelha em acetato, fábrica de armações ovais com aro metálico, armações ovais de marca própria, fornecedor de armações ópticas OEM ODM, armações ópticas de acetato tartaruga, armações de acetato e metal sob medida"
 ---
 
 ## Características

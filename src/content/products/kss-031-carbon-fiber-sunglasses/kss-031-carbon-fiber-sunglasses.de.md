@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSS-031 Luxus-Kohlefaser-Sonnenbrille | Großhandel OEM-Fabrik"
-seoDescription: "KSS-031: Premium-Kohlefaser-Sonnenbrille in Luftfahrtqualität mit CNC-Präzision und 2+1 Fass-Scharnieren. Experten-OEM/ODM-Service. 200 MOQ."
-seoKeywords: "Kohlefaser Sonnenbrille Hersteller, kundenspezifische OEM Sonnenbrillen China, Großhandel Kohlefaser Rahmen, Eigenmarken Brillen Lieferant, Luxus Sonnenbrille Fabrik, CNC Kohlefaser Brillen, B2B Sonnenbrillen Hersteller, Exportqualität Sonnenbrillen OEM"
+seoTitle: "Fabrik für OEM Runde Carbonfaser-Sonnenbrillen mit Doppelsteg nach Maß | KSS-031"
+seoDescription: "Abgerundete Sonnenbrillen aus Carbonfaser mit Doppelsteg; entwickeln Sie Webung und Sitz für ODM-Projekte, gefertigt ab 200 Paar/Modell."
+seoKeywords: "runde Sonnenbrillen mit Doppelsteg aus Carbonfaser nach Maß, abgerundete Sonnenbrillen mit Doppelsteg aus Carbonfaser, Hersteller von Sonnenbrillen aus Carbonfaser, Private-Label-Sonnenbrillen aus Carbonfaser, OEM/ODM-Entwicklung von Sonnenbrillen aus Carbonfaser, OEM-Fabrik für Sonnenbrillen mit Doppelsteg, Lieferant von Carbonbrillen nach Maß"
 ---
 
 ## Eigenschaften

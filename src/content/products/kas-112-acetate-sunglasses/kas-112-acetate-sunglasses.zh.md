@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-112 大胆复古中性醋酸纤维太阳镜 | 定制工厂"
-seoDescription: "通过可定制的 KAS-112 大胆复古醋酸纤维太阳镜提升您的自有品牌组合。优质马祖凯利镜框，300 起订量。专业的 OEM/ODM 工厂。"
-seoKeywords: "醋酸纤维太阳镜制造商, 定制 OEM 太阳镜, 豪华自有品牌眼镜, 批发醋酸纤维镜框, 中国眼镜工厂, 可定制醋酸纤维太阳镜, 优质眼镜供应商, 中国眼镜生产"
+seoTitle: "定制圆角长方形板材太阳镜OEM工厂 | KAS-112"
+seoDescription: "哈瓦那纹圆角长方形板材太阳镜，板材可指定Mazzucchelli（马祖凯利）、JIMEI或JINYU。按OEM生产需求调整镜框尺寸与镜片色调；300付/款起订。"
+seoKeywords: "定制太阳镜制造商, 板材太阳镜OEM ODM, 板材太阳镜自有品牌, 马祖凯利板材太阳镜制造商, 圆角长方形板材太阳镜工厂, 哈瓦那板材太阳镜供应商, 板材太阳镜OEM定制"
 ---
 
 ## 特点

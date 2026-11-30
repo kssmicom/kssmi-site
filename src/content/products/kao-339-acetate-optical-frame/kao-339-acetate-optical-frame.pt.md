@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armação Óptica de Acetato Retro Clássica KAO-339 | Fornecedor Personalizado"
-seoDescription: "Armações ópticas retro de acetato premium projetadas para branding personalizado. Fabricadas com acetato Mazzucchelli, MOQ de 300 peças e B2B OEM/ODM."
-seoKeywords: "fabricante de armação óptica de acetato, óculos de acetato personalizáveis, armações ópticas retro atacado, fornecedor de óculos de marca própria, fábrica de armação de óculos na China, óculos de acetato Mazzucchelli, produção de óculos sob medida, fornecedor de óculos personalizado na China"
+seoTitle: "Fabricante OEM de armações quadradas suaves em acetato sob medida | KAO-339"
+seoDescription: "Armações quadradas suaves em acetato com aros espessos e bordo arredondado. Desenvolva proporções e cor do acetato para programas ODM; 300 pares/modelo."
+seoKeywords: "fabricante de armações ópticas de acetato Mazzucchelli, armações de acetato quadradas suaves sob medida, armações quadradas com aros espessos OEM, armações de marca própria em acetato, fornecedor de óculos havana de formato quadrado suave, personalização de medidas de armações de acetato, desenvolvimento de óculos quadrados de acetato"
 ---
 
 ## Características

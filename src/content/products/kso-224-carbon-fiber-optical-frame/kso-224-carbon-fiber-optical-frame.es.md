@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Montura Óptica de Lujo KSO-224 | Fabricante OEM"
-seoDescription: "KSO-224: Montura óptica de lujo en fibra de carbono con varillas de titanio y acabado caoba. 200 MOQ. Personalización OEM/ODM premium para marcas globales."
-seoKeywords: "monturas ópticas fibra carbono, gafas titanio a medida, fabricante gafas lujo China, venta al por mayor monturas carbono, fábrica gafas OEM"
+seoTitle: "Fábrica de OEM monturas ópticas de fibra de carbono caoba para marca propia | KSO-224"
+seoDescription: "Monturas ópticas rectangulares de fibra de carbono, acabado caoba de veta montañosa y varillas de titanio, en marca privada desde 200 pares/modelo."
+seoKeywords: "monturas ópticas de fibra de carbono caoba, monturas rectangulares de fibra de carbono, gafas de carbono efecto madera, monturas ópticas marca privada personalizadas, fabricante de monturas de carbono OEM, desarrollo ODM de monturas de gafas, monturas ópticas con varillas de titanio"
 ---
 
 ## Características

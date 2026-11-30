@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal KMO-256 | Fabricante Sob Medida"
-seoDescription: "Eleve seu portfólio de marca própria com as armações híbridas de acetato e metal KMO-256. Eletrodeposição iônica premium, MOQ 300 e personalização OEM/ODM completa."
-seoKeywords: "armações híbridas metal acetato, fabricante de armações ópticas personalizadas, óculos de luxo marca própria, atacado armações de metal, fábrica de óculos na China"
+seoTitle: "Fabricante Armações Ópticas Redondas de Acetato e Metal sob medida | KMO-256"
+seoDescription: "Frentes redondas em acetato com hastes metálicas de revestimento iônico; cores e acabamento metálico podem ser adaptados à sua marca própria. 300 pares/modelo."
+seoKeywords: "armações ópticas redondas de acetato sob medida, fabricante de armações de acetato com hastes metálicas, fábrica de armações ópticas com revestimento iônico, armações ópticas de marca própria, óculos híbridos de acetato e metal, fornecedor de armações ópticas OEM ODM, armações ópticas metálicas sob medida"
 ---
 
 ## Características Técnicas

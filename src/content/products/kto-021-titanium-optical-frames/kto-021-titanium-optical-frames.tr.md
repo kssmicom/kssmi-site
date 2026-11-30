@@ -46,9 +46,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTO-021 Şık Lüks Titanyum Optik Çerçeveler | Özel Üretim"
-seoDescription: "Markanızı KTO-021 birinci sınıf titanyum optik çerçevelerle yükseltin. 3 kademeli menteşeler ve ergonomik burun pedleri. Tam OEM/ODM özelleştirme, 300 MOQ."
-seoKeywords: "titanyum optik çerçeve üreticisi, özel OEM gözlük üretimi, lüks özel marka çerçeveler, Çin titanyum gözlük fabrikası, birinci sınıf optik çerçeve tedarikçisi"
+seoTitle: "OEM/ODM Yuvarlak Titanyum Optik Çerçeve Üreticisi | KTO-021"
+seoDescription: "Altın ve kaplumbağa tonlarında ince yuvarlak titanyum optik çerçeve; 300 çift/model minimumla, halka genişliği ve oturuş ODM projeleri için uyarlanabilir."
+seoKeywords: "yuvarlak titanyum optik çerçeve, özel üretim titanyum çerçeve üreticisi, ince halkalı titanyum gözlük çerçevesi fabrikası, özel etiket titanyum çerçeve tedarikçisi, OEM/ODM optik çerçeve üretimi, özel üretim altın titanyum optik çerçeve, özel titanyum gözlük üreticisi"
 ---
 
 ## Özellikler

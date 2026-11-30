@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-329 Monture Optique Rétro en Acétate | Usine de Personnalisation"
-seoDescription: "Associez-vous à un fabricant leader pour des montures optiques en acétate personnalisées. Acétate Mazzucchelli haut de gamme, charnières 3+2 et personnalisation OEM/ODM complète. MOQ de 300 pcs."
-seoKeywords: "montures optiques en acétate personnalisées, lunettes en acétate en gros, fabricant de lunettes OEM personnalisé, montures optiques marque propre, usine de lunettes premium en Chine, montures en acétate personnalisables, lunettes optiques de designer sur mesure, fournisseur de montures en acétate de Chine"
+seoTitle: "Fabricant OEM de montures cat-eye en acétate Mazzucchelli | KAO-329"
+seoDescription: "Larges montures optiques œil de chat en acétate Mazzucchelli à ligne supérieure relevée. Adaptez la silhouette relevée et la couleur en marque propre ; 300 paires/modèle."
+seoKeywords: "montures optiques œil de chat en acétate, fabricant de lunettes en acétate Mazzucchelli, fabricant de montures œil de chat sur mesure, lunettes en acétate en marque propre ODM, montures en acétate olive et écaille, usine de lunettes œil de chat, développement de montures œil de chat"
 ---
 
 ## Caractéristiques

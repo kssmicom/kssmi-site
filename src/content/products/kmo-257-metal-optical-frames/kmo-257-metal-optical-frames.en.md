@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-257 Luxury Fashion Metal Optical Frames | Production Partner"
-seoDescription: "Premium acetate and metal hybrid frames with ion plating finish. Available for full OEM/ODM bespoke customization with a 300 MOQ for eyewear brands."
-seoKeywords: "metal optical frames, hybrid acetate metal frames, custom eyewear manufacturer, wholesale optical frames China, OEM ODM eyewear production, premium brand glasses supplier, customizable metal frames, China eyewear factory"
+seoTitle: "Oval Acetate Browline Optical Frames OEM Manufacturer | KMO-257"
+seoDescription: "Oval frames pairing an acetate browline with a fine metal front; select tortoise-and-green tones or adapt the fit before OEM production. MOQ 300 pairs/model."
+seoKeywords: "custom oval optical frames manufacturer, acetate browline eyeglass frames, metal rim oval frames factory, private label oval frames, OEM ODM optical frames supplier, tortoise acetate optical frames, custom acetate metal frames"
 ---
 
 ## Technical Features

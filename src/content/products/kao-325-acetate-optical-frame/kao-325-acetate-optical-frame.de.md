@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-325 Luxus Optische Acetatbrillen | Maßgeschneiderter Hersteller"
-seoDescription: "Partnerschaft mit einem erstklassigen Brillenhersteller für Luxus-Mazzucchelli-Acetatfassungen. Wir bieten maßgeschneiderte OEM/ODM-Individualisierung und 3+2 Nietscharniere ab einer MOQ von 300."
-seoKeywords: "hersteller optischer acetatbrillen, maßgeschneiderte OEM brillenfabrik, luxus eigenmarken-brillen, großhandel optische acetatbrillen, maßgeschneiderte brillenproduktion in china, premium anbieter optischer brillen, individualisierbare acetatbrillen, unabhängiger designer brillen-OEM"
+seoTitle: "Private-Label-Hersteller kräftiger eckiger Acetatfassungen | KAO-325"
+seoDescription: "Kräftige eckige Fassungen aus Mazzucchelli-Acetat mit Schildpatt-Rändern und burgunderfarbenen Bügeln. Farbkombinationen und Maße anpassen; 300 Paar/Modell."
+seoKeywords: "Hersteller optischer Fassungen aus Mazzucchelli-Acetat, individuelle kräftige eckige Acetatfassungen, optische Fassungen aus dickem Acetat OEM, Brillenfassungen Private Label ODM, Lieferant von Schildpatt-Acetat-Brillenfassungen, Fabrik für individuelle Acetatfassungs-Maße, Entwicklung kräftiger eckiger Brillen"
 ---
 
 ## Eigenschaften

@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Gafas de Sol de Titanio KTS-206 Únicas | Fabricante a Medida"
-seoDescription: "Eleve su cartera de marca propia con las gafas de sol de titanio KTS-206 mecanizadas por CNC. Monturas premium de grado aeroespacial con soporte completo de fabricación OEM/ODM a 300 MOQ."
-seoKeywords: "fabricante gafas de sol titanio, gafas lujo marca propia, fábrica gafas customized OEM, producción gafas china, monturas titanio a medida, proveedor gafas premium, mayorista gafas titanio, gafas lujo personalizables"
+seoTitle: "Fabricante de Gafas de sol hexagonales de titanio sin montura OEM a medida | KTS-206"
+seoDescription: "Gafas de sol hexagonales de titanio sin montura con puente fino y lentes de nailon. Desarrolle el acabado y la elección de lente con OEM/ODM, desde 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol de titanio sin montura, fabricante de gafas de sol sin montura a medida, gafas hexagonales sin montura OEM, fábrica de gafas de sol de marca privada, desarrollo de gafas sin montura ODM, proveedor de gafas de sol de titanio"
 ---
 ## Características
 

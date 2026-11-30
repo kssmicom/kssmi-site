@@ -49,9 +49,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Óculos de Sol Masculinos Metal KMS-134 Luxo | Parceiro de Produção"
-seoDescription: "Seja parceiro de um fabricante premium para óculos de sol de metal de luxo KMS-134. Design de ponte dupla, MOQ 300 e serviço OEM/ODM completo."
-seoKeywords: "fabricante óculos de sol metal, óculos metal personalizados OEM, óculos de sol marca própria luxo, atacado armações metal China, fábrica óculos de sol masculino premium, produção óculos metal sob medida, fornecedor chinês óculos de sol, óculos sol ponte dupla personalizáveis"
+seoTitle: "Fabricante de óculos de sol aviador quadrados de metal sob medida | KMS-134"
+seoDescription: "Lentes aviador quadradas numa armação de metal com ponte dupla; adapte a largura, o acabamento e a cor das lentes para marca própria. MOQ 300 pares/modelo."
+seoKeywords: "óculos de sol aviador quadrados de metal, fabricante de óculos de sol aviador personalizados, óculos de sol aviador com ponte dupla OEM, óculos de sol aviador de metal marca própria, fábrica de óculos de sol aviador de metal, fabricante de óculos de sol com lentes de náilon, produção OEM ODM de óculos de sol"
 ---
 
 ## Características

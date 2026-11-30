@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRO-203 Luxury Rimless Metal Optical Frame Manufacturer | OEM"
-seoDescription: "Order premium KRO-203 rimless optical frames from a leading Chinese eyewear factory. Featuring flexible spring hinges and 300 MOQ for custom OEM/ODM brands."
-seoKeywords: "rimless optical frames manufacturer, custom metal eyewear OEM, wholesale rimless glasses China, private label optical frames, premium metal eyewear factory, KRO-203 optical frames supplier, OEM eyewear manufacturer China, unisex rimless frames wholesale"
+seoTitle: "Rimless Soft-Square Metal Optical Frames OEM Factory | KRO-203"
+seoDescription: "Rimless metal optical frames in a soft-square lens shape with an open, light front. Set the lens shape and finish for a private label run, 300 pairs/model."
+seoKeywords: "rimless metal optical frames, custom optical frames manufacturer, private label metal eyeglass frames, soft square rimless frames OEM, OEM ODM optical frames supplier, custom optical frames factory, rimless eyeglass frames manufacturer"
 ---
 
 ## Technical Features

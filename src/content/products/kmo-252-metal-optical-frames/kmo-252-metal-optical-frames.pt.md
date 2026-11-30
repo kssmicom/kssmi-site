@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Metal Unisex de Luxo KMO-252 | Fabricante Sob Medida"
-seoDescription: "Armações ópticas de metal de luxo KMO-252 de alto desempenho com dobradiças de mola e lentes de nylon. Personalização completa OEM/ODM para marcas premium com MOQ 300."
-seoKeywords: "fabricante de armações ópticas de metal, óculos OEM personalizados, armações de marca própria de luxo, fábrica chinesa de óculos de metal, atacado de armações ópticas unissex, fornecedor de óculos premium, óculos de metal personalizáveis, produção de óculos sob medida"
+seoTitle: "Fábrica OEM de armações metálicas redondas finas para marca própria | KMO-252"
+seoDescription: "Armações metálicas redondas e finas, com aro leve e hastes sóbrias. Leve esta forma minimalista para produção OEM ou ODM a partir de 300 pares/modelo."
+seoKeywords: "armações ópticas metálicas redondas finas, fabricante de armações ópticas metálicas personalizadas, armações ópticas de marca própria, armações de grau OEM ODM, fornecedor de óculos metálicos redondos minimalistas, fábrica de óculos personalizados, fornecedor de armações metálicas de aro fino"
 ---
 
 ## Características

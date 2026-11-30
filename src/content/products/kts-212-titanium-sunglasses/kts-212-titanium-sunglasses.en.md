@@ -38,9 +38,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-212 Unique Luxury Titanium Sunglasses | Production Partner"
-seoDescription: "Elevate your eyewear brand with KTS-212 premium titanium sunglasses. Featuring durable 2+1 barrel hinges and nylon lenses with full OEM/ODM 300 MOQ support."
-seoKeywords: "titanium sunglasses manufacturer, custom OEM eyewear supplier, luxury titanium frames wholesale, Chinese titanium eyewear factory, customizable luxury sunglasses, premium eyewear production China, bespoke designer sunglasses OEM, private label titanium eyewear"
+seoTitle: "Custom Wrap Shield Titanium Sunglasses Manufacturer | KTS-212"
+seoDescription: "Wraparound shield sunglasses with titanium temples and a one-piece nylon lens. Develop the shield outline and lens tint through ODM; MOQ 300 pairs/model."
+seoKeywords: "titanium sunglasses manufacturer, custom wrap shield sunglasses, private label titanium sunglasses, ODM shield sunglasses manufacturer, OEM titanium sunglasses factory, custom titanium eyewear development, titanium sunglasses supplier"
 ---
   
 ## Technical Features

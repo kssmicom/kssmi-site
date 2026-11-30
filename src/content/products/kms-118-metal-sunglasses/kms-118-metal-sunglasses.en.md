@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMS-118 Luxury Metal & Acetate Fashion Sunglasses | Custom Factory"
-seoDescription: "Partner with a premier manufacturer for KMS-118 metal & acetate sunglasses. Featuring durable 2+1 barrel hinges and full OEM/ODM customization with 300 MOQ."
-seoKeywords: "metal acetate sunglasses, luxury fashion eyewear, OEM sunglasses manufacturer, China eyewear factory, premium eyewear brands, wholesale custom sunglasses, bespoke frame production"
+seoTitle: "Custom Rectangular Acetate Metal Sunglasses OEM Factory | KMS-118"
+seoDescription: "Rectangular acetate fronts on slim metal temples; adapt the acetate tone, lens tint and temple fit for your own label. Runs start at 300 pairs/model."
+seoKeywords: "rectangular acetate metal sunglasses, custom acetate sunglasses manufacturer, acetate metal sunglasses OEM, private label acetate sunglasses, tortoise acetate sunglasses factory, metal temple acetate sunglasses, OEM ODM sunglasses production"
 ---
 
 ## Technical Features

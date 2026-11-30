@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Armações Ópticas de Titânio de Luxo KTO-002 | Fabricante Personalizado"
-seoDescription: "Parceria com uma fábrica de óculos de titânio premium para armações KTO-002. Qualidade de grau aeroespacial com personalização OEM/ODM completa e MOQ de 300 para marcas globais."
-seoKeywords: "fabricante armações ópticas titânio, fábrica óculos titânio personalizados, OEM armações ópticas luxo China, atacado óculos titânio aeroespacial, produção óculos marca própria, fornecedor armações titânio personalizadas, coleção designer óculos premium, fábrica chinesa de óculos de titânio"
+seoTitle: "Fabricante de armações ópticas redondas de titânio OEM/ODM | KTO-002"
+seoDescription: "Armações ópticas redondas de titânio com aro completo fino e acabamento com revestimento iônico; ajuste caimento e acabamento para marca própria, 300 pares/modelo."
+seoKeywords: "armações ópticas redondas de titânio personalizadas, fabricante de armações ópticas redondas de titânio, fábrica de armações de grau de titânio OEM/ODM, armações ópticas redondas de titânio marca própria, produção de óculos de titânio OEM/ODM, desenvolvimento de óculos redondos de titânio, fornecedor de armações ópticas de titânio"
 ---
 
 ## Características

@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-007 Luxus-Mode-Metall-Brillenfassungen | Großhandelslieferant"
-seoDescription: "Erweitern Sie Ihr Eigenmarken-Portfolio mit den anpassbaren Metall-Brillenfassungen KMO-007. Premium-Metallkonstruktion mit 300 Stück MOQ und voller OEM/ODM-Werkunterstützung."
-seoKeywords: "Metall-Brillenfassungen, Hersteller von Brillenfassungen, Fabrik für maßgeschneiderte Brillen, chinesischer Brillenlieferant, Luxus-Brillenmarken, Metallfassungen Großhandel, maßgeschneiderte Brillenproduktion, anpassbare Metallfassungen"
+seoTitle: "Hersteller individueller runder Brillenfassungen | KMO-007"
+seoDescription: "Runde Brillenfassungen mit schlanken Metallbügeln, unter Ihrer Eigenmarke mit Anpassung von Größe und Passform gefertigt; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller runder optischer fassungen, runde optische Fassungen individuell OEM, Brillenfassungen Eigenmarke, optische fassungen Fabrik, runde Brillenfassungen Lieferant, ODM-Entwicklung optischer Fassungen, individuelle fassungen Hersteller"
 ---
 
 ## Eigenschaften

@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-156 Luxury Floral Acetate Optical Frames | OEM Factory"
-seoDescription: "Outfit boutique labels with floral blue and magenta Mazzucchelli acetate frames, 3-barrel hinges and custom logos. OEM/ODM orders from 300 pairs/model."
-seoKeywords: "luxury floral acetate optical frames manufacturer, OEM blue and magenta acetate frames, China custom optical frame factory, private label eyewear for boutique labels, wholesale hand polished Mazzucchelli acetate, custom logo floral optical frames, ODM 3-barrel hinge optical eyewear, RX-ready floral optical frames supplier"
+seoTitle: "Custom Colour-Block Acetate Optical Frames OEM Factory | KAO-156"
+seoDescription: "Rounded-square acetate optical frames with a patterned front and contrasting upper rim. Adapt the colour-blocked design through OEM/ODM; 300 pairs/model."
+seoKeywords: "colour block acetate optical frames, custom acetate frames manufacturer, OEM ODM optical frames, private label acetate eyewear, Mazzucchelli acetate frames, rounded acetate eyeglass frames, custom eyewear manufacturer"
 ---
 
 ## Technical Features

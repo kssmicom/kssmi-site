@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-510 Fashion Trendy Acetate Sunglasses | Custom Supplier"
-seoDescription: "Premium Mazzucchelli, JIMEI, JINYU acetate sunglasses available for full OEM/ODM customization. Bespoke frame sizes, colorways & logo options. 300 MOQ per model."
-seoKeywords: "acetate sunglasses manufacturer, custom OEM acetate eyewear, private label sunglasses supplier, wholesale acetate frames China, fashion sunglasses ODM factory, bespoke sunglasses customization, Chinese acetate eyewear producer, premium sunglasses for boutique brands"
+seoTitle: "Custom Mazzucchelli Rectangular Acetate Sunglasses OEM Factory | KAS-510"
+seoDescription: "Rectangular acetate sunglasses in Mazzucchelli, JIMEI or JINYU acetate with nylon lenses; tailor the straight-sided rim and havana tones. MOQ 300 pairs/model."
+seoKeywords: "Mazzucchelli rectangular acetate sunglasses, rectangular acetate sunglass manufacturer, custom acetate sunglasses OEM, private label rectangular sunglasses development, nylon lens acetate sunglasses supplier, ODM acetate sunglass manufacturing, rectangular acetate eyewear sourcing"
 ---
 
 ## Technical Features

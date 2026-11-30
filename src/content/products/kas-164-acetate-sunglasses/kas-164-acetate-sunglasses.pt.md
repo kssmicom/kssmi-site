@@ -33,9 +33,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-164 Óculos de Sol em Acetato Ousados e de Luxo | Fábrica Personalizada"
-seoDescription: "Parceria com uma fábrica de personalização líder para os ousados óculos de sol em acetato KAS-164. Material Mazzucchelli, MOQ de 300 e suporte OEM/ODM completo."
-seoKeywords: "óculos de sol em acetato Mazzucchelli, fabricante de óculos em acetato sob medida, fábrica de óculos na China, óculos de sol de luxo private label, óculos de moda no atacado, armações de acetato personalizáveis, óculos de design ousado OEM, produção de óculos em acetato chinesa"
+seoTitle: "Fabricante OEM de óculos de sol angulares de acetato sob medida | KAS-164"
+seoDescription: "Óculos de sol angulares e ousados em acetato Mazzucchelli, produzidos conforme as suas indicações OEM como modelo de marca própria com frente quadrada, 300 pares/modelo."
+seoKeywords: "fabricante de óculos de sol angulares de acetato, óculos de sol ousados de acetato OEM personalizados, fábrica de óculos de sol de acetato de marca própria, fornecedor de óculos de sol de acetato Mazzucchelli, desenvolvimento de óculos de sol angulares de acetato, conceção de óculos de sol de acetato ODM, fabricante de óculos de sol de acetato personalizados"
 ---
 
 ## Características

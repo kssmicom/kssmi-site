@@ -47,9 +47,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KRS-203 Luxus Randlose Metall-Sonnenbrillen | OEM & ODM Hersteller"
-seoDescription: "Partner einer professionellen chinesischen Fabrik für KRS-203 Premium-Metall-Sonnenbrillen ohne Rand. 300er MOQ für Eigenmarken-OEM/ODM und individuelle Nylongläser."
-seoKeywords: "Randlose Metall-Sonnenbrillen Hersteller, KRS-203 Premium-Brillenproduktion, Eigenmarken-Brillen China, Großhandel randlose Sonnenbrillen, Sonnenbrillen mit individuellen Nylongläsern, Brillenlieferant mit Federscharnier, B2B-Brillenfabrik China, Luxus-Export-Brillenfabrik"
+seoTitle: "OEM-Fabrik für randlose achteckige Metall-Sonnenbrillen nach Maß | KRS-203"
+seoDescription: "Randlose achteckige Sonnenbrillen mit Bügeln aus Premium-Metall und Nylongläsern, mit Private-Label-Glastönung und Materialauswahl in OEM-Serien, 300 Paar/Modell."
+seoKeywords: "Hersteller randloser achteckiger Sonnenbrillen, individuelle Sonnenbrillen aus Metall OEM, Private-Label-Sonnenbrillen Fabrik, ODM-Lieferant randloser Brillen, Hersteller von Sonnenbrillen mit Nylongläsern, Entwicklung individueller Glastönungen, Hersteller individueller Sonnenbrillen"
 ---
 
 ## Eigenschaften

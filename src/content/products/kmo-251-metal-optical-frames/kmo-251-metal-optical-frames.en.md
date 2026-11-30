@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KMO-251 Unique Fashion Metal Optical Frames | Production Partner"
-seoDescription: "Elevate your private label portfolio with customizable KMO-251 metal optical frames. We offer premium OEM/ODM production for high-end optical chains. 300 MOQ."
-seoKeywords: "metal optical frames manufacturer, custom OEM eyewear, luxury private label frames, wholesale optical eyewear, Chinese eyewear factory, bespoke metal frames, premium optical frames supplier, China eyewear production"
+seoTitle: "Custom Color-Blocked Round Metal Frames Manufacturer | KMO-251"
+seoDescription: "Color-blocked round metal optical frames with segmented rims on slim temples. Rework the segment colors for a private label release; 300 pairs/model."
+seoKeywords: "color-blocked round metal optical frames, custom metal optical frames manufacturer, private label metal frames, OEM ODM metal eyewear, segmented rim metal spectacles, custom eyewear manufacturer, color blocked metal frames factory"
 ---
 
 ## Technical Features

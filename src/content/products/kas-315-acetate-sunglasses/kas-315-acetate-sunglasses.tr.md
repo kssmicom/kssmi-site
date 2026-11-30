@@ -55,9 +55,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-315 Moda Unisex Asetat Güneş Gözlüğü | Özel Üretim Fabrikası"
-seoDescription: "Özelleştirilebilir KAS-315 asetat güneş gözlükleri ile özel marka portföyünüzü yükseltin. Lüks marka OEM/ODM için premium Mazzucchelli asetat ve 300 MOQ."
-seoKeywords: "asetat güneş gözlüğü üreticisi, özel OEM güneş gözlüğü Çin, lüks özel marka gözlük, toptan asetat çerçeveler, Çin premium gözlük fabrikası, özel güneş gözlüğü üretimi, özelleştirilebilir moda gözlükleri, bağımsız tasarımcı gözlük tedarikçisi"
+seoTitle: "Özel Markalı Kare Asetat Güneş Gözlüğü Üreticisi | KAS-315"
+seoDescription: "Düz üst çerçeveli kare asetat güneş gözlükleri, Mazzucchelli, JIMEI veya JINYU levhadan. Silueti ve asetat rengini özel markanız için uyarlayın; 300 çift/model."
+seoKeywords: "kare asetat güneş gözlüğü üreticisi, özel markalı kare asetat güneş gözlüğü, Mazzucchelli asetat güneş gözlüğü OEM, düz üst çerçeveli asetat güneş gözlüğü özel üretim, OEM ODM asetat güneş gözlüğü fabrikası, asetat güneş gözlüğü tasarım uyarlaması, özel asetat gözlük tedarikçisi"
 ---
 
 ## Özellikler

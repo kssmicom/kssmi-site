@@ -50,9 +50,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KTS-020 Benzersiz Trend Lüks Titanyum Güneş Gözlüğü | Özel Fabrika"
-seoDescription: "Premium KTS-020 titanyum güneş gözlükleri için lider bir KSSMI fabrikası ile ortaklık kurun. Üst düzey lüks markalar için 300 MOQ'da tam OEM/ODM özelleştirme desteği."
-seoKeywords: "titanyum güneş gözlüğü üreticisi, özel OEM güneş gözlüğü, lüks özel marka gözlük, Çin titanyum gözlük fabrikası, premium güneş gözlüğü tedarikçisi, ısmarlama titanyum çerçeveler, Çin gözlük üretimi, toptan lüks güneş gözlüğü"
+seoTitle: "Özel Yuvarlak Titanyum Güneş Gözlüğü OEM Üreticisi | KTS-020"
+seoDescription: "Premium titanyumdan ince ve uniseks çerçeve ile saplı yuvarlak titanyum güneş gözlükleri, naylon lens seçimiyle OEM spesifikasyonuna göre üretilir; 300 çift/model."
+seoKeywords: "titanyum güneş gözlüğü üreticisi, özel yuvarlak titanyum güneş gözlüğü, özel etiket titanyum güneş gözlüğü, OEM titanyum güneş gözlüğü fabrikası, ODM titanyum gözlük üretimi, kişiye özel yuvarlak titanyum güneş gözlüğü, titanyum gözlük üreticisi"
 ---
 
 ## Özellikler

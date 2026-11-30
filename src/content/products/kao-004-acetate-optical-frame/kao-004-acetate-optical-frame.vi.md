@@ -36,9 +36,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAO-004 Gọng kính axetat đồi mồi unisex | Nhà máy B2B"
-seoDescription: "Dành cho cửa hàng kính boutique: gọng axetat Mazzucchelli với bản lề 7 chấu và tròng demo để thay bằng tròng theo đơn. Logo và màu sắc OEM/ODM từ 300 cặp/mẫu."
-seoKeywords: "nhà sản xuất gọng axetat vân đồi mồi unisex, gọng kính quang học axetat OEM lắp được tròng theo đơn, gọng kính quang học tùy chỉnh tại Trung Quốc, kính nhãn hiệu riêng cho cửa hàng concept, bán buôn gọng kính quang học bản lề nhiều chấu, gọng kính quang học với logo laser tùy chỉnh, sản xuất gọng kính axetat Mazzucchelli, gọng kính quang học ODM phối màu tùy chỉnh"
+seoTitle: "Nhà sản xuất gọng kính quang học tròn mảnh thương hiệu riêng | KAO-004"
+seoDescription: "Gọng kính quang học tròn mảnh axetat Mazzucchelli, sản xuất dưới thương hiệu riêng của bạn với thiết kế gọng điều chỉnh theo bản yêu cầu thương hiệu; 300 cặp/mẫu thiết kế."
+seoKeywords: "nhà sản xuất kính mắt thương hiệu riêng, gọng kính quang học tròn mảnh, kính axetat Mazzucchelli, nhà sản xuất gọng kính theo yêu cầu, gọng axetat tròn OEM, sản xuất gọng kính thương hiệu riêng, gọng kính quang học ODM, nhà cung cấp gọng kính quang học theo yêu cầu"
 ---
 
 ## Đặc điểm

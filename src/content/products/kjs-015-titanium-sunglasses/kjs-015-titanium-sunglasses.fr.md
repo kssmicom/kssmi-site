@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KJS-015 Lunettes de Soleil Unisexes en Titane Audacieuses | Fabricant sur Mesure"
-seoDescription: "Vous recherchez des montures sur mesure en titane de qualité aérospatiale ? Devenez partenaire de notre usine pour une personnalisation OEM/ODM premium avec placage ionique résilient et un MOQ de 300."
-seoKeywords: "fabricant de lunettes de soleil en titane, lunettes personnalisées OEM, lunettes de soleil en titane sur mesure, lunettes de marques indépendantes premium, production de lunettes CNC Chine, usine de lunettes de soleil personnalisées, montures en titane de luxe en gros, lunettes de soleil de marque de distributeur sur mesure"
+seoTitle: "Fabricant OEM de Lunettes de Soleil Navigator en Titane | KJS-015"
+seoDescription: "Silhouette navigator affirmée en titane avec placage ionique. Menez le modèle du développement ODM à la production sous votre marque, dès 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil en titane, usine de lunettes de soleil navigator OEM, lunettes de soleil en titane en marque privée, développement de lunettes navigator personnalisées, montures en titane affirmées, fabrication de lunettes de soleil en titane de luxe, production de lunettes de soleil OEM/ODM"
 ---
 
 ## Caractéristiques

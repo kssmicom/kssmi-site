@@ -34,9 +34,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Frame Optik Asetat Retro Klasik KAO-332 | Supplier Grosir"
-seoDescription: "Tingkatkan koleksi label pribadi sampeyan nganggo frame optik asetat premium KAO-332. Asetat Mazzucchelli kustom, engsel keling 3+2, dhukungan OEM/ODM & MOQ 300 pcs."
-seoKeywords: "frame optik asetat, produsen kacamata kustom, frame optik label pribadi, kacamata asetat Mazzucchelli, pabrik kacamata cina, grosir frame unisex, supplier frame optik kustom"
+seoTitle: "Produsen Frame Optik Asetat Persegi Kustom | KAO-332"
+seoDescription: "Frame optik persegi asetat Mazzucchelli kanthi rim kandel, lembaran rong warna, digawe miturut ukuran panjenengan ing label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame optik asetat Mazzucchelli, frame optik persegi asetat rim kandel OEM, frame kacamata asetat label pribadi, pangembangan frame asetat rong warna, pabrik frame optik asetat kustom, kustomisasi ukuran frame asetat, pemasok frame optik asetat OEM"
 ---
 
 ## Fitur

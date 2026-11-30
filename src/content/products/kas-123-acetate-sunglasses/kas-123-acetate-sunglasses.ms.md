@@ -43,9 +43,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-123 Cermin Mata Hitam Asetat Fesyen Bertenaga | Kilang Tersuai China"
-seoDescription: "Bekerjasama dengan pengeluar tersuai terkemuka untuk cermin mata hitam asetat KAS-123 yang bertenaga. Kami pakar dalam OEM/ODM untuk jenama mewah dengan 300 MOQ dan penyesuaian penuh."
-seoKeywords: "pengeluar cermin mata hitam asetat, cermin mata OEM tersuai, cermin mata hitam label peribadi mewah, bingkai asetat borong, kilang cermin mata China, cermin mata hitam fesyen bertenaga OEM, pembekal cermin mata premium, pengeluaran cermin mata hitam China"
+seoTitle: "Kilang OEM cermin mata hitam asetat segi empat sama dengan rim atas rata tersuai | KAS-123"
+seoDescription: "Cermin mata hitam asetat segi empat sama daripada Mazzucchelli, JIMEI atau JINYU dengan rim atas rata. Bangunkan garis bingkai atas bersegi dan pilih tona kanta untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam segi empat asetat, kilang cermin mata hitam asetat rim atas rata, cermin mata hitam asetat label peribadi OEM, pembekal cermin mata hitam asetat Mazzucchelli, cermin mata hitam segi empat OEM ODM, pembangunan cermin mata hitam asetat tersuai, pengilang cermin mata hitam tersuai"
 ---
 
 ## Ciri-ciri Utama

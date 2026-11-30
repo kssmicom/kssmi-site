@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KAS-302 Bold Unisex Acetate Sunglasses | Bespoke Manufacturer"
-seoDescription: "Elevate your private label portfolio with KAS-302 bold unisex acetate sunglasses. Premium Mazzucchelli material and OEM/ODM customization with 300 MOQ."
-seoKeywords: "acetate sunglasses, unisex sunglasses, eyewear manufacturer, China eyewear factory, luxury fashion brands, private label eyewear, custom eyewear production, OEM sunglasses supplier"
+seoTitle: "Mazzucchelli Bold Oval Acetate Sunglasses OEM Factory | KAS-302"
+seoDescription: "Bold oval acetate sunglasses with a raised upper rim in Mazzucchelli acetate. Adapt unisex fit and nylon lens tint for private label; 300 pairs/model."
+seoKeywords: "custom oval acetate sunglasses manufacturer, OEM ODM unisex acetate sunglasses, private label acetate sunglasses, Mazzucchelli acetate sunglasses factory, bold oval acetate sunglasses supplier, wide acetate sunglass OEM, custom acetate sunglasses manufacturer"
 ---
 
 ## Technical Features

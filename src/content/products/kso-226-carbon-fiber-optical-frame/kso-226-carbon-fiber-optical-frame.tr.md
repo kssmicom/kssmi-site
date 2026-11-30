@@ -35,9 +35,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "KSO-226 Lüks Karbon Elyaf Optik Çerçeve | OEM Üreticisi"
-seoDescription: "Lider bir Çinli üreticiden benzersiz maun desenli KSO-226 lüks karbon elyaf optik çerçeveleri tedarik edin. 200 MOQ ile ölçeklenebilir OEM/ODM özelleştirme."
-seoKeywords: "karbon elyaf optik çerçeve üreticisi, KSO-226 özel karbon elyaf gözlük, toptan optik çerçeve Çin, özel marka karbon elyaf gözlük, lüks gözlük OEM tedarikçisi, maun desenli karbon elyaf çerçeveler, B2B optik çerçeve fabrikası, özel karbon elyaf gözlük ODM"
+seoTitle: "OEM kare karbon elyaf optik çerçeveler fabrikası | KSO-226"
+seoDescription: "Yuvarlatılmış köşeli kare karbon elyaf optik çerçeveler; maun kaplama ön yüz ve titanyum saplarla ODM için desen ve uyumu belirleyin, minimum 200 çift/model."
+seoKeywords: "kare karbon elyaf optik çerçeveler, kare karbon elyaf gözlük çerçevesi üreticisi, maun desenli karbon elyaf çerçeveler, titanyum saplı kare optik çerçeve, özel etiket kare optik çerçeveler, karbon elyaf çerçeve geliştirme OEM ODM, özel üretim yuvarlatılmış köşeli kare çerçeveler"
 ---
 
 ## Özellikler

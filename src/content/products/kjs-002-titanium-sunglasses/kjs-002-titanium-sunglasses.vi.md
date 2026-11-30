@@ -39,9 +39,9 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Kính mát titan axetat cao cấp KJS-002 | Đối tác sản xuất"
-seoDescription: "Nâng tầm danh mục thương hiệu riêng của bạn với kính mát titan axetat cao cấp tùy chỉnh. Thiết kế lai cao cấp, các tùy chọn tròng kính tùy chỉnh và MOQ 300 chiếc."
-seoKeywords: "nhà sản xuất kính mát titan axetat, nhà cung cấp kính mát OEM tùy chỉnh, kính mắt nhãn hiệu riêng xa xỉ, xưởng kính mát Trung Quốc cao cấp, kính mắt axetat tùy chỉnh, bán buôn kính mát titan xa xỉ, sản xuất kính mắt đặt làm tại Trung Quốc"
+seoTitle: "Nhà sản xuất kính mát vuông axetat titan theo yêu cầu | KJS-002"
+seoDescription: "Kính mát vuông kết hợp mặt axetat với càng titan và tròng nylon; chúng tôi hoàn thiện gọng vuông và phối màu cho nhãn riêng, từ 300 cặp/mẫu."
+seoKeywords: "kính mát vuông axetat titan, nhà sản xuất kính mát vuông theo yêu cầu, OEM kính mát nhãn riêng càng titan, phát triển ODM kính vuông, nhà máy kính mát axetat titan tròng nylon, tìm nguồn gọng vuông axetat titan, sản xuất kính kết hợp vật liệu theo yêu cầu"
 ---
 
 ## Đặc điểm
