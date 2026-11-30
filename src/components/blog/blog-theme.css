@@ -100,7 +100,7 @@
   border-top: 1px solid var(--blog-line);
 }
 
-/* Editorial Tables — horizontally scrollable on narrow phones without breaking page width */
+/* Editorial Tables — scrollable on phones, content-width on desktop */
 .blog-prose table {
   display: block;
   width: 100%;
@@ -113,6 +113,15 @@
   border-radius: 0.75rem;
   box-shadow: inset 0 0 0 1px var(--blog-line);
   background: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .blog-prose table {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    overflow-x: auto;
+  }
 }
 
 .blog-prose thead {
@@ -148,6 +157,10 @@
 
 .blog-z-row {
   margin: 1.35rem 0 1.55rem;
+}
+
+.blog-z-row__text > *:first-child {
+  margin-top: 0;
 }
 
 .blog-z-row__text > *:last-child {
@@ -261,6 +274,10 @@
     perspective: 1100px;
   }
 
+  .blog-z-row.blog-z-row--table {
+    align-items: center;
+  }
+
   .blog-hero-split {
     align-items: center;
   }
@@ -314,6 +331,37 @@
   .blog-z-row.blog-z-row--media-left {
     grid-template-columns: 340px minmax(0, 1fr);
   }
+}
+
+
+/* FAQ: keep the numeric prefix and align answer text with the question's first word. */
+.blog-faq h3 {
+  padding-inline-start: 1.1em;
+  text-indent: -1.1em;
+}
+
+.blog-faq h3 ~ p,
+.blog-faq h3 ~ ul,
+.blog-faq h3 ~ ol {
+  margin-inline-start: 1.1em;
+}
+
+.blog-faq h3 ~ ul {
+  list-style: none;
+  padding-inline-start: 0;
+}
+
+.blog-faq h3 ~ ul > li {
+  position: relative;
+  padding-inline-start: 0;
+}
+
+.blog-faq h3 ~ ul > li::before {
+  content: '•';
+  position: absolute;
+  inset-inline-start: -1.1em;
+  color: var(--blog-accent);
+  font-weight: 650;
 }
 
 @media (prefers-reduced-motion: reduce) {

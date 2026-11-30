@@ -407,6 +407,44 @@ test('redirect stub, fragment, malformed HTML, empty dist, and CLI edge cases fa
   assert.match(badFlagRes.stderr, /Unknown option/);
 });
 
+test('blog article pages may declare only the translations that exist, with reciprocal alternates', () => {
+  const fx = createDistDir();
+  const slug = 'partial-translation';
+  const enCanonical = `${ORIGIN}/blog/${slug}/`;
+  const zhCanonical = `${ORIGIN}/zh/blog/${slug}/`;
+  const alternates = [
+    { hreflang: 'en', href: enCanonical },
+    { hreflang: 'zh', href: zhCanonical },
+    { hreflang: 'x-default', href: enCanonical },
+  ];
+  const blogHtml = (lang, canonical) => buildIndexableHtml({ lang, canonical, alternates })
+    .replace(
+      '<main id="main-content" tabindex="-1">',
+      '<main id="main-content" tabindex="-1" data-blog-article="true">'
+    );
+
+  writeFile(path.join(fx.distDir, `blog/${slug}/index.html`), blogHtml('en', enCanonical));
+  writeFile(path.join(fx.distDir, `zh/blog/${slug}/index.html`), blogHtml('zh', zhCanonical));
+
+  const res = runValidator(fx.distDir);
+  assert.equal(res.status, 0, res.stderr);
+
+  // The same partial set is invalid without x-default.
+  const fxBad = createDistDir();
+  const badAlternates = alternates.filter((item) => item.hreflang !== 'x-default');
+  const badHtml = (lang, canonical) => buildIndexableHtml({ lang, canonical, alternates: badAlternates })
+    .replace(
+      '<main id="main-content" tabindex="-1">',
+      '<main id="main-content" tabindex="-1" data-blog-article="true">'
+    );
+  writeFile(path.join(fxBad.distDir, `blog/${slug}/index.html`), badHtml('en', enCanonical));
+  writeFile(path.join(fxBad.distDir, `zh/blog/${slug}/index.html`), badHtml('zh', zhCanonical));
+
+  const badRes = runValidator(fxBad.distDir);
+  assert.equal(badRes.status, 1);
+  assert.match(badRes.stderr, /MISSING_HREFLANG/);
+});
+
 test('indexable /customization/ routes require the full 17-language reciprocal hreflang matrix', () => {
   const fxPass = createDistDir();
   seedCluster(fxPass.distDir, '/');

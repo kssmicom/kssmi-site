@@ -13,7 +13,9 @@
  *     `og:url` matching canonical.
  *   - Enforces full indexable pages: exact 1 self-pointing canonical, exact 1 `og:url`
  *     matching canonical, valid KS `og:image`/`twitter:image`, matching `<html lang>`,
- *     and complete 17-language + `x-default` reciprocal hreflang matrix.
+ *     and a complete 17-language + `x-default` reciprocal hreflang matrix.
+ *     Blog article pages are the exception: they may declare only the translations
+ *     that actually exist, plus `en` and `x-default`, and must stay reciprocal.
  */
 
 import fs from 'node:fs';
@@ -308,6 +310,7 @@ export function parseHtmlIdentity(html) {
     ogUrls,
     ogImages,
     twitterImages,
+    isBlogArticle: /data-blog-article\s*=\s*["']true["']/i.test(html),
   };
 }
 
@@ -838,7 +841,8 @@ export function validateHreflangAndIdentity({
       continue;
     }
 
-    // 5. Full indexable pages: language & complete reciprocal hreflang matrix
+    // 5. Full indexable pages: language and reciprocal hreflang matrix.
+    // Blog article pages may omit untranslated locales; all other pages require 17 + x-default.
     summaryCounts.indexablePages++;
 
     if (!LANGUAGE_SET.has(doc.sourceLang)) {
@@ -880,7 +884,10 @@ export function validateHreflangAndIdentity({
       }
     }
 
-    for (const hreflang of REQUIRED_HREFLANGS) {
+    const requiredHreflangs = doc.isBlogArticle
+      ? [...new Set([...(doc.sourceLang ? [doc.sourceLang] : []), 'en', 'x-default'])]
+      : REQUIRED_HREFLANGS;
+    for (const hreflang of requiredHreflangs) {
       if (!seen.has(hreflang)) {
         issues.push({
           code: 'MISSING_HREFLANG',

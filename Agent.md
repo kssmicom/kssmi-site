@@ -172,6 +172,8 @@ Configured in `astro.config.mjs`:
 - RTL support: Arabic (`ar`) uses RTL layout
 - Translations in: `src/translations/index.ts` (17 language objects)
 
+**Blog translation routing (do not regress):** Blog article pages are generated only for languages that have a matching `src/content/blog/<slug>/<slug>.<lang>.md`. Non-English blog listings show only translated posts; blog sitemaps and article hreflang include only existing translations plus `x-default`. Blog hub pages remain across all 17 languages, and blog filter pages follow the translations that exist. This exception is enforced by `src/components/blog/blogData.ts`, `src/pages/[lang]/blog/[...path].astro`, `src/pages/[lang]/blog/index.astro`, `src/scripts/generate-sitemap.js`, `scripts/validate-hreflang.mjs` and `scripts/validate-final-artifacts.mjs`; every other indexable page type still requires the full 17-language hreflang matrix. `BlogDetailPage.astro` passes the article's available languages to `Header.astro` (`availableLangs` + `languageFallbackPath="blog"`), so a language switch for an untranslated article lands on that language's blog hub instead of a missing article URL.
+
 ### Locale Detection in English-Tree Pages (CRITICAL)
 
 English-tree pages (those without `[lang]` prefix, e.g., `product/index.astro`) use a standard

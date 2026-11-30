@@ -8,10 +8,17 @@ interface Props {
    * once the hero leaves the viewport.
    */
   transparent?: boolean;
+  /** Languages where the current page actually exists; omitted means all. */
+  availableLangs?: string[];
+  /** Fallback route segment for unavailable languages (for example, "blog"). */
+  languageFallbackPath?: string;
 }
 
 const lang = Astro.props.lang || 'en';
 const transparent = Astro.props.transparent ?? false;
+const availableLangs = Astro.props.availableLangs;
+const languageFallbackPath = Astro.props.languageFallbackPath;
+const fallbackSegment = (languageFallbackPath || '').replace(/^\/+|\/+$/g, '');
 const isRTL = lang === 'ar';
 
 // Get translation file for UI text
@@ -300,7 +307,12 @@ const languageNames = {
                 {Object.entries(languageNames).map(([langCode, displayName]) => {
                   const isActive = langCode === lang;
                   // Build correct URL: /en/path or /fr/path (not /frit/path)
-                  const langUrl = langCode === 'en' ? (pagePath === '/' ? '/' : pagePath) : `/${langCode}${pagePath === '/' ? '' : pagePath}`;
+                  const articleUrl = langCode === 'en' ? (pagePath === '/' ? '/' : pagePath) : `/${langCode}${pagePath === '/' ? '' : pagePath}`;
+                  const fallbackUrl = fallbackSegment
+                    ? (langCode === 'en' ? `/${fallbackSegment}/` : `/${langCode}/${fallbackSegment}/`)
+                    : (langCode === 'en' ? '/' : `/${langCode}/`);
+                  const hasCurrentPage = !availableLangs || availableLangs.includes(langCode);
+                  const langUrl = hasCurrentPage ? articleUrl : fallbackUrl;
                   return (
                     <a href={langUrl} class:list={['block py-2.5 px-4 text-sm font-medium transition-all duration-200 rounded-sm', isActive ? 'text-[#c9a66b] font-bold' : 'text-white/90 hover:bg-white/10 active:bg-white/10 focus-visible:bg-white/10 focus-within:bg-white/10 hover:text-[#c9a66b] active:text-[#c9a66b] focus-visible:text-[#c9a66b] focus-within:text-[#c9a66b] hover:pl-6 active:pl-6 focus-visible:pl-6 focus-within:pl-6 whitespace-nowrap']}>
                       {displayName}

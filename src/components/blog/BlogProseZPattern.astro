@@ -2,13 +2,13 @@
 /**
  * Build-time transformer that turns standalone Markdown image paragraphs (<p><img ...></p>)
  * inside `<Content />` into alternating left/right Z-pattern editorial rows paired with the
- * immediately preceding paragraph or list block. Zero runtime JS, zero CLS.
+ * immediately preceding paragraph, list or table block. Zero runtime JS, zero CLS.
  */
 const rawHtml = await Astro.slots.render('default');
 
 function extractTrailingBlock(htmlBefore: string): { prefix: string; block: string } | null {
   const trimmed = htmlBefore.replace(/\s+$/, '');
-  const endMatch = trimmed.match(/<\/(p|ul|ol)>$/i);
+  const endMatch = trimmed.match(/<\/(p|ul|ol|table)>$/i);
   if (!endMatch) return null;
   const tag = endMatch[1].toLowerCase();
   const tokenRe = new RegExp(`<(\\/?)${tag}\\b[^>]*>`, 'gi');
@@ -53,9 +53,10 @@ function transformBlogProse(html: string): string {
       zCount += 1;
       // Cover image sits on the right; first inline image starts on the left, then alternates.
       const sideClass = zCount % 2 === 1 ? 'blog-z-row--media-left' : 'blog-z-row--media-right';
+      const tableClass = extracted.block.trimStart().startsWith('<table') ? ' blog-z-row--table' : '';
       result =
         extracted.prefix +
-        `<div class="blog-z-row ${sideClass}">` +
+        `<div class="blog-z-row ${sideClass}${tableClass}">` +
         `<div class="blog-z-row__text">${extracted.block}</div>` +
         `<figure class="blog-z-row__media">${imgHtml}</figure>` +
         `</div>`;
@@ -68,7 +69,24 @@ function transformBlogProse(html: string): string {
   return result;
 }
 
-const transformedHtml = transformBlogProse(rawHtml);
+function wrapFaqSection(html: string): string {
+  const lastHr = html.lastIndexOf('<hr');
+  const boundary = lastHr === -1 ? html.length : lastHr;
+  const beforeBoundary = html.slice(0, boundary);
+  const h2Matches = [...beforeBoundary.matchAll(/<h2\b[^>]*>/gi)];
+
+  for (let i = h2Matches.length - 1; i >= 0; i -= 1) {
+    const match = h2Matches[i];
+    if (typeof match.index !== 'number') continue;
+    const section = html.slice(match.index, boundary);
+    if (!/<h3\b/i.test(section)) continue;
+    return `${html.slice(0, match.index)}<section class="blog-faq">${section}</section>${html.slice(boundary)}`;
+  }
+
+  return html;
+}
+
+const transformedHtml = wrapFaqSection(transformBlogProse(rawHtml));
 ---
 
 <div class="blog-prose" set:html={transformedHtml} />

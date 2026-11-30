@@ -5,18 +5,26 @@ import { getActiveBlogFilterPaths, getBlogSlugs } from '../../../components/blog
 import { LANGUAGES } from '../../../translations';
 
 export async function getStaticPaths() {
-  const [slugs, filters] = await Promise.all([getBlogSlugs(), getActiveBlogFilterPaths()]);
   const nonEnLangs = LANGUAGES.filter((l) => l !== 'en');
-  return nonEnLangs.flatMap((lang) => [
-    ...slugs.map((slug) => ({
-      params: { lang, path: slug },
-      props: { kind: 'article' as const, slug },
-    })),
-    ...filters.map((filter) => ({
-      params: { lang, path: filter.path },
-      props: { kind: 'filter' as const, topic: filter.topic, subtopic: filter.subtopic },
-    })),
-  ]);
+  const routes = await Promise.all(
+    nonEnLangs.map(async (lang) => {
+      const [slugs, filters] = await Promise.all([
+        getBlogSlugs(lang),
+        getActiveBlogFilterPaths(lang),
+      ]);
+      return [
+        ...slugs.map((slug) => ({
+          params: { lang, path: slug },
+          props: { kind: 'article' as const, slug },
+        })),
+        ...filters.map((filter) => ({
+          params: { lang, path: filter.path },
+          props: { kind: 'filter' as const, topic: filter.topic, subtopic: filter.subtopic },
+        })),
+      ];
+    })
+  );
+  return routes.flat();
 }
 
 const { lang } = Astro.params;

@@ -12,7 +12,7 @@ export async function getStaticPaths() {
 }
 
 const { lang } = Astro.props;
-const slugs = await getBlogSlugs();
+const slugs = await getBlogSlugs(lang);
 const empty = slugs.length === 0;
 const t = await getTranslations(lang);
 ---

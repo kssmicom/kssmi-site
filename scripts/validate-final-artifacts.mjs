@@ -9,10 +9,12 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { blogTableLayoutErrors } from './blog-layout-checks.mjs';
 
 const dist = path.resolve(process.argv[2] || 'dist');
 const KEEP = ['en','it','es','fr','de','pt','ru','ja','tr','ar','ko','zh','hi','vi','jv','ms','tg'];
 const errors = [];
+let childSitemapCount = 0;
 
 function fail(msg) { errors.push(msg); }
 
@@ -38,15 +40,25 @@ if (!fs.existsSync(smPath)) {
   }
   if (stack.length) fail(`sitemap.xml 有未闭合标签：${stack.join(',')}`);
 
-  const hasBlogs = KEEP.some((lang) => fs.existsSync(path.join(dist, lang, 'sitemap-blogs.xml')));
-  const expectedKinds = hasBlogs ? ['core', 'products', 'blogs'] : ['core', 'products'];
   const entries = [...xml.matchAll(/<sitemap>\s*<loc>([^<]+)<\/loc>/g)].map(x => x[1].trim());
-  if (entries.length !== KEEP.length * expectedKinds.length) fail(`sitemap 索引应为 ${KEEP.length * expectedKinds.length} 条（17 语种 × ${expectedKinds.join('/')}），实际 ${entries.length}`);
+  const expectedEntries = new Set();
   for (const lang of KEEP) {
-    for (const kind of expectedKinds) {
-      const expected = `/${lang}/sitemap-${kind}.xml`;
-      if (!entries.some(u => new URL(u).pathname === expected)) fail(`sitemap 缺少语种文件：${expected}`);
+    expectedEntries.add(`/${lang}/sitemap-core.xml`);
+    expectedEntries.add(`/${lang}/sitemap-products.xml`);
+    for (const kind of ['blogs', 'features']) {
+      if (fs.existsSync(path.join(dist, lang, `sitemap-${kind}.xml`))) {
+        expectedEntries.add(`/${lang}/sitemap-${kind}.xml`);
+      }
     }
+  }
+  childSitemapCount = expectedEntries.size;
+  const actualEntries = new Set(entries.map(u => new URL(u).pathname));
+  if (entries.length !== actualEntries.size) fail('sitemap 索引存在重复条目');
+  for (const expected of expectedEntries) {
+    if (!actualEntries.has(expected)) fail(`sitemap 缺少语种文件：${expected}`);
+  }
+  for (const actual of actualEntries) {
+    if (!expectedEntries.has(actual)) fail(`sitemap 包含未预期的文件：${actual}`);
   }
   for (const u of entries) {
     const p = u.replace(/^https?:\/\/[^/]+/, '');
@@ -83,6 +95,11 @@ function verifyLandmarks(dir) {
     if (entry.isDirectory()) { verifyLandmarks(file); continue; }
     if (!entry.name.endsWith('.html')) continue;
     const html = fs.readFileSync(file, 'utf8');
+    if (/\bclass=["'][^"']*\bblog-prose\b/.test(html)) {
+      for (const error of blogTableLayoutErrors(html)) {
+        fail(`${path.relative(dist, file)}: ${error}`);
+      }
+    }
     if (!/<html\b/i.test(html)) {
       const rel = path.relative(dist, file).replaceAll('\\', '/');
       if (/^(?:[a-z]{2}\/)?product\/\d+\/index\.html$/.test(rel)) {
@@ -117,5 +134,5 @@ if (errors.length) {
   for (const e of errors.slice(0, 20)) console.error('  ✗ ' + e);
   process.exit(1);
 }
-console.log('最终产物校验通过：sitemap XML 合法、34 个子 sitemap、17 语种核心页面可索引');
+console.log(`最终产物校验通过：sitemap XML 合法、${childSitemapCount} 个子 sitemap、17 语种核心页面可索引`);
 console.log(`正文结构校验通过：${landmarkPages} 个完整页面的 main 与跳转目标唯一`);

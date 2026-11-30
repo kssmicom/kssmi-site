@@ -388,7 +388,11 @@ locales.forEach(lang => {
       if (!fs.existsSync(enFile)) continue;
 
       const localizedFile = path.join(slugDir, `${slug}.${lang}.md`);
-      const targetFile = fs.existsSync(localizedFile) ? localizedFile : enFile;
+      const hasLocalized = fs.existsSync(localizedFile);
+      // Non-English sitemaps only list articles that actually have a localized file.
+      // Untranslated English articles must not create localized URLs or hreflang targets.
+      if (lang !== 'en' && !hasLocalized) continue;
+      const targetFile = hasLocalized ? localizedFile : enFile;
       const articleDir = `src/content/blog/${slug}`;
       const articleLastmod = newestDateString([langContentDate(articleDir, lang), langContentDate(articleDir, 'en')]);
       if (articleLastmod) articleDates.push(articleLastmod);

@@ -17,6 +17,7 @@ import { BLOG_POST_COMPONENTS } from '../blog/posts/registry';
 import {
   blogPath,
   buildBlogTopicTree,
+  getBlogAvailableLangs,
   getBlogPosts,
 } from '../blog/blogData';
 import { getBlogUi, getTopicTitle } from '../../data/blogTaxonomy';
@@ -38,6 +39,7 @@ const post = allPosts.find((p) => p.slug === slug);
 if (!post) {
   throw new Error(`Missing blog article content for slug: ${slug}`);
 }
+const blogLangs = await getBlogAvailableLangs(slug);
 
 const relatedPosts = allPosts
   .filter((p) => p.slug !== post.slug)
@@ -113,6 +115,7 @@ const articleSchema = {
 function stripInlineMarkdown(text: string): string {
   return text
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/^\s*[-*]\s+/gm, '• ')
     .replace(/[*_`~]+/g, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -126,12 +129,14 @@ function extractFaqItemsFromMarkdown(body?: string): Array<{ question: string; a
   const faqSection = lastH2Idx === -1 ? beforeFooter : beforeFooter.slice(lastH2Idx);
 
   const items: Array<{ question: string; answer: string }> = [];
-  const blockRe = /^###\s+\d+\.\s+([^\n]+)\r?\n+([\s\S]*?)(?=\r?\n###\s+\d+\.|\s*$)/gm;
-  for (const match of faqSection.matchAll(blockRe)) {
-    const question = stripInlineMarkdown(match[1]);
-    const answer = stripInlineMarkdown(match[2]);
+  const blocks = faqSection.split(/^###\s+(?:\d+\.\s+)?/m).slice(1);
+  for (const block of blocks) {
+    const newline = block.indexOf('\n');
+    if (newline === -1) continue;
+    const question = block.slice(0, newline).trim();
+    const answer = block.slice(newline + 1).trim();
     if (question && answer) {
-      items.push({ question, answer });
+      items.push({ question: stripInlineMarkdown(question), answer: stripInlineMarkdown(answer) });
     }
   }
   return items;
@@ -161,17 +166,19 @@ const faqSchema = faqItems.length > 0
   image={post.cover}
   lcpImage={post.cover}
   type="article"
+  hreflangLangs={blogLangs}
 >
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
 
-  <Header lang={lang} />
+  <Header lang={lang} availableLangs={blogLangs} languageFallbackPath="blog" />
   <Breadcrumb items={breadcrumbItems} lang={lang} />
 
   <main
     id="main-content"
     tabindex="-1"
     data-pagefind-body="true"
+    data-blog-article="true"
     class="w-full min-h-screen py-6 lg:py-8 bg-stone-50 blog-page"
     dir={isRTL ? 'rtl' : 'ltr'}
   >

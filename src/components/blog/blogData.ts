@@ -17,6 +17,7 @@ import {
   getTopicTitle,
   resolveBlogTopicKey,
 } from '../../data/blogTaxonomy';
+import { LANGUAGES } from '../../translations';
 
 export interface BlogPostSummary {
   slug: string;
@@ -63,16 +64,24 @@ function estimateReadingMinutes(body?: string): number {
   return Math.max(2, Math.round(totalUnits / 220));
 }
 
-/** Load all blog articles localized to `lang` (falls back to `en` if a translation file is absent). */
+function getEntrySlug(entry: CollectionEntry<'blog'>): string {
+  const folder = entry.id.split('/')[0];
+  return (typeof entry.data.slug === 'string' && entry.data.slug.trim())
+    ? entry.data.slug.trim()
+    : folder;
+}
+
+/**
+ * Load blog articles localized to `lang`.
+ * Non-English listings must not fall back to English content: an untranslated
+ * article should not create a localized URL, listing card, or hreflang target.
+ */
 export async function getBlogPosts(lang: string): Promise<BlogPostSummary[]> {
   const entries = await getCollection('blog');
   const bySlug = new Map<string, Map<string, CollectionEntry<'blog'>>>();
 
   for (const entry of entries) {
-    const folder = entry.id.split('/')[0];
-    const slug = (typeof entry.data.slug === 'string' && entry.data.slug.trim())
-      ? entry.data.slug.trim()
-      : folder;
+    const slug = getEntrySlug(entry);
     const entryLang = (entry.data.lang as string) || 'en';
     if (!bySlug.has(slug)) bySlug.set(slug, new Map());
     bySlug.get(slug)!.set(entryLang, entry);
@@ -82,7 +91,8 @@ export async function getBlogPosts(lang: string): Promise<BlogPostSummary[]> {
   for (const [slug, langMap] of bySlug.entries()) {
     const enEntry = langMap.get('en');
     if (!enEntry) continue;
-    const picked = langMap.get(lang) ?? enEntry;
+    const picked = langMap.get(lang);
+    if (!picked) continue;
     const data = picked.data;
     const enData = enEntry.data;
     const topicKey = resolveBlogTopicKey(
@@ -122,14 +132,25 @@ export async function getBlogPosts(lang: string): Promise<BlogPostSummary[]> {
   });
 }
 
-export async function getBlogSlugs(): Promise<string[]> {
-  const posts = await getBlogPosts('en');
+/** Languages that actually have an entry for this blog slug, in site order. */
+export async function getBlogAvailableLangs(slug: string): Promise<string[]> {
+  const entries = await getCollection('blog');
+  const available = new Set<string>();
+  for (const entry of entries) {
+    if (getEntrySlug(entry) !== slug) continue;
+    available.add((entry.data.lang as string) || 'en');
+  }
+  return LANGUAGES.filter((lang) => available.has(lang));
+}
+
+export async function getBlogSlugs(lang: string = 'en'): Promise<string[]> {
+  const posts = await getBlogPosts(lang);
   return posts.map((p) => p.slug);
 }
 
-/** Active `/blog/<topic>/` and `/blog/<topic>/<subtopic>/` paths that contain at least one post. */
-export async function getActiveBlogFilterPaths(): Promise<Array<{ path: string; topic: string; subtopic?: string }>> {
-  const posts = await getBlogPosts('en');
+/** Active `/blog/<topic>/` and `/blog/<topic>/<subtopic>/` paths for `lang` that contain at least one post. */
+export async function getActiveBlogFilterPaths(lang: string = 'en'): Promise<Array<{ path: string; topic: string; subtopic?: string }>> {
+  const posts = await getBlogPosts(lang);
   const seen = new Set<string>();
   const filters: Array<{ path: string; topic: string; subtopic?: string }> = [];
 
