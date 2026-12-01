@@ -26,11 +26,11 @@ if (!d) throw new Error(`Missing contact visit data for ${lang}`);
           />
         </div>
         {d.imageCaption && (
-          <figcaption class="mt-3 text-xs leading-relaxed text-stone-500">{d.imageCaption}</figcaption>
+          <figcaption class="mt-3 text-[13px] leading-relaxed text-stone-600">{d.imageCaption}</figcaption>
         )}
       </figure>
 
-      <div class="lg:col-span-6">
+      <div class="lg:col-span-6 lg:pe-6 2xl:pe-0">
         <SectionHeader
           eyebrow={d.eyebrow}
           heading={d.heading}
@@ -39,19 +39,19 @@ if (!d) throw new Error(`Missing contact visit data for ${lang}`);
         />
 
         <div class="mt-8 rounded-2xl border border-stone-200 bg-[#faf8f4] py-6 ps-6 pe-12 md:py-7 md:ps-7 md:pe-7">
-          <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8B7355]">{d.addressLabel}</p>
+          <p class="text-[13px] font-medium text-[#6B5340]">{d.addressLabel}</p>
           <p class="mt-3 text-base font-medium leading-relaxed text-[#3B2F26]">{d.address}</p>
           {d.addressZh && (
-            <p class="mt-2 text-xs leading-relaxed text-stone-500" lang="zh-CN">{d.addressZh}</p>
+            <p class="mt-2 text-[13px] leading-relaxed text-stone-600" lang="zh-CN">{d.addressZh}</p>
           )}
           <a
             href={d.mapUrl}
             target="_blank"
             rel="noopener noreferrer"
-            class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B7355] underline decoration-[#8B7355]/30 underline-offset-4 transition-colors duration-300 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37]"
+            class="group mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#6B5340] underline decoration-[#6B5340]/35 underline-offset-4 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:text-[#3B2F26] active:text-[#3B2F26] focus-visible:text-[#3B2F26] focus-within:text-[#3B2F26]"
           >
             {d.mapLabel}
-            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="h-3.5 w-3.5 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
           </a>
@@ -60,16 +60,16 @@ if (!d) throw new Error(`Missing contact visit data for ${lang}`);
         <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <a
             href={d.visitCtaUrl}
-            class="inline-flex items-center justify-center gap-2 rounded-full bg-[#5D4E37] px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#4A3D2E] active:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E]"
+            class="group inline-flex items-center justify-center gap-2 rounded-full bg-[#5D4E37] px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-[#4A3D2E] active:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E]"
           >
             {d.visitCta}
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
           </a>
         </div>
 
-        <p class="mt-5 text-sm leading-relaxed text-stone-500">{d.note}</p>
+        <p class="mt-5 pe-12 text-sm leading-relaxed text-stone-600 md:pe-0">{d.note}</p>
       </div>
     </div>
   </div>

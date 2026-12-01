@@ -14,7 +14,7 @@ const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
 
 <section
   id="contact-hero"
-  class="relative isolate overflow-hidden bg-[#160d08]"
+  class="relative isolate overflow-hidden bg-[#140c08]"
   aria-labelledby="contact-hero-title"
   dir={lang === 'ar' ? 'rtl' : 'ltr'}
 >
@@ -32,46 +32,45 @@ const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
   )}
 
   <div
-    class="absolute inset-0 -z-10 bg-gradient-to-r from-[#120a06]/95 via-[#1b1009]/88 to-[#1b1009]/45"
+    class="absolute inset-0 -z-10 bg-gradient-to-r rtl:bg-gradient-to-l from-[#120b07]/93 via-[#18100a]/84 to-[#18100a]/50"
     aria-hidden="true"
   ></div>
   <div
-    class="absolute inset-x-0 bottom-0 -z-10 h-64 bg-gradient-to-t from-[#120a06] via-[#120a06]/80 to-transparent"
+    class="absolute inset-x-0 bottom-0 -z-10 h-56 bg-gradient-to-t from-[#120b07]/92 via-[#120b07]/58 to-transparent"
     aria-hidden="true"
   ></div>
 
-  <div class="relative mx-auto w-[95%] max-w-[1860px] px-4 pb-12 pt-12 md:pb-24 md:pt-24 lg:w-[92%] lg:px-0 2xl:w-[87%]">
-    <div class="grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-14">
+  <div class="relative mx-auto w-[95%] max-w-[1860px] px-4 py-12 md:py-24 lg:w-[92%] lg:px-0 2xl:w-[87%]">
+    <div class="grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-14">
       <div class="lg:col-span-7">
         {d.eyebrow && (
-          <p class="mb-5 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#E0C48F]">
-            <span class="h-px w-8 bg-[#C9A66B]" aria-hidden="true"></span>
+          <p class="mb-4 text-[13px] font-medium text-[#E8C98F]">
             {d.eyebrow}
           </p>
         )}
 
         <h1
           id="contact-hero-title"
-          class="text-balance text-4xl font-bold leading-[1.04] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl"
+          class="text-balance text-4xl font-bold leading-[1.03] tracking-[-0.03em] text-white sm:text-5xl md:text-6xl lg:text-7xl"
         >
           <span class="block">{d.titleLine1}</span>
           <span class="mt-2 block text-[#E8C98F]">{d.titleLine2}</span>
         </h1>
 
         {d.description && (
-          <p class="mt-6 max-w-2xl text-base leading-relaxed text-stone-200/90 md:text-lg">
+          <p class="mt-6 max-w-2xl text-base leading-[1.7] text-stone-100/95 md:text-lg">
             {d.description}
           </p>
         )}
 
-        <div class="mt-9 flex flex-col gap-3 pe-12 sm:flex-row sm:flex-wrap sm:pe-0">
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
           {d.primaryCta && (
             <a
               href={d.primaryCtaUrl || '#contact-inquiry'}
-              class="group inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A66B] px-7 py-3.5 text-sm font-semibold text-[#24170F] shadow-lg shadow-black/20 transition-colors duration-300 hover:bg-[#D8B77F] active:bg-[#D8B77F] focus-visible:bg-[#D8B77F] focus-within:bg-[#D8B77F]"
+              class="group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#DFC086] to-[#C9A66B] px-7 py-3.5 text-[15px] font-semibold text-[#1E130B] shadow-[0_12px_28px_-10px_rgba(201,166,107,0.45),inset_0_1px_0_rgba(255,255,255,0.35)] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:from-[#EAD09B] focus-within:from-[#EAD09B] hover:to-[#D5B47A] focus-within:to-[#D5B47A] active:from-[#EAD09B] active:to-[#D5B47A] focus-visible:from-[#EAD09B] focus-visible:to-[#D5B47A]"
             >
               {d.primaryCta}
-              <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </a>
@@ -84,36 +83,30 @@ const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
               rel="noopener noreferrer"
               data-vjt-contact="whatsapp"
               data-vjt-placement="contact-hero-whatsapp"
-              class="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white/10 active:bg-white/10 focus-visible:bg-white/10 focus-within:bg-white/10"
+              class="inline-flex items-center justify-center gap-2.5 rounded-full border border-white/28 bg-white/[0.07] px-7 py-3.5 text-[15px] font-semibold text-white backdrop-blur-sm transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:border-white/45 active:border-white/45 focus-visible:border-white/45 focus-within:border-white/45 hover:bg-white/[0.13] focus-within:bg-white/[0.13] active:bg-white/[0.13] focus-visible:bg-white/[0.13]"
             >
+              <svg class="h-4 w-4 shrink-0 text-[#4ADE80]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
               {d.secondaryCta}
-              <span class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#22C55E] text-white shadow-sm shadow-black/20">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                </svg>
-              </span>
             </a>
           )}
         </div>
 
         {d.responseNote && (
-          <p class="mt-5 pe-12 text-xs font-medium uppercase tracking-[0.14em] text-stone-300/75 sm:pe-0">
+          <p class="mt-5 text-[13px] font-medium leading-relaxed text-stone-200 sm:text-sm">
             {d.responseNote}
           </p>
         )}
       </div>
 
-      <aside class="lg:col-span-5">
-        <!-- A tinted surface avoids a large live backdrop-filter layer while scrolling. -->
-        <div class="rounded-3xl border border-white/15 bg-[#3B322B]/95 py-6 ps-6 pe-12 shadow-2xl shadow-black/20 md:py-8 md:ps-8 md:pe-8">
-          <p class="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#E0C48F]">{d.directTitle || 'Direct line'}</p>
+      <aside aria-label={d.directTitle || 'Direct line'} class="lg:col-span-5">
+        <div class="rounded-3xl border border-white/14 bg-[#1A130E]/82 p-6 shadow-[0_28px_70px_-24px_rgba(0,0,0,0.65),inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-md md:p-8 lg:me-6 2xl:me-0">
+          <p class="text-[13px] font-medium text-[#E8C98F]">{d.directTitle || 'Direct line'}</p>
 
-          <div class="mt-5 flex items-start justify-between gap-4 border-b border-white/15 pb-5">
-            <div>
-              <p class="text-2xl font-bold leading-tight text-white">{d.contactName}</p>
-              <p class="mt-1 text-sm leading-relaxed text-stone-300">{d.contactRole}</p>
-            </div>
-            <span class="mt-1 inline-flex h-2.5 w-2.5 shrink-0 rounded-full bg-[#7C8B5A] ring-4 ring-[#7C8B5A]/15" aria-hidden="true"></span>
+          <div class="mt-3 border-b border-white/12 pb-5">
+            <p class="text-2xl font-bold leading-tight text-white">{d.contactName}</p>
+            <p class="mt-1 text-sm leading-relaxed text-stone-200">{d.contactRole}</p>
           </div>
 
           <div class="mt-5 space-y-2.5">
@@ -121,17 +114,22 @@ const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
               href={`mailto:${d.email}`}
               data-vjt-contact="mailto"
               data-vjt-placement="contact-hero-email"
-              class="group flex items-start gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 transition-colors duration-300 hover:bg-white/10 active:bg-white/10 focus-visible:bg-white/10 focus-within:bg-white/10"
+              class="group flex items-center justify-between gap-3 rounded-xl bg-white/[0.06] px-4 py-3.5 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-white/[0.11] focus-within:bg-white/[0.11] active:bg-white/[0.11] focus-visible:bg-white/[0.11]"
             >
-              <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#E0C48F]">
-                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <span class="flex min-w-0 items-center gap-3.5">
+                <svg class="h-[18px] w-[18px] shrink-0 text-[#E8C98F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
+                <span class="min-w-0">
+                  <span class="block text-[13px] font-medium text-stone-300">{d.emailLabel || 'Email'}</span>
+                  <span class="mt-0.5 block break-all text-[15px] font-semibold text-white transition-colors duration-200 motion-reduce:transition-none group-hover:text-[#F3DFB4] group-active:text-[#F3DFB4] group-focus-within:text-[#F3DFB4] group-focus-visible:text-[#F3DFB4]">
+                    {emailDisplay}
+                  </span>
+                </span>
               </span>
-              <span class="min-w-0">
-                <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-stone-400">{d.emailLabel || 'Email'}</span>
-                <span class="mt-0.5 block break-all text-sm font-medium text-white group-hover:text-[#F1E3C8] group-active:text-[#F1E3C8] group-focus-visible:text-[#F1E3C8] group-focus-within:text-[#F1E3C8]">{emailDisplay}</span>
-              </span>
+              <svg class="h-4 w-4 shrink-0 text-stone-400 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5 group-hover:text-[#E8C98F] group-active:text-[#E8C98F] group-focus-within:text-[#E8C98F] group-focus-visible:text-[#E8C98F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
             </a>
 
             <a
@@ -140,44 +138,54 @@ const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
               rel="noopener noreferrer"
               data-vjt-contact="whatsapp"
               data-vjt-placement="contact-hero-card-whatsapp"
-              class="group flex items-start gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 transition-colors duration-300 hover:bg-white/10 active:bg-white/10 focus-visible:bg-white/10 focus-within:bg-white/10"
+              class="group flex items-center justify-between gap-3 rounded-xl bg-white/[0.06] px-4 py-3.5 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-white/[0.11] focus-within:bg-white/[0.11] active:bg-white/[0.11] focus-visible:bg-white/[0.11]"
             >
-              <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#22C55E] text-white shadow-sm shadow-black/20">
-                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <span class="flex min-w-0 items-center gap-3.5">
+                <svg class="h-[18px] w-[18px] shrink-0 text-[#4ADE80]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                 </svg>
+                <span class="min-w-0">
+                  <span class="block text-[13px] font-medium text-stone-300">{d.whatsappLabel || 'WhatsApp'}</span>
+                  <span class="mt-0.5 block text-[15px] font-semibold tabular-nums text-white transition-colors duration-200 motion-reduce:transition-none group-hover:text-[#F3DFB4] group-active:text-[#F3DFB4] group-focus-within:text-[#F3DFB4] group-focus-visible:text-[#F3DFB4]">
+                    {d.phoneDisplay}
+                  </span>
+                </span>
               </span>
-              <span class="min-w-0">
-                <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-stone-400">{d.whatsappLabel || 'WhatsApp'}</span>
-                <span class="mt-0.5 block text-sm font-medium text-white group-hover:text-[#F1E3C8] group-active:text-[#F1E3C8] group-focus-visible:text-[#F1E3C8] group-focus-within:text-[#F1E3C8]">{d.phoneDisplay}</span>
-              </span>
+              <svg class="h-4 w-4 shrink-0 text-stone-400 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5 group-hover:text-[#E8C98F] group-active:text-[#E8C98F] group-focus-within:text-[#E8C98F] group-focus-visible:text-[#E8C98F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
             </a>
 
             <a
               href={phoneHref}
-              class="group flex items-start gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 transition-colors duration-300 hover:bg-white/10 active:bg-white/10 focus-visible:bg-white/10 focus-within:bg-white/10"
+              class="group flex items-center justify-between gap-3 rounded-xl bg-white/[0.06] px-4 py-3.5 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-white/[0.11] focus-within:bg-white/[0.11] active:bg-white/[0.11] focus-visible:bg-white/[0.11]"
             >
-              <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#E0C48F]">
-                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <span class="flex min-w-0 items-center gap-3.5">
+                <svg class="h-[18px] w-[18px] shrink-0 text-[#E8C98F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
+                <span class="min-w-0">
+                  <span class="block text-[13px] font-medium text-stone-300">{d.phoneLabel || 'Phone'}</span>
+                  <span class="mt-0.5 block text-[15px] font-semibold tabular-nums text-white transition-colors duration-200 motion-reduce:transition-none group-hover:text-[#F3DFB4] group-active:text-[#F3DFB4] group-focus-within:text-[#F3DFB4] group-focus-visible:text-[#F3DFB4]">
+                    {d.phoneDisplay}
+                  </span>
+                </span>
               </span>
-              <span class="min-w-0">
-                <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-stone-400">{d.phoneLabel || 'Phone'}</span>
-                <span class="mt-0.5 block text-sm font-medium text-white group-hover:text-[#F1E3C8] group-active:text-[#F1E3C8] group-focus-visible:text-[#F1E3C8] group-focus-within:text-[#F1E3C8]">{d.phoneDisplay}</span>
-              </span>
+              <svg class="h-4 w-4 shrink-0 text-stone-400 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5 group-hover:text-[#E8C98F] group-active:text-[#E8C98F] group-focus-within:text-[#E8C98F] group-focus-visible:text-[#E8C98F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
             </a>
           </div>
 
-          <div class="mt-6 border-t border-white/15 pt-5">
-            <p class="flex items-start gap-3 text-sm leading-relaxed text-stone-300">
-              <svg class="mt-0.5 h-4 w-4 shrink-0 text-[#E0C48F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <div class="mt-5 border-t border-white/12 pt-4 pe-10 sm:pe-0">
+            <p class="flex items-start gap-2.5 text-sm leading-relaxed text-stone-200">
+              <svg class="mt-0.5 h-4 w-4 shrink-0 text-[#E8C98F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.242-4.243a8 8 0 1111.314 0z" />
                 <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
               {d.addressLine}
             </p>
-            <p class="mt-3 text-xs leading-relaxed text-stone-400">{d.languageNote}</p>
+            <p class="mt-2.5 text-[13px] leading-relaxed text-stone-300">{d.languageNote}</p>
           </div>
         </div>
       </aside>

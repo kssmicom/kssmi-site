@@ -28,7 +28,7 @@ const items: Array<{ number?: string; title?: string; detail?: string }> = d.ite
       <ol class="divide-y divide-stone-200 border-y border-stone-200 pe-12 md:pe-0 lg:col-span-7">
         {items.map((item) => (
           <li class="flex gap-5 py-5 sm:gap-7 sm:py-6">
-            <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#C9A66B]/40 bg-white text-[10px] font-bold text-[#8B7355]">
+            <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C9A66B]/45 bg-white text-[13px] font-semibold tabular-nums text-[#6B5340]">
               {item.number}
             </span>
             <div class="min-w-0">
@@ -40,16 +40,16 @@ const items: Array<{ number?: string; title?: string; detail?: string }> = d.ite
       </ol>
 
       <aside class="lg:col-span-5">
-        <div class="rounded-3xl bg-[#2F221B] py-7 ps-7 pe-12 text-white md:py-9 md:ps-9 md:pe-9">
-          <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#E0C48F]">{d.noteTitle}</p>
-          <p class="mt-4 text-xl font-semibold leading-relaxed text-white md:text-2xl">{d.noteText}</p>
+        <div class="rounded-3xl border border-white/10 bg-[#1C140F] p-7 text-white shadow-[0_24px_60px_-28px_rgba(28,20,15,0.45),inset_0_1px_0_rgba(255,255,255,0.06)] md:p-9 lg:me-6 2xl:me-0">
+          <p class="text-[13px] font-medium text-[#E8C98F]">{d.noteTitle}</p>
+          <p class="mt-3.5 text-xl font-semibold leading-relaxed text-white md:text-2xl">{d.noteText}</p>
           {d.cta && (
             <a
               href={d.ctaUrl || '#contact-inquiry'}
-              class="group mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A66B] px-6 py-3.5 text-sm font-semibold text-[#24170F] transition-colors duration-300 hover:bg-[#D8B77F] active:bg-[#D8B77F] focus-visible:bg-[#D8B77F] focus-within:bg-[#D8B77F]"
+              class="group mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#DFC086] to-[#C9A66B] px-6 py-3.5 text-[15px] font-semibold text-[#1E130B] shadow-[0_10px_24px_-10px_rgba(201,166,107,0.45),inset_0_1px_0_rgba(255,255,255,0.35)] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:from-[#EAD09B] focus-within:from-[#EAD09B] hover:to-[#D5B47A] focus-within:to-[#D5B47A] active:from-[#EAD09B] active:to-[#D5B47A] focus-visible:from-[#EAD09B] focus-visible:to-[#D5B47A]"
             >
               {d.cta}
-              <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </a>
@@ -59,14 +59,14 @@ const items: Array<{ number?: string; title?: string; detail?: string }> = d.ite
     </div>
 
     {d.ndaTitle && (
-      <div class="mt-8 flex flex-col gap-5 rounded-2xl border border-[#DCD2C4] border-s-2 border-s-[#C9A66B] bg-[#EFEAE2] p-5 md:mt-10 md:flex-row md:items-center md:justify-between md:p-6">
+      <div class="mt-8 flex flex-col gap-5 rounded-2xl border border-[#DCD2C4] border-s-2 border-s-[#C9A66B] bg-[#EFEAE2] p-5 md:mt-10 md:flex-row md:items-center md:justify-between md:p-6 lg:me-6 2xl:me-0">
         <div class="max-w-2xl pe-12 md:pe-0">
           <p class="text-base font-bold leading-snug text-[#3B2F26]">{d.ndaTitle}</p>
           <p class="mt-2 text-sm leading-relaxed text-stone-600">{d.ndaText}</p>
           {d.privacyText && (
-            <p class="mt-3 text-xs leading-relaxed text-stone-500">
+            <p class="mt-3 text-[13px] leading-relaxed text-stone-600">
               {d.privacyText}{' '}
-              <a href={privacyHref || `${prefix}/terms-privacy/`} class="font-semibold text-[#8B7355] underline decoration-[#8B7355]/30 underline-offset-4 transition-colors duration-300 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37]">
+              <a href={privacyHref || `${prefix}/terms-privacy/`} class="font-semibold text-[#6B5340] underline decoration-[#6B5340]/35 underline-offset-4 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:text-[#3B2F26] focus-within:text-[#3B2F26] active:text-[#3B2F26] focus-visible:text-[#3B2F26]">
                 {d.privacyLinkLabel || 'Privacy Policy'}
               </a>.
             </p>
@@ -75,10 +75,10 @@ const items: Array<{ number?: string; title?: string; detail?: string }> = d.ite
         {d.ndaCta && (
           <a
             href={d.ndaUrl || 'mailto:sales@kssmi.com?subject=NDA%20request'}
-            class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-[#5D4E37]/30 px-5 py-3 text-sm font-semibold text-[#5D4E37] transition-colors duration-300 hover:bg-[#5D4E37] hover:text-white active:bg-[#5D4E37] active:text-white focus-visible:bg-[#5D4E37] focus-visible:text-white focus-within:bg-[#5D4E37] focus-within:text-white"
+            class="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-[#5D4E37]/30 px-5 py-3 text-sm font-semibold text-[#5D4E37] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-[#5D4E37] focus-within:bg-[#5D4E37] hover:text-white focus-within:text-white active:bg-[#5D4E37] active:text-white focus-visible:bg-[#5D4E37] focus-visible:text-white"
           >
             {d.ndaCta}
-            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="h-3.5 w-3.5 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
           </a>

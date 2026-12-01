@@ -175,11 +175,11 @@ input[type="search"]::-moz-search-clear-button {
   /* src/components/TechnicalSpecs.astro */
   .kx-technicalspecs-2 { @apply text-[10px] sm:text-[11px] text-stone-600 text-center font-semibold leading-snug group-hover:text-amber-700 group-active:text-amber-700 group-focus-visible:text-amber-700 group-focus-within:text-amber-700 transition-colors duration-300 line-clamp-2; }
   /* src/components/Footer.astro */
-  .kx-footer-1 { @apply w-1 h-1 bg-stone-600 rounded-full group-hover:bg-[#b45309] group-active:bg-[#b45309] group-focus-visible:bg-[#b45309] group-focus-within:bg-[#b45309] transition-colors shrink-0; }
+  .kx-footer-1 { @apply w-1 h-1 bg-stone-600 rounded-full group-hover:bg-[#D4A86A] group-active:bg-[#D4A86A] group-focus-visible:bg-[#D4A86A] group-focus-within:bg-[#D4A86A] transition-colors duration-200 motion-reduce:transition-none shrink-0; }
   /* src/components/OrderProductionSection.astro */
   .kx-orderproductionsection-3 { @apply relative h-full overflow-hidden rounded-[22px] border border-white/80 bg-white/85 p-5 sm:p-6 lg:p-8 shadow-[0_18px_50px_-36px_rgba(41,37,36,0.55)] ring-1 ring-stone-900/5 backdrop-blur-sm transition-all duration-500 motion-safe:hover:-translate-y-1.5 motion-safe:active:-translate-y-1.5 motion-safe:focus-visible:-translate-y-1.5 motion-safe:focus-within:-translate-y-1.5 hover:border-amber-700/25 active:border-amber-700/25 focus-visible:border-amber-700/25 focus-within:border-amber-700/25 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:shadow-[0_28px_70px_-38px_rgba(92,64,38,0.55)] active:shadow-[0_28px_70px_-38px_rgba(92,64,38,0.55)] focus-visible:shadow-[0_28px_70px_-38px_rgba(92,64,38,0.55)] focus-within:shadow-[0_28px_70px_-38px_rgba(92,64,38,0.55)]; }
   /* src/components/Footer.astro */
-  .kx-footer-2 { @apply hover:text-[#b45309] active:text-[#b45309] focus-visible:text-[#b45309] focus-within:text-[#b45309] transition-colors flex items-center gap-2 text-stone-400; }
+  .kx-footer-2 { @apply hover:text-[#D4A86A] active:text-[#D4A86A] focus-visible:text-[#D4A86A] focus-within:text-[#D4A86A] transition-colors duration-200 motion-reduce:transition-none flex items-center gap-2 text-stone-400; }
   /* src/components/OrderProductionSection.astro */
   .kx-orderproductionsection-4 { @apply rounded-full bg-white px-3 py-1 font-semibold text-stone-950 whitespace-nowrap shadow-sm ring-1 ring-stone-200 transition-colors group-hover/time:bg-amber-700 group-active/time:bg-amber-700 group-focus-visible/time:bg-amber-700 group-focus-within/time:bg-amber-700 group-hover/time:text-white group-active/time:text-white group-focus-visible/time:text-white group-focus-within/time:text-white group-hover/time:ring-amber-700 group-active/time:ring-amber-700 group-focus-visible/time:ring-amber-700 group-focus-within/time:ring-amber-700; }
   /* src/components/PartnerBrandSection.astro */
@@ -197,7 +197,7 @@ input[type="search"]::-moz-search-clear-button {
   /* src/components/Header.astro */
   .kx-header-1 { @apply block py-3 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] transition-colors grow flex items-center font-Manrope font-bold text-lg; }
   /* src/components/Footer.astro */
-  .kx-footer-3 { @apply w-5 h-5 text-[#b45309] shrink-0 motion-safe:group-hover:scale-110 motion-safe:group-active:scale-110 motion-safe:group-focus-visible:scale-110 motion-safe:group-focus-within:scale-110 motion-safe:group-hover:-translate-y-1 motion-safe:group-active:-translate-y-1 motion-safe:group-focus-visible:-translate-y-1 motion-safe:group-focus-within:-translate-y-1 transition-transform duration-300; }
+  .kx-footer-3 { @apply w-5 h-5 text-[#D4A86A] shrink-0 motion-safe:group-hover:scale-110 motion-safe:group-active:scale-110 motion-safe:group-focus-visible:scale-110 motion-safe:group-focus-within:scale-110 motion-safe:group-hover:-translate-y-1 motion-safe:group-active:-translate-y-1 motion-safe:group-focus-visible:-translate-y-1 motion-safe:group-focus-within:-translate-y-1 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none; }
   /* src/components/SamplePricing.astro, src/pages/[lang]/product/[slug].astro, src/pages/product/[slug].astro */
   .kx-samplepricing-1 { @apply flex items-start gap-2 hover:bg-stone-100 active:bg-stone-100 focus-visible:bg-stone-100 focus-within:bg-stone-100 -mx-3 px-3 py-1 rounded-sm transition-colors cursor-default; }
   /* src/components/PartnerBrandSection.astro */
