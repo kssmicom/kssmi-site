@@ -124,7 +124,7 @@ function answers(values, mutate) {
 const quiet = () => {};
 test('status parser preserves renamed paths and rejects temporary/private file selections', () => {
   assert.deepEqual(parseStatus('R  new name\0old name\0?? a & b.txt\0'), [{ code: 'R ', paths: ['new name', 'old name'] }, { code: '??', paths: ['a & b.txt'] }]);
-  for (const p of ['.env', '.ENV.production', 'tep/file', 'node_modules/a', 'dist/index.html', 'private_config.php', 'build-output.txt', 'secret.key']) assert.equal(forbiddenPath(p), true, p);
+  for (const p of ['.env', '.ENV.production', 'tep/file', 'node_modules/a', 'dist/index.html', 'private_config.php', 'build-output.txt', 'secret.key', '.agent/settings.local.json', '.agents/skills/example/SKILL.md']) assert.equal(forbiddenPath(p), true, p);
   assert.equal(forbiddenPath('src/pages/index.astro'), false);
 });
 test('push commits only chosen files and keeps the commit message literal', async () => {
@@ -232,6 +232,60 @@ test('launchers cannot be committed without their new or changed supporting scri
   write(root,'scripts/local-tools.mjs','export const fixture="changed";');
   await assert.rejects(runPush({root,expected:remote,log:quiet,ask:answers({files:'1'})}),/required.*helper/i);
   assert.equal(git(root,'diff','--cached','--name-only'),'');
+});
+
+test('blog publication refuses omitted layout files before staging and accepts the complete set', async () => {
+  const { root, remote } = fixture();
+  const article = 'src/content/blog/example/example.en.md';
+  write(root, article, '# Example');
+  write(root, 'src/components/blog/BlogProseZPattern.astro', '<div>New layout</div>');
+  write(root, 'src/components/blog/blog-theme.css', '.blog-faq { margin: 1rem; }');
+  const before = git(root, 'rev-parse', 'HEAD');
+  const changes = parseStatus(gitCommand(root, ['status', '--porcelain=v1', '-z', '--untracked-files=all']));
+  const articleNumber = changes.findIndex(change => change.paths.includes(article)) + 1;
+  await assert.rejects(runPush({ root, expected: remote, log: quiet, ask: answers({ files: String(articleNumber) }) }), /uncommitted blog layout/);
+  assert.equal(git(root, 'rev-parse', 'HEAD'), before);
+  assert.equal(git(root, 'diff', '--cached', '--name-only'), '');
+  assert.equal(git(root, 'ls-remote', '--heads', 'origin', 'main').split(/\s/)[0], before);
+  const result = await runPush({ root, expected: remote, log: quiet, ask: answers({ files: 'ALL', message: 'complete blog layout', confirm: 'PUSH' }) });
+  assert.equal(git(root, 'ls-remote', '--heads', 'origin', 'main').split(/\s/)[0], result.pushed);
+  assert.equal(git(root, 'show', '--format=', '--name-only', 'HEAD').split('\n').length, 3);
+});
+
+test('blog publication catches a layout change introduced during review', async () => {
+  const { root, remote } = fixture();
+  write(root, 'src/content/blog/example/example.en.md', '# Example');
+  const before = git(root, 'rev-parse', 'HEAD');
+  await assert.rejects(runPush({ root, expected: remote, log: quiet, ask: answers({ files: 'ALL', message: 'article', confirm: 'PUSH' }, phase => {
+    if (phase === 'confirm') write(root, 'src/components/blog/blog-theme.css', '.blog-faq { margin: 1rem; }');
+  }) }), /uncommitted blog layout/);
+  assert.equal(git(root, 'rev-parse', 'HEAD'), before);
+  assert.equal(git(root, 'diff', '--cached', '--name-only'), '');
+});
+
+test('blog publication retry refuses a stale local commit while layout edits remain uncommitted', async () => {
+  const { root, remote } = fixture();
+  const remoteBefore = git(root, 'rev-parse', 'HEAD');
+  write(root, 'src/content/blog/example/example.en.md', '# Example');
+  git(root, 'add', 'src/content/blog/example/example.en.md');
+  git(root, 'commit', '-m', 'article without local layout');
+  const localCommit = git(root, 'rev-parse', 'HEAD');
+  write(root, 'src/components/blog/blog-theme.css', '.blog-faq { margin: 1rem; }');
+  await assert.rejects(runPush({ root, expected: remote, log: quiet, ask: answers({ retry: 'PUSH' }) }), /uncommitted blog layout/);
+  assert.equal(git(root, 'rev-parse', 'HEAD'), localCommit);
+  assert.equal(git(root, 'ls-remote', '--heads', 'origin', 'main').split(/\s/)[0], remoteBefore);
+});
+
+test('blog publication leaves unrelated pending files uncommitted', async () => {
+  const { root, remote } = fixture();
+  const article = 'src/content/blog/example/example.en.md';
+  write(root, article, '# Example');
+  write(root, 'b.txt', 'unrelated pending change');
+  const changes = parseStatus(gitCommand(root, ['status', '--porcelain=v1', '-z', '--untracked-files=all']));
+  const articleNumber = changes.findIndex(change => change.paths.includes(article)) + 1;
+  await runPush({ root, expected: remote, log: quiet, ask: answers({ files: String(articleNumber), message: 'article only', confirm: 'PUSH' }) });
+  assert.equal(git(root, 'show', '--format=', '--name-only', 'HEAD'), article);
+  assert.match(git(root, 'status', '--porcelain'), /b\.txt/);
 });
 test('Fresh archives only known untracked caches and preserves normal output', () => {
   const {root}=fixture();

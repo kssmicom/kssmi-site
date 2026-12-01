@@ -52,6 +52,7 @@ public/.email_reset_tokens.json
 
 # Local agent tool settings (machine-specific commands and paths)
 .agent/
+.agents/
 
 # Short-links tool accounts (bcrypt hashes - lives on the server only)
 short-links-users.txt

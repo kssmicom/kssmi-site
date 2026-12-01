@@ -4,6 +4,10 @@ This file provides guidance to coding agents when working with code in this repo
 
 ## Scope and workspace rules
 
+Website commits, pushes and deployments concern only this directory (`/Volumes/A/Tools/KS/Kssmi/kssmi-site`) and its GitHub repository (`kssmicom/kssmi-site`). Skills, references, guides and temporary materials outside this directory are outside that online repository; do not include them in website commits/pushes/deployments or initiate a website release merely because they changed.
+
+Keep agent skills in `/Volumes/A/Tools/KS/Kssmi/.agent/SKILLS/`, outside this repository. Do not create `.agent/` or `.agents/` inside the website, or copy local agent settings here. Before removing misplaced material, inspect references and preserve useful skills/configuration outside the website with a recoverable task archive under `Kssmi/tep/`.
+
 Read [the workspace guide](../Agent.md) and [the workspace rules](../../AGENTS.md) first. This is the independent website Git repository; the outer repository's website pointer is not the website working-tree status.
 
 Only genuinely temporary documents, one-off scripts, fixtures, test databases, reports, auxiliary logs, screenshots and downloads belong under `D:\Desk\Desk\Tools\KS\Kssmi\tep\<task>\`. Formal source, dependencies, configuration, maintained tests and persistent data stay in their normal project locations. Native development/build output (`.astro`, `dist`, dependency/tool caches and standard test output) also stays in the project. Do not copy the entire project into `tep` just to relocate standard outputs. Inspect each tool's actual paths and redirect incidental temporary materials when needed.
@@ -50,7 +54,9 @@ a production artifact or publishing the site.
 
 ### Read-Only GitHub Actions Status Check (No `gh` CLI Required)
 
-`kssmicom/kssmi-site` workflow runs and job steps are publicly readable via the unauthenticated GitHub REST API. Even when `gh` CLI is not installed locally, check deployment status directly after pushing `main` until `Deploy KSSMI Site` finishes (`status: completed`, `conclusion: success`), and verify live production URLs (`https://kssmi.com/...`) instead of asking the user to check manually:
+After every authorized website push, automatically monitor workflows for that exact commit SHA through a terminal result, including production verification and final release signoff. The user does not need to repeat "monitor Actions" or "read-only" or approve status/log queries. Monitoring is read-only by default: inspect statuses, logs, evidence and public pages; do not rerun, cancel, dispatch workflows or change settings/production unless those actions are separately authorized. Follow the [workspace publication boundaries](../Agent.md#网站与发布状态): Skills and local-only tooling are not website deployment content.
+
+`kssmicom/kssmi-site` workflow runs and job steps are publicly readable via the unauthenticated GitHub REST API. Even when `gh` CLI is not installed locally, check deployment status directly after pushing `main` until the matching `Deploy KSSMI Site` run reaches a terminal result. Report success only after `conclusion: success` and live production URL verification (`https://kssmi.com/...`), instead of asking the user to check manually:
 
 ```bash
 curl -fsSL "https://api.github.com/repos/kssmicom/kssmi-site/actions/runs?per_page=5"

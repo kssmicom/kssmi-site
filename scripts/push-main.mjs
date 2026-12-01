@@ -33,7 +33,7 @@ export function forbiddenPath(file) {
   const parts = file.replaceAll('\\', '/').split('/');
   const top = parts[0].toLowerCase();
   return parts.includes('..') || path.isAbsolute(file) ||
-    ['tep', 'dist', '.astro', 'node_modules', '.git', '.agent', '.gstack', 'email_data', 'rate_limit', 'test-results', 'playwright-report'].includes(top) ||
+    ['tep', 'dist', '.astro', 'node_modules', '.git', '.agent', '.agents', '.gstack', 'email_data', 'rate_limit', 'test-results', 'playwright-report'].includes(top) ||
     parts.some(p => /^\.env($|\.)/i.test(p) || /^(private_config\.php|short-links-users\.txt|\.email_|\.admin_)/i.test(p)) ||
     /\.(log|tmp|pem|key|pfx|p12)$/i.test(file) || /^build-output\.txt$/i.test(file);
 }
@@ -50,6 +50,24 @@ function literal(paths) { return paths.map(file => ':(literal)' + file); }
 export function isGeneratedLogDeletion(change) {
   return change.code.trim() === 'D' && change.paths.length === 1 && ['build-output.txt', '_build.log'].includes(change.paths[0]);
 }
+
+function isBlogLayoutFile(file) {
+  return file === 'src/components/Header.astro' ||
+    file === 'src/data/blogTaxonomy.ts' ||
+    /^src\/(?:components\/blog\/|components\/pages\/Blog[^/]*\.astro$|pages\/(?:\[lang\]\/)?blog\/|styles\/|layouts\/)/.test(file);
+}
+
+export function assertBlogPublicationSelection(selected, changes, { alreadyCommitted = false } = {}) {
+  if (!selected.some(file => file.startsWith('src/content/blog/') || isBlogLayoutFile(file))) return;
+  const chosen = new Set(selected);
+  const omitted = [...new Set(changes.flatMap(change => change.paths))]
+    .filter(file => isBlogLayoutFile(file) && (alreadyCommitted || !chosen.has(file)));
+  if (omitted.length) {
+    throw new Error('Review uncommitted blog layout dependencies before publishing: ' + omitted.join(', ') +
+      '. The published commit would not match the local layout. Nothing was staged or pushed by this check.');
+  }
+}
+
 const previewDependencies = ['scripts/local-dev.mjs', 'scripts/local-tools.mjs', 'scripts/local-php.mjs'];
 const dependencies = {
   'Build-Site.bat': ['scripts/build-local.ps1'],
@@ -68,6 +86,7 @@ const dependencies = {
   'tests/local-tooling.test.mjs': ['scripts/push-main.mjs', ...previewDependencies]
 };
 function checkDependencies(root, selected, changes, invoke) {
+  assertBlogPublicationSelection(selected, changes);
   const chosen = new Set(selected);
   const changed = new Set(changes.flatMap(change => change.paths));
   const queue = [...selected];
@@ -122,6 +141,9 @@ export async function runPush({ root = projectRoot, expected = expectedOrigin, a
       if (urls.length !== 1 || canonicalRemote(urls[0]) !== canonicalRemote(expected)) throw new Error('origin changed. Nothing was pushed.');
     }
     if (remoteHead() !== originalRemote) throw new Error('origin/main changed during review. Nothing was pushed; no automatic merge or force push was attempted.');
+    const committedPaths = invoke(['diff', '--name-only', '-z', originalRemote, commit]).split('\0').filter(Boolean);
+    const pending = parseStatus(invoke(['status', '--porcelain=v1', '-z', '--untracked-files=all']));
+    assertBlogPublicationSelection(committedPaths, pending, { alreadyCommitted: true });
   }
   function pushCommit(commit) {
     beforePush(commit);
