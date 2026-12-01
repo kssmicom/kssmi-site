@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "Конфиденциальность и ИС"
   heading: "Ваш дизайн остаётся вашим."
   intro: "Брендам не нужна фабрика, которая ссылается на имена других клиентов. Мы так не делаем. Конфиденциальность — часть процесса, а не услуга."
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "Технический чертёж индивидуальной оправы с размерами, шарнирами и характеристиками линз"
   cards:
     - title: "Взаимный NDA"

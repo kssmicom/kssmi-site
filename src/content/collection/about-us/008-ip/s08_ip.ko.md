@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "기밀 유지와 IP"
   heading: "귀사의 디자인은 귀사의 것으로 남습니다."
   intro: "브랜드는 다른 고객을 언급하는 공장을 원하지 않습니다. 당사는 그러지 않습니다. 기밀 유지는 호의가 아니라 공정의 일부입니다."
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "치수, 힌지, 렌즈 사양을 보여주는 맞춤형 안경테 기술 도면"
   cards:
     - title: "상호 NDA"

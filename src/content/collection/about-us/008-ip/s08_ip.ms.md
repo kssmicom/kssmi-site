@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "Kerahsiaan dan harta intelek"
   heading: "Reka bentuk anda kekal milik anda."
   intro: "Jenama tidak mahukan kilang yang menyebut nama pelanggan lain. Kami tidak berbuat demikian. Kerahsiaan ialah sebahagian daripada proses, bukan ihsan."
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "Lukisan teknikal bingkai cermin mata tersuai dengan dimensi, engsel dan spesifikasi kanta"
   cards:
     - title: "NDA bersama"

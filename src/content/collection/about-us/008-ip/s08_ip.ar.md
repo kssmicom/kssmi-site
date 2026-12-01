@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "السرية والملكية الفكرية (IP)"
   heading: "تصميمك يبقى لك."
   intro: "لا تريد العلامات التجارية مصنعًا يذكر عملاء آخرين بأسمائهم. ونحن لا نفعل ذلك. فالسرية جزء من العملية، لا معروف."
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "رسم فني لإطار نظارات مخصص يوضح الأبعاد والمفصلات ومواصفات العدسات"
   cards:
     - title: "اتفاقية عدم إفصاح متبادلة"

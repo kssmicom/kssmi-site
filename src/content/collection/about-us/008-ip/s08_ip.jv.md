@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "Kerahasiaan lan IP"
   heading: "Desain panjenengan tetep dados kagungan panjenengan."
   intro: "Merek boten kepéngin pabrik ingkang nyebat-nyebat klien sanés. Kita boten. Kerahasiaan punika péranganing proses, sanés sih."
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "Gambar teknis rangka kacamata khusus kanthi ukuran, engsel, lan spesifikasi lensa"
   cards:
     - title: "NDA sesarengan"

@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "गोपनीयता और बौद्धिक संपदा"
   heading: "आपका डिज़ाइन आपका ही रहता है।"
   intro: "ब्रांड ऐसा कारखाना नहीं चाहते जो दूसरे ग्राहकों के नाम गिनाए। हम ऐसा नहीं करते। गोपनीयता प्रक्रिया का हिस्सा है, कोई एहसान नहीं।"
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "आयाम, कब्जे और लेंस विनिर्देशों वाला कस्टम चश्मा फ्रेम का तकनीकी चित्र"
   cards:
     - title: "पारस्परिक NDA"

@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "Confidentialité et PI"
   heading: "Votre design reste le vôtre."
   intro: "Les marques ne veulent pas d'une usine qui cite les noms de ses autres clients. Nous ne le faisons pas. La confidentialité fait partie du processus, ce n'est pas une faveur."
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "Dessin technique d'une monture personnalisée avec cotes, charnières et spécifications des verres"
   cards:
     - title: "NDA mutuel"

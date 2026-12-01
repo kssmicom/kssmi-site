@@ -3,7 +3,7 @@ s08_ip:
   eyebrow: "Confidencialidad e IP"
   heading: "Su diseño sigue siendo suyo."
   intro: "Las marcas no quieren una fábrica que presuma de otros clientes. Nosotros no lo hacemos. La confidencialidad forma parte del proceso, no es un favor."
-  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection-1200.webp"
   imageAlt: "Plano técnico de una montura personalizada con cotas, bisagras y especificaciones de lentes"
   cards:
     - title: "NDA mutuo"
