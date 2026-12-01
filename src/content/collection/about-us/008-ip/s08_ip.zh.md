@@ -3,6 +3,8 @@ s08_ip:
   eyebrow: "保密与知识产权"
   heading: "您的设计，始终属于您。"
   intro: "品牌方不希望合作的工厂拿其他客户的名字做宣传，我们也从不这样做。保密是流程的一部分，不是人情。"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  imageAlt: "标注尺寸、铰链与镜片规格的定制眼镜架技术图纸"
   cards:
     - title: "双向NDA"
       description: "在交换保密设计之前，我们可以审阅您的NDA，或提供我方版双向NDA。"

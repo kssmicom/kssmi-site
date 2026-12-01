@@ -15,7 +15,7 @@ const steps: Array<{ number?: string; title?: string; description?: string }> = 
 const proofs: Array<{ title?: string; description?: string; image?: string; imageAlt?: string; videoTitle?: string; videoDuration?: string; videoUrl?: string; videoPoster?: string }> = d.proofs || [];
 ---
 
-<section id="engineering" class="scroll-mt-24 bg-white py-20 md:py-28" aria-labelledby="engineering-heading">
+<section id="engineering" class="scroll-mt-24 bg-white pt-14 pb-20 md:pt-20 md:pb-28" aria-labelledby="engineering-heading">
   <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
     <SectionHeader
       eyebrow={d.eyebrow}
@@ -24,20 +24,20 @@ const proofs: Array<{ title?: string; description?: string; image?: string; imag
       headingId="engineering-heading"
     />
 
-    <div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+    <div class="mt-12 grid gap-5 md:grid-cols-2 lg:me-6 lg:grid-cols-4 2xl:me-0">
       {steps.map((step) => (
-        <div class="rounded-2xl border border-stone-200 bg-[#faf8f4] p-6">
-          <span class="text-4xl font-bold leading-none text-[#E3D2B3]">{step.number}</span>
+        <div class="rounded-2xl border border-stone-200 bg-[#faf8f4] p-6 pe-12 md:pe-6">
+          <span class="text-4xl font-bold leading-none tabular-nums text-[#D8C19A]">{step.number}</span>
           <h3 class="mt-4 text-base font-bold leading-snug text-[#3B2F26]">{step.title}</h3>
           <p class="mt-2 text-sm leading-relaxed text-stone-600">{step.description}</p>
         </div>
       ))}
     </div>
 
-    <div class="mt-12 grid gap-10 lg:grid-cols-12 lg:items-start">
-      <figure class="lg:col-span-5">
+    <div class="mt-12 grid gap-10 lg:me-6 lg:grid-cols-12 lg:items-start 2xl:me-0">
+      <figure class="lg:col-span-5 lg:sticky lg:top-28">
         {d.image && (
-          <div class="overflow-hidden rounded-3xl bg-stone-200 shadow-xl shadow-stone-900/10">
+          <div class="overflow-hidden rounded-2xl border border-stone-200/80 bg-stone-200">
             <img
               src={d.image}
               alt={d.imageAlt || ''}
@@ -49,17 +49,17 @@ const proofs: Array<{ title?: string; description?: string; image?: string; imag
             />
           </div>
         )}
-        <figcaption class="mt-3 text-xs leading-relaxed text-stone-500">
+        <figcaption class="mt-3 text-[13px] leading-relaxed text-stone-600">
           {d.imageCaption || 'The 2D drawing defines shape, dimensions, colors and component positions before tooling.'}
         </figcaption>
       </figure>
 
       <div class="lg:col-span-7">
-        <h3 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8B7355]">{d.proofTitle}</h3>
+        <h3 class="text-[13px] font-semibold tracking-[0.04em] text-[#6B5340]">{d.proofTitle}</h3>
         <div class="mt-5 grid gap-4 sm:grid-cols-2">
           {proofs.map((proof, index) => (
-            <div class="rounded-2xl border border-stone-200 p-5">
-              <span class="text-xs font-bold tracking-[0.16em] text-[#C9A66B]">
+            <div class="rounded-2xl border border-stone-200 p-5 pe-12 sm:pe-5">
+              <span class="text-[13px] font-bold tabular-nums text-[#6B5340]">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <h4 class="mt-2 text-base font-bold leading-snug text-[#3B2F26]">{proof.title}</h4>
@@ -89,9 +89,11 @@ const proofs: Array<{ title?: string; description?: string; image?: string; imag
     </div>
 
     {d.closing && (
-      <p class="mt-10 max-w-3xl border-l-2 border-[#C9A66B] pl-5 text-base font-medium leading-relaxed text-[#3B2F26]">
-        {d.closing}
-      </p>
+      <div class="mt-10 rounded-2xl border border-stone-200/90 bg-[#faf8f4] p-6 pe-12 md:p-7 lg:me-6 2xl:me-0">
+        <p class="max-w-3xl text-sm font-medium leading-relaxed text-[#3B2F26] md:text-base">
+          {d.closing}
+        </p>
+      </div>
     )}
   </div>
 </section>

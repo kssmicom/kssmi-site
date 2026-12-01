@@ -3,6 +3,8 @@ s08_ip:
   eyebrow: "Bảo mật và IP"
   heading: "Thiết kế của quý khách vẫn thuộc về quý khách."
   intro: "Các thương hiệu không muốn một nhà máy khoe tên khách hàng khác. Chúng tôi không làm vậy. Bảo mật là một phần của quy trình, không phải một ân huệ."
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  imageAlt: "Bản vẽ kỹ thuật của gọng kính tùy chỉnh với kích thước, bản lề và thông số tròng kính"
   cards:
     - title: "NDA song phương"
       description: "Chúng tôi có thể xem xét NDA của quý khách hoặc cung cấp NDA song phương của chúng tôi trước khi chia sẻ thiết kế mật."

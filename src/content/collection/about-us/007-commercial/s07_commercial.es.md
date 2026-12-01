@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 días laborables"
     - stage: "Muestra personalizada, utillaje incluido"
       time: "60 días laborables"
+    - stage: "Confirmación de muestra"
+      time: "10 días laborables"
     - stage: "Producción en serie, todos los materiales, incluido el TR-90"
       time: "60 días laborables"
   creditTitle: "Abono de la cuota de muestra y desarrollo"

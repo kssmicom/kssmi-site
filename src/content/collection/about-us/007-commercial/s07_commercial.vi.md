@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 ngày làm việc"
     - stage: "Mẫu theo yêu cầu, bao gồm làm khuôn"
       time: "60 ngày làm việc"
+    - stage: "Xác nhận mẫu"
+      time: "10 ngày làm việc"
     - stage: "Sản xuất hàng loạt, mọi vật liệu kể cả TR-90"
       time: "60 ngày làm việc"
   creditTitle: "Hoàn lại phí mẫu và phát triển"

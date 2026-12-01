@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10个工作日"
     - stage: "定制样品，含开模"
       time: "60个工作日"
+    - stage: "样品确认"
+      time: "10个工作日"
     - stage: "批量生产，含TR-90在内的所有材质"
       time: "60个工作日"
   creditTitle: "样品与开发费抵扣"

@@ -19,7 +19,7 @@ const prefix = lang === 'en' ? '' : `/${lang}`;
 const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : exploreUrl;
 ---
 
-<section id="position" class="scroll-mt-24 bg-white py-20 md:py-28" aria-labelledby="position-heading">
+<section id="position" class="scroll-mt-24 bg-white pt-14 pb-20 md:pt-20 md:pb-28" aria-labelledby="position-heading">
   <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
     <div class="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
       <div>
@@ -34,7 +34,7 @@ const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : expl
           <ol class="mt-8 space-y-4">
             {principles.map((principle, index) => (
               <li class="flex gap-4">
-                <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#C9A66B]/40 text-[11px] font-bold text-[#8B7355]">
+                <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#C9A66B]/45 text-[13px] font-bold tabular-nums text-[#6B5340]">
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <span class="text-sm font-medium leading-relaxed text-[#3B2F26] md:text-base">
@@ -46,7 +46,7 @@ const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : expl
         )}
       </div>
 
-      <div class="grid gap-5 sm:grid-cols-2">
+      <div class="grid gap-5 sm:grid-cols-2 lg:me-6 2xl:me-0">
         <div class="rounded-3xl border border-stone-200 bg-[#faf8f4] p-6 md:p-8">
           <div class="flex items-center gap-3">
             <span class="flex h-9 w-9 items-center justify-center rounded-full bg-[#5D4E37] text-white">
@@ -92,7 +92,7 @@ const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : expl
     </div>
 
     {d.closing && (
-      <div class="mt-12 rounded-r-2xl border-l-2 border-[#C9A66B] bg-[#f7f3ed] p-6 md:p-8">
+      <div class="mt-12 rounded-2xl border border-stone-200/90 bg-[#faf8f4] p-6 pe-12 md:p-8 lg:me-6 2xl:me-0">
         <p class="max-w-4xl text-sm font-medium leading-relaxed text-stone-700 md:text-base">
           {d.closing}
         </p>
@@ -100,9 +100,9 @@ const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : expl
     )}
 
     {exploreLabel && exploreUrl && (
-      <a href={exploreHref} class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B7355] underline decoration-[#8B7355]/30 underline-offset-4 transition-colors duration-300 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37]">
+      <a href={exploreHref} class="group mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#6B5340] underline decoration-[#6B5340]/35 underline-offset-4 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:text-[#3B2F26] focus-within:text-[#3B2F26] active:text-[#3B2F26] focus-visible:text-[#3B2F26]">
         {exploreLabel}
-        <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        <svg class="h-3.5 w-3.5 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
       </a>
     )}
   </div>

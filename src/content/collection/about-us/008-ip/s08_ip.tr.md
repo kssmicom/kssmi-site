@@ -3,6 +3,8 @@ s08_ip:
   eyebrow: "Gizlilik ve IP"
   heading: "Tasarımınız sizde kalır."
   intro: "Markalar, başka müşterilerin adını ağzına alan bir fabrika istemez. Biz de öyle değiliz. Gizlilik bir iyilik değil, sürecin parçasıdır."
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  imageAlt: "Ölçüler, menteşeler ve lens özelliklerini gösteren özel tasarım gözlük çerçevesi teknik çizimi"
   cards:
     - title: "Karşılıklı NDA"
       description: "Gizli tasarımlar paylaşılmadan önce NDA'nızı inceleyebilir veya kendi karşılıklı NDA'mızı sunabiliriz."

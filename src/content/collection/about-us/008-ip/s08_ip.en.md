@@ -3,6 +3,8 @@ s08_ip:
   eyebrow: "Confidentiality & IP"
   heading: "Your design stays yours."
   intro: "Brands do not want a factory that name-drops other clients. We don't. Confidentiality is part of the process, not a favor."
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  imageAlt: "Technical drawing of a custom eyewear frame with dimensions, hinge and lens specifications"
   cards:
     - title: "Mutual NDA"
       description: "We can review your NDA or provide our own mutual NDA before confidential designs are shared."

@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 dias úteis"
     - stage: "Amostra personalizada, incluindo moldes"
       time: "60 dias úteis"
+    - stage: "Confirmação da amostra"
+      time: "10 dias úteis"
     - stage: "Produção em série, todos os materiais incluindo TR-90"
       time: "60 dias úteis"
   creditTitle: "Crédito das taxas de amostra e desenvolvimento"

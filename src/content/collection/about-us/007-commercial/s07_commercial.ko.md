@@ -31,6 +31,8 @@ s07_commercial:
       time: "영업일 3–10일"
     - stage: "금형을 포함한 맞춤 샘플"
       time: "영업일 60일"
+    - stage: "샘플 확인"
+      time: "영업일 10일"
     - stage: "양산, TR-90을 포함한 전 소재"
       time: "영업일 60일"
   creditTitle: "샘플 및 개발비 크레딧"

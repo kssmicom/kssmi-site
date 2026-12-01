@@ -27,7 +27,7 @@ const secondaryHref = toHref(d.secondaryCtaUrl);
   id="about-hero"
   class="relative isolate overflow-hidden bg-[#160d08]"
   aria-labelledby="about-hero-title"
-  dir="ltr"
+  dir={lang === 'ar' ? 'rtl' : 'ltr'}
 >
   {d.image && (
     <img
@@ -54,8 +54,7 @@ const secondaryHref = toHref(d.secondaryCtaUrl);
   <div class="relative mx-auto w-[95%] max-w-[1860px] px-4 pb-14 pt-16 md:pb-20 md:pt-24 lg:w-[92%] lg:px-0 2xl:w-[87%]">
     <div class="max-w-3xl">
       {d.eyebrow && (
-        <p class="mb-5 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#E0C48F]">
-          <span class="h-px w-8 bg-[#C9A66B]" aria-hidden="true"></span>
+        <p class="mb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-[#E0C48F]">
           {d.eyebrow}
         </p>
       )}
@@ -78,10 +77,10 @@ const secondaryHref = toHref(d.secondaryCtaUrl);
         {d.primaryCta && (
           <a
             href={primaryHref}
-            class="group inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A66B] px-7 py-3.5 text-sm font-semibold text-[#24170F] shadow-lg shadow-black/20 transition-colors duration-300 hover:bg-[#D8B77F] active:bg-[#D8B77F] focus-visible:bg-[#D8B77F] focus-within:bg-[#D8B77F]"
+            class="group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#DFC086] to-[#C9A66B] px-7 py-3.5 text-sm font-semibold text-[#24170F] shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_10px_24px_-12px_rgba(0,0,0,0.45)] transition-[filter,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:brightness-105 focus-within:brightness-105 active:brightness-95 focus-visible:brightness-105"
           >
             {d.primaryCta}
-            <svg class="h-4 w-4 transition-transform duration-300 rtl:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-hover:translate-x-0.5 group-active:translate-x-0.5 group-focus-visible:translate-x-0.5 group-focus-within:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
           </a>
@@ -90,7 +89,7 @@ const secondaryHref = toHref(d.secondaryCtaUrl);
         {d.secondaryCta && (
           <a
             href={secondaryHref}
-            class="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white/10 active:bg-white/10 focus-visible:bg-white/10 focus-within:bg-white/10"
+            class="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-white/10 focus-within:bg-white/10 active:bg-white/10 focus-visible:bg-white/10"
           >
             {d.secondaryCta}
             <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -102,11 +101,11 @@ const secondaryHref = toHref(d.secondaryCtaUrl);
     </div>
 
     {stats.length > 0 && (
-      <div class="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-white/15 pt-8 md:mt-20 md:grid-cols-4">
+      <div class="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-white/15 pt-8 pe-12 md:mt-20 md:grid-cols-4 md:pe-0 lg:me-6 2xl:me-0">
         {stats.map((stat) => (
           <div>
-            <p class="text-3xl font-bold tracking-tight text-white md:text-4xl">{stat.value}</p>
-            <p class="mt-2 max-w-[12rem] text-xs leading-relaxed text-stone-300/80">{stat.label}</p>
+            <p class="text-3xl font-bold tracking-tight tabular-nums text-white md:text-4xl">{stat.value}</p>
+            <p class="mt-2 max-w-[12rem] text-[13px] leading-relaxed text-stone-300/90">{stat.label}</p>
           </div>
         ))}
       </div>

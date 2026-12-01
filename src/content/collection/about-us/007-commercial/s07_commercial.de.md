@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 Werktage"
     - stage: "Individuelles Muster, inklusive Werkzeugbau"
       time: "60 Werktage"
+    - stage: "Musterfreigabe"
+      time: "10 Werktage"
     - stage: "Serienproduktion, alle Materialien inklusive TR-90"
       time: "60 Werktage"
   creditTitle: "Gutschrift für Muster- und Entwicklungskosten"

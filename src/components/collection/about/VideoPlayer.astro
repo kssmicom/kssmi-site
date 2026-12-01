@@ -43,8 +43,8 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
       )}
       {dim && <span class="pointer-events-none absolute inset-0 bg-black/30" aria-hidden="true"></span>}
       <span class:list={['pointer-events-none absolute inset-0 flex items-center justify-center', dim ? 'bg-transparent' : 'bg-black/15']}>
-        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/20 text-white shadow-2xl shadow-black/30 sm:h-12 sm:w-12 lg:h-16 lg:w-16">
-          <svg class="ml-0.5 h-4 w-4 drop-shadow-md sm:h-5 sm:w-5 lg:h-6 lg:w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/20 text-white shadow-2xl shadow-black/30 transition-[background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-hover:bg-white/30 group-active:bg-white/30 group-focus-visible:bg-white/30 group-focus-within:bg-white/30 group-hover:scale-105 group-active:scale-105 group-focus-visible:scale-105 group-focus-within:scale-105 sm:h-12 sm:w-12 lg:h-16 lg:w-16">
+          <svg class="ms-0.5 h-4 w-4 drop-shadow-md sm:h-5 sm:w-5 lg:h-6 lg:w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M8 5v14l11-7z" />
           </svg>
         </span>
@@ -54,7 +54,7 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
   <figcaption class="flex flex-col gap-1 px-3 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:px-4 sm:py-3">
     <span class:list={['min-w-0 text-[13px] font-semibold leading-snug sm:text-sm', tone === 'dark' ? 'text-white' : 'text-[#3B2F26]']}>{title}</span>
     {duration && (
-      <span class:list={['shrink-0 text-[10px] font-medium', tone === 'dark' ? 'text-stone-400' : 'text-stone-500']}>{duration}</span>
+      <span class:list={['shrink-0 text-[13px] font-medium tabular-nums', tone === 'dark' ? 'text-stone-300' : 'text-stone-600']}>{duration}</span>
     )}
   </figcaption>
 </figure>

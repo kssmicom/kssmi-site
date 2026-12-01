@@ -3,6 +3,8 @@ s08_ip:
   eyebrow: "機密保持と知的財産"
   heading: "あなたのデザインは、あなたのもの。"
   intro: "ブランドは、ほかの顧客名をひけらかす工場を望みません。当社もそれはしません。機密保持はプロセスの一部であり、好意ではありません。"
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  imageAlt: "寸法・ヒンジ・レンズ仕様を示すカスタム眼鏡フレームの技術図面"
   cards:
     - title: "相互NDA"
       description: "機密デザインを共有する前に、お客様のNDAを拝見するか、当社の相互NDAをご提供します。"

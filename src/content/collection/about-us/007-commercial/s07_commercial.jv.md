@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 dinten kerja"
     - stage: "Sampel custom, kalebet cetakan"
       time: "60 dinten kerja"
+    - stage: "Konfirmasi sampel"
+      time: "10 dinten kerja"
     - stage: "Produksi massal, sedaya bahan kalebet TR-90"
       time: "60 dinten kerja"
   creditTitle: "Kredit biaya sampel lan pangembangan"

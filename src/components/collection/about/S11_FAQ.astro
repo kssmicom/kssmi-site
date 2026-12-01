@@ -22,7 +22,7 @@ const prefix = lang === 'en' ? '' : `/${lang}`;
 const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : exploreUrl;
 ---
 
-<section id="faq" class="scroll-mt-24 bg-[#f7f3ed] pt-20 pb-10 md:pt-28 md:pb-12" aria-labelledby="faq-heading">
+<section id="faq" class="scroll-mt-24 bg-[#f7f3ed] pt-14 pb-10 md:pt-20 md:pb-12" aria-labelledby="faq-heading">
   <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
     <SectionHeader
       eyebrow={d.eyebrow}
@@ -37,17 +37,17 @@ const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : expl
         <div>
           {column.map(({ item, index }) => (
             <details class="group border-b border-stone-300 py-5" open={index === 0}>
-              <summary class="flex cursor-pointer list-none items-start justify-between gap-6 text-left">
+              <summary class="flex cursor-pointer list-none items-start justify-between gap-6 text-start">
                 <span class="text-base font-semibold leading-relaxed text-[#3B2F26] md:text-lg">
                   {item.question}
                 </span>
-                <span class="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-stone-300 text-[#5D4E37] transition-transform duration-300 group-open:rotate-45">
+                <span class="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-stone-300 text-[#5D4E37] transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-open:rotate-45">
                   <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M12 5v14M5 12h14" />
                   </svg>
                 </span>
               </summary>
-              <p class="mt-4 max-w-3xl pr-10 text-sm leading-relaxed text-stone-600 md:text-base">
+              <p class="mt-4 max-w-3xl pe-10 text-sm leading-relaxed text-stone-600 md:text-base">
                 {item.answer}
               </p>
             </details>
@@ -57,10 +57,10 @@ const exploreHref = exploreUrl.startsWith('/') ? `${prefix}${exploreUrl}` : expl
     </div>
 
     {exploreLabel && exploreUrl && (
-      <div class="mt-8 flex justify-center">
-        <a href={exploreHref} class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B7355] underline decoration-[#8B7355]/30 underline-offset-4 transition-colors duration-300 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37]">
+      <div class="mt-12 flex justify-center">
+        <a href={exploreHref} class="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#6B5340] underline decoration-[#6B5340]/35 underline-offset-4 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:text-[#3B2F26] active:text-[#3B2F26] focus-visible:text-[#3B2F26] focus-within:text-[#3B2F26]">
           {exploreLabel}
-          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none rtl:rotate-180 group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 group-active:translate-x-0.5 rtl:group-active:-translate-x-0.5 group-focus-visible:translate-x-0.5 rtl:group-focus-visible:-translate-x-0.5 group-focus-within:translate-x-0.5 rtl:group-focus-within:-translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
       </div>
     )}

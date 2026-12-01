@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 giorni lavorativi"
     - stage: "Campione personalizzato, stampi inclusi"
       time: "60 giorni lavorativi"
+    - stage: "Conferma del campione"
+      time: "10 giorni lavorativi"
     - stage: "Produzione in serie, tutti i materiali, incluso il TR-90"
       time: "60 giorni lavorativi"
   creditTitle: "Accredito delle spese di campione e sviluppo"

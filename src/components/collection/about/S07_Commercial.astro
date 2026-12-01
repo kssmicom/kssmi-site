@@ -16,7 +16,7 @@ const leadTimes: Array<{ stage?: string; time?: string }> = d.leadTimes || [];
 const credit: string[] = d.credit || [];
 ---
 
-<section id="commercial" class="scroll-mt-24 bg-[#2F221B] py-20 md:py-28" aria-labelledby="commercial-heading">
+<section id="commercial" class="scroll-mt-24 bg-[#1C140F] pt-14 pb-20 md:pt-20 md:pb-28" aria-labelledby="commercial-heading">
   <div class="mx-auto w-[95%] max-w-[1860px] px-4 lg:w-[92%] lg:px-0 2xl:w-[87%]">
     <SectionHeader
       eyebrow={d.eyebrow}
@@ -26,15 +26,15 @@ const credit: string[] = d.credit || [];
       headingId="commercial-heading"
     />
 
-    <div class="mt-12 grid gap-6 lg:grid-cols-2 lg:items-start">
-      <div class="overflow-hidden rounded-2xl border border-white/10 bg-white/5">
-        <h3 class="border-b border-white/10 px-6 py-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E0C48F]">
+    <div class="mt-12 grid gap-6 lg:me-6 lg:grid-cols-2 2xl:me-0">
+      <div class="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+        <h3 class="border-b border-white/10 px-6 py-4 text-[13px] font-semibold tracking-[0.04em] text-[#E8C98F]">
           {d.moqTitle}
         </h3>
         <div class="hidden overflow-x-auto md:block">
-          <table class="w-full min-w-[560px] text-left text-sm">
+          <table class="w-full min-w-[560px] text-start text-sm">
             <caption class="sr-only">Minimum order quantities by material route</caption>
-            <thead class="bg-white/5 text-[10px] uppercase tracking-[0.14em] text-stone-400">
+            <thead class="bg-white/5 text-[13px] text-stone-300">
               <tr>
                 <th scope="col" class="px-6 py-3 font-semibold">{d.tableLabels?.route || 'Route'}</th>
                 <th scope="col" class="px-6 py-3 font-semibold">{d.tableLabels?.minimum || 'Minimum'}</th>
@@ -45,8 +45,8 @@ const credit: string[] = d.credit || [];
               {moq.map((row) => (
                 <tr class="align-top">
                   <th scope="row" class="w-[38%] px-6 py-5 font-semibold leading-snug text-white">{row.route}</th>
-                  <td class="w-[26%] px-6 py-5 leading-relaxed text-stone-300">{row.minimum}</td>
-                  <td class="px-6 py-5 leading-relaxed text-stone-400">{row.split}</td>
+                  <td class="w-[26%] px-6 py-5 tabular-nums leading-relaxed text-stone-200">{row.minimum}</td>
+                  <td class="px-6 py-5 leading-relaxed text-stone-300/90">{row.split}</td>
                 </tr>
               ))}
             </tbody>
@@ -54,36 +54,38 @@ const credit: string[] = d.credit || [];
         </div>
         <div class="md:hidden">
           {moq.map((row) => (
-            <div class="border-t border-white/10 px-6 py-4">
+            <div class="border-t border-white/10 px-6 py-4 pe-12">
               <p class="text-sm font-semibold leading-snug text-white">{row.route}</p>
-              <dl class="mt-3 grid grid-cols-2 gap-3 text-xs">
+              <dl class="mt-3 grid grid-cols-2 gap-3 text-[13px]">
                 <div>
-                  <dt class="text-stone-500">{d.tableLabels?.minimum || 'Minimum'}</dt>
-                  <dd class="mt-1 leading-relaxed text-stone-300">{row.minimum}</dd>
+                  <dt class="text-stone-400">{d.tableLabels?.minimum || 'Minimum'}</dt>
+                  <dd class="mt-1 tabular-nums leading-relaxed text-stone-200">{row.minimum}</dd>
                 </div>
                 <div>
-                  <dt class="text-stone-500">{d.tableLabels?.split || 'Split'}</dt>
-                  <dd class="mt-1 leading-relaxed text-stone-400">{row.split}</dd>
+                  <dt class="text-stone-400">{d.tableLabels?.split || 'Split'}</dt>
+                  <dd class="mt-1 leading-relaxed text-stone-300">{row.split}</dd>
                 </div>
               </dl>
             </div>
           ))}
         </div>
         {moqNote && (
-          <p class="border-t border-white/10 px-6 py-4 text-xs leading-relaxed text-stone-400">
-            {moqNote}
-          </p>
+          <div class="mt-auto flex flex-1 items-center border-t border-white/10 px-6 py-5 pe-12 md:pe-6">
+            <p class="text-[13px] leading-relaxed text-stone-300/90">
+              {moqNote}
+            </p>
+          </div>
         )}
       </div>
 
-      <div class="overflow-hidden rounded-2xl border border-white/10 bg-white/5">
-        <h3 class="border-b border-white/10 px-6 py-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E0C48F]">
+      <div class="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+        <h3 class="border-b border-white/10 px-6 py-4 text-[13px] font-semibold tracking-[0.04em] text-[#E8C98F]">
           {d.leadTitle}
         </h3>
         <div class="hidden overflow-x-auto md:block">
-          <table class="w-full min-w-[480px] text-left text-sm">
+          <table class="w-full min-w-[480px] text-start text-sm">
             <caption class="sr-only">Development and production lead times</caption>
-            <thead class="bg-white/5 text-[10px] uppercase tracking-[0.14em] text-stone-400">
+            <thead class="bg-white/5 text-[13px] text-stone-300">
               <tr>
                 <th scope="col" class="px-6 py-3 font-semibold">{d.tableLabels?.stage || 'Stage'}</th>
                 <th scope="col" class="px-6 py-3 font-semibold">{d.tableLabels?.time || 'Time'}</th>
@@ -93,7 +95,7 @@ const credit: string[] = d.credit || [];
               {leadTimes.map((row) => (
                 <tr class="align-top">
                   <th scope="row" class="w-[62%] px-6 py-5 font-semibold leading-snug text-white">{row.stage}</th>
-                  <td class="px-6 py-5 leading-relaxed text-stone-300">{row.time}</td>
+                  <td class="px-6 py-5 tabular-nums leading-relaxed text-stone-200">{row.time}</td>
                 </tr>
               ))}
             </tbody>
@@ -101,25 +103,27 @@ const credit: string[] = d.credit || [];
         </div>
         <div class="md:hidden">
           {leadTimes.map((row) => (
-            <div class="flex items-start justify-between gap-4 border-t border-white/10 px-6 py-4">
+            <div class="flex items-start justify-between gap-4 border-t border-white/10 px-6 py-4 pe-12">
               <p class="text-sm font-semibold leading-snug text-white">{row.stage}</p>
-              <p class="shrink-0 text-sm leading-relaxed text-stone-300">{row.time}</p>
+              <p class="shrink-0 text-sm tabular-nums leading-relaxed text-stone-200">{row.time}</p>
             </div>
           ))}
         </div>
-        <p class="border-t border-white/10 px-6 py-4 text-xs leading-relaxed text-stone-400">
-          {d.timelineNote || 'All timelines start from the confirmed milestone, not from the first email. Working days exclude weekends and public holidays.'}
-        </p>
+        <div class="mt-auto flex flex-1 items-center justify-center border-t border-white/10 px-6 py-5 pe-12 text-center md:pe-6">
+          <p class="text-[13px] leading-relaxed text-stone-300/90">
+            {d.timelineNote || 'All timelines start from the confirmed milestone, not from the first email. Working days exclude weekends and public holidays.'}
+          </p>
+        </div>
       </div>
     </div>
 
-    <div class="mt-8 grid gap-5 md:grid-cols-2">
-      <div class="rounded-2xl border border-[#C9A66B]/25 bg-white/5 p-6 md:p-8">
-        <h3 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E0C48F]">{d.creditTitle}</h3>
+    <div class="mt-8 grid gap-5 md:grid-cols-2 lg:me-6 2xl:me-0">
+      <div class="rounded-2xl border border-[#C9A66B]/25 bg-white/5 p-6 pe-12 md:p-8">
+        <h3 class="text-[13px] font-semibold tracking-[0.04em] text-[#E8C98F]">{d.creditTitle}</h3>
         <ul class="mt-5 space-y-4">
           {credit.map((item) => (
-            <li class="flex gap-3 text-sm leading-relaxed text-stone-300">
-              <svg class="mt-0.5 h-4 w-4 shrink-0 text-[#C9A66B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <li class="flex gap-3 text-sm leading-relaxed text-stone-200">
+              <svg class="mt-0.5 h-4 w-4 shrink-0 text-[#E8C98F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 13l4 4L19 7" />
               </svg>
               <span>{item}</span>
@@ -129,19 +133,19 @@ const credit: string[] = d.credit || [];
       </div>
 
       <div class="space-y-5">
-        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 md:p-8">
-          <h3 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E0C48F]">{d.packagingTitle}</h3>
-          <p class="mt-4 text-sm leading-relaxed text-stone-300">{d.packaging}</p>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 pe-12 md:p-8">
+          <h3 class="text-[13px] font-semibold tracking-[0.04em] text-[#E8C98F]">{d.packagingTitle}</h3>
+          <p class="mt-4 text-sm leading-relaxed text-stone-200">{d.packaging}</p>
         </div>
-        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 md:p-8">
-          <h3 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E0C48F]">{d.paymentTitle}</h3>
-          <p class="mt-4 text-sm leading-relaxed text-stone-300">{d.payment}</p>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 pe-12 md:p-8">
+          <h3 class="text-[13px] font-semibold tracking-[0.04em] text-[#E8C98F]">{d.paymentTitle}</h3>
+          <p class="mt-4 text-sm leading-relaxed text-stone-200">{d.payment}</p>
         </div>
       </div>
     </div>
 
     {d.closing && (
-      <p class="mt-8 max-w-4xl text-sm leading-relaxed text-stone-400">{d.closing}</p>
+      <p class="mt-8 max-w-4xl pe-12 text-sm leading-relaxed text-stone-300/90 md:pe-0">{d.closing}</p>
     )}
   </div>
 </section>

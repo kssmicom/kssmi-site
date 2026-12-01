@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 working days"
     - stage: "Custom sample, including tooling"
       time: "60 working days"
+    - stage: "Sample confirmation"
+      time: "10 working days"
     - stage: "Bulk production, all materials including TR-90"
       time: "60 working days"
   creditTitle: "Sample and development fee credit"

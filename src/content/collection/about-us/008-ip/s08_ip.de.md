@@ -3,6 +3,8 @@ s08_ip:
   eyebrow: "Vertraulichkeit und IP"
   heading: "Ihr Design bleibt Ihr Design."
   intro: "Marken wollen keine Fabrik, die mit Namen anderer Kunden angibt. Wir tun das nicht. Vertraulichkeit gehört zum Prozess, sie ist kein Gefallen."
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  imageAlt: "Technische Zeichnung einer kundenspezifischen Brillenfassung mit Maßen, Scharnieren und Gläserspezifikationen"
   cards:
     - title: "Gegenseitige NDA"
       description: "Wir können Ihre NDA prüfen oder unsere eigene gegenseitige NDA bereitstellen, bevor vertrauliche Designs geteilt werden."

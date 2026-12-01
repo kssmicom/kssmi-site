@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 iş günü"
     - stage: "Kalıp dahil özel numune"
       time: "60 iş günü"
+    - stage: "Numune onayı"
+      time: "10 iş günü"
     - stage: "TR-90 dahil tüm malzemelerde seri üretim"
       time: "60 iş günü"
   creditTitle: "Numune ve geliştirme ücreti mahsubu"

@@ -31,6 +31,8 @@ s07_commercial:
       time: "3〜10営業日"
     - stage: "カスタムサンプル（金型含む）"
       time: "60営業日"
+    - stage: "サンプル確認"
+      time: "10営業日"
     - stage: "量産、TR-90を含む全素材"
       time: "60営業日"
   creditTitle: "サンプル・開発費のクレジット"

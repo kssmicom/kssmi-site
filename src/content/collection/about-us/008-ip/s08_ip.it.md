@@ -3,6 +3,8 @@ s08_ip:
   eyebrow: "Riservatezza e IP"
   heading: "Il vostro design resta vostro."
   intro: "I marchi non vogliono una fabbrica che fa i nomi di altri clienti. Noi non lo facciamo. La riservatezza fa parte del processo, non è un favore."
+  image: "/media/collection/about/008-ip/008-ip-nda-design-protection.webp"
+  imageAlt: "Disegno tecnico di una montatura personalizzata con quote, cerniere e specifiche delle lenti"
   cards:
     - title: "NDA reciproco"
       description: "Possiamo esaminare il vostro NDA o fornire il nostro NDA reciproco prima che vengano condivisi design riservati."

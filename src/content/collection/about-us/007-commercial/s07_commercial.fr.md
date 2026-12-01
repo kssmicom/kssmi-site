@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 jours ouvrés"
     - stage: "Échantillon sur mesure, outillage inclus"
       time: "60 jours ouvrés"
+    - stage: "Validation de l'échantillon"
+      time: "10 jours ouvrés"
     - stage: "Production en série, tous matériaux y compris TR-90"
       time: "60 jours ouvrés"
   creditTitle: "Crédit des frais d'échantillon et de développement"

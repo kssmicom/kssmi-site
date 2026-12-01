@@ -31,6 +31,8 @@ s07_commercial:
       time: "3–10 hari bekerja"
     - stage: "Sampel tersuai, termasuk perkakasan"
       time: "60 hari bekerja"
+    - stage: "Pengesahan sampel"
+      time: "10 hari bekerja"
     - stage: "Pengeluaran pukal, semua bahan termasuk TR-90"
       time: "60 hari bekerja"
   creditTitle: "Kredit bayaran sampel dan pembangunan"
