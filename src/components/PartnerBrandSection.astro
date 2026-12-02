@@ -11,94 +11,40 @@ const pt = t.product || {};
 const isRTL = lang === 'ar';
 const benefits = [pt.benefit1, pt.benefit2, pt.benefit3, pt.benefit4, pt.benefit5, pt.benefit6]
   .filter((benefit): benefit is string => Boolean(benefit));
-// Number of .benefit-tone-N accent classes defined in the <style> below.
-const ACCENT_TONES = 6;
 ---
 
 <section
-  class="relative overflow-hidden border-y border-[#E2E5DF] bg-[#F5F6F3] py-12 text-[#262924] lg:py-16 contain-below-fold"
+  class="w-full bg-[#201D1B] py-14 lg:py-20 border-y border-white/10 text-[#FAF9F7] contain-below-fold"
   dir={isRTL ? 'rtl' : 'ltr'}
 >
-  <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1480px] mx-auto px-4">
-    <header class="mx-auto mb-10 max-w-3xl text-center lg:mb-12">
-      <h2 class="font-Playfair text-[26px] font-bold leading-tight tracking-[-0.018em] text-[#262924] lg:text-[30px]">
-        {pt.partnerTitle}
-      </h2>
-      <p class="mx-auto mt-4 max-w-3xl text-[15px] leading-7 text-[#656B62] lg:text-base">
-        {pt.partnerDesc}
-      </p>
-    </header>
+  <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
+    <div class="pe-12 lg:pe-6 2xl:pe-0">
+      <header class="max-w-3xl mb-10 lg:mb-12 text-start">
+        <span class="inline-block w-8 h-[2px] rounded-full bg-[#E09145] mb-3.5" aria-hidden="true"></span>
+        <h2 class="text-2xl lg:text-3xl font-bold leading-tight tracking-tight text-[#FAF9F7]">
+          {pt.partnerTitle}
+        </h2>
+        <p class="mt-3.5 text-[15px] leading-relaxed text-[#C8C3BC] lg:text-base">
+          {pt.partnerDesc}
+        </p>
+      </header>
 
-    <ul class="mx-auto grid max-w-6xl grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5" aria-label={pt.partnerTitle}>
-      {benefits.map((benefit, index) => (
-        <li
-          class:list={['partner-benefit group/benefit kx-partnerbrandsection-2', `benefit-tone-${index % ACCENT_TONES}`]}
-        >
-          <span class="benefit-icon kx-partnerbrandsection-1">
-            <svg class="kx-partnerbrandsection-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="m6.75 12.75 3 3 7.5-7.5" />
-            </svg>
-          </span>
-          <span class="kx-partnerbrandsection-3">
-            {benefit}
-          </span>
-        </li>
-      ))}
-    </ul>
+      <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5" aria-label={pt.partnerTitle}>
+        {benefits.map((benefit, index) => {
+          const num = String(index + 1).padStart(2, '0');
+          return (
+            <li class="group rounded-2xl border border-white/10 bg-white/[0.04] p-5 lg:p-6 flex flex-col gap-3.5 text-start hover:border-[#E09145]/45 active:border-[#E09145]/45 focus-visible:border-[#E09145]/45 focus-within:border-[#E09145]/45 hover:bg-white/[0.07] active:bg-white/[0.07] focus-visible:bg-white/[0.07] focus-within:bg-white/[0.07] transition-[background-color,border-color] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+              <div class="flex items-center gap-3">
+                <span class="text-[13px] font-semibold tracking-wider text-[#E09145] tabular-nums">{num}</span>
+                <span class="h-px flex-1 bg-white/10 group-hover:bg-[#E09145]/30 group-active:bg-[#E09145]/30 group-focus-visible:bg-[#E09145]/30 group-focus-within:bg-[#E09145]/30 transition-colors duration-200" aria-hidden="true"></span>
+              </div>
+              <span class="text-[15px] leading-relaxed font-medium text-[#F3F1ED]">
+                {benefit}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   </div>
 </section>
-
-<style>
-  /* Per-card accent colors (were inline style attributes, which the CSP
-     blocks). ACCENT_TONES above must match the number of tones. */
-  .benefit-tone-0 { --benefit-accent: #9B694E; --benefit-soft: #F3E9E3; }
-  .benefit-tone-1 { --benefit-accent: #63796B; --benefit-soft: #E7EFEA; }
-  .benefit-tone-2 { --benefit-accent: #63778B; --benefit-soft: #E8EDF2; }
-  .benefit-tone-3 { --benefit-accent: #806A7D; --benefit-soft: #EEE8ED; }
-  .benefit-tone-4 { --benefit-accent: #967B51; --benefit-soft: #F2ECE2; }
-  .benefit-tone-5 { --benefit-accent: #706A63; --benefit-soft: #ECEAE7; }
-
-  .partner-benefit::before {
-    content: '';
-    position: absolute;
-    inset-block-start: -1px;
-    inset-inline-start: 20px;
-    width: 38px;
-    height: 3px;
-    border-radius: 0 0 999px 999px;
-    background: var(--benefit-accent);
-    transition: width 280ms ease;
-  }
-
-  .benefit-icon {
-    border-color: color-mix(in srgb, var(--benefit-accent) 38%, white);
-    background: var(--benefit-soft);
-  }
-
-  .partner-benefit:is(:hover, :active, :focus-visible, :focus-within) {
-    border-color: color-mix(in srgb, var(--benefit-accent) 58%, white);
-    box-shadow: 0 18px 34px -24px color-mix(in srgb, var(--benefit-accent) 38%, transparent), inset 0 1px 0 white;
-    transform: translateY(-3px);
-  }
-
-  .partner-benefit:is(:hover, :active, :focus-visible, :focus-within)::before {
-    width: calc(100% - 40px);
-  }
-
-  .partner-benefit:is(:hover, :active, :focus-visible, :focus-within) .benefit-icon {
-    border-color: var(--benefit-accent);
-    background: var(--benefit-accent);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .partner-benefit,
-    .partner-benefit::before,
-    .benefit-icon {
-      transition: none;
-    }
-
-    .partner-benefit:is(:hover, :active, :focus-visible, :focus-within) {
-      transform: none;
-    }
-  }
-</style>

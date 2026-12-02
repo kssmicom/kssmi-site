@@ -360,9 +360,9 @@ if (type === 'product' && product) {
     <div id="pagefind-content" class="contents">
     <Breadcrumb items={breadcrumbItems} lang={lang} />
 
-    <section class="py-6 lg:py-10 bg-stone-50">
+    <section class="py-5 lg:py-8 bg-[#F3F2EF]">
       <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-start">
 
           <ProductGallery
             cover={cover}
@@ -373,57 +373,75 @@ if (type === 'product' && product) {
             customizableLabel={pt.customizableBadge || pt.customizable || 'Customizable'}
           />
 
-          <div class="lg:py-4">
+          <div class="lg:py-1 pe-12 lg:pe-0 lg:me-6 2xl:me-0">
             {categories && (
-              <p class="text-sm text-[#5D4E37] font-medium mb-2 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] transition-colors duration-200">- {pt.kssmiCollection}</p>
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="inline-block w-6 h-[1.5px] shrink-0 rounded-full bg-[#B45309]" aria-hidden="true"></span>
+                <p class="text-[13px] text-[#B45309] font-semibold tracking-wide">{pt.kssmiCollection}</p>
+              </div>
             )}
-            <h1 class="text-lg lg:text-xl font-bold mb-6 text-gray-900">{productDisplayName}</h1>
-            <p class="text-sm font-medium text-gray-900 mb-6">
+            <h1 class="text-xl lg:text-2xl font-bold tracking-tight mb-2.5 text-[#18181B]">{productDisplayName}</h1>
+            {itemNo && (
+              <div class="flex flex-wrap items-center gap-2 mb-3">
+                <span class="text-[13px] font-medium text-[#52525B]">{pt.itemNo}:</span>
+                <span class="inline-flex items-center rounded-md border border-[#DDDAD3] bg-[#FAF9F7] px-2.5 py-0.5 text-[13px] font-semibold tracking-wider text-[#B45309] shadow-2xs tabular-nums">
+                  {itemNo}
+                </span>
+              </div>
+            )}
+            <p class="text-sm leading-relaxed text-[#3F3F46] mb-4">
               {pt.customizationPositioning}
             </p>
 
-            <div class="border-y border-gray-200 py-6 mb-6 space-y-3">
-              {itemNo && (
-                <div class="kx-samplepricing-1">
-                  <span class="w-[42%] min-w-0 shrink-0 break-words text-sm text-gray-500 sm:w-auto sm:min-w-[160px]">{pt.itemNo}:</span>
-                  <span class="min-w-0 break-words text-sm font-medium text-gray-900">{itemNo}</span>
+            <div class="mb-4">
+              <div class="rounded-2xl border border-[#E7E5E0] bg-[#FAF9F7] px-4 py-1 shadow-2xs divide-y divide-[#F0EFEA]">
+                {colors && (
+                  <div class="flex items-start gap-2.5 py-2">
+                    <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
+                    <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.color}:</span>
+                    <span class="min-w-0 break-words text-sm font-medium text-[#18181B]">{colors}</span>
+                  </div>
+                )}
+                {materials && (
+                  <div class="flex items-start gap-2.5 py-2">
+                    <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
+                    <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.materials}:</span>
+                    <span class="min-w-0 break-words text-sm font-medium text-[#18181B]">{materials}</span>
+                  </div>
+                )}
+                <div class="flex items-start gap-2.5 py-2">
+                  <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
+                  <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.serviceMode}:</span>
+                  <span class="min-w-0 break-words text-sm font-medium text-[#18181B]">{serviceMode || 'OEM / ODM'}</span>
                 </div>
-              )}
-              {colors && (
-                <div class="kx-samplepricing-1">
-                  <span class="w-[42%] min-w-0 shrink-0 break-words text-sm text-gray-500 sm:w-auto sm:min-w-[160px]">{pt.color}:</span>
-                  <span class="min-w-0 break-words text-sm font-medium text-gray-900">{colors}</span>
+                <div class="flex items-start gap-2.5 py-2">
+                  <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
+                  <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.moq}:</span>
+                  <span class="min-w-0 break-words text-sm font-medium text-[#18181B] tabular-nums">{moq || '100 PCS/Model'}</span>
                 </div>
-              )}
-              {materials && (
-                <div class="kx-samplepricing-1">
-                  <span class="w-[42%] min-w-0 shrink-0 break-words text-sm text-gray-500 sm:w-auto sm:min-w-[160px]">{pt.materials}:</span>
-                  <span class="min-w-0 break-words text-sm font-medium text-gray-900">{materials}</span>
-                </div>
-              )}
-              <div class="kx-samplepricing-1">
-                <span class="w-[42%] min-w-0 shrink-0 break-words text-sm text-gray-500 sm:w-auto sm:min-w-[160px]">{pt.serviceMode}:</span>
-                <span class="min-w-0 break-words text-sm font-medium text-gray-900">{serviceMode || 'OEM / ODM'}</span>
-              </div>
-              <div class="kx-samplepricing-1">
-                <span class="w-[42%] min-w-0 shrink-0 break-words text-sm text-gray-500 sm:w-auto sm:min-w-[160px]">{pt.moq}:</span>
-                <span class="min-w-0 break-words text-sm font-medium text-gray-900">{moq || '100 PCS/Model'}</span>
               </div>
               <SamplePricing lang={lang} />
             </div>
 
-            <div class="flex flex-wrap gap-4 mb-8">
-              <a href="#inquiry-form-lazy" class="flex-1 min-w-[200px] bg-[#5D4E37] text-white px-6 py-4 rounded-lg font-semibold hover:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E] active:bg-[#4a4030] transition-colors duration-200 text-center flex items-center justify-center gap-2">
-                {pt.customizeModel || 'Customize for Your Brand'}
+            <div class="flex flex-wrap gap-3.5 mb-4">
+              <a href="#inquiry-form-lazy" class="flex-1 min-w-[200px] bg-[#272422] text-white border border-[#272422] px-5 py-3.5 rounded-xl font-semibold shadow-sm hover:bg-[#B45309] active:bg-[#B45309] focus-within:bg-[#B45309] hover:border-[#B45309] active:border-[#B45309] focus-visible:border-[#B45309] focus-within:border-[#B45309] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md focus-visible:bg-[#B45309] active:translate-y-0 transition-[background-color,border-color,transform,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none text-center flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 shrink-0 text-white/85" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 7.125L16.875 4.5" />
+                </svg>
+                <span>{pt.customizeModel || 'Customize for Your Brand'}</span>
               </a>
-              <a href={`/${currentPath}product`} class="flex-1 min-w-[200px] border-2 border-[#8B7355] text-[#5D4E37] px-6 py-4 rounded-lg font-semibold hover:bg-[#4A3D2E] active:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E] hover:text-white active:text-white focus-visible:text-white focus-within:text-white transition-colors duration-200 text-center flex items-center justify-center gap-2">
-                {pt.browseReferenceModels || pt.backToCatalog}
+              <a href={`/${currentPath}product`} class="flex-1 min-w-[200px] border border-[#DBD8D2] bg-[#FAF9F7] text-[#272422] px-5 py-3.5 rounded-xl font-semibold shadow-2xs hover:bg-[#272422] active:bg-[#272422] focus-within:bg-[#272422] hover:border-[#272422] active:border-[#272422] focus-visible:border-[#272422] focus-within:border-[#272422] hover:text-white active:text-white focus-within:text-white hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 hover:shadow-sm active:shadow-sm focus-visible:shadow-sm focus-within:shadow-sm active:translate-y-0 focus-visible:bg-[#272422] focus-visible:text-white transition-[background-color,border-color,color,transform,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none text-center flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 shrink-0 rtl:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />
+                </svg>
+                <span>{pt.browseReferenceModels || pt.backToCatalog}</span>
               </a>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-gray-900">
-              <p class="border-s border-gray-300 ps-3"><span class="font-medium">{pt.referenceModelStart} </span>{pt.referenceModelStartDetail}</p>
-              <p class="border-s border-gray-300 ps-3"><span class="font-medium">{pt.ownDesignStart} </span>{pt.ownDesignStartDetail}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[13px] leading-relaxed text-[#3F3F46]">
+              <p class="rounded-xl border border-[#E7E5E0] bg-[#FAF9F7] px-3.5 py-2.5 shadow-2xs"><span class="font-semibold text-[#18181B]">{pt.referenceModelStart} </span>{pt.referenceModelStartDetail}</p>
+              <p class="rounded-xl border border-[#E7E5E0] bg-[#FAF9F7] px-3.5 py-2.5 shadow-2xs"><span class="font-semibold text-[#18181B]">{pt.ownDesignStart} </span>{pt.ownDesignStartDetail}</p>
             </div>
           </div>
         </div>

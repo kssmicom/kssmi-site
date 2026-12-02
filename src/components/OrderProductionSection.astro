@@ -61,166 +61,159 @@ const customProjectLabel = itemNo
 
 <section
   id="order-production"
-  class="relative isolate w-full overflow-hidden bg-[#F4F0E9] pt-8 pb-8 lg:pt-12 lg:pb-12 border-y border-stone-200 contain-below-fold"
+  class="w-full bg-[#F3F2EF] py-14 lg:py-20 border-b border-[#E7E5E0] contain-below-fold"
   dir={isRTL ? 'rtl' : 'ltr'}
 >
-  <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-    <div class="absolute inset-x-0 top-0 h-56 bg-linear-to-b from-white/80 to-transparent"></div>
-    <div class="absolute -start-32 top-1/4 h-80 w-80 rounded-full bg-amber-700/8 blur-3xl"></div>
-    <div class="absolute -end-40 bottom-12 h-96 w-96 rounded-full bg-[#8B7355]/10 blur-3xl"></div>
-  </div>
-
-  <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1480px] mx-auto px-4">
-    <header class="text-center max-w-4xl mx-auto mb-9 lg:mb-11">
-      <p class="text-[10px] font-mono font-bold uppercase tracking-[0.34em] text-amber-800 mb-3">
-        {copy.eyebrow}
-      </p>
-      <h2 class="font-Playfair text-[26px] lg:text-[30px] font-bold text-stone-950 leading-tight mb-4 tracking-[-0.018em]">
-        {copy.title}
-      </h2>
-      <p class="text-sm lg:text-base leading-7 text-stone-600 max-w-3xl mx-auto text-pretty">
-        {copy.intro}
-      </p>
-    </header>
-
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-7 items-stretch">
-      <article class="group/card kx-orderproductionsection-3">
-        <div class="kx-orderproductionsection-7"></div>
-        <div class="absolute -end-20 -top-20 h-48 w-48 rounded-full bg-amber-700/0 blur-3xl transition-colors duration-500 group-hover/card:bg-amber-700/8 group-active/card:bg-amber-700/8 group-focus-visible/card:bg-amber-700/8 group-focus-within/card:bg-amber-700/8"></div>
-        <div class="relative flex items-center gap-4 mb-6">
-          <span class="kx-orderproductionsection-5">01</span>
-          <h3 class="font-Playfair text-xl font-bold text-stone-950">{copy.routesTitle}</h3>
+  <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
+    <div class="pe-12 lg:pe-6 2xl:pe-0">
+      <header class="max-w-3xl text-start">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-block w-7 h-[1.5px] shrink-0 rounded-full bg-[#B45309]" aria-hidden="true"></span>
+          <span class="text-[13px] font-semibold tracking-wide text-[#B45309]">
+            {copy.eyebrow}
+          </span>
         </div>
-        <div class="relative grid sm:grid-cols-2 gap-4 h-[calc(100%-4.25rem)]">
-          <div class="group/route rounded-2xl border border-stone-200/80 bg-[#F8F6F2] p-5 transition-all duration-300 hover:border-stone-300 active:border-stone-300 focus-visible:border-stone-300 focus-within:border-stone-300 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg hover:shadow-stone-900/5 active:shadow-stone-900/5 focus-visible:shadow-stone-900/5 focus-within:shadow-stone-900/5">
-            <div class="mb-3 h-1 w-8 rounded-full bg-stone-400 transition-all duration-300 group-hover/route:w-12 group-active/route:w-12 group-focus-visible/route:w-12 group-focus-within/route:w-12 group-hover/route:bg-amber-700 group-active/route:bg-amber-700 group-focus-visible/route:bg-amber-700 group-focus-within/route:bg-amber-700"></div>
-            <h4 class="font-semibold text-stone-950 mb-2">{copy.readyTitle}</h4>
-            <p class="text-sm leading-6 text-stone-600">{fill(copy.readyBody)}</p>
+        <h2 class="text-2xl lg:text-3xl font-bold tracking-tight text-[#18181B] mt-2">
+          {copy.title}
+        </h2>
+        <p class="mt-3 text-[15px] lg:text-base leading-relaxed text-[#52525B] text-pretty">
+          {copy.intro}
+        </p>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-6 items-stretch mt-9 lg:mt-10">
+        <!-- 01 -->
+        <article class="rounded-2xl border border-[#E7E5E0] bg-[#FAF9F7] p-6 lg:p-7 shadow-2xs flex flex-col text-start">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#EAE8E3]">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">01</span>
+            <span class="h-3.5 w-px bg-[#DBD8D2]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.routesTitle}</h3>
           </div>
-          <div class="group/route rounded-2xl border border-amber-800/15 bg-linear-to-br from-[#FBF5EA] to-white p-5 transition-all duration-300 hover:border-amber-700/30 active:border-amber-700/30 focus-visible:border-amber-700/30 focus-within:border-amber-700/30 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg hover:shadow-amber-900/8 active:shadow-amber-900/8 focus-visible:shadow-amber-900/8 focus-within:shadow-amber-900/8">
-            <div class="mb-3 h-1 w-8 rounded-full bg-amber-700 transition-all duration-300 group-hover/route:w-12 group-active/route:w-12 group-focus-visible/route:w-12 group-focus-within/route:w-12"></div>
-            <h4 class="font-semibold text-stone-950 mb-2">{copy.customTitle}</h4>
-            <p class="text-sm leading-6 text-stone-600">{copy.customBody}</p>
+          <div class="grid sm:grid-cols-2 gap-4 flex-1">
+            <div class="rounded-xl border border-[#E7E5E0] bg-white p-5 flex flex-col">
+              <div class="mb-3 h-[2px] w-7 rounded-full bg-[#A1A1AA]" aria-hidden="true"></div>
+              <h4 class="font-semibold text-[#18181B] mb-2">{copy.readyTitle}</h4>
+              <p class="text-sm leading-relaxed text-[#52525B]">{fill(copy.readyBody)}</p>
+            </div>
+            <div class="rounded-xl border border-[#E7E5E0] bg-white p-5 flex flex-col">
+              <div class="mb-3 h-[2px] w-7 rounded-full bg-[#B45309]" aria-hidden="true"></div>
+              <h4 class="font-semibold text-[#18181B] mb-2">{copy.customTitle}</h4>
+              <p class="text-sm leading-relaxed text-[#52525B]">{copy.customBody}</p>
+            </div>
           </div>
-        </div>
-      </article>
+        </article>
 
-      <article class="group/card kx-orderproductionsection-3">
-        <div class="kx-orderproductionsection-7"></div>
-        <div class="absolute -end-20 -top-20 h-48 w-48 rounded-full bg-amber-700/0 blur-3xl transition-colors duration-500 group-hover/card:bg-amber-700/8 group-active/card:bg-amber-700/8 group-focus-visible/card:bg-amber-700/8 group-focus-within/card:bg-amber-700/8"></div>
-        <div class="relative flex items-center gap-4 mb-6">
-          <span class="kx-orderproductionsection-5">02</span>
-          <h3 class="font-Playfair text-xl font-bold text-stone-950">{copy.optionsTitle}</h3>
-        </div>
-        <div class="relative rounded-2xl border border-stone-200/80 bg-linear-to-br from-white to-stone-50 p-5">
-          <p class="text-sm leading-7 text-stone-700">{copy.optionsBody}</p>
-          <div class="my-5 h-px bg-linear-to-r from-transparent via-stone-300 to-transparent"></div>
-          <p class="group/package -mx-2 flex items-start gap-3 rounded-xl px-2 py-2 text-sm leading-6 text-stone-600 transition-colors duration-300 hover:text-stone-900 active:text-stone-900 focus-visible:text-stone-900 focus-within:text-stone-900">
-            <span class="kx-orderproductionsection-8">
-              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <!-- 02 -->
+        <article class="rounded-2xl border border-[#E7E5E0] bg-[#FAF9F7] p-6 lg:p-7 shadow-2xs flex flex-col text-start">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#EAE8E3]">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">02</span>
+            <span class="h-3.5 w-px bg-[#DBD8D2]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.optionsTitle}</h3>
+          </div>
+          <p class="text-sm lg:text-[15px] leading-relaxed text-[#3F3F46]">{copy.optionsBody}</p>
+          <div class="mt-auto pt-5">
+            <div class="rounded-xl border border-[#E2DFD9] bg-[#ECEAE5]/75 px-4 py-3 flex items-start gap-3 text-[13px] leading-relaxed text-[#3F3F46]">
+              <svg class="h-4 w-4 shrink-0 mt-0.5 text-[#52525B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 7.5 12 3l7.5 4.5v9L12 21l-7.5-4.5v-9Z M4.8 7.7 12 12l7.2-4.3 M12 12v9" />
               </svg>
-            </span>
-            <span>{copy.packaging}</span>
-          </p>
-        </div>
-      </article>
-
-      <article class="group/card kx-orderproductionsection-3">
-        <div class="kx-orderproductionsection-7"></div>
-        <div class="relative flex items-center gap-4 mb-6">
-          <span class="kx-orderproductionsection-5">03</span>
-          <h3 class="font-Playfair text-xl font-bold text-stone-950">{copy.processTitle}</h3>
-        </div>
-        <ol class="relative grid sm:grid-cols-2 gap-3 mb-5">
-          {copy.processSteps.map((step, index) => (
-            <li class="group/step kx-orderproductionsection-2">
-              <span class="kx-orderproductionsection-6" aria-hidden="true"></span>
-              <span class="kx-orderproductionsection-1">{String(index + 1).padStart(2, '0')}</span>
-              <span class="font-medium">{step}</span>
-            </li>
-          ))}
-        </ol>
-        <p class="relative text-xs leading-5 text-stone-500 border-t border-stone-200 pt-4">{fill(copy.processNote)}</p>
-      </article>
-
-      <article class="group/card kx-orderproductionsection-3">
-        <div class="kx-orderproductionsection-7"></div>
-        <div class="relative flex items-center gap-4 mb-6">
-          <span class="kx-orderproductionsection-5">04</span>
-          <h3 class="font-Playfair text-xl font-bold text-stone-950">{copy.leadTimesTitle}</h3>
-        </div>
-        <div class="relative rounded-2xl border border-stone-200/80 bg-[#FCFBF8] p-4 sm:p-5">
-            <dl class="divide-y divide-stone-200/80">
-              {leadTimes.map((leadTime) => (
-                <div class="group/time flex flex-col items-start justify-between gap-1.5 py-3 text-sm leading-6 sm:flex-row sm:items-center sm:gap-5 first:pt-0 last:pb-0">
-                  <dt class="kx-orderproductionsection-12">{leadTime.label}</dt>
-                  <dd class="kx-orderproductionsection-4">{leadTime.value} {copy.workingDays}</dd>
-                </div>
-              ))}
-            </dl>
-        </div>
-        <p class="relative text-xs leading-5 text-stone-500 border-t border-stone-200 mt-5 pt-4">{fill(copy.timingNote)}</p>
-      </article>
-    </div>
-
-    <div class="relative isolate mt-7 overflow-hidden rounded-[26px] bg-[#302820] text-white shadow-[0_30px_80px_-38px_rgba(32,24,18,0.75)] ring-1 ring-white/10">
-      <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-        <div class="absolute -start-24 -top-28 h-72 w-72 rounded-full bg-amber-600/20 blur-3xl"></div>
-        <div class="absolute -end-20 bottom-0 h-64 w-64 rounded-full bg-[#9C7A52]/20 blur-3xl"></div>
-        <div class="absolute inset-0 opacity-[0.07] [background-image:linear-gradient(115deg,transparent_0%,transparent_48%,rgba(255,255,255,0.35)_49%,transparent_50%,transparent_100%)] [background-size:48px_48px]"></div>
-      </div>
-      <div class="p-6 lg:p-10">
-        <div class="mb-7 flex items-center justify-center gap-4">
-          <span class="h-px w-12 bg-linear-to-r from-transparent to-amber-300/60"></span>
-          <h3 class="font-Playfair text-xl lg:text-[26px] font-bold text-center text-white">{copy.termsTitle}</h3>
-          <span class="h-px w-12 bg-linear-to-l from-transparent to-amber-300/60"></span>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
-          <div class="group/term kx-orderproductionsection-10">
-            <div class="mb-3 flex items-center gap-3">
-              <div class="kx-orderproductionsection-9">
-                <span class="h-2 w-2 rotate-45 bg-current"></span>
-              </div>
-              <h4 class="text-sm font-bold text-amber-200">{copy.paymentTitle}</h4>
+              <span>{copy.packaging}</span>
             </div>
-            <p class="text-sm leading-6 text-white/85">{fill(copy.paymentBody)}</p>
           </div>
-          <div class="group/term kx-orderproductionsection-10">
-            <div class="mb-3 flex items-center gap-3">
-              <div class="kx-orderproductionsection-9">
-                <span class="h-2 w-2 rotate-45 bg-current"></span>
+        </article>
+
+        <!-- 03 -->
+        <article class="rounded-2xl border border-[#E7E5E0] bg-[#FAF9F7] p-6 lg:p-7 shadow-2xs flex flex-col text-start">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#EAE8E3]">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">03</span>
+            <span class="h-3.5 w-px bg-[#DBD8D2]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.processTitle}</h3>
+          </div>
+          <ol class="grid sm:grid-cols-2 gap-2.5 mb-5">
+            {copy.processSteps.map((step, index) => (
+              <li class="flex items-center gap-3 rounded-xl border border-[#E7E5E0] bg-white px-3.5 py-3 text-sm leading-snug text-[#272422]">
+                <span class="text-[13px] font-semibold text-[#B45309] tabular-nums shrink-0">{String(index + 1).padStart(2, '0')}</span>
+                <span class="font-medium">{step}</span>
+              </li>
+            ))}
+          </ol>
+          <p class="mt-auto pt-4 border-t border-[#EAE8E3] text-[13px] leading-relaxed text-[#52525B]">{fill(copy.processNote)}</p>
+        </article>
+
+        <!-- 04 -->
+        <article class="rounded-2xl border border-[#E7E5E0] bg-[#FAF9F7] p-6 lg:p-7 shadow-2xs flex flex-col text-start">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#EAE8E3]">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">04</span>
+            <span class="h-3.5 w-px bg-[#DBD8D2]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.leadTimesTitle}</h3>
+          </div>
+          <dl class="divide-y divide-[#EAE8E3] mb-5">
+            {leadTimes.map((leadTime) => (
+              <div class="flex flex-col items-start justify-between gap-1.5 py-3 text-sm leading-6 sm:flex-row sm:items-center sm:gap-5 first:pt-0 last:pb-0">
+                <dt class="text-[#52525B]">{leadTime.label}</dt>
+                <dd class="rounded-full border border-[#E7E5E0] bg-white px-3 py-0.5 text-[13px] font-semibold text-[#18181B] whitespace-nowrap tabular-nums">
+                  {leadTime.value} {copy.workingDays}
+                </dd>
               </div>
-              <h4 class="text-sm font-bold text-amber-200">{copy.samplesToolingTitle}</h4>
-            </div>
-            <p class="text-sm leading-6 text-white/85">{fill(copy.creditBody)}</p>
-            <p class="text-sm leading-6 text-white/85 mt-3">{copy.toolingBody}</p>
-          </div>
-          <div class="group/term rounded-2xl border border-white/10 bg-white/[0.055] p-5 backdrop-blur-sm transition-all duration-300 hover:border-amber-200/25 active:border-amber-200/25 focus-visible:border-amber-200/25 focus-within:border-amber-200/25 hover:bg-white/[0.09] active:bg-white/[0.09] focus-visible:bg-white/[0.09] focus-within:bg-white/[0.09] motion-safe:hover:-translate-y-1 motion-safe:active:-translate-y-1 motion-safe:focus-visible:-translate-y-1 motion-safe:focus-within:-translate-y-1 md:col-span-2 lg:col-span-1">
-            <div class="mb-3 flex items-center gap-3">
-              <div class="kx-orderproductionsection-9">
-                <span class="h-2 w-2 rotate-45 bg-current"></span>
-              </div>
-              <h4 class="text-sm font-bold text-amber-200">{copy.deliveryTitle}</h4>
-            </div>
-            <p class="text-sm leading-6 text-white/85">{copy.deliveryBody}</p>
-          </div>
-        </div>
+            ))}
+          </dl>
+          <p class="mt-auto pt-4 border-t border-[#EAE8E3] text-[13px] leading-relaxed text-[#52525B]">{fill(copy.timingNote)}</p>
+        </article>
       </div>
 
-      <div class="relative border-t border-white/10 bg-black/15 px-6 py-8 lg:px-10 lg:py-9 text-center">
-        <h3 class="font-Playfair text-xl lg:text-2xl font-bold mb-2">{copy.quoteTitle}</h3>
-        <p class="text-sm leading-6 text-white/75 max-w-3xl mx-auto mb-6">{copy.quoteBody}</p>
-        <a
-          href="#inquiry-form-lazy"
-          class="group/cta kx-orderproductionsection-11"
-        >
-          {customProjectLabel}
-          <svg class={`h-4 w-4 transition-transform duration-300 motion-safe:group-hover/cta:translate-x-1 motion-safe:group-active/cta:translate-x-1 motion-safe:group-focus-visible/cta:translate-x-1 motion-safe:group-focus-within/cta:translate-x-1 ${isRTL ? 'rotate-180 motion-safe:group-hover/cta:-translate-x-1 motion-safe:group-active/cta:-translate-x-1 motion-safe:group-focus-visible/cta:-translate-x-1 motion-safe:group-focus-within/cta:-translate-x-1' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-          </svg>
-        </a>
-        <p class="text-[11px] uppercase tracking-[0.12em] text-white/50 mt-4">{copy.reply}</p>
+      <!-- Dark Commercial Terms & CTA Card -->
+      <div class="mt-6 lg:mt-7 rounded-2xl bg-[#201D1B] border border-white/10 text-[#FAF9F7] overflow-hidden">
+        <div class="p-6 lg:p-9">
+          <div class="mb-7 text-start">
+            <span class="inline-block w-8 h-[2px] rounded-full bg-[#E09145] mb-3" aria-hidden="true"></span>
+            <h3 class="text-xl lg:text-2xl font-bold tracking-tight text-[#FAF9F7]">{copy.termsTitle}</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
+            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col">
+              <div class="mb-3 flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rotate-45 bg-[#E09145] shrink-0" aria-hidden="true"></span>
+                <h4 class="text-sm font-semibold text-[#E09145]">{copy.paymentTitle}</h4>
+              </div>
+              <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.paymentBody)}</p>
+            </div>
+
+            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col">
+              <div class="mb-3 flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rotate-45 bg-[#E09145] shrink-0" aria-hidden="true"></span>
+                <h4 class="text-sm font-semibold text-[#E09145]">{copy.samplesToolingTitle}</h4>
+              </div>
+              <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.creditBody)}</p>
+              <p class="text-sm leading-relaxed text-[#D8D3CC] mt-3">{copy.toolingBody}</p>
+            </div>
+
+            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col md:col-span-2 lg:col-span-1">
+              <div class="mb-3 flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rotate-45 bg-[#E09145] shrink-0" aria-hidden="true"></span>
+                <h4 class="text-sm font-semibold text-[#E09145]">{copy.deliveryTitle}</h4>
+              </div>
+              <p class="text-sm leading-relaxed text-[#D8D3CC]">{copy.deliveryBody}</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-white/10 bg-white/[0.025] px-6 py-8 lg:px-9 lg:py-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6 text-start">
+          <div class="max-w-2xl">
+            <h3 class="text-xl lg:text-2xl font-bold tracking-tight text-[#FAF9F7] mb-2">{copy.quoteTitle}</h3>
+            <p class="text-sm leading-relaxed text-[#C8C3BC]">{copy.quoteBody}</p>
+          </div>
+          <div class="flex flex-col items-start lg:items-end gap-2.5 shrink-0">
+            <a
+              href="#inquiry-form-lazy"
+              class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#FAF9F7] text-[#201D1B] px-6 py-3.5 text-sm font-semibold shadow-sm hover:bg-[#E09145] active:bg-[#E09145] focus-within:bg-[#E09145] hover:text-[#18181B] active:text-[#18181B] focus-within:text-[#18181B] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 active:translate-y-0 focus-visible:bg-[#E09145] focus-visible:text-[#18181B] transition-[background-color,color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+            >
+              <span>{customProjectLabel}</span>
+              <svg class="h-4 w-4 shrink-0 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <p class="text-[13px] text-[#A8A29E]">{copy.reply}</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>

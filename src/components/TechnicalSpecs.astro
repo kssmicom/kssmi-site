@@ -49,16 +49,6 @@ const { product, lang = 'en' } = Astro.props;
 const isRTL = lang === 'ar';
 const t = await getTranslations(lang);
 
-const printLabels: Record<string, string> = {
-  en: 'Print Spec Sheet', it: 'Stampa Scheda Tecnica', es: 'Imprimir Ficha Técnica',
-  fr: 'Imprimer la Fiche Technique', de: 'Datenblatt Drucken', pt: 'Imprimir Ficha Técnica',
-  ru: 'Печать Спецификации', ja: '仕様書を印刷', tr: 'Teknik Özellikleri Yazdır',
-  ar: 'طباعة ورقة المواصفات', ko: '사양서 인쇄', zh: '打印规格表',
-  hi: 'विनिर्देश शीट प्रिंट करें', vi: 'In Bảng Thông Số', jv: 'Cetak Lembar Spesifikasi',
-  ms: 'Cetak Lembaran Spesifikasi', tg: 'Чопи Варақаи Хусусиятҳо',
-};
-const printLabel = printLabels[lang] || printLabels.en;
-
 const d = product.data;
 const docRef = (d.itemNo || d.slug || 'SKU').toUpperCase();
 
@@ -133,513 +123,296 @@ for (const k of orderedKeys) {
 }
 ---
 
-<section class="w-full bg-[#F5F5F4] py-16 md:py-24 border-b border-stone-200 relative overflow-hidden" dir={isRTL ? 'rtl' : 'ltr'}>
+<section class="w-full bg-white py-14 lg:py-20 border-b border-[#E7E5E0]" dir={isRTL ? 'rtl' : 'ltr'}>
 
-  <div class="w-[95%] lg:w-[90%] 2xl:w-[84%] max-w-[1660px] mx-auto px-4 lg:px-0 relative z-10">
+  <div class="w-[95%] lg:w-[90%] 2xl:w-[84%] max-w-[1660px] mx-auto px-4 lg:px-0">
+    <div class="pe-12 lg:pe-6 2xl:pe-0">
+      <div id="printable-spec-card" class="contain-below-fold--lg">
 
-    <!-- SPECIFICATION CARD -->
-    <div
-      id="printable-spec-card"
-      class="w-full bg-[#FCFAF8] rounded-[4px] shadow-xl shadow-stone-200/50 border border-stone-200
-             relative overflow-hidden contain-below-fold--lg
-             hover:border-amber-700/40 active:border-amber-700/40 focus-visible:border-amber-700/40 focus-within:border-amber-700/40 hover:shadow-amber-700/10 active:shadow-amber-700/10 focus-visible:shadow-amber-700/10 focus-within:shadow-amber-700/10 transition-all duration-500
-             print:shadow-none print:border-none print:rounded-none"
-    >
-      <!-- Amber top accent bar -->
-      <div class="absolute top-0 left-0 w-full h-[5px] bg-amber-700 print:hidden"></div>
-
-      <!-- Print button -->
-      <div class="absolute top-4 right-4 z-30 print:hidden">
-        <button
-          onclick="window.print()"
-          class="w-8 h-8 flex items-center justify-center rounded-full bg-[#FCFAF8] border border-stone-200
-                 text-stone-600 hover:text-amber-700 active:text-amber-700 focus-visible:text-amber-700 focus-within:text-amber-700 hover:border-amber-700 active:border-amber-700 focus-visible:border-amber-700 focus-within:border-amber-700 transition-all shadow-xs"
-          title={printLabel}
-          aria-label={printLabel}
-        >
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-              d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2.4-9h6.2m3.6-3h-9.8a2 2 0 00-2 2v4h14V4a2 2 0 00-2-2zM7 13h10v8H7v-8z"/>
-          </svg>
-        </button>
-      </div>
-
-      <!-- CARD BODY -->
-      <div class="p-5 sm:p-8 md:p-10 lg:p-12 pt-14 print:pt-6 print:p-8">
-
-        <!-- 1. HEADER -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-8 md:mb-10 border-b-2 border-stone-100 pb-6 md:pb-8 relative">
-
-          <!-- Subtle glow (screen only) -->
-          <div class="absolute -top-10 -left-10 w-56 h-56 bg-amber-700/5 rounded-full blur-3xl pointer-events-none print:hidden"></div>
-
-          <!-- Left: Title -->
-          <div class="relative">
-            <div class="flex items-center gap-3 mb-2">
-              <!-- Pulsing indicator -->
-              <span class="relative flex h-2.5 w-2.5 print:hidden">
-                <span class="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-700 opacity-75"></span>
-                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-700"></span>
-              </span>
-              <span class="text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-stone-600">
+        <!-- Full-Width Architectural Editorial Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-7 lg:pb-8">
+          <div>
+            <div class="flex items-center gap-2.5">
+              <span class="inline-block w-7 h-[1.5px] shrink-0 rounded-full bg-[#B45309]" aria-hidden="true"></span>
+              <span class="text-[13px] font-semibold tracking-wide text-[#B45309]">
                 {pt.technicalData || 'Technical Data'}
               </span>
             </div>
-            <h2 class="font-Playfair font-extrabold text-lg md:text-xl text-stone-900 leading-tight tracking-tight">
+            <h2 class="text-2xl lg:text-3xl font-bold tracking-tight text-[#18181B] mt-2">
               {pt.specificationProfile || 'Specification Profile'}
             </h2>
           </div>
 
-          <!-- Right: Metadata pill -->
-          <div class="flex max-w-full items-center gap-3 bg-stone-50 border border-stone-200 px-3 py-2.5 rounded-[2px] shadow-inner self-start sm:self-auto sm:gap-5 sm:px-4 sm:shrink-0">
-            <div class="flex flex-col">
-              <span class="text-[9px] uppercase font-bold text-stone-600 tracking-wider font-mono">{pt.status || 'Status'}</span>
-              <span class="text-[11px] font-bold text-amber-700 uppercase tracking-wide flex items-center gap-1">
-                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
-                {pt.validated || 'Validated'}
-              </span>
-            </div>
-            <div class="h-7 w-px bg-stone-200"></div>
-            <div class="flex flex-col">
-              <span class="text-[9px] uppercase font-bold text-stone-600 tracking-wider font-mono">{pt.docRef || 'Doc. Ref'}</span>
-              <span class="break-all text-[12px] font-mono font-bold text-stone-900">SPEC-{docRef}-REV.A</span>
-            </div>
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-[#52525B]">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#E7E5E0] bg-[#FAF9F7] px-3.5 py-1.5">
+              <span class="text-[#71717A]">{pt.docRef || 'Doc. Ref'}:</span>
+              <span class="font-semibold text-[#18181B] tabular-nums">SPEC-{docRef}-REV.A</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-semibold text-[#B45309]">
+              <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0" aria-hidden="true"></span>
+              <span>{pt.validated || 'Validated'}</span>
+            </span>
           </div>
         </div>
 
-        <!-- 2. DATA TABLE -->
-        <div class="overflow-x-auto -mx-5 sm:mx-0">
-          <table class="w-full border-collapse min-w-[320px]" aria-label="Technical specifications">
-            <tbody>
-              {rows.map((row, i) => (
-                <tr class={`border-b border-stone-100 transition-colors hover:bg-stone-100 active:bg-stone-100 focus-visible:bg-stone-100 focus-within:bg-stone-100 ${i === 0 ? 'border-t border-stone-100' : ''}`}>
-                  <!-- Label column: narrower, shifted right a bit so it doesn't have a huge left gap -->
-                  <td class="py-3.5 pl-5 sm:pl-6 pr-4 w-[38%] sm:w-[32%] md:w-[28%] align-top">
-                    <span class="text-[12px] sm:text-[13px] font-semibold text-stone-700">
-                      {row.label}
-                    </span>
-                  </td>
-                  <!-- Value column -->
-                  <td class="py-3.5 pl-3 pr-5 sm:pr-6 align-top">
-                    <span class="text-[13px] sm:text-[14px] font-medium text-stone-900 leading-relaxed">
-                      {row.value}
-                    </span>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <!-- Architectural 2-Column Hairline Spec Matrix -->
+        <div class="rounded-2xl border border-[#E7E5E0] bg-[#E7E5E0] overflow-hidden shadow-2xs">
+          <dl class="grid grid-cols-1 md:grid-cols-2 gap-px">
+            {rows.map((row, idx) => {
+              const spanFull = rows.length % 2 === 1 && idx === rows.length - 1;
+              const num = String(idx + 1).padStart(2, '0');
+              return (
+                <div class:list={[
+                  'bg-[#FAF9F7] hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white transition-colors duration-200 px-5 py-4 lg:px-7 lg:py-5 flex flex-col gap-1.5 text-start',
+                  spanFull && 'md:col-span-2',
+                ]}>
+                  <dt class="flex items-center gap-2.5 text-[13px] font-medium text-[#71717A]">
+                    <span class="text-[#B45309]/80 font-semibold tabular-nums">{num}</span>
+                    <span>{row.label}</span>
+                  </dt>
+                  <dd class="text-[15px] lg:text-base font-semibold text-[#18181B] leading-relaxed break-words m-0">
+                    {row.value}
+                  </dd>
+                </div>
+              );
+            })}
+          </dl>
         </div>
 
-        <!-- 3. FOOTER -->
-        <div class="mt-8 pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 text-[10px] font-mono text-stone-600 uppercase tracking-wide">
-          <span>{pt.systemGenerated || 'System Generated'}: {new Date().toLocaleString(lang)}</span>
-          <span class="flex items-center gap-1.5">
-            {pt.securedBy || 'Secured by Kssmi Quality Control'}
-            <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
-            </svg>
-          </span>
-        </div>
+        <!-- Subtle QC caption -->
+        <p class="mt-4 text-[13px] text-[#71717A] text-start">
+          {pt.securedBy || 'Secured by Kssmi Quality Control'}
+        </p>
 
       </div>
     </div>
-
   </div>
 </section>
 
 <!-- PRODUCT HIGHLIGHTS SECTION — rendered from markdown via slot -->
 {Astro.slots.has('highlights') && (
-<section class="w-full bg-[#fafaf9] py-12 md:py-16 border-b border-stone-200" dir={isRTL ? 'rtl' : 'ltr'}>
+<section class="w-full bg-[#F3F2EF] py-12 lg:py-16 border-b border-[#E7E5E0]" dir={isRTL ? 'rtl' : 'ltr'}>
   <div class="w-[95%] lg:w-[90%] 2xl:w-[84%] max-w-[1660px] mx-auto px-4 lg:px-0">
-
-    <!-- Section Label -->
-    <div class="text-center mb-8">
-      <div class="flex items-center justify-center gap-4 mb-3">
-        <span class="flex-1 max-w-[60px] h-px bg-stone-200"></span>
-        <span class="text-[10px] font-mono font-bold uppercase tracking-[0.3em] text-amber-700">
-          {pt.highlightsLabel || 'Product Highlights'}
-        </span>
-        <span class="flex-1 max-w-[60px] h-px bg-stone-200"></span>
+    <div class="pe-12 lg:pe-6 2xl:pe-0">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="inline-block w-6 h-[1.5px] shrink-0 rounded-full bg-[#B45309]" aria-hidden="true"></span>
+          <span class="text-[13px] font-semibold tracking-wide text-[#B45309]">
+            {pt.highlightsLabel || 'Product Highlights'}
+          </span>
+        </div>
+        <h2 class="text-xl lg:text-2xl font-bold tracking-tight text-[#18181B] mt-1.5">
+          {pt.highlightsTitle || 'Features & Applications'}
+        </h2>
       </div>
-      <h2 class="font-Playfair font-bold text-lg md:text-xl text-stone-900">
-        {pt.highlightsTitle || 'Features & Applications'}
-      </h2>
-    </div>
 
-    <!-- Content rendered via slot — CSS splits into 3 cards -->
-    <div class="product-highlights-content" id="highlights-content">
-      <slot name="highlights" />
+      <!-- Content rendered via slot — CSS splits into feature cards, pill tags, and overview summary -->
+      <div class="product-highlights-content mt-7" id="highlights-content">
+        <slot name="highlights" />
+      </div>
     </div>
-
   </div>
 </section>
 )}
 
 <!-- CERTIFICATIONS SECTION -->
-<section class="w-full bg-[#F5F5F4] py-14 border-b border-stone-200 contain-below-fold--sm" dir={isRTL ? 'rtl' : 'ltr'}>
+<section class="w-full bg-white py-12 lg:py-16 border-b border-[#E7E5E0] contain-below-fold--sm" dir={isRTL ? 'rtl' : 'ltr'}>
   <div class="w-[95%] lg:w-[90%] 2xl:w-[84%] max-w-[1660px] mx-auto px-4 lg:px-0">
+    <div class="pe-12 lg:pe-6 2xl:pe-0">
 
-    <!-- Section Header — centered editorial style -->
-    <div class="text-center mb-10">
-      <div class="flex items-center justify-center gap-4 mb-3">
-        <span class="flex-1 max-w-[60px] h-px bg-stone-200"></span>
-        <span class="text-[10px] font-mono font-bold uppercase tracking-[0.3em] text-amber-700">
-          {pt.certificationsTitle || 'Certifications & Compliance'}
-        </span>
-        <span class="flex-1 max-w-[60px] h-px bg-stone-200"></span>
-      </div>
-      <h3 class="font-Playfair font-bold text-[22px] md:text-[28px] text-stone-900 mb-3">
-        {pt.certificationsSubtitle || 'International Quality Standards'}
-      </h3>
-      <p class="text-[13px] text-stone-600 font-mono">
-        {pt.certificationsActive || 'Active certifications — verified & compliant'}
-      </p>
-    </div>
-
-    <!-- Certifications Grid — 3 / 5 / 6 / 7 cols -->
-    <div class="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 lg:grid-cols-7 gap-3 md:gap-4">
-      {certifications.map((cert) => (
-        <div class="group kx-technicalspecs-1">
-          <!-- Fluid image size prevents fixed-width badges from overflowing narrow columns -->
-          <div class="kx-technicalspecs-3">
-            <img
-              src={cert.image}
-              alt={cert.label}
-              loading="lazy"
-              decoding="async"
-              width="96"
-              height="96"
-              class="w-full h-full object-cover transition-transform duration-300"
-            />
-          </div>
-          <!-- Label -->
-          <span class="kx-technicalspecs-2">
-            {cert.label}
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="inline-block w-6 h-[1.5px] shrink-0 rounded-full bg-[#B45309]" aria-hidden="true"></span>
+          <span class="text-[13px] font-semibold tracking-wide text-[#B45309]">
+            {pt.certificationsTitle || 'Certifications & Compliance'}
           </span>
         </div>
-      ))}
-    </div>
+        <h3 class="text-xl lg:text-2xl font-bold tracking-tight text-[#18181B] mt-1.5">
+          {pt.certificationsSubtitle || 'International Quality Standards'}
+        </h3>
+        <p class="text-sm text-[#52525B] mt-1.5">
+          {pt.certificationsActive || 'Active certifications — verified & compliant'}
+        </p>
+      </div>
 
-    <!-- Decorative bottom line -->
-    <div class="mt-10 flex justify-center">
-      <div class="w-24 h-0.5 bg-linear-to-r from-transparent via-amber-700/30 to-transparent rounded-full"></div>
-    </div>
+      <!-- Certifications Grid — 2 / 4 / 5 / 7 cols -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 gap-3 md:gap-3.5 mt-7">
+        {certifications.map((cert) => (
+          <div class="group min-w-0 flex flex-col items-center bg-[#FAF9F7] border border-[#E7E5E0] rounded-xl p-3 md:p-3.5 hover:border-[#B45309]/40 active:border-[#B45309]/40 focus-visible:border-[#B45309]/40 focus-within:border-[#B45309]/40 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:shadow-xs active:shadow-xs focus-visible:shadow-xs focus-within:shadow-xs transition-[background-color,border-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+            <div class="aspect-square w-full max-w-[68px] md:max-w-[76px] mb-2 overflow-hidden rounded-lg shrink-0 border border-[#E7E5E0]/80 bg-white">
+              <img
+                src={cert.image}
+                alt={cert.label}
+                loading="lazy"
+                decoding="async"
+                width="96"
+                height="96"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <span class="text-[13px] text-[#3F3F46] text-center font-medium leading-snug group-hover:text-[#18181B] group-active:text-[#18181B] group-focus-visible:text-[#18181B] group-focus-within:text-[#18181B] transition-colors duration-200 line-clamp-2">
+              {cert.label}
+            </span>
+          </div>
+        ))}
+      </div>
 
+    </div>
   </div>
 </section>
 
 <style is:global>
-  /* ── Product Highlights Content — CSS splits markdown into 3 cards ── */
+  /* ── Product Highlights Content — splits markdown slot into Feature cards, Application pills & Overview summary ── */
   .product-highlights-content {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-    align-items: stretch;
+    display: block;
   }
 
-  /* Desktop: 2 columns for Features & Perfect For, Overview spans full width below */
-  @media (min-width: 1024px) {
-    .product-highlights-content {
-      grid-template-columns: 1fr 1fr;
-      column-gap: 2rem;
-      row-gap: 0;
-    }
-  }
-
-  /* ── 1. The Overview Heading is the LAST heading now. We can hide it using last-of-type ── */
+  /* Hide the trailing Overview heading from markdown */
   .product-highlights-content > h2:last-of-type {
     display: none;
   }
 
-  /* ── Card 1: Features (full width) - First Heading ── */
-  /* The Heading */
-  .product-highlights-content > h2:first-of-type {
-    grid-column: 1 / -1;
-    grid-row: 1;
-    font-size: 0.6875rem;
-    font-family: ui-monospace, monospace;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.25em;
-    color: #57534e;
-    padding: 1rem 2rem 0.75rem 2rem;
-    background: #F8F7F5;
-    border: 1px solid #e7e5e4;
-    border-bottom: 1px solid #e7e5e4;
-    border-top: 3px solid #b45309;
-    border-radius: 4px 4px 0 0;
-    margin: 0;
-  }
-
-  /* The List */
-  .product-highlights-content > ul:first-of-type {
-    grid-column: 1 / -1;
-    grid-row: 1;
-    margin: 0;
-    padding: 0.75rem 0 1.25rem 0;
-    list-style: none;
-    background: #FCFAF8;
-    border: 1px solid #e7e5e4;
-    border-top: none;
-    border-radius: 0 0 4px 4px;
-    overflow: hidden;
-    margin-top: 3rem; /* Push down below the heading */
-  }
-
-
-
-  /* Features List Items - flex: label + description on same row */
-  .product-highlights-content > ul:first-of-type li {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.5rem;
-    padding: 0.6rem 2rem;
-    font-size: 0.875rem;
-    font-weight: 500;
-    line-height: 1.5;
-    color: #44403c;
-    list-style: none;
-    transition: all 0.3s ease;
-    border-radius: 4px;
-    margin: 0;
-  }
-
-  .product-highlights-content > ul:first-of-type li:is(:hover, :active, :focus-visible, :focus-within),
-  .product-highlights-content > ul:nth-of-type(2) li:is(:hover, :active, :focus-visible, :focus-within) {
-    background: rgba(180, 83, 9, 0.08);
-  }
-
-  /* Give all labels same min-width for alignment; allow long labels to wrap to a new line */
-  .product-highlights-content > ul:first-of-type li strong,
-  .product-highlights-content > ul:first-of-type li b {
-    min-width: 200px;
-  }
-
-
-  /* ── Card 2: Perfect For (below Features, full width with 2 columns) ── */
-  /* The Heading */
+  /* Sub-section headings (Features & Perfect For) */
+  .product-highlights-content > h2:first-of-type,
   .product-highlights-content > h2:nth-of-type(2) {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    font-size: 0.6875rem;
-    font-family: ui-monospace, monospace;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.25em;
-    color: #b45309;
-    padding: 1rem 2rem 1rem 2rem;
-    background: linear-gradient(135deg, rgba(180,83,9,0.05), rgba(180,83,9,0.10));
-    border: 1px solid rgba(180,83,9,0.15);
-    border-bottom: 1px solid rgba(180,83,9,0.15);
-    border-top: 3px solid #b45309;
-    border-radius: 4px 4px 0 0;
-    margin: 2rem 0 0 0;
-  }
-
-  /* The List - Perfect For: 2 columns inside full width */
-  .product-highlights-content > ul:nth-of-type(2) {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    margin: 0;
-    padding: 0.75rem 0 1.5rem 0;
-    list-style: none;
-    background: linear-gradient(135deg, rgba(180,83,9,0.04), rgba(180,83,9,0.08));
-    border: 1px solid rgba(180,83,9,0.15);
-    border-top: none;
-    border-radius: 0 0 4px 4px;
-    overflow: hidden;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    row-gap: 0.5rem;
-  }
-
-
-
-  /* Perfect For List Items */
-  .product-highlights-content > ul:nth-of-type(2) li {
     display: flex;
     align-items: center;
-    gap: 0.625rem;
-    padding: 0.5rem 2rem;
+    gap: 0.5rem;
     font-size: 0.875rem;
-    font-weight: 500;
-    color: #44403c;
-    list-style: none;
-    text-align: left;
-    transition: all 0.3s ease;
+    font-weight: 600;
+    color: #272422;
+    margin-block-start: 0;
+    margin-block-end: 0.875rem;
+    text-align: start;
   }
 
-  /* ── Kinetic Checkmark Icon for all list items ── */
-  .product-highlights-content li::before {
+  .product-highlights-content > h2:nth-of-type(2) {
+    margin-block-start: 2rem;
+  }
+
+  .product-highlights-content > h2:first-of-type::before,
+  .product-highlights-content > h2:nth-of-type(2)::before {
     content: '';
-    display: inline-block;
-    width: 18px;
-    height: 18px;
-    min-width: 18px;
-    vertical-align: top;
-    margin-top: 2px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23b45309'%3E%3Cpath fill-rule='evenodd' d='M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z' clip-rule='evenodd'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-size: contain;
-    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    width: 6px;
+    height: 6px;
+    transform: rotate(45deg);
+    background: #B45309;
     flex-shrink: 0;
   }
 
-  /* Kinetic animation on hover: zoom and tilt */
-  .product-highlights-content li:is(:hover, :active, :focus-visible, :focus-within)::before {
-    transform: scale(1.2) rotate(5deg);
-  }
-
-  /* ── Card 3: Overview Paragraphs (bottom, full width) ── */
-  .product-highlights-content > p {
-    grid-column: 1 / -1;
-    position: relative;
-    font-size: 1.0625rem;
-    line-height: 1.8;
-    color: #57534e;
+  /* 1. Technical Features — responsive 2-column porcelain cards */
+  .product-highlights-content > ul:first-of-type {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.875rem;
+    list-style: none;
+    padding: 0;
     margin: 0;
-    padding: 0.75rem 2.5rem;
-    background: #fdfaf6;
-    border-left: 4px solid #b45309;
-    border-right: 1px solid #e7e5e4;
-    transition: all 0.3s ease;
   }
 
-  /* First paragraph of overview */
-  .product-highlights-content > p:first-of-type {
-    margin-top: 2rem;
-    padding-top: 2rem;
-    border-top: 1px solid #e7e5e4;
-    border-radius: 8px 8px 0 0;
-  }
-
-  /* Last paragraph of overview */
-  .product-highlights-content > p:last-of-type {
-    padding-bottom: 2rem;
-    border-bottom: 1px solid #e7e5e4;
-    border-radius: 0 0 8px 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-  }
-
-  /* Single paragraph overview */
-  .product-highlights-content > p:only-of-type {
-    border-radius: 8px;
-  }
-
-  /* Elegant quote accent only on the first paragraph */
-  .product-highlights-content > p:first-of-type::before {
-    content: '"';
-    position: absolute;
-    top: 1rem;
-    left: 1rem;
-    font-family: 'Playfair Display', serif;
-    font-size: 4rem;
-    line-height: 1;
-    color: #f3ece4; /* Soft warm tone, no opacity */
-    pointer-events: none;
-  }
-
-  .product-highlights-content > p:is(:hover, :active, :focus-visible, :focus-within) {
-    background: #faf6f0;
-    border-left-color: #92400e; /* Slightly darker than #b45309 */
-  }
-
-  /* Mobile/Tablet: Stack all cards */
-  @media (max-width: 1023px) {
-    /* Leave desktop grid placement behind completely. Keeping the narrow
-       layout in normal document flow prevents the Perfect For card from
-       being collapsed by grid auto-placement, negative margins, or a nested
-       horizontal scroll container on mobile browsers. */
-    .product-highlights-content {
-      display: block;
-    }
-
-    .product-highlights-content > h2:first-of-type,
-    .product-highlights-content > ul:first-of-type,
-    .product-highlights-content > h2:nth-of-type(2),
-    .product-highlights-content > ul:nth-of-type(2) {
-      grid-column: 1;
-      grid-row: auto;
-      width: 100%;
-      min-width: 0;
-    }
-
-    .product-highlights-content > h2:first-of-type,
+  @media (min-width: 1024px) {
     .product-highlights-content > ul:first-of-type {
-      margin: 0;
-    }
-
-    .product-highlights-content > ul:first-of-type {
-      display: block;
-      overflow: visible;
-    }
-
-    /* Better mobile presentation for Technical Features (stacking) */
-    .product-highlights-content > ul:first-of-type li {
-      flex-direction: row;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      padding: 0.75rem 1.5rem;
-      gap: 0.25rem 0.5rem;
-    }
-
-    .product-highlights-content > ul:first-of-type li strong,
-    .product-highlights-content > ul:first-of-type li b {
-      white-space: normal;
-      min-width: 0;
-      color: #b45309;
-      flex: 1 1 calc(100% - 28px);
-    }
-
-    .product-highlights-content > h2:nth-of-type(2) {
-      display: block;
-      margin: 1.5rem 0 0;
-    }
-
-    .product-highlights-content > ul:nth-of-type(2) {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      margin: 0;
-      overflow: visible;
-    }
-
-    .product-highlights-content > ul:nth-of-type(2) li {
-      min-width: 0;
-      padding: 0.625rem 1.5rem;
-    }
-
-    .product-highlights-content > p {
-      grid-column: 1;
-      grid-row: auto;
-      margin: 0;
-      padding-left: 1.25rem;
-      padding-right: 1.25rem;
-    }
-
-    .product-highlights-content > p:first-of-type::before {
-      left: 0.25rem;
-      top: 0.75rem;
-      font-size: 3.5rem;
-    }
-
-    .product-highlights-content > p:first-of-type {
-      margin-top: 1.5rem;
-    }
-
-    .product-highlights-content > p:not(:first-of-type) {
-      margin-top: 0;
-    }
-  }
-
-  /* A tablet has room for both application columns once the card itself is
-     in a reliable document-flow layout. */
-  @media (min-width: 640px) and (max-width: 1023px) {
-    .product-highlights-content > ul:nth-of-type(2) {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+  }
+
+  .product-highlights-content > ul:first-of-type li {
+    min-width: 0;
+    background: #FAF9F7;
+    border: 1px solid #E7E5E0;
+    border-radius: 0.875rem;
+    padding: 1.125rem 1.25rem;
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: #3F3F46;
+    text-align: start;
+    transition: border-color 200ms cubic-bezier(0.22, 1, 0.36, 1), background-color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .product-highlights-content > ul:first-of-type li:is(:hover, :focus-within) {
+    border-color: rgba(180, 83, 9, 0.35);
+    background: #FFFFFF;
+  }
+
+  .product-highlights-content > ul:first-of-type li strong,
+  .product-highlights-content > ul:first-of-type li b {
+    display: block;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #18181B;
+    margin-block-end: 0.35rem;
+  }
+
+  /* 2. Perfect For — clean pill tag cluster */
+  .product-highlights-content > ul:nth-of-type(2) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .product-highlights-content > ul:nth-of-type(2) li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 100%;
+    background: #FAF9F7;
+    border: 1px solid #E2DFD9;
+    border-radius: 9999px;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #272422;
+    line-height: 1.4;
+    text-align: start;
+  }
+
+  .product-highlights-content > ul:nth-of-type(2) li::before {
+    content: '';
+    width: 5px;
+    height: 5px;
+    transform: rotate(45deg);
+    background: #B45309;
+    flex-shrink: 0;
+  }
+
+  /* 3. Overview — clean editorial summary block (RTL-safe logical borders) */
+  .product-highlights-content > p {
+    background: #FAF9F7;
+    border-inline: 1px solid #E7E5E0;
+    padding: 0.5rem 1.5rem;
+    font-size: 0.9375rem;
+    line-height: 1.75;
+    color: #3F3F46;
+    margin: 0;
+    text-align: start;
+  }
+
+  .product-highlights-content > p:first-of-type {
+    margin-block-start: 2rem;
+    padding-block-start: 1.375rem;
+    border-block-start: 1px solid #E7E5E0;
+    border-start-start-radius: 1rem;
+    border-start-end-radius: 1rem;
+  }
+
+  .product-highlights-content > p:last-of-type {
+    padding-block-end: 1.375rem;
+    border-block-end: 1px solid #E7E5E0;
+    border-end-start-radius: 1rem;
+    border-end-end-radius: 1rem;
+  }
+
+  .product-highlights-content > p:only-of-type {
+    border-radius: 1rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .product-highlights-content > ul:first-of-type li {
+      transition: none;
     }
   }
 </style>
