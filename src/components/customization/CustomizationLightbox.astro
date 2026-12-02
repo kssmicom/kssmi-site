@@ -9,7 +9,7 @@ interface Props {
   lang?: string;
 }
 
-import { getCustomizationLocale } from '../data/customization-i18n';
+import { getCustomizationLocale } from '../../data/customization-i18n';
 
 const { lang = 'en' } = Astro.props;
 const cl = await getCustomizationLocale(lang);

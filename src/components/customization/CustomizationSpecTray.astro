@@ -9,8 +9,8 @@ interface Props {
   lang?: string;
 }
 
-import { CUSTOMIZATION_GROUPS } from '../data/customizationCatalog';
-import { buildLocalizedCatalogSpecMap, getCustomizationLocale } from '../data/customization-i18n';
+import { CUSTOMIZATION_GROUPS } from '../../data/customizationCatalog';
+import { buildLocalizedCatalogSpecMap, getCustomizationLocale } from '../../data/customization-i18n';
 
 const { lang = 'en' } = Astro.props;
 const cl = await getCustomizationLocale(lang);
@@ -33,11 +33,11 @@ const catalogSpecMap = buildLocalizedCatalogSpecMap(CUSTOMIZATION_GROUPS, cl);
   class="hidden fixed bottom-4 inset-x-0 z-[70] px-4 pointer-events-none"
 >
   <script id="customization-spec-catalog" type="application/json" set:html={JSON.stringify(catalogSpecMap)}></script>
-  <div class="pointer-events-auto w-full max-w-[1040px] mx-auto rounded-2xl bg-[#2F221B] text-white border border-[#5D4E37] shadow-2xl px-4 py-3.5 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+  <div class="pointer-events-auto w-full max-w-[1040px] mx-auto rounded-2xl bg-[#1C140F] text-white border border-[#5D4E37]/80 shadow-2xl px-4 py-3.5 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
     <div class="min-w-0 flex-1">
       <div class="flex items-center gap-2 mb-1.5">
-        <span class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-amber-600 text-white text-[11px] font-mono font-bold" data-spec-count>0</span>
-        <span class="text-xs font-Manrope font-bold uppercase tracking-[0.14em] text-amber-200">
+        <span class="inline-flex items-center justify-center min-w-[24px] h-[24px] px-1.5 rounded-full bg-[#D4A86A] text-[#1C140F] text-[13px] font-bold tabular-nums" data-spec-count>0</span>
+        <span class="text-[13px] font-Manrope font-semibold text-[#E8C98F]">
           {cl.ui.trayHeading}
         </span>
       </div>
@@ -48,14 +48,14 @@ const catalogSpecMap = buildLocalizedCatalogSpecMap(CUSTOMIZATION_GROUPS, cl);
       <button
         type="button"
         data-spec-copy
-        class="px-3.5 py-2 rounded-lg border border-white/25 bg-white/10 text-xs font-Manrope font-bold text-white hover:bg-white/20 active:bg-white/20 focus-visible:bg-white/20 focus-within:bg-white/20 transition-colors cursor-pointer"
+        class="px-3.5 py-2 rounded-lg border border-white/25 bg-white/10 text-[13px] font-Manrope font-bold text-white hover:bg-white/20 active:bg-white/20 focus-visible:bg-white/20 focus-within:bg-white/20 transition-colors cursor-pointer"
       >
         {cl.ui.copyCodes}
       </button>
       <a
         href={quoteHref}
         data-spec-quote-link
-        class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white text-[#2F221B] text-xs font-Manrope font-bold uppercase tracking-wider hover:bg-amber-50 active:bg-amber-50 focus-visible:bg-amber-50 focus-within:bg-amber-50 transition-colors"
+        class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-linear-to-r from-[#DFC086] to-[#C9A66B] text-[#1C140F] text-[13px] font-Manrope font-bold hover:brightness-105 active:brightness-105 focus-visible:brightness-105 focus-within:brightness-105 transition-[filter] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
       >
         <span>{cl.ui.requestQuote}</span>
         <svg class={`w-3.5 h-3.5 ${isRTL ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -82,7 +82,7 @@ const catalogSpecMap = buildLocalizedCatalogSpecMap(CUSTOMIZATION_GROUPS, cl);
     SPEC_STORAGE_KEY,
     MAX_SELECTED_SPECS,
     validateStoredSpecs,
-  } from '../utils/customizationSpecs.mjs';
+  } from '../../utils/customizationSpecs.mjs';
 
   interface SelectedSpec {
     code: string;
@@ -149,7 +149,7 @@ const catalogSpecMap = buildLocalizedCatalogSpecMap(CUSTOMIZATION_GROUPS, cl);
       btn.classList.toggle('bg-[#5D4E37]', active);
       btn.classList.toggle('text-white', active);
       btn.classList.toggle('border-[#5D4E37]', active);
-      btn.classList.toggle('bg-stone-50', !active);
+      btn.classList.toggle('bg-[#faf8f4]', !active);
       btn.classList.toggle('text-[#5D4E37]', !active);
       btn.classList.toggle('border-stone-200', !active);
       const label = btn.querySelector<HTMLElement>('[data-spec-btn-label]');
@@ -172,12 +172,12 @@ const catalogSpecMap = buildLocalizedCatalogSpecMap(CUSTOMIZATION_GROUPS, cl);
         chip.dataset.specRemove = item.code;
         chip.title = removeTitleTpl.replace('{code}', item.code).replace('{title}', item.title);
         chip.ariaLabel = removeAriaTpl.replace('{code}', item.code);
-        chip.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/15 hover:bg-white/25 active:bg-white/25 focus-visible:bg-white/25 focus-within:bg-white/25 text-[11px] font-mono font-bold text-white transition-colors cursor-pointer';
+        chip.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/15 hover:bg-white/25 active:bg-white/25 focus-visible:bg-white/25 focus-within:bg-white/25 text-[13px] font-mono font-bold text-white transition-colors cursor-pointer';
 
         const codeSpan = document.createElement('span');
         codeSpan.textContent = item.code;
         const closeSpan = document.createElement('span');
-        closeSpan.className = 'text-amber-300 font-bold leading-none';
+        closeSpan.className = 'text-[#E8C98F] font-bold leading-none';
         closeSpan.textContent = '×';
         closeSpan.setAttribute('aria-hidden', 'true');
 

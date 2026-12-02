@@ -10,8 +10,8 @@ import Header from '../Header.astro';
 import Footer from '../Footer.astro';
 import Breadcrumb from '../Breadcrumb.astro';
 import Pagination from '../Pagination.astro';
-import CustomizationLightbox from '../CustomizationLightbox.astro';
-import CustomizationSpecTray from '../CustomizationSpecTray.astro';
+import CustomizationLightbox from './CustomizationLightbox.astro';
+import CustomizationSpecTray from './CustomizationSpecTray.astro';
 import { getTranslations } from '../../translations';
 import { buildCollectionPageSchema } from '../../utils/collectionSchema';
 import {
@@ -167,20 +167,20 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
             data-custom-sidebar-scroll
             class="custom-sidebar-scroll sticky top-24 overflow-y-auto overscroll-contain space-y-6 pe-1.5"
           >
-            <div class="bg-linear-to-br from-white to-[#faf8f5] rounded-xl shadow-xs p-6 border border-stone-200/50">
+            <div class="bg-[#faf8f4] rounded-2xl border border-stone-200/90 p-4 xl:p-6">
               <!-- All Customization Options -->
               <a
                 href={rootPath}
                 data-sidebar-active={activeGroupSlug === null ? 'true' : undefined}
                 class:list={[
-                  'flex items-center justify-between py-1.5 px-2 text-sm lg:text-base font-bold rounded-lg transition-colors mb-3',
+                  'flex items-center justify-between gap-2 py-1.5 px-2 text-sm lg:text-base font-bold rounded-lg transition-colors mb-3',
                   activeGroupSlug === null
                     ? 'bg-[#5D4E37] text-white'
-                    : 'text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
+                    : 'text-[#5D4E37] hover:bg-stone-100/70 active:bg-stone-100/70 focus-visible:bg-stone-100/70 focus-within:bg-stone-100/70',
                 ]}
               >
-                <span>{cl.ui.allCustomization}</span>
-                <span class:list={['text-xs font-normal', activeGroupSlug === null ? 'text-white/80' : 'text-gray-500']}>
+                <span class="min-w-0 leading-snug">{cl.ui.allCustomization}</span>
+                <span class:list={['text-[13px] shrink-0 tabular-nums font-normal', activeGroupSlug === null ? 'text-white/85' : 'text-stone-500']}>
                   {allCount}
                 </span>
               </a>
@@ -191,19 +191,19 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                   const isGroupActive = group.slug === activeGroupSlug;
                   const isGroupExact = isGroupActive && activeSubSlug === null;
                   return (
-                    <div class="border-b border-gray-100 pb-3 last:border-0 last:pb-0">
+                    <div class="border-b border-stone-200/70 pb-3 last:border-0 last:pb-0">
                       <a
                         href={`${rootPath}/${group.slug}`}
                         data-sidebar-active={isGroupExact ? 'true' : undefined}
                         class:list={[
-                          'flex items-center justify-between py-2 px-2 text-sm font-bold rounded-lg transition-colors',
+                          'flex items-center justify-between gap-2 py-2 px-2 text-sm font-bold rounded-lg transition-colors',
                           isGroupExact
                             ? 'bg-[#5D4E37] text-white'
-                            : 'text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
+                            : 'text-[#5D4E37] hover:bg-stone-100/70 active:bg-stone-100/70 focus-visible:bg-stone-100/70 focus-within:bg-stone-100/70',
                         ]}
                       >
-                        <span>{group.name}</span>
-                        <span class:list={['text-xs', isGroupExact ? 'text-white/80' : 'text-gray-500']}>
+                        <span class="min-w-0 leading-snug">{group.name}</span>
+                        <span class:list={['text-[13px] shrink-0 tabular-nums', isGroupExact ? 'text-white/85' : 'text-stone-500']}>
                           {groupCount}
                         </span>
                       </a>
@@ -218,14 +218,14 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                                 href={`${rootPath}/${group.slug}/${sub.slug}`}
                                 data-sidebar-active={isSubActive ? 'true' : undefined}
                                 class:list={[
-                                  'flex items-center justify-between py-1.5 px-2 text-sm rounded-sm transition-colors',
+                                  'flex items-center justify-between gap-2 py-1.5 px-2 text-sm rounded-sm transition-colors',
                                   isSubActive
                                     ? 'bg-[#5D4E37] text-white font-medium'
-                                    : 'text-gray-600 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
+                                    : 'text-stone-600 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] hover:bg-stone-100/70 active:bg-stone-100/70 focus-visible:bg-stone-100/70 focus-within:bg-stone-100/70',
                                 ]}
                               >
-                                <span>{sub.name}</span>
-                                <span class:list={['text-xs', isSubActive ? 'text-white/90' : 'text-gray-500']}>
+                                <span class="min-w-0 leading-snug">{sub.name}</span>
+                                <span class:list={['text-[13px] shrink-0 tabular-nums', isSubActive ? 'text-white/90' : 'text-stone-500']}>
                                   {sub.items.length}
                                 </span>
                               </a>
@@ -240,7 +240,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
             </div>
 
             <!-- Sidebar OEM/ODM CTA Card (exact match to ProductListingPage) -->
-            <div class="bg-[#5D4E37] rounded-xl p-6 text-white">
+            <div class="bg-[#5D4E37] rounded-2xl p-6 text-white">
               <p class="font-bold mb-2">{pt.needCustomSolutions || 'Need Custom Eyewear?'}</p>
               <p class="text-sm text-white/95 mb-2 leading-relaxed">
                 {pt.oemServices || 'Select your preferred component codes and share your sketch or reference model for an itemized OEM/ODM quotation.'}
@@ -253,7 +253,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
               </a>
               <a
                 href={`/${currentPath}quote`}
-                class="inline-block bg-white text-[#5D4E37] px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 hover:scale-105 active:scale-105 focus-visible:scale-105 focus-within:scale-105 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg"
+                class="inline-block bg-white text-[#5D4E37] px-4 py-2 rounded-lg text-sm font-semibold transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:scale-105 active:scale-105 focus-visible:scale-105 focus-within:scale-105 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg"
               >
                 {t.cta.quote || 'Get Quote'}
               </a>
@@ -262,11 +262,11 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
         </aside>
 
         <!-- Right Main Catalog Column -->
-        <div class="col-span-1 lg:col-span-3">
-          <h1 class="text-base lg:text-xl font-bold text-stone-900 mb-2">
+        <div class="col-span-1 lg:col-span-3 lg:pe-10 2xl:pe-0">
+          <h1 class="text-lg lg:text-2xl font-bold text-stone-900 mb-3">
             {heading}
             {currentPage > 1 && (
-              <span class="text-xs lg:text-sm font-medium text-stone-500">
+              <span class="text-[13px] lg:text-sm tabular-nums font-medium text-stone-500">
                 {' — '}{(t.pagination?.page || 'Page {n}').replace('{n}', String(currentPage))}
               </span>
             )}
@@ -278,14 +278,14 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
               <a
                 href={rootPath}
                 class:list={[
-                  'flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-bold border transition-colors',
+                  'flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full text-[13px] font-bold border transition-colors',
                   activeGroupSlug === null
                     ? 'bg-[#5D4E37] text-white border-[#5D4E37]'
                     : 'bg-white text-[#5D4E37] border-stone-200 hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
                 ]}
               >
                 <span>{cl.ui.allShort}</span>
-                <span class:list={['text-[11px]', activeGroupSlug === null ? 'text-white/80' : 'text-stone-500']}>{allCount}</span>
+                <span class:list={['text-[13px] tabular-nums', activeGroupSlug === null ? 'text-white/80' : 'text-stone-500']}>{allCount}</span>
               </a>
               {localizedGroups.map((g) => {
                 const count = g.subcategories.reduce((n, s) => n + s.items.length, 0);
@@ -294,14 +294,14 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                   <a
                     href={`${rootPath}/${g.slug}`}
                     class:list={[
-                      'flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-bold border transition-colors',
+                      'flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full text-[13px] font-bold border transition-colors',
                       active
                         ? 'bg-[#5D4E37] text-white border-[#5D4E37]'
                         : 'bg-white text-[#5D4E37] border-stone-200 hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
                     ]}
                   >
                     <span>{g.shortName}</span>
-                    <span class:list={['text-[11px]', active ? 'text-white/80' : 'text-stone-500']}>{count}</span>
+                    <span class:list={['text-[13px] tabular-nums', active ? 'text-white/80' : 'text-stone-500']}>{count}</span>
                   </a>
                 );
               })}
@@ -317,13 +317,13 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                     <a
                       href={`${rootPath}/${activeGroup.slug}/${sub.slug}`}
                       class:list={[
-                        'whitespace-nowrap px-2.5 py-1 rounded-md text-xs font-medium border transition-colors',
+                        'whitespace-nowrap px-2.5 py-1 rounded-md text-[13px] font-medium border transition-colors',
                         active
                           ? 'bg-amber-800 text-white border-amber-800'
                           : 'bg-white text-stone-700 border-stone-200 hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355]',
                       ]}
                     >
-                      {sub.name} ({sub.items.length})
+                      {sub.name} (<span class="tabular-nums">{sub.items.length}</span>)
                     </a>
                   );
                 })}
@@ -332,23 +332,23 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
           )}
 
           <!-- Compact Top Intro Text Bar (keeps first row of cards visible above the fold) -->
-          <div class="bg-white rounded-xl border border-stone-200/80 border-s-4 border-s-amber-700 px-4 py-3.5 mb-4 shadow-2xs">
-            <p class="text-sm text-stone-700 leading-relaxed mb-2.5">
+          <div class="rounded-2xl border border-stone-200/90 bg-[#faf8f4] px-5 py-4 mb-5">
+            <p class="text-sm text-stone-700 leading-relaxed mb-3">
               {copy.intro}
             </p>
             {relatedGuide && relatedGuideParts && (
-              <p class="text-sm text-stone-700 leading-relaxed mb-2.5">
+              <p class="text-sm text-stone-700 leading-relaxed mb-3">
                 {relatedGuideParts[0]}
                 <a
                   href={relatedGuide.href}
-                  class="font-medium text-[#5D4E37] underline decoration-[#8B7355]/50 underline-offset-2 transition-colors hover:text-amber-800 active:text-amber-800 focus-visible:text-amber-800 focus-within:text-amber-800"
+                  class="font-medium text-[#6B5340] underline decoration-[#6B5340]/50 underline-offset-2 transition-colors hover:text-[#3B2F26] active:text-[#3B2F26] focus-visible:text-[#3B2F26] focus-within:text-[#3B2F26]"
                 >{relatedGuide.anchor}</a>
                 {relatedGuideParts[1]}
               </p>
             )}
             <div class="flex flex-wrap items-center gap-2">
               {copy.quickPills.map((pill) => (
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-stone-100 border border-stone-200/80 text-[11px] font-medium text-stone-700">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-white/90 border border-stone-200/90 text-[13px] font-medium text-[#3B2F26]">
                   {pill}
                 </span>
               ))}
@@ -356,11 +356,11 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
           </div>
 
           <!-- Results Counter -->
-          <div class="flex flex-wrap justify-between items-center gap-2 mb-3 text-xs sm:text-sm text-stone-600">
-            <span>
+          <div class="flex flex-wrap justify-between items-center gap-2 mb-3 text-[13px] sm:text-sm text-stone-600">
+            <span class="tabular-nums">
               {formatCustomTemplate(cl.ui.showingCounter, { start, end, total: totalItems })}
             </span>
-            <span class="text-xs text-stone-500">
+            <span class="text-[13px] text-stone-600">
               {cl.ui.zoomHint}
             </span>
           </div>
@@ -373,7 +373,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
               const isFirst = idx === 0;
               const groupLabel = groupNameBySlug.get(item.group) || cl.ui.fallbackGroupAlt;
               return (
-                <article class="group bg-white rounded-xl shadow-xs border border-stone-200/70 overflow-hidden hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md hover:border-stone-300 active:border-stone-300 focus-visible:border-stone-300 focus-within:border-stone-300 transition-all duration-300 flex flex-col">
+                <article class="group bg-white rounded-2xl shadow-xs border border-stone-200/90 overflow-hidden hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md hover:border-stone-300 active:border-stone-300 focus-visible:border-stone-300 focus-within:border-stone-300 transition-[box-shadow,border-color] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none flex flex-col">
                   <a
                     href={origImg}
                     data-custom-zoom-link
@@ -383,7 +383,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                     data-astro-prefetch="false"
                     data-astro-reload
                     aria-label={formatCustomTemplate(cl.ui.inspectAria, { code: item.code, title: item.title })}
-                    class="relative block aspect-square overflow-hidden bg-stone-100 cursor-zoom-in focus-visible:outline-2 focus-visible:outline-[#5D4E37]"
+                    class="relative block aspect-square overflow-hidden bg-[#faf8f4] cursor-zoom-in focus-visible:outline-2 focus-visible:outline-[#5D4E37]"
                   >
                     <img
                       src={cardImg}
@@ -407,7 +407,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                       {item.badges.map((badge) => (
                         <span
                           class:list={[
-                            'text-[10px] font-bold uppercase tracking-wider rounded px-1.5 py-0.5',
+                            'text-[13px] font-semibold rounded-md px-2 py-0.5',
                             (badge.startsWith('Blue Block') || badge.startsWith(cl.blueBlockPrefix))
                               ? 'bg-blue-50 text-blue-800 border border-blue-200/60'
                               : 'bg-stone-100 text-[#6B5340]',
@@ -418,13 +418,13 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                       ))}
                     </div>
 
-                    <p class="text-xs font-mono font-bold text-[#5D4E37] tracking-wide">
+                    <p class="text-[13px] font-mono font-bold text-[#5D4E37] tabular-nums">
                       {item.code}
                     </p>
                     <h2 class="text-sm font-bold text-stone-900 leading-snug mt-0.5">
                       {item.title}
                     </h2>
-                    <p class="text-xs text-stone-600 leading-relaxed mt-1.5 mb-3 flex-1 line-clamp-2">
+                    <p class="text-[13px] text-stone-600 leading-relaxed mt-1.5 mb-3 flex-1 line-clamp-2">
                       {item.note}
                     </p>
 
@@ -434,7 +434,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                       data-spec-code={item.code}
                       data-spec-title={item.title}
                       aria-pressed="false"
-                      class="w-full py-2 px-3 rounded-lg border border-stone-200 bg-stone-50 text-[#5D4E37] text-xs font-Manrope font-bold tracking-wide flex items-center justify-center gap-1.5 hover:border-[#5D4E37] active:border-[#5D4E37] focus-visible:border-[#5D4E37] focus-within:border-[#5D4E37] transition-colors cursor-pointer"
+                      class="w-full py-2 px-3 rounded-lg border border-stone-200 bg-[#faf8f4] text-[#5D4E37] text-[13px] font-Manrope font-bold tracking-wide flex items-center justify-center gap-1.5 hover:border-[#5D4E37] active:border-[#5D4E37] focus-visible:border-[#5D4E37] focus-within:border-[#5D4E37] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none cursor-pointer"
                     >
                       <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
@@ -463,10 +463,9 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
           <!-- Bottom Engineering Guide & FAQ Text (keeps catalog screen clean while adding rich SEO/B2B depth) -->
           {currentPage === 1 && (
             <section class="mt-12 space-y-8" aria-label={copy.guideTitle}>
-              <div class="bg-white rounded-xl border border-stone-200 shadow-2xs overflow-hidden">
-                <div class="w-full h-1 bg-amber-700" aria-hidden="true"></div>
+              <div class="bg-[#faf8f4] rounded-2xl border border-stone-200/90 overflow-hidden">
                 <div class="p-5 sm:p-7">
-                  <p class="text-[11px] font-mono font-bold uppercase tracking-[0.18em] text-amber-800 mb-1.5">
+                  <p class="text-[13px] font-semibold text-[#6B5340] mb-1.5">
                     {cl.ui.engineeringGuideEyebrow}
                   </p>
                   <h2 class="font-Playfair font-bold text-xl sm:text-2xl text-stone-900 mb-2">
@@ -476,12 +475,12 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                     {copy.guideSubtitle}
                   </p>
 
-                  <div class="overflow-x-auto -mx-5 sm:mx-0">
+                  <div class="overflow-x-auto rounded-xl border border-stone-200/90 bg-white">
                     <table class="w-full border-collapse min-w-[600px] text-start">
                       <thead>
-                        <tr class="border-y border-stone-200 bg-stone-50">
+                        <tr class="bg-[#5D4E37] text-white">
                           {copy.tableHeaders.map((h) => (
-                            <th scope="col" class="py-3 px-4 text-start text-[11px] font-mono font-bold uppercase tracking-wider text-stone-700">
+                            <th scope="col" class="py-3 px-4 text-start text-[13px] font-semibold text-white">
                               {h}
                             </th>
                           ))}
@@ -489,14 +488,14 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                       </thead>
                       <tbody class="divide-y divide-stone-200/80">
                         {copy.tableRows.map((row) => (
-                          <tr>
+                          <tr class="even:bg-[#faf8f4]/70">
                             {row.map((cell, ci) =>
                               ci === 0 ? (
-                                <th scope="row" class="py-3 px-4 text-start align-top text-xs sm:text-sm font-bold text-stone-900">
+                                <th scope="row" class="py-3 px-4 text-start align-top text-[13px] sm:text-sm font-bold text-stone-900">
                                   {cell}
                                 </th>
                               ) : (
-                                <td class="py-3 px-4 align-top text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                <td class="py-3 px-4 align-top text-[13px] sm:text-sm text-stone-700 leading-relaxed">
                                   {cell}
                                 </td>
                               ),
@@ -509,7 +508,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
 
                   {copy.engineeringTips.length > 0 && (
                     <div class="mt-6 pt-5 border-t border-stone-200/80">
-                      <h3 class="text-xs font-mono font-bold uppercase tracking-[0.16em] text-stone-800 mb-3">
+                      <h3 class="text-[13px] font-semibold text-[#3B2F26] mb-3">
                         {cl.ui.factoryNotesHeading}
                       </h3>
                       <ul class="space-y-2">
@@ -528,8 +527,8 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
               </div>
 
               {copy.faqs.length > 0 && (
-                <div class="bg-white rounded-xl border border-stone-200 shadow-2xs p-5 sm:p-7">
-                  <p class="text-[11px] font-mono font-bold uppercase tracking-[0.18em] text-amber-800 mb-1.5">
+                <div class="bg-[#faf8f4] rounded-2xl border border-stone-200/90 p-5 sm:p-7">
+                  <p class="text-[13px] font-semibold text-[#6B5340] mb-1.5">
                     {cl.ui.technicalQaEyebrow}
                   </p>
                   <h2 class="font-Playfair font-bold text-xl text-stone-900 mb-4">

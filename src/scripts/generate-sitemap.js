@@ -273,7 +273,7 @@ locales.forEach(lang => {
   const customI18nFile = path.join(process.cwd(), 'src', 'data', 'customization-i18n', `${lang}.ts`);
   const customLastmod = newestDateString([
     fileDate(customRouteFile),
-    fileDate(path.join(process.cwd(), 'src', 'components', 'pages', 'CustomizationCatalogPage.astro')),
+    fileDate(path.join(process.cwd(), 'src', 'components', 'customization', 'CustomizationCatalogPage.astro')),
     fileDate(path.join(process.cwd(), 'src', 'data', 'customizationCatalog.ts')),
     fileDate(customI18nFile),
   ]);
