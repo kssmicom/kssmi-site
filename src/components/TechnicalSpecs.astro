@@ -410,6 +410,29 @@ for (const k of orderedKeys) {
     border-radius: 1rem;
   }
 
+  @media (max-width: 1023px) {
+    .product-highlights-content {
+      display: block;
+    }
+
+    .product-highlights-content > h2:nth-of-type(2) {
+      display: block;
+    }
+
+    .product-highlights-content > h2:nth-of-type(2)::before {
+      display: inline-block;
+      vertical-align: middle;
+      margin-inline-end: 0.5rem;
+    }
+  }
+
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .product-highlights-content > ul:nth-of-type(2) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .product-highlights-content > ul:first-of-type li {
       transition: none;
