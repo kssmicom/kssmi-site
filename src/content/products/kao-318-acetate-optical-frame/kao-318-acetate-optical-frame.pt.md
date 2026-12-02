@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Preto & Havana & Vermelho & Cinza Translúcido & Listras Marrons & Verde Neon"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalização"
 serviceMode: "OEM & ODM (Personalização)"
-moq: "300 pçs/modelo (100 pçs/colore)"
+moq: "300 pares/modelo (100 pares/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

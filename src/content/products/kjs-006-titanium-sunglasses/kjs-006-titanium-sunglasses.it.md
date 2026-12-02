@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Verde-Oro & Ecrù-Oro & Blu-Argento & Marrone-Canna di Fucile & Fumè-Oro"
 materials: "Titanio Premium"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) ( Personalizzazione )"
-moq: "300 pz/modello (100pz/Colore)"
+moq: "300 paia/modello (100 paia/Colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

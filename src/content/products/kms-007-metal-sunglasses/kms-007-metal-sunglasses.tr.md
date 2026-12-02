@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Siyah & Gül & Kırmızı-Kaplumbağa & Havana & Beyaz"
 materials: "Premium Metal ve Asetat"
 serviceMode: "OEM & ODM (Özelleştirme)"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

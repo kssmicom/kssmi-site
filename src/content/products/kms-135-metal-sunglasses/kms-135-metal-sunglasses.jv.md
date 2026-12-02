@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Kencana-Ecru & Selaka-Abu & Kencana-Ijo & Selaka-Biru"
 materials: "Logam Premium"
 serviceMode: "Produksi Kontrak & Desain lan Produksi ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

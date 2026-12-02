@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Phối màu (Color Blocking)"
 materials: "Kim loại cao cấp và Axetat"
 serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

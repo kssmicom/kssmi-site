@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Écaille"
 materials: "Acétate Premium et Titane"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle (100pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Ireng & Bulus & Abrit"
 materials: "Asetat Premium lan Titanium"
 serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

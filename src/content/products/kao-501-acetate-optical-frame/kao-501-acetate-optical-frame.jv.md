@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Ireng & Bulus & Coklat & Putih"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Kustomisasi"
 serviceMode: "Produksi Kontrak & Desain lan Produksi ( Kustomisasi )"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-07"
 colors: "Rojo Caramelo & Carey Rosa & Blanco Crema & Negro"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalización"
 serviceMode: "Fabricación OEM / ODM – Personalización"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

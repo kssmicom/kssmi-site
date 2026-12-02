@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Gümüş & Altın & Siyah"
 materials: "Premium Metal"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

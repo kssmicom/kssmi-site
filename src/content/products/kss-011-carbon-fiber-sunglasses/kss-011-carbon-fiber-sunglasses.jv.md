@@ -7,7 +7,7 @@ date: "2026-04-01"
 colors: "Warna Serat Karbon Asli (Ireng Mate, Ireng Mengkilap, Anyaman Berwarna, Karbon Tempa)"
 materials: "Serat Karbon Premium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

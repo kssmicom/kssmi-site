@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Nero & Tartaruga & Grigio & Marrone & Oliva"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalizzazione"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM)"
-moq: "300 pz/modello (100pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

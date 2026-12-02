@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Hitam & Kelabu Asap"
 materials: "Titanium Premium"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "紫色配亮金色"
 materials: "优质金属"
 serviceMode: "代工生产 / 设计制造 ( 定制服务 )"
-moq: "300 付/款"
+moq: "300 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

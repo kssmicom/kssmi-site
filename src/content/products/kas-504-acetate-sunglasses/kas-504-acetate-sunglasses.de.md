@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Schildpatt mit Grün, Schwarz mit Braun, Transparentes Olive mit Braunem Verlauf"
 materials: "Premium Acetat Mazzucchelli, JIMEI, JINYU & Individualisierung"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) – Individualisierung"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

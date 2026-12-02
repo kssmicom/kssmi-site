@@ -1,7 +1,7 @@
 ---
-import { samplePricing } from '../config/samplePricing';
-import { formatDayRange, formatUsd, orderProduction } from '../config/orderProduction';
-import { orderProductionCopy, orderProductionCta } from '../content/orderProductionCopy';
+import { samplePricing } from '../../config/samplePricing';
+import { formatDayRange, formatUsd, orderProduction } from '../../config/orderProduction';
+import { orderProductionCopy, orderProductionCta } from '../../content/orderProductionCopy';
 
 interface Props {
   lang?: string;
@@ -177,13 +177,25 @@ const customProjectLabel = itemNo
               <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.paymentBody)}</p>
             </div>
 
-            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col">
+            <div id="sample-credit-terms" tabindex="-1" class="scroll-mt-28 rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col">
               <div class="mb-3 flex items-center gap-2.5">
                 <span class="w-1.5 h-1.5 rotate-45 bg-[#E09145] shrink-0" aria-hidden="true"></span>
                 <h4 class="text-sm font-semibold text-[#E09145]">{copy.samplesToolingTitle}</h4>
               </div>
-              <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.creditBody)}</p>
-              <p class="text-sm leading-relaxed text-[#D8D3CC] mt-3">{copy.toolingBody}</p>
+              <div class="space-y-4">
+                <div>
+                  <h5 class="text-[13px] font-semibold text-[#FAF9F7] mb-1.5">{copy.nonTr90Title}</h5>
+                  <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.nonTr90CreditBody)}</p>
+                </div>
+                <div>
+                  <h5 class="text-[13px] font-semibold text-[#FAF9F7] mb-1.5">{copy.tr90Title}</h5>
+                  <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.tr90CreditBody)}</p>
+                </div>
+                <div>
+                  <h5 class="text-[13px] font-semibold text-[#FAF9F7] mb-1.5">{copy.toolingOwnershipTitle}</h5>
+                  <p class="text-sm leading-relaxed text-[#D8D3CC]">{copy.toolingBody}</p>
+                </div>
+              </div>
             </div>
 
             <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col md:col-span-2 lg:col-span-1">
@@ -204,10 +216,10 @@ const customProjectLabel = itemNo
           <div class="flex flex-col items-start lg:items-end gap-2.5 shrink-0">
             <a
               href="#inquiry-form-lazy"
-              class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#FAF9F7] text-[#201D1B] px-6 py-3.5 text-sm font-semibold shadow-sm hover:bg-[#E09145] active:bg-[#E09145] focus-within:bg-[#E09145] hover:text-[#18181B] active:text-[#18181B] focus-within:text-[#18181B] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 active:translate-y-0 focus-visible:bg-[#E09145] focus-visible:text-[#18181B] transition-[background-color,color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+              class="order-project-cta inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#FAF9F7] text-[#201D1B] px-6 py-3.5 text-sm font-semibold shadow-sm hover:bg-[#E09145] active:bg-[#E09145] focus-within:bg-[#E09145] hover:text-[#18181B] active:text-[#18181B] focus-within:text-[#18181B] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 active:translate-y-0 focus-visible:bg-[#E09145] focus-visible:text-[#18181B] transition-[background-color,color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
             >
               <span>{customProjectLabel}</span>
-              <svg class="h-4 w-4 shrink-0 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <svg class="order-project-arrow h-4 w-4 shrink-0 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </a>
@@ -218,3 +230,30 @@ const customProjectLabel = itemNo
     </div>
   </div>
 </section>
+
+<style is:global>
+  /* Resolve this deep link against real section heights instead of deferred placeholders. */
+  main:has(#sample-credit-terms:target) :is(.contain-below-fold, .contain-below-fold--sm, .contain-below-fold--lg) {
+    content-visibility: visible;
+  }
+</style>
+
+<style>
+  .order-project-cta {
+    --project-arrow-shift: 4px;
+  }
+
+  .order-project-cta:dir(rtl) {
+    --project-arrow-shift: -4px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .order-project-arrow {
+      transition: translate 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .order-project-cta:is(:hover, :active, :focus-visible, :focus-within) .order-project-arrow {
+      translate: var(--project-arrow-shift) 0;
+    }
+  }
+</style>

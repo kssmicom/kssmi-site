@@ -46,7 +46,7 @@ for (const file of homeCardFiles) {
 const astroConfig = read('astro.config.mjs');
 assert(astroConfig.includes("inlineStylesheets: 'auto'"), 'Astro must inline small CSS chunks while keeping the main critical bundle external.');
 
-const technicalSpecs = read('src/components/TechnicalSpecs.astro');
+const technicalSpecs = read('src/components/Product/S04_ProductHighlights.astro');
 assert(
   /@media \(max-width: 1023px\)[\s\S]*?\.product-highlights-content\s*\{\s*display:\s*block;/.test(technicalSpecs),
   'Product highlights must leave desktop grid placement on tablet and phone viewports.',

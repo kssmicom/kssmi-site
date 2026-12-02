@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Argent-Vert & Argent-Violet & Argent-Bleu & Doré-Brun & Doré-Gris"
 materials: "Métal Premium"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

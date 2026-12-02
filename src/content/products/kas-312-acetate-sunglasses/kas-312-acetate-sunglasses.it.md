@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Spark & Havana & Red-Turtle & Nero"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalizzazione"
 serviceMode: "OEM & ODM ( Personalizzazione )"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

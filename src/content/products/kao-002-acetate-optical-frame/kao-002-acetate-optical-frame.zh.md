@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "橙色 & 玳瑁 & 紫色 & 绿色"
 materials: "优质 马祖凯利、集美、金余板材 & 定制服务"
 serviceMode: "代工生产 / 设计制造 定制服务"
-moq: "300 付/款（每色100件）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
@@ -27,6 +27,8 @@ acetateFeature: "轻便 & 耐用 & 色彩鲜艳"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-002-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-002-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b08a8d9ca7fc018473/main.mp4"
+videoPoster: "/media/products/kao-002-acetate-optical-frame/kao-002-video-bec0b07f-poster.webp"
 gallery:
   - "/media/products/kao-002-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-002-2.webp"
   - "/media/products/kao-002-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-002-3.webp"

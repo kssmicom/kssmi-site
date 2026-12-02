@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "क्रीम के साथ ग्रीन फ्लोरल, ब्राउन के साथ ब्लैक टॉर्टोइज"
 materials: "प्रीमियम एसीटेट Mazzucchelli, JIMEI, JINYU & कस्टमाइज़ेशन"
 serviceMode: "OEM & ODM ( कस्टमाइज़ेशन )"
-moq: "300 पीस/मॉडल (प्रत्येक रंग में 100 पीस)"
+moq: "300 जोड़ी/मॉडल (प्रत्येक रंग में 100 जोड़ी)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

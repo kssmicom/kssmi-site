@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "فضي بنفسجي & ذهبي بنفسجي & ذهبي أبيض & ذهبي ملون"
 materials: "تيتانيوم فاخر"
 serviceMode: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
-moq: "300 قطعة/نموذج (100 قطعة لكل لون)"
+moq: "300 زوج/نموذج (100 زوج لكل لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

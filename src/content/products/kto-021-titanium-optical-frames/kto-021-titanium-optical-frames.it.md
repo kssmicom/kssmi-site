@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Tartaruga Oro & Tartaruga Argento & Oro & Argento"
 materials: "Titanio Premium"
 serviceMode: "Produzione OEM / ODM – Personalizzazione"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

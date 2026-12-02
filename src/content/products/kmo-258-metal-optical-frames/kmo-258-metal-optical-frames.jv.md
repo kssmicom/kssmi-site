@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Biru Tasik kanthi Kencana Nom, Shampanye Gilap kanthi Teal Polos"
 materials: "Logam Premium"
 serviceMode: "Produksi Kontrak (OEM) & Desain lan Produksi (ODM)"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

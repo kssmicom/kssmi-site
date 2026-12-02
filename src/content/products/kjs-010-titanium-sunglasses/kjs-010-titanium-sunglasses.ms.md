@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Biru Kecerunan & Ungu Kecerunan"
 materials: "Titanium Premium"
 serviceMode: "Pengilangan Kontrak & Pengilangan Reka Bentuk"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

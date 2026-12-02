@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Noir & Gris Fumée"
 materials: "Titane de Qualité Supérieure"
 serviceMode: "OEM & ODM ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

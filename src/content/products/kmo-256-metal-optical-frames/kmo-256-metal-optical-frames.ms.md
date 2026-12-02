@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Hijau dengan Gangsa Berkilat & Hitam dengan Perak Berkilat"
 materials: "Logam Premium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk)"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

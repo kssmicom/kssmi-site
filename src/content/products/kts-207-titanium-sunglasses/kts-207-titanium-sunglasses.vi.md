@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Gradient-Blue & Gradient-Grey & Gradient-Brown"
 materials: "Titan cao cấp"
 serviceMode: "Sản xuất OEM / ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

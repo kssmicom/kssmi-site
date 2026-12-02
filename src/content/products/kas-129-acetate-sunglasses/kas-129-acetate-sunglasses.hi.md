@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "ब्लैक & रूबी & रॉयल-ब्लू & पर्पल-मार्बल & पर्ल-मार्बल"
 materials: "प्रीमियम Mazzucchelli, JIMEI, JINYU एसीटेट & कस्टमाइज़ेशन"
 serviceMode: "OEM (अनुबंध निर्माण) & ODM (डिजाइन निर्माण) (कस्टमाइज़ेशन)"
-moq: "300 पीस/मॉडल (100पीस/कलर)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/कलर)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

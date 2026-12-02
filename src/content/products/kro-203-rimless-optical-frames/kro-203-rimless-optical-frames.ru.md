@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Прозрачный"
 materials: "Премиум Металл"
 serviceMode: "OEM и ODM (Индивидуальный заказ)"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-06"
 colors: "Grigio & Avana Lucido & Avana Opaco & Trasparente & Nero"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalizzazione"
 serviceMode: "Produzione OEM / ODM – Personalizzazione"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

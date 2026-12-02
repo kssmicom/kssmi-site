@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Gradien-Biru-Kencana & Gradien-Ijo-Selaka & Gradien-Abu-Selaka & Gradien-Coklat-Kencana & Gradien-Ijo-Kencana"
 materials: "Logam Premium & Bahan Kustom"
 serviceMode: "Produksi Kontrak & Desain lan Produksi ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

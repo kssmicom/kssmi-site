@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Mavi & Yeşil & Safir Mavisi & Koyu Mavi & Turuncu & Gri"
 materials: "Premium Titanyum"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim ( Özelleştirme )"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Neongrün & Braune Streifen & Durchscheinendes Grau & Rot & Havanna & Schwarz"
 materials: "Premium-Mazzucchelli, JIMEI, JINYU-Acetat & Individualisierung"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "300 Stk/Modell (100Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

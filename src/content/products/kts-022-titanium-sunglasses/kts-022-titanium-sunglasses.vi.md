@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Elegant Black & Rose gold & Gradient Blue & Dark green silver"
 materials: "Titan cao cấp"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

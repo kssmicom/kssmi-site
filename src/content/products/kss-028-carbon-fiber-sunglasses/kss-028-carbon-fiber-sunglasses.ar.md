@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "لون ألياف الكربون الأصلي (أسود مطفي، أسود لامع، نسج ملون، كربون مطروق)"
 materials: "ألياف كربون ممتازة"
 serviceMode: "تصنيع المعدات الأصلية وتصميمها ( خدمة مخصصة )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

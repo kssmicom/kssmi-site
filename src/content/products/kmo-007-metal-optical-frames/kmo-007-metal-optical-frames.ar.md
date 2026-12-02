@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "كربون-أبنوس و بلوط-أبيض و سابيلي و أبنوس"
 materials: "معدن فاخر"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

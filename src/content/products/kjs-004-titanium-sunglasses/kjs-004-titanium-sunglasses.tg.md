@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Тӯшак"
 materials: "Атсетати олӣ ва Титан"
 serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM) ( Фармоишсозӣ )"
-moq: "300 ад/модел (100ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

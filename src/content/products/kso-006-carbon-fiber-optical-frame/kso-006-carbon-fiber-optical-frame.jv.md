@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Karbon-Ebony & White-Oak & Sapele & Ebony"
 materials: "Serat Karbon Premium"
 serviceMode: "Produksi Kontrak & Desain lan Produksi ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

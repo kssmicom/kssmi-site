@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Marmor & Schwarz & Lila & Floral"
 materials: "Premium-Acetat und Titan"
 serviceMode: "Lohnfertigung (OEM) & Design und Herstellung (ODM) ( Kundenspezifische Anpassung )"
-moq: "300 Stk./Modell (100 Stk./Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

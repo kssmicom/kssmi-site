@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Crema & Habana & Negro & Blanco"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalización"
 serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM) ( Personalización )"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

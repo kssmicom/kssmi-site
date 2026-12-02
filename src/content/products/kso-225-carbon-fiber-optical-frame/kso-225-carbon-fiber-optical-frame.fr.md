@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Acajou (Palissandre des Indes — Veinage Montagne)"
 materials: "Fibre de Carbone Premium et Titane"
 serviceMode: "OEM & ODM ( Personnalisation )"
-moq: "200 pcs/modèle"
+moq: "200 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

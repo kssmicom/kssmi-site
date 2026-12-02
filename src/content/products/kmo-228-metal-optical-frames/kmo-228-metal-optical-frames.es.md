@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Negro con Dorado Brillante, Tortuga con Dorado Brillante"
 materials: "Acetato Premium y Metal"
 serviceMode: "Fabricación por Cuenta de Terceros & Diseño y Fabricación ( Personalización )"
-moq: "300 uds/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

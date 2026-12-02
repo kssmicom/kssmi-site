@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Karbon Elyaf & Seylan Abanozu & Beyaz Meşe & Sapele"
 materials: "Premium Karbon Elyaf ve Titanyum"
 serviceMode: "OEM & ODM"
-moq: "200 adet/model"
+moq: "200 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

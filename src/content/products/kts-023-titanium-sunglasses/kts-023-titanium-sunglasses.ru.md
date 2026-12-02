@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Серебристо-черный & Черепаховое серебро & Темно-зеленое золото & Черепаховое золото"
 materials: "Премиум Титан"
 serviceMode: "OEM & ODM"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

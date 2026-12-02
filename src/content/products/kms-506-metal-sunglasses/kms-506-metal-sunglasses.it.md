@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Canna di Fucile Lucido con Nero, Oro Rosa Lucido con Tartaruga, Oro Chiaro Lucido con montatura Oliva"
 materials: "Metallo Premium"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) (Personalizzazione)"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

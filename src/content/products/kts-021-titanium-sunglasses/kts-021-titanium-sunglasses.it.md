@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Nero Argentato & Oro Tartaruga & Blu Sfumato Tartaruga & Oro Verde Scuro"
 materials: "Titanio Premium"
 serviceMode: "Produzione OEM & ODM ( Personalizzazione )"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

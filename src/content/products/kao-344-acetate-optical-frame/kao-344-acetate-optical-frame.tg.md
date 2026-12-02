@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Сиёҳ & Тӯшаки қаҳрабоӣ & Тӯшаки тира & Норинҷии сурхчатоб"
 materials: "Премиум Атсетат Mazzucchelli, JIMEI, JINYU & Фармоишсозӣ"
 serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM) (Фармоишсозӣ)"
-moq: "300 ад/модел (100 ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

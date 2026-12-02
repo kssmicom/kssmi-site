@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Đen, Màu mật ong"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Axetat & Tùy chỉnh theo yêu cầu"
 serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Бунафш бо Тиллои дурахшон"
 materials: "Металли олӣ"
 serviceMode: "Истеҳсоли шартномавӣ / Тарроҳӣ ва истеҳсол ( Фармоишсозӣ )"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

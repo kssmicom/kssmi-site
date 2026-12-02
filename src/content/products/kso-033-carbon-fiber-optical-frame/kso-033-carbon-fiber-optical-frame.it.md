@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Legno Dorato & Fibra di Carbonio Verde Twill & Fibra di Carbonio Canna di Fucile Opaca Grana Liscia & Fibra di Carbonio Argento Opaco Legno Grana Liscia"
 materials: "Fibra di Carbonio Premium e Titanio"
 serviceMode: "OEM & ODM ( Personalizzazione )"
-moq: "200 pz/modello"
+moq: "200 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

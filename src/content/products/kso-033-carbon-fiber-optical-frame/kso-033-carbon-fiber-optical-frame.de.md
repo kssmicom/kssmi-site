@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Holz Golden & Köper-Grün Carbonfaser & Glatt-Gun Matt Carbonfaser & Holz-Glatt-Silber Matt Carbonfaser"
 materials: "Premium-Kohlefaser und Titan"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "200 Stk/Modell"
+moq: "200 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

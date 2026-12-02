@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Noir & Havana & Rouge & Gris Translucide & Rayures Brunes & Vert Néon"
 materials: "Acétate Premium Mazzucchelli, JIMEI, JINYU & Personnalisation"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

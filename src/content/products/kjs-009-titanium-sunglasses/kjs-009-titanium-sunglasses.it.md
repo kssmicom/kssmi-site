@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Nero-Oro & Nero-Argento"
 materials: "Acetato Premium e Titanio"
 serviceMode: "Produzione per Conto Terzi & Design e Produzione (Personalizzazione)"
-moq: "300 pz/modello (100pz/Colore)"
+moq: "300 paia/modello (100 paia/Colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

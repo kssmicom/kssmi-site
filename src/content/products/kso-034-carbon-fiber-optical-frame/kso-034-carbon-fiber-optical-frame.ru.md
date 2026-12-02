@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Черный"
 materials: "Премиальное Углеволокно и Титан"
 serviceMode: "Контрактное производство / Производство по ODM ( Индивидуальный заказ )"
-moq: "200 шт/модель"
+moq: "200 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Kayu Keemasan & Gentian Karbon Hijau Corak Twill & Gentian Karbon Corak Kosong Gun Matt & Kayu Gentian Karbon Corak Kosong Perak Matt"
 materials: "Gentian Karbon Premium dan Titanium"
 serviceMode: "Pembuatan OEM (Pengilangan Kontrak) & Pembuatan ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "200 unit/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "绿色配亮古铜色 & 黑色配亮银色"
 materials: "优质金属"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM)"
-moq: "300 付/款"
+moq: "300 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

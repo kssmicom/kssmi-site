@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Floral Hijau dengan Krim, Kura-kura Hitam dengan Coklat"
 materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Bleu Lagon avec Or Clair, Champagne Pailleté avec Bleu Sarcelle Solide"
 materials: "Métal Premium"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM)"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

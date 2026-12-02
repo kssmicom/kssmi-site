@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "ألياف الكربون & أبنوس سيلان & البلوط الأبيض & سبيلي"
 materials: "ألياف كربون ممتازة وتيتانيوم"
 serviceMode: "تصنيع بالتفويض & تصميم وتصنيع ( خدمة مخصصة )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

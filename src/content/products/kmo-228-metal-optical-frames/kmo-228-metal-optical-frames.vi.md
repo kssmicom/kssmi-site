@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Đen với Vàng Bóng, Đồi mồi với Vàng Bóng"
 materials: "Axetat Cao Cấp và Kim Loại"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

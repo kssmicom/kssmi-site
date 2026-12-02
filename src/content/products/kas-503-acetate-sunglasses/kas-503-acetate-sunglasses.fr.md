@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Noir, Rouge avec Rouge Dégradé, Écaille avec Marron"
 materials: "Acétate Premium Mazzucchelli, JIMEI, JINYU & Personnalisation"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Schwarz & Rubinrot & Königsblau & Lila Marmor & Perlmutt Marmor"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Acetat & Individualisierung"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) (Individualisierung)"
-moq: "300 Stk/Modell (100Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

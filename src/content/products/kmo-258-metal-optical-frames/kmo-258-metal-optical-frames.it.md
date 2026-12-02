@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Blu Lago con Oro Chiaro, Champagne Glitter con Ottanio Solido"
 materials: "Metallo Premium"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM)"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

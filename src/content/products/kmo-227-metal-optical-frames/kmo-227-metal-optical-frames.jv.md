@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Ireng karo Selaka Gilap, Havana karo Kencana Gilap, Jambon Nude karo Kencana Gilap"
 materials: "Asetat Premium lan Logam"
 serviceMode: "OEM & ODM (Kustomisasi)"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

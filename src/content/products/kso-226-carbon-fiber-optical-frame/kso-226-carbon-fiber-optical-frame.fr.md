@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Acajou (Palissandre des Indes — Grain de Montagne)"
 materials: "Fibre de Carbone Premium et Titane"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "200 pcs/modèle"
+moq: "200 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

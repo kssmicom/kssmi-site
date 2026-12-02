@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Macenta ile Çiçek Mavisi"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "OEM / ODM Üretim – Özelleştirme"
-moq: "300 adet/model (her renk için 100 adet)"
+moq: "300 çift/model (her renk için 100 çift)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

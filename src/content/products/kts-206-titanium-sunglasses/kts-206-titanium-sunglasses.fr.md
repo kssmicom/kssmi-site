@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Bleu Dégradé & Gris Dégradé & Violet Dégradé & Orange Dégradé"
 materials: "Titane Premium"
 serviceMode: "OEM & ODM ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

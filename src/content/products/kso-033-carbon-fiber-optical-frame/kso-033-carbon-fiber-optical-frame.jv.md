@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Kayu Kencana & Serat Karbon Ijo Twill & Serat Karbon Gunmetal Mat Polos & Serat Karbon Selaka Mat Kayu Polos"
 materials: "Serat Karbon Premium lan Titanium"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

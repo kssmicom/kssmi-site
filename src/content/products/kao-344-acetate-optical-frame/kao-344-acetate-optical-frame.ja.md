@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "ブラック & アンバートータス & ダークトータス & レディッシュオレンジ"
 materials: "プレミアムMazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
 serviceMode: "受託製造 (OEM) & 設計製造 (ODM) (カスタマイズ対応)"
-moq: "300 個/モデル（色あたり100個）"
+moq: "300 本/モデル（色あたり100本）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

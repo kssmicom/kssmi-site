@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Schildpatt, Transparent, Schwarz, Braun"
 materials: "Premium-Acetat Mazzucchelli, JIMEI, JINYU & Individualisierung"
 serviceMode: "OEM & ODM (Individualisierung)"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

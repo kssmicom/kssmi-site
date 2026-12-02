@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Оригинальный цвет углеволокна (матовый черный, глянцевый черный, цветное плетение, кованый карбон)"
 materials: "Углеволокно премиум-класса"
 serviceMode: "OEM и ODM ( Индивидуальный заказ )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

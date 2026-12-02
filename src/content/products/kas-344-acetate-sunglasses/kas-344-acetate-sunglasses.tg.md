@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Сиёҳи якранг & Тӯшаки янтарӣ & Тӯшаки торик & Норанҷии сурхчатоб"
 materials: "Premium Атсетати Mazzucchelli, JIMEI, JINYU & Фармоишсозӣ"
 serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM) ( Фармоишсозӣ )"
-moq: "300 ад/модел (100 ад барои ҳар як ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт барои ҳар як ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

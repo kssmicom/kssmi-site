@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Negro"
 materials: "Fibra de Carbono Premium y Titanio"
 serviceMode: "OEM y ODM ( Personalización )"
-moq: "200 uds/modelo"
+moq: "200 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

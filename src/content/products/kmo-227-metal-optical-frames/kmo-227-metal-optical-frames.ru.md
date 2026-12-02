@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Черный с глянцевым серебром, Гавана с глянцевым золотом, Нюдовый розовый с глянцевым золотом"
 materials: "Премиальный ацетат и металл"
 serviceMode: "OEM и ODM (Индивидуальный заказ)"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

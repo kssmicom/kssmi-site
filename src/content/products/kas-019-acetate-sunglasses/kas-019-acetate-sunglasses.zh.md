@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "黑色, 奶绿色, 透明棕色"
 materials: "优质 马祖凯利、集美、金余 板材 & 定制服务"
 serviceMode: "代工生产 / 设计制造 定制服务"
-moq: "300 付/款（每色100件）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

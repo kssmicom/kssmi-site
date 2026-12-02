@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Azul Lago con Oro Claro, Champaña Glitter con Azul Verdoso Sólido"
 materials: "Metal Premium"
 serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM)"
-moq: "300 uds/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

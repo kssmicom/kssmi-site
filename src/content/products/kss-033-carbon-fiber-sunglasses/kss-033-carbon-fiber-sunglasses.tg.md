@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Ранги аслии нахи карбон (сиёҳи мат, сиёҳи ҷилодор, бофтаи ранга, карбони сохташуда)"
 materials: "Нахи карбони олӣ"
 serviceMode: "OEM ва ODM ( Фармоишсозӣ )"
-moq: "200 ад/модел"
+moq: "200 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Schwarz & Weiß & Grün-Marmor & Blau-Marmor & Schwarz-Marmor & Rubin"
 materials: "Premium Mazzucchelli, JIMEI, JINYU-Acetat & Individualisierung"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "300 Stk/Modell (100Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

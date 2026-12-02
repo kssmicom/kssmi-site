@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "أسود مع ذهبي لامع، سلحفاة مع ذهبي لامع"
 materials: "أسيتات فاخر ومعدن (أسيتات Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "تصنيع بالتفويض & تصميم وتصنيع ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج (100 قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

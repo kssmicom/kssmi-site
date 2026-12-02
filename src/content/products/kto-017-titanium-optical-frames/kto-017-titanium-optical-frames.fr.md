@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Or Rouge & Or Orange & Argent Rouge & Argent Blanc"
 materials: "Titane Premium"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle (100 pcs/coloris)"
+moq: "300 paires/modèle (100 paires/coloris)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

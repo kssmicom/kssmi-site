@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Merah & Hijau & Hitam"
 materials: "Asetat Premium & Titanium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

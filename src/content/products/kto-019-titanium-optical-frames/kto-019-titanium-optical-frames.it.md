@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Blu Argentato & Oro Argentato & Arancione Argentato"
 materials: "Titanio Premium"
 serviceMode: "Produzione per Conto Terzi & Design e Produzione ( Personalizzazione )"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

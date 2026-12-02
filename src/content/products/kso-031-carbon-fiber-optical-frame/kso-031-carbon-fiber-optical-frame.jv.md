@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Wood Golden & Serat Karbon Hijau Urut Twill & Serat Karbon Urut Polos Gun Matte & Serat Karbon Urut Polos Kayu Perak Matte"
 materials: "Serat Karbon Premium lan Titanium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

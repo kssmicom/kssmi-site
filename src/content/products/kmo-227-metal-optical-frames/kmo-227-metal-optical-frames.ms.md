@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Hitam dengan Perak Berkilat, Havana dengan Emas Berkilat, Merah Jambu Nude dengan Emas Berkilat"
 materials: "Asetat Premium dan Logam"
 serviceMode: "OEM & ODM (Penyesuaian)"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

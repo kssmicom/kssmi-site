@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Sợi carbon & Gỗ mun Ceylon & Gỗ sồi trắng & Sapele"
 materials: "Sợi Carbon cao cấp và Titan"
 serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "200 cái/mẫu"
+moq: "200 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "ओरिजिनल कार्बन फाइबर कलर (मैट ब्लैक, ग्लॉसी ब्लैक, कलर्ड वीव, फोर्ज्ड कार्बन)"
 materials: "प्रीमियम कार्बन फाइबर"
 serviceMode: "OEM और ODM ( कस्टमाइज़ेशन )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

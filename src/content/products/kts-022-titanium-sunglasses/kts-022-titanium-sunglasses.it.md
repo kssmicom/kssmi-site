@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Elegant Black & Rose gold & Gradient Blue & Dark green silver"
 materials: "Titanio Premium"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) ( Personalizzazione )"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

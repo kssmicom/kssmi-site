@@ -7,7 +7,7 @@ date: "2026-04-30"
 colors: "تباين الألوان (Color Blocking)"
 materials: "معدن فاخر"
 serviceMode: "تصنيع بالتفويض / تصميم وتصنيع ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

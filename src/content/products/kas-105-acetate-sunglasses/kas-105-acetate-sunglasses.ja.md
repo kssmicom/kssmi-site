@@ -7,7 +7,7 @@ date: "2026-05-06"
 colors: "グレー & グロッシーハバナ & マットハバナ & クリア & ブラック"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート ＆ カスタマイズ対応"
 serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
-moq: "300 個/モデル (100個/カラー)"
+moq: "300 本/モデル (100本/カラー)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

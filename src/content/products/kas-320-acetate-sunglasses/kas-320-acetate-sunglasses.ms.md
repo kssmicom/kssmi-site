@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Hijau Neon & Jalur Coklat & Kelabu Lut Sinar & Merah & Havana & Hitam"
 materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model (100unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

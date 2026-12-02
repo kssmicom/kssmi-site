@@ -7,7 +7,7 @@ date: "2026-04-01"
 colors: "Màu Sợi Carbon Nguyên Bản (Đen Nhám, Đen Bóng, Vân Sợi Màu, Carbon Đúc)"
 materials: "Sợi Carbon Cao Cấp"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "200 cái/mẫu"
+moq: "200 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

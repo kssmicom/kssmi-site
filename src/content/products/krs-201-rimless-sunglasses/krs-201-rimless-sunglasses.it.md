@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Grigio sfumato & Marrone sfumato & Blu sfumato & Verde sfumato"
 materials: "Metallo Premium & Materiale Personalizzato"
 serviceMode: "OEM & ODM ( Personalizzazione )"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

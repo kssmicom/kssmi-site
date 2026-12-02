@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Madera Dorado & Fibra de Carbono Verde Twill & Fibra de Carbono Grano Liso Gun Mate & Madera Fibra de Carbono Grano Liso Plata Mate"
 materials: "Fibra de Carbono Premium y Titanio"
 serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM) ( Personalización )"
-moq: "200 uds/modelo"
+moq: "200 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Spark & Havana & Red-Turtle & Đen"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU Cao Cấp & Tùy Chỉnh Theo Yêu Cầu"
 serviceMode: "OEM & ODM ( Tùy Chỉnh Theo Yêu Cầu )"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

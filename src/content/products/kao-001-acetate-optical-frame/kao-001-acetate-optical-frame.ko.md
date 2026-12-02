@@ -27,6 +27,8 @@ acetateFeature: "가볍고 내구성이 뛰어나며 색상이 선명함"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b02394588e66b398e4/main.mp4"
+videoPoster: "/media/products/kao-001-acetate-optical-frame/kao-001-video-poster.webp"
 gallery:
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-2.webp"
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-3.webp"

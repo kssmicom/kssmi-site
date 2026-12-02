@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Preto, Caqui, Rosa Transparente"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Acetato & Personalização"
 serviceMode: "Fabricação por encomenda & Design e fabricação (Personalização)"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

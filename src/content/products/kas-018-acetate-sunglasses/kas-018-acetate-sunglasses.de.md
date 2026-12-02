@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Schwarz, Transparent Rot, Transparent Blau"
 materials: "Premium-Mazzucchelli, JIMEI, JINYU-Acetat & Individualisierung"
 serviceMode: "Auftragsfertigung / Design und Fertigung – Individualisierung"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

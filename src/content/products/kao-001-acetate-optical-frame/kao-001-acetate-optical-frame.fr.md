@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Noir & Transparent & Orange & Écaille"
 materials: "Premium Acétate Mazzucchelli, JIMEI, JINYU & Personnalisation"
 serviceMode: "Fabrication OEM / ODM – Personnalisation"
-moq: "300 pcs/modèle (100pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
@@ -27,6 +27,8 @@ acetateFeature: "Léger, durable et vibrant"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b02394588e66b398e4/main.mp4"
+videoPoster: "/media/products/kao-001-acetate-optical-frame/kao-001-video-poster.webp"
 gallery:
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-2.webp"
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-3.webp"

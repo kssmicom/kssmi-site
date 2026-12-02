@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Degrade Kahverengi ile Parlak Siyah, Kahverengi ile Parlak Gümüş, Parlak Siyah"
 materials: "Premium Metal"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) (Özelleştirme)"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

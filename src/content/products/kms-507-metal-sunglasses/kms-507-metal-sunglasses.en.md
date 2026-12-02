@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Glossy Black with Gradient Brown, Glossy Silver with Brown, Glossy Black"
 materials: "Premium Metal"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model"
+moq: "300 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

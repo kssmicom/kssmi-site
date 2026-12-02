@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Mármore & Preto & Roxo & Floral"
 materials: "Acetato Premium e Titânio"
 serviceMode: "Terceirização (OEM) & Design e Fabricação (ODM) ( Customização )"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

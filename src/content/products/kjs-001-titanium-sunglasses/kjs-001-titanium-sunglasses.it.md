@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Trasparente opaco & Nero-oro & Viola-argento & Oro rosa & Nero"
 materials: "Acetato Premium e Titanio"
 serviceMode: "Produzione per Conto Terzi & Design e Produzione ( Personalizzazione )"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

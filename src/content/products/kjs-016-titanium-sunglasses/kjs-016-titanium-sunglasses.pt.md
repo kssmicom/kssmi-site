@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Preto & Mármore & Listra Vermelha"
 materials: "Acetato Premium & Titânio"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação"
-moq: "300 pçs/modelo (100pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

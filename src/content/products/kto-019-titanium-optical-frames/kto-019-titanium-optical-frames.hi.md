@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "ब्लू सिल्वर और गोल्डन सिल्वर और ऑरेंज सिल्वर"
 materials: "प्रीमियम टाइटेनियम"
 serviceMode: "OEM (अनुबंध निर्माण) & ODM (डिजाइन निर्माण) ( कस्टमाइज़ेशन )"
-moq: "300 पीस/मॉडल (100 पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

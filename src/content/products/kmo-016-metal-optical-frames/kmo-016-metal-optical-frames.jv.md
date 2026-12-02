@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Color Blocking"
 materials: "Logam Premium lan Asetat"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Tartaruga, Azul"
 materials: "Titânio Premium"
 serviceMode: "Fabricação por Encomenda (OEM) & Design e Fabricação (ODM) ( Personalização )"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

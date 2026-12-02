@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Kırmızı Altın & Turuncu Altın & Kırmızı Gümüş & Beyaz Gümüş"
 materials: "Premium Titanyum"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) ( Özelleştirme )"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-20"
 colors: "Рангҳои мухолиф (Color Blocking)"
 materials: "Металли олӣ"
 serviceMode: "Истеҳсоли OEM ва ODM-и фармоишӣ"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

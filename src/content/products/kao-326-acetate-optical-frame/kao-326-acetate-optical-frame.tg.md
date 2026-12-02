@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Сиёҳ, Сангпуштӣ, Кабуди торик бо Гавана"
 materials: "Атсетати Премиуми Mazzucchelli, JIMEI, JINYU ва Фармоишӣ"
 serviceMode: "Истеҳсоли Шартномавӣ & Тарҳрезӣ ва Истеҳсол (Хизматрасонии Фармоишӣ)"
-moq: "300 дона/намуна (100дона/Ранг)"
+moq: "300 ҷуфт/намуна (100 ҷуфт/Ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

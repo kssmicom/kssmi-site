@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Color Blocking"
 materials: "Металли олӣ ва Атсетат"
 serviceMode: "OEM ва ODM ( Фармоишсозӣ )"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

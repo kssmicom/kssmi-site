@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "أسود-ذهبي & أسود-فضي"
 materials: "أسيتات فاخر وتيتانيوم"
 serviceMode: "تصنيع بالتفويض & تصميم وتصنيع (خدمة مخصصة)"
-moq: "300 قطعة/نموذج (100قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

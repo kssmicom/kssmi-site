@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Floral Verde com Creme, Tartaruga Preta com Marrom"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalização"
 serviceMode: "OEM & ODM ( Personalização )"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

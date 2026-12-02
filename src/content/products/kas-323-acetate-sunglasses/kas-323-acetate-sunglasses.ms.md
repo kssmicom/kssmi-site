@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Hitam & Merah & Havana & Hijau-Neon"
 materials: "Asetat Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
 serviceMode: "Pembuatan OEM (Pengilangan Kontrak) & Pembuatan ODM (Pengilangan Reka Bentuk) (Penyesuaian)"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

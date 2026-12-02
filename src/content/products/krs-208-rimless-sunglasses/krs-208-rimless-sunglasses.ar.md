@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "أخضر متدرج & أرجواني متدرج & بني متدرج & رمادي متدرج"
 materials: "معدن فاخر & مادة مخصصة"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

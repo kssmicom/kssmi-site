@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Negro con Oro Brillante, Tortuga con Oro Brillante"
 materials: "Acetato Premium y Metal (Acetato Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "OEM & ODM ( Personalización )"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Noir-Or & Noir-Argent"
 materials: "Acétate Premium et Titane"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication (Personnalisation)"
-moq: "300 pcs/modèle (100pcs/Couleur)"
+moq: "300 paires/modèle (100 paires/Couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

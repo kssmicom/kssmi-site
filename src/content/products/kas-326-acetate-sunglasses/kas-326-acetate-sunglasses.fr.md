@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Noir avec Gris Dégradé, Écaille avec Bleu-Marron, Sarcelle Havane avec Marron Dégradé"
 materials: "Mazzucchelli, JIMEI, JINYU Acétate Premium & Personnalisation"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication ( Personnalisation )"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

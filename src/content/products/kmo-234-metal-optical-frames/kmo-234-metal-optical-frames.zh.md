@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "半哑光黑 & 半哑光枪色"
 materials: "优质金属"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM)（定制服务）"
-moq: "300 付/款（每色100件）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Tartaruga com Borgonha, Caqui, Oliva Sólido"
 materials: "Acetato Mazzucchelli, JIMEI, JINYU Premium & Personalização"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação (Personalização)"
-moq: "300 pçs/modelo (100pçs/Cor)"
+moq: "300 pares/modelo (100 pares/Cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

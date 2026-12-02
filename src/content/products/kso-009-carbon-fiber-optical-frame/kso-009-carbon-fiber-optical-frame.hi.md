@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "कार्बन फाइबर & सीलोन एबोनी & व्हाइट ओक & सापेले"
 materials: "प्रीमियम कार्बन फाइबर और टाइटेनियम"
 serviceMode: "OEM & ODM"
-moq: "200 पीस/मॉडल"
+moq: "200 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

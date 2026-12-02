@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Perak Pusam & Emas Mawar & Emas Kilat & Emas Muda"
 materials: "Logam Premium"
 serviceMode: "Pembuatan OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

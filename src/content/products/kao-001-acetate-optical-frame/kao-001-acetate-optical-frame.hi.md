@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "काला & पारदर्शी & नारंगी & कछुआ"
 materials: "प्रीमियम Mazzucchelli, JIMEI, JINYU एसीटेट & कस्टमाइज़ेशन"
 serviceMode: "OEM / ODM निर्माण – कस्टमाइज़ेशन सेवा"
-moq: "300 पीस/मॉडल (100 पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
@@ -27,6 +27,8 @@ acetateFeature: "हल्का, टिकाऊ और जीवंत"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b02394588e66b398e4/main.mp4"
+videoPoster: "/media/products/kao-001-acetate-optical-frame/kao-001-video-poster.webp"
 gallery:
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-2.webp"
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-3.webp"

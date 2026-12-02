@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Đen & Trong suốt & Cam & Đồi mồi"
 materials: "Premium Axetat Mazzucchelli, JIMEI, JINYU & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
@@ -27,6 +27,8 @@ acetateFeature: "Nhẹ & Bền bỉ & Rực rỡ"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b02394588e66b398e4/main.mp4"
+videoPoster: "/media/products/kao-001-acetate-optical-frame/kao-001-video-poster.webp"
 gallery:
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-2.webp"
   - "/media/products/kao-001-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-001-3.webp"

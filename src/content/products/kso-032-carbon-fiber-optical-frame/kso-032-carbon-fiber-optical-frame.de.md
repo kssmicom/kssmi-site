@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Holz Golden & Twill Grain Grünes Kohlefaser & Plain Grain Kohlefaser Matt Gun & Holz Plain Grain Kohlefaser Matt Silber"
 materials: "Premium-Kohlefaser und Titan"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
-moq: "200 Stk/Modell"
+moq: "200 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

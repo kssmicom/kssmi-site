@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Xám nòng súng bóng với đen, vàng nhạt bóng với vàng + ô liu"
 materials: "Kim loại cao cấp"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) (Tùy chỉnh theo yêu cầu)"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

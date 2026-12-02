@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Nero & Tartaruga & Cioccolato & Crema"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Acetato & Personalizzazione"
 serviceMode: "OEM & ODM ( Personalizzazione )"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

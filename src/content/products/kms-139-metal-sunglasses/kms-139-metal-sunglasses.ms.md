@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Keperakan-Hijau & Keperakan-Ungu & Keperakan-Biru & Keemasan-Coklat & Keemasan-Kelabu"
 materials: "Logam Premium"
 serviceMode: "Pembuatan OEM (Pengilangan Kontrak) & Pengilangan Reka Bentuk (ODM) ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

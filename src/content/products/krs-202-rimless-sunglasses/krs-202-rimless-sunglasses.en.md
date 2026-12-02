@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Gradient-Blue-Golden & Gradient-Green-Silvery & Gradient-Gray-Silvery & Gradient-Brown-Golden & Gradient-Green-Golden"
 materials: "Premium Metal & Customize Material"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model"
+moq: "300 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

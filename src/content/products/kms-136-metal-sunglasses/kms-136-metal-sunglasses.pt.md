@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Prata Fosco & Ouro Rosado & Ouro Flash & Ouro Claro"
 materials: "Metal Premium"
 serviceMode: "Fabricação por Encomenda (OEM) & Design e Fabricação (ODM) ( Personalização )"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

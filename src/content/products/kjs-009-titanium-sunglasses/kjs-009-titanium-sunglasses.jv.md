@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Ireng-Emas & Ireng-Selaka"
 materials: "Asetat Premium lan Titanium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) (Kustomisasi)"
-moq: "300 pcs/model (100pcs/Warna)"
+moq: "300 pasang/model (100 pasang/Warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

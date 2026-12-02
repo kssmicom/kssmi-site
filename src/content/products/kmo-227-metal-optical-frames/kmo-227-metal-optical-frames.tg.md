@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Сиёҳ бо Нуқрагини ҷилодор, Ҳавана бо Тиллоии ҷилодор, Гулгун бо Тиллоии ҷилодор"
 materials: "Атсетати олӣ ва Металл"
 serviceMode: "OEM ва ODM (Фармоишсозӣ)"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

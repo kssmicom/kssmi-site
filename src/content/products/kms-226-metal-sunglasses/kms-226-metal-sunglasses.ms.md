@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Hitam Berkilat dengan Hijau & Gunmetal Berkilat dengan Kelabu Gradien & Emas Berkilat dengan Coklat Gradien"
 materials: "Logam Premium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) – Penyesuaian"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Черный & Черепаховый & Коричневый"
 materials: "Премиум Титан"
 serviceMode: "OEM & ODM ( Индивидуальный заказ )"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

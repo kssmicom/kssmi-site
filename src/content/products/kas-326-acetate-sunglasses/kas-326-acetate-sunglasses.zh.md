@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "黑色配渐变灰, 玳瑁色配蓝棕双色, 深青哈瓦那配渐变棕"
 materials: "优质马祖凯利、集美、金余 板材 & 定制服务"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制服务 )"
-moq: "300 付/款（每色100件）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

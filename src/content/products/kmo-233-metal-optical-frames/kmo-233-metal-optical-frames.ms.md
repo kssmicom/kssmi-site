@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Hitam dengan Emas Berkilat, Kura-kura dengan Emas Berkilat"
 materials: "Asetat Premium dan Logam (Asetat Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

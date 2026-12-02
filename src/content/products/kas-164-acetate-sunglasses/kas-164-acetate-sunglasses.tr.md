@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Gradyan Gri"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "OEM & ODM ( Özelleştirme )"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

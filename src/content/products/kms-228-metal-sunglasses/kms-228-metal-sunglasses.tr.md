@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Parlak Yeşil ile Altın, Gradyan Sarı ile Parlak Gümüş, Bordo ile Parlak Pembe Altın"
 materials: "Premium Metal"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) ( Özelleştirme )"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

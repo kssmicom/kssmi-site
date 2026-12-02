@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Xanh dương chuyển màu & Xám chuyển màu & Tím chuyển màu & Cam chuyển màu"
 materials: "Titanium cao cấp"
 serviceMode: "Sản xuất gia công & Thiết kế và sản xuất ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

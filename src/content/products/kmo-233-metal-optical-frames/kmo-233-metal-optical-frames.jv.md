@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Ireng karo Emas Gilap, Bulus karo Emas Gilap"
 materials: "Asetat Premium lan Logam (Asetat Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

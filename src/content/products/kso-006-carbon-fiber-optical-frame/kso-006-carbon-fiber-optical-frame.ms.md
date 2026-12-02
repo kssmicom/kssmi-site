@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Karbon-Ebony & Putih-Oak & Sapele & Ebony"
 materials: "Gentian Karbon Premium"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "200 unit/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

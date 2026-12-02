@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Schwarz mit glänzendem Gold, Schildpatt mit glänzendem Gold"
 materials: "Premium-Acetat und Metall (Mazzucchelli, JIMEI, JINYU Acetat)"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

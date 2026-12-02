@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Trong suốt"
 materials: "Kim loại cao cấp"
 serviceMode: "Sản xuất OEM & ODM (Tùy chỉnh)"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Сиёҳ, Хаки, Гулобии Шаффоф"
 materials: "Атсетати олии Mazzucchelli, JIMEI, JINYU & Фармоишсозӣ"
 serviceMode: "Истеҳсоли Шартномавӣ & Тарҳрезӣ ва Истеҳсол (Хизматрасонии Фармоишӣ)"
-moq: "300 дона/намуд (100 дона/ранг)"
+moq: "300 ҷуфт/намуд (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

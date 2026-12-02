@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "أسود لامع مع بني متدرج، فضي لامع مع بني، أسود لامع"
 materials: "معدن فاخر"
 serviceMode: "التصنيع الأصلي (OEM) & تصميم وتصنيع المنتجات (ODM) (تخصيص)"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

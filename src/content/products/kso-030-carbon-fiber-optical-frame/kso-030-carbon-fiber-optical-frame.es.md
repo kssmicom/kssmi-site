@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Madera Dorada & Fibra de Carbono Verde con Trama de Sarga & Fibra de Carbono Gris Humo Mate con Trama Plana & Fibra de Carbono Plateada Mate con Trama Plana de Madera"
 materials: "Fibra de Carbono Premium y Titanio"
 serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM) ( Personalización )"
-moq: "200 uds/modelo"
+moq: "200 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

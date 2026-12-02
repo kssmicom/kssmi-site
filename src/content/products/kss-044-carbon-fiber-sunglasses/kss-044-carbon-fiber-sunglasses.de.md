@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Original-Kohlefaserfarbe (Mattschwarz, Glanzschwarz, Farbiges Gewebe, Geschmiedetes Carbon)"
 materials: "Premium-Kohlefaser"
 serviceMode: "Auftragsfertigung & Design und Fertigung"
-moq: "200 Stk/Modell"
+moq: "200 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

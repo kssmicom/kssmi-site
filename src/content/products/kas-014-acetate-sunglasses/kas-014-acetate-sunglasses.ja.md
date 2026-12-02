@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "ダークグレー ＆ スカイブルー ＆ サンセットオレンジ ＆ ファンタジーパープル"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート ＆ カスタマイズ対応"
 serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
-moq: "300 個/モデル (100個/色)"
+moq: "300 本/モデル (100本/色)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

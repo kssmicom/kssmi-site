@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Verde com Bronze Brilhante & Preto com Prata Brilhante"
 materials: "Metal Premium"
 serviceMode: "Fabricação por Encomenda (OEM) & Design e Fabricação (ODM)"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "أسود مع ذهبي لامع, سلحفاة مع ذهبي لامع"
 materials: "أسيتات فاخر ومعدن"
 serviceMode: "تصنيع بالتفويض & تصميم وتصنيع ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

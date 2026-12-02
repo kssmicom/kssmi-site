@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "透明，哈瓦那，黑色"
 materials: "优质马祖凯利、集美、金余板材 & 定制"
 serviceMode: "代工生产 & 设计制造（定制服务）"
-moq: "300 付/款（每色100付）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

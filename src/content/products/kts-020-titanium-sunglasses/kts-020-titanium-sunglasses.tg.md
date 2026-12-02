@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Сиёҳ & Сабз & Гулобӣ & Тӯшак & Гулобии равшан"
 materials: "Титани олӣ"
 serviceMode: "OEM & ODM ( Фармоишсозӣ )"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

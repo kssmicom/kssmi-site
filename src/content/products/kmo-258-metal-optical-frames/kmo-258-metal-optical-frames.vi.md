@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Xanh Hồ với Vàng Nhạt, Sâm Panh Lấp Lánh với Xanh Mòng Két Đậm"
 materials: "Kim loại cao cấp"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM)"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

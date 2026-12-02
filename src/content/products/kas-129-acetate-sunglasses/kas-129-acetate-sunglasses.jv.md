@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Ireng & Ruby & Biru Royal & Marmer Ungu & Marmer Mutiara"
 materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU & Kustomisasi"
 serviceMode: "Produksi Kontrak (OEM) & Desain lan Produksi (ODM) (Kustomisasi)"
-moq: "300 pcs/model (100pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

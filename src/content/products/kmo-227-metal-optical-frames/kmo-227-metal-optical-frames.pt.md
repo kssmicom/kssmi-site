@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Preto com Prata Brilhante, Havana com Ouro Brilhante, Rosa Nude com Ouro Brilhante"
 materials: "Acetato Premium e Metal"
 serviceMode: "OEM e ODM (Personalização)"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Сиёҳ, Сурхи Шаффоф, Кабуди Шаффоф"
 materials: "Атсетати Премиум Mazzucchelli, JIMEI, JINYU ва Фармоишсозӣ"
 serviceMode: "Истеҳсоли фармоишӣ / Тарроҳӣ ва Истеҳсол – Фармоишсозӣ"
-moq: "300 ад/модел (100 ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

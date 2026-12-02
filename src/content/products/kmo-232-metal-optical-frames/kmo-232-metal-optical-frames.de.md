@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Schwarz mit glänzendem Silbern, Schildpatt mit glänzendem Golden, Nude-Pink mit glänzendem Golden"
 materials: "Premium-Metall"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

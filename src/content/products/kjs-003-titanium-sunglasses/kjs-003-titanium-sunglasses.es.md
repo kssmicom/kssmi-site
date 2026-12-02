@@ -6,7 +6,7 @@ date: "2026-05-20"
 colors: "Negro & Tortuga & Rojo"
 materials: "Acetato Premium y Titanio"
 serviceMode: "Fabricación OEM / ODM – Personalización"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 productType: "Sunglasses"
 material: "Titanium Sunglasses"

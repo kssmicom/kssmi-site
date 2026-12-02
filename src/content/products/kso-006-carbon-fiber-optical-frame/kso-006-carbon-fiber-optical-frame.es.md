@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Carbono-Ébano & Roble Blanco & Sapele & Ébano"
 materials: "Fibra de Carbono Premium"
 serviceMode: "OEM & ODM ( Personalización )"
-moq: "200 uds/modelo"
+moq: "200 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

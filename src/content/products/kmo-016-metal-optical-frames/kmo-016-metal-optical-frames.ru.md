@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Цветовые блоки (Color Blocking)"
 materials: "Премиум Металл и Ацетат"
 serviceMode: "OEM и ODM ( Индивидуальный заказ )"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

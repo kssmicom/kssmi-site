@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Gỗ Vàng & Sợi Carbon Xanh Lá Vân Chéo & Sợi Carbon Gun Mờ Vân Trơn & Sợi Carbon Bạc Mờ Vân Trơn Gỗ"
 materials: "Sợi Carbon Cao Cấp và Titan"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "200 cái/mẫu"
+moq: "200 cặp/mẫu"
 
 # ── ASTRO ROUT & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

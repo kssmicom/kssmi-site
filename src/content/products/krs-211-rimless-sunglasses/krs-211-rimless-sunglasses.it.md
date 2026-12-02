@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Blu Sfumato & Grigio Sfumato & Marrone Sfumato, Marrone Scuro Sfumato, Pepple Sfumato"
 materials: "Titanio Premium"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) ( Personalizzazione )"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

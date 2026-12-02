@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Черный с глянцевым золотом, Черепаховый с глянцевым золотом"
 materials: "Премиум Ацетат и Металл (Ацетат Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "OEM и ODM (Индивидуальный заказ)"
-moq: "300 шт/модель (100 шт/цвет)"
+moq: "300 пар/модель (100 пар/цвет)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

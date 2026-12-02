@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Vàng-Ecru & Bạc-Xám & Vàng-Xanh lá & Bạc-Xanh dương"
 materials: "Kim loại cao cấp"
 serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Azul Degradado & Gris Degradado & Púrpura Degradado & Naranja Degradado"
 materials: "Titanio Premium"
 serviceMode: "OEM & ODM ( Personalización )"
-moq: "300 uds/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

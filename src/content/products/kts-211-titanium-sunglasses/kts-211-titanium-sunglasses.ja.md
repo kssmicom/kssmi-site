@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "ブルー & グリーン & サファイアブルー & ダークブルー & オレンジ & グレー"
 materials: "プレミアムチタン"
 serviceMode: "受託製造 & 設計製造 ( カスタマイズ対応 )"
-moq: "300 個/モデル"
+moq: "300 本/モデル"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

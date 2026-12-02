@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Parlak Altın ile Mor"
 materials: "Premium Metal"
 serviceMode: "OEM / ODM Üretim ( Özelleştirme )"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

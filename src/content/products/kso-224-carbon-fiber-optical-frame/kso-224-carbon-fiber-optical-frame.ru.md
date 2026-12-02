@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Махагон (Индийский палисандр — горная текстура)"
 materials: "Премиальное углеволокно и титан"
 serviceMode: "OEM & ODM ( Индивидуальный заказ )"
-moq: "200 шт/модель"
+moq: "200 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

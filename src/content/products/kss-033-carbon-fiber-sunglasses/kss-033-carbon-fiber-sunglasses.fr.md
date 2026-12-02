@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Couleur d'origine de la fibre de carbone (noir mat, noir brillant, tissage coloré, carbone forgé)"
 materials: "Fibre de carbone de qualité supérieure"
 serviceMode: "OEM & ODM ( Personnalisation )"
-moq: "200 pcs/modèle"
+moq: "200 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

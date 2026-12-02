@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Schwarz mit glänzendem Silber, Havanna mit glänzendem Gold, Nude Pink mit glänzendem Gold"
 materials: "Premium-Acetat und Metall"
 serviceMode: "OEM & ODM (Individualisierung)"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

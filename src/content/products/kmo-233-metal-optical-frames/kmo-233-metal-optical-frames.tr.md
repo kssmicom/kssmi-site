@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Parlak Altın ile Siyah, Parlak Altın ile Kaplumbağa"
 materials: "Premium Asetat ve Metal (Mazzucchelli, JIMEI, JINYU Asetat)"
 serviceMode: "OEM & ODM ( Özelleştirme )"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

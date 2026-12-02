@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Nero con Argento Lucido, Havana con Oro Lucido, Rosa Nude con Oro Lucido"
 materials: "Acetato Premium e Metallo"
 serviceMode: "OEM e ODM (Personalizzazione)"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

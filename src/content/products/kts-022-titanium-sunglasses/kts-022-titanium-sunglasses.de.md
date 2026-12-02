@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Elegant Black & Rose gold & Gradient Blue & Dark green silver"
 materials: "Premium-Titan"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

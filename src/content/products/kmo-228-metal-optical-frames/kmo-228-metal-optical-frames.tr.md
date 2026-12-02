@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Siyah ve Parlak Altın, Kaplumbağa ve Parlak Altın"
 materials: "Premium Asetat ve Metal"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim ( Özelleştirme )"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

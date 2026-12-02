@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Мисӣ, Кабуд"
 materials: "Титани Олӣ"
 serviceMode: "Истеҳсоли фармоишӣ & Тарроҳӣ ва Истеҳсол ( Фармоишсозӣ )"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

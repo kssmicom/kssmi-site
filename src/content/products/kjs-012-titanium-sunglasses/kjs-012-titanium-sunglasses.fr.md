@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Argenté & Canon de Fusil"
 materials: "Titane Premium"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

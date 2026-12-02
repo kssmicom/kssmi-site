@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "فضي أسود & ذهبي سلحفاة & أزرق متدرج سلحفاة & ذهبي أخضر داكن"
 materials: "تيتانيوم فاخر"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

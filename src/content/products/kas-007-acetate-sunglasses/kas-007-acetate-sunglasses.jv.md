@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Ireng-Kencana & Ireng-Selaka & Kristal & Abrit"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Kustomisasi"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "300 pcs/model (100pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

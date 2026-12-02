@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "ブラック & ハバナ & オリバー & シャンパン"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
 serviceMode: "受託製造 (OEM) & 設計製造 (ODM) ( カスタマイズ対応 )"
-moq: "300 個/モデル (100個/カラー)"
+moq: "300 本/モデル (100本/カラー)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

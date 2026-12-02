@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "グラデーションブルー＆クリアバイオレット"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
 serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
-moq: "300 個/モデル (100 個/カラー)"
+moq: "300 本/モデル (100 本/カラー)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

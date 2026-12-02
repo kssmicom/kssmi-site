@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "أسود & سلحفاة & رمادي & بني & زيتوني"
 materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر & خدمة مخصصة"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM)"
-moq: "300 قطعة/نموذج (100قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Gradyan-Gri ile Siyah, Mavi-Kahverengi ile Kaplumbağa, Gradyan-Kahverengi ile Teal Havana"
 materials: "Mazzucchelli, JIMEI, JINYU Premium Asetat & Özelleştirme"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim ( Özelleştirme )"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Negro, Habana, Champán"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU y Personalización"
 serviceMode: "Fabricación por Cuenta de Terceros & Diseño y Fabricación ( Personalización )"
-moq: "300 uds/modelo (100uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

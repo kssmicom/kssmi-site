@@ -7,7 +7,7 @@ date: "2026-04-20"
 colors: "Color Blocking"
 materials: "Logam Premium"
 serviceMode: "Produksi Kontrak & Desain lan Produksi Kustom"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

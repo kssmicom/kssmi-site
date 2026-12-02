@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Doré & Argenté"
 materials: "Titane Premium"
 serviceMode: "Fabrication OEM & ODM ( Personnalisation )"
-moq: "300 pcs/modèle (100pcs/Couleur)"
+moq: "300 paires/modèle (100 paires/Couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

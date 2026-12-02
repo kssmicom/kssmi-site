@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Preto com Cinza Degradê, Tartaruga com Azul-Marrom, Teal Havana com Marrom Degradê"
 materials: "Mazzucchelli, JIMEI, JINYU Acetato Premium & Personalização"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação ( Personalização )"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

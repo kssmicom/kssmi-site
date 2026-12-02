@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Черный & Черепаховый & Кремовый & Синий"
 materials: "Премиальный Ацетат Ацетат Mazzucchelli, JIMEI, JINYU & Индивидуальный заказ"
 serviceMode: "Контрактное производство / Производство по ODM – Индивидуальный заказ"
-moq: "300 шт/модель (100шт/цвет)"
+moq: "300 пар/модель (100 пар/цвет)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

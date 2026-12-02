@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Черный & Зеленый & Розовый & Черепаховый & Розовый Кварц"
 materials: "Премиум Титан"
 serviceMode: "OEM & ODM ( Индивидуальный заказ )"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

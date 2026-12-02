@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Blu & Verde & Blu Zaffiro & Blu Scuro & Arancione & Grigio"
 materials: "Titanio Premium"
 serviceMode: "Produzione per Conto Terzi & Design e Produzione ( Personalizzazione )"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

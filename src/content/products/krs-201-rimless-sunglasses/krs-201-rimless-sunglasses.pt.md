@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Cinza degradê & Marrom degradê & Azul degradê & Verde degradê"
 materials: "Metal Premium & Material Personalizado"
 serviceMode: "OEM & ODM ( Personalização )"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Ireng Gilap karo Coklat Gradasi, Selaka Gilap karo Coklat, Ireng Gilap"
 materials: "Logam Premium"
 serviceMode: "Produsen Peralatan Asli (OEM) & Produsen Desain Asli (ODM) (Kustomisasi)"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "ذهبي & فضي"
 materials: "تيتانيوم فاخر"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM)"
-moq: "300 قطعة/نموذج (100 قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

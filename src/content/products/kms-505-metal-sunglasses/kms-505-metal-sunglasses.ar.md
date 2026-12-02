@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "لون بندقي لامع مع أسود، ذهبي فاتح لامع مع زيتوني"
 materials: "معدن فاخر"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) (خدمة مخصصة)"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

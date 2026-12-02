@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "رمادي & أزرق & بني & شروق الشمس & غروب الشمس"
 materials: "معدن فاخر وأسيتات"
 serviceMode: "تصنيع بالتفويض & تصميم وتصنيع ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

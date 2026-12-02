@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "大理石 & ブラック & パープル & フローラル"
 materials: "プレミアムアセテート＆チタン"
 serviceMode: "委託生産 (OEM) ＆ 受託開発 (ODM) ( カスタムサービス )"
-moq: "300 個/モデル (100個/カラー)"
+moq: "300 本/モデル (100本/カラー)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

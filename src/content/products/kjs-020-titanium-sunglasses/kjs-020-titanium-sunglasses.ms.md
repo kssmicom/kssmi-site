@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Kura-kura-Keperakan & Hitam-Keemasan"
 materials: "Asetat Premium dan Titanium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

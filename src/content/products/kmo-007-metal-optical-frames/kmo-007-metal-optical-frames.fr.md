@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Carbon-Ebony & White-Oak & Sapele & Ebony"
 materials: "Métal Premium"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

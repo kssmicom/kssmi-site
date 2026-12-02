@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Şeffaf & Sarı & Mavi & Turuncu"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "OEM / ODM Üretim – Özelleştirme"
-moq: "300 adet/model (100adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

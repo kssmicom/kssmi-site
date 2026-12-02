@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Coklat Sfumato & Biru Sfumato & Kelabu Sfumato & Kelabu Tinta"
 materials: "Logam Premium & Bahan Penyesuaian"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

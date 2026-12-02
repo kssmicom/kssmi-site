@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "ブラック & フローラル & ローブルー & イエロー & ポーラートータス & シアントータス & レッドトータス"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート ＆ カスタマイズ対応"
 serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

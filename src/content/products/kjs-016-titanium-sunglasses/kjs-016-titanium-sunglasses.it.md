@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Nero & Marmo & Striscia Rossa"
 materials: "Acetato Premium & Titanio"
 serviceMode: "Produzione per Conto Terzi & Design e Produzione"
-moq: "300 pz/modello (100pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

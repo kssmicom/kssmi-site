@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Mogano (Palissandro Indiano — Venatura di Montagna)"
 materials: "Fibra di Carbonio Premium e Titanio"
 serviceMode: "OEM & ODM ( Personalizzazione )"
-moq: "200 pz/modello"
+moq: "200 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

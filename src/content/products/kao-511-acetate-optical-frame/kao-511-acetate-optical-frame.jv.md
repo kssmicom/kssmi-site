@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Ireng, Khaki, Jambon Transparan"
 materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
 serviceMode: "Manufaktur Kontrak & Desain lan Manufaktur (Kustomisasi)"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

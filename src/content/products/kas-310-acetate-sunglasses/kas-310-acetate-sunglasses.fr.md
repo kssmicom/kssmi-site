@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Noir-Gris & Transparent Mat & Gris Brillant & Noir-Vert"
 materials: "Acétate Mazzucchelli, JIMEI, JINYU Premium & Personnalisation"
 serviceMode: "OEM & ODM ( Personnalisation )"
-moq: "300 pcs/modèle (100pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

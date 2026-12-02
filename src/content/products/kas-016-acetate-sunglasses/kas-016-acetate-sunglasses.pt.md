@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Tartaruga com Verde, Preto com Amarelo, Tartaruga Preta com Cinza Degradê"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalização"
 serviceMode: "Fabricação OEM / ODM – Personalização"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

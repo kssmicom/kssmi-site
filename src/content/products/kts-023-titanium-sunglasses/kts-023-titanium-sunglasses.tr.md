@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Gümüş Siyah & Kaplumbağa Gümüş & Koyu Yeşil Altın & Kaplumbağa Altın"
 materials: "Premium Titanyum"
 serviceMode: "OEM & ODM"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

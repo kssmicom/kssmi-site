@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Tembaga, Biru"
 materials: "Titanium Premium"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

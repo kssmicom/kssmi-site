@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "蓝色 & 绿色 & 宝石蓝 & 深蓝色 & 橙色 & 灰色"
 materials: "优质钛"
 serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
-moq: "300 付/款"
+moq: "300 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

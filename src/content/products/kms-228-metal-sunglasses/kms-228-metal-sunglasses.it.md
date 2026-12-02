@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Oro Lucido con Verde, Argento Lucido con Giallo Sfumato, Oro Rosa Lucido con Borgogna"
 materials: "Metallo Premium"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) ( Personalizzazione )"
-moq: "300 pz/modello (100 pz per colore)"
+moq: "300 paia/modello (100 paia per colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

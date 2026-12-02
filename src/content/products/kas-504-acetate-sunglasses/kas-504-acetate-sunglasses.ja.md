@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "トータスシェルとグリーン, ブラックとブラウン, トランスペアレントオリーブとグラデーションブラウン"
 materials: "プレミアムアセテート Mazzucchelli, JIMEI, JINYU & カスタマイズ対応"
 serviceMode: "受託製造 (OEM) & 設計製造 (ODM) – カスタマイズ対応"
-moq: "300 個/モデル（各色100個）"
+moq: "300 本/モデル（各色100本）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

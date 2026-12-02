@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Hitam, Khaki, Merah Jambu Lut Sinar"
 materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU & Penyesuaian"
 serviceMode: "Pembuatan Kontrak & Reka Bentuk dan Pembuatan (Penyesuaian)"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

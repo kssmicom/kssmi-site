@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Marbre & Noir & Violet & Floral"
 materials: "Acétate de Qualité Supérieure et Titane"
 serviceMode: "Soustraitance OEM & Conception et Fabrication ODM ( Personnalisation )"
-moq: "300 pcs/modèle (100 pcs/coloris)"
+moq: "300 paires/modèle (100 paires/coloris)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

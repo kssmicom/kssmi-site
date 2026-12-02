@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Gradien-Biru-Keemasan & Gradien-Hijau-Keperakan & Gradien-Kelabu-Keperakan & Gradien-Coklat-Keemasan & Gradien-Hijau-Keemasan"
 materials: "Logam Premium & Bahan Suai"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

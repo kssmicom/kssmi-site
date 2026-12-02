@@ -7,7 +7,7 @@ date: "2026-05-05"
 colors: "Trong suốt & Đen & Đen tuyền & Xanh dương tuyền & Xám tuyền & Tím tuyền & Cyan-Dot Blue-Dot & Mật ong & Xanh lá & Đỏ chuyển màu & Xanh dương đậm & Xanh dương nhạt & Xám mờ & Đồi mồi & Xám trong suốt & Gấu trúc"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

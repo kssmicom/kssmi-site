@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Xám Súng Bóng phối Đen, Vàng Hồng Bóng phối Đồi Mồi, Vàng Nhạt Bóng phối gọng màu O-liu"
 materials: "Kim Loại Cao Cấp"
 serviceMode: "Sản Xuất Thiết Bị Gốc (OEM) & Sản Xuất Thiết Kế Gốc (ODM) (Tùy Chỉnh)"
-moq: "300 chiếc/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

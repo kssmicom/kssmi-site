@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Blau & Grün & Saphirblau & Dunkelblau & Orange & Grau"
 materials: "Premium-Titan"
 serviceMode: "Auftragsfertigung & Design und Fertigung ( Individualisierung )"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

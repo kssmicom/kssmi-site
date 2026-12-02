@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Argent Noir & Écaille Argent & Or Vert Foncé & Écaille Or"
 materials: "Titane Premium"
 serviceMode: "OEM & ODM"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

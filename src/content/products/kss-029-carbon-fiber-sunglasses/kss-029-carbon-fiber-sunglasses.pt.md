@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Cor Original da Fibra de Carbono (Preto Fosco, Preto Brilhante, Trama Colorida, Carbono Forjado)"
 materials: "Fibra de Carbono Premium"
 serviceMode: "Fabricação por Encomenda (OEM) & Design e Fabricação (ODM)"
-moq: "200 pçs/modelo"
+moq: "200 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

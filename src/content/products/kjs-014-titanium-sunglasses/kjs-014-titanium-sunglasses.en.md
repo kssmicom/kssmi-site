@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Tortoise & Clear"
 materials: "Premium Acetate and Titanium"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

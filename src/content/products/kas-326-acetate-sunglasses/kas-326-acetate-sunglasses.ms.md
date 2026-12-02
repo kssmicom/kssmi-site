@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Hitam dengan Kelabu Gradien, Cengkerang Kura-kura dengan Biru-Coklat, Teal Havana dengan Coklat Gradien"
 materials: "Mazzucchelli, JIMEI, JINYU Asetat Premium & Penyesuaian"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

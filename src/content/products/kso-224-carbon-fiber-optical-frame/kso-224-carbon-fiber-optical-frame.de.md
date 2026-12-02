@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Mahagoni (Indischer Palisander — Bergmaserung)"
 materials: "Premium-Kohlefaser und Titan"
 serviceMode: "Auftragsfertigung & Design und Fertigung ( Individualisierung )"
-moq: "200 Stk/Modell"
+moq: "200 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Нуқрагин Сиёҳ & Тиллоӣ Тӯшак & Кабуд Грэдиент Тӯшак & Тиллоӣ Сабзи Тира"
 materials: "Титани Олӣ"
 serviceMode: "OEM & ODM ( Фармоишсозӣ )"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -1,0 +1,82 @@
+---
+import { productVideoCopy } from '../../content/productVideoCopy';
+
+interface Props {
+  videoUrl?: string;
+  poster?: string;
+  productName: string;
+  lang: string;
+}
+
+const { videoUrl, poster, productName, lang } = Astro.props;
+const copy = productVideoCopy[lang] || productVideoCopy.en;
+---
+
+{videoUrl && (
+  <section id="product-video" class="w-full scroll-mt-[100px] border-b border-[#E7E5E0] bg-white py-12 lg:py-16" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+    <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
+      <div class="mx-auto max-w-[1100px]">
+        <div class="mb-7 lg:mb-9">
+          <h2 class="text-2xl lg:text-3xl font-bold tracking-tight text-[#18181B]">{copy.title}</h2>
+          <p class="mt-3 text-sm lg:text-base text-[#52525B]">{copy.description}</p>
+        </div>
+
+        <product-video-player class="block" data-video-url={videoUrl}>
+          <div class="relative aspect-video overflow-hidden rounded-2xl border border-[#E7E5E0] bg-[#1C140F] shadow-sm">
+            <video class="hidden h-full w-full object-contain bg-black" controls playsinline preload="none" aria-label={`${copy.play}: ${productName}`} tabindex="0"></video>
+            <button type="button" data-video-play aria-label={`${copy.play}: ${productName}`} class="group absolute inset-0 h-full w-full cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-[-5px] focus-visible:outline-[#B45309]">
+              {poster && <img src={poster} alt="" width="1100" height="619" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-contain" />}
+              <!-- Keep the visible control on the physical right for right-hand access in every language. -->
+              <span class="absolute bottom-3 right-3 sm:bottom-5 sm:right-5 inline-flex items-center gap-2 rounded-full bg-[#92400E] px-4 py-3 text-white shadow-md group-hover:bg-[#B45309] group-active:bg-[#B45309] group-focus-visible:bg-[#B45309] group-focus-within:bg-[#B45309] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5a.75.75 0 0 1 1.14-.64l10 6.5a.75.75 0 0 1 0 1.28l-10 6.5A.75.75 0 0 1 8 18.5z" /></svg>
+                <span class="text-[13px] leading-5 font-semibold">{copy.play}</span>
+              </span>
+            </button>
+          </div>
+          <p data-video-error hidden role="status" class="mt-4 text-sm text-[#52525B]">
+            {copy.error} <a href={videoUrl} target="_blank" rel="noopener noreferrer" class="font-semibold text-[#92400E] underline underline-offset-4 hover:text-[#272422] active:text-[#272422] focus-visible:text-[#272422] focus-within:text-[#272422]">{copy.open}</a>
+          </p>
+          <noscript><p class="mt-4 text-sm"><a href={videoUrl} class="text-[#92400E] underline">{copy.play}</a></p></noscript>
+        </product-video-player>
+      </div>
+    </div>
+  </section>
+)}
+
+<script>
+  class ProductVideoPlayer extends HTMLElement {
+    connectedCallback() {
+      if (this.dataset.initialized) return;
+      const video = this.querySelector('video');
+      const button = this.querySelector<HTMLButtonElement>('[data-video-play]');
+      const error = this.querySelector<HTMLElement>('[data-video-error]');
+      const url = this.dataset.videoUrl;
+      if (!video || !button || !error || !url) return;
+      this.dataset.initialized = 'true';
+
+      const showError = () => {
+        button.classList.remove('hidden');
+        video.classList.add('hidden');
+        error.hidden = false;
+      };
+      video.addEventListener('error', showError);
+      button.addEventListener('click', () => {
+        error.hidden = true;
+        button.classList.add('hidden');
+        video.classList.remove('hidden');
+        // No media source or request exists until this explicit activation.
+        if (!video.getAttribute('src')) video.src = url;
+        if (video.error) video.load();
+        video.focus({ preventScroll: true });
+        void video.play().catch(showError);
+      });
+    }
+    disconnectedCallback() {
+      this.querySelector('video')?.pause();
+    }
+  }
+
+  if (!customElements.get('product-video-player')) {
+    customElements.define('product-video-player', ProductVideoPlayer);
+  }
+</script>

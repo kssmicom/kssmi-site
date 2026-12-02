@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "أحمر & برتقالي & شفاف & أصفر"
 materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر & خدمة مخصصة"
 serviceMode: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
-moq: "300 قطعة/نموذج (100 قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
@@ -27,6 +27,8 @@ acetateFeature: "خفيف الوزن & متين & حيوي"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-014-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-014-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b08a8d9ca7fc01846f/main.mp4"
+videoPoster: "/media/products/kao-014-acetate-optical-frame/kao-014-video-32dfb020-poster.webp"
 gallery:
   - "/media/products/kao-014-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-014-2.webp"
   - "/media/products/kao-014-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-014-3.webp"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Legno Dorato & Fibra di Carbonio Verde con Trama a Spina di Pesce & Fibra di Carbonio a Trama Piana Canna di Fucile Opaco & Fibra di Carbonio a Trama Piana Effetto Legno Argento Opaco"
 materials: "Fibra di Carbonio Premium e Titanio"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) ( Personalizzazione )"
-moq: "200 pz/modello"
+moq: "200 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

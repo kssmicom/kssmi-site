@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Biru Gradasi & Ungu Gradasi"
 materials: "Titanium Premium"
 serviceMode: "Produksi Kontrak & Desain lan Produksi"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

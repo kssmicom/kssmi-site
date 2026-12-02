@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Selaka & Coklat & Emas Mawar & Ijo-Emas"
 materials: "Titanium Premium"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

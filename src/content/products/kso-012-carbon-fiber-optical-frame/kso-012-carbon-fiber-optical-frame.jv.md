@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Serat Karbon & Kayu Hitam Ceylon & Kayu Oak Putih & Sapele"
 materials: "Serat Karbon Premium lan Titanium"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

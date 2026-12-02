@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Schwarz & Schildpatt & Braun"
 materials: "Premium-Titan"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

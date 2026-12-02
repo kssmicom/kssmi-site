@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Ijo nganggo Perunggu Glossy & Ireng nganggo Perak Glossy"
 materials: "Logam Premium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi)"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

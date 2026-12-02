@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Gunmetal Gilap karo Ireng, Emas Mawar Gilap karo Sisik Penyu, Emas Terang Gilap karo bingkai Zaitun"
 materials: "Logam Premium"
 serviceMode: "Produsen Peralatan Asli (OEM) & Produsen Desain Asli (ODM) (Kustomisasi)"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

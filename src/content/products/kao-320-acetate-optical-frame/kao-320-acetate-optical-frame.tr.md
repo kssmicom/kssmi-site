@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Siyah & Havana & Kırmızı & Yarı Saydam Gri & Kahverengi Çizgili & Neon Yeşil"
 materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU & Özelleştirme"
 serviceMode: "OEM & ODM ( Özelleştirme )"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

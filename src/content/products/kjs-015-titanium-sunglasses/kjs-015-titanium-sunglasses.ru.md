@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Золотой & Серебряный"
 materials: "Премиальный титан"
 serviceMode: "Контрактное Производство (OEM) & Проектирование и Производство (ODM)"
-moq: "300 шт/модель (100 шт/цвет)"
+moq: "300 пар/модель (100 пар/цвет)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

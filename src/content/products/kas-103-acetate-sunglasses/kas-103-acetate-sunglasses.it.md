@@ -7,7 +7,7 @@ date: "2026-05-06"
 colors: "Nero & Giallo a Scacchi & Marmo Perlato & Rosso a Scacchi & Blu a Scacchi & Nero a Scacchi"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalizzazione"
 serviceMode: "Produzione OEM / ODM – Personalizzazione"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

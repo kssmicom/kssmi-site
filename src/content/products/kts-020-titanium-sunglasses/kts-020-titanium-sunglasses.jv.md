@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Ireng & Ijo & Jambon & Bulus & Jambon Mawar"
 materials: "Titanium Premium"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

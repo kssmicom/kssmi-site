@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Black with Glossy Silver, Havana with Glossy Gold, Nude Pink with Glossy Gold"
 materials: "Premium Acetate and Metal"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model"
+moq: "300 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

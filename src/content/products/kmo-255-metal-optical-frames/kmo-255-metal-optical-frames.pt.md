@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Roxo com Ouro Brilhante"
 materials: "Metal Premium"
 serviceMode: "Fabricação OEM / ODM ( Personalização )"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

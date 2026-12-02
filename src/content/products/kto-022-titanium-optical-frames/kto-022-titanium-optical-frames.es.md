@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Carey Plata & Carey Polvo & Negro & Plata"
 materials: "Titanio Premium"
 serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM) ( Personalización )"
-moq: "300 uds/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

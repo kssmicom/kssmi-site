@@ -7,7 +7,7 @@ date: "2026-05-05"
 colors: "Transparent & Noir & Noir Solide & Bleu Solide & Gris Solide & Violet Solide & Cyan-Dot Blue-Dot & Miel & Vert & Rouge Dégradé & Bleu Foncé & Bleu Clair & Gris Mat & Écaille & Gris Transparent & Panda"
 materials: "Acétate Premium Mazzucchelli, JIMEI, JINYU & Personnalisation"
 serviceMode: "Fabrication OEM / ODM – Personnalisation"
-moq: "300 pcs/modèle (100pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

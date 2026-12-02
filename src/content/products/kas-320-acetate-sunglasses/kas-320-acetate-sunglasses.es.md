@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Verde Neón & Rayas Marrones & Gris Translúcido & Rojo & Habana & Negro"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalización"
 serviceMode: "OEM & ODM ( Personalización )"
-moq: "300 uds/modelo (100uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

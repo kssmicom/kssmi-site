@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Ireng Mengkilap karo Ijo & Gunmetal Mengkilap karo Abu Gradasi & Emas Mengkilap karo Coklat Gradasi"
 materials: "Logam Premium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) – Kustomisasi"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

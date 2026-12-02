@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "黑色 & 花色 & 原蓝色 & 黄色 & 极地玳瑁 & 青色玳瑁 & 红色玳瑁"
 materials: "优质马祖凯利、集美、金余板材 & 定制"
 serviceMode: "代工生产 / 设计制造 定制服务"
-moq: "300件/款 (100件/色)"
+moq: "300副/款 (100副/色)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

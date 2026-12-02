@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Plateado Negro & Dorado Tortuga & Azul Degradado Tortuga & Dorado Verde Oscuro"
 materials: "Titanio Premium"
 serviceMode: "Fabricación OEM & ODM ( Personalización )"
-moq: "300 uds/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

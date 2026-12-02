@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Altın Ahşap & Dimi Desenli Yeşil Karbon Elyaf & Düz Desenli Karbon Elyaf Mat Füme & Ahşap Düz Desenli Karbon Elyaf Mat Gümüş"
 materials: "Premium Karbon Elyaf ve Titanyum"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) ( Özelleştirme )"
-moq: "200 adet/model"
+moq: "200 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "महोगनी (इंडियन रोजवुड — माउंटेन ग्रेन)"
 materials: "प्रीमियम कार्बन फाइबर और टाइटेनियम"
 serviceMode: "OEM (अनुबंध निर्माण) & ODM (डिजाइन निर्माण) ( कस्टमाइज़ेशन )"
-moq: "200 पीस/मॉडल"
+moq: "200 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

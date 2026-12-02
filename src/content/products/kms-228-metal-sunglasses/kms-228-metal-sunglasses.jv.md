@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Emas Gilap kanthi Ijo, Perak Gilap kanthi Kuning Gradasi, Emas-Mawar Gilap kanthi Burgundy"
 materials: "Logam Premium"
 serviceMode: "Produksi Kontrak (OEM) & Desain lan Produksi (ODM) ( Kustomisasi )"
-moq: "300 pcs/model (100 pcs saben warna)"
+moq: "300 pasang/model (100 pasang saben warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

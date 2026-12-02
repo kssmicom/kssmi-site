@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Carbonfaser & Ceylon-Ebenholz & Weißeiche & Sapele"
 materials: "Premium-Carbonfaser und Titan"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

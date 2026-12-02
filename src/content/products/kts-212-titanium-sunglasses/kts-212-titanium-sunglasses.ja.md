@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "ブラック & スモークグレー"
 materials: "プレミアムチタン"
 serviceMode: "OEM製造 & ODM設計製造 ( カスタマイズ対応 )"
-moq: "300 個/モデル"
+moq: "300 本/モデル"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

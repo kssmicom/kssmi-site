@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Đen Bóng kết hợp với Nâu Chuyển Màu, Bạc Bóng kết hợp với Nâu, Đen Bóng"
 materials: "Kim loại cao cấp"
 serviceMode: "Sản Xuất Thiết Bị Gốc (OEM) & Sản Xuất Thiết Kế Gốc (ODM) (Tùy Chỉnh)"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

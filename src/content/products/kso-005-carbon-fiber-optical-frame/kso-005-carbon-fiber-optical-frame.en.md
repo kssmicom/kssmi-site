@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Carbon-Fiber & White-Oak & Sapele & Ebony"
 materials: "Premium Carbon Fiber"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Preto-Ouro & Preto-Prata"
 materials: "Acetato Premium e Titânio"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação (Personalização)"
-moq: "300 pçs/modelo (100pçs/Cor)"
+moq: "300 pares/modelo (100 pares/Cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

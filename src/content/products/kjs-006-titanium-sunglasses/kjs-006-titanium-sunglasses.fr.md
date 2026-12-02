@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Vert-Or & Écru-Or & Bleu-Argent & Marron-Fusil & Fumé-Or"
 materials: "Titane Premium"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle (100pcs/Couleur)"
+moq: "300 paires/modèle (100 paires/Couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

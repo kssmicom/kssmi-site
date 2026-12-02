@@ -1,0 +1,319 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import fs from 'node:fs';
+import path from 'node:path';
+import Layout from '../../layouts/Layout.astro';
+import { getTranslations } from '../../translations';
+import Header from '../Header.astro';
+import Footer from '../Footer.astro';
+import Breadcrumb from '../Breadcrumb.astro';
+import ProductHero from './S01_ProductHero.astro';
+import ProductVideo from './S02_ProductVideo.astro';
+import TechnicalSpecs from './S03_TechnicalSpecs.astro';
+import ProductHighlights from './S04_ProductHighlights.astro';
+import Certifications from './S05_Certifications.astro';
+import PartnerBenefits from './S06_PartnerBenefits.astro';
+import OrderProduction from './S07_OrderProduction.astro';
+import InquirySection from './S08_InquirySection.astro';
+import RelatedProducts from './S09_RelatedProducts.astro';
+import { samplePricing } from '../../config/samplePricing';
+
+interface Props {
+  product: CollectionEntry<'products'>;
+  lang: string;
+}
+
+const { product, lang } = Astro.props;
+const type = 'product';
+const currentPath = lang === 'en' ? '' : `${lang}/`;
+const t = await getTranslations(lang);
+const pt = t.product || {};
+
+// ============ PRODUCT PAGE DATA ============
+let cover = '';
+let gallery: string[] = [];
+let title = '';
+let productDisplayName = '';
+let materials = '';
+let moq = '';
+let categories = '';
+let itemNo = '';
+let colors = '';
+let serviceMode = '';
+let customizable = false;
+let seoTitle = '';
+let seoDescription = '';
+let seoKeywords = '';
+let size = '';
+let frameMaterial = '';
+let lensMaterial = '';
+let designStyle = '';
+let nosePads = '';
+let hinge = '';
+let logo = '';
+let carbonFiberFeature = '';
+let cats: string[] = [];
+let ProductContent: any = null;
+let breadcrumbItems: any[] = [];
+let productSchema: any = null;
+let categorySchema: any = null;
+let imageSlug = '';
+
+
+
+if (type === 'product' && product) {
+  const data = product.data as any;
+  title = data.title || '';
+  materials = data.materials || '';
+  moq = data.moq || '';
+  categories = data.categories || data.series || '';
+  itemNo = data.itemNo || '';
+  productDisplayName = itemNo && !title.toUpperCase().includes(itemNo.toUpperCase())
+    ? `${itemNo} ${title}`.trim()
+    : title;
+  colors = data.colors || '';
+  serviceMode = data.serviceMode || '';
+  customizable = data.customizable || false;
+  seoTitle = data.seoTitle || '';
+  seoDescription = data.seoDescription || '';
+  seoKeywords = data.seoKeywords || '';
+  size = data.size || '';
+  frameMaterial = data.frameMaterial || '';
+  lensMaterial = data.lensMaterial || '';
+  designStyle = data.designStyle || '';
+  nosePads = data.nosePads || '';
+  hinge = data.hinge || '';
+  logo = data.logo || '';
+  carbonFiberFeature = data.carbonFiberFeature || '';
+
+  imageSlug = (data.slug || '').replace(/\/$/, '') || 'product';
+  const publicDir = path.join(process.cwd(), 'public', 'media', 'products', imageSlug);
+
+  if (fs.existsSync(publicDir)) {
+    const allFiles = fs.readdirSync(publicDir)
+      .filter((file: string) => (file.endsWith('.webp') || file.endsWith('.jpg') || file.endsWith('.png')) && !file.includes('-400') && !file.includes('-120w') && !file.includes('-240w') && !/-poster\.(webp|jpg|png)$/.test(file))
+      .sort((a: string, b: string) => {
+        const numA = parseInt(a.match(/-(\d+)\.\w+$/)?.[1] || '0', 10);
+        const numB = parseInt(b.match(/-(\d+)\.\w+$/)?.[1] || '0', 10);
+        return numA - numB;
+      });
+
+    const allImagePaths = allFiles.map((file: string) => `/media/products/${imageSlug}/${file}`);
+
+    if (allImagePaths.length > 0) {
+      cover = allImagePaths[0];
+      gallery = allImagePaths.slice(1);
+    }
+  } else {
+    cover = data.cover || '';
+    gallery = data.gallery || [];
+  }
+
+  const rendered = await render(product);
+  ProductContent = rendered.Content;
+
+  // Map from URL slug -> { translationKey, parentSlug }
+  // parentSlug = the top-level category slug for hierarchical breadcrumb
+  const slugBreadcrumbMap: Record<string, { key: string; parentSlug?: string }> = {
+    'sunglasses':                    { key: 'sunglasses' },
+    'optical-frames':                { key: 'optical_frames' },
+    'acetate-sunglasses':            { key: 'acetate_sunglasses',      parentSlug: 'sunglasses' },
+    'metal-sunglasses':              { key: 'metal_sunglasses',        parentSlug: 'sunglasses' },
+    'titanium-sunglasses':           { key: 'titanium_sunglasses',     parentSlug: 'sunglasses' },
+    'carbon-fiber-sunglasses':       { key: 'carbon_fiber_sunglasses', parentSlug: 'sunglasses' },
+    'rimless-sunglasses':            { key: 'rimless_sunglasses',      parentSlug: 'sunglasses' },
+    'acetate-optical-frames':        { key: 'acetate_glasses',         parentSlug: 'optical-frames' },
+    'acetate-glasses':               { key: 'acetate_glasses',         parentSlug: 'optical-frames' },
+    'metal-optical-frames':          { key: 'metal_glasses',           parentSlug: 'optical-frames' },
+    'metal-glasses':                 { key: 'metal_glasses',           parentSlug: 'optical-frames' },
+    'titanium-optical-frames':       { key: 'titanium_glasses',        parentSlug: 'optical-frames' },
+    'titanium-glasses':              { key: 'titanium_glasses',        parentSlug: 'optical-frames' },
+    'carbon-fiber-optical-frames':   { key: 'carbon_glasses',          parentSlug: 'optical-frames' },
+    'carbon-optical-frames':         { key: 'carbon_glasses',          parentSlug: 'optical-frames' },
+    'rimless-optical-frames':        { key: 'rimless_glasses',         parentSlug: 'optical-frames' },
+    'rimless-glasses':               { key: 'rimless_glasses',         parentSlug: 'optical-frames' },
+  };
+
+  // Priority order: subcategories (with parentSlug) first, then top-level
+  // Get series slugs from data.series OR data.categories
+  const seriesValue = data.series || data.categories || '';
+  const seriesSlugs = seriesValue.split(',').map((s: string) => s.trim().toLowerCase()).filter(Boolean);
+
+  // Build breadcrumb: find subcategory (has parentSlug) and resolve hierarchy
+  let parentEntry: { slug: string; key: string } | null = null;
+  let subEntry: { slug: string; key: string } | null = null;
+
+  for (const slug of seriesSlugs) {
+    const entry = slugBreadcrumbMap[slug];
+    if (!entry) continue;
+    if (entry.parentSlug && !subEntry) {
+      // It's a subcategory — use it and resolve parent
+      subEntry = { slug, key: entry.key };
+      if (!parentEntry) {
+        const parentMapEntry = slugBreadcrumbMap[entry.parentSlug];
+        if (parentMapEntry) {
+          parentEntry = { slug: entry.parentSlug, key: parentMapEntry.key };
+        }
+      }
+    } else if (!entry.parentSlug && !parentEntry) {
+      // Top-level only (no parent), will be used if no subcategory found
+      parentEntry = { slug, key: entry.key };
+    }
+  }
+
+  // Build breadcrumb items
+  breadcrumbItems = [
+    { label: t.nav.home, href: lang === 'en' ? '/' : `/${lang}` },
+    { label: t.nav.products || 'Products', href: `/${currentPath}product` },
+  ];
+  if (parentEntry) {
+    breadcrumbItems.push({
+      label: (t.sidebar as any)[parentEntry.key] || parentEntry.slug,
+      href: `/${currentPath}product/${parentEntry.slug}`
+    });
+  }
+  if (subEntry) {
+    breadcrumbItems.push({
+      label: (t.sidebar as any)[subEntry.key] || subEntry.slug,
+      href: `/${currentPath}product/${subEntry.slug}`
+    });
+  }
+  breadcrumbItems.push({ label: productDisplayName, href: '#' });
+
+  // Keep cats for schema use (from categories or series)
+  cats = seriesSlugs;
+
+  // Generate schema specs
+  const schemaSpecs: any[] = [];
+  if (itemNo) schemaSpecs.push({ "@type": "PropertyValue", "name": pt.itemNo || "Item Number", "value": itemNo });
+  if (moq) schemaSpecs.push({ "@type": "PropertyValue", "name": pt.moq || "MOQ", "value": moq });
+  if (serviceMode) schemaSpecs.push({ "@type": "PropertyValue", "name": pt.service || "Service Mode", "value": serviceMode });
+  if (customizable) schemaSpecs.push({ "@type": "PropertyValue", "name": pt.customizable || "Customizable", "value": "Yes" });
+
+  function formatSchemaKey(key: string): string {
+    const camelKey = key.replace(/(?:^\w|[A-Z]|\b\w)/g, (w: string, i: number) => i === 0 ? w.toLowerCase() : w.toUpperCase()).replace(/\s+/g, '');
+    if ((pt as any)[camelKey]) return (pt as any)[camelKey];
+    if ((pt as any)[key]) return (pt as any)[key];
+    if (/^[a-z]+[A-Z][a-zA-Z]*$/.test(key)) {
+      return key.replace(/([A-Z])/g, ' $1').split(' ').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+    }
+    return key;
+  }
+
+  const schemaSpecKeys = [
+    'size',
+    'frameMaterial',
+    'lensMaterial',
+    'designStyle',
+    'nosePads',
+    'hinge',
+    'electroplating',
+    'logo',
+    'carbonFiberFeature'
+  ];
+
+  for (const key of schemaSpecKeys) {
+    const value = data[key];
+    const v = Array.isArray(value) ? value.join(', ') : value;
+    if (v === undefined || v === null || v === '') continue;
+    schemaSpecs.push({ "@type": "PropertyValue", "name": formatSchemaKey(key), "value": String(v) });
+  }
+
+  const siteUrl = new URL('/', Astro.site ?? 'https://kssmi.com').href.replace(/\/$/, '');
+  const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://kssmi.com').href;
+  const productImages = [cover, ...gallery]
+    .filter(Boolean)
+    .map(img => img.startsWith('http') ? img : `https://kssmi.com${img}`);
+
+  productSchema = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": `${canonicalUrl}#product`,
+    "url": canonicalUrl,
+    "name": productDisplayName,
+    "image": productImages.length > 0 ? productImages : undefined,
+    "description": seoDescription || productDisplayName,
+    "sku": itemNo || undefined,
+    "mpn": itemNo || undefined,
+    "brand": {
+      "@type": "Brand",
+      "@id": `${siteUrl}/#brand`,
+      "name": lang === 'zh' ? '可米科技' : 'Kssmi Eyewear'
+    },
+    "manufacturer": {
+      "@id": `${siteUrl}/#organization`
+    },
+    "offers": {
+      "@type": "Offer",
+      "@id": `${canonicalUrl}#ready-stock-sample-offer`,
+      "url": canonicalUrl,
+      "name": pt.samplePricing.readyStock,
+      "price": samplePricing.readyStock,
+      "priceCurrency": samplePricing.currency,
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "description": pt.samplePricing.readyStockDescription,
+      "seller": {
+        "@id": `${siteUrl}/#organization`
+      }
+    },
+    "material": materials || undefined,
+    "color": colors || undefined,
+    "category": cats.length > 0 ? cats[0] : undefined,
+    "additionalProperty": schemaSpecs.length > 0 ? schemaSpecs : undefined
+  };
+
+}
+
+---
+
+
+<Layout
+  title={seoTitle || productDisplayName}
+  description={seoDescription}
+  keywords={seoKeywords}
+  lang={lang}
+  image={cover}
+  lcpImage={cover}
+  type="product"
+>
+  {productSchema && <script type="application/ld+json" set:html={JSON.stringify(productSchema)} />}
+
+  <div class="sr-only" data-pagefind-meta="title">{productDisplayName}</div>
+  {itemNo && <div class="sr-only" data-pagefind-meta="itemNo">{itemNo}</div>}
+  {itemNo && <div class="sr-only" data-pagefind-weight="10">{itemNo}</div>}
+  {materials && <div class="sr-only" data-pagefind-meta="materials">{materials}</div>}
+  {colors && <div class="sr-only" data-pagefind-meta="colors">{colors}</div>}
+  {categories && <div class="sr-only" data-pagefind-meta="category">{categories}</div>}
+  {cover && <meta data-pagefind-meta="image[content]" content={cover} />}
+
+  <Header lang={lang} />
+
+  <main id="main-content" tabindex="-1" data-pagefind-body="true" dir={lang === 'en' ? undefined : lang === 'ar' ? 'rtl' : 'ltr'}>
+    <div id="pagefind-content" class="contents">
+    <Breadcrumb items={breadcrumbItems} lang={lang} />
+
+    <ProductHero
+      cover={cover} gallery={gallery} productDisplayName={productDisplayName}
+      lang={lang} customizable={customizable} categories={categories} itemNo={itemNo}
+      colors={colors} materials={materials} serviceMode={serviceMode} moq={moq}
+    />
+
+    <ProductVideo videoUrl={product.data.videoUrl} poster={product.data.videoPoster || cover} productName={productDisplayName} lang={lang} />
+
+    <TechnicalSpecs product={product} lang={lang} />
+
+    <ProductHighlights lang={lang}>
+      {ProductContent && <ProductContent slot="highlights" />}
+    </ProductHighlights>
+
+    <Certifications lang={lang} />
+    <PartnerBenefits lang={lang} />
+    <OrderProduction lang={lang} itemNo={itemNo} />
+    <InquirySection lang={lang} productName={productDisplayName} productSku={itemNo} productUrl={Astro.url.pathname} />
+    <RelatedProducts currentProductId={product.id} lang={lang} limit={4} />
+    </div>
+  </main>
+
+  <Footer lang={lang} />
+</Layout>

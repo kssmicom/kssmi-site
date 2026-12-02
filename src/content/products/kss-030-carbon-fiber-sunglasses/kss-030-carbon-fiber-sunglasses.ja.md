@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "オリジナルカーボンファイバーカラー (マットブラック、グロスブラック、カラーウェーブ、フォージドカーボン)"
 materials: "プレミアムカーボンファイバー"
 serviceMode: "OEM & ODM ( カスタマイズ対応 )"
-moq: "200 個/モデル"
+moq: "200 本/モデル"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

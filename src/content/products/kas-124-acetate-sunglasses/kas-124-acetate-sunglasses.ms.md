@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Hitam & Tanduk Kerbau & Kura-kura"
 materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU & Penyesuaian"
 serviceMode: "Pembuatan OEM / ODM – Penyesuaian"
-moq: "300 unit/model (100unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"
 material: "Acetate Sunglasses"

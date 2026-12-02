@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "玳瑁色 & 透明色"
 materials: "优质板材和钛"
 serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
-moq: "300 付/款 (100付/色)"
+moq: "300 副/款 (100副/色)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

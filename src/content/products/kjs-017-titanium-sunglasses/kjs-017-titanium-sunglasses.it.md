@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Canna di fucile & Personalizzazione"
 materials: "Titanio Premium"
 serviceMode: "Produzione OEM / ODM – Personalizzazione"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

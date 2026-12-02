@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Đỏ & Havana & Xanh Neon & Đen"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU Cao Cấp & Tùy Chỉnh Theo Yêu Cầu"
 serviceMode: "Sản xuất OEM & ODM (Tùy chỉnh theo yêu cầu)"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

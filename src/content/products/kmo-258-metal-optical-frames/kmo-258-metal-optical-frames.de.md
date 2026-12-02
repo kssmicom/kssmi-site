@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Seeblau mit Hellgold, Glitzer-Champagner mit Uni-Blaugrün"
 materials: "Premium-Metall"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM)"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

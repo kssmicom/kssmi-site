@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Blu Sfumato & Viola Sfumato"
 materials: "Titanio Premium"
 serviceMode: "Produzione OEM & ODM"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

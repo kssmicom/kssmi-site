@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Biru segara jero & Emas ijo peteng & Perak bulus & Ireng selaka"
 materials: "Titanium Premium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

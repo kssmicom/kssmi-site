@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Đen phối Mật ong, Xanh dương Trong suốt phối Đồi mồi, Sọc Nâu phối Xanh dương"
 materials: "Axetat Cao Cấp Mazzucchelli, JIMEI, JINYU & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất gia công & Thiết kế và sản xuất ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

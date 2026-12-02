@@ -1,0 +1,12 @@
+---
+import InquiryFormLazy from '../InquiryFormLazy.astro';
+interface Props {
+  lang: string;
+  productName: string;
+  productSku: string;
+  productUrl: string;
+}
+const { lang, productName, productSku, productUrl } = Astro.props;
+---
+
+<InquiryFormLazy lang={lang} productName={productName} productSku={productSku} productUrl={productUrl} source="product_page" />

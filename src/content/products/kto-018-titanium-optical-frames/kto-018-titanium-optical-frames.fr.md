@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Pourpre Argent & Pourpre Doré & Blanc Doré & Doré Coloré"
 materials: "Titane Premium"
 serviceMode: "Fabrication OEM / ODM – Personnalisation"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

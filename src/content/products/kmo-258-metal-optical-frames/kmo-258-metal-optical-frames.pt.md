@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Azul Lago com Ouro Claro, Champanhe Brilhante com Azul-petróleo Sólido"
 materials: "Metal Premium"
 serviceMode: "Fabricação por Encomenda (OEM) & Design e Fabricação (ODM)"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

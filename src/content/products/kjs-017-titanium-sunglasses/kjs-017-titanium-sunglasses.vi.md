@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Xám súng & Tùy chỉnh theo yêu cầu"
 materials: "Titan cao cấp"
 serviceMode: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

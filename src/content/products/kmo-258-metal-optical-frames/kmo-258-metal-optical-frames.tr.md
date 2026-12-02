@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Açık Altın ile Göl Mavisi, Düz Teal ile Işıltılı Şampanya"
 materials: "Premium Metal"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM)"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

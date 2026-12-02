@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Tortuga & Transparente"
 materials: "Acetato Premium y Titanio"
 serviceMode: "OEM & ODM ( Personalización )"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Schwarz & Floral & Rohblau & Gelb & Polar-Schildpatt & Cyan-Schildpatt & Rot-Schildpatt"
 materials: "Premium Mazzucchelli, JIMEI, JINYU-Acetat & Individualisierung"
 serviceMode: "Auftragsfertigung / Design und Fertigung – Individualisierung"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

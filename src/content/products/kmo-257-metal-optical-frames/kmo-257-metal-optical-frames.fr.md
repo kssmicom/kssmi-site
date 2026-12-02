@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Vert Écaille avec Bronze Brillant"
 materials: "Métal Premium"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

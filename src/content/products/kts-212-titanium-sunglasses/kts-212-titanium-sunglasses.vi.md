@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Đen & Xám khói"
 materials: "Titan Cao Cấp"
 serviceMode: "Sản xuất gia công & Thiết kế sản xuất ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

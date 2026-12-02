@@ -7,7 +7,7 @@ date: "2026-05-05"
 colors: "クリア & ブラック & ソリッドブラック & ソリッドブルー & ソリッドグレー & ソリッドパープル & シアンドット ブルードット & ハニー & グリーン & グラデーションレッド & ダークブルー & ライトブルー & マットグレー & ハバナ & クリアグレー & パンダ"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート ＆ カスタマイズ対応"
 serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
-moq: "300 個/モデル (1色100個)"
+moq: "300 本/モデル (1色100本)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

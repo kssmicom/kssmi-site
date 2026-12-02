@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Lake Blue with Light Gold, Glitter Champagne with Solid Teal"
 materials: "Premium Metal"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model"
+moq: "300 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

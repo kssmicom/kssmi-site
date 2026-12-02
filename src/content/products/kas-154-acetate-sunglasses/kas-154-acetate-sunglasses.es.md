@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Negro, Tortuga, Gris Transparente, Olivo Lácteo"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU y Personalización"
 serviceMode: "OEM y ODM ( Personalización )"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

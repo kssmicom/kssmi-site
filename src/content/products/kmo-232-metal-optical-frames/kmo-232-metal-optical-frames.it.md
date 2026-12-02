@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Nero con Argentato Lucido, Tartaruga con Dorato Lucido, Rosa Nudo con Dorato Lucido"
 materials: "Metallo Premium"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) ( Personalizzazione )"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

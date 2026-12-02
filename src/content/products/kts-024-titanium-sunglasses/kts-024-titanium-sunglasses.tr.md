@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Derin deniz mavisi & Koyu yeşil altın & Kaplumbağa kabuğu gümüş & Gümüş siyah"
 materials: "Premium Titanyum"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim ( Özelleştirme )"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "哈瓦那色 & 深绿色 & 黑色 & 半透明灰色"
 materials: "优质马祖凯利、集美、金余 板材 & 定制服务"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制 )"
-moq: "300 付/款（每色100件）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

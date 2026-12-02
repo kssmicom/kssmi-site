@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Сурх & Гавана & Сабзи Неон & Сиёҳ"
 materials: "Атсетати Mazzucchelli, JIMEI, JINYU-и Олӣ & Фармоишсозӣ"
 serviceMode: "OEM & ODM (Фармоишсозӣ)"
-moq: "300 ад/модел (100 ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

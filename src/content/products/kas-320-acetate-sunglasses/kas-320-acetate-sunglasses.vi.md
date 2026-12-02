@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Xanh Neon & Sọc Nâu & Xám Trong Suốt & Đỏ & Havana & Đen"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU Cao Cấp & Tùy Chỉnh Theo Yêu Cầu"
 serviceMode: "Sản xuất gia công & Thiết kế và sản xuất ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

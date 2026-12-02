@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Altın Meşesi & Dimi Desenli Yeşil Karbon Fiber & Düz Desenli Karbon Fiber Mat Tabanca & Ahşap Düz Desenli Karbon Fiber Mat Gümüş"
 materials: "Premium Karbon Fiber ve Titanyum"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) ( Özelleştirme )"
-moq: "200 adet/model"
+moq: "200 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

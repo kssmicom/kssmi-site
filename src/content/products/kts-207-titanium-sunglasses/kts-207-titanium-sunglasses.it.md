@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Gradient-Blue & Gradient-Grey & Gradient-Brown"
 materials: "Titanio Premium"
 serviceMode: "OEM & ODM ( Personalizzazione )"
-moq: "300 pz/modello"
+moq: "300 paia/modello"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

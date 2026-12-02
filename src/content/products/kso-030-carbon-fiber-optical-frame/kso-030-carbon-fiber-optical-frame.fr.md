@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Bois Doré & Fibre de Carbone Vert à Grain de Sergé & Fibre de Carbone Gris Fusil Mat à Grain Plat & Fibre de Carbone Argent Mat à Grain Plat de Bois"
 materials: "Fibre de Carbone Premium et Titane"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "200 pcs/modèle"
+moq: "200 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

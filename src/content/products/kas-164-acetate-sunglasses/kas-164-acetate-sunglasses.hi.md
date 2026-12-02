@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "ग्रेडिएंट ग्रे"
 materials: "प्रीमियम Mazzucchelli, JIMEI, JINYU एसीटेट और कस्टमाइज़ेशन"
 serviceMode: "OEM और ODM ( कस्टमाइज़ेशन )"
-moq: "300 पीस/मॉडल (100 पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

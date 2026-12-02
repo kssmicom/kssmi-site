@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Đen với Bạc Bóng, Havana với Vàng Bóng, Hồng Nude với Vàng Bóng"
 materials: "Axetat Cao Cấp và Kim Loại"
 serviceMode: "OEM & ODM (Tùy chỉnh)"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

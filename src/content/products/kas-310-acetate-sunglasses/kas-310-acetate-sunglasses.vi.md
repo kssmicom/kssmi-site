@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Đen-Xám & Trong suốt mờ & Xám bóng & Đen-Xanh lá"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100 cái mỗi màu)"
+moq: "300 cặp/mẫu (100 cặp mỗi màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

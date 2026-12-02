@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Verde Tartaruga com Bronze Brilhante"
 materials: "Metal Premium"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação ( Personalização )"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

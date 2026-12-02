@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "सिल्वर ब्लैक & कछुआ सिल्वर & डार्क ग्रीन गोल्ड & कछुआ गोल्ड"
 materials: "प्रीमियम टाइटेनियम"
 serviceMode: "OEM & ODM"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

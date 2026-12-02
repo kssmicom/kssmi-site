@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "ブラック & トータスシェル & ブラウン"
 materials: "プレミアムチタン"
 serviceMode: "OEM & ODM ( カスタマイズ対応 )"
-moq: "300 個/モデル"
+moq: "300 本/モデル"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

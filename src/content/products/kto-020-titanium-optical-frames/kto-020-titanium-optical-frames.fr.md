@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Noir & Vert & Rose & Écaille"
 materials: "Titane Premium"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

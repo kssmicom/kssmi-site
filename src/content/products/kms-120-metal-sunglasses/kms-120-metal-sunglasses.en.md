@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Grey & Blue & Brown & Sunrise & Sunset"
 materials: "Premium Metal and Acetate"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model"
+moq: "300 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

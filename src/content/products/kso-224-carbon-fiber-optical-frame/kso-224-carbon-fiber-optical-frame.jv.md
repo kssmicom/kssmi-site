@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Mahogani (Indian Rosewood — Serat Gunung)"
 materials: "Serat Karbon Premium lan Titanium"
 serviceMode: "Produksi Kontrak & Desain lan Produksi ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

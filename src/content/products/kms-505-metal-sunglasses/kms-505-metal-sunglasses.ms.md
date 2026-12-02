@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Gunmetal Parlat dengan Hitam, Emas Muda Kilat dengan Zaitun"
 materials: "Logam Premium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) (Penyesuaian)"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

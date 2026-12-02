@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Гавана & Сиёҳ & Сафед"
 materials: "Премиум Атсетати Mazzucchelli, JIMEI, JINYU & Фармоишсозӣ"
 serviceMode: "Истеҳсоли фармоишӣ / Тарроҳӣ ва Истеҳсол – Фармоишсозӣ"
-moq: "300 ад/модел (100ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

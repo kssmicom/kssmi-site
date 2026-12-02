@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Maun (Hint Gülü — Dağ Deseni)"
 materials: "Premium Karbon Fiber ve Titanyum"
 serviceMode: "OEM & ODM ( Özelleştirme )"
-moq: "200 adet/model"
+moq: "200 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

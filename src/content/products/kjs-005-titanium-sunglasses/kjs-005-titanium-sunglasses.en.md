@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Silver & Brown & Rose-Gold & Green-Gold"
 materials: "Premium Titanium"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

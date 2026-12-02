@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Đồi mồi viền Đỏ rượu vang, Kaki, Xanh olive đậm"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU Cao cấp & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) (Tùy chỉnh theo yêu cầu)"
-moq: "300 cái/mẫu (100cái/Màu)"
+moq: "300 cặp/mẫu (100 cặp/Màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

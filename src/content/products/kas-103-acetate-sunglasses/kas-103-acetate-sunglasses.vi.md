@@ -7,7 +7,7 @@ date: "2026-05-06"
 colors: "Đen & Caro Vàng & Cẩm Thạch Ngọc Trai & Caro Đỏ & Caro Xanh & Caro Đen"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU Cao Cấp & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

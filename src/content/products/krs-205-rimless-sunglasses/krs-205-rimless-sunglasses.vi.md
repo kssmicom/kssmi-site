@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Xanh dương chuyển màu & Tím chuyển màu & Nâu chuyển màu & Xám đậm"
 materials: "Kim loại cao cấp & Chất liệu tùy chỉnh"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM)"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

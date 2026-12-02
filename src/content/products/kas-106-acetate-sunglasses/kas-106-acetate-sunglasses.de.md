@@ -7,7 +7,7 @@ date: "2026-05-06"
 colors: "Grau & Glänzend-Havana & Matt-Havana & Klar & Schwarz & Braun & Grün"
 materials: "Premium-Mazzucchelli, JIMEI, JINYU-Acetat-Acetat & Individualisierung"
 serviceMode: "Auftragsfertigung / Design und Fertigung – Individualisierung"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

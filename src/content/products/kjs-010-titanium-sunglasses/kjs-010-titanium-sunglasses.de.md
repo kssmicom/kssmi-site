@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Farbverlauf Blau & Farbverlauf Lila"
 materials: "Premium-Titan"
 serviceMode: "Auftragsfertigung & Design und Fertigung"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

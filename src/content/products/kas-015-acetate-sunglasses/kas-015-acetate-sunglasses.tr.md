@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Yeşil ile Kaplumbağa, Siyah-Sarı ile Siyah, Yeşil ile Siyah Kaplumbağa, Siyah"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "OEM / ODM Üretim – Özelleştirme"
-moq: "300 adet/model (100adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

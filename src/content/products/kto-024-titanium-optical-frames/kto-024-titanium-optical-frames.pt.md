@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Dourado & Prateado & Tartaruga Prateado & Tartaruga Dourado"
 materials: "Titânio Premium"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação ( Personalização )"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

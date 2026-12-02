@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Rouge & Vert & Noir"
 materials: "Acétate Premium & Titane"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "नीला & हरा & नीलम नीला & गहरा नीला & नारंगी & ग्रे"
 materials: "प्रीमियम टाइटेनियम"
 serviceMode: "OEM & ODM ( कस्टमाइज़ेशन )"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

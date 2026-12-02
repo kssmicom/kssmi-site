@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Grau verlaufend & Braun verlaufend & Blau verlaufend & Grün verlaufend"
 materials: "Premium-Metall & Individuelles Material"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

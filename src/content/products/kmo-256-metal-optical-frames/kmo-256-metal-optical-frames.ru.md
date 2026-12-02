@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Зеленый с глянцевой бронзой & Черный с глянцевым серебром"
 materials: "Премиум Металл"
 serviceMode: "Контрактное производство (OEM) & Проектирование и Производство (ODM)"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

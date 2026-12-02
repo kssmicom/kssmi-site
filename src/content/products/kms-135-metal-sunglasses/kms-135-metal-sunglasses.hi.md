@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "गोल्ड-एक्रू और सिल्वर-ग्रे और गोल्डन-ग्रीन और सिल्वर-ब्लू"
 materials: "प्रीमियम मेटल"
 serviceMode: "OEM और ODM ( कस्टमाइज़ेशन )"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

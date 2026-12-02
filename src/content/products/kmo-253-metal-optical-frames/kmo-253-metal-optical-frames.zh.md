@@ -7,7 +7,7 @@ date: "2026-04-30"
 colors: "撞色设计"
 materials: "优质金属"
 serviceMode: "代工生产 / 设计制造 ( 定制服务 )"
-moq: "300 付/款"
+moq: "300 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

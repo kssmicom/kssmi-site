@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "काला & शैंपेन & कछुआ & जैतून"
 materials: "प्रीमियम Mazzucchelli, JIMEI, JINYU एसीटेट & कस्टमाइज़ेशन"
 serviceMode: "OEM (अनुबंध निर्माण) & ODM (डिजाइन निर्माण)"
-moq: "300 पीस/मॉडल (प्रत्येक रंग 100 पीस)"
+moq: "300 जोड़ी/मॉडल (प्रत्येक रंग 100 जोड़ी)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

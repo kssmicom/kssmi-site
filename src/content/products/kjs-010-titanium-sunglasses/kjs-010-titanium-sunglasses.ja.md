@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "グラデーションブルー & グラデーションパープル"
 materials: "プレミアムチタン"
 serviceMode: "受託製造 & 設計製造"
-moq: "300 個/モデル (各色100個)"
+moq: "300 本/モデル (各色100本)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

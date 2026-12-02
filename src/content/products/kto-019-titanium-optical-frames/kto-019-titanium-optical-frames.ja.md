@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "ブルーシルバー & ゴールデンシルバー & オレンジシルバー"
 materials: "プレミアムチタン"
 serviceMode: "受託製造 & 設計製造 ( カスタマイズ対応 )"
-moq: "300 個/モデル (100個/カラー)"
+moq: "300 本/モデル (100本/カラー)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

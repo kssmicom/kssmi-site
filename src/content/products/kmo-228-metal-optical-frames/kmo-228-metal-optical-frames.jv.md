@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Ireng karo Kencana Mengkilap, Bulus karo Kencana Mengkilap"
 materials: "Asetat Premium lan Logam"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

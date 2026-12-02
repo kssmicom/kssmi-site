@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Siyah & Manda Boynuzu & Kaplumbağa"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "OEM / ODM Üretim – Özelleştirme"
-moq: "300 adet/model (100adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"
 material: "Acetate Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "黑色 & 白色 & 绿色大理石纹 & 蓝色大理石纹 & 黑色大理石纹 & 红宝石色"
 materials: "优质 马祖凯利、集美、金余板材 & 定制服务"
 serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
-moq: "300 付/款 (每色100件)"
+moq: "300 副/款 (每色100副)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

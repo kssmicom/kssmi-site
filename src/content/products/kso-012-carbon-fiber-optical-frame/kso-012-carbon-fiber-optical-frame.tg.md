@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Нахи Карбон & Эбени Сейлон & Булути Сафед & Сапеле"
 materials: "Нахи Карбони Олӣ ва Титан"
 serviceMode: "OEM & ODM ( Фармоишсозӣ )"
-moq: "200 ад/модел"
+moq: "200 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

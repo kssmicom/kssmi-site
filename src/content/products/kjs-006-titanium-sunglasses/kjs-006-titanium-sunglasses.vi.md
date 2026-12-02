@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Xanh Lá-Vàng & Ecru-Vàng & Xanh Dương-Bạc & Nâu-Gunmetal & Khói-Vàng"
 materials: "Titan Cao Cấp"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

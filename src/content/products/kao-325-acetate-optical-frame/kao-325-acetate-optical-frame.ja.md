@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "べっ甲とバーガンディ、カーキ、ソリッドオリーブ"
 materials: "プレミアムMazzucchelli, JIMEI, JINYUアセテート & カスタマイズ対応"
 serviceMode: "受託製造＆設計製造（カスタマイズ対応）"
-moq: "300 個/モデル（100個/色）"
+moq: "300 本/モデル（100本/色）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

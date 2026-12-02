@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Biru & Hijau & Biru Nilam & Biru Tua & Oren & Kelabu"
 materials: "Titanium Premium"
 serviceMode: "Pembuatan OEM & Pembuatan Reka Bentuk ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

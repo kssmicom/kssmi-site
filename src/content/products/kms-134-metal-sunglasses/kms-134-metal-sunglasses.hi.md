@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "चांदी जैसा & हरा & सुनहरा & हल्का सोना"
 materials: "प्रीमियम मेटल"
 serviceMode: "OEM (अनुबंध निर्माण) & ODM (डिजाइन निर्माण) ( कस्टमाइज़ेशन )"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

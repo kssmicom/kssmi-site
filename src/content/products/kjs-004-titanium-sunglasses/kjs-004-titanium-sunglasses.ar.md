@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "سلحفاة"
 materials: "أسيتات فاخر وتيتانيوم"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
-moq: "300 قطعة/نموذج (100قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

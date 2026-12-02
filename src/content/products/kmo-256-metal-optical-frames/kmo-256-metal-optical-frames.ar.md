@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "أخضر مع برونزي لامع & أسود مع فضي لامع"
 materials: "معدن فاخر"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM)"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Púrpura Plata & Púrpura Dorado & Blanco Dorado & Dorado Colorido"
 materials: "Titanio Premium"
 serviceMode: "Fabricación OEM / ODM – Personalización"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

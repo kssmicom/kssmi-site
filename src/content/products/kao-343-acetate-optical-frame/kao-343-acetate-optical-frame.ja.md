@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "ブラック, カーキ, ピンク"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
 serviceMode: "OEM & ODM（カスタマイズ対応）"
-moq: "300 個/モデル (100 個/色)"
+moq: "300 本/モデル (100 本/色)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

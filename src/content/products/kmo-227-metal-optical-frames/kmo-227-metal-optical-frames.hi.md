@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "ग्लॉसी सिल्वर के साथ ब्लैक, ग्लॉसी गोल्ड के साथ हवाना, ग्लॉसी गोल्ड के साथ न्यू드 पिंक"
 materials: "प्रीमियम एसीटेट और मेटल"
 serviceMode: "OEM और ODM (कस्टमाइज़ेशन)"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

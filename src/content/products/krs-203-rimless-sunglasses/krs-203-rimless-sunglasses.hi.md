@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "ग्रेडिएंट-ब्राउन & ग्रेडिएंट-ब्लू & ग्रेडिएंट-ग्रे & टिंट-ग्रे"
 materials: "प्रीमियम मेटल & कस्टमाइज़ मटेरियल"
 serviceMode: "OEM & ODM ( कस्टमाइज़ेशन सेवा )"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Green with Glossy Bronze, Black with Glossy Silver"
 materials: "Premium Metal"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model"
+moq: "300 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

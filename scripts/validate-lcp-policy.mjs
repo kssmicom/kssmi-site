@@ -53,7 +53,7 @@ for (const file of ['src/pages/[slug].astro', 'src/pages/[lang]/[slug].astro']) 
   assert(source.includes('loading="eager"') && source.includes('fetchpriority="high"'), `${file} hero must stay eager/high priority.`);
 }
 
-for (const file of ['src/pages/product/[slug].astro', 'src/pages/[lang]/product/[slug].astro']) {
+for (const file of ['src/components/Product/ProductDetailPage.astro']) {
   const source = read(file);
   assert(source.includes('lcpImage={cover}'), `${file} must preload its main cover.`);
   assert(!source.includes('videoId'), `${file} must not restore the unused product-video branch.`);

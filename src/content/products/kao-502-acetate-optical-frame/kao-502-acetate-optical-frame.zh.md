@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "奶油色 & 玳瑁色 & 黑色 & 白色"
 materials: "优质马祖凯利、集美、金余 板材/醋酸纤维 & 定制"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制 )"
-moq: "300 付/款（每色100件）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

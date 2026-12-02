@@ -7,7 +7,7 @@ date: "2026-05-06"
 colors: "هافانا و بني و أسود و مشجر و Purple-Stripe"
 materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر و خدمة مخصصة"
 serviceMode: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
-moq: "300 قطعة/نموذج (100 قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

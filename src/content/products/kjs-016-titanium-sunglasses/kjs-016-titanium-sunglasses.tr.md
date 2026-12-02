@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Siyah & Mermer & Kırmızı Çizgili"
 materials: "Premium Asetat & Titanyum"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim"
-moq: "300 adet/model (100adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

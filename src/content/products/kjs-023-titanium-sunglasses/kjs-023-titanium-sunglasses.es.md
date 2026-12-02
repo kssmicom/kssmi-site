@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Dorado & Plateado"
 materials: "Titanio Premium"
 serviceMode: "Fabricación por Cuenta de Terceros & Diseño y Fabricación ( Personalización )"
-moq: "300 uds/modelo (100uds/Color)"
+moq: "300 pares/modelo (100 pares/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

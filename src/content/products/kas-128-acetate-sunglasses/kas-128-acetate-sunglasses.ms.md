@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Hitam & Putih & Marmar Hijau & Marmar Biru & Marmar Hitam & Delima"
 materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU & Penyesuaian"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model (100unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

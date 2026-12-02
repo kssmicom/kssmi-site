@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Нахи карбон & Обунуси Сейлон & Булути сафед & Сапеле"
 materials: "Нахи карбонии олӣ ва Титан"
 serviceMode: "Истеҳсоли шартномавӣ & Тарроҳӣ ва Истеҳсол ( Фармоишсозӣ )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

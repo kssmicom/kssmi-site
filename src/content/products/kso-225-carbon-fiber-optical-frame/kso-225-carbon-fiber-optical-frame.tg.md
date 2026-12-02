@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Маҳогонӣ (Розвуди ҳиндӣ — Текстураи кӯҳӣ)"
 materials: "Нахи карбони олӣ ва Титан"
 serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM) ( Фармоишсозӣ )"
-moq: "200 ад/модел"
+moq: "200 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

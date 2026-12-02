@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Preto & Tartaruga & Creme & Azul"
 materials: "Acetato Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalização"
 serviceMode: "Fabricação OEM / ODM – Personalização"
-moq: "300 pçs/modelo (100pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

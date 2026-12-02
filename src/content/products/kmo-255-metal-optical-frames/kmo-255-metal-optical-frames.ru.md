@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Фиолетовый с Глянцевым Золотом"
 materials: "Премиум Металл"
 serviceMode: "Контрактное производство / Производство по ODM ( Индивидуальный заказ )"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

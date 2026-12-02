@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "أسود & زهري & أزرق خام & أصفر & سلحفاة قطبية & سلحفاة سماوية & سلحفاة حمراء"
 materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر & خدمة مخصصة"
 serviceMode: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

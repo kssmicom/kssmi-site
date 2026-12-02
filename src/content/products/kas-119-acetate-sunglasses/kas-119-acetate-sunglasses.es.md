@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Negro & Floral & Azul Crudo & Amarillo & Tortuga Polar & Tortuga Cian & Tortuga Roja"
 materials: "Acetato Mazzucchelli, JIMEI, JINYU Premium & Personalización"
 serviceMode: "Fabricación OEM / ODM – Personalización"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

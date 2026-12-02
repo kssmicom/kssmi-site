@@ -7,7 +7,7 @@ date: "2026-04-30"
 colors: "Renk Bloklama"
 materials: "Premium Metal"
 serviceMode: "OEM & ODM ( Özelleştirme )"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

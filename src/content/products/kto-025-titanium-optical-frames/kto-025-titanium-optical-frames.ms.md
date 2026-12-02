@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Keemasan & Keperakan & Kura-kura Perak & Kura-kura Emas"
 materials: "Titanium Premium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

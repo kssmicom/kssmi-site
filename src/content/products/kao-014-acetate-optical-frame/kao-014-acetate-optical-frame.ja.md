@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "レッド & オレンジ & クリア & イエロー"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
 serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
-moq: "300 個/モデル (100個/カラー)"
+moq: "300 本/モデル (100本/カラー)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
@@ -27,6 +27,8 @@ acetateFeature: "軽量 & 耐久性 & 鮮やか"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-014-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-014-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b08a8d9ca7fc01846f/main.mp4"
+videoPoster: "/media/products/kao-014-acetate-optical-frame/kao-014-video-32dfb020-poster.webp"
 gallery:
   - "/media/products/kao-014-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-014-2.webp"
   - "/media/products/kao-014-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-014-3.webp"

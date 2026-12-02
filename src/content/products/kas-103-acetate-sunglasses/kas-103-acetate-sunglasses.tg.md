@@ -7,7 +7,7 @@ date: "2026-05-06"
 colors: "Сиёҳ & Шабакаи зард & Мармари марворид & Шабакаи сурх & Шабакаи кабуд & Шабакаи сиёҳ"
 materials: "Premium Атсетати Mazzucchelli, JIMEI, JINYU & Фармоишсозӣ"
 serviceMode: "Истеҳсоли фармоишӣ / Тарроҳӣ ва Истеҳсол – Фармоишсозӣ"
-moq: "300 ад/модел (100 ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

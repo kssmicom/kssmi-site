@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Schwarz mit Schwarz, Havana mit Braun, Schildpatt mit Schwarz"
 materials: "Premium Acetat Mazzucchelli, JIMEI, JINYU & Individualisierung"
 serviceMode: "Auftragsfertigung OEM & ODM (Individualisierung)"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

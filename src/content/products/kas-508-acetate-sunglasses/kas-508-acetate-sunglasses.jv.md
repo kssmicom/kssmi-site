@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Ireng karo Ireng, Havana karo Ireng, Bulus Putih karo Coklat"
 materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
 serviceMode: "Produksi Kontrak OEM & Desain lan Produksi ODM ( Kustomisasi )"
-moq: "300 pcs/model (100 pcs/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

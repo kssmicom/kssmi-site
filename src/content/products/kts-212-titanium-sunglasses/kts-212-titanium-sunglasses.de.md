@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Schwarz & Rauchgrau"
 materials: "Premium-Titan"
 serviceMode: "OEM & ODM ( Individualisierung )"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

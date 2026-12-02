@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "黑色配亮金色, 玳瑁配亮金色"
 materials: "优质醋酸纤维和金属"
 serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
-moq: "300 付/款"
+moq: "300 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

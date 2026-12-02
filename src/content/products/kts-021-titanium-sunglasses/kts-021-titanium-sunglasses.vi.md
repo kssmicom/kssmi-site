@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Bạc Đen & Vàng Đồi Mồi & Xanh Dương Gradient Đồi Mồi & Vàng Xanh Lá Đậm"
 materials: "Titanium Cao Cấp"
 serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

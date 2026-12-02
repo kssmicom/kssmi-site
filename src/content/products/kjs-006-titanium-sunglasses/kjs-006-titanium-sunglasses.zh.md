@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "绿金 & 浅褐色金 & 蓝银 & 棕枪色 & 烟金"
 materials: "优质钛金属"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制服务 )"
-moq: "300 付/款 (100付/色)"
+moq: "300 副/款 (100副/色)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

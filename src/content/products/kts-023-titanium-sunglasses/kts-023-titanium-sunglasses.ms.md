@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Perak Hitam & Perak Kura-kura & Emas Hijau Gelap & Emas Kura-kura"
 materials: "Titanium Premium"
 serviceMode: "OEM & ODM"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

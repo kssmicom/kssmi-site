@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Ungu karo Emas Gilap"
 materials: "Logam Premium"
 serviceMode: "Produksi Kontrak / Desain lan Produksi ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

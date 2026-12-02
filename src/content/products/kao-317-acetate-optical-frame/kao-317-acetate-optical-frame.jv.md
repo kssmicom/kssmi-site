@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Ireng & Havana & Abrit & Klabu Tembus Pandhang & Lorek Coklat & Ijo Neon"
 materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "300 pcs/model (100 pcs/werna)"
+moq: "300 pasang/model (100 pasang/werna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Naranja & Tortuga & Púrpura & Verde"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalización"
 serviceMode: "Fabricación OEM / ODM – Personalización"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
@@ -27,6 +27,8 @@ acetateFeature: "Ligero & Duradero & Vibrante"
 
 # ─────────────────────────────────────────────────────
 cover: "/media/products/kao-002-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-002-1.webp"
+videoUrl: "https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b08a8d9ca7fc018473/main.mp4"
+videoPoster: "/media/products/kao-002-acetate-optical-frame/kao-002-video-bec0b07f-poster.webp"
 gallery:
   - "/media/products/kao-002-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-002-2.webp"
   - "/media/products/kao-002-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-002-3.webp"

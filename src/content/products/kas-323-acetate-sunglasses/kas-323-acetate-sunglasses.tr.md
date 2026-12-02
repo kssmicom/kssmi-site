@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Siyah & Kırmızı & Havana & Neon Yeşil"
 materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) (Özelleştirme)"
-moq: "300 adet/model (renk başına 100 adet)"
+moq: "300 çift/model (renk başına 100 çift)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

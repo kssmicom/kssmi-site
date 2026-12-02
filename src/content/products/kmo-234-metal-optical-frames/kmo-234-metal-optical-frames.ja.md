@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "セミマットブラック & セミマットガンメタル"
 materials: "プレミアムメタル"
 serviceMode: "受託製造 (OEM) & 設計製造 (ODM) (カスタマイズ対応)"
-moq: "300 個/モデル (100 個/カラー)"
+moq: "300 本/モデル (100 本/カラー)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

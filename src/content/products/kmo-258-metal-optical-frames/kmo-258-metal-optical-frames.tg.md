@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Кабуди кӯлӣ бо Тиллои равшан, Шампани дурахшон бо Тири якранг"
 materials: "Металли олӣ"
 serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM)"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "नियॉन-ग्रीन & ब्राउन-स्ट्राइप & पारभासी-ग्रे & रेड & हवाना & ब्लैक"
 materials: "प्रीमियम Mazzucchelli, JIMEI, JINYU एसीटेट & कस्टमाइज़ेशन"
 serviceMode: "OEM & ODM ( कस्टमाइज़ेशन )"
-moq: "300 पीस/मॉडल (100पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-05"
 colors: "Clear & Black & Solid-Black & Solid-Blue & Solid-Gray & Solid-Purple & Cyan-Dot Blue-Dot & Honey & Green & Gradient-Red & Dark-Blue & Light-Blue & Mette-Grey & Havana & Clear-Grey & Panda"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Acetate & Customization"
 serviceMode: "OEM & ODM ( Customization )"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "木纹金 & 斜纹绿碳纤维 & 平纹碳纤维哑枪色 & 木纹平纹碳纤维哑银"
 materials: "优质碳纤维与钛金属"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制服务 )"
-moq: "200 付/款"
+moq: "200 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

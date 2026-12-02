@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Оливии якранг, Гулобии якранг, Тӯшак"
 materials: "Атсетати олии Mazzucchelli, JIMEI, JINYU & Фармоишсозӣ"
 serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM) (Фармоишсозӣ)"
-moq: "300 айнак/модел (100 айнак/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "ブラック"
 materials: "プレミアムカーボンファイバーおよびチタン"
 serviceMode: "OEM製造 / ODM設計製造 ( カスタマイズ対応 )"
-moq: "200 個/モデル"
+moq: "200 本/モデル"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

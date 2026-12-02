@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Tartaruga con Verde, Nero con Nero-Giallo, Nero Tartaruga con Verde, Nero"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalizzazione"
 serviceMode: "Produzione OEM / ODM – Personalizzazione"
-moq: "300 pz/modello (100pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

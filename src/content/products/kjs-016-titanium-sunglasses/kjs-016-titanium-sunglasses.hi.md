@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "काला & मार्बल & लाल धारीदार"
 materials: "प्रीमियम एसीटेट & टाइटेनियम"
 serviceMode: "OEM (अनुबंध निर्माण) & ODM (डिजाइन निर्माण)"
-moq: "300 पीस/मॉडल (100पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

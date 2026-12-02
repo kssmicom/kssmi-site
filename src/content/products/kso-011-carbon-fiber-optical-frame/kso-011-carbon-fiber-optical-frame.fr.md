@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Fibre de Carbone & Ébène de Ceylan & Chêne Blanc & Sapele"
 materials: "Fibre de Carbone Premium et Titane"
 serviceMode: "OEM & ODM ( Personnalisation )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

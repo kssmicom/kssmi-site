@@ -64,6 +64,8 @@ export const CONFIRMED_MACHINE_FIELDS = Object.freeze([
   'series',
   'customizable',
   'featured',
+  'videoUrl',
+  'videoPoster',
 ]);
 
 export const MEDIA_SEQUENCE_FIELDS = Object.freeze(['cover', 'gallery']);

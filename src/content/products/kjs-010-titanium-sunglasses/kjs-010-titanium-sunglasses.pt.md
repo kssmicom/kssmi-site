@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Azul Degradê & Roxo Degradê"
 materials: "Titânio Premium"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

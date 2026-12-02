@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Parlak Bronz ile Kaplumbağa Yeşili"
 materials: "Premium Metal"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim ( Özelleştirme )"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

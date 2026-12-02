@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "纯黑色 & 琥珀色 & 深玳瑁色 & 红橙色"
 materials: "优质 马祖凯利、集美、金余板材 & 定制服务"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制 )"
-moq: "300 付/款（每色100件）"
+moq: "300 副/款（每色100副）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

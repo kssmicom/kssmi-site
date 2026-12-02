@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Silbern-Grün & Silbern-Violett & Silbern-Blau & Golden-Braun & Golden-Grau"
 materials: "Premium-Metall"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Kayu Kencana & Serat Karbon Ijo Corak Twill & Serat Karbon Gun Matt Corak Plain & Serat Karbon Selaka Matt Corak Plain Kayu"
 materials: "Serat Karbon Premium lan Titanium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Preto, Azul"
 materials: "Acetato Mazzucchelli, JIMEI, JINYU Premium & Personalização"
 serviceMode: "Fabricação OEM & ODM (Personalização)"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

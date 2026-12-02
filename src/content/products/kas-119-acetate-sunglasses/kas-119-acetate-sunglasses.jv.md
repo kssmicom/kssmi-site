@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Ireng & Kembang & Biru Mentah & Kuning & Bulus Kutub & Bulus Sian & Bulus Abrit"
 materials: "Asetat Mazzucchelli, JIMEI, JINYU Premium & Kustomisasi"
 serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

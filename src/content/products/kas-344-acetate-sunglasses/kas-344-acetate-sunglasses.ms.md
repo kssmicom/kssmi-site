@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Hitam Padu & Kura-kura Amber & Kura-kura Gelap & Jingga Kemerahan"
 materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
 serviceMode: "Pembuatan OEM (Kontrak) & Pembuatan ODM (Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model (100 unit setiap warna)"
+moq: "300 pasang/model (100 pasang setiap warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

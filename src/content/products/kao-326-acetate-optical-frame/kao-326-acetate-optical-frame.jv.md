@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Ireng, Penyu, Teal karo Havana"
 materials: "Asetat Mazzucchelli, JIMEI, JINYU Premium & Kustomisasi"
 serviceMode: "OEM & ODM (Kustomisasi)"
-moq: "300 pcs/model (100pcs/Werna)"
+moq: "300 pasang/model (100 pasang/Werna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

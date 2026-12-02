@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Silbern & Gunmetal"
 materials: "Premium-Titan"
 serviceMode: "Auftragsfertigung & Design und Fertigung"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

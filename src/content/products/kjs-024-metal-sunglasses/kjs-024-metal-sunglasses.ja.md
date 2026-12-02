@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "シルバー & ゴールド & ブラック"
 materials: "プレミアムメタル"
 serviceMode: "受託製造 & 設計製造"
-moq: "300 個/モデル (100 個/色)"
+moq: "300 本/モデル (100 本/色)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

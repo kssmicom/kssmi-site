@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Dourado & Prateado"
 materials: "Titânio Premium"
 serviceMode: "Fabricação OEM & ODM (Personalização)"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

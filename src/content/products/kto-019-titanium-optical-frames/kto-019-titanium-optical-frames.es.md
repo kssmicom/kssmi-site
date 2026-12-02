@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Azul Plateado & Dorado Plateado & Naranja Plateado"
 materials: "Titanio Premium"
 serviceMode: "Fabricación por Cuenta de Terceros & Diseño y Fabricación ( Personalización )"
-moq: "300 uds/modelo (100 uds/color)"
+moq: "300 pares/modelo (100 pares/color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

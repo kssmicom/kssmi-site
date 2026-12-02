@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Selaka Ireng & Bulus Selaka & Kencana Ijo Peteng & Bulus Kencana"
 materials: "Premium Titanium"
 serviceMode: "Produksi Kontrak & Desain lan Produksi"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

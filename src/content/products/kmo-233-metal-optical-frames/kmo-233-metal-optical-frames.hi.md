@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "ग्लॉसी गोल्ड के साथ ब्लैक, ग्लॉसी गोल्ड के साथ कछुआ"
 materials: "प्रीमियम एसीटेट और मेटल (Mazzucchelli, JIMEI, JINYU एसीटेट)"
 serviceMode: "OEM और ODM (कस्टमाइज़ेशन)"
-moq: "300 पीस/मॉडल (100 पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Hitam dengan Madu, Biru Jernih dengan Kura-kura, Jalur Coklat dengan Biru"
 materials: "Asetat Mazzucchelli, JIMEI, JINYU Premium & Penyesuaian"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

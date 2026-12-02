@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Silberschwarz & Schildpatt Silber & Dunkelgrünes Gold & Schildpatt Gold"
 materials: "Premium-Titan"
 serviceMode: "OEM & ODM"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

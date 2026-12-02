@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Kencana & Selaka & Bulus Selaka & Bulus Kencana"
 materials: "Titanium Premium"
 serviceMode: "Produksi Kontrak & Desain lan Produksi ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

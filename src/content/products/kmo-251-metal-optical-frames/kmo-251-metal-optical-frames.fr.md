@@ -7,7 +7,7 @@ date: "2026-04-20"
 colors: "Color-Blocking"
 materials: "Métal Premium"
 serviceMode: "Fabrication OEM & ODM Personnalisée"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -6,7 +6,7 @@ date: "2026-05-20"
 colors: "Nero & Tartaruga & Rosso"
 materials: "Acetato Premium e Titanio"
 serviceMode: "Produzione OEM / ODM – Personalizzazione"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 productType: "Sunglasses"
 material: "Titanium Sunglasses"

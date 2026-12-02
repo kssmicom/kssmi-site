@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Đen, Khaki, Hồng Trong Suốt"
 materials: "Axetat cao cấp Mazzucchelli, JIMEI, JINYU & Tùy Chỉnh"
 serviceMode: "Sản xuất gia công & Thiết kế sản xuất (Dịch vụ tùy chỉnh)"
-moq: "300 chiếc/mẫu (100 chiếc/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Abu-abu Gradasi & Coklat Gradasi & Biru Gradasi & Ijo Gradasi"
 materials: "Logam Premium & Bahan Kustom"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

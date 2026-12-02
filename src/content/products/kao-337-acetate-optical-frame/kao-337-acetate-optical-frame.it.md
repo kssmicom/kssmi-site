@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Nero con Miele, Blu Trasparente con Tartaruga, Marrone Striato con Blu, Champagne con Marrone"
 materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalizzazione"
 serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM)"
-moq: "300 pz/modello (100 pz/colore)"
+moq: "300 paia/modello (100 paia/colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

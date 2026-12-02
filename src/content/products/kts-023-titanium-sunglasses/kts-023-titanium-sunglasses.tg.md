@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Нуқрагини сиёҳ & Тӯшаки нуқрагин & Тиллои сабзи тира & Тӯшаки тиллоӣ"
 materials: "Титани олӣ"
 serviceMode: "OEM & ODM"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

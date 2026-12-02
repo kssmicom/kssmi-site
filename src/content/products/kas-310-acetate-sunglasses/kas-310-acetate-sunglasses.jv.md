@@ -7,7 +7,7 @@ date: "2026-05-12"
 colors: "Ireng-Klawu & Bening-Matte & Klawu-Gilap & Ireng-Ijo"
 materials: "Asetat Mazzucchelli, JIMEI, JINYU Premium & Kustomisasi"
 serviceMode: "OEM & ODM ( Kustomisasi )"
-moq: "300 pcs/model (100pcs saben warna)"
+moq: "300 pasang/model (100 pasang saben warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

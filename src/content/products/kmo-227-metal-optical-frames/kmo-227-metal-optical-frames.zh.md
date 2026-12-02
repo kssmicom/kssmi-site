@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "黑色与亮银色, 哈瓦那色与亮金色, 裸粉色与亮金色"
 materials: "优质板材与金属"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM) (定制服务)"
-moq: "300 付/款"
+moq: "300 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

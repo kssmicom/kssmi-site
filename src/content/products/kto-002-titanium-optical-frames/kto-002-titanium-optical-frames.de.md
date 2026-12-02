@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Kupfer, Blau"
 materials: "Premium-Titan"
 serviceMode: "Auftragsfertigung & Design und Fertigung ( Individualisierung )"
-moq: "300 Stk/Modell"
+moq: "300 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

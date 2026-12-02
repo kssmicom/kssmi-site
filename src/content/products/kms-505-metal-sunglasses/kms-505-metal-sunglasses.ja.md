@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "艶ありガンメタル＆ブラック, 艶ありライトゴールド＆オリーブ"
 materials: "プレミアムメタル"
 serviceMode: "受託製造 (OEM) & 設計製造 (ODM) (カスタマイズ対応)"
-moq: "300 個/モデル"
+moq: "300 本/モデル"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

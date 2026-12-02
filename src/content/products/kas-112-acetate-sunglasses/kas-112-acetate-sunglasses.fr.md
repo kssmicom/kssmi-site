@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Noir & Noir Solide & Havane & Rouge Bonbon & Écaille Rose & Blanc Crème"
 materials: "Premium Acétate Mazzucchelli, JIMEI, JINYU & Personnalisation"
 serviceMode: "Fabrication OEM / ODM – Personnalisation"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

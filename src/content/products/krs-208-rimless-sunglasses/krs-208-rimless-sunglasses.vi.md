@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Xanh lá gradient & Tím gradient & Nâu gradient & Xám gradient"
 materials: "Kim loại cao cấp & Chất liệu tùy chỉnh"
 serviceMode: "Sản xuất OEM & Thiết kế sản xuất ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

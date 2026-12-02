@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Сиёҳ, Гавана, Хокистарии шаффоф"
 materials: "Атсетати олии Mazzucchelli, JIMEI, JINYU & фармоишсозӣ"
 serviceMode: "OEM & ODM (Фармоишсозӣ)"
-moq: "300 ад/модел (100 ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

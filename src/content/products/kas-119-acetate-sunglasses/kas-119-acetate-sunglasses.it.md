@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Nero & Floreale & Blu Grezzo & Giallo & Tartaruga Polare & Tartaruga Ciano & Tartaruga Rossa"
 materials: "Acetato Mazzucchelli, JIMEI, JINYU Premium & Personalizzazione"
 serviceMode: "Produzione OEM / ODM – Personalizzazione"
-moq: "300 PCS/Model (100PCS/Color)"
+moq: "300 Pair/Model (100 Pair/Color)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

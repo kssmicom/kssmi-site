@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "黑色配蜜糖色, 透明蓝配玳瑁色, 棕色条纹配蓝色, 香槟色配棕色"
 materials: "优质马祖凯利、集美、金余 板材/醋酸纤维 & 定制服务"
 serviceMode: "代工生产 (OEM) & 设计制造 (ODM)"
-moq: "300 付/款 (每色100付)"
+moq: "300 副/款 (每色100副)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

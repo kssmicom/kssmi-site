@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "碳纤维 & 锡兰乌木 & 白橡木 & 沙比利"
 materials: "优质碳纤维和钛金属"
 serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

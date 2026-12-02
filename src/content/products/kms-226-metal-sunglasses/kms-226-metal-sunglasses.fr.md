@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Noir Brillant avec Vert & Gunmetal Brillant avec Gris Dégradé & Or Brillant avec Marron Dégradé"
 materials: "Métal Premium"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) – Personnalisation"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Noir avec Or Brillant, Écaille avec Or Brillant"
 materials: "Acétate Premium et Métal (Acétate Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "OEM & ODM ( Personnalisation )"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Bleu mer profonde & Or vert foncé & Argent écaille & Noir argent"
 materials: "Titane Premium"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

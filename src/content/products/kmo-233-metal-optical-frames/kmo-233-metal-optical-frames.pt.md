@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Preto com Ouro Brilhante, Tartaruga com Ouro Brilhante"
 materials: "Acetato Premium e Metal (Acetato Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "OEM & ODM ( Personalização )"
-moq: "300 pçs/modelo (100 pçs/cor)"
+moq: "300 pares/modelo (100 pares/cor)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

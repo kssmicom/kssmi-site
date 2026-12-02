@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Dorato & Argentato"
 materials: "Titanio Premium"
 serviceMode: "OEM & ODM ( Personalizzazione )"
-moq: "300 pz/modello (100pz/Colore)"
+moq: "300 paia/modello (100 paia/Colore)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

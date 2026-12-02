@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Đen & Cẩm thạch & Sọc Đỏ"
 materials: "Axetat Cao cấp & Titan"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM)"
-moq: "300 cái/mẫu (100cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

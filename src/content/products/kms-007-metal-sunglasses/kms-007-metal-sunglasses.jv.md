@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Ireng & Rose & Abrit-Bulus & Havana & Putih"
 materials: "Logam Premium lan Asetat"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) (Kustomisasi)"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

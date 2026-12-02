@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Noir & Marbre & Rayure Rouge"
 materials: "Acétate Premium & Titane"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication"
-moq: "300 pcs/modèle (100pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

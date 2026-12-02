@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Черный & Черепаховый & Шоколадный & Кремовый"
 materials: "Премиум Mazzucchelli, JIMEI, JINYU Ацетат & Индивидуальный заказ"
 serviceMode: "OEM & ODM ( Индивидуальный заказ )"
-moq: "300 шт/модель (100 шт/цвет)"
+moq: "300 пар/модель (100 пар/цвет)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

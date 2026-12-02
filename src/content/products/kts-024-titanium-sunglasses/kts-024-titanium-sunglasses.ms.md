@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Biru laut dalam & Emas hijau gelap & Perak tempurung kura-kura & Hitam perak"
 materials: "Titanium Premium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

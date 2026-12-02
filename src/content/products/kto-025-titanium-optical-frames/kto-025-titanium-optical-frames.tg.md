@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Тиллоӣ & Нуқрагин & Тӯшак Нуқра & Тӯшак Тилло"
 materials: "Титани Олӣ"
 serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM) ( Фармоишсозӣ )"
-moq: "300 ад/модел"
+moq: "300 ҷуфт/модел"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

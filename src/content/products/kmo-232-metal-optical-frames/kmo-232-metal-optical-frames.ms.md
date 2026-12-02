@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Hitam dengan Keperakan Berkilat, Kura-kura dengan Keemasan Berkilat, Merah Jambu Nude dengan Keemasan Berkilat"
 materials: "Logam Premium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

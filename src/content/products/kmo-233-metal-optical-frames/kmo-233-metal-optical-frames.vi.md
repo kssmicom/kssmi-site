@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Đen với Vàng bóng, Đồi mồi với Vàng bóng"
 materials: "Axetat cao cấp và Kim loại (Axetat Mazzucchelli, JIMEI, JINYU)"
 serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

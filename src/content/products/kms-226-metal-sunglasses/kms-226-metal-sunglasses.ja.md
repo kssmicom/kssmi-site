@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "光沢ブラック×グリーン & 光沢ガンメタル×グラデーショングレー & 光沢ゴールド×グラデーションブラウン"
 materials: "プレミアムメタル"
 serviceMode: "OEM製造 & ODM設計製造 カスタマイズ対応"
-moq: "300 個/モデル（各色100個）"
+moq: "300 本/モデル（各色100本）"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Градиентный Серый"
 materials: "Премиальный ацетат Mazzucchelli, JIMEI, JINYU и Индивидуальный заказ"
 serviceMode: "Контрактное производство и Проектирование и Производство ( Индивидуальный заказ )"
-moq: "300 шт/модель (100 шт/цвет)"
+moq: "300 пар/модель (100 пар/цвет)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

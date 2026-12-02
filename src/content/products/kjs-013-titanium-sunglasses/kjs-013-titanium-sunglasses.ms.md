@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Keemasan & Biru"
 materials: "Titanium"
 serviceMode: "Pembuatan OEM / ODM ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

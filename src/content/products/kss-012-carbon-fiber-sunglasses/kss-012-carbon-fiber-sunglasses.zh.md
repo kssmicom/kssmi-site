@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "碳纤维原色（哑光黑、亮光黑、彩色织纹、锻造碳）"
 materials: "优质碳纤维"
 serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
-moq: "200 付/款"
+moq: "200 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

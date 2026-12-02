@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Schwarz & Schildpatt & Rot"
 materials: "Premium Acetat und Titan"
 serviceMode: "Auftragsfertigung / Design und Fertigung – Individualisierung"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

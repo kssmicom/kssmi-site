@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Углеволокно-Эбеновое дерево & Белый дуб & Сапеле & Эбеновое дерево"
 materials: "Углеволокно премиум-класса"
 serviceMode: "OEM & ODM ( Индивидуальный заказ )"
-moq: "200 шт/модель"
+moq: "200 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

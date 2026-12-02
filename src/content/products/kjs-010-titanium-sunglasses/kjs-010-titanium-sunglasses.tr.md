@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Gradyan Mavi & Gradyan Mor"
 materials: "Premium Titanyum"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim"
-moq: "300 adet/model (her renk için 100 adet)"
+moq: "300 çift/model (her renk için 100 çift)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

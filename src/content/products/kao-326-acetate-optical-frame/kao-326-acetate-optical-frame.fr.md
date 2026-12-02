@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Noir, Écaille, Sarcelle avec Havane"
 materials: "Acétate Mazzucchelli, JIMEI, JINYU Premium & Personnalisation"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication (Personnalisation)"
-moq: "300 pcs/modèle (100pcs/Couleur)"
+moq: "300 paires/modèle (100 paires/Couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

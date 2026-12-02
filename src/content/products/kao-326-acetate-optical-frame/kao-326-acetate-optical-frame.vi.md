@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Đen, Đồi mồi, Xanh mòng két phối Havana"
 materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất gia công & Thiết kế và sản xuất (Tùy chỉnh theo yêu cầu)"
-moq: "300 cái/mẫu (100cái/Màu)"
+moq: "300 cặp/mẫu (100 cặp/Màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

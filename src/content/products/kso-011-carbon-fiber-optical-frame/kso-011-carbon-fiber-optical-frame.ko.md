@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "탄소 섬유 & 실론 에보니 & 화이트 오크 & 사펠레"
 materials: "프리미엄 탄소 섬유 및 티타늄"
 serviceMode: "OEM & ODM ( 맞춤 서비스 )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Mahogani (Indian Rosewood — Mountain Grain)"
 materials: "Gentian Karbon Premium dan Titanium"
 serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
-moq: "200 unit/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Vàng đỏ & Vàng cam & Bạc đỏ & Bạc trắng"
 materials: "Titan cao cấp"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100 cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

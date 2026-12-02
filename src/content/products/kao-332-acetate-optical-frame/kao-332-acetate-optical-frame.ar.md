@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "أسود مع شفاف، أزرق مع خط بني، شمبانيا مع بني"
 materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخرة & خدمة مخصصة"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) (خدمة مخصصة)"
-moq: "300 قطعة/نموذج (100 قطعة/لون)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

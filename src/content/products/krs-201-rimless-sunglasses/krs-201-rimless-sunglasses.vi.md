@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Xám khói & Nâu trà & Xanh dương & Xanh lá (Gradients)"
 materials: "Kim loại cao cấp & Chất liệu tùy chỉnh"
 serviceMode: "Sản xuất gia công & Thiết kế sản xuất ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu"
+moq: "300 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

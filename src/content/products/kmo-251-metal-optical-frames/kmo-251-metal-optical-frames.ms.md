@@ -7,7 +7,7 @@ date: "2026-04-20"
 colors: "Sekatan Warna"
 materials: "Logam Premium"
 serviceMode: "Pembuatan OEM & ODM Tersuai"
-moq: "300 unit/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

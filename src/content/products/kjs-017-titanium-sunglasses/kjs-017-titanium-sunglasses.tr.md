@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Kurşuni & Özelleştirme"
 materials: "Premium Titanyum"
 serviceMode: "OEM / ODM Üretim – Özelleştirme"
-moq: "300 adet/model (100 adet/renk)"
+moq: "300 çift/model (100 çift/renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

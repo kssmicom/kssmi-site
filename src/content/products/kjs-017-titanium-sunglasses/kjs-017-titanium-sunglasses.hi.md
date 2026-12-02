@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "गनमेटल & कस्टमाइज़ेशन"
 materials: "प्रीमियम टाइटेनियम"
 serviceMode: "OEM / ODM निर्माण – कस्टमाइज़ेशन सेवा"
-moq: "300 पीस/मॉडल (100 पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

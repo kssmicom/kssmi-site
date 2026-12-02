@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Siyah ile Parlak Silah Metali, Altın+Zeytin Yeşili ile Parlak Açık Renk"
 materials: "Premium Metal"
 serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) (Özelleştirme)"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

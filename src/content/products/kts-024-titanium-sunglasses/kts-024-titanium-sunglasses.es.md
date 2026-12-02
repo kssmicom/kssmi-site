@@ -7,7 +7,7 @@ date: "2026-04-07"
 colors: "Azul mar profundo & Oro verde oscuro & Plata carey & Negro plata"
 materials: "Titanio Premium"
 serviceMode: "Fabricación por Cuenta de Terceros & Diseño y Fabricación ( Personalización )"
-moq: "300 uds/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

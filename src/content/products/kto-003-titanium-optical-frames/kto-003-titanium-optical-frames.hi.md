@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "सुनहरा & चांदी जैसा"
 materials: "प्रीमियम टाइटेनियम"
 serviceMode: "OEM / ODM निर्माण – कस्टमाइज़ेशन सेवा"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

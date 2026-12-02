@@ -7,7 +7,7 @@ date: "2026-05-21"
 colors: "Schwarz & Marmor & Roter Streifen"
 materials: "Premium-Acetat & Titan"
 serviceMode: "Auftragsfertigung & Design und Fertigung"
-moq: "300 Stk/Modell (100Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "Gunmetal Berkilat dengan Hitam, Emas Mawar Berkilat dengan Kerang, Emas Terang Berkilat dengan bingkai Zaitun"
 materials: "Logam Premium"
 serviceMode: "Pengilang Peralatan Asal (OEM) & Pengilang Reka Bentuk Asal (ODM) (Penyesuaian)"
-moq: "300 pcs/model"
+moq: "300 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

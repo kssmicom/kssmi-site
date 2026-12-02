@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "ブラック & バッファローホーン & トータスシェル"
 materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート ＆ カスタマイズ対応"
 serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
-moq: "300 個/モデル（各色100個）"
+moq: "300 本/モデル（各色100本）"
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"
 material: "Acetate Sunglasses"

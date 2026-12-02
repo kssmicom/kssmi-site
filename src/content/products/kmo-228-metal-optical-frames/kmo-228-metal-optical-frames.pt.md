@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Preto com Dourado Brilhante, Tartaruga com Dourado Brilhante"
 materials: "Acetato Premium e Metal"
 serviceMode: "Fabricação por Encomenda & Design e Fabricação ( Personalização )"
-moq: "300 pçs/modelo"
+moq: "300 pares/modelo"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

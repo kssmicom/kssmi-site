@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "हरे रंग के साथ कछुआ, पीले रंग के साथ काला, ग्रेडिएंट ग्रे के साथ ब्लैक कछुआ"
 materials: "प्रीमियम Mazzucchelli, JIMEI, JINYU एसीटेट और कस्टमाइज़ेशन"
 serviceMode: "OEM / ODM निर्माण – कस्टमाइज़ेशन सेवा"
-moq: "300 पीस/मॉडल (100 पीस/रंग)"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

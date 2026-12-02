@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Черный с Черным, Havana с Коричневым, Черепаховый с Черным"
 materials: "Премиум Ацетат Mazzucchelli, JIMEI, JINYU & Индивидуальный заказ"
 serviceMode: "Контрактное производство OEM & ODM (Индивидуальный заказ)"
-moq: "300 шт/модель (100 шт/цвет)"
+moq: "300 пар/модель (100 пар/цвет)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

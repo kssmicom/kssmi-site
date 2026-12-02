@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Gỗ gụ (Gỗ hồng đào Ấn Độ — Vân núi)"
 materials: "Sợi Carbon cao cấp và Titan"
 serviceMode: "Sản xuất gia công & Thiết kế sản xuất ( Tùy chỉnh theo yêu cầu )"
-moq: "200 cái/mẫu"
+moq: "200 cặp/mẫu"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

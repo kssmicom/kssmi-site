@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Krem ile Yeşil Çiçekli, Kahverengi ile Siyah Kaplumbağa"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "OEM & ODM ( Özelleştirme )"
-moq: "300 adet/model (renk başına 100 adet)"
+moq: "300 çift/model (renk başına 100 çift)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

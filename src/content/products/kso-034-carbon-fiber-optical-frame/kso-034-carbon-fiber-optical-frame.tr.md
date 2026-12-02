@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Siyah"
 materials: "Premium Karbon Fiber ve Titanyum"
 serviceMode: "OEM ve ODM ( Özelleştirme )"
-moq: "200 adet/model"
+moq: "200 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

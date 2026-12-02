@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "カーボンファイバー & セイロンエボニー & ホワイトオーク & サペリ"
 materials: "プレミアムカーボンファイバーとチタン"
 serviceMode: "OEM製造 & ODM設計製造 ( カスタマイズ対応 )"
-moq: "200 PCS/Model"
+moq: "200 Pair/Model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

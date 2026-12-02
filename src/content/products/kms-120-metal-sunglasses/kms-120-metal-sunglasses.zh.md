@@ -7,7 +7,7 @@ date: "2026-04-06"
 colors: "灰色 & 蓝色 & 棕色 & 日出 & 日落"
 materials: "优质金属与板材"
 serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
-moq: "300 付/款"
+moq: "300 副/款"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

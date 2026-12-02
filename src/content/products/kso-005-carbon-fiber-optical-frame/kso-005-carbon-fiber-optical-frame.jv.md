@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Serat Karbon & Kayu Oak Putih & Sapele & Kayu Ebony"
 materials: "Serat Karbon Premium"
 serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
-moq: "200 pcs/model"
+moq: "200 pasang/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

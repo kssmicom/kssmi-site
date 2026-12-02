@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Mermer & Siyah & Mor & Çiçekli"
 materials: "Premium Asetat ve Titanyum"
 serviceMode: "Fason Üretim (OEM) & Tasarım ve Üretim (ODM) ( Özel Özelleştirme )"
-moq: "300 Adet/Model (100 Adet/Renk)"
+moq: "300 çift/Model (100 çift/Renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

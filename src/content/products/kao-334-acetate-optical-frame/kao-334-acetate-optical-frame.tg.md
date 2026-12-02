@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Сиёҳ бо Асал, Кабуди Шаффоф бо Тӯшак, Хатти Қаҳваранг бо Кабуд"
 materials: "Атсетати Премиуми Mazzucchelli, JIMEI, JINYU & Фармоишсозӣ"
 serviceMode: "Истеҳсоли шартномавӣ & Тарроҳӣ ва истеҳсол ( Фармоишсозӣ )"
-moq: "300 ад/модел (100 ад/ранг)"
+moq: "300 ҷуфт/модел (100 ҷуфт/ранг)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

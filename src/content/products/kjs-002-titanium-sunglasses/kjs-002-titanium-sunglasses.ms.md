@@ -7,7 +7,7 @@ date: "2026-05-20"
 colors: "Marmar & Hitam & Ungu & Floral"
 materials: "Asetat Premium dan Titanium"
 serviceMode: "OEM & ODM ( Penyesuaian )"
-moq: "300 unit/model (100 unit/warna)"
+moq: "300 pasang/model (100 pasang/warna)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

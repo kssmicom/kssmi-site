@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Parlak Gümüş ile Siyah, Parlak Altın ile Havana, Parlak Altın ile Nude Pembe"
 materials: "Premium Asetat ve Metal"
 serviceMode: "OEM ve ODM (Özelleştirme)"
-moq: "300 adet/model"
+moq: "300 çift/model"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

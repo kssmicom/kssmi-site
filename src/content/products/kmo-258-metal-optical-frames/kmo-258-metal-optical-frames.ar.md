@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "أزرق البحيرة مع ذهبي فاتح، شامبانيا براقة مع أزرق مخضر داكن صلب"
 materials: "معدن فاخر"
 serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM)"
-moq: "300 قطعة/نموذج"
+moq: "300 زوج/نموذج"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

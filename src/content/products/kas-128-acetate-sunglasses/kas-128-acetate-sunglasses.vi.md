@@ -7,7 +7,7 @@ date: "2026-05-09"
 colors: "Đen & Trắng & Cẩm thạch xanh & Cẩm thạch xanh dương & Cẩm thạch đen & Hồng ngọc"
 materials: "Premium Axetat Mazzucchelli, JIMEI, JINYU & Tùy chỉnh theo yêu cầu"
 serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
-moq: "300 cái/mẫu (100cái/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

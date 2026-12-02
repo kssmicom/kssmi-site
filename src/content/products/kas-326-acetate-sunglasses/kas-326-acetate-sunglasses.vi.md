@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Đen với Xám Khói Gradient, Đồi Mồi với Xanh-Nâu, Xanh Teal Havana với Nâu Gradient"
 materials: "Mazzucchelli, JIMEI, JINYU Axetat Cao Cấp & Tùy chỉnh theo yêu cầu"
 serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
-moq: "300 chiếc/mẫu (100 chiếc/màu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

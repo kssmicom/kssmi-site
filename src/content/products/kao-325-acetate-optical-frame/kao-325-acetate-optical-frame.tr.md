@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Bordo Kaplumbağa, Haki, Düz Zeytin Yeşili"
 materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
 serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim (Özelleştirme)"
-moq: "300 adet/model (100adet/Renk)"
+moq: "300 çift/model (100 çift/Renk)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

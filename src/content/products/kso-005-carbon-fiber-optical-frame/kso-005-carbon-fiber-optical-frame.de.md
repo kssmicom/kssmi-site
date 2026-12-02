@@ -7,7 +7,7 @@ date: "2026-04-05"
 colors: "Kohlefaser & Weißeiche & Sapele & Ebenholz"
 materials: "Premium-Kohlefaser"
 serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
-moq: "200 Stk/Modell"
+moq: "200 Paar/Modell"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-04-20"
 colors: "Цветовые Блоки"
 materials: "Премиум Металл"
 serviceMode: "Индивидуальное производство OEM и ODM"
-moq: "300 шт/модель"
+moq: "300 пар/модель"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "लेक ब्लू के साथ लाइट गोल्ड, ग्लिटर शैम्पेन के साथ सॉलिड टील"
 materials: "प्रीमियम मेटल"
 serviceMode: "OEM (अनुबंध निर्माण) & ODM (डिजाइन निर्माण)"
-moq: "300 पीस/मॉडल"
+moq: "300 जोड़ी/मॉडल"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

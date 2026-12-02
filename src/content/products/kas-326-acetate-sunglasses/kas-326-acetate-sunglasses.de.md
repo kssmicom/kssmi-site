@@ -7,7 +7,7 @@ date: "2026-05-13"
 colors: "Schwarz mit Verlauf-Grau, Schildpatt mit Blau-Braun, Teal Havanna mit Verlauf-Braun"
 materials: "Mazzucchelli, JIMEI, JINYU Premium-Acetat & Individualisierung"
 serviceMode: "Auftragsfertigung & Design und Fertigung ( Individualisierung )"
-moq: "300 Stk/Modell (100 Stk/Farbe)"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

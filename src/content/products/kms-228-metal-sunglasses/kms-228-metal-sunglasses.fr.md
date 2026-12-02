@@ -7,7 +7,7 @@ date: "2026-05-02"
 colors: "Or Brillant avec Vert, Argent Brillant avec Jaune Dégradé, Or Rose Brillant avec Bordeaux"
 materials: "Métal Premium"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
-moq: "300 pcs/modèle (100 pcs par couleur)"
+moq: "300 paires/modèle (100 paires par couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"

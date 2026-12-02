@@ -7,7 +7,7 @@ date: "2026-05-01"
 colors: "Noir avec Or Brillant, Écaille avec Or Brillant"
 materials: "Acétate Premium et Métal"
 serviceMode: "Fabrication sous Contrat & Conception et Fabrication ( Personnalisation )"
-moq: "300 pcs/modèle"
+moq: "300 paires/modèle"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"

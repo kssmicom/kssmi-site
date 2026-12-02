@@ -119,3 +119,8 @@ playwright-report/
 Local-Start.command
 Local-Stop.command
 Local-Start-Fresh.command
+Local-Start.app/
+Local-Stop.app/
+
+# Local Google Search Console OAuth configuration and tokens
+/.gsc-local/

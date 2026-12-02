@@ -7,7 +7,7 @@ date: "2026-05-10"
 colors: "Noir avec Miel, Bleu Transparent avec Écaille, Rayures Marron avec Bleu, Champagne avec Marron"
 materials: "Acétate Premium Mazzucchelli, JIMEI, JINYU & Personnalisation"
 serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM)"
-moq: "300 pcs/modèle (100 pcs/couleur)"
+moq: "300 paires/modèle (100 paires/couleur)"
 
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Optical Frames"
