@@ -70,7 +70,8 @@ const loadEvidence = async (name, fileName) => {
 
 const findWorkflowJob = async (workflowFile, expectedName, options = {}) => {
   const headSha = options.headSha || commitSha;
-  const query = new URLSearchParams({ per_page: '100', ...(headSha ? { head_sha: headSha } : {}) });
+  const encodedWorkflow = encodeURIComponent(workflowFile);
+  const filteredQuery = new URLSearchParams({ per_page: '100', ...(headSha ? { head_sha: headSha } : {}) });
   return resolveExternalWorkflowJob({
     workflowFile,
     expectedJobName: expectedName,
@@ -78,7 +79,13 @@ const findWorkflowJob = async (workflowFile, expectedName, options = {}) => {
     allowedEvents: options.allowedEvents ?? null,
     allowedBranches: options.allowedBranches ?? null,
     requireSuccess: Boolean(options.requireSuccess),
-    fetchRuns: async () => (await requestJson(`/actions/workflows/${encodeURIComponent(workflowFile)}/runs?${query}`)).workflow_runs ?? [],
+    fetchRuns: async () => {
+      const filtered = (await requestJson(`/actions/workflows/${encodedWorkflow}/runs?${filteredQuery}`)).workflow_runs ?? [];
+      // GitHub's ?head_sha= query index occasionally lags behind newly created runs;
+      // fall back to the latest 100 runs and let selectLatestApplicableRun filter by exact head_sha.
+      if (filtered.length > 0 || !headSha) return filtered;
+      return (await requestJson(`/actions/workflows/${encodedWorkflow}/runs?per_page=100`)).workflow_runs ?? [];
+    },
     fetchJobs: async (targetRunId) => (await requestJson(`/actions/runs/${targetRunId}/jobs?per_page=100`)).jobs ?? [],
     log: (message) => console.log(message),
   });
