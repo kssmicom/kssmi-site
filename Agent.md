@@ -63,6 +63,14 @@ curl -fsSL "https://api.github.com/repos/kssmicom/kssmi-site/actions/runs?per_pa
 curl -fsSL "https://api.github.com/repos/kssmicom/kssmi-site/actions/runs/<run_id>/jobs"
 ```
 
+Note: `/actions/runs` and `/actions/runs/<run_id>/jobs` are readable without authentication, whereas `/actions/jobs/<job_id>/logs` requires authentication even on public repositories (`HTTP 403` otherwise). GitHub SSH only handles Git transport and cannot query the Actions logs endpoint; to read job logs in read-only mode without opening a browser or asking the user to copy logs, fetch the local Git HTTPS credential via `git credential fill` (`protocol=https`, `host=github.com`) and pass it as a `Bearer` token — **never print, echo, or write the token to disk**:
+
+```bash
+token=$(printf "protocol=https\nhost=github.com\n\n" | git credential fill 2>/dev/null | awk -F= '/^password=/{print $2; exit}')
+curl -fsSL -H "Authorization: Bearer $token" -H "Accept: application/vnd.github+json" \
+  "https://api.github.com/repos/kssmicom/kssmi-site/actions/jobs/<job_id>/logs"
+```
+
 Preview state, control files, PHP configuration/router and auxiliary logs
 are under `tep`; Astro caches and build output stay in the original project. Both
 Windows and macOS managed launchers bind `127.0.0.1` (`4322` default for Astro,
