@@ -29,9 +29,9 @@ Para donos de marca, designers independentes, compradores de marca própria e va
 
 ## 1. Verifique a empresa antes do catálogo
 
-**Comece pela entidade legal e pela fábrica, não pelo catálogo.** Peça a razão social e o número de registro, o endereço da fábrica, a licença comercial e uma visita à fábrica ao vivo ou gravada. Verifique quais processos são internos — design, engenharia, ferramental, polimento, montagem, controle de qualidade — e quais são terceirizados. Pergunte para quais mercados a fábrica exporta e quais evidências de auditoria ou capacidade pode compartilhar. Um fornecedor que não consegue nomear sua entidade legal, o endereço da fábrica ou o titular da conta bancária é um sinal de alerta.
+**Comece pela entidade legal e pela fábrica, não pelo catálogo.** Peça a razão social e o número de registro, o endereço da fábrica, a licença comercial e uma visita à fábrica ao vivo ou gravada. Durante uma visita por vídeo, peça para ver bancadas ativas de CNC, polimento, montagem e controle de qualidade em vez de apenas uma parede do showroom, e confirme que o titular da conta bancária corresponde à entidade legal contratante. Verifique quais processos são internos e quais são terceirizados, para quais mercados a fábrica exporta e quais evidências de auditoria ou capacidade pode compartilhar. Um fornecedor que não consegue nomear sua entidade legal, o endereço da fábrica ou o titular da conta bancária é um sinal de alerta.
 
-Como referência, nossa entidade contratante é **Kssmi Technology Co., Limited** (Hong Kong, empresa n.º 81461007); nosso escritório e fábrica ficam em **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. A fábrica produz óculos em Shenzhen desde **2003**, com design, engenharia, CNC, polimento, montagem e controle de qualidade internos; as matérias-primas básicas são compradas externamente. As visitas são com agendamento e compartilhamos vídeos de fábrica, produção e controle de qualidade. As listas de clientes permanecem confidenciais sob NDA.
+Como referência, nossa entidade contratante é **Kssmi Technology Co., Limited** (Hong Kong, empresa n.º 81461007); nosso escritório e fábrica ficam em **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. A fábrica produz óculos em Shenzhen desde **2003**, com design, engenharia, CNC, polimento, montagem e controle de qualidade internos, comprando matérias-primas básicas externamente. As visitas são com agendamento, compartilhamos vídeos de fábrica, produção e controle de qualidade, e as listas de clientes permanecem confidenciais sob NDA.
 
 ![Linha de produção de uma fábrica de óculos em Shenzhen](/media/blogs/eyewear-manufacturer-checklist/factory-verification.webp)
 
@@ -45,86 +45,47 @@ Como referência, nossa entidade contratante é **Kssmi Technology Co., Limited*
 | ODM | A equipe de design da fábrica, a partir da sua orientação | Um esboço, foto, referência ou conceito de IA | Desenvolvimento de design, desenhos 2D, ferramental, amostragem, produção e controle de qualidade |
 | Marca própria | Uma construção de catálogo existente ou um design OEM/ODM personalizado | Arte de marca e logotipo, cores, lentes e ferragens | Aplica sua marca a uma especificação de catálogo ou personalizada |
 
-Um projeto de marca própria sobre catálogo normalmente reutiliza construção e ferramental existentes; um projeto de marca própria personalizado segue o ferramental OEM/ODM. Rota, material e construção determinam ferramental, MOQ e prazo, não o rótulo sozinho.
-
-Os modelos de catálogo são **referências de design, não estoque**. Cada par de produção é feito sob encomenda; amostras servem para avaliação, não como pedidos pequenos. Exclusividade exige design personalizado com ferramental pago; uma forma de catálogo com seu logotipo não pode ser exclusiva. Veja o [guia de óculos OEM vs ODM](/pt/blog/oem-vs-odm-eyewear/).
+Rota, material e construção determinam ferramental, MOQ e prazo, não o rótulo sozinho. Os modelos de catálogo são **referências de design, não estoque**: cada par de produção é feito sob encomenda, amostras servem para avaliação em vez de pedidos pequenos, e exclusividade exige design personalizado com ferramental pago. Veja o [guia de óculos OEM vs ODM](/pt/blog/oem-vs-odm-eyewear/).
 
 ## 3. Verifique a capacidade em materiais, lentes e ferragens
 
-**Pergunte o que a fábrica produz regularmente e se seus materiais e lentes estão nessa faixa ou são comprados pontualmente para o seu pedido.**
+**Pergunte o que a fábrica produz regularmente versus o que adquire pontualmente para o seu pedido.** Um fornecedor que afirma trabalhar todo material sem limites claros de construção frequentemente subcontrata processos desconhecidos sem controle de qualidade rigoroso.
 
-Os materiais de armação incluem acetato, titânio puro e beta, aço inoxidável 316, alpaca (cobre-níquel), fibra de carbono e TR-90. As [opções de lentes](/pt/customization/lenses/) incluem TAC, CR-39, PC, náilon (incluindo náilon composto) e Trivex sob especificação, com lentes solares UV400 de série e variações polarizadas, degradê, espelhadas, fotocromáticas, de alto contraste ou com filtro de luz azul. Veja os guias de [materiais de armação](/pt/blog/eyewear-frame-materials-comparison/) e [materiais de lentes](/pt/blog/eyewear-lens-materials-comparison/). Armações oftálmicas são fornecidas com lentes de demonstração; não produzimos lentes de grau. Podemos desenvolver armações compatíveis com lentes de grau, com a montagem final feita pelo óptico local do cliente.
+As capacidades de armação devem ser verificadas junto com as opções de lentes e ferragens: acetato, titânio puro e beta, aço inoxidável 316, alpaca (cobre-níquel), fibra de carbono e TR-90; lentes solares UV400 em TAC, CR-39, PC, náilon (incluindo náilon composto) e Trivex sob especificação com opções polarizadas, degradê, espelhadas, fotocromáticas, de alto contraste ou com filtro de luz azul ([opções de lentes](/pt/customization/lenses/)). Armações oftálmicas são fornecidas com lentes de demonstração; não produzimos lentes de grau, embora desenvolvamos armações compatíveis para montagem por um óptico local.
 
-As ferragens fazem parte da mesma verificação: [tipo de dobradiça](/pt/customization/hinges/) e número de barris, [cor do acabamento galvanoplástico](/pt/customization/plating/) e método de logotipo dependem de material e acabamento. O [guia de branding e ferragens](/pt/blog/eyewear-branding-logo-hardware/) e as [páginas de personalização](/pt/customization/) mostram as possibilidades.
+As ferragens fazem parte da mesma verificação: [tipo de dobradiça](/pt/customization/hinges/) e número de barris, [cor do acabamento galvanoplástico](/pt/customization/plating/) e método de logotipo dependem de material e acabamento. Consulte nosso [catálogo de óculos de sol](/pt/product/sunglasses/), [catálogo de armações oftálmicas](/pt/product/optical-frames/) e [páginas de personalização](/pt/customization/), ou revise os guias de [materiais de armação](/pt/blog/eyewear-frame-materials-comparison/), [materiais de lentes](/pt/blog/eyewear-lens-materials-comparison/) e [branding e ferragens](/pt/blog/eyewear-branding-logo-hardware/).
 
 ![Ferragens de dobradiça personalizadas para óculos](/media/blogs/eyewear-manufacturer-checklist/custom-hinge.webp)
 
-Pergunte quais materiais, lentes e ferragens são produzidos internamente, quais são comprados e quais cores de lente exigem produção dedicada. Consulte o [catálogo de óculos de sol](/pt/product/sunglasses/) e o [catálogo de armações oftálmicas](/pt/product/optical-frames/).
-
 ## 4. Acorde MOQ, amostras e crédito de taxas
 
-**Os mínimos são por modelo, por material, em um mesmo lote de produção.** As quantidades não se somam entre modelos, e um primeiro lote parcial não é completado depois.
+**Verifique três armadilhas antes de pagar qualquer sinal:** se os mínimos se aplicam por modelo em vez de ao pedido inteiro, se os mínimos de cor de lente se somam aos da armação, e se o crédito da taxa de amostra e as regras de parada/reembolso constam por escrito no orçamento. Fornecedores que silenciam sobre MOQs de cor de lente antes do sinal costumam forçar trocas de cor ou acréscimos inesperados depois, e fábricas que prometem mínimos "negociáveis" sem termos escritos raramente os mantêm na produção.
 
-| Material | Pedido mínimo |
-| --- | --- |
-| A maioria dos modelos personalizados em acetato, metal e titânio | 300 pares por modelo; normalmente 3 cores × 100 pares |
-| Fibra de carbono | 200 pares por modelo |
-| TR-90 | 1.200 pares por estilo; normalmente 2 cores × 600 pares |
-
-Uma quarta cor padrão em um modelo de 300 pares = **400 pares** (4 × 100), não 4 × 75. Mudança de construção, material ou geometria é outro modelo, com mínimo próprio. Materiais especiais podem variar; o orçamento confirma. Um pedido de marca própria sobre catálogo também segue o mínimo por modelo. Para um lançamento enxuto, reduza o número de modelos, não o MOQ por modelo: um modelo × 300 pares é válido; cada modelo extra carrega seu próprio mínimo. Veja o [guia de MOQ de óculos personalizados](/pt/faq/custom-eyewear-moq/).
-
-Cores de lente têm mínimos separados, contados por cor e **acima** do mínimo da armação:
-
-| Cor da lente | Mínimo por cor |
-| --- | --- |
-| Cor sólida padrão | 100 pares |
-| Degradê | 150 pares |
-| Espelhada (Revo) | 300 pares |
-| Cor fora do catálogo padrão | 300 pares |
-
-O degradê começa em 150; espelhada ou cor personalizada em 300, mesmo quando a rota da armação permite 100 por cor. Não existe rota com acréscimo abaixo desses mínimos.
-
-**As amostras seguem duas vias: amostras de avaliação de catálogo e amostras de desenvolvimento personalizadas.** Disponibilidade, taxas e frete são confirmados primeiro; amostras servem para avaliação, não para venda de estoque nem pedidos pequenos. O desenvolvimento padrão em acetato, metal ou titânio custa normalmente **USD 300–600**, com uma amostra incluída; amostras adicionais são cotadas à parte. Projetos de injeção TR-90 exigem moldes de aço dedicados e ferramental separado, confirmado no orçamento. O 2D inclui **três revisões menores gratuitas** e depois cerca de **USD 150** cada; um desenho 2D avulso custa cerca de **USD 200**.
-
-As taxas elegíveis são creditadas na produção em série:
-
-- **Não TR-90:** taxas de desenvolvimento, design, ferramental, amostra e logotipo a partir de **1.000 pares acumulados em 12 meses** (frete excluído).
-- **TR-90:** taxas de ferramental e amostra a partir de **30.000 pares acumulados em 24 meses** (frete e impostos excluídos).
-
-Se você parar **antes do início do ferramental** — que só começa após sua aprovação por escrito dos desenhos 2D —, **USD 200** são retidos e o restante, incluindo frete ainda não incorrido, é reembolsado em **10 dias úteis**, menos **0,5%**; os PDFs 2D continuam seus. Depois do início do ferramental, as taxas não são reembolsáveis. Veja as [condições de taxas de amostra e desenvolvimento](/pt/faq/oem-sample-development-fees/).
+**Referência Kssmi:** os mínimos se aplicam **por modelo, por material, em um único lote de produção** (nunca somados entre modelos nem divididos em lotes parciais; mudança de construção, material ou geometria é outro modelo, e pedidos de marca própria sobre catálogo seguem as mesmas regras por modelo). A maioria dos modelos personalizados em acetato, metal e titânio começa em **300 pares por modelo** (normalmente 3 cores × 100 pares; uma quarta cor significa 400 pares), fibra de carbono começa em **200 pares** e TR-90 exige **1.200 pares por estilo** (normalmente 2 × 600). Cores de lente somam-se em **100 pares** (sólida padrão), **150** (degradê) e **300** (espelhada ou personalizada fora de catálogo), sem opção de acréscimo abaixo do mínimo. Para um lançamento enxuto, reduza o número de modelos em vez de tentar negociar o MOQ por modelo. O desenvolvimento padrão em acetato, metal ou titânio custa normalmente **USD 300–600** com uma amostra incluída (moldes de aço TR-90 cotados à parte); desenhos 2D incluem **três revisões menores gratuitas** (depois ~**USD 150** cada; 2D avulso ~**USD 200**). Taxas elegíveis são creditadas na produção em série em **1.000 pares acumulados em 12 meses** (não TR-90, frete excluído) ou **30.000 pares em 24 meses** (TR-90, frete e impostos excluídos). Parar **antes do início do ferramental** (após aprovação escrita do 2D) retém **USD 200** e reembolsa o restante em **10 dias úteis**, menos **0,5%**; iniciado o ferramental, as taxas não são reembolsáveis. Veja o [guia de MOQ de óculos personalizados](/pt/faq/custom-eyewear-moq/) e as [condições de taxas de amostra e desenvolvimento](/pt/faq/oem-sample-development-fees/).
 
 ## 5. Mapeie as etapas do processo e o cronograma
 
-**Um programa confiável tem etapas de aprovação visíveis:** revisão de engenharia e orçamento → aprovação do desenho 2D → ferramental quando necessário → aprovação da amostra → produção em série.
+**Identifique cronogramas realistas verificando se cada etapa tem um gatilho de início por escrito.** Uma fábrica confiável executa etapas sequenciais — revisão de engenharia e orçamento → aprovação do desenho 2D → ferramental quando necessário → aprovação da amostra → produção em série — ligadas a aprovações e pagamentos explícitos, nunca uma promessa vaga de "30–45 dias" nem um preço unitário firme cotado antes de ver seu design.
 
-Prazos publicados atuais: desenhos 2D levam **3–10 dias úteis** após a confirmação do orçamento e o recebimento do pagamento de design ou desenvolvimento aplicável; uma amostra personalizada, incluindo ferramental quando necessário, leva cerca de **60 dias úteis** após a aprovação do desenho e o pagamento integral; a produção em série leva cerca de **60 dias úteis** após a aprovação da amostra e o sinal de 50%, para todos os materiais, incluindo TR-90 e acetato. Uma primeira série personalizada costuma levar **cinco a seis meses** de ponta a ponta, mais o frete. Material e construção podem afetar o cronograma de série; as datas vinculantes estão no orçamento.
+**Referência Kssmi:** assim que um briefing completo chega, um orçamento detalhado costuma seguir em até **três dias úteis** após a revisão de engenharia. Os prazos publicados são **3–10 dias úteis** para desenhos 2D (após confirmação do orçamento e pagamento aplicável), cerca de **60 dias úteis** para uma amostra personalizada incluindo ferramental (após aprovação do desenho e pagamento integral) e cerca de **60 dias úteis** para a produção em série em todos os materiais, incluindo TR-90 e acetato/chapa (após aprovação da amostra e sinal de 50%). De ponta a ponta, uma primeira série personalizada leva normalmente **cinco a seis meses** mais o frete; quantidades maiores não encurtam etapas sequenciais, e as datas vinculantes estão no orçamento. Veja os [prazos de produção OEM/ODM](/pt/faq/oem-odm-production-lead-times/).
 
 ![Armação conferida contra um desenho técnico](/media/blogs/eyewear-manufacturer-checklist/engineering-drawing.webp)
 
-O relógio começa nas aprovações e nos pagamentos, não no primeiro contato; compensação bancária, feriados e aprovações tardias deslocam as datas. As etapas são sequenciais e volumes maiores não as encurtam. Peça um cronograma escrito com o gatilho de início e o responsável pela aprovação de cada etapa.
-
-Uma fábrica confiável não cota preço unitário firme antes de ver seu design ou referência. Com um briefing completo, um orçamento detalhado costuma chegar em três dias úteis após a revisão de engenharia. Veja os [prazos de produção OEM/ODM](/pt/faq/oem-odm-production-lead-times/).
-
 ## 6. Documente propriedade, NDA e exclusividade
 
-**Antes de compartilhar designs confidenciais, acorde como informações e ativos são tratados.** Podemos revisar seu NDA ou fornecer nosso NDA mútuo mediante solicitação; ele protege seus designs e também nossos orçamentos, custos e informações de fornecedores.
+**Não confunda um NDA com um acordo de propriedade ou exclusividade.** Um NDA protege a confidencialidade antes de compartilhar arquivos; propriedade, liberação e exclusividade exigem termos escritos separados e específicos do projeto antes do início do ferramental. Qualquer fornecedor que prometa exclusividade em uma armação de catálogo com seu logotipo é um sinal de alerta.
 
-Em um projeto totalmente personalizado baseado no seu design:
+**Referência Kssmi:** assinamos seu NDA ou fornecemos nosso NDA mútuo (cobrindo seus designs e nossos orçamentos, custos e dados de fornecedores). Em um projeto totalmente personalizado:
 
-- Os **desenhos 2D, renders e desenhos de produção são seus** após o pagamento das taxas de desenvolvimento; arquivos 3D/CAD são entregáveis pagos à parte, apenas quando acordado.
-- **O ferramental integralmente pago é seu**, é usado apenas no seu projeto e pode ser liberado após a liquidação de todos os valores devidos, com transporte por sua conta. Pedidos repetidos não trazem nova taxa de ferramental enquanto o molde for utilizável e não houver novas peças ou mudanças de design. Qualquer modificação que exija novo ferramental é cotada à parte.
-
-Modelos de catálogo e know-how permanecem da Kssmi. **Um projeto sobre catálogo não pode ser exclusivo.** Exclusividade exige design personalizado com ferramental pago, confirmado por escrito antes da produção do molde. Condições específicas do projeto sobre propriedade, armazenamento, liberação e exclusividade são uma confirmação escrita separada, não apenas uma cláusula de NDA. Veja as [condições de NDA e propriedade do ferramental](/pt/faq/eyewear-nda-and-tooling-ownership/).
+- **Desenhos:** desenhos 2D, renders e desenhos de produção pertencem a você após o pagamento das taxas de desenvolvimento; arquivos 3D/CAD são entregáveis pagos à parte quando explicitamente acordados.
+- **Ferramental:** o ferramental integralmente pago pertence a você, é usado exclusivamente no seu projeto e pode ser liberado após a liquidação de todos os valores devidos (transporte por sua conta); pedidos repetidos não trazem nova taxa de ferramental enquanto o molde permanecer utilizável sem novas peças ou mudanças de design.
+- **Exclusividade:** modelos de catálogo e know-how permanecem da Kssmi, portanto projetos sobre catálogo não podem ser exclusivos — exclusividade exige design personalizado com ferramental pago confirmado por escrito antes da produção do molde. Veja as [condições de NDA e propriedade do ferramental](/pt/faq/eyewear-nda-and-tooling-ownership/).
 
 ## 7. Verifique qualidade e documentos de mercado
 
-**100% de cada pedido é inspecionado antes do embarque**, contra a amostra aprovada e a especificação acordada. Materiais e componentes recebidos são verificados, a produção é monitorada e cada par passa por checagens visuais, dimensionais, de montagem, de dobradiça e de lentes, além de ajuste e acabamento. O modelo também passa por **5.000 ciclos de dobradiça** e um **teste de queda de 1 metro**. AQL, testes extras e registros de inspeção são acordados por projeto. Veja o [processo de inspeção 100% antes do embarque](/pt/faq/eyewear-factory-quality-inspection/).
+**Verifique a disciplina de inspeção e recuse relatórios de ensaio reciclados.** Desconfie de fornecedores que tratam a marcação CE como certificado ou apresentam um único relatório de laboratório de terceiros de um estilo sem relação como certificação geral da fábrica — o relatório de um SKU nunca certifica outro.
 
-![Furação CNC e inspeção de uma armação](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
-
-Confira a mercadoria na chegada e relate qualquer problema **em até 3 dias do recebimento**, com a referência do pedido, a quantidade afetada e fotos ou vídeos claros. Verificamos contra a especificação e os registros de inspeção; garantia adicional é indicada projeto a projeto no orçamento. Veja a [política de garantia e reclamação na chegada](/pt/faq/eyewear-manufacturer-warranty-policy/).
-
-Os documentos dependem do mercado e da especificação final: cópia do certificado **ISO 9001** após o pedido, uma **declaração de conformidade** do fabricante, nosso próprio relatório de ensaio de fábrica (gratuito, mas não substitui documentos de mercado) e **ensaios de terceiros** em laboratório reconhecido, a custo real. O relatório de um estilo não certifica outro.
+**Referência Kssmi:** **100% de cada pedido é inspecionado antes do embarque** contra a amostra aprovada e a especificação em materiais recebidos, controles em processo e checagens finais visuais, dimensionais, de montagem, dobradiça, lentes, ajuste e acabamento; os modelos também passam por **5.000 ciclos de dobradiça** e um **teste de queda de 1 metro**, com AQL e registros extras acordados por projeto ([processo de inspeção 100% antes do embarque](/pt/faq/eyewear-factory-quality-inspection/)). Relate problemas na chegada **em até 3 dias do recebimento** com referência do pedido, quantidade afetada e fotos ou vídeos claros; garantia adicional é indicada por projeto no orçamento ([política de garantia e reclamação na chegada](/pt/faq/eyewear-manufacturer-warranty-policy/)). Os documentos de conformidade disponíveis dependem da especificação final: cópia do certificado **ISO 9001** após o pedido, **declaração de conformidade** do fabricante, nosso relatório gratuito de ensaio de fábrica (não substitui conformidade de mercado) e **ensaios de laboratório de terceiros** faturados a custo real.
 
 | Produto / mercado | Norma ou documento a confirmar |
 | --- | --- |
@@ -135,15 +96,17 @@ Os documentos dependem do mercado e da especificação final: cópia do certific
 | Óculos de sol, Reino Unido | Grã-Bretanha: CE ou UKCA; Irlanda do Norte: CE (UKNI quando um organismo britânico realiza uma avaliação exigida) |
 | Gestão da qualidade | Certificado ISO 9001 |
 
-Esta tabela é um ponto de partida; edição aplicável, marcação, escopo de ensaio e documentos são confirmados para sua especificação final. CE é uma marcação de conformidade, não um relatório de ensaio nem um certificado de terceiros. Não prometemos resultado de conformidade antes da confirmação da especificação e do escopo de ensaio. Mais detalhes: [documentos de conformidade](/pt/faq/sunglasses-compliance-documents/).
+Confirme edição, marcação e escopo de ensaio para sua especificação final — CE é uma marcação de conformidade, não um relatório de ensaio, e nenhum resultado de conformidade é prometido antes de travar especificação e escopo de ensaio. Mais detalhes: [documentos de conformidade](/pt/faq/sunglasses-compliance-documents/).
+
+![Furação CNC e inspeção de uma armação](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
 
 ## 8. Compare pagamento, condições comerciais e logística
 
-**Taxas de amostra, desenvolvimento e ferramental são pagas antes do início das respectivas etapas.** A produção em série começa com **sinal de 50% após a aprovação da amostra**; os **50% restantes vencem antes do embarque**. Pagamento na entrega não é aceito.
+**Verifique a conta beneficiária e separe cobranças únicas do preço unitário.** Taxas de amostra, desenvolvimento e ferramental são pagas antes do início de suas etapas; a produção em série começa com **sinal de 50% após aprovação da amostra** e **50% antes do embarque** (sem pagamento na entrega).
 
-A via padrão é **transferência bancária em USD (T/T)**. Verifique os dados do beneficiário no site oficial do fornecedor antes de qualquer transferência. Pague apenas a conta da **fatura proforma** emitida em nome de **Kssmi Technology Co., Limited**; se os dados mudarem, a proforma é reemitida. Envie o **comprovante de transferência**; as etapas pagas começam com a confirmação do recebimento no nosso registro bancário, não na data da transferência. Veja o [guia de verificação de pagamentos a fornecedores](/pt/faq/sunglasses-supplier-payment-verification/).
+Use **transferência bancária em USD (T/T)** e verifique os dados bancários no site oficial do fornecedor antes de transferir. Pague apenas a conta da **fatura proforma** emitida por **Kssmi Technology Co., Limited** (se os dados mudarem, a fatura é reemitida) e envie o **comprovante de transferência** — etapas pagas começam quando o recebimento compensa em nosso registro bancário, não na data da transferência ([guia de verificação de pagamentos a fornecedores](/pt/faq/sunglasses-supplier-payment-verification/)).
 
-Os preços unitários são **EXW Shenzhen por padrão**; condições de entrega no destino são cotadas à parte. O envio pode ser organizado pela **DHL** ou pelo seu transitário; serviço porta a porta e desembaraço são cotados por destino. **Direitos aduaneiros, impostos e conformidade no destino são responsabilidade do cliente.** Frete de amostras, frete de série e ensaios de terceiros são detalhados à parte. A embalagem protetiva para embarque é gratuita; informe requisitos especiais com antecedência. Não fabricamos, fornecemos nem revendemos embalagem de varejo personalizada; estojos, caixas e panos fornecidos pelo cliente podem ser embalados com os óculos acabados sem custo extra. Veja o [FAQ de envio e Incoterms](/pt/faq/sunglasses-factory-shipping-incoterms/).
+Os preços unitários são **EXW Shenzhen por padrão**, com condições entregues, envio por **DHL** ou transitário indicado, frete de amostra e ensaios de terceiros cotados separadamente; **direitos aduaneiros, impostos e conformidade no destino pertencem ao cliente**. A embalagem protetiva para embarque é gratuita. Não fabricamos, fornecemos nem revendemos embalagem de varejo personalizada, embora estojos, caixas e panos fornecidos pelo cliente sejam embalados com os óculos acabados sem custo extra ([FAQ de envio e Incoterms](/pt/faq/sunglasses-factory-shipping-incoterms/)).
 
 ## Quadro de avaliação de fornecedores
 
@@ -230,97 +193,74 @@ A amostra aprovada e a especificação escrita tornam-se a referência da produ�
 
 ### 1. O que devo verificar primeiro ao comparar fabricantes de óculos na China?
 
-**Comece pela empresa e pela fábrica, depois pelas condições de produção.**
+**Comece pela entidade legal e pela linha de produção ativa, depois compare as condições.**
 
-- Verifique entidade legal, endereço da fábrica, licença comercial e uma visita à fábrica ao vivo ou gravada.
-- Depois compare aderência da rota, linha de materiais e lentes, MOQ e condições de amostra, etapas do processo, propriedade, documentos de qualidade e condições de pagamento.
-- Use o quadro deste guia para avaliar cada fornecedor com as mesmas evidências.
+- Verifique a entidade registrada, endereço da fábrica, licença comercial e uma visita por vídeo ao vivo mostrando bancadas ativas de CNC, polimento, montagem e controle de qualidade em vez de apenas um showroom.
+- Confirme que a conta bancária beneficiária corresponde à entidade legal contratante.
+- Use o quadro de avaliação acima para comparar aderência da rota, MOQ, propriedade, controle de qualidade e pagamento com as mesmas evidências.
 
 ### 2. OEM, ODM ou marca própria no primeiro pedido de óculos?
 
-**OEM e ODM são as duas rotas de design; marca própria é uma camada de marca.**
+**OEM e ODM são as duas rotas de design; marca própria é uma camada de marca sobre qualquer uma delas.**
 
-- **OEM:** a fábrica produz conforme seu design ou especificação aprovada.
-- **ODM:** a fábrica desenvolve o design a partir do seu conceito ou referências.
-- **Marca própria:** sua marca em um modelo de catálogo ou projeto personalizado.
-
-Escolha pelo que você tem: uma especificação, um estilo de referência, um esboço ou apenas uma ideia de mercado. Rota, material e construção determinam ferramental, MOQ e prazo.
+- **OEM:** você fornece uma especificação aprovada ou desenho técnico; a fábrica produz conforme ele.
+- **ODM:** a fábrica desenvolve o design a partir do seu esboço, foto ou referência.
+- **Marca própria:** sua marca aplicada a uma construção de catálogo (início mais rápido) ou a um projeto OEM/ODM personalizado.
 
 ### 3. Qual MOQ devo esperar, incluindo cores de lente?
 
 **A maioria dos modelos personalizados em acetato, metal e titânio começa em 300 pares por modelo.**
 
-- Acetato, metal e titânio: 300 pares/modelo, normalmente 3 cores × 100.
-- Fibra de carbono: 200 pares/modelo.
-- TR-90: 1.200 pares/estilo, normalmente 2 cores × 600.
-- Cores de lente: 100 sólida, 150 degradê, 300 espelhada ou personalizada, por cor e acima do mínimo da armação.
-
-Os mínimos não se somam entre modelos; um pedido de marca própria sobre catálogo segue o mínimo por modelo do seu material.
+- MOQ de armação: 300 pares/modelo para acetato, metal e titânio (até 3 cores × 100); 200 para fibra de carbono; 1.200 para TR-90 (2 × 600).
+- MOQ de cor de lente (além do MOQ da armação): 100 pares sólida, 150 degradê, 300 espelhada ou personalizada.
+- Os mínimos se aplicam por modelo em um único lote de produção, incluindo pedidos de marca própria sobre catálogo.
 
 ### 4. Como funcionam as taxas de amostra e ferramental, e posso parar antes do ferramental?
 
-**O desenvolvimento padrão costuma custar USD 300–600; o ferramental de injeção TR-90 é separado.**
+**O desenvolvimento personalizado padrão custa normalmente USD 300–600 com uma amostra incluída; moldes TR-90 são cotados à parte.**
 
-- Amostras de avaliação de catálogo e amostras de desenvolvimento seguem vias diferentes; disponibilidade, taxas e frete são confirmados antes.
-- Desenvolvimento em acetato, metal ou titânio: USD 300–600, com uma amostra incluída; amostras extras à parte.
-- Injeção TR-90: moldes de aço dedicados e ferramental separado, cotado à parte.
-- 2D: três revisões menores gratuitas e depois cerca de USD 150 cada; um desenho 2D avulso cerca de USD 200.
-- Crédito de taxas: 1.000 pares/12 meses fora do TR-90, ou 30.000 pares/24 meses no TR-90.
-
-Antes do início do ferramental — após sua aprovação por escrito dos desenhos 2D — USD 200 são retidos e o restante, incluindo frete ainda não incorrido, é reembolsado em 10 dias úteis, menos 0,5%; após o início do ferramental, as taxas não são reembolsáveis.
+- O 2D inclui 3 revisões menores gratuitas (depois ~USD 150 cada); o 2D avulso custa ~USD 200.
+- Crédito de taxas: taxas elegíveis são creditadas na série em 1.000 pares acumulados/12 meses (30.000 pares/24 meses para TR-90).
+- Parada pré-ferramental (após aprovação escrita do 2D): USD 200 são retidos e o saldo é reembolsado em 10 dias úteis menos 0,5%; não reembolsável após o início do ferramental.
 
 ### 5. Quanto tempo leva um pedido, do briefing à entrega?
 
-**Uma primeira série personalizada costuma levar de cinco a seis meses de ponta a ponta.**
+**Uma primeira série personalizada costuma levar de cinco a seis meses de ponta a ponta, mais o frete.**
 
-- Desenhos 2D: 3–10 dias úteis após confirmar o orçamento e pagar a taxa de design ou desenvolvimento aplicável.
-- Amostra personalizada: cerca de 60 dias úteis após a aprovação do desenho e o pagamento integral.
-- Produção em série: cerca de 60 dias úteis após a aprovação da amostra e o sinal de 50%, para todos os materiais, incluindo TR-90.
-
-O frete é adicional; o relógio começa nas aprovações e nos pagamentos, e as datas vinculantes estão no orçamento.
+- Desenhos 2D: 3–10 dias úteis após confirmação do orçamento e pagamento aplicável.
+- Amostra personalizada com ferramental: ~60 dias úteis após aprovação do desenho e pagamento integral.
+- Produção em série: ~60 dias úteis após aprovação da amostra e sinal de 50% (todos os materiais, incluindo TR-90).
 
 ### 6. De quem são meus designs e ferramental, e um modelo de catálogo pode ser exclusivo?
 
 **Desenhos personalizados e ferramental pago são seus; modelos de catálogo não podem ser exclusivos.**
 
-- Desenhos 2D, renders e desenhos de produção: seus após o pagamento das taxas de desenvolvimento.
-- 3D/CAD: entregáveis pagos à parte, apenas quando acordado.
-- Ferramental pago: seu, usado apenas no seu projeto, liberado após a liquidação de todos os valores, com transporte por sua conta; pedidos repetidos sem nova taxa de ferramental enquanto o molde for utilizável e não houver novas peças ou mudanças de design.
-
-Modelos de catálogo e know-how permanecem da Kssmi. Exclusividade exige design personalizado com ferramental pago, confirmado por escrito antes da produção do molde.
+- Desenhos 2D, renders e desenhos de produção pertencem a você após pagamento das taxas de desenvolvimento; arquivos 3D/CAD são entregáveis pagos à parte quando acordados.
+- O ferramental pago é exclusivo do seu projeto e liberável após liquidação de todos os valores devidos (transporte por sua conta).
+- Modelos de catálogo e know-how permanecem da Kssmi; exclusividade exige design personalizado com ferramental pago confirmado por escrito.
 
 ### 7. Como a qualidade é controlada antes do embarque?
 
-**Cada pedido é inspecionado 100% antes do embarque.**
+**Cada pedido é inspecionado 100% antes do embarque contra a amostra aprovada e a especificação.**
 
-- Materiais e componentes recebidos são verificados; a produção é monitorada.
-- Cada par passa por checagens visuais, dimensionais, de montagem, de dobradiça e de lentes, além de ajuste e acabamento.
-- O modelo também passa por 5.000 ciclos de dobradiça e um teste de queda de 1 metro.
-- AQL, testes extras e registros de inspeção são acordados por projeto.
-
-Relate qualquer problema em até 3 dias do recebimento; a garantia adicional consta no orçamento.
+- Cobre materiais recebidos, controles em processo e checagens finais visuais, dimensionais, de montagem, dobradiça e lentes.
+- Os modelos passam por 5.000 ciclos de dobradiça e um teste de queda de 1 metro, com AQL acordado por projeto.
+- Relate problemas na chegada em até 3 dias do recebimento com referência do pedido, quantidade afetada e fotos ou vídeos claros.
 
 ### 8. Quais condições de pagamento e comércio devo esperar?
 
-**Taxas de amostra, desenvolvimento e ferramental são pré-pagas; a série vai com 50% de sinal e 50% antes do embarque.**
+**Taxas de desenvolvimento e ferramental são pré-pagas; a série é 50% de sinal mais 50% antes do embarque via T/T em USD.**
 
-- Via padrão: transferência USD (T/T).
-- Verifique os dados bancários no site oficial do fornecedor antes de transferir.
-- Pague apenas a conta da fatura proforma emitida por Kssmi Technology Co., Limited; se os dados mudarem, a fatura é reemitida.
-- Envie o comprovante de transferência; as etapas pagas começam na confirmação do recebimento no registro bancário.
-- Preços EXW Shenzhen por padrão; condições de entrega no destino, direitos e impostos, frete e ensaios de terceiros são cotados à parte.
+- Pague apenas a conta na fatura proforma da Kssmi Technology Co., Limited após verificar os dados bancários no site oficial.
+- Etapas pagas começam quando o recebimento compensa em nosso registro bancário (envie o comprovante de transferência).
+- Preços unitários são EXW Shenzhen por padrão; condições entregues, frete, direitos, impostos e ensaios de terceiros são cotados à parte.
 
 ### 9. Quais documentos devo solicitar para o meu mercado?
 
-**Peça ISO 9001, a declaração de conformidade, o relatório de ensaio de fábrica e relatórios de terceiros para sua especificação final.**
+**Solicite ISO 9001, declaração de conformidade, relatório de ensaio de fábrica e ensaios de laboratório de terceiros para seu SKU acabado.**
 
-- Armações oftálmicas: ISO 12870.
-- Óculos de sol UE: EN ISO 12312-1 / CE.
-- Óculos de sol EUA: ANSI Z80.3 mais FDA 21 CFR 801.410.
-- Austrália: AS/NZS 1067.1.
-- Reino Unido: Grã-Bretanha CE ou UKCA; Irlanda do Norte CE (UKNI quando aplicável).
-
-Confirme edição, marcação e escopo de ensaio para seu mercado; o relatório de um estilo não certifica outro.
+- Normas por mercado: ISO 12870 (óptico), EN ISO 12312-1 / CE (UE), ANSI Z80.3 + FDA 21 CFR 801.410 (EUA), AS/NZS 1067.1 (Austrália), CE ou UKCA / UKNI (Reino Unido).
+- Confirme edição, marcação e escopo de ensaio para seu estilo exato — o relatório de um modelo nunca certifica outro.
 
 ---
 

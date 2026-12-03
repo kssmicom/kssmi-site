@@ -18,6 +18,7 @@ tags:
   - private-label-donanim
 seoTitle: "Gözlük Logoları, Tel Çekirdek ve Özel Donanım | Kssmi"
 seoDescription: "Özel gözlük logolarını, hidrolik 3D metal süslemeleri, 300 adetlik bakır tel çekirdekleri, 18 PVD rengini, menteşeleri ve ücretsiz müşteri ambalaj paketlemeyi planlayın."
+seoKeywords: "özel gözlük markalama, gözlük logo kazıma, özel gözlük metal aksam, özel bakır tel çekirdekli gözlük, PVD gözlük kaplama, gözlük menteşesi üreticisi, private label gözlük markalama"
 ---
 
 ## Kısa yanıt
@@ -71,7 +72,7 @@ Büyük ekranda tasarlanan karmaşık AI armalar 10–20 mm sap boyutuna küçü
 
 ## Menteşeler, burun pedleri ve 18 renkli PVD kaplama
 
-**Donanım dayanımı menteşe varili, kaplama geçiş sayısı ve ped uyumuna bağlıdır — 18 PVD rengi, çok geçişli ayna kaplamada çift/geçiş başına yaklaşık USD 0,60 ve uluslararası menteşe markası istendiğinde model başı ~3.000 çift eşiğiyle.**
+**Donanım dayanımı menteşe varili, kaplama geçiş sayısı ve pedlerin [çerçeve malzemesi](/tr/blog/eyewear-frame-materials-comparison/) ile uyumuna bağlıdır — 18 PVD rengi, çok geçişli ayna kaplamada çift/geçiş başına yaklaşık USD 0,60 ve uluslararası menteşe markası istendiğinde model başı ~3.000 çift eşiğiyle.**
 
 300 çiftlik standart siparişler Shenzhen üretimi **3, 5 ve 7 varil menteşelerle** ([metal](/tr/product/metal-sunglasses/) ve [titanyum modeller](/tr/product/titanium-sunglasses/)) sorunsuz çalışır. Belirli bir **uluslararası optik menteşe markası** talep edildiğinde model başına yaklaşık **3.000 çift** ayrı minimum uygulanır.
 
@@ -95,7 +96,7 @@ Büyük ekranda tasarlanan karmaşık AI armalar 10–20 mm sap boyutuna küçü
 **Özel perakende ambalajları — kutu, sert kılıf, deri kılıf, temizleme bezi veya aksesuar setleri — üretmiyor, tedarik etmiyor ve satmıyoruz; müşteriler bunları doğrudan uzman bir ambalaj fabrikasından sipariş edip ücretsiz kutulama için fabrikamıza gönderir.**
 
 - **Standart 4 parçalı perakende seti:** temizleme bezi, kılıf, dış kutu ve garanti kartı seçtiğiniz ambalaj fabrikasının malzeme ve renklerinden seçilir.
-- **Fabrikada ücretsiz paketleme:** ölçü ve teslim tarihleri önceden onaylandığında güneş gözlükleri veya [optik çerçeveler](/tr/product/optical-frames/) sevkiyat öncesi ücretsiz olarak ambalajınıza yerleştirilir. Bkz. [SSS](/tr/faq/) ve [hakkımızda](/tr/about-us/).
+- **Fabrikada ücretsiz paketleme:** ölçü ve teslim tarihleri önceden onaylandığında güneş gözlükleri veya [optik çerçeveler](/tr/product/optical-frames/) sevkiyat öncesi ücretsiz olarak ambalajınıza yerleştirilir. Daha geniş proje rotaları, MOQ'lar ve ticari koşullar için [OEM vs ODM gözlük rehberimize](/tr/blog/oem-vs-odm-eyewear/), [SSS](/tr/faq/) sayfasına ve [hakkımızda](/tr/about-us/) bölümüne bakın.
 
 ![Koyu PVD gunmetal kaplamalı heykelsi titanyum sap yan profili](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -103,43 +104,73 @@ Büyük ekranda tasarlanan karmaşık AI armalar 10–20 mm sap boyutuna küçü
 
 ### 1. Markalı numune için Kssmi hangi logo dosya formatını ister?
 
-AI, PDF, EPS veya SVG formatında vektörel dosya ile birlikte net ölçü ve konum gönderin; böylece doğrudan 2D çizime yerleştiririz.
+**AI, PDF, EPS veya SVG formatında vektörel çizimi kesin ölçüler ve konum bilgisiyle gönderin.**
+
+- Vektör dosyaları doğrudan 2D teknik çizime yerleştirilir; böylece kalıp veya numune öncesinde logo konumu ve oranı (sol sap, sağ sap, ön parça veya cam) onaylanır.
+- Sıfırdan yeni bir marka kimliği gerekiyorsa, mühendislik entegrasyonu öncesinde vektör varlıkları bir marka tasarımcısıyla netleştirin.
 
 ### 2. Lazer kazıma ile hidrolik şekillendirme arasındaki fark nedir?
 
-Lazer düz yüzey çizgisi oluşturur (dolgusuz veya 5 renkli). Hidrolik yağlı pres ise mühendislik ve fiziksel numune ile doğrulanan ~1 mm desen detayına kadar 3D kabartma üretir.
+**Lazer kazıma düz yüzey işaretleri oluştururken, hidrolik (yağlı pres) şekillendirme kabartmalı 3D donanım üretir.**
+
+- **Lazer kazıma:** dolgusuz veya altın, gümüş, beyaz, siyah ya da kırmızı dolgulu temiz düz çizgiler ve yazılar.
+- **Hidrolik yağlı pres:** mühendislik incelemesi ve fiziksel numune üzerinde doğrulanan ~1 mm'ye kadar ince desen detayına sahip kabartmalı 3D logolar, köprüler ve dekoratif plakalar.
 
 ### 3. Yapay zeka ile çizilmiş yoğun armalar 1:1 uygulanabilir mi?
 
-Genellikle teknik sadeleştirme gerekir; 10–20 mm boyutta dar boşluklar kapanır. Kalıp öncesi ölçek görüşü ve uyarlanmış çizim sunarız.
+**Genellikle gözlük ölçeğine uygun mühendislik sadeleştirmesi olmadan uygulanamaz.**
+
+- Büyük ekranlar için çizilen desenler, 10–20 mm'lik bir ambleme küçültüldüğünde birbirine kaynayan sık iç çizgiler barındırır.
+- Kssmi baştan net bir ölçek değerlendirmesi sunar ve kalıp öncesi aralıkları açılmış uyarlanmış bir çizim hazırlar.
 
 ### 4. Özel bakır tel çekirdek için kalıp ücreti ve MOQ nedir?
 
-Özel kalıp USD 200 olup ödendikten sonra müşteriye aittir; MOQ desen başına 300 adettir (`pcs`, yaklaşık USD 0,35/adet+). Her kaplama rengi ayrı 300 adetlik varyant sayılır.
+**Özel bir bakır tel çekirdek, desen ve kaplama rengi başına USD 200 özel kalıp ve 300 adet (`pcs`) MOQ gerektirir.**
+
+- USD 200 tutarındaki kalıp ödeme sonrası tamamen size ait olur; birim fiyat karmaşıklığa göre adet başına yaklaşık USD 0,35'ten başlar.
+- Her kaplama rengi (altın, şampanya altın, gümüş veya gunmetal) kendi 300 adetlik minimumuna sahip ayrı bir varyant sayılır.
 
 ### 5. Metal parçalarda hangi PVD ve ayna kaplamalar desteklenir?
 
-18 standart PVD rengi sunulur. Geniş ayna yüzeyler genellikle 2–3 geçiş gerektirir, çift/geçiş başına yaklaşık USD 0,60 ayrıca hesaplanır ve MOQ'su daha yüksektir.
+**Altın, rose gold, gümüş/krom ve gunmetal dahil 18 standart PVD kaplama rengi sunuyoruz.**
+
+- Geniş ayna parlaklığındaki yüzeyler, teklifte kesinleşen şekilde çift ve geçiş başına yaklaşık USD 0,60 ayrı ücretlendirilen çok geçişli kaplama (genellikle 2–3 geçiş, bazen daha fazla) gerektirir.
+- Çok geçişli ayna kaplamalar standart kaplamalara kıyasla daha yüksek MOQ ve ek kaplama süresi taşır.
 
 ### 6. Shenzhen menteşeleri vs. uluslararası menteşe markası ne zaman seçilmeli?
 
-3, 5 ve 7 varilli Shenzhen menteşeleri 300 çiftlik siparişlerle uyumludur. Belirli bir uluslararası optik menteşe markası model başı yaklaşık 3.000 çift gerektirir.
+**300 çiftlik standart lansmanlar için 3, 5 veya 7 varilli Shenzhen menteşelerini kullanın; uluslararası bir menteşe markasını yalnızca yüksek hacimlerde belirtin.**
+
+- Standart Shenzhen menteşeleri benzer gerginlik ve dayanımla 300 çiftlik çerçeve MOQ'una sorunsuz uyar.
+- Belirli bir uluslararası optik menteşe markası talep etmek model başına yaklaşık 3.000 çiftlik bağımsız bir tedarik minimumu getirir ve modeller arasında bölünemez.
 
 ### 7. Sap içine sınırlı seri numarası veya CE metni ekleyebilir miyiz?
 
-Evet: model/renk kodları, ileteceğiniz mevzuat metinleri ve `No. 001` gibi kısa numaralar tek veya çift sapa işlenebilir.
+**Evet: model kodları, renk referansları, müşteri tarafından sağlanan mevzuat metinleri ve sınırlı seri numaraları sap içine işlenebilir.**
+
+- `No. 001` gibi kısa seri numaraları, `No. 001 of 300` gibi uzun dizilere kıyasla dar sap yüzeyinde çok daha net görünür.
+- Kesin sertifikasyon veya mevzuat metinlerini nihai 2D çizim onayından önce iletin.
 
 ### 8. Marka tescili henüz sonuçlanmadıysa üretime başlanabilir mi?
 
-Uyumlu yüzey logolarında (lazer veya baskı) takvim önceden netleştirilirse üretim ilerleyebilir ve logo son aşamada uygulanır; bakır çekirdek ve 3D plakalar ise üretim öncesi kesinleşmelidir.
+**Uyumlu yüzey logoları için evet; kalıplı veya entegre donanımlar için hayır.**
+
+- Lazer kazıma veya sap baskısı gibi yüzey markalamaları, zamanlama ve şartlar önceden kararlaştırıldığında üretimin son aşamasına planlanabilir.
+- Özel bakır çekirdekler, gömme metal plakalar ve kabartmalı 3D amblemler çerçeve üretimi başlamadan önce kesinleştirilmelidir.
 
 ### 9. Kssmi özel kutu, kılıf veya temizleme bezi sağlar mı?
 
-Hayır: perakende ambalaj üretmiyor ve satmıyoruz. Uzman tedarikçiden alıp fabrikamıza gönderdiğinizde ücretsiz kutulama yapıyoruz.
+**Hayır: özel perakende ambalaj üretmiyor, tedarik etmiyor veya satmıyoruz.**
+
+- Kılıf, kutu, temizleme bezi ve garanti kartlarını doğrudan uzman bir ambalaj tedarikçisinden sipariş edip Shenzhen fabrikamıza gönderin.
+- Ölçüler ve varış tarihleri önceden onaylandığında, bitmiş gözlükleri ücretsiz olarak ambalajınıza yerleştiriyoruz.
 
 ### 10. Katalog modellere logo eklemek kalıp ücreti çıkarır mı?
 
-Yalnızca yüzey logosu ve standart renk değişimi çerçeve kalıbı gerektirmez; 3D metal plaka, özel bakır çekirdek veya şekil değişikliği teklifte belirtilen kalıp ücretine tabidir.
+**Yüzey logoları ve standart renkler çerçeve kalıbından kaçınır; özel 3D donanımlar ayrı kalıp gerektirir.**
+
+- Baskı logolar, sap lazer kazıma ve standart kaplamalar mevcut katalog formunu çerçeve kalıp ücreti olmadan korur.
+- Kabartmalı 3D metal plakalar, özel bakır tel çekirdekler, değiştirilmiş sap geometrisi veya yeni ön çerçeve formları ödeme öncesi teklifte onaylanan özel kalıp ücreti doğurur.
 
 ---
 

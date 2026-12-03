@@ -18,6 +18,7 @@ tags:
   - "pangembangan-kacamata-kustom"
 seoTitle: "Kacamata OEM vs ODM: Apa Bedane? | Kssmi"
 seoDescription: "Kacamata OEM vs ODM: sapa sing ngrancang bingkai, sapa sing nduweni cetakan (mold), pira pesenan minimal sejatine, lan kena apa biaya sampel dudu rega pesenan sampeyan."
+seoKeywords: "kacamata oem vs odm, produsen kacamata kustom, pabrik kacamata hitam odm, produksi kacamata label pribadi, pangembangan kacamata kustom, produsen kacamata hitam oem, jalur produksi kacamata"
 ---
 
 ## Jawaban cekak
@@ -65,11 +66,9 @@ Iki sebabe rong proyek sing padha-padha diarani "OEM" bisa duwe penawaran rega s
 
 **Ing OEM, tugase pabrik iku produksi, dudu ngrancang desain.** Sampeyan nggawa desain sing wis disetujoni; awake dhewe nangani bahan, tooling, perakitan, kontrol kualitas lan pengepakan.
 
-Spesifikasi OEM sing bisa digarap nyakup ukuran lan pas-ora bingkai, bahan lan werna, bahan lan fungsi lensa, file logo lan panggonane, engsel lan piranti keras, sarta jumlah per model lan werna. Yen spesifikasine durung lengkap, kekurangane dirampungake liwat puteran sampel, sing ngentekake wektu luwih akeh tinimbang ngrampungake ing kertas.
+Spesifikasi OEM sing bisa digarap nyakup ukuran lan pas-ora bingkai, bahan lan werna, bahan lan fungsi lensa, [file logo lan panggonane, engsel lan piranti keras](/jv/blog/eyewear-branding-logo-hardware/), sarta jumlah per model lan werna. Yen spesifikasine durung lengkap, kekurangane dirampungake liwat puteran sampel, sing ngentekake wektu luwih akeh tinimbang ngrampungake ing kertas.
 
-Urutane yaiku: tinjauan teknik lan penawaran rega, banjur konfirmasi 2D kanthi nganti telung puteran revisi, banjur tooling yen dibutuhake, banjur sampel fisik, banjur produksi massal sawise sampel disetujoni.
-
-Kanggo proyek kustom lengkap sing adhedhasar desain sampeyan, gambar 2D, rendering lan gambar produksi dadi duweke sampeyan yen biaya pangembangan sing gegandhengan wis dibayar. Gambar mau ora digunakake maneh kanggo pelanggan liya. Tooling sing wis dibayar lunas uga dadi duweke sampeyan, lan mung digunakake kanggo proyek sampeyan sing wis dikonfirmasi.
+Urutane yaiku: tinjauan teknik lan penawaran rega, banjur konfirmasi 2D kanthi nganti telung puteran revisi, banjur tooling yen dibutuhake, banjur sampel fisik, banjur produksi massal sawise sampel disetujoni. Aturan kepemilikan gambar kustom lan tooling sing wis dibayar dijupuk ing bagean kepemilikan ing ngisor iki.
 
 ## ODM ing praktike
 
@@ -78,15 +77,15 @@ Kanggo proyek kustom lengkap sing adhedhasar desain sampeyan, gambar 2D, renderi
 Brief sing ngasilake gambar sepisanan sing siap digunakake nyakup enem perkara:
 
 1. Jinis bingkai — kacamata ireng (sunglasses), optik, tanpa bingkai (rimless), olahraga utawa hibrida.
-2. Arahan bahan — asetat, titanium, logam, serat karbon utawa TR-90.
-3. Syarat lensa — kategori, werna (tint), polarisasi, fotokromik utawa panyaring sinar biru.
+2. [Arahan bahan](/jv/blog/eyewear-frame-materials-comparison/) — asetat, titanium, logam, serat karbon utawa TR-90.
+3. [Syarat lensa](/jv/blog/eyewear-lens-materials-comparison/) — kategori, werna (tint), polarisasi, fotokromik utawa panyaring sinar biru.
 4. Pasar tujuan lan rega eceran — loro iki sing paling nemtokake pilihan bahan lan piranti keras.
 5. Merek — file artwork logo, metode lan panggonan.
 6. Jumlah per model lan tanggal peluncuran sing ditargetake.
 
 ODM mlaku liwat tahapan sing padha karo OEM: gambar teknis 2D sajrone 3–10 dina kerja, nganti telung puteran revisi, persetujuan tertulis sampeyan, banjur tooling lan sampel fisik, banjur produksi massal.
 
-Rong watesan sing penting. Gambar referensi iku kanggo nuntun desain asli; dudu ijin kanggo njiplak bingkai merek liya, lan awake dhewe njaluk sampeyan mung ngirim desain lan logo sing sampeyan duwe hak nggunakake. Lan asal desain ora nemtokake kepemilikan: kanggo garapan kustom sing dikembangake saka brief sampeyan, gambare dadi duweke sampeyan yen biaya pangembangan wis dibayar.
+Gambar referensi iku kanggo nuntun desain asli; dudu ijin kanggo njiplak bingkai merek liya, lan awake dhewe njaluk sampeyan mung ngirim desain lan logo sing sampeyan duwe hak nggunakake. Sanajan tim awake dhewe sing nggawe gambar 2D saka brief sampeyan, gambar kustom tetep dadi duweke sampeyan yen biaya pangembangan wis dibayar.
 
 ## Private label adhedhasar katalog
 
@@ -116,27 +115,23 @@ Aturan sing luwih gampang dimangerteni saiki tinimbang mengko:
 - **Tooling sing wis ana ora mbusak minimal.** Nganggo maneh konstruksi katalog ngirit biaya tooling, dudu jumlah pesenan.
 - **Sampel iku kanggo evaluasi, dudu pasokan pesenan cilik.** Sampel nuntun menyang pesenan produksi; dudu cara kanggo tuku 20 utawa 50 pasang.
 
-Siji detail bahan ngowahi rencana werna. Lembaran asetat Mazzucchelli nduweni minimal bahan mentah sing luwih dhuwur banget — bahan sing cukup kanggo kira-kira 1,000 pasang kanggo siji gaya ing siji werna — mula pesenan sepisanan ing asetat Italia nyatane mung siji werna per gaya. Kanthi asetat JIMEI utawa JINYU, pembagian telung werna bisa mlaku wiwit saka 100 pasang per werna.
+Siji detail bahan ngowahi rencana werna. Lembaran asetat Mazzucchelli nduweni minimal bahan mentah sing luwih dhuwur banget — bahan sing cukup kanggo kira-kira 1,000 pasang kanggo siji gaya ing siji werna — mula pesenan sepisanan ing asetat Italia nyatane mung siji werna per gaya. Kanthi asetat JIMEI utawa JINYU, pembagian telung werna bisa mlaku wiwit saka 100 pasang per werna. Kanggo rincian lengkap, deleng [pandhuan MOQ kacamata kustom](/jv/faq/custom-eyewear-moq/).
 
 ![MOQ kacamata asetat lan pembagian produksi telung werna](/media/blogs/oem-vs-odm-eyewear/moq-colour-split.webp)
 
-## Biaya sampel dudu rega pesenan sampeyan
+## Biaya sampel, syarat pembayaran lan apa sing bali
 
-Iki salah paham sing paling kerep awake dhewe temoni. Sampel kustom dudu produksi cilik-cilikan. Siji bingkai nanggung garapan desain, tooling, golek bahan, komponen kustom lan proses manual sing kudune disebar menyang atusan pasang, mula biaya sampel luwih larang tinimbang rega satuan grosir.
-
-Biaya sampel, pangembangan, tooling lan gambar 2D sing memenuhi syarat bakal dikreditake menyang pembayaran produksi massal yen desain sing padha tekan akumulasi 1,000 pasang sajrone 12 sasi; biaya kirim ora kalebu. Kanggo konstruksi injeksi TR-90, wates akumulasi sing beda lan luwih dhuwur ditrapake lan dicathet ing penawaran rega. Yen penawaran sepisanan katon larang per pasange, pisahake item sapisan saka item sing terus-terusan — angka iku sing penting ing volume gedhe.
-
-## Apa sing sampeyan bayar, lan apa sing bali
+**Sampel kustom dudu produksi cilik-cilikan — siji bingkai nglumpukake garapan desain, tooling, golek bahan, komponen kustom lan proses manual, mula biaya sampel luwih larang tinimbang rega satuan grosir.** Yen penawaran sepisanan katon larang per pasange, pisahake item sapisan saka rega satuan sing terus-terusan.
 
 Biaya sampel, pangembangan lan tooling dibayar lunas sadurunge tahape diwiwiti; pabrik ora nanggung biaya pangembangan kanggo pesenan mengko. Produksi massal mbutuhake DP 50% liwat T/T sawise sampel disetujoni, kanthi pelunasan sadurunge dikirim. Pembayaran nganggo USD liwat transfer bank, rega satuan standar yaiku EXW, lan pengiriman nganggo DHL utawa forwarder sing sampeyan tunjuk kanthi ongkos kirim, bea masuk lan pajak diwenehake kanthi kapisah.
 
-Telung ketentuan ngurangi risiko mbayar pangembangan sing ora sida mlaku:
+Telung ketentuan ngurangi risiko mbayar pangembangan sadurunge komitmen volume:
 
-- **Kredit biaya.** Kaya ing ndhuwur: biaya sing memenuhi syarat dikreditake yen desain sing padha tekan 1,000 pasang sajrone 12 sasi, ora kalebu ongkos kirim. TR-90 ngetutake watesane dhewe.
-- **Mandheg sadurunge tooling.** Yen sampeyan mriksa gambar 2D lan mandheg sadurunge tooling diwiwiti, biaya garapan desain 2D ditahan lan turahane dibalekake menyang rekening pembayaran asal sajrone 10 dina kerja, dikurangi biaya transfer 0.5%. Gambar 2D sing wis rampung tetep dadi duweke sampeyan.
-- **Kepemilikan tooling.** Cetakan lan tooling sing dibayar pelanggan dadi duweke pelanggan. Biasane disimpen ing pabrik awake dhewe kanggo produksi, ora tau digunakake kanggo pelanggan liya, lan bisa dikirimake yen dijaluk sawise kabeh tagihan sing kudu dibayar rampung dilunasi. Produksi ulang kanggo desain sing padha ora kena biaya tooling anyar sajrone tooling isih bisa digunakake.
+- **Kredit biaya.** Biaya sampel, pangembangan, tooling lan gambar 2D sing memenuhi syarat bakal dikreditake menyang pembayaran produksi massal yen desain sing padha tekan akumulasi 1,000 pasang sajrone 12 sasi, ora kalebu ongkos kirim. Kanggo konstruksi injeksi TR-90, biaya tooling lan sampel dikreditake yen gaya sing padha tekan akumulasi 30,000 pasang sajrone 24 sasi (ora kalebu ongkos kirim lan pajak), kaya sing dicathet ing penawaran rega.
+- **Mandheg sadurunge tooling.** Yen sampeyan mandheg sadurunge tooling diwiwiti — sawise mriksa lan nyetujoni gambar 2D — USD 200 ditahan kanggo garapan 2D sing wis rampung lan turahane dibalekake menyang rekening pembayaran asal sajrone 10 dina kerja, dikurangi biaya transfer 0.5%. Gambar 2D sing wis rampung tetep dadi duweke sampeyan.
+- **Ora ana pengembalian dana yen tooling wis diwiwiti.** Yen tooling wis diwiwiti, cetakan wis dipotong kanggo desain sampeyan lan ora ana pengembalian dana sing ditrapake, sanajan tooling sing wis dibayar tetep dadi duweke sampeyan miturut aturan kepemilikan ing ngisor iki.
 
-Yen tooling wis diwiwiti, cetakan wis dipotong kanggo desain sampeyan lan ora ana pengembalian dana sing ditrapake.
+Deleng [syarat lengkap biaya sampel lan pangembangan](/jv/faq/oem-sample-development-fees/).
 
 ## Jadwal, lan kapan jam wiwit mlaku
 
@@ -148,7 +143,7 @@ Yen tooling wis diwiwiti, cetakan wis dipotong kanggo desain sampeyan lan ora an
 | Tooling lan sampel kustom lengkap | 60 dina kerja | Gambar disetujoni lan biaya sing gegandhengan dibayar lunas |
 | Produksi massal | 60 dina kerja | Sampel disetujoni lan DP 50% ditampa |
 
-Rencanakake mundur saka tanggal peluncuran sampeyan. Koleksi kustom lengkap sepisanan nyatane mbutuhake udakara lima nganti nem sasi saka wiwitan nganti pungkasan yen sampeyan nglebokake konfirmasi desain, persetujuan sampel lan produksi. Yen wektu iku luwih suwe tinimbang target wektu sampeyan, proyek adhedhasar katalog utawa nyetel konstruksi sing wis ana dadi alternatif sing realistis.
+Rencanakake mundur saka tanggal peluncuran sampeyan. Koleksi kustom lengkap sepisanan nyatane mbutuhake udakara lima nganti nem sasi saka wiwitan nganti pungkasan yen sampeyan nglebokake konfirmasi desain, persetujuan sampel lan produksi. Yen wektu iku luwih suwe tinimbang target wektu sampeyan, proyek adhedhasar katalog utawa nyetel konstruksi sing wis ana dadi alternatif sing realistis. Deleng [wektu garap produksi OEM/ODM](/jv/faq/oem-odm-production-lead-times/).
 
 ![Ketrampilan pangembangan tooling kacamata lan jadwal gawe sampel](/media/blogs/oem-vs-odm-eyewear/tooling-sampling-timeline.webp)
 
@@ -156,13 +151,13 @@ Rencanakake mundur saka tanggal peluncuran sampeyan. Koleksi kustom lengkap sepi
 
 Kepemilikan ngetutake pembayaran, lan beda-beda miturut jalure:
 
-- **Gambar.** Kanggo proyek kustom lengkap sing dikembangake saka desain sampeyan, gambar 2D, rendering lan gambar produksi dadi duweke sampeyan lan ora digunakake maneh kanggo pelanggan liya.
-- **Tooling.** Tooling sing wis dibayar lunas iku duweke sampeyan, disimpen khusus kanggo desain sing wis dikonfirmasi, disimpen ing pabrik awake dhewe kanggo produksi kajaba sampeyan njaluk dibalekake.
+- **Gambar lan CAD.** Kanggo proyek kustom lengkap sing dikembangake saka desain sampeyan, gambar 2D, rendering lan gambar produksi dadi duweke sampeyan yen biaya pangembangan sing gegandhengan wis dibayar lan ora digunakake maneh kanggo pelanggan liya; file 3D/CAD iku asil kerja berbayar kapisah sing mung digawe yen disepakati kanthi jelas.
+- **Tooling.** Tooling sing wis dibayar lunas iku duweke sampeyan, disimpen khusus kanggo proyek sampeyan sing wis dikonfirmasi, lan biasane tetep ana ing pabrik awake dhewe kanggo produksi (pesenan ulang ora kena biaya tooling anyar sajrone cetakan isih bisa digunakake tanpa komponen kustom anyar). Sawise kabeh tagihan sing kudu dibayar rampung dilunasi, tooling sing wis dibayar bisa dikirimake kanthi biaya transportasi ditanggung sampeyan.
 - **Model katalog lan keahlian teknis.** Iki tetep dadi duweke Kssmi, sing dadi sebabe proyek private label adhedhasar katalog ora bisa eksklusif.
 - **NDA.** Awake dhewe bisa mriksa lan napakastani NDA sampeyan, utawa nyedhiyakake NDA timbal-balik yen dijaluk, sadurunge desain rahasia dituduhake.
 - **Kerahasiaan klien.** Awake dhewe ora tau ngonfirmasi utawa ngrembug merek apa wae sing awake dhewe produksi.
 
-Yen eksklusivitas iku penting, jalure yaiku desain kustom kanthi tooling sing dibayar: cetakan mung digunakake kanggo proyek sampeyan. Bentuk katalog sing nganggo logo sampeyan ora bisa digawe eksklusif.
+Yen eksklusivitas iku penting, jalure yaiku desain kustom kanthi tooling sing dibayar: cetakan mung digunakake kanggo proyek sampeyan. Bentuk katalog sing nganggo logo sampeyan ora bisa digawe eksklusif. Deleng [syarat NDA lan kepemilikan tooling](/jv/faq/eyewear-nda-and-tooling-ownership/).
 
 ## Apa sing ora awake dhewe tindakake
 
@@ -190,43 +185,73 @@ Awake dhewe ora menehi rega proyek sadurunge ndeleng desain utawa referensine. S
 
 ### 1. Apa bedane OEM, ODM lan private label?
 
-OEM tegese awake dhewe produksi miturut desain sing wis sampeyan tetepake. ODM tegese awake dhewe ngembangake desain saka arahan sampeyan. Private label nerangake merek sapa sing dipasang ing produk lan bisa ditrapake ing proyek adhedhasar katalog utawa kustom.
+**OEM lan ODM iku jalur desain; private label iku lapisan merek.**
+
+- **OEM:** awake dhewe produksi miturut desain utawa spesifikasi teknis sing wis sampeyan tetepake.
+- **ODM:** awake dhewe ngembangake desain saka sketsa, foto utawa konsep sampeyan, dene private label masang merek sampeyan ing bingkai katalog utawa kustom.
 
 ### 2. Endi sing luwih apik kanggo merek kacamata anyar, OEM utawa ODM?
 
-Gumantung saka apa sing bisa sampeyan kirim dina iki. Yen duwe konsep nanging durung duwe desain dadi, ODM luwih cendhak jalure amarga tim awake dhewe sing nggawe gambar. Yen wis duwe spesifikasi sing fix, OEM nyegah sampeyan mbayar kaping pindho kanggo garapan desain. Yen durung duwe loro-lorone, miwiti saka referensi katalog lan evaluasi sampel.
+**Pilih adhedhasar aset desain sing bisa sampeyan kirim dina iki.**
+
+- **ODM** cocok kanggo konsep utawa foto referensi amarga tim teknik awake dhewe sing nggawe gambar 2D; **OEM** cocok kanggo spesifikasi sing wis rampung tanpa mbayar kaping pindho kanggo garapan desain.
+- Yen durung duwe loro-lorone, miwiti kanthi ngevaluasi sampel referensi katalog sadurunge mutusake arep kustom.
 
 ### 3. Pira pesenan minimal (MOQ)?
 
-Umume model asetat, logam lan titanium kustom diwiwiti saka 300 pasang per model, biasane dibagi nganti telung werna kanthi 100 pasang. Serat karbon diwiwiti saka 200 pasang per model. TR-90 mbutuhake 1,200 pasang per gaya, kanthi paling ora 600 pasang per werna. Minimal iku per model, dudu per pesenan.
+**Umume model asetat, logam lan titanium kustom diwiwiti saka 300 pasang per model.**
+
+- **MOQ bingkai:** 300 pasang/model kanggo asetat, logam lan titanium (nganti 3 werna × 100); 200 kanggo serat karbon; 1,200 kanggo TR-90 (paling ora 600 pasang per werna).
+- **Aturan per model:** minimal ditrapake per model, dudu per pesenan, lan ora bisa digabung antarane gaya.
 
 ### 4. Apa aku bisa mbagi minimal ing sawetara model utawa werna?
 
-Ing werna-werna saka model sing padha, bisa: 300 pasang bisa dadi telung variasi werna kanthi 100 pasang. Antarane model sing beda, ora bisa. Saben model nduweni persiapan pangembangan lan produksi dhewe-dhewe, lan batch sepisanan sing mung separo ora diprodhuksi kanggo dirampungake mengko.
+**Ing werna-werna saka model sing padha, bisa; ing model sing beda, ora bisa.**
+
+- Model standar 300 pasang bisa dibagi dadi nganti telung variasi werna kanthi 100 pasang (kajaba yen nganggo lembaran Mazzucchelli Italia, sing nyatane mung siji werna per batch 300 pasang).
+- Saben model nduweni tooling lan persiapan produksi dhewe-dhewe, lan batch sepisanan sing mung separo ora diprodhuksi kanggo dirampungake mengko.
 
 ### 5. Apa biaya sampel iku rega pesenanku?
 
-Ora. Sampel kustom nglumpukake biaya desain sapisan, tooling lan persiapan menyang siji bingkai, mula regane luwih dhuwur tinimbang rega satuan grosir. Biaya sing memenuhi syarat dikreditake menyang pembayaran produksi massal yen desain sing padha tekan 1,000 pasang sajrone 12 sasi, ora kalebu ongkos kirim; TR-90 ngetutake watesan dhewe.
+**Ora — sampel nglumpukake biaya desain sapisan, tooling lan persiapan menyang siji bingkai.**
+
+- Biaya sampel mesthi luwih dhuwur tinimbang rega satuan grosir amarga persiapan sapisan ora disebar menyang atusan pasang.
+- Biaya sing memenuhi syarat dikreditake menyang produksi massal yen tekan akumulasi 1,000 pasang sajrone 12 sasi (30,000 pasang sajrone 24 sasi kanggo TR-90), ora kalebu ongkos kirim lan pajak TR-90.
 
 ### 6. Apa aku butuh file CAD utawa desainer kanggo miwiti?
 
-Ora. Sketsa, foto produk, gambar referensi utawa konsep gawean AI wis cukup kanggo tinjauan teknik. Tim awake dhewe nggawe gambar teknis 2D kanggo sampeyan setujoni.
+**Ora — sketsa, foto produk, gambar referensi utawa konsep gawean AI wis cukup.**
+
+- Tim teknik awake dhewe mriksa brief sampeyan lan nggawe gambar teknis 2D sajrone 3–10 dina kerja kanggo persetujuan tertulis sampeyan.
+- File 3D/CAD mung digawe minangka asil kerja berbayar kapisah yen disepakati kanthi jelas.
 
 ### 7. Sapa sing nduweni cetakan (mold) lan gambare?
 
-Kanggo proyek kustom lengkap sing adhedhasar desain sampeyan, gambar dadi duweke sampeyan sawise biaya pangembangan dibayar, lan tooling sing wis dibayar lunas dadi duweke sampeyan, disimpen khusus kanggo proyek sampeyan. Model katalog lan keahlian manufaktur tetep dadi duweke Kssmi.
+**Gambar 2D kustom lan tooling sing wis dibayar lunas iku duweke sampeyan; model katalog tetep duweke Kssmi.**
+
+- Sawise biaya pangembangan dibayar, gambar 2D, rendering lan gambar produksi dadi duweke sampeyan lan ora tau digunakake maneh kanggo panuku liya.
+- Tooling sing wis dibayar iku eksklusif kanggo proyek sampeyan lan bisa dikirimake sawise kabeh tagihan sing kudu dibayar rampung dilunasi (biaya transportasi ditanggung sampeyan).
 
 ### 8. Apa aku bisa entuk desain eksklusif?
 
-Bisa, liwat desain kustom kanthi tooling sing dibayar: cetakan mung digunakake kanggo proyek sampeyan. Konstruksi katalog sing digunakake kanggo private label tetep kasedhiya kanggo panuku liya lan ora bisa digawe eksklusif.
+**Bisa, liwat desain kustom kanthi tooling sing dibayar lan dikonfirmasi kanthi tulisan.**
+
+- Cetakan kustom disimpen khusus kanggo proyek sampeyan lan ora tau digunakake kanggo pelanggan liya.
+- Bentuk katalog sing nganggo logo sampeyan ora bisa digawe eksklusif lan tetep kasedhiya kanggo panuku liya.
 
 ### 9. Apa sampeyan adol stok siap kirim?
 
-Ora. Model katalog iku referensi lan sampel evaluasi; saben pasang produksi digawe kanggo sawijining merek. Sampel stok iku kanggo evaluasi kualitas lan nuntun menyang pesenan produksi.
+**Ora — saben pasang produksi digawe miturut pesenan kanggo sawijining merek.**
+
+- Model katalog mung dadi referensi desain lan dudu inventaris grosir.
+- Sampel evaluasi stok mbutuhake 2–5 dina kerja (utawa ~10 dina kerja nganggo logo standar kanthi biaya US$15/model) kanggo mriksa kualitas gawean sadurunge produksi massal.
 
 ### 10. Apa sampeyan bisa nyedhiyakake kemasan ritel utawa lensa resep?
 
-Ora. Awake dhewe ora nggawe utawa nyedhiyakake kemasan ritel, lan ora produksi lensa resep. Bingkai optik dikirim nganggo lensa demo.
+**Ora — awake dhewe ora nggawe kemasan ritel lan ora produksi lensa resep.**
+
+- Sampeyan bisa pesen wadah, kothak lan kain lap saka pemasok khusus banjur dikirim menyang awake dhewe kanggo pengepakan gratis bareng kacamata dadi.
+- Bingkai optik dikirim nganggo lensa demo sing siap dipasangake lensa ing optik lokal.
 ---
 
 ## Ringkesan

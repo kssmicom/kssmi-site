@@ -29,9 +29,9 @@ Bagi pemilik jenama, pereka bebas, pembeli label peribadi dan peruncit yang memp
 
 ## 1. Sahkan syarikat sebelum katalog
 
-**Mulakan dengan entiti undang-undang dan kilang, bukan katalog.** Minta nama syarikat berdaftar dan nombor pendaftaran, alamat kilang, lesen perniagaan dan lawatan kilang secara langsung atau rakaman. Periksa proses mana yang dibuat sendiri — reka bentuk, kejuruteraan, acuan, penggilap, pemasangan, kawalan kualiti — dan mana yang disubkontrak. Tanya pasaran eksport kilang dan bukti audit atau kapasiti yang boleh dikongsi. Pembekal yang tidak dapat menyebut entiti undang-undang, alamat kilang atau pemegang akaun banknya ialah tanda bahaya.
+**Mulakan dengan entiti undang-undang dan kilang, bukan katalog.** Minta nama syarikat berdaftar dan nombor pendaftaran, alamat kilang, lesen perniagaan dan lawatan kilang secara langsung atau rakaman. Semasa lawatan video, minta untuk melihat meja CNC, penggilap, pemasangan dan QC yang sedang beroperasi berbanding sekadar dinding bilik pameran, serta sahkan pemegang akaun bank sepadan dengan entiti undang-undang yang berkontrak. Periksa proses mana yang dibuat sendiri dan mana yang disubkontrak, pasaran eksport kilang serta bukti audit atau kapasiti yang boleh dikongsi. Pembekal yang tidak dapat menyebut entiti undang-undang, alamat kilang atau pemegang akaun banknya ialah tanda bahaya.
 
-Sebagai rujukan, entiti kontrak kami ialah **Kssmi Technology Co., Limited** (Hong Kong, Syarikat No. 81461007); pejabat dan kilang kami di **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. Kilang telah mengeluarkan cermin mata di Shenzhen sejak **2003**, dengan reka bentuk, kejuruteraan, CNC, penggilap, pemasangan dan kawalan kualiti di dalam kilang; bahan mentah asas dibeli dari luar. Lawatan mengikut temu janji, dan kami berkongsi video kilang, pengeluaran dan QC. Senarai pelanggan kekal sulit di bawah NDA.
+Sebagai rujukan, entiti kontrak kami ialah **Kssmi Technology Co., Limited** (Hong Kong, Syarikat No. 81461007); pejabat dan kilang kami di **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. Kilang telah mengeluarkan cermin mata di Shenzhen sejak **2003**, dengan reka bentuk, kejuruteraan, CNC, penggilap, pemasangan dan QC di dalam kilang manakala bahan mentah asas dibeli dari luar. Lawatan mengikut temu janji, kami berkongsi video kilang, pengeluaran dan QC, dan senarai pelanggan kekal sulit di bawah NDA.
 
 ![Lantai pengeluaran kilang cermin mata di Shenzhen](/media/blogs/eyewear-manufacturer-checklist/factory-verification.webp)
 
@@ -41,90 +41,51 @@ Sebagai rujukan, entiti kontrak kami ialah **Kssmi Technology Co., Limited** (Ho
 
 | Laluan | Siapa memulakan reka bentuk | Apa anda hantar | Apa kilang buat |
 | --- | --- | --- | --- |
-| OEM | Anda | Reka bentuk diluluskan, spesifikasi atau lukisan teknikal | Semakan kejuruteraan, acuan jika perlu, sampel, pengeluaran dan kawalan kualiti |
-| ODM | Pasukan reka bentuk kilang, mengikut arahan anda | Lakaran, foto, rujukan atau konsep AI | Pembangunan reka bentuk, lukisan 2D, acuan, sampel, pengeluaran dan kawalan kualiti |
+| OEM | Anda | Reka bentuk diluluskan, spesifikasi atau lukisan teknikal | Semakan kejuruteraan, acuan jika perlu, sampel, pengeluaran dan QC |
+| ODM | Pasukan reka bentuk kilang, mengikut arahan anda | Lakaran, foto, rujukan atau konsep AI | Pembangunan reka bentuk, lukisan 2D, acuan, sampel, pengeluaran dan QC |
 | Label peribadi | Struktur katalog sedia ada atau reka bentuk OEM/ODM tersuai | Artwork jenama dan logo, warna, pilihan kanta dan perkakasan | Meletakkan jenama anda pada spesifikasi katalog atau tersuai |
 
-Projek label peribadi berasaskan katalog biasanya menggunakan semula struktur dan acuan sedia ada; projek label peribadi tersuai mengikut acuan OEM/ODM. Laluan, bahan dan struktur menentukan acuan, MOQ dan masa penghantaran, bukan nama sahaja.
-
-Model katalog ialah **rujukan reka bentuk, bukan stok**. Setiap pasang pengeluaran dibuat mengikut pesanan; sampel untuk penilaian, bukan pesanan kecil. Eksklusiviti memerlukan reka bentuk tersuai dengan acuan berbayar; bentuk katalog dengan logo anda tidak boleh eksklusif. Lihat [panduan cermin mata OEM vs ODM](/ms/blog/oem-vs-odm-eyewear/).
+Laluan, bahan dan struktur menentukan acuan, MOQ dan masa penghantaran, bukan nama sahaja. Model katalog ialah **rujukan reka bentuk, bukan stok**: setiap pasang pengeluaran dibuat mengikut pesanan, sampel untuk penilaian berbanding pesanan kecil, dan eksklusiviti memerlukan reka bentuk tersuai dengan acuan berbayar. Lihat [panduan cermin mata OEM vs ODM](/ms/blog/oem-vs-odm-eyewear/).
 
 ## 3. Periksa keupayaan bahan, kanta dan perkakasan
 
-**Tanya apa yang kilang buat secara tetap, dan sama ada bahan serta kanta anda berada dalam lingkungan itu atau dibeli khas untuk pesanan anda.**
+**Tanya apa yang kilang buat secara tetap berbanding apa yang diperoleh secara ad hoc untuk pesanan anda.** Pembekal yang mendakwa semua bahan tanpa had pembinaan yang jelas sering mensubkontrakkan proses yang tidak biasa tanpa kawalan kualiti yang ketat.
 
-Bahan bingkai termasuk asetat, titanium tulen dan beta, keluli tahan karat 316, kupronikel (perak Jerman), gentian karbon dan TR-90. [Pilihan kanta](/ms/customization/lenses/) termasuk TAC, CR-39, PC, nilon (termasuk nilon komposit) dan Trivex mengikut spesifikasi, dengan kanta matahari UV400 sebagai standard serta versi terkutub, peralihan warna (gradien), cermin, fotokromik, kontras tinggi atau penapis cahaya biru. Lihat panduan [bahan bingkai](/ms/blog/eyewear-frame-materials-comparison/) dan [bahan kanta](/ms/blog/eyewear-lens-materials-comparison/). Bingkai optik dihantar dengan kanta demo; kami tidak mengeluarkan kanta preskripsi. Kami boleh membangunkan bingkai serasi kanta preskripsi, dan pemasangan kanta akhir dilakukan oleh pakar optik tempatan pelanggan.
+Keupayaan bingkai hendaklah disahkan bersama pilihan kanta dan perkakasan: asetat, titanium tulen dan beta, keluli tahan karat 316, kupronikel (perak Jerman), gentian karbon dan TR-90; kanta matahari UV400 dalam TAC, CR-39, PC, nilon (termasuk nilon komposit) dan Trivex mengikut spesifikasi dengan pilihan terkutub, peralihan warna, cermin, fotokromik, kontras tinggi atau penapis cahaya biru ([pilihan kanta](/ms/customization/lenses/)). Bingkai optik dihantar dengan kanta demo; kami tidak mengeluarkan kanta preskripsi, walaupun kami membangunkan bingkai serasi preskripsi untuk pemasangan oleh pakar optik tempatan.
 
-Perkakasan ialah bahagian pemeriksaan yang sama: [jenis engsel](/ms/customization/hinges/) dan bilangan laras, [warna saduran](/ms/customization/plating/) dan kaedah logo bergantung pada bahan dan kemasan. [Panduan penjenamaan dan perkakasan](/ms/blog/eyewear-branding-logo-hardware/) serta [halaman penyesuaian](/ms/customization/) menerangkan pilihan yang ada.
+Perkakasan tergolong dalam pemeriksaan yang sama: [jenis engsel](/ms/customization/hinges/) dan bilangan laras, [warna saduran](/ms/customization/plating/) dan kaedah logo bergantung pada bahan dan kemasan. Layari [katalog cermin mata hitam](/ms/product/sunglasses/), [katalog bingkai optik](/ms/product/optical-frames/) dan [halaman penyesuaian](/ms/customization/), atau semak panduan [bahan bingkai](/ms/blog/eyewear-frame-materials-comparison/), [bahan kanta](/ms/blog/eyewear-lens-materials-comparison/) dan [penjenamaan dan perkakasan](/ms/blog/eyewear-branding-logo-hardware/).
 
 ![Perkakasan engsel cermin mata tersuai](/media/blogs/eyewear-manufacturer-checklist/custom-hinge.webp)
 
-Tanya bahan, kanta dan perkakasan mana dibuat sendiri, mana dibeli dan warna kanta mana yang memerlukan pengeluaran khas. Layari [katalog cermin mata hitam](/ms/product/sunglasses/) dan [katalog bingkai optik](/ms/product/optical-frames/).
-
 ## 4. Sepakati MOQ, sampel dan kredit bayaran
 
-**Minimum dikira setiap model, setiap bahan, dalam satu kelompok pengeluaran.** Kuantiti tidak boleh digabung antara model, dan kelompok pertama yang tidak lengkap tidak dilengkapkan kemudian.
+**Periksa tiga perangkap sebelum membayar sebarang deposit:** sama ada minimum terpakai setiap model berbanding keseluruhan pesanan, sama ada minimum warna kanta ditambah di atas minimum bingkai, dan sama ada kredit bayaran sampel serta peraturan berhenti/pemulangan ditulis dalam sebut harga. Pembekal yang berdiam diri tentang MOQ warna kanta sebelum deposit sering memaksa pertukaran warna atau caj tambahan tidak dijangka kemudian, dan kilang yang menjanjikan minimum "boleh dirunding" tanpa terma bertulis jarang mengekalkannya semasa pengeluaran.
 
-| Bahan | Pesanan minimum |
-| --- | --- |
-| Kebanyakan model asetat, logam dan titanium tersuai | 300 pasang setiap model; biasanya 3 warna × 100 pasang |
-| Gentian karbon | 200 pasang setiap model |
-| TR-90 | 1,200 pasang setiap gaya; biasanya 2 warna × 600 pasang |
-
-Warna standard keempat pada model 300 pasang = **400 pasang** (4 × 100), bukan 4 × 75. Perubahan struktur, bahan atau geometri ialah model lain dengan minimum tersendiri. Bahan khas mungkin berbeza; sebut harga mengesahkannya. Pesanan label peribadi berasaskan katalog juga mengikut minimum setiap model. Untuk pelancaran kecil, kurangkan bilangan model, bukan MOQ setiap model: satu model × 300 pasang sah; setiap model tambahan membawa minimum sendiri. Lihat [panduan MOQ cermin mata tersuai](/ms/faq/custom-eyewear-moq/).
-
-Warna kanta mempunyai minimum berasingan, dikira setiap warna dan **ditambah** pada minimum bingkai:
-
-| Warna kanta | Minimum setiap warna |
-| --- | --- |
-| Warna pepejal standard | 100 pasang |
-| Peralihan warna | 150 pasang |
-| Salutan cermin (Revo) | 300 pasang |
-| Warna tersuai di luar katalog standard | 300 pasang |
-
-Peralihan warna bermula pada 150; cermin atau tersuai pada 300, walaupun laluan bingkai membenarkan 100 setiap warna. Tiada laluan caj tambahan di bawah minimum ini.
-
-**Sampel mengikut dua laluan: sampel penilaian katalog dan sampel pembangunan tersuai.** Ketersediaan, bayaran dan kos kurier disahkan dahulu; sampel untuk penilaian, bukan jualan stok atau pesanan kecil. Pembangunan standard asetat, logam atau titanium biasanya **USD 300–600**, termasuk satu sampel; sampel tambahan dikuotakan berasingan. Projek suntikan TR-90 memerlukan acuan keluli khusus dan kos acuan berasingan, disahkan dalam sebut harga. 2D termasuk **tiga pindaan kecil percuma**, kemudian kira-kira **USD 150** setiap satu; lukisan 2D berasingan kira-kira **USD 200**.
-
-Bayaran yang layak dikreditkan terhadap pesanan pukal:
-
-- **Bukan TR-90:** bayaran pembangunan, reka bentuk, acuan, sampel dan logo dari **1,000 pasang terkumpul dalam 12 bulan** (tidak termasuk tambang).
-- **TR-90:** bayaran acuan dan sampel dari **30,000 pasang terkumpul dalam 24 bulan** (tidak termasuk tambang dan cukai).
-
-Jika anda berhenti **sebelum acuan bermula** — acuan hanya bermula selepas kelulusan bertulis lukisan 2D anda — **USD 200** ditahan dan bakinya, termasuk kos kurier yang belum berlaku, dipulangkan dalam **10 hari bekerja**, setelah ditolak **0.5%**; PDF 2D tetap milik anda. Selepas acuan bermula, bayaran tidak dipulangkan. Lihat [terma bayaran sampel dan pembangunan](/ms/faq/oem-sample-development-fees/).
+**Penanda aras rujukan Kssmi:** Minimum terpakai **setiap model, setiap bahan, dalam satu kelompok pengeluaran** (tidak pernah digabung antara model atau dipecahkan kepada kelompok separa; perubahan pembinaan, bahan atau geometri ialah model berasingan, dan pesanan label peribadi berasaskan katalog mengikut peraturan setiap model yang sama). Kebanyakan model asetat, logam dan titanium tersuai bermula pada **300 pasang setiap model** (biasanya 3 warna × 100 pasang; warna keempat bermakna 400 pasang), gentian karbon bermula pada **200 pasang**, dan TR-90 memerlukan **1,200 pasang setiap gaya** (biasanya 2 × 600). Warna kanta ditambah di atas pada **100 pasang** (pepejal standard), **150** (peralihan warna) dan **300** (bersalut cermin atau tersuai luar katalog), tanpa pilihan caj tambahan di bawah minimum. Untuk pelancaran ringkas, kurangkan bilangan model berbanding cuba merundingkan MOQ setiap model. Pembangunan asetat, logam atau titanium tersuai standard biasanya **USD 300–600** termasuk satu sampel (acuan keluli TR-90 dikuotakan berasingan); lukisan 2D termasuk **tiga pindaan kecil percuma** (kemudian ~**USD 150** setiap satu; 2D berasingan ~**USD 200**). Bayaran yang layak dikreditkan kepada pukal pada **1,000 pasang terkumpul dalam 12 bulan** (bukan TR-90, tambang dikecualikan) atau **30,000 pasang dalam 24 bulan** (TR-90, tambang dan cukai dikecualikan). Berhenti **sebelum acuan bermula** (selepas kelulusan bertulis 2D) menahan **USD 200** dan memulangkan bakinya dalam **10 hari bekerja**, ditolak **0.5%**; setelah acuan bermula, bayaran tidak dipulangkan. Lihat [panduan MOQ cermin mata tersuai](/ms/faq/custom-eyewear-moq/) dan [terma bayaran sampel dan pembangunan](/ms/faq/oem-sample-development-fees/).
 
 ## 5. Petakan pintu proses dan jadual
 
-**Program yang boleh dipercayai mempunyai pintu kelulusan yang kelihatan:** semakan kejuruteraan dan sebut harga → kelulusan lukisan 2D → acuan jika perlu → kelulusan sampel → pengeluaran pukal.
+**Kenal pasti jadual realistik dengan memeriksa sama ada setiap peringkat mempunyai pencetus mula bertulis.** Kilang yang boleh dipercayai menjalankan pintu berturutan — semakan kejuruteraan dan sebut harga → kelulusan lukisan 2D → acuan jika perlu → kelulusan sampel → pengeluaran pukal — yang terikat dengan kelulusan dan pembayaran yang jelas, bukan janji kabur "30–45 hari" atau harga unit tetap sebelum melihat reka bentuk anda.
 
-Masa yang diterbitkan sekarang: lukisan 2D mengambil **3–10 hari bekerja** selepas pengesahan sebut harga dan penerimaan bayaran reka bentuk atau pembangunan yang berkenaan; sampel tersuai, termasuk acuan jika perlu, kira-kira **60 hari bekerja** selepas kelulusan lukisan dan bayaran penuh; pengeluaran pukal kira-kira **60 hari bekerja** selepas kelulusan sampel dan pendahuluan 50%, untuk semua bahan termasuk TR-90 dan asetat. Siri tersuai pertama biasanya mengambil **lima hingga enam bulan** dari awal hingga akhir, ditambah penghantaran. Bahan dan struktur boleh mempengaruhi jadual pukal; tarikh mengikat ada dalam sebut harga.
+**Penanda aras rujukan Kssmi:** Setelah brief lengkap tiba, sebut harga terperinci biasanya menyusul dalam **tiga hari bekerja** selepas semakan kejuruteraan. Masa penghantaran yang diterbitkan ialah **3–10 hari bekerja** untuk lukisan 2D (selepas pengesahan sebut harga dan bayaran berkenaan), kira-kira **60 hari bekerja** untuk sampel tersuai termasuk acuan (selepas kelulusan lukisan dan bayaran penuh), dan kira-kira **60 hari bekerja** untuk pengeluaran pukal bagi semua bahan termasuk TR-90 dan asetat/kepingan (selepas kelulusan sampel dan pendahuluan 50%). Dari awal hingga akhir, siri tersuai pertama biasanya mengambil **lima hingga enam bulan** ditambah penghantaran; kuantiti lebih besar tidak memendekkan peringkat berturutan, dan tarikh mengikat ada dalam sebut harga. Lihat [masa pengeluaran OEM/ODM](/ms/faq/oem-odm-production-lead-times/).
 
 ![Bingkai cermin mata disemak terhadap lukisan teknikal](/media/blogs/eyewear-manufacturer-checklist/engineering-drawing.webp)
 
-Jam bermula pada kelulusan dan pembayaran, bukan sentuhan pertama; masa penjelasan bank, cuti dan kelulusan lewat mengubah tarikh. Peringkat berjalan berturutan dan kuantiti lebih besar tidak memendekkannya. Minta jadual bertulis dengan pencetus mula dan pemilik kelulusan bagi setiap pintu.
-
-Kilang yang boleh dipercayai tidak memberikan harga unit tetap sebelum melihat reka bentuk atau rujukan anda. Setelah brief lengkap diterima, sebut harga terperinci biasanya keluar dalam tiga hari bekerja selepas semakan kejuruteraan. Lihat [masa pengeluaran OEM/ODM](/ms/faq/oem-odm-production-lead-times/).
-
 ## 6. Dokumenkan pemilikan, NDA dan eksklusiviti
 
-**Sebelum berkongsi reka bentuk sulit, sepakati cara maklumat dan aset dikendalikan.** Kami boleh menyemak NDA anda atau menyediakan NDA bersama atas permintaan; ia melindungi reka bentuk anda serta sebut harga, kos dan maklumat pembekal kami.
+**Jangan kelirukan NDA dengan perjanjian pemilikan atau eksklusiviti.** NDA melindungi kerahsiaan sebelum anda berkongsi fail; pemilikan, pengeluaran dan eksklusiviti memerlukan terma bertulis berasingan khusus projek sebelum acuan bermula. Mana-mana pembekal yang menjanjikan eksklusiviti pada bingkai katalog dengan logo anda ialah tanda bahaya.
 
-Untuk projek tersuai sepenuhnya berdasarkan reka bentuk anda:
+**Penanda aras rujukan Kssmi:** Kami menandatangani NDA anda atau menyediakan NDA bersama (melindungi reka bentuk anda serta sebut harga, kos dan butiran pembekal kami). Pada projek tersuai sepenuhnya:
 
-- **Lukisan 2D, render dan lukisan pengeluaran milik anda** setelah bayaran pembangunan dijelaskan; fail 3D/CAD ialah deliverables berbayar berasingan, hanya apabila dipersetujui.
-- **Acuan yang dibayar penuh milik anda**, digunakan hanya untuk projek anda dan boleh dikeluarkan setelah semua jumlah tertunggak dijelaskan, pengangkutan atas kos anda. Pesanan berulang tidak membawa bayaran acuan baharu selagi acuan boleh digunakan dan tiada bahagian baharu atau perubahan reka bentuk. Sebarang pengubahsuaian yang memerlukan acuan baharu dikuotakan berasingan.
-
-Model katalog dan pengetahuan teknikal kekal milik Kssmi. **Projek berasaskan katalog tidak boleh eksklusif.** Eksklusiviti memerlukan reka bentuk tersuai dengan acuan berbayar, disahkan secara bertulis sebelum pengeluaran acuan. Terma pemilikan, penyimpanan, pengeluaran dan eksklusiviti khusus projek ialah pengesahan bertulis berasingan, bukan sekadar klausa NDA. Lihat [terma NDA dan pemilikan acuan](/ms/faq/eyewear-nda-and-tooling-ownership/).
+- **Lukisan:** Lukisan 2D, render dan lukisan pengeluaran menjadi milik anda setelah bayaran pembangunan dijelaskan; fail 3D/CAD ialah deliverables berbayar berasingan apabila dipersetujui secara jelas.
+- **Acuan:** Acuan yang dibayar penuh menjadi milik anda, digunakan secara eksklusif untuk projek anda, dan boleh dikeluarkan setelah semua jumlah tertunggak dijelaskan (pengangkutan atas kos anda); pesanan berulang tidak membawa bayaran acuan baharu selagi acuan kekal boleh digunakan tanpa bahagian baharu atau perubahan reka bentuk.
+- **Eksklusiviti:** Model katalog dan pengetahuan pembuatan kekal milik Kssmi, jadi projek berasaskan katalog tidak boleh eksklusif — eksklusiviti memerlukan reka bentuk tersuai dengan acuan berbayar yang disahkan secara bertulis sebelum pengeluaran acuan. Lihat [terma NDA dan pemilikan acuan](/ms/faq/eyewear-nda-and-tooling-ownership/).
 
 ## 7. Sahkan kualiti dan dokumen pasaran
 
-**100% setiap pesanan diperiksa sebelum penghantaran**, terhadap sampel yang diluluskan dan spesifikasi yang dipersetujui. Bahan dan komponen masuk diperiksa, pengeluaran dipantau, dan setiap pasang melalui pemeriksaan visual, dimensi, pemasangan, engsel dan kanta, serta padanan dan kemasan. Model juga lulus **5,000 kitaran engsel** dan **ujian jatuh 1 meter**. AQL, ujian tambahan dan rekod pemeriksaan dipersetujui setiap projek. Lihat [proses pemeriksaan 100% sebelum penghantaran](/ms/faq/eyewear-factory-quality-inspection/).
+**Sahkan disiplin pemeriksaan dan tolak laporan ujian kitar semula.** Berhati-hati dengan pembekal yang menganggap tanda CE sebagai sijil, atau mengemukakan satu laporan makmal pihak ketiga daripada gaya tidak berkaitan sebagai pensijilan kilang menyeluruh — laporan ujian untuk satu SKU tidak pernah memperakui yang lain.
 
-![Penggerudian CNC dan pemeriksaan bingkai cermin mata](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
-
-Periksa barang semasa tiba dan laporkan sebarang isu **dalam 3 hari selepas penerimaan** dengan rujukan pesanan, kuantiti terjejas dan foto atau video yang jelas. Kami menyemak terhadap spesifikasi dan rekod pemeriksaan; jaminan tambahan dinyatakan projek demi projek dalam sebut harga. Lihat [polisi jaminan dan tuntutan ketibaan](/ms/faq/eyewear-manufacturer-warranty-policy/).
-
-Dokumen bergantung pada pasaran dan spesifikasi akhir: salinan sijil **ISO 9001** selepas pesanan, **Pengisytiharan Pematuhan** pengilang, laporan ujian kilang kami sendiri (percuma, tetapi bukan pengganti dokumen pasaran), dan **ujian pihak ketiga** melalui makmal diiktiraf pada kos sebenar. Laporan untuk satu gaya tidak memperakui gaya lain.
+**Penanda aras rujukan Kssmi:** **100% setiap pesanan diperiksa sebelum penghantaran** terhadap sampel yang diluluskan dan spesifikasi merangkumi bahan masuk, pemeriksaan dalam proses serta pemeriksaan akhir visual, dimensi, pemasangan, engsel, kanta, padanan dan kemasan; model juga lulus **5,000 kitaran engsel** dan **ujian jatuh 1 meter**, dengan AQL dan rekod tambahan dipersetujui setiap projek ([proses pemeriksaan 100% sebelum penghantaran](/ms/faq/eyewear-factory-quality-inspection/)). Laporkan isu ketibaan **dalam 3 hari selepas penerimaan** dengan rujukan pesanan, kuantiti terjejas dan foto atau video yang jelas; jaminan tambahan dinyatakan setiap projek dalam sebut harga ([polisi jaminan dan tuntutan ketibaan](/ms/faq/eyewear-manufacturer-warranty-policy/)). Dokumen pematuhan yang tersedia bergantung pada spesifikasi akhir: salinan sijil **ISO 9001** selepas pesanan, **Pengisytiharan Pematuhan** pengilang, laporan ujian kilang percuma kami (bukan pengganti pematuhan pasaran), dan **ujian makmal pihak ketiga** yang dibilkan pada kos sebenar.
 
 | Produk / pasaran | Standard atau dokumen untuk disahkan |
 | --- | --- |
@@ -135,15 +96,17 @@ Dokumen bergantung pada pasaran dan spesifikasi akhir: salinan sijil **ISO 9001*
 | Cermin mata hitam, UK | Great Britain: CE atau UKCA; Ireland Utara: CE (UKNI apabila badan UK menjalankan penilaian yang diperlukan) |
 | Pengurusan kualiti | Sijil ISO 9001 |
 
-Jadual ini titik permulaan; edisi terpakai, penandaan, skop ujian dan dokumen disahkan untuk spesifikasi akhir anda. CE ialah tanda pematuhan, bukan laporan ujian atau sijil pihak ketiga. Kami tidak menjanjikan hasil pematuhan sebelum spesifikasi dan skop ujian disahkan. Lebih lanjut: [dokumen pematuhan](/ms/faq/sunglasses-compliance-documents/).
+Sahkan edisi, penandaan dan skop ujian untuk spesifikasi akhir anda — CE ialah tanda pematuhan, bukan laporan ujian, dan tiada keputusan pematuhan dijanjikan sebelum spesifikasi dan skop ujian dikunci. Lebih lanjut: [dokumen pematuhan](/ms/faq/sunglasses-compliance-documents/).
+
+![Penggerudian CNC dan pemeriksaan bingkai cermin mata](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
 
 ## 8. Bandingkan terma pembayaran, perdagangan dan logistik
 
-**Bayaran sampel, pembangunan dan acuan dibayar sebelum peringkat masing-masing bermula.** Pengeluaran pukal bermula dengan **pendahuluan 50% selepas kelulusan sampel**; **50% selebihnya perlu dibayar sebelum penghantaran**. Pembayaran semasa penghantaran tidak diterima.
+**Sahkan akaun penerima dan asingkan caj sekali daripada harga unit.** Bayaran sampel, pembangunan dan acuan dibayar sebelum peringkatnya bermula; pengeluaran pukal bermula dengan **deposit 50% selepas kelulusan sampel** dan **50% sebelum penghantaran** (tiada bayaran semasa penghantaran).
 
-Laluan standard ialah **pindahan bank USD (T/T)**. Sahkan butiran bank penerima melalui laman web rasmi pembekal sebelum sebarang pindahan. Bayar hanya ke akaun pada **invois proforma** yang dikeluarkan atas nama **Kssmi Technology Co., Limited**; jika butiran berubah, invois proforma dikeluarkan semula. Hantar **slip pindahan**; peringkat berbayar bermula apabila penerimaan disahkan mengikut rekod bank kami, bukan tarikh pindahan. Lihat [panduan pengesahan pembayaran pembekal](/ms/faq/sunglasses-supplier-payment-verification/).
+Gunakan **pindahan bank USD (T/T)** dan sahkan butiran bank di laman web rasmi pembekal sebelum memindahkan. Bayar hanya akaun pada **invois proforma** yang dikeluarkan oleh **Kssmi Technology Co., Limited** (jika butiran berubah, invois dikeluarkan semula) dan hantar **slip pindahan** — peringkat berbayar bermula apabila penerimaan dijelaskan dalam rekod bank kami, bukan tarikh pindahan ([panduan pengesahan pembayaran pembekal](/ms/faq/sunglasses-supplier-payment-verification/)).
 
-Harga unit **lalai EXW Shenzhen**; terma penghantaran dikuotakan berasingan. Penghantaran boleh diatur melalui **DHL** atau penghantar yang anda namakan; perkhidmatan pintu ke pintu dan pelepasan kastam dikuotakan mengikut destinasi. **Duti, cukai dan pematuhan destinasi ialah tanggungjawab pelanggan.** Kurier sampel, tambang pukal dan ujian pihak ketiga disenaraikan berasingan. Pembungkusan pelindung untuk penghantaran adalah percuma; kongsikan keperluan khas lebih awal. Kami tidak mengeluarkan, membekal atau menjual semula pembungkusan runcit tersuai; bekas, kotak dan kain pembersih yang dibekalkan pelanggan boleh dibungkus bersama cermin mata siap tanpa caj tambahan. Lihat [FAQ penghantaran dan Incoterms](/ms/faq/sunglasses-factory-shipping-incoterms/).
+Harga unit adalah **EXW Shenzhen secara lalai**, dengan terma dihantar, penghantaran **DHL** atau penghantar yang dinamakan, kurier sampel dan ujian pihak ketiga dikuotakan berasingan; **duti, cukai dan pematuhan destinasi adalah milik pelanggan**. Pembungkusan pelindung penghantaran adalah percuma. Kami tidak mengeluarkan, membekal atau menjual semula pembungkusan runcit tersuai, walaupun bekas, kotak dan kain yang dibekalkan pelanggan dibungkus bersama cermin mata siap tanpa caj tambahan ([FAQ penghantaran dan Incoterms](/ms/faq/sunglasses-factory-shipping-incoterms/)).
 
 ## Kad skor senarai pendek pembekal
 
@@ -230,97 +193,74 @@ Sampel yang diluluskan dan spesifikasi bertulis menjadi rujukan untuk pengeluara
 
 ### 1. Apa yang patut disahkan dahulu semasa membandingkan pengilang cermin mata di China?
 
-**Mulakan dengan syarikat dan kilang, kemudian terma pengeluaran.**
+**Mulakan dengan entiti undang-undang dan barisan pengeluaran aktif, kemudian bandingkan terma.**
 
-- Sahkan entiti undang-undang, alamat kilang, lesen perniagaan dan lawatan kilang langsung atau rakaman.
-- Kemudian bandingkan kesesuaian laluan, julat bahan dan kanta, MOQ dan terma sampel, pintu proses, pemilikan, dokumen kualiti dan terma pembayaran.
-- Gunakan kad skor dalam panduan ini supaya setiap pembekal dinilai atas bukti yang sama.
+- Sahkan entiti berdaftar, alamat kilang, lesen perniagaan dan lawatan video langsung yang menunjukkan meja CNC, penggilap, pemasangan dan QC yang aktif berbanding hanya bilik pameran.
+- Pastikan akaun bank penerima sepadan dengan entiti undang-undang yang berkontrak.
+- Gunakan kad skor di atas untuk membandingkan kesesuaian laluan, MOQ, pemilikan, QC dan terma pembayaran atas bukti yang sama.
 
 ### 2. OEM, ODM atau label peribadi untuk pesanan cermin mata pertama?
 
-**OEM dan ODM ialah dua laluan reka bentuk; label peribadi ialah lapisan jenama.**
+**OEM dan ODM ialah dua laluan reka bentuk; label peribadi ialah lapisan jenama di atas salah satu daripadanya.**
 
-- **OEM:** kilang mengeluarkan mengikut reka bentuk atau spesifikasi yang anda luluskan.
-- **ODM:** kilang membangunkan reka bentuk daripada konsep atau rujukan anda.
-- **Label peribadi:** jenama anda pada model katalog atau projek tersuai.
-
-Pilih berdasarkan apa yang anda ada: spesifikasi, gaya rujukan, lakaran atau hanya idea pasaran. Laluan, bahan dan struktur menentukan acuan, MOQ dan masa penghantaran.
+- **OEM:** anda membekalkan spesifikasi yang diluluskan atau lukisan teknikal; kilang mengeluarkan mengikutnya.
+- **ODM:** kilang membangunkan reka bentuk daripada lakaran, foto atau rujukan anda.
+- **Label peribadi:** jenama anda digunakan pada binaan katalog (permulaan terpantas) atau projek OEM/ODM tersuai.
 
 ### 3. Berapa MOQ yang patut dijangkakan, termasuk warna kanta?
 
 **Kebanyakan model asetat, logam dan titanium tersuai bermula pada 300 pasang setiap model.**
 
-- Asetat, logam dan titanium: 300 pasang/model, biasanya 3 warna × 100.
-- Gentian karbon: 200 pasang/model.
-- TR-90: 1,200 pasang/gaya, biasanya 2 warna × 600.
-- Warna kanta: 100 pepejal, 150 peralihan warna, 300 cermin atau tersuai, setiap warna dan ditambah pada minimum bingkai.
-
-Minimum tidak boleh digabung antara model; pesanan label peribadi berasaskan katalog mengikut minimum setiap model untuk bahannya.
+- MOQ bingkai: 300 pasang/model untuk asetat, logam dan titanium (sehingga 3 warna × 100); 200 untuk gentian karbon; 1,200 untuk TR-90 (2 × 600).
+- MOQ warna kanta (di atas MOQ bingkai): 100 pasang pepejal, 150 peralihan warna, 300 bersalut cermin atau tersuai.
+- Minimum terpakai setiap model dalam satu kelompok pengeluaran, termasuk pesanan label peribadi berasaskan katalog.
 
 ### 4. Bagaimana bayaran sampel dan acuan berfungsi, dan boleh saya berhenti sebelum acuan?
 
-**Pembangunan tersuai standard biasanya USD 300–600; acuan suntikan TR-90 adalah berasingan.**
+**Pembangunan tersuai standard biasanya USD 300–600 termasuk satu sampel; acuan TR-90 dikuotakan berasingan.**
 
-- Sampel penilaian katalog dan sampel pembangunan mengikut laluan berbeza; ketersediaan, bayaran dan kurier disahkan dahulu.
-- Pembangunan asetat, logam atau titanium: USD 300–600, termasuk satu sampel; sampel tambahan berasingan.
-- Suntikan TR-90: acuan keluli khusus dan kos acuan berasingan, dikuotakan berasingan.
-- 2D: tiga pindaan kecil percuma, kemudian kira-kira USD 150 setiap satu; lukisan 2D berasingan kira-kira USD 200.
-- Kredit bayaran: 1,000 pasang/12 bulan di luar TR-90, atau 30,000 pasang/24 bulan untuk TR-90.
-
-Sebelum acuan bermula — selepas kelulusan bertulis lukisan 2D — USD 200 ditahan dan bakinya, termasuk kurier yang belum berlaku, dipulangkan dalam 10 hari bekerja setelah ditolak 0.5%; selepas acuan bermula, bayaran tidak dipulangkan.
+- 2D termasuk 3 pindaan kecil percuma (kemudian ~USD 150 setiap satu); 2D berasingan ialah ~USD 200.
+- Kredit bayaran: bayaran yang layak dikreditkan kepada pukal pada 1,000 pasang terkumpul/12 bulan (30,000 pasang/24 bulan untuk TR-90).
+- Berhenti pra-acuan (selepas kelulusan bertulis 2D): USD 200 ditahan dan baki dipulangkan dalam 10 hari bekerja ditolak 0.5%; tidak dipulangkan setelah acuan bermula.
 
 ### 5. Berapa lama pesanan dari brief hingga penghantaran?
 
-**Siri tersuai pertama biasanya mengambil lima hingga enam bulan dari awal hingga akhir.**
+**Siri tersuai pertama biasanya mengambil lima hingga enam bulan dari awal hingga akhir, ditambah penghantaran.**
 
-- Lukisan 2D: 3–10 hari bekerja selepas pengesahan sebut harga dan bayaran reka bentuk atau pembangunan berkenaan.
-- Sampel tersuai: kira-kira 60 hari bekerja selepas kelulusan lukisan dan bayaran penuh.
-- Pengeluaran pukal: kira-kira 60 hari bekerja selepas kelulusan sampel dan pendahuluan 50%, untuk semua bahan termasuk TR-90.
-
-Penghantaran adalah tambahan; jam bermula pada kelulusan dan pembayaran, dan tarikh mengikat ada dalam sebut harga.
+- Lukisan 2D: 3–10 hari bekerja selepas pengesahan sebut harga dan bayaran berkenaan.
+- Sampel tersuai dengan acuan: ~60 hari bekerja selepas kelulusan lukisan dan bayaran penuh.
+- Pengeluaran pukal: ~60 hari bekerja selepas kelulusan sampel dan deposit 50% (semua bahan, termasuk TR-90).
 
 ### 6. Siapa memiliki reka bentuk dan acuan saya — dan bolehkah model katalog eksklusif?
 
 **Lukisan tersuai dan acuan berbayar milik anda; model katalog tidak boleh eksklusif.**
 
-- Lukisan 2D, render dan lukisan pengeluaran: milik anda setelah bayaran pembangunan dijelaskan.
-- 3D/CAD: deliverables berbayar berasingan, hanya apabila dipersetujui.
-- Acuan berbayar: milik anda, digunakan hanya untuk projek anda, dikeluarkan setelah semua jumlah dijelaskan, pengangkutan atas kos anda; pesanan berulang tanpa bayaran acuan baharu selagi acuan boleh digunakan dan tiada bahagian baharu atau perubahan reka bentuk.
-
-Model katalog dan pengetahuan teknikal kekal milik Kssmi. Eksklusiviti memerlukan reka bentuk tersuai dengan acuan berbayar, disahkan secara bertulis sebelum pengeluaran acuan.
+- Lukisan 2D, render dan lukisan pengeluaran milik anda selepas bayaran pembangunan dijelaskan; fail 3D/CAD ialah deliverables berbayar berasingan apabila dipersetujui.
+- Acuan berbayar adalah eksklusif untuk projek anda dan boleh dikeluarkan setelah semua jumlah tertunggak dijelaskan (pengangkutan atas kos anda).
+- Model katalog dan pengetahuan teknikal kekal milik Kssmi; eksklusiviti memerlukan reka bentuk tersuai dengan acuan berbayar yang disahkan secara bertulis.
 
 ### 7. Bagaimana kualiti dikawal sebelum penghantaran?
 
-**Setiap pesanan diperiksa 100% sebelum penghantaran.**
+**Setiap pesanan diperiksa 100% sebelum penghantaran terhadap sampel yang diluluskan dan spesifikasi.**
 
-- Bahan dan komponen masuk diperiksa; pengeluaran dipantau.
-- Setiap pasang melalui pemeriksaan visual, dimensi, pemasangan, engsel dan kanta, serta padanan dan kemasan.
-- Model juga lulus 5,000 kitaran engsel dan ujian jatuh 1 meter.
-- AQL, ujian tambahan dan rekod pemeriksaan dipersetujui setiap projek.
-
-Laporkan sebarang isu dalam 3 hari selepas penerimaan; jaminan tambahan dinyatakan dalam sebut harga.
+- Merangkumi bahan masuk, pemeriksaan dalam proses serta pemeriksaan akhir visual, dimensi, pemasangan, engsel dan kanta.
+- Model lulus 5,000 kitaran engsel dan ujian jatuh 1 meter, dengan AQL dipersetujui setiap projek.
+- Laporkan isu ketibaan dalam 3 hari selepas penerimaan dengan rujukan pesanan, kuantiti terjejas dan foto atau video yang jelas.
 
 ### 8. Terma pembayaran dan perdagangan apa yang patut dijangkakan?
 
-**Bayaran sampel, pembangunan dan acuan dibayar awal; pukal ialah 50% pendahuluan dan 50% sebelum penghantaran.**
+**Bayaran pembangunan dan acuan dibayar awal; pukal ialah 50% deposit ditambah 50% sebelum penghantaran melalui USD T/T.**
 
-- Laluan standard: pindahan USD (T/T).
-- Sahkan butiran bank di laman web rasmi pembekal sebelum memindahkan.
-- Bayar hanya akaun invois proforma yang dikeluarkan oleh Kssmi Technology Co., Limited; jika butiran berubah, invois dikeluarkan semula.
-- Hantar slip pindahan; peringkat berbayar bermula apabila penerimaan disahkan mengikut rekod bank.
-- Harga lalai EXW Shenzhen; terma penghantaran, duti dan cukai, tambang dan ujian pihak ketiga dikuotakan berasingan.
+- Bayar hanya akaun pada invois proforma Kssmi Technology Co., Limited selepas mengesahkan butiran bank di laman web rasmi.
+- Peringkat berbayar bermula apabila penerimaan dijelaskan dalam rekod bank kami (hantar slip pindahan).
+- Harga unit adalah EXW Shenzhen secara lalai; terma dihantar, tambang, duti, cukai dan ujian pihak ketiga dikuotakan berasingan.
 
 ### 9. Dokumen apa yang perlu saya minta untuk pasaran saya?
 
-**Minta ISO 9001, Pengisytiharan Pematuhan, laporan ujian kilang dan laporan pihak ketiga untuk spesifikasi akhir anda.**
+**Minta ISO 9001, Pengisytiharan Pematuhan, laporan ujian kilang dan ujian makmal pihak ketiga untuk SKU siap anda.**
 
-- Bingkai optik: ISO 12870.
-- Cermin mata hitam EU: EN ISO 12312-1 / CE.
-- Cermin mata hitam AS: ANSI Z80.3 serta FDA 21 CFR 801.410.
-- Australia: AS/NZS 1067.1.
-- UK: Great Britain CE atau UKCA; Ireland Utara CE (UKNI jika berkenaan).
-
-Sahkan edisi, penandaan dan skop ujian untuk pasaran anda; laporan satu gaya tidak memperakui gaya lain.
+- Standard mengikut pasaran: ISO 12870 (optik), EN ISO 12312-1 / CE (EU), ANSI Z80.3 + FDA 21 CFR 801.410 (AS), AS/NZS 1067.1 (Australia), CE atau UKCA / UKNI (UK).
+- Sahkan edisi, penandaan dan skop ujian untuk gaya tepat anda — laporan satu model tidak pernah memperakui yang lain.
 
 ---
 

@@ -18,6 +18,7 @@ tags:
   - fabricacion-gafas-personalizadas
 seoTitle: "Materiales para monturas: acetato, titanio y TR-90 | Kssmi"
 seoDescription: "Compara acetato, acero inoxidable, alpaca, titanio puro y beta, fibra de carbono y TR-90 por proceso, MOQ, diferencias de coste, acabados y plazos."
+seoKeywords: "materiales para monturas de gafas, monturas de acetato vs titanio, fabricante de gafas de titanio, gafas de acetato Mazzucchelli, fábrica de gafas de fibra de carbono, fabricación de gafas de sol TR-90, materiales personalizados para monturas"
 ---
 
 ## Respuesta rápida
@@ -59,7 +60,7 @@ Explora nuestras [gafas de sol de acetato](/es/product/acetate-sunglasses/) y [m
 
 **El acero inoxidable 316 encaja en perfiles finos cotidianos, mientras que la alpaca (nickel silver) es la ruta metálica más económica frente al titanio cuando el diseño incluye adornos fundidos.**
 
-Ambos metales siguen el mínimo estándar de 300 pares por modelo (hasta 3 colores × 100 pares) y admiten 18 colores PVD, incluidos oro, oro rosa, cromo/plata y gunmetal, pero responden distinto en detalle:
+Ambos metales siguen el mínimo estándar de 300 pares por modelo (hasta 3 colores × 100 pares) y admiten [18 colores PVD](/es/blog/eyewear-branding-logo-hardware/), incluidos oro, oro rosa, cromo/plata y gunmetal, pero responden distinto en detalle:
 
 - **Acero inoxidable 316** ofrece frentes finos, varillas ajustables y coste práctico, combinando bien con varillas de acetato o TR-90 en modelos mixtos, pero no reproduce con nitidez adornos fundidos pequeños.
 - **Alpaca (nickel silver)** mecaniza bien, recibe baño dorado limpio y define con precisión ornamentos fundidos en frente o varilla. Sus piezas metálicas son aproximadamente 1,9× más densas que el titanio (≈8,7 frente a ≈4,5 g/cm³), aportando mayor peso percibido sin las limitaciones de fundición del acero.
@@ -119,7 +120,7 @@ Dos reglas comerciales rigen el TR-90:
 
 ![Gafas de sol al aire con lentes perforadas y puente metálico](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Revisa materiales y recubrimientos en la página de [opciones de lentes](/es/customization/lenses/) y detalles en la página de [personalización](/es/customization/).
+Revisa materiales y recubrimientos en la página de [opciones de lentes](/es/customization/lenses/), compara sustratos en nuestra [guía de materiales de lentes](/es/blog/eyewear-lens-materials-comparison/) y consulta los detalles en la página de [personalización](/es/customization/).
 
 ## Cómo elegir el material adecuado para tu colección
 
@@ -149,47 +150,80 @@ Muestras, desarrollo y moldes se pagan al 100% por adelantado; los pedidos en se
 
 ### 1. ¿Cuál es el material de montura más ligero?
 
-La fibra de carbono y el titanio (puro o beta) son los materiales más ligeros de nuestra gama, seguidos de cerca por el TR-90. El peso exacto depende del grosor frontal, perfil del aro, herrajes y tamaño de lente, y se verifica sobre la muestra física aprobada.
+**La fibra de carbono y el titanio (titanio puro o titanio beta) son nuestras opciones de montura más ligeras, seguidas de cerca por el TR-90.**
+
+- La fibra de carbono combina peso ultraligero con alta rigidez de compuesto; el titanio puro y el beta aportan comodidad ligera y resistencia a la corrosión.
+- El peso final exacto depende del grosor frontal, perfil del aro, herrajes y tamaño de lente, verificado sobre la muestra física aprobada.
 
 ### 2. ¿Se pueden fabricar monturas esculpidas o abombadas en acetato de celulosa?
 
-Para fabricar en acetato una silueta de pantalla envolvente como las de TR-90, es necesario añadir un soporte vertical en el puente. No se puede copiar la misma estructura continua sin ese soporte; confirme el puente adaptado en el plano antes de fabricar la muestra.
+**No como una copia directa 1:1 de una pantalla envolvente continua en TR-90.**
+
+- Para fabricar en acetato una silueta de pantalla envolvente como las de TR-90, es necesario añadir un soporte vertical en el puente.
+- Confirma la estructura adaptada del puente en el plano técnico 2D antes de iniciar utillajes y muestreo.
 
 ### 3. ¿Cuál es la diferencia entre titanio puro y titanio beta?
 
-El titanio puro es ligero y resistente a la corrosión. El titanio beta es una aleación con mayor resistencia y elasticidad, ofreciendo mejor recuperación elástica para varillas delgadas y perfiles exigentes, lo que lo convierte en la opción más común en monturas premium actuales.
+**El titanio puro prioriza el peso mínimo y la resistencia a la corrosión; el titanio beta añade mayor resistencia y retorno elástico.**
+
+- El titanio beta es una aleación elegida para varillas delgadas, puentes flexibles y siluetas premium modernas de sol o graduado.
+- Ambos comparten el MOQ de 300 pares por modelo y admiten acabados PVD y uniones sin tornillos ni soldaduras cuando la estructura lo permite.
 
 ### 4. ¿Cuándo conviene elegir alpaca en lugar de acero inoxidable?
 
-Elige alpaca (nickel silver) cuando el diseño requiera adornos decorativos fundidos nítidos y baño dorado a menor coste que el titanio. El acero inoxidable encaja en perfiles limpios y finos, pero no reproduce detalles fundidos precisos; ten en cuenta que las piezas metálicas de alpaca son aproximadamente 1,9 veces más densas que el titanio.
+**Elige alpaca cuando la montura requiera adornos decorativos fundidos nítidos y baño dorado a menor coste que el titanio.**
+
+- El acero inoxidable 316 encaja en perfiles limpios y finos con coste práctico, pero no reproduce con nitidez detalles fundidos finos.
+- La alpaca mecaniza bien y recibe baño de oro/PVD definido, aunque sus piezas metálicas son unas 1,9 veces más densas que el titanio (≈8,7 frente a ≈4,5 g/cm³).
 
 ### 5. ¿Cómo influyen el material y el acabado en el coste unitario?
 
-En Kssmi, las referencias de precio siguen la complejidad de material y acabado: el titanio cuesta unos USD 3,70 más por par que el acero inoxidable; el acetato italiano Mazzucchelli cuesta unos USD 3–5 más por par en colores estándar (y USD 5–10 más en carey) que el acetato estándar; y el baño espejo multipasada ronda unos USD 0,60 por par y por pasada en 2–3 o más pasadas. En metales con adornos fundidos, la alpaca reduce el coste frente al titanio, confirmándose el precio exacto en el presupuesto tras revisión técnica.
+**El coste unitario depende del grado de material, origen del acetato y número de pasadas de baño, confirmados en el presupuesto del proyecto.**
+
+- Referencias orientativas: el titanio cuesta unos USD 3,70/par más que el acero inoxidable; el acetato Mazzucchelli cuesta unos USD 3–5/par más en colores estándar (y USD 5–10/par más en carey) que el acetato estándar.
+- El baño espejo multipasada ronda unos USD 0,60/par por pasada en 2–3 o más pasadas, mientras que la alpaca reduce el coste metálico de adornos fundidos frente al titanio.
 
 ### 6. ¿Se pueden hacer bisagras totalmente invisibles dentro de varillas de acetato?
 
-Las bisagras completamente ocultas con holgura cero son físicamente imposibles porque la bisagra necesita espacio mecánico para abrir. La solución real de alta gama es una bisagra de resorte integrada alojada dentro de la varilla de acetato, mostrando su alojamiento en el plano 2D previo al molde; en acetato translúcido permanece parcialmente visible.
+**Las bisagras totalmente ocultas con holgura cero son físicamente imposibles porque la bisagra necesita espacio para girar.**
+
+- La vía premium viable es una bisagra de resorte integrada alojada dentro de la varilla de acetato, con su alojamiento definido en el plano 2D previo al molde.
+- En varillas de acetato translúcido o transparente, el mecanismo interno de la bisagra sigue siendo parcialmente visible.
 
 ### 7. ¿Por qué el acetato italiano afecta al reparto de colores del primer pedido?
 
-Las monturas terminadas de acetato parten de 300 pares por modelo (hasta 3 colores de 100 pares). Sin embargo, la lámina italiana Mazzucchelli conlleva un mínimo de materia prima equivalente a unos 1.000 pares de un estilo en un color, haciendo que un primer lote de 300 pares sea en la práctica de un solo color. Los fabricantes chinos de primer nivel (JIMEI / JINYU) permiten desde 100 pares por color.
+**La lámina italiana Mazzucchelli conlleva un mínimo de materia prima de unos 1.000 pares de un estilo en un color.**
+
+- Aunque el MOQ de acetato terminado es de 300 pares por modelo (hasta 3 colores × 100), un lanzamiento de 300 pares en Mazzucchelli italiano funciona en la práctica a un color por modelo.
+- Los fabricantes chinos de primer nivel (JIMEI / JINYU) permiten el reparto estándar de 100 pares por color hasta en tres colores.
 
 ### 8. ¿Qué MOQ aplica a cada material y añaden mínimos extra los colores de lente?
 
-Acetato, metal (acero inoxidable y alpaca) y titanio parten de 300 pares por modelo; fibra de carbono parte de 200 pares por modelo; el TR-90 exige al menos 1.200 pares por modelo y al menos 600 pares por color. Los mínimos de lente se suman aparte: tintes sólidos estándar desde 100 pares, degradados desde 150 y espejados o tintes custom desde 300 pares por color.
+**Los MOQ de montura aplican por modelo y los mínimos de color de lente se suman directamente por cada variante.**
+
+- MOQ de montura: 300 pares/modelo en acetato, metal y titanio; 200 pares/modelo en fibra de carbono; 1.200 pares/modelo en TR-90 (≥600 pares/color).
+- Mínimos de color de lente: 100 pares sólidos estándar, 150 pares degradados y 300 pares espejados o colores fuera de catálogo por color.
 
 ### 9. ¿Cuánto tardan las muestras personalizadas y la producción en serie?
 
-Los planos técnicos tardan 3–10 días laborables. Una muestra totalmente personalizada, incluyendo moldes si hacen falta, tarda 60 días laborables tras aprobar plano y completar el pago. La producción en serie tarda 60 días laborables tras aprobar muestra y recibir el depósito del 50%, para todos los materiales incluido el TR-90.
+**De principio a fin, una primera colección personalizada suele tardar entre cinco y seis meses más envío.**
+
+- Los planos técnicos 2D tardan 3–10 días laborables; una muestra personalizada con utillaje tarda unos 60 días laborables tras aprobar el plano y completar el pago.
+- La producción en serie tarda unos 60 días laborables tras aprobar la muestra y recibir el depósito del 50% en todos los materiales, incluido el TR-90.
 
 ### 10. ¿Puede una montura combinar materiales o fabricarse al aire (sin montura)?
 
-Sí. Las construcciones híbridas — como frente metálico con varillas de acetato o TR-90 — son habituales, y los montajes al aire perforados funcionan en metal, titanio, acetato y TR-90 (con lentes de nailon recomendadas para bordes expuestos). Cada cambio de material o construcción crea un modelo distinto con su propio MOQ y revisión de moldes.
+**Sí — tanto los diseños híbridos como las monturas al aire con lente perforada están soportados en varios materiales.**
+
+- Las combinaciones híbridas (como frente metálico con varillas de acetato o TR-90) equilibran perfil fino y tacto más cálido en varilla.
+- El montaje al aire es estándar en metal/titanio y factible en acetato/TR-90 (lentes de nailon recomendadas para bordes expuestos); cualquier cambio crea un modelo distinto con su propio MOQ.
 
 ### 11. ¿Suministráis packaging retail o lentes graduadas?
 
-No. No fabricamos ni suministramos packaging retail, aunque embalamos gratuitamente las gafas terminadas en el packaging enviado por el cliente. Tampoco fabricamos lentes graduadas; las monturas ópticas salen con lentes demo.
+**No — ni fabricamos packaging retail ni producimos lentes graduadas.**
+
+- Los estuches, cajas y gamuzas suministrados por el cliente pueden enviarse a nuestra fábrica para empaquetarse con las gafas terminadas sin coste adicional.
+- Las monturas ópticas se envían con lentes demo listas para su montaje en tu óptica local.
 
 ---
 

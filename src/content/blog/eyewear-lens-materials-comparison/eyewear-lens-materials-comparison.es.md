@@ -18,6 +18,7 @@ tags:
   - fabricacion-gafas-a-medida
 seoTitle: "Lentes TAC vs CR-39 vs Nailon y PC: Guía Técnica | Kssmi"
 seoDescription: "Compara lentes de sol TAC, CR-39, nailon, policarbonato y Trivex por nitidez óptica, resistencia sin montura, recubrimientos, MOQ por color, tallado de cantos y ensayos de laboratorio."
+seoKeywords: "materiales de lentes para gafas, lentes TAC vs CR-39, lentes de nailon vs policarbonato, fabricante de lentes solares polarizadas, recubrimientos personalizados para lentes de sol, lentes solares de nailon sin montura, especificaciones de lentes para gafas de sol OEM"
 ---
 
 ## En resumen
@@ -113,11 +114,11 @@ Consulta las [opciones de lente filtro luz azul](/es/customization/lenses/blue-b
 
 ![Recubrimiento metálico uniforme integral sobre muestra de lente solar curva](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Explora las 122 referencias en [opciones de lentes](/es/customization/lenses/) y herrajes en [personalización](/es/customization/).
+Explora las 122 referencias en [opciones de lentes](/es/customization/lenses/), revisa las [opciones de logotipo y herrajes de varilla](/es/blog/eyewear-branding-logo-hardware/) y descubre todo el equipamiento en [personalización](/es/customization/).
 
 ## Cómo elegir la lente adecuada para tu colección
 
-Ajusta sustrato y acabado a la construcción de la montura, clima objetivo y volumen de lanzamiento:
+Ajusta sustrato y acabado a la [construcción de la montura](/es/blog/eyewear-frame-materials-comparison/), clima objetivo y volumen de lanzamiento:
 
 - **Monturas al aire o con canto expuesto:** elige **nailon (PA)** o **policarbonato (PC)**. Descarta **CR-39** y **TAC** para evitar grietas en taladros o delaminación en bordes.
 - **Destinos muy cálidos y húmedos:** evita laminados polarizados **TAC** para exposición prolongada; utiliza **nailon polarizado** o **PC polarizado**.
@@ -158,47 +159,80 @@ Kssmi no utiliza informes de otros modelos como certificados globales de fábric
 
 ### 1. ¿Qué material de lente funciona mejor para gafas de sol al aire?
 
-Elige nailon (PA) o policarbonato (PC) para diseños taladrados al aire y ranurados con hilo. El CR-39 y los laminados TAC tienden a agrietarse junto a los taladros o delaminarse en bordes expuestos.
+**Elige nailon (PA) o policarbonato (PC) para monturas al aire perforadas y diseños semi al aire con hilo de tensión.**
+
+- El nailon ofrece alta nitidez (Abbe ~52) y resistencia al agrietamiento por tensión en perforaciones y ranuras; el PC aporta durabilidad deportiva resistente a impactos.
+- Evita CR-39 y láminas TAC en construcciones al aire, ya que el perforado agrieta el CR-39 y los cantos expuestos favorecen la delaminación por humedad en el TAC.
 
 ### 2. ¿Cuál es la diferencia entre lentes TAC polarizadas, PC y nailon?
 
-El TAC polarizado es una película laminada multicapa apta solo para aro completo y menos aconsejable en climas muy cálidos. El PC se inyecta o termoforma para alto impacto y pantallas envolventes. El nailon aporta ligereza extrema, gran claridad óptica y resistencia al taladrado en lujo y modelos al aire.
+**El TAC es un laminado polarizado en película para líneas económicas de aro completo, el PC es plástico inyectado/termoformado antiimpacto y el nailon equilibra ligereza óptica y resistencia al perforado.**
+
+- El TAC polarizado se limita a monturas de aro completo y no se recomienda en climas muy cálidos y húmedos donde el calor prolongado castiga los adhesivos.
+- El PC soporta pantallas deportivas termoformadas profundas; el nailon encaja en gafas de sol de lujo, titanio, fibra de carbono y monturas al aire.
 
 ### 3. ¿Qué material ofrece la mayor nitidez óptica?
 
-El CR-39 marca la referencia óptica con un número Abbe cercano a 58, mientras el nailon (PA) alcanza alta claridad (Abbe ~52) con menor peso. La nitidez real también depende de base, recubrimientos y tensiones de montaje verificadas en muestra aprobada.
+**El CR-39 es la referencia en claridad óptica (Abbe ~58), seguido de cerca por el nailon (Abbe ~52) con menor peso.**
+
+- La nitidez visual final también depende de la curva base, el paquete de recubrimientos, el historial térmico y la tensión de montaje.
+- Kssmi verifica el frente de onda óptico y el estado de tensión en la muestra física aprobada en lugar de asumirlo solo por el nombre de la resina.
 
 ### 4. ¿Qué MOQ aplican a los colores de lente y se suman al mínimo de la montatura?
 
-Sí: se suman al MOQ de la montatura por cada tono. Sólidos de catálogo parten de 100 pares/color, degradados desde 150 pares/color (~USD 0,60 más por par) y espejos o tonos custom fuera de catálogo desde 300 pares/color, incluso dentro de pedidos de 300 pares en 3 colores.
+**Sí: los mínimos por color de lente se aplican por color directamente sobre los MOQ de la montura, sin opción de recargo por debajo del mínimo.**
+
+- Los tintes sólidos estándar de catálogo parten de 100 pares/color, los degradados de catálogo de 150 pares/color (~USD 0,60 más por par que el sólido) y los espejados (Revo) o tintes personalizados fuera de catálogo de 300 pares/color.
+- Especificar una variante espejada exige 300 pares de ese color de lente incluso en un pedido de montura de 300 pares / 3 colores.
 
 ### 5. ¿Un tinte oscuro o un espejo intenso garantizan UV400 o CAT.3?
 
-No. Oscuridad visible (VLT / CAT), reflectividad del espejo, polarización y filtrado UV400 son propiedades independientes. Una lente clara puede tener UV400 y una lente muy espejada puede no alcanzar CAT.3 ni bloqueo UV sin verificación sobre producto acabado.
+**No: la oscuridad VLT (CAT 0–4), la reflectividad del espejo, la polarización y el filtrado UV400 son propiedades ópticas independientes.**
+
+- Un tinte claro o suave puede lograr UV400 si está formulado para absorber UV, mientras que una lente oscura o muy espejada no garantiza oscuridad CAT.3 ni protección UV.
+- Cada métrica óptica debe confirmarse en la lente terminada ensayada en lugar de juzgarse a simple vista.
 
 ### 6. ¿La capa dura (HC) y el antirreflejante interior (AR) vienen incluidos por defecto?
 
-No: deben especificarse expresamente al cotizar. En sol de gama media-alta la combinación base habitual es UV400 + HC, añadiendo AR interior en bases planas 2 o espejos oscuros para evitar reflejos posteriores.
+**No: los recubrimientos HC y AR no vienen incluidos por defecto y deben indicarse explícitamente en tu RFQ.**
+
+- UV400 combinado con capa dura (HC) es una base habitual para gafas de sol premium equilibradas.
+- Las lentes fashion planas 2-base y las lentes espejadas oscuras se benefician de un AR interior en la cara trasera para eliminar reflejos de retorno hacia el ojo.
 
 ### 7. ¿Cómo especificar lentes para pantallas deportivas envolventes de una pieza?
 
-Especifica policarbonato (PC) termoformado o grados adecuados de nailon e incluye en plano tanto longitud de arco como ancho de cuerda. Kssmi termoforma hasta base 7 / 151° con recubrimiento espejo integral uniforme de centro a borde.
+**Especifica policarbonato (PC) termoformado o grados adecuados de nailon, y fija en el plano tanto la longitud de arco como el ancho de cuerda recto.**
+
+- Kssmi termoforma pantallas PC de una pieza hasta curva 7-base con 151° de envolvencia incluida, fijando el espesor de pared de forma permanente para que las ranuras del aro coincidan con la lente formada.
+- Nuestro equipo de vacío de cobertura total recubre cara frontal y trasera a la vez sin marcas direccionales, manteniendo uniforme el color espejado del centro al borde.
 
 ### 8. ¿Qué diferencia hay entre bisel estándar y canto facetado diamante?
 
-El bisel pulido estándar va incluido en la tarifa normal de la lente sin cargo de ajuste. El canto facetado diamante se talla en múltiples caras paso a paso, con un cargo único de preparación de **USD 350** además de mayor coste unitario.
+**El bisel pulido estándar no tiene coste de preparación, mientras que el canto facetado diamante añade una tarifa única de ajuste y mayor coste unitario de biselado.**
+
+- Los biseles pulidos estándar se terminan limpiamente al precio normal de la lente.
+- Los cantos facetados (corte diamante) se tallan paso a paso en la biseladora, añadiendo una tarifa única de USD 350 de ajuste de máquina más un mayor coste de biselado por par.
 
 ### 9. ¿Puedo pedir lentes de repuesto junto con la producción de gafas?
 
-Sí: pueden añadirse como partida aparte junto a un pedido de fabricación confirmado, con un mínimo de 100 unidades facturadas por separado. En modelos al aire el reemplazo debe realizarlo un óptico profesional.
+**Sí: se pueden pedir lentes de repuesto como partida independiente junto con una producción de gafas confirmada.**
+
+- Las lentes de repuesto tienen un mínimo de 100 piezas, facturadas por separado con especificación y cantidad confirmadas antes de producción.
+- En monturas al aire, el cambio de lentes debe realizarlo siempre un óptico profesional y no el usuario final.
 
 ### 10. ¿Suministran lentes graduadas y las monturas ópticas usan la misma norma que las de sol?
 
-No, Kssmi no produce lentes graduadas (Rx); las monturas ópticas se envían con demo planas o filtro azul neutro. Las monturas destinadas a montaje graduado siguen la norma ISO 12870, distinta de normas solares como EN ISO 12312-1.
+**No: Kssmi no fabrica lentes graduadas (Rx), y las monturas ópticas se rigen por una norma distinta a la de las gafas de sol.**
+
+- Las monturas ópticas se envían con lentes demo neutras para montaje óptico local (o lentes sin Rx con filtro de luz azul) y se rigen por ISO 12870.
+- Las gafas de sol neutras de uso general se rigen por EN ISO 12312-1 o normas solares regionales; montar lentes demo no somete una montatura óptica a las normas de gafas de sol.
 
 ### 11. ¿Cómo gestionan curvas espectrales y pruebas externas de cumplimiento?
 
-Kssmi facilita referencias internas gratis y curvas 280–780 nm cada 5 nm con CSV nativos para formulaciones probadas. Los ensayos EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 o FDA 21 CFR 801.410 se coordinan con SGS, Intertek o TÜV a coste real por SKU acabado.
+**Kssmi ofrece datos de prueba internos sin coste y coordina ensayos de laboratorio independientes por SKU terminado a coste real.**
+
+- Disponemos de curvas de transmisión espectral medidas en 280–780 nm (pasos de 5 nm), datos de color CIE y archivos CSV nativos para formulaciones ensayadas.
+- Los ensayos en laboratorios terceros (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) se gestionan mediante SGS, Intertek o TÜV a coste real (AS/NZS 1067.1 recientemente en torno a USD 1,139 por modelo) y aplican estrictamente al SKU ensayado.
 
 ---
 

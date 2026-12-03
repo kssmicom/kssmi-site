@@ -29,9 +29,9 @@ Kanggo sing duwe merek, desainer mandiri, panuku label pribadi lan pengecer sing
 
 ## 1. Verifikasi perusahaan sadurunge katalog
 
-**Wiwiti saka entitas hukum lan pabrik, dudu katalog.** Nyuwun jeneng perusahaan kadhaptar lan nomer registrasi, alamat pabrik, lisensi bisnis, lan kunjungan pabrik langsung utawa rekaman. Priksa proses endi sing digarap dhewe — desain, teknik, cetakan, poles, perakitan, kontrol kualitas — lan endi sing disubkontrak. Takon pabrik ngekspor menyang pasar endi lan bukti audit utawa kapasitas apa sing bisa dituduhake. Pemasok sing ora bisa nyebut entitas hukum, alamat pabrik utawa sing duwe rekening bank iku tandha bebaya.
+**Wiwiti saka entitas hukum lan pabrik, dudu katalog.** Nyuwun jeneng perusahaan kadhaptar lan nomer registrasi, alamat pabrik, lisensi bisnis, lan kunjungan pabrik langsung utawa rekaman. Sajrone tur video, nyuwun ndeleng meja CNC, poles, perakitan lan QC sing lagi aktif tinimbang mung tembok showroom, lan konfirmasi manawa sing duwe rekening bank cocog karo entitas hukum sing kontrak. Priksa proses endi sing digarap dhewe lan endi sing disubkontrak, menyang pasar endi pabrik ngekspor, lan bukti audit utawa kapasitas apa sing bisa dituduhake. Pemasok sing ora bisa nyebut entitas hukum, alamat pabrik utawa sing duwe rekening bank iku tandha bebaya.
 
-Minangka referensi, entitas kontrak kita yaiku **Kssmi Technology Co., Limited** (Hong Kong, Perusahaan No. 81461007); kantor lan pabrik kita ana ing **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. Pabrik wis gawé kacamata ing Shenzhen wiwit **2003**, kanthi desain, teknik, CNC, poles, perakitan lan kontrol kualitas ing njero pabrik; bahan mentah dhasar dituku saka njaba. Kunjungan nganggo janjian, lan kita nuduhake video pabrik, produksi lan QC. Daftar pelanggan tetep rahasia miturut NDA.
+Minangka referensi, entitas kontrak kita yaiku **Kssmi Technology Co., Limited** (Hong Kong, Perusahaan No. 81461007); kantor lan pabrik kita ana ing **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. Pabrik wis gawé kacamata ing Shenzhen wiwit **2003**, kanthi desain, teknik, CNC, poles, perakitan lan QC ing njero pabrik nalika bahan mentah dhasar dituku saka njaba. Kunjungan nganggo janjian, kita nuduhake video pabrik, produksi lan QC, lan daftar pelanggan tetep rahasia miturut NDA.
 
 ![Lantai produksi pabrik kacamata ing Shenzhen](/media/blogs/eyewear-manufacturer-checklist/factory-verification.webp)
 
@@ -41,90 +41,51 @@ Minangka referensi, entitas kontrak kita yaiku **Kssmi Technology Co., Limited**
 
 | Jalur | Sapa sing miwiti desain | Apa sing dikirim | Apa sing digarap pabrik |
 | --- | --- | --- | --- |
-| OEM | Sampeyan | Desain sing wis disetujoni, spesifikasi utawa gambar teknis | Review teknik, cetakan yen perlu, sampel, produksi lan kontrol kualitas |
-| ODM | Tim desain pabrik, miturut arahan sampeyan | Sketsa, foto, referensi utawa konsep AI | Pangembangan desain, gambar 2D, cetakan, sampel, produksi lan kontrol kualitas |
-| Label pribadi | Struktur katalog sing wis ana utawa desain OEM/ODM kustom | Artwork merek lan logo, warna, pilihan lensa lan piranti | Nglebokake merek sampeyan ing spesifikasi katalog utawa kustom |
+| OEM | Sampeyan | Desain sing wis disetujoni, spesifikasi utawa gambar teknis | Review teknik, cetakan yen perlu, sampel, produksi lan QC |
+| ODM | Tim desain pabrik, miturut arahan sampeyan | Sketsa, foto, referensi utawa konsep AI | Pangembangan desain, gambar 2D, cetakan, sampel, produksi lan QC |
+| Label pribadi | Struktur katalog sing wis ana utawa desain OEM/ODM kustom | Artwork merek lan logo, warna, pilihan lensa lan piranti logam | Nglebokake merek sampeyan ing spesifikasi katalog utawa kustom |
 
-Proyek label pribadi berbasis katalog biasane nganggo maneh struktur lan cetakan sing ana; proyek label pribadi kustom ngetutake cetakan OEM/ODM. Jalur, bahan lan struktur nemtokake cetakan, MOQ lan wektu kirim, dudu jeneng wae.
-
-Model katalog iku **referensi desain, dudu stok**. Saben pasang produksi digawe miturut pesenan; sampel kanggo evaluasi, dudu pesenan cilik. Eksklusivitas mbutuhake desain kustom kanthi cetakan mbayar; wujud katalog kanthi logo sampeyan ora bisa eksklusif. Delengen [pandhuan kacamata OEM lan ODM](/jv/blog/oem-vs-odm-eyewear/).
+Jalur, bahan lan struktur nemtokake cetakan, MOQ lan wektu kirim, dudu jeneng wae. Model katalog iku **referensi desain, dudu stok**: saben pasang produksi digawe miturut pesenan, sampel kanggo evaluasi tinimbang pesenan cilik, lan eksklusivitas mbutuhake desain kustom kanthi cetakan mbayar. Delengen [pandhuan kacamata OEM lan ODM](/jv/blog/oem-vs-odm-eyewear/).
 
 ## 3. Priksa kemampuan bahan, lensa lan piranti logam
 
-**Takon apa sing digarap pabrik saben dina, lan apa bahan sarta lensa sampeyan kalebu ing lingkungan iku utawa dituku khusus kanggo pesenan sampeyan.**
+**Takon apa sing digarap pabrik saben dina tinimbang apa sing dituku khusus kanggo pesenan sampeyan.** Pemasok sing ngaku saben bahan tanpa wates konstruksi sing cetha kerep nyubkontrak proses sing ora kulina tanpa kontrol kualitas sing ketat.
 
-Bahan bingkai kalebu asetat, titanium murni lan beta, baja tahan karat 316, nikel perak (tembaga-nikel), serat karbon lan TR-90. [Pilihan lensa](/jv/customization/lenses/) kalebu TAC, CR-39, PC, nilon (kalebu nilon komposit) lan Trivex miturut spesifikasi, kanthi lensa srengenge UV400 minangka standar sarta versi polarisasi, gradasi, cermin, fotokromik, kontras dhuwur utawa panyaring cahya biru. Delengen pandhuan [bahan bingkai](/jv/blog/eyewear-frame-materials-comparison/) lan [bahan lensa](/jv/blog/eyewear-lens-materials-comparison/). Bingkai optik dikirim nganggo lensa demo; kita ora gawé lensa resep. Kita bisa ngembangake bingkai sing cocog karo lensa resep, lan pemasangan lensa pungkasan ditindakake dening optik lokal pelanggan.
+Kemampuan bingkai kudu diverifikasi bebarengan karo pilihan lensa lan hardware: asetat, titanium murni lan beta, baja tahan karat 316, nikel perak (tembaga-nikel), serat karbon lan TR-90; lensa srengenge UV400 ing TAC, CR-39, PC, nilon (kalebu nilon komposit) lan Trivex miturut spesifikasi kanthi pilihan polarisasi, gradasi, cermin, fotokromik, kontras dhuwur utawa panyaring cahya biru ([pilihan lensa](/jv/customization/lenses/)). Bingkai optik dikirim nganggo lensa demo; kita ora gawé lensa resep, sanajan kita ngembangake bingkai sing cocog kanggo dipasang dening optik lokal.
 
-Piranti logam uga dadi bagian saka priksa sing padha: [jinis engsel](/jv/customization/hinges/) lan cacahé laras, [warna panyaduran](/jv/customization/plating/) lan cara logo gumantung ing bahan lan finishing. [Pandhuan branding lan piranti logam](/jv/blog/eyewear-branding-logo-hardware/) lan [kaca penyesuaian](/jv/customization/) njlentrehake pilihan sing ana.
+Hardware kalebu ing priksa sing padha: [jinis engsel](/jv/customization/hinges/) lan cacahé laras, [warna panyaduran](/jv/customization/plating/) lan cara logo gumantung ing bahan lan finishing. Buka [katalog kacamata hitam](/jv/product/sunglasses/), [katalog bingkai optik](/jv/product/optical-frames/) lan [kaca penyesuaian](/jv/customization/), utawa waca pandhuan [bahan bingkai](/jv/blog/eyewear-frame-materials-comparison/), [bahan lensa](/jv/blog/eyewear-lens-materials-comparison/) lan [branding lan hardware](/jv/blog/eyewear-branding-logo-hardware/).
 
 ![Piranti engsel kacamata kustom](/media/blogs/eyewear-manufacturer-checklist/custom-hinge.webp)
 
-Takon bahan, lensa lan piranti endi sing digarap dhewe, endi sing dituku lan warna lensa endi sing mbutuhake produksi khusus. Bukak [katalog kacamata hitam](/jv/product/sunglasses/) lan [katalog bingkai optik](/jv/product/optical-frames/).
-
 ## 4. Sepakati MOQ, sampel lan kredit biaya
 
-**Minimum diitung saben model, saben bahan, ing siji kelompok produksi.** Jumlah ora bisa digabung antarane model, lan kelompok pertama sing ora lengkap ora dilengkapi mengko.
+**Priksa telung jebakan sadurunge mbayar panjar:** apa minimum ditrapake saben model tinimbang sakabehe pesenan, apa minimum warna lensa ditambahake ing ndhuwur minimum bingkai, lan apa kredit biaya sampel sarta aturan mandheg/balek ditulis ing penawaran. Pemasok sing meneng babagan MOQ warna lensa sadurunge panjar kerep meksa ganti warna utawa biaya tambahan mengko, lan pabrik sing janji minimum "bisa dirembug" tanpa syarat tertulis arang netepi ing produksi.
 
-| Bahan | Pesenan minimal |
-| --- | --- |
-| Umume model asetat, logam lan titanium kustom | 300 pasang saben model; biasane 3 warna × 100 pasang |
-| Serat karbon | 200 pasang saben model |
-| TR-90 | 1.200 pasang saben gaya; biasane 2 warna × 600 pasang |
-
-Warna standar kaping papat ing model 300 pasang = **400 pasang** (4 × 100), dudu 4 × 75. Owah-owahan struktur, bahan utawa geometri iku model liya kanthi minimum dhewe. Bahan khusus bisa beda; penawaran rega ngonfirmasi. Pesenan label pribadi berbasis katalog uga ngetutake minimum saben model. Kanggo peluncuran cilik, kurangi cacahé model, aja nyuda MOQ saben model: siji model × 300 pasang sah; saben model tambahan nggawa minimum dhewe. Delengen [pandhuan MOQ kacamata kustom](/jv/faq/custom-eyewear-moq/).
-
-Warna lensa duwe minimum dhewe, diitung saben warna lan **ditambahake** ing minimum bingkai:
-
-| Warna lensa | Minimum saben warna |
-| --- | --- |
-| Warna padhet standar | 100 pasang |
-| Gradasi | 150 pasang |
-| Salutan cermin (Revo) | 300 pasang |
-| Warna kustom ing njaba katalog standar | 300 pasang |
-
-Gradasi wiwit 150; cermin utawa kustom wiwit 300, sanajan jalur bingkai ngidini 100 saben warna. Ora ana jalur tambahan biaya ing ngisor minimum iki.
-
-**Sampel ngetutake rong jalur: sampel evaluasi katalog lan sampel pangembangan kustom.** Kasedhiyan, biaya lan ongkos kurir dikonfirmasi dhisik; sampel kanggo evaluasi, dudu adol stok utawa pesenan cilik. Pangembangan standar asetat, logam utawa titanium biasane **USD 300–600**, kalebu siji sampel; sampel tambahan ditawani kapisah. Proyek injeksi TR-90 mbutuhake cetakan baja khusus lan biaya cetakan kapisah, dikonfirmasi ing penawaran. 2D kalebu **telung owah-owahan cilik gratis**, banjur kira-kira **USD 150** saben; gambar 2D dhewe kira-kira **USD 200**.
-
-Biaya sing layak dikreditake marang pesenan akeh:
-
-- **Dudu TR-90:** biaya pangembangan, desain, cetakan, sampel lan logo wiwit **1.000 pasang kumpul ing 12 wulan** (ora kalebu ongkos kirim).
-- **TR-90:** biaya cetakan lan sampel wiwit **30.000 pasang kumpul ing 24 wulan** (ora kalebu ongkos kirim lan pajak).
-
-Yen sampeyan mandheg **sadurunge cetakan diwiwiti** — cetakan mung diwiwiti sawise persetujuan tertulis gambar 2D — **USD 200** ditahan lan sisa, kalebu ongkos kurir sing durung kedadeyan, dibalekake ing **10 dina kerja**, sawise dikurangi **0,5%**; PDF 2D tetep duweke sampeyan. Sawise cetakan diwiwiti, biaya ora bisa dibalekake. Delengen [syarat biaya sampel lan pangembangan](/jv/faq/oem-sample-development-fees/).
+**Patokan referensi Kssmi:** Minimum ditrapake **saben model, saben bahan, ing siji kelompok produksi** (ora tau digabung antarane model utawa dipérang dadi kelompok cilik; owah-owahan konstruksi, bahan utawa geometri iku model kapisah, lan pesenan label pribadi berbasis katalog ngetutake aturan saben model sing padha). Umume model asetat, logam lan titanium kustom wiwit ing **300 pasang saben model** (biasane 3 warna × 100 pasang; warna kaping papat tegese 400 pasang), serat karbon wiwit ing **200 pasang**, lan TR-90 mbutuhake **1.200 pasang saben gaya** (biasane 2 × 600). Warna lensa ditambahake ing **100 pasang** (padhet standar), **150** (gradasi) lan **300** (salutan cermin utawa kustom ing njaba katalog), tanpa pilihan biaya tambahan ing ngisor minimum. Kanggo peluncuran cilik, kurangi cacahé model tinimbang nyoba ngrembug MOQ saben model. Pangembangan standar asetat, logam utawa titanium biasane **USD 300–600** kalebu siji sampel (cetakan baja TR-90 ditawani kapisah); gambar 2D kalebu **telung revisi cilik gratis** (banjur ~**USD 150** saben; 2D dhewe ~**USD 200**). Biaya sing layak dikreditake marang pesenan akeh ing **1.000 pasang kumpul ing 12 wulan** (dudu TR-90, ora kalebu ongkos kirim) utawa **30.000 pasang ing 24 wulan** (TR-90, ora kalebu ongkos kirim lan pajak). Mandheg **sadurunge cetakan diwiwiti** (sawise persetujuan tertulis 2D) nahan **USD 200** lan mbalekake sisa ing **10 dina kerja**, dikurangi **0,5%**; yen cetakan wis diwiwiti, biaya ora bisa dibalekake. Delengen [pandhuan MOQ kacamata kustom](/jv/faq/custom-eyewear-moq/) lan [syarat biaya sampel lan pangembangan](/jv/faq/oem-sample-development-fees/).
 
 ## 5. Petakake gerbang proses lan jadwal
 
-**Program sing bisa dipercaya duwe gerbang persetujuan sing katon:** review teknik lan penawaran → persetujuan gambar 2D → cetakan yen perlu → persetujuan sampel → produksi akeh.
+**Kenali jadwal sing realistis kanthi mriksa apa saben tahap duwe pemicu wiwitan tertulis.** Pabrik sing bisa dipercaya nglakokake gerbang berurutan — review teknik lan penawaran → persetujuan gambar 2D → cetakan yen perlu → persetujuan sampel → produksi akeh — sing kaiket karo persetujuan lan pembayaran sing cetha, ora tau janji samar "30–45 dina" utawa rega unit tetep sadurunge ndeleng desain sampeyan.
 
-Wektu sing diterbitake saiki: gambar 2D butuh **3–10 dina kerja** sawise konfirmasi penawaran lan panrimo pembayaran desain utawa pangembangan sing gegandhengan; sampel kustom, kalebu cetakan yen perlu, kira-kira **60 dina kerja** sawise persetujuan gambar lan pembayaran lengkap; produksi akeh kira-kira **60 dina kerja** sawise persetujuan sampel lan panjar 50%, kanggo kabeh bahan kalebu TR-90 lan asetat. Seri kustom pertama biasane butuh **limang nganti enem wulan** saka wiwitan nganti rampung, ditambah kiriman. Bahan lan struktur bisa mengaruhi jadwal akeh; tanggal sing ngiket ana ing penawaran.
+**Patokan referensi Kssmi:** Sawise brief lengkap teka, penawaran rinci biasane nyusul ing **telung dina kerja** sawise review teknik. Wektu sing diterbitake yaiku **3–10 dina kerja** kanggo gambar 2D (sawise konfirmasi penawaran lan pembayaran sing ditrapake), kira-kira **60 dina kerja** kanggo sampel kustom kalebu cetakan (sawise persetujuan gambar lan pembayaran lengkap), lan kira-kira **60 dina kerja** kanggo produksi akeh ing kabeh bahan kalebu TR-90 lan asetat/pelat (sawise persetujuan sampel lan panjar 50%). Saka wiwitan nganti pungkasan, seri kustom pertama biasane butuh **limang nganti enem wulan** ditambah kiriman; jumlah luwih akeh ora nyepetake tahap berurutan, lan tanggal sing ngiket ana ing penawaran. Delengen [wektu produksi OEM/ODM](/jv/faq/oem-odm-production-lead-times/).
 
 ![Bingkai kacamata dipriksa karo gambar teknis](/media/blogs/eyewear-manufacturer-checklist/engineering-drawing.webp)
 
-Jam wiwit saka persetujuan lan pembayaran, dudu kontak pertama; wektu sing dibutuhake bank kanggo mroses transfer nganti dhuwit mlebu, preian lan persetujuan telat mindhahake tanggal. Tahap mlaku berurutan lan jumlah luwih akeh ora nyepetake. Nyuwun jadwal tertulis kanthi pemicu wiwitan lan sing tanggung jawab persetujuan saben gerbang.
-
-Pabrik sing bisa dipercaya ora mènèhi rega unit tetep sadurunge ndeleng desain utawa referensi sampeyan. Yen brief lengkap wis ana, penawaran rinci biasane metu ing telung dina kerja sawise review teknik. Delengen [wektu produksi OEM/ODM](/jv/faq/oem-odm-production-lead-times/).
-
 ## 6. Dokumenake kepemilikan, NDA lan eksklusivitas
 
-**Sadurunge nuduhake desain rahasia, sepakati carane informasi lan aset ditangani.** Kita bisa mriksa NDA sampeyan utawa nyedhiyakake NDA bebarengan yen dijaluk; iki nglindhungi desain sampeyan sarta penawaran, biaya lan informasi pemasok kita.
+**Aja nyampurake NDA karo perjanjian kepemilikan utawa eksklusivitas.** NDA nglindhungi kerahasiaan sadurunge sampeyan nuduhake file; kepemilikan, rilis lan eksklusivitas mbutuhake syarat tertulis kapisah khusus proyek sadurunge cetakan diwiwiti. Pemasok apa wae sing janji eksklusivitas ing bingkai katalog nganggo logo sampeyan iku tandha bebaya.
 
-Kanggo proyek kustom sakabehe adhedhasar desain sampeyan:
+**Patokan referensi Kssmi:** Kita nandatangani NDA sampeyan utawa nyedhiyakake NDA bebarengan (nglindhungi desain sampeyan lan penawaran, biaya sarta rincian pemasok kita). Ing proyek kustom sakabehe:
 
-- **Gambar 2D, render lan gambar produksi duweke sampeyan** sawise biaya pangembangan dibayar; file 3D/CAD iku deliverables mbayar kapisah, mung yen disepakati.
-- **Cetakan sing wis dibayar kebak duweke sampeyan**, mung digunakake kanggo proyek sampeyan lan bisa diwenehake sawise kabeh jumlah sing kudu dibayar dilunasi, transportasi dadi biaya sampeyan. Pesenan maneh ora nggawa biaya cetakan anyar sajrone cetakan isih bisa digunakake lan ora ana bagian anyar utawa owah-owahan desain. Owah-owahan apa wae sing mbutuhake cetakan anyar ditawani kapisah.
-
-Model katalog lan kawruh teknis tetep duweke Kssmi. **Proyek berbasis katalog ora bisa eksklusif.** Eksklusivitas mbutuhake desain kustom kanthi cetakan mbayar, dikonfirmasi tertulis sadurunge produksi cetakan. Syarat kepemilikan, panyimpenan, pangiriman lan eksklusivitas khusus proyek iku konfirmasi tertulis kapisah, dudu mung klausa NDA. Delengen [syarat NDA lan kepemilikan cetakan](/jv/faq/eyewear-nda-and-tooling-ownership/).
+- **Gambar:** Gambar 2D, render lan gambar produksi duweke sampeyan sawise biaya pangembangan dibayar; file 3D/CAD iku deliverables mbayar kapisah nalika disepakati kanthi cetha.
+- **Cetakan:** Cetakan sing wis dibayar kebak duweke sampeyan, digunakake mung kanggo proyek sampeyan, lan bisa dirilis sawise kabeh jumlah sing kudu dibayar dilunasi (transportasi dadi biaya sampeyan); pesenan maneh ora nggawa biaya cetakan anyar sajrone cetakan isih bisa digunakake tanpa bagian anyar utawa owah-owahan desain.
+- **Eksklusivitas:** Model katalog lan kawruh manufaktur tetep duweke Kssmi, dadi proyek berbasis katalog ora bisa eksklusif — eksklusivitas mbutuhake desain kustom kanthi cetakan mbayar sing dikonfirmasi tertulis sadurunge produksi cetakan. Delengen [syarat NDA lan kepemilikan cetakan](/jv/faq/eyewear-nda-and-tooling-ownership/).
 
 ## 7. Verifikasi kualitas lan dokumen pasar
 
-**100% saben pesenan dipriksa sadurunge kirim**, dibandhingake karo sampel sing disetujoni lan spesifikasi sing disepakati. Bahan lan komponen sing mlebu dipriksa, produksi dipantau, lan saben pasang ngalami priksa visual, dimensi, perakitan, engsel lan lensa, sarta kecocokan lan finishing. Model uga lulus **5.000 siklus engsel** lan **uji tiba 1 meter**. AQL, uji tambahan lan cathetan priksa disepakati saben proyek. Delengen [proses priksa 100% sadurunge kirim](/jv/faq/eyewear-factory-quality-inspection/).
+**Verifikasi disiplin priksa lan tolak laporan uji daur ulang.** Waspada marang pemasok sing nganggep tandha CE minangka sertifikat, utawa nuduhake siji laporan lab pihak katelu saka gaya sing ora ana hubungane minangka sertifikasi pabrik sakabehe — laporan uji kanggo siji SKU ora tau nyertifikasi liyane.
 
-![Pangeboran CNC lan priksa bingkai kacamata](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
-
-Priksa barang nalika teka lan lapurake masalah apa wae **ing 3 dina sawise nampa**, kanthi referensi pesenan, jumlah sing kena lan foto utawa video sing cetha. Kita mriksa karo spesifikasi lan cathetan priksa; jaminan tambahan dinyatakake proyek demi proyek ing penawaran. Delengen [kabijakan jaminan lan tuntutan nalika teka](/jv/faq/eyewear-manufacturer-warranty-policy/).
-
-Dokumen gumantung ing pasar lan spesifikasi pungkasan: salinan sertifikat **ISO 9001** sawise pesenan, **Pranyatan Kesesuaian** saka produsen, laporan uji pabrik kita dhewe (gratis, nanging dudu pengganti dokumen pasar), lan **uji pihak katelu** liwat laboratorium sing diakoni kanthi biaya nyata. Laporan kanggo siji gaya ora nyertifikasi gaya liya.
+**Patokan referensi Kssmi:** **100% saben pesenan dipriksa sadurunge kirim** marang sampel sing disetujoni lan spesifikasi ing bahan mlebu, priksa ing proses, lan priksa rampung visual, dimensi, perakitan, engsel, lensa, kecocokan lan finishing; model uga lulus **5.000 siklus engsel** lan **uji tiba 1 meter**, kanthi AQL lan cathetan tambahan disepakati saben proyek ([proses priksa 100% sadurunge kirim](/jv/faq/eyewear-factory-quality-inspection/)). Lapurake masalah nalika teka **ing 3 dina sawise nampa** kanthi referensi pesenan, jumlah sing kena lan foto utawa video sing cetha; jaminan tambahan dinyatakake saben proyek ing penawaran ([kabijakan jaminan lan tuntutan nalika teka](/jv/faq/eyewear-manufacturer-warranty-policy/)). Dokumen kesesuaian sing kasedhiya gumantung ing spesifikasi pungkasan: salinan sertifikat **ISO 9001** sawise pesenan, **Pranyatan Kesesuaian** produsen, laporan uji pabrik gratis kita (dudu pengganti kesesuaian pasar), lan **uji lab pihak katelu** sing ditagih miturut biaya nyata.
 
 | Produk / pasar | Standar utawa dokumen sing kudu dikonfirmasi |
 | --- | --- |
@@ -135,15 +96,17 @@ Dokumen gumantung ing pasar lan spesifikasi pungkasan: salinan sertifikat **ISO 
 | Kacamata hitam, UK | Great Britain: CE utawa UKCA; Irlandia Lor: CE (UKNI yen badan UK nindakake evaluasi sing dibutuhake) |
 | Manajemen kualitas | Sertifikat ISO 9001 |
 
-Tabel iki minangka wiwitan; edisi sing ditrapake, penandaan, ruang lingkup uji lan dokumen dikonfirmasi kanggo spesifikasi pungkasan sampeyan. CE iku tandha kesesuaian, dudu laporan uji utawa sertifikat pihak katelu. Kita ora janji asil kesesuaian sadurunge spesifikasi lan ruang lingkup uji dikonfirmasi. Luwih lengkap: [dokumen kesesuaian](/jv/faq/sunglasses-compliance-documents/).
+Konfirmasi edisi, penandaan lan ruang lingkup uji kanggo spesifikasi pungkasan sampeyan — CE iku tandha kesesuaian, dudu laporan uji, lan ora ana asil kesesuaian sing dijanjekake sadurunge spesifikasi lan ruang lingkup uji dikunci. Luwih lengkap: [dokumen kesesuaian](/jv/faq/sunglasses-compliance-documents/).
+
+![Pangeboran CNC lan priksa bingkai kacamata](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
 
 ## 8. Bandhingake syarat pembayaran, dagang lan logistik
 
-**Biaya sampel, pangembangan lan cetakan dibayar sadurunge tahap masing-masing diwiwiti.** Produksi akeh diwiwiti kanthi **panjar 50% sawise persetujuan sampel**; **50% liyane kudu dibayar sadurunge kirim**. Pembayaran nalika nampa barang ora ditampa.
+**Verifikasi rekening penerima lan pisahake biaya sapisan saka rega unit.** Biaya sampel, pangembangan lan cetakan dibayar sadurunge tahap masing-masing diwiwiti; produksi akeh diwiwiti kanthi **panjar 50% sawise persetujuan sampel** lan **50% sadurunge kirim** (ora ana pembayaran nalika nampa).
 
-Jalur standar yaiku **transfer bank USD (T/T)**. Verifikasi rincian bank penerima liwat situs web resmi pemasok sadurunge transfer. Mbayar mung menyang rekening ing **invoice proforma** sing diterbitake atas jeneng **Kssmi Technology Co., Limited**; yen rincian owah, invoice proforma diterbitake maneh. Kirim **slip transfer**; tahap sing dibayar diwiwiti nalika panrimo dikonfirmasi miturut cathetan bank kita, dudu tanggal transfer. Delengen [pandhuan verifikasi pembayaran pemasok](/jv/faq/sunglasses-supplier-payment-verification/).
+Gunakake **transfer bank USD (T/T)** lan verifikasi rincian bank ing situs web resmi pemasok sadurunge transfer. Mbayar mung menyang rekening ing **invoice proforma** sing diterbitake dening **Kssmi Technology Co., Limited** (yen rincian owah, invoice diterbitake maneh) lan kirim **slip transfer** — tahap sing dibayar diwiwiti nalika panrimo klir ing cathetan bank kita, dudu tanggal transfer ([pandhuan verifikasi pembayaran pemasok](/jv/faq/sunglasses-supplier-payment-verification/)).
 
-Rega unit **standar EXW Shenzhen**; syarat kiriman ditawani kapisah. Kiriman bisa diatur liwat **DHL** utawa forwarder sing sampeyan tunjuk; layanan lawang-lawang lan bea cukai ditawani miturut tujuan. **Bea, pajak lan kesesuaian tujuan iku tanggung jawab pelanggan.** Kurir sampel, ongkos akeh lan uji pihak katelu didaftar kapisah. Pembungkusan pelindung kanggo kiriman gratis; kandhanana syarat khusus luwih dhisik. Kita ora gawé, nyedhiyakake utawa adol maneh kemasan ritel kustom; kothak, kanthong lan kain pembersih saka pelanggan bisa dibungkus bareng kacamata rampung tanpa biaya tambahan. Delengen [FAQ kiriman lan Incoterms](/jv/faq/sunglasses-factory-shipping-incoterms/).
+Rega unit **standar EXW Shenzhen**, kanthi syarat kirim, kiriman **DHL** utawa forwarder sing ditunjuk, kurir sampel lan uji pihak katelu ditawani kapisah; **bea, pajak lan kesesuaian tujuan iku duweke pelanggan**. Pembungkusan pelindung kanggo kiriman gratis. Kita ora gawé, nyedhiyakake utawa adol maneh kemasan ritel kustom, sanajan kothak, kanthong lan kain saka pelanggan dibungkus bareng kacamata rampung tanpa biaya tambahan ([FAQ kiriman lan Incoterms](/jv/faq/sunglasses-factory-shipping-incoterms/)).
 
 ## Kartu skor daftar cendhak pemasok
 
@@ -230,97 +193,74 @@ Sampel sing disetujoni lan spesifikasi tertulis dadi referensi kanggo produksi a
 
 ### 1. Apa sing kudu dipriksa dhisik nalika mbandhingake produsen kacamata ing China?
 
-**Wiwiti saka perusahaan lan pabrik, banjur syarat produksi.**
+**Wiwiti saka entitas hukum lan baris produksi sing aktif, banjur bandhingake syarat.**
 
-- Verifikasi entitas hukum, alamat pabrik, lisensi bisnis lan kunjungan pabrik langsung utawa rekaman.
-- Banjur bandhingake kecocokan jalur, jangkauan bahan lan lensa, MOQ lan syarat sampel, gerbang proses, kepemilikan, dokumen kualitas lan syarat pembayaran.
-- Gunakake kartu skor ing pandhuan iki supaya saben pemasok dinilai nganggo bukti sing padha.
+- Verifikasi entitas kadhaptar, alamat pabrik, lisensi bisnis lan tur video langsung sing nuduhake meja CNC, poles, perakitan lan QC sing aktif tinimbang mung showroom.
+- Konfirmasi manawa rekening bank penerima cocog karo entitas hukum sing kontrak.
+- Gunakake kartu skor ing ndhuwur kanggo mbandhingake kecocokan jalur, MOQ, kepemilikan, QC lan syarat pembayaran nganggo bukti sing padha.
 
 ### 2. OEM, ODM utawa label pribadi kanggo pesenan kacamata pertama?
 
-**OEM lan ODM iku rong jalur desain; label pribadi iku lapisan merek.**
+**OEM lan ODM iku rong jalur desain; label pribadi iku lapisan merek ing ndhuwur salah siji saka loro mau.**
 
-- **OEM:** pabrik gawé miturut desain utawa spesifikasi sing sampeyan setujoni.
-- **ODM:** pabrik ngembangake desain saka konsep utawa referensi sampeyan.
-- **Label pribadi:** merek sampeyan ing model katalog utawa proyek kustom.
-
-Pilih miturut apa sing sampeyan duwe: spesifikasi, gaya referensi, sketsa utawa mung gagasan pasar. Jalur, bahan lan struktur nemtokake cetakan, MOQ lan wektu kirim.
+- **OEM:** sampeyan nyedhiyakake spesifikasi sing disetujoni utawa gambar teknis; pabrik gawé miturut iku.
+- **ODM:** pabrik ngembangake desain saka sketsa, foto utawa referensi sampeyan.
+- **Label pribadi:** merek sampeyan ditrapake ing struktur katalog (wiwitan paling cepet) utawa proyek OEM/ODM kustom.
 
 ### 3. Pira MOQ sing kudu dijangkepake, kalebu warna lensa?
 
 **Umume model asetat, logam lan titanium kustom wiwit 300 pasang saben model.**
 
-- Asetat, logam lan titanium: 300 pasang/model, biasane 3 warna × 100.
-- Serat karbon: 200 pasang/model.
-- TR-90: 1.200 pasang/gaya, biasane 2 warna × 600.
-- Warna lensa: 100 padhet, 150 gradasi, 300 cermin utawa kustom, saben warna lan ditambahake ing minimum bingkai.
-
-Minimum ora bisa digabung antarane model; pesenan label pribadi berbasis katalog ngetutake minimum saben model kanggo bahane.
+- MOQ bingkai: 300 pasang/model kanggo asetat, logam lan titanium (nganti 3 warna × 100); 200 kanggo serat karbon; 1.200 kanggo TR-90 (2 × 600).
+- MOQ warna lensa (ing ndhuwur MOQ bingkai): 100 pasang padhet, 150 gradasi, 300 cermin utawa kustom.
+- Minimum ditrapake saben model ing siji kelompok produksi, kalebu pesenan label pribadi berbasis katalog.
 
 ### 4. Kepriye biaya sampel lan cetakan, lan apa bisa mandheg sadurunge cetakan?
 
-**Pangembangan kustom standar biasane USD 300–600; cetakan injeksi TR-90 kapisah.**
+**Pangembangan kustom standar biasane USD 300–600 kalebu siji sampel; cetakan TR-90 ditawani kapisah.**
 
-- Sampel evaluasi katalog lan sampel pangembangan ngetutake jalur beda; kasedhiyan, biaya lan kurir dikonfirmasi dhisik.
-- Pangembangan asetat, logam utawa titanium: USD 300–600, kalebu siji sampel; sampel tambahan kapisah.
-- Injeksi TR-90: cetakan baja khusus lan biaya cetakan kapisah, ditawani kapisah.
-- 2D: telung owah-owahan cilik gratis, banjur kira-kira USD 150 saben; gambar 2D dhewe kira-kira USD 200.
-- Kredit biaya: 1.000 pasang/12 wulan ing njaba TR-90, utawa 30.000 pasang/24 wulan kanggo TR-90.
-
-Sadurunge cetakan diwiwiti — sawise persetujuan tertulis gambar 2D — USD 200 ditahan lan sisa, kalebu kurir sing durung kedadeyan, dibalekake ing 10 dina kerja sawise dikurangi 0,5%; sawise cetakan diwiwiti, biaya ora bisa dibalekake.
+- 2D kalebu 3 revisi cilik gratis (banjur ~USD 150 saben); 2D dhewe ~USD 200.
+- Kredit biaya: biaya sing layak dikreditake marang pesenan akeh ing 1.000 pasang kumpul/12 wulan (30.000 pasang/24 wulan kanggo TR-90).
+- Mandheg sadurunge cetakan (sawise persetujuan tertulis 2D): USD 200 ditahan lan sisa dibalekake ing 10 dina kerja dikurangi 0,5%; ora bisa dibalekake sawise cetakan diwiwiti.
 
 ### 5. Pira suwene pesenan saka brief nganti kirim?
 
-**Seri kustom pertama biasane butuh limang nganti enem wulan saka wiwitan nganti rampung.**
+**Seri kustom pertama biasane butuh limang nganti enem wulan saka wiwitan nganti pungkasan, ditambah kiriman.**
 
-- Gambar 2D: 3–10 dina kerja sawise konfirmasi penawaran lan pembayaran desain utawa pangembangan.
-- Sampel kustom: kira-kira 60 dina kerja sawise persetujuan gambar lan pembayaran lengkap.
-- Produksi akeh: kira-kira 60 dina kerja sawise persetujuan sampel lan panjar 50%, kanggo kabeh bahan kalebu TR-90.
-
-Kiriman tambahan; jam wiwit saka persetujuan lan pembayaran, lan tanggal sing ngiket ana ing penawaran.
+- Gambar 2D: 3–10 dina kerja sawise konfirmasi penawaran lan pembayaran sing ditrapake.
+- Sampel kustom nganggo cetakan: ~60 dina kerja sawise persetujuan gambar lan pembayaran lengkap.
+- Produksi akeh: ~60 dina kerja sawise persetujuan sampel lan panjar 50% (kabeh bahan, kalebu TR-90).
 
 ### 6. Sapa sing duwe desain lan cetakanku — lan apa model katalog bisa eksklusif?
 
 **Gambar kustom lan cetakan sing dibayar duweke sampeyan; model katalog ora bisa eksklusif.**
 
-- Gambar 2D, render lan gambar produksi: duweke sampeyan sawise biaya pangembangan dibayar.
-- 3D/CAD: deliverables mbayar kapisah, mung yen disepakati.
-- Cetakan sing dibayar: duweke sampeyan, mung kanggo proyek sampeyan, diwenehake sawise kabeh jumlah dilunasi, transportasi dadi biaya sampeyan; pesenan maneh tanpa biaya cetakan anyar sajrone cetakan isih bisa digunakake lan ora ana bagian anyar utawa owah-owahan desain.
-
-Model katalog lan kawruh teknis tetep duweke Kssmi. Eksklusivitas mbutuhake desain kustom kanthi cetakan mbayar, dikonfirmasi tertulis sadurunge produksi cetakan.
+- Gambar 2D, render lan gambar produksi duweke sampeyan sawise biaya pangembangan dibayar; file 3D/CAD iku deliverables mbayar kapisah nalika disepakati.
+- Cetakan sing dibayar eksklusif kanggo proyek sampeyan lan bisa dirilis sawise kabeh jumlah sing kudu dibayar dilunasi (transportasi dadi biaya sampeyan).
+- Model katalog lan kawruh teknis tetep duweke Kssmi; eksklusivitas mbutuhake desain kustom kanthi cetakan mbayar sing dikonfirmasi tertulis.
 
 ### 7. Kepriye kualitas dikontrol sadurunge kirim?
 
-**Saben pesenan dipriksa 100% sadurunge kirim.**
+**Saben pesenan dipriksa 100% sadurunge kirim marang sampel sing disetujoni lan spesifikasi.**
 
-- Bahan lan komponen sing mlebu dipriksa; produksi dipantau.
-- Saben pasang ngalami priksa visual, dimensi, perakitan, engsel lan lensa, sarta kecocokan lan finishing.
-- Model uga lulus 5.000 siklus engsel lan uji tiba 1 meter.
-- AQL, uji tambahan lan cathetan priksa disepakati saben proyek.
-
-Lapurake masalah ing 3 dina sawise nampa; jaminan tambahan dinyatakake ing penawaran.
+- Nyakup bahan mlebu, priksa ing proses lan priksa rampung visual, dimensi, perakitan, engsel lan lensa.
+- Model lulus 5.000 siklus engsel lan uji tiba 1 meter, kanthi AQL disepakati saben proyek.
+- Lapurake masalah nalika teka ing 3 dina sawise nampa kanthi referensi pesenan, jumlah sing kena lan foto utawa video sing cetha.
 
 ### 8. Syarat pembayaran lan dagang apa sing kudu dijangkepake?
 
-**Biaya sampel, pangembangan lan cetakan dibayar dhisik; akeh iku 50% panjar lan 50% sadurunge kirim.**
+**Biaya pangembangan lan cetakan dibayar dhisik; akeh iku 50% panjar ditambah 50% sadurunge kirim liwat USD T/T.**
 
-- Jalur standar: transfer USD (T/T).
-- Verifikasi rincian bank ing situs web resmi pemasok sadurunge transfer.
-- Mbayar mung rekening invoice proforma sing diterbitake dening Kssmi Technology Co., Limited; yen rincian owah, invoice diterbitake maneh.
-- Kirim slip transfer; tahap sing dibayar diwiwiti nalika panrimo dikonfirmasi miturut cathetan bank.
-- Rega standar EXW Shenzhen; syarat kiriman, bea lan pajak, ongkos kirim lan uji pihak katelu ditawani kapisah.
+- Mbayar mung menyang rekening ing invoice proforma Kssmi Technology Co., Limited sawise verifikasi rincian bank ing situs web resmi.
+- Tahap sing dibayar diwiwiti nalika panrimo klir ing cathetan bank kita (kirim slip transfer).
+- Rega unit standar EXW Shenzhen; syarat kirim, ongkos kirim, bea, pajak lan uji pihak katelu ditawani kapisah.
 
 ### 9. Dokumen apa sing kudu dijaluk kanggo pasar sampeyan?
 
-**Nyuwun ISO 9001, Pranyatan Kesesuaian, laporan uji pabrik lan laporan pihak katelu kanggo spesifikasi pungkasan.**
+**Nyuwun ISO 9001, Pranyatan Kesesuaian, laporan uji pabrik lan uji lab pihak katelu kanggo SKU rampung sampeyan.**
 
-- Bingkai optik: ISO 12870.
-- Kacamata hitam EU: EN ISO 12312-1 / CE.
-- Kacamata hitam AS: ANSI Z80.3 lan FDA 21 CFR 801.410.
-- Australia: AS/NZS 1067.1.
-- UK: Great Britain CE utawa UKCA; Irlandia Lor CE (UKNI yen perlu).
-
-Konfirmasi edisi, penandaan lan ruang lingkup uji kanggo pasar sampeyan; laporan siji gaya ora nyertifikasi gaya liya.
+- Standar miturut pasar: ISO 12870 (optik), EN ISO 12312-1 / CE (EU), ANSI Z80.3 + FDA 21 CFR 801.410 (AS), AS/NZS 1067.1 (Australia), CE utawa UKCA / UKNI (UK).
+- Konfirmasi edisi, penandaan lan ruang lingkup uji kanggo gaya persis sampeyan — laporan siji model ora tau nyertifikasi liyane.
 
 ---
 

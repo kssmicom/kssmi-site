@@ -18,6 +18,7 @@ tags:
   - pembungkusan-jenama-sendiri
 seoTitle: "Logo Cermin Mata, Teras Dawai & Perkakasan | Kssmi"
 seoDescription: "Rancang logo cermin mata, hiasan logam 3D tekanan hidraulik, teras tembaga 300 keping, 18 warna PVD, engsel, penandaan dalam tangkai dan pembungkusan percuma."
+seoKeywords: "penjenamaan cermin mata tersuai, ukiran logo cermin mata, perkakasan cermin mata tersuai, cermin mata teras dawai tembaga tersuai, penyaduran PVD cermin mata, pengilang engsel cermin mata, penjenamaan cermin mata label peribadi"
 ---
 
 ## Jawapan ringkas
@@ -81,7 +82,7 @@ Semak imbas corak teras dawai rujukan di [halaman teras dawai khas kami](/ms/cus
 
 ## Engsel, pelapik hidung dan 18 warna kemasan PVD
 
-**Kebolehpercayaan perkakasan bergantung pada padanan laras engsel, laluan saduran dan pelapik hidung dengan bahan bingkai anda — dengan 18 pilihan warna saduran PVD, saduran cermin berbilang laluan sekitar USD 0.60 setiap pasang setiap laluan, dan ambang ~3,000 pasang bagi setiap model apabila menetapkan jenama engsel optik antarabangsa.**
+**Kebolehpercayaan perkakasan bergantung pada padanan laras engsel, laluan saduran dan pelapik hidung dengan [bahan bingkai anda](/ms/blog/eyewear-frame-materials-comparison/) — dengan 18 pilihan warna saduran PVD, saduran cermin berbilang laluan sekitar USD 0.60 setiap pasang setiap laluan, dan ambang ~3,000 pasang bagi setiap model apabila menetapkan jenama engsel optik antarabangsa.**
 
 Koleksi standard 300 pasang berjalan lancar pada **engsel 3-laras, 5-laras dan 7-laras** rekaan Shenzhen yang ditentukur untuk ketegangan dan ketahanan setara pada [cermin mata hitam logam](/ms/product/metal-sunglasses/) dan [cermin mata hitam titanium](/ms/product/titanium-sunglasses/). Apabila pembeli menetapkan secara jelas satu **jenama engsel optik antarabangsa**, bekalan membawa minimum bebas sekitar **3,000 pasang bagi setiap model** dan tidak boleh dipecahkan merentas gaya berbeza.
 
@@ -114,7 +115,7 @@ Memisahkan pengilangan cermin mata daripada percetakan kotak dan kain khusus men
 - **Pemasangan & pembungkusan kilang percuma:** Sebaik sahaja anda mengesahkan dimensi pembungkusan, spesifikasi dan tarikh ketibaan penghantaran lebih awal dengan pasukan kami, cermin mata hitam atau [bingkai optik](/ms/product/optical-frames/) yang siap diperiksa akan dimasukkan terus ke dalam pembungkusan bekalan pelanggan anda tanpa caj tambahan sebelum penghantaran.
 - **Penyelarasan garis masa:** Hantar spesifikasi pembungkusan lebih awal bersama kelulusan sampel pukal supaya bekas bercetak tiba di kemudahan Shenzhen kami sejurus sebelum QC pra-penghantaran tamat, bagi mengelakkan kelewatan pegangan gudang.
 
-Untuk skop projek dan terma komersial yang lebih luas, lihat [FAQ](/ms/faq/) atau [halaman tentang kami](/ms/about-us/).
+Untuk skop projek, MOQ dan terma komersial yang lebih luas, lihat [panduan cermin mata OEM vs ODM](/ms/blog/oem-vs-odm-eyewear/), [FAQ](/ms/faq/) atau [halaman tentang kami](/ms/about-us/).
 
 ![Perincian sisi tangkai titanium berukir dengan kemasan PVD gunmetal gelap](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -122,43 +123,73 @@ Untuk skop projek dan terma komersial yang lebih luas, lihat [FAQ](/ms/faq/) ata
 
 ### 1. Apakah format fail logo yang diperlukan Kssmi untuk memulakan sampel?
 
-Hantar karya vektor dalam AI, PDF, EPS atau SVG bersama ukuran lebar/tinggi dan kedudukan tepat (tangkai kiri, tangkai kanan, hujung depan atau kanta) supaya jurutera dapat memasukkannya terus ke lukisan 2D.
+**Hantar karya seni vektor dalam format AI, PDF, EPS atau SVG bersama ukuran dan kedudukan tepat.**
+
+- Fail vektor dimasukkan terus ke dalam lukisan teknikal 2D anda supaya kedudukan dan skala logo (tangkai kiri, tangkai kanan, hujung depan atau kanta) disahkan sebelum perkakasan acuan atau persampelan.
+- Jika anda memerlukan identiti jenama baharu dari mula, muktamadkan aset vektor dahulu bersama pereka jenama sebelum penyepaduan kejuruteraan.
 
 ### 2. Apakah perbezaan antara ukiran laser dengan tekanan hidraulik?
 
-Laser menghasilkan garisan permukaan rata (polos atau 5 warna). Tekanan hidraulik press minyak ialah laluan standard kami bagi logo timbul 3D, jambatan dan plak hiasan hingga perincian corak ~1 mm yang disahkan pada semakan kejuruteraan dan sampel fizikal.
+**Ukiran laser menghasilkan tanda permukaan rata, manakala tekanan hidraulik (press minyak) menghasilkan perkakasan 3D timbul.**
+
+- **Ukiran laser:** garisan dan huruf rata yang kemas, polos atau diisi warna emas, perak, putih, hitam atau merah.
+- **Tekanan hidraulik press minyak:** logo 3D timbul, jambatan dan plak hiasan yang mengekalkan perincian corak halus hingga kira-kira 1 mm (disahkan semasa semakan kejuruteraan dan pada sampel fizikal).
 
 ### 3. Bolehkah jata kompleks janaan AI dihasilkan semula 1:1 pada tangkai?
 
-Kebiasaannya tidak tanpa penyederhanaan kejuruteraan kerana pada 10–20 mm ruang halus akan bercantum tertutup. Kami beri penilaian skala awal dan lukisan adaptasi berjarak terbuka sebelum acuan.
+**Lazimnya tidak tanpa penyederhanaan kejuruteraan untuk skala cermin mata.**
+
+- Corak yang dilukis untuk skrin besar selalunya mempunyai garisan dalaman rapat yang bercantum padu apabila dikecilkan kepada lambang 10–20 mm.
+- Kssmi memberi penilaian skala sejak awal dan menyediakan lukisan terlaras berjarak terbuka untuk kelulusan sebelum acuan.
 
 ### 4. Berapakah kos acuan dan MOQ untuk teras dawai tembaga khas?
 
-Acuan berasingan berharga USD 200 (milik anda sepenuhnya selepas dibayar) dengan MOQ 300 keping (`pcs`) setiap corak (dari ~USD 0.35/keping); setiap warna saduran dikira varian 300 keping berasingan.
+**Teras dawai tembaga tersuai memerlukan acuan khusus berharga USD 200 dan 300 keping (`pcs`) bagi setiap corak dan kemasan saduran.**
+
+- Acuan USD 200 menjadi milik eksklusif anda selepas dibayar, dengan harga unit bermula sekitar USD 0.35 sekeping bergantung pada kerumitan.
+- Setiap kemasan saduran (emas, emas champagne, perak atau gunmetal) dikira sebagai varian berasingan dengan minimum 300 keping tersendiri.
 
 ### 5. Apakah kemasan PVD dan cermin yang disokong pada bahagian logam?
 
-Kami menawarkan 18 pilihan warna PVD standard. Permukaan kilat cermin yang luas lazimnya melalui 2–3 laluan (sekitar USD 0.60/pasang/laluan mengikut sebut harga) dengan MOQ lebih tinggi dan masa pengeluaran tambahan.
+**Kami menawarkan 18 pilihan warna saduran PVD standard, termasuk emas, rose gold, perak/krom dan gunmetal.**
+
+- Permukaan kilat cermin yang luas menggunakan saduran berbilang laluan (lazimnya 2–3 laluan, ada kalanya lebih) yang dibilkan berasingan sekitar USD 0.60 setiap pasang setiap laluan seperti disahkan dalam sebut harga.
+- Kemasan cermin berbilang laluan mempunyai MOQ lebih tinggi dan masa saduran tambahan berbanding kemasan standard.
 
 ### 6. Bilakah memilih engsel Shenzhen standard berbanding jenama antarabangsa?
 
-Engsel Shenzhen 3, 5 dan 7 laras sepadan dengan pesanan 300 pasang; menetapkan jenama engsel optik antarabangsa memerlukan ~3,000 pasang semodel dan tidak boleh dipecahkan merentas gaya.
+**Gunakan engsel Shenzhen 3-, 5- atau 7-laras untuk pelancaran standard 300 pasang; tetapkan jenama antarabangsa hanya pada volum lebih tinggi.**
+
+- Engsel standard Shenzhen sepadan dengan MOQ bingkai 300 pasang secara lancar dengan ketegangan dan ketahanan yang setara.
+- Menetapkan jenama engsel optik antarabangsa tertentu membawa minimum bekalan bebas sekitar 3,000 pasang bagi setiap model dan tidak boleh dikongsi merentas gaya.
 
 ### 7. Bolehkah kami menambah nombor edisi terhad atau tanda CE di dalam tangkai?
 
-Ya: kod model, rujukan warna, teks peraturan tepat yang dibekalkan oleh anda sebelum kelulusan 2D dan siri ringkas seperti `No. 001` pada satu atau kedua-dua tangkai.
+**Ya — kod model, rujukan warna, teks peraturan bekalan pelanggan dan nombor siri edisi terhad boleh ditandakan di dalam tangkai.**
+
+- Nombor siri ringkas seperti `No. 001` kelihatan lebih tajam pada dinding tangkai yang sempit berbanding rentetan panjang seperti `No. 001 of 300`.
+- Bekalkan perkataan pensijilan atau peraturan yang tepat sebelum kelulusan muktamad lukisan 2D.
 
 ### 8. Bolehkah pengeluaran bermula jika pendaftaran cap dagang masih belum selesai?
 
-Bagi logo permukaan yang serasi (laser atau cetakan), pengeluaran bingkai boleh berjalan mengikut jadual dan logo dikenakan pada peringkat akhir jika masa dan keperluan dipersetujui lebih awal; teras tembaga, plak tertanam dan lambang 3D wajib disahkan sebelum bermula.
+**Ya bagi logo permukaan yang serasi; tidak bagi perkakasan beracuan atau bersepadu.**
+
+- Penjenamaan permukaan seperti ukiran laser atau cetakan tangkai boleh dijadualkan berhampiran peringkat akhir pengeluaran sebaik sahaja masa dan keperluan dipersetujui lebih awal.
+- Teras dawai tembaga khas, plak logam tertanam dan lambang 3D berukir mesti dimuktamadkan sebelum pengeluaran bingkai bermula.
 
 ### 9. Adakah Kssmi membekalkan kotak, bekas atau kain pembersih tersuai?
 
-Tidak: kami tidak mengeluar, membekal atau menjual semula pembungkusan runcit. Anda memesannya daripada pakar pembungkusan dan menghantarnya ke kilang kami untuk pembungkusan percuma.
+**Tidak — kami tidak mengilang, membekal atau menjual semula pembungkusan runcit tersuai.**
+
+- Pesan bekas, kotak, kain pembersih dan kad jaminan terus daripada pembekal pembungkusan pakar dan hantarkannya ke kilang Shenzhen kami.
+- Sebaik sahaja spesifikasi dan masa ketibaan disahkan lebih awal, kami membungkus cermin mata siap ke dalam pembungkusan anda secara percuma.
 
 ### 10. Adakah penambahan penjenamaan pada model katalog mencetuskan yuran acuan?
 
-Tukar cetakan logo, ukiran laser atau warna standard sahaja tidak memerlukan acuan bingkai; menambah plak 3D, teras tembaga khas, geometri tangkai baharu atau bentuk depan baharu memerlukan acuan perkakasan khas yang disahkan dalam sebut harga sebelum bayaran.
+**Logo permukaan dan warna standard mengelakkan acuan bingkai; perkakasan 3D tersuai mencetuskan acuan khusus.**
+
+- Logo bercetak, ukiran laser tangkai dan kemasan standard mengekalkan bentuk katalog sedia ada tanpa yuran acuan bingkai.
+- Menambah plak logam 3D timbul, teras dawai tembaga tersuai, geometri tangkai diubah atau bentuk depan baharu mengenakan acuan khusus yang disahkan dalam sebut harga sebelum bayaran.
 
 ---
 

@@ -18,6 +18,7 @@ tags:
   - ozel-gozluk-uretimi
 seoTitle: "Gözlük Malzemeleri: Asetat, Titanyum & TR-90 | Kssmi"
 seoDescription: "Asetat, paslanmaz çelik, alpaka, saf ve beta titanyum, karbon fiber ve TR-90 çerçeveleri üretim, MOQ, maliyet farkı, kaplama ve teslim süresi açısından karşılaştırın."
+seoKeywords: "gözlük çerçeve malzemeleri, asetat vs titanyum çerçeveler, titanyum gözlük üreticisi, Mazzucchelli asetat gözlük, karbon fiber gözlük fabrikası, TR-90 güneş gözlüğü üretimi, özel gözlük çerçeve malzemeleri"
 ---
 
 ## Kısa yanıt
@@ -59,7 +60,7 @@ Bir asetat tasarımını kilitlemeden önce üç mühendislik ve tedarik sınır
 
 **316 paslanmaz çelik temiz ve ince günlük profiller için uygundur; tasarımınız döküm dekoratif süslemelere dayanıyorsa titanyuma göre maliyet düşüren metal rota alpakadır (nikel gümüşü).**
 
-Her iki metal de model başına 300 adetlik standart minimumu (en fazla 3 renk × 100 adet) izler ve altın, roze altın, krom ve füme dahil 18 PVD rengini destekler, ancak detay işlemede ayrışır:
+Her iki metal de model başına 300 adetlik standart minimumu (en fazla 3 renk × 100 adet) izler ve altın, roze altın, krom ve füme dahil [18 PVD rengini](/tr/blog/eyewear-branding-logo-hardware/) destekler, ancak detay işlemede ayrışır:
 
 - **316 Paslanmaz çelik** ince ön çerçeve, ayarlanabilir sap ve pratik maliyet sunar; karma modellerde asetat veya TR-90 saplarla iyi eşleşir ancak ince döküm süslemeleri net vermez.
 - **Alpaka (nikel gümüşü)** kolay işlenir, altın kaplamayı temiz tutar ve kaş veya sap üzerindeki keskin döküm süslemeleri net biçimde çıkarır. Metal parçaları titanyumdan yaklaşık 1,9× daha yoğundur (≈8,7 vs ≈4,5 g/cm³); çeliğin döküm sınırlarına takılmadan daha tok bir ağırlık verir.
@@ -119,7 +120,7 @@ TR-90 için iki ticari kural geçerlidir:
 
 ![Metal köprü ve saplı delikli çerçevesiz güneş gözlüğü](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Cam malzemeleri ve kaplamalar için [cam seçenekleri sayfasını](/tr/customization/lenses/), tüm bileşenler için [özelleştirme sayfasını](/tr/customization/) inceleyin.
+Cam malzemeleri ve kaplamalar için [cam seçenekleri sayfasını](/tr/customization/lenses/), malzemeleri karşılaştırmak için [cam malzemeleri rehberimizi](/tr/blog/eyewear-lens-materials-comparison/) ve tüm bileşenler için [özelleştirme sayfasını](/tr/customization/) inceleyin.
 
 ## Koleksiyonunuz için doğru malzemeyi nasıl seçersiniz
 
@@ -149,47 +150,80 @@ Numune, geliştirme ve kalıp ücretleri aşama başlamadan %100 peşin ödenir;
 
 ### 1. En hafif gözlük çerçevesi malzemesi hangisidir?
 
-Karbon fiber ve titanyum (saf veya beta titanyum) ürün gamımızdaki en hafif seçeneklerdir; onları yakından TR-90 takip eder. Tam ağırlık ön kalınlık, çerçeve profili, aksam ve cam boyutuna bağlıdır ve onaylı fiziksel numune üzerinde doğrulanır.
+**Karbon fiber ve titanyum (saf veya beta titanyum) en hafif çerçeve seçeneklerimizdir; onları yakından TR-90 takip eder.**
+
+- Karbon fiber ultra hafifliği yüksek kompozit sertlikle birleştirir; saf ve beta titanyum korozyon direnciyle tüy gibi hafif konfor sunar.
+- Kesin nihai ağırlık ön kalınlığa, çerçeve profiline, aksama ve cam boyutuna bağlıdır; onaylı fiziksel numune üzerinde doğrulanır.
 
 ### 2. Şekillendirilmiş veya balon formlu çerçeveler selüloz asetattan yapılabilir mi?
 
-TR-90 tarzı saran bir kalkan formunu asetattan üretmek için burun köprüsü konumuna dikey bir destek eklenmelidir. Aynı kesintisiz yapı bu destek olmadan doğrudan kopyalanamaz; numuneden önce uyarlanan köprü yapısı çizimde onaylanmalıdır.
+**Kesintisiz bir TR-90 saran kalkanın birebir 1:1 kopyası olarak yapılamaz.**
+
+- TR-90 tarzı saran bir kalkan formunu asetattan üretmek için burun köprüsü konumuna dikey bir destek eklenmelidir.
+- Kalıp ve numune aşamasından önce uyarlanan köprü yapısını 2D teknik çizimde onaylayın.
 
 ### 3. Saf titanyum ile beta titanyum arasındaki fark nedir?
 
-Saf titanyum hafif ve korozyona dirençlidir. Beta titanyum ise daha yüksek mukavemet ve esnekliğe sahip bir alaşımdır; ince saplar ve zorlu profiller için daha iyi geri yaylanma sağladığından modern premium çerçevelerde daha yaygın seçilir.
+**Saf titanyum minimum ağırlık ve korozyon direncini öne çıkarır; beta titanyum daha yüksek mukavemet ve elastik geri yaylanma ekler.**
+
+- Beta titanyum ince saplar, esnek köprüler ve modern premium optik veya güneş gözlüğü silüetleri için tercih edilen bir titanyum alaşımıdır.
+- Her ikisi de model başına 300 adet MOQ paylaşır ve yapının izin verdiği durumlarda PVD kaplamalar ile vidasız, kaynaksız birleştirmeyi destekler.
 
 ### 4. Bir marka ne zaman paslanmaz çelik yerine alpaka seçmelidir?
 
-Tasarımınız titanyumdan daha düşük maliyetle keskin döküm süslemeler ve altın kaplama gerektirdiğinde alpaka (nikel gümüşü) seçin. Paslanmaz çelik sade ve ince profillere uyar ancak ince döküm detaylarını çıkarmaz; alpaka metal parçaların titanyumdan yaklaşık 1,9 kat daha yoğun olduğunu unutmayın.
+**Çerçeveniz titanyumdan daha düşük maliyetle keskin döküm dekoratif süslemeler ve altın kaplama gerektirdiğinde alpaka seçin.**
+
+- 316 paslanmaz çelik pratik maliyetle temiz ve ince profillere uyar, ancak ince döküm detaylarını net şekilde vermez.
+- Alpaka kolay işlenir ve altın/PVD kaplamayı keskin tutar; ancak metal parçaları titanyumdan yaklaşık 1,9 kat daha yoğundur (≈8,7 vs ≈4,5 g/cm³).
 
 ### 5. Çerçeve malzemesi ve yüzey seçimi birim maliyeti nasıl etkiler?
 
-Kssmi'de fiyat rehberleri malzeme ve işçilik karmaşıklığını izler: titanyum paslanmaz çeliğe kıyasla çift başına yaklaşık USD 3,70 daha yüksektir; İtalyan Mazzucchelli asetat standart renklerde standart asetattan çift başına yaklaşık USD 3–5 (kaplumbağa desenlerinde USD 5–10) daha yüksektir; geniş çok katmanlı ayna kaplama ise 2–3 veya daha fazla geçiş için çerçeve başına her geçiş için yaklaşık USD 0,60 tutar. Döküm süslemeli metal tasarımlarda alpaka titanyuma göre maliyeti düşürür; kesin birim fiyat mühendislik incelemesi sonrası teklifte netleşir.
+**Birim maliyet malzeme sınıfı, asetat menşei ve kaplama geçiş sayısına göre belirlenir ve proje teklifinde netleşir.**
+
+- Fiyat rehberleri: titanyum paslanmaz çelikten çift başına yaklaşık USD 3,70 daha pahalıdır; Mazzucchelli asetat standart renklerde standart asetattan çift başına yaklaşık USD 3–5 (kaplumbağa desenlerinde USD 5–10) daha yüksektir.
+- Çok katmanlı ayna kaplama 2–3 veya daha fazla geçiş için her geçişte çift başına yaklaşık USD 0,60 tutar; alpaka ise döküm süslemeli metal maliyetini titanyuma göre düşürür.
 
 ### 6. Asetat çerçevelerin içinde tamamen görünmez gizli menteşeler yapılabilir mi?
 
-Sıfır boşluklu, tamamen görünmez menteşeler fiziksel olarak imkânsızdır çünkü menteşenin açılması için mekanik boşluk gerekir. Uygulanabilir premium çözüm, kalıp öncesi 2D çizimde yuvası gösterilen asetat sap içi dahili yaylı menteşedir; yarı saydam asetatta kısmen görünür kalır.
+**Sıfır boşluklu, tamamen gizli menteşeler fiziksel olarak imkânsızdır çünkü menteşenin açılmak için boşluğa ihtiyacı vardır.**
+
+- Uygulanabilir premium çözüm, kalıp öncesi 2D çizimde yuvası detaylandırılan asetat sap içi dahili yaylı menteşedir.
+- Yarı saydam veya şeffaf asetat saplarda iç menteşe mekanizması kısmen görünür kalır.
 
 ### 7. İtalyan asetat ilk siparişteki renk dağılımını neden etkiler?
 
-Bitmiş asetat çerçeveler model başına 300 adetten başlar (her biri 100 adetlik en fazla 3 renk). Ancak İtalyan Mazzucchelli plakaları tek model tek renkte yaklaşık 1.000 adede eşdeğer ham madde minimumuna sahiptir; bu da 300 adetlik ilk partiyi fiilen tek renkle sınırlar. Önde gelen Çinli üreticiler (JIMEI / JINYU) renk başına 100 adede izin verir.
+**İtalyan Mazzucchelli plakaları tek model tek renkte yaklaşık 1.000 adetlik ham madde minimumu taşır.**
+
+- Bitmiş asetat MOQ'u model başına 300 adet (en fazla 3 renk × 100) olsa da, İtalyan Mazzucchelli ile 300 adetlik bir başlangıç fiilen model başına tek renk yürür.
+- Önde gelen Çinli asetat üreticileri (JIMEI / JINYU) üç renge kadar renk başına 100 adetlik standart dağılımı destekler.
 
 ### 8. Her malzeme için MOQ nedir ve cam renkleri ekstra minimum ekler mi?
 
-Asetat, metal (paslanmaz çelik ve alpaka) ve titanyum model başına 300 adetten; karbon fiber 200 adetten başlar; TR-90 için model başına en az 1.200 adet ve renk başına en az 600 adet gerekir. Cam rengi minimumları bunun üzerine eklenir: standart düz renkler 100 çiftten, degradeler 150 çiftten, aynalı veya özel renkler renk başına 300 çiftten başlar.
+**Çerçeve MOQ'ları model başına uygulanır ve cam rengi minimumları her renk seçeneğinin üzerine doğrudan eklenir.**
+
+- Çerçeve MOQ'ları: asetat, metal ve titanyum için 300 adet/model; karbon fiber için 200 adet/model; TR-90 için 1.200 adet/model (≥600 adet/renk).
+- Cam rengi minimumları: renk başına 100 çift standart düz, 150 çift degrade ve 300 çift aynalı veya katalog dışı özel renk.
 
 ### 9. Özel numune ve seri üretim ne kadar sürer?
 
-Teknik çizimler 3–10 iş günü sürer. Gerekli kalıplar dahil tam özel numune, çizim onayı ve tam ücret ödemesinden sonra 60 iş günü alır. Seri üretim, TR-90 dahil tüm malzemelerde numune onayı ve %50 depozito alındıktan sonra 60 iş günü sürer.
+**Baştan sona ilk özel koleksiyon genellikle beş ila altı ay artı sevkiyat süresi alır.**
+
+- 2D teknik çizimler 3–10 iş günü; kalıplı özel numune çizim onayı ve tam ödemeden sonra yaklaşık 60 iş günü sürer.
+- Seri üretim, TR-90 dahil tüm malzemelerde numune onayı ve %50 depozito alındıktan sonra yaklaşık 60 iş günü sürer.
 
 ### 10. Tek bir çerçeve farklı malzemeleri birleştirebilir veya çerçevesiz yapılabilir mi?
 
-Evet. Metal ön çerçeve ile asetat veya TR-90 saplar gibi hibrit yapılar standarttır ve delikli çerçevesiz yapılar metal, titanyum, asetat ve TR-90'da üretilebilir (açık kenarlar için naylon cam önerilir). Her malzeme veya yapı değişikliği kendi MOQ ve kalıp incelemesine sahip ayrı bir model oluşturur.
+**Evet — hibrit yapılar ve delikli çerçevesiz çerçeveler birden fazla malzemede desteklenir.**
+
+- Hibrit kombinasyonlar (örneğin asetat veya TR-90 saplı metal ön çerçeve) ince görünüm ile kulakta daha sıcak tutuşu dengeler.
+- Çerçevesiz yapı metal/titanyumda standart, asetat/TR-90'da uygulanabilirdir (açık kenarlar için naylon cam önerilir); her değişiklik kendi MOQ'una sahip ayrı bir model oluşturur.
 
 ### 11. Perakende ambalajı veya numaralı reçete camı tedarik ediyor musunuz?
 
-Hayır. Perakende ambalajı üretmiyor veya tedarik etmiyoruz, ancak bitmiş çerçeveleri müşterinin gönderdiği ambalajlara ücretsiz paketliyoruz. Reçeteli cam üretmiyoruz; optik çerçeveler demo camlarla sevk edilir.
+**Hayır — ne perakende ambalajı üretiyor ne de numaralı reçete camı tedarik ediyoruz.**
+
+- Müşterinin gönderdiği kutu, kılıf ve temizleme bezleri fabrikamıza ulaştırılabilir ve bitmiş gözlüklerle ek ücret olmadan paketlenir.
+- Optik çerçeveler yerel optisyeninizin cam takmasına hazır demo camlarla sevk edilir.
 
 ---
 

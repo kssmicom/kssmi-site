@@ -18,6 +18,7 @@ tags:
   - pengilangan-cermin-mata-tersuai
 seoTitle: "Kanta TAC vs CR-39 vs Nilon & PC: Panduan | Kssmi"
 seoDescription: "Bandingkan kanta cermin mata hitam TAC, CR-39, nilon, polikarbonat dan Trivex dari segi kejelasan optik, kekuatan tanpa bingkai, salutan, MOQ warna, kemasan tepi dan ujian."
+seoKeywords: "bahan kanta cermin mata, kanta TAC vs CR-39, kanta nilon vs polikarbonat, pengeluar kanta cermin mata hitam terpolarisasi, salutan kanta cermin mata hitam tersuai, kanta cermin mata hitam nilon tanpa bingkai, spesifikasi kanta cermin mata hitam OEM"
 ---
 
 ## Jawapan ringkas
@@ -113,11 +114,11 @@ Layari [pilihan kanta blue-blocking](/ms/customization/lenses/blue-blocking/) da
 
 ![Salutan metalik sekata seluruh permukaan pada sampel kanta perisai suria melengkung](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Terokai 122 sampel warna di [halaman pilihan kanta](/ms/customization/lenses/) dan kelengkapan di [penyesuaian](/ms/customization/).
+Terokai 122 sampel warna di [halaman pilihan kanta](/ms/customization/lenses/), semak [pilihan logo dan perkakasan tangkai](/ms/blog/eyewear-branding-logo-hardware/) serta kelengkapan penuh di [penyesuaian](/ms/customization/).
 
 ## Cara memilih kanta yang tepat untuk koleksi anda
 
-Padankan substrat dan kemasan dengan binaan bingkai, iklim sasaran dan jumlah pelancaran:
+Padankan substrat dan kemasan dengan [binaan bingkai](/ms/blog/eyewear-frame-materials-comparison/), iklim sasaran dan jumlah pelancaran:
 
 - **Bingkai tanpa bingkai atau tepi terdedah:** nyatakan **nilon (PA)** atau **PC**; elakkan **CR-39** dan **TAC**.
 - **Iklim sasaran panas dan lembap:** elakkan laminasi polarized **TAC** untuk jangka panjang; pilih **nilon polarized** atau **PC polarized**.
@@ -158,47 +159,80 @@ Kssmi tidak mengguna pakai laporan gaya lain sebagai sijil kilang menyeluruh dan
 
 ### 1. Bahan kanta manakah paling sesuai untuk cermin mata hitam tanpa bingkai?
 
-Pilih nilon (PA) atau polikarbonat (PC) untuk reka bentuk tanpa bingkai berlubang dan separuh bingkai bertali. CR-39 dan filem TAC mudah retak di sekitar lubang atau tertanggal pada tepi terdedah.
+**Pilih nilon (PA) atau polikarbonat (PC) untuk reka bentuk tanpa bingkai tebuk (rimless) dan separuh bingkai tali ketegangan.**
+
+- Nilon menawarkan kejelasan optik tinggi (Abbe ~52) dan ketahanan retak tekanan di sekitar lubang tebuk serta alur tali; PC memberikan ketahanan sukan tahan hentaman.
+- Elakkan CR-39 dan filem TAC dalam binaan tanpa bingkai, kerana penebukan meretakkan CR-39 dan tepi terdedah mengundang pengelupasan lembapan pada lapisan TAC.
 
 ### 2. Apakah perbezaan antara kanta TAC polarized, PC dan nilon?
 
-TAC polarized ialah filem laminasi berbilang lapis terhad kepada bingkai penuh dan tidak digalakkan untuk iklim sangat panas. PC disuntik atau dibentuk haba untuk tahan hentaman dan lengkung sukan dalam. Nilon menawarkan berat ultra-ringan, kejelasan tinggi dan kekuatan lubang untuk mewah dan tanpa bingkai.
+**TAC ialah filem polarisasi berlaminasi untuk barisan bingkai penuh ekonomi, PC ialah plastik acuan/termoform tahan hentaman, dan nilon mengimbangi kejelasan ultra-ringan dengan kekuatan tebuk.**
+
+- TAC polarisasi terhad kepada bingkai penuh dan tidak disyorkan untuk iklim sangat panas serta lembap di mana haba berpanjangan menekan lapisan pelekat.
+- PC sesuai untuk perisai sukan termoform melilit dalam; nilon sesuai untuk cermin mata hitam mewah, titanium, gentian karbon dan bingkai tanpa bingkai.
 
 ### 3. Bahan kanta manakah memberikan optik paling jelas?
 
-CR-39 ialah penanda aras kejelasan dengan nilai Abbe sekitar 58, manakala nilon (PA) juga memberi kejelasan tinggi (Abbe ~52) dengan berat lebih ringan. Kualiti akhir tetap disahkan pada sampel siap diluluskan.
+**CR-39 ialah penanda aras kejelasan optik (Abbe ~58), diikuti rapat oleh nilon (Abbe ~52) pada berat yang lebih ringan.**
+
+- Kejelasan visual akhir turut bergantung pada lengkung asas, susunan salutan, sejarah haba dan tekanan pemasangan.
+- Kssmi mengesahkan muka gelombang optik dan keadaan tekanan pada sampel fizikal yang diluluskan berbanding mengandaikan daripada nama resin semata-mata.
 
 ### 4. Apakah MOQ warna kanta dan adakah ia ditambah pada minimum bingkai?
 
-Ya: minimum warna kanta ditambah atas MOQ bingkai mengikut warna. Warna katalog padu bermula 100 pasang/warna, kecerunan 150 pasang/warna (~USD 0.60 lebih sepasang) dan cermin atau warna tersuai luar katalog 300 pasang/warna.
+**Ya: MOQ warna kanta dikenakan bagi setiap warna terus di atas MOQ bingkai, tanpa pilihan caj tambahan di bawah minimum.**
+
+- Warna pepejal katalog standard bermula pada 100 pasang/warna, kecerunan katalog pada 150 pasang/warna (~USD 0.60 lebih mahal sepasang berbanding warna pepejal), dan salutan cermin (Revo) atau warna tersuai luar katalog pada 300 pasang/warna.
+- Menetapkan variasi warna cermin memerlukan 300 pasang warna kanta tersebut walaupun pada pesanan bingkai 300 pasang / 3 warna.
 
 ### 5. Adakah warna gelap atau salutan cermin tebal menjamin UV400 atau CAT.3 secara automatik?
 
-Tidak. Kegelapan nampak (VLT / CAT), pantulan cermin, polarisasi dan penapisan UV400 ialah sifat berasingan. Kanta cerah boleh mencapai UV400 jika diformulasikan dengan betul manakala cermin tebal tidak menjamin CAT.3 atau UV tanpa ujian akhir.
+**Tidak: kegelapan VLT (CAT 0–4), pantulan cermin, polarisasi dan penapisan UV400 ialah sifat optik yang berasingan.**
+
+- Kanta jernih atau berwarna ringan masih boleh mencapai UV400 apabila dirumus untuk penyerapan UV, manakala kanta gelap atau bercermin tebal tidak menjamin kegelapan CAT.3 atau perlindungan UV.
+- Setiap metrik optik mesti disahkan pada kanta siap yang diuji berbanding dinilai secara pandangan mata.
 
 ### 6. Adakah Salutan Keras (HC) dan AR Dalaman disertakan secara lalai?
 
-Tidak: HC dan AR bukan lalai automatik dan mesti dinyatakan dalam permintaan sebut harga. Untuk cermin mata hitam premium, UV400 + HC ialah asas lazim, ditambah AR dalaman pada base 2 rata atau cermin gelap.
+**Tidak: Salutan Keras (HC) dan salutan Anti-Reflektif (AR) dalaman tidak disertakan secara lalai dan mesti dinyatakan secara jelas dalam RFQ anda.**
+
+- UV400 digandingkan dengan Salutan Keras (HC) ialah asas lazim bagi cermin mata hitam premium yang seimbang.
+- Kanta fesyen 2-base rata dan kanta cermin gelap mendapat manfaat daripada salutan AR permukaan dalam untuk menghapuskan silau pantulan balik ke mata.
 
 ### 7. Bagaimanakah kanta perisai sukan melilit sekeping perlu ditentukan?
 
-Nyatakan PC pembentukan haba atau gred nilon sesuai dan kunci kedua-dua panjang lengkok dan lebar kord lurus pada lukisan. Kssmi membentuk hingga base 7 / 151° dengan salutan cermin seluruh permukaan sekata.
+**Nyatakan polikarbonat (PC) termoform atau gred nilon yang sesuai, dan kunci panjang lengkok melengkung serta lebar tali lurus pada lukisan kejuruteraan.**
+
+- Kssmi mentermoform kanta perisai PC sekeping sehingga lengkung 7-base dengan liputan 151°, mengunci ketebalan dinding secara kekal supaya alur bingkai sepadan dengan kanta yang dibentuk.
+- Mesin salutan vakum permukaan penuh kami menyalut depan dan belakang serentak tanpa kesan sapuan berarah, mengekalkan warna cermin sekata dari tengah ke tepi.
 
 ### 8. Apakah perbezaan antara tepi serong standard dengan tepi faset potongan berlian?
 
-Tepi serong digilap standard termasuk dalam harga kanta biasa tanpa yuran persediaan. Potongan berlian berfaset menambah yuran persediaan mesin sekali USD 350 dan kos pemotongan sepasang lebih tinggi.
+**Tepi serong digilap standard tiada caj persediaan, manakala tepi faset potongan berlian menambah yuran persediaan sekali sahaja dan kos pemotongan seunit yang lebih tinggi.**
+
+- Tepi serong digilap standard disiapkan dengan kemas pada harga kanta biasa.
+- Tepi faset (potongan berlian) dipotong berperingkat langkah demi langkah pada mesin pemotongan, menambah yuran persediaan mesin sekali sahaja sebanyak USD 350 serta kos pemotongan sepasang yang lebih tinggi.
 
 ### 9. Bolehkah saya memesan kanta gantian bersama pengeluaran cermin mata?
 
-Ya: boleh ditambah sebagai item berasingan bersama pesanan pengeluaran disahkan, bermula minimum 100 keping dan dibilkan berasingan. Pada tanpa bingkai, penggantian mesti dilakukan oleh ahli optik profesional.
+**Ya: kanta gantian simpanan boleh dipesan sebagai item berasingan bersama pengeluaran cermin mata yang disahkan.**
+
+- Kanta gantian mempunyai minimum 100 keping, dibilkan berasingan dengan spesifikasi dan kuantiti disahkan sebelum pengeluaran.
+- Bagi bingkai tanpa bingkai, pertukaran kanta hendaklah sentiasa dilakukan oleh ahli optik profesional dan bukan pengguna akhir.
 
 ### 10. Adakah anda membekalkan kanta preskripsi dan adakah bingkai optik menggunakan piawaian sama?
 
-Tidak, Kssmi tidak menghasilkan kanta preskripsi (Rx); bingkai optik dihantar dengan kanta demo atau penapis cahaya biru tanpa Rx. Bingkai optik tanpa kanta pembetulan mengikut ISO 12870, berasingan daripada EN ISO 12312-1 bagi cermin mata hitam.
+**Tidak: Kssmi tidak mengeluarkan kanta preskripsi (Rx), dan bingkai optik berada di bawah piawaian berasingan daripada cermin mata hitam.**
+
+- Bingkai optik dihantar bersama kanta demo plano jernih untuk pemasangan optik tempatan (atau kanta penapis cahaya biru bukan Rx) dan tertakluk di bawah ISO 12870.
+- Cermin mata hitam plano kegunaan umum tertakluk di bawah EN ISO 12312-1 atau piawaian cermin mata hitam serantau; pemasangan kanta demo tidak meletakkan bingkai optik di bawah piawaian cermin mata hitam.
 
 ### 11. Bagaimanakah lengkung spektrum dan ujian pematuhan pihak ketiga diuruskan?
 
-Kssmi memberi data rujukan kilang percuma serta data 280–780 nm (langkah 5 nm) dan fail CSV asal untuk formulasi diuji. Ujian EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 atau FDA 21 CFR 801.410 diatur melalui SGS, Intertek atau TÜV pada kos sebenar bagi setiap SKU siap.
+**Kssmi menyediakan rujukan ujian kilang secara percuma dan menyelaras ujian makmal pihak ketiga bebas bagi setiap SKU siap pada kos sebenar.**
+
+- Lengkung transmisi spektrum terukur merentasi 280–780 nm (langkah 5 nm), data warna CIE dan fail CSV asal tersedia untuk formulasi yang diuji.
+- Ujian makmal pihak ketiga (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) diatur melalui SGS, Intertek atau TÜV pada kos sebenar (AS/NZS 1067.1 baru-baru ini sekitar USD 1,139 setiap gaya) dan terpakai khusus kepada SKU yang diuji.
 
 ---
 

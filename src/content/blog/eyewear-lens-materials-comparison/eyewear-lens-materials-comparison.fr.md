@@ -18,6 +18,7 @@ tags:
   - fabrication-lunettes-sur-mesure
 seoTitle: "Verres TAC vs CR-39 vs Nylon et PC : Guide Technique | Kssmi"
 seoDescription: "Comparez les verres solaires TAC, CR-39, nylon, polycarbonate et Trivex selon la clarté optique, le perçage percé, les traitements, les MOQ par teinte, le facettage et les tests labo."
+seoKeywords: "matériaux des verres de lunettes, verres TAC vs CR-39, verres nylon vs polycarbonate, fabricant de verres solaires polarisés, traitements sur mesure pour verres solaires, verres solaires en nylon pour monture percée, spécifications de verres solaires OEM"
 ---
 
 ## L'essentiel en bref
@@ -113,11 +114,11 @@ Parcourez les [options anti-lumière bleue](/fr/customization/lenses/blue-blocki
 
 ![Traitement métallisé uniforme pleine surface sur échantillon de verre solaire galbé](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Explorez nos 122 nuanciers sur la [page options verres](/fr/customization/lenses/) et nos équipements sur [personnalisation](/fr/customization/).
+Explorez nos 122 nuanciers sur la [page options verres](/fr/customization/lenses/), consultez nos [options de logo et pièces de branches](/fr/blog/eyewear-branding-logo-hardware/) et découvrez tous nos équipements sur [personnalisation](/fr/customization/).
 
 ## Comment choisir le bon verre pour votre collection
 
-Accordez substrat et finition à l'architecture de monture, au climat cible et aux volumes :
+Accordez substrat et finition à [l'architecture de monture](/fr/blog/eyewear-frame-materials-comparison/), au climat cible et aux volumes :
 
 - **Montures percées ou demi-cerclées à bord apparent :** imposez **nylon (PA)** ou **polycarbonate (PC)**. Proscrivez **CR-39** et **TAC**, sensibles aux fissures de perçage ou au délaminage humide.
 - **Marchés très chauds et humides :** évitez le laminé polarisé **TAC** pour l'exposition prolongée ; optez pour **nylon polarisé** ou **PC polarisé**.
@@ -158,47 +159,80 @@ Kssmi n'étend jamais le rapport d'un autre modèle à toute l'usine : chaque SK
 
 ### 1. Quel matériau convient le mieux aux solaires sans monture (percées) ?
 
-Optez pour le nylon (PA) ou le polycarbonate (PC) sur modèles percés et demi-cerclés fil. Le CR-39 et les films TAC risquent fissures au perçage ou délaminage des bords et ne conviennent pas.
+**Choisissez le nylon (PA) ou le polycarbonate (PC) pour les montures percées sans cercle et les modèles demi-cerclés à fil de tension.**
+
+- Le nylon offre une grande clarté (Abbe ~52) et résiste aux fissures autour des perçages et rainures de fil ; le PC apporte une durabilité sportive résistante aux chocs.
+- Évitez le CR-39 et les films TAC sur les montures percées, car le perçage fissure le CR-39 et les bords exposés favorisent le délaminage du TAC par l'humidité.
 
 ### 2. Quelle différence entre verres TAC polarisés, PC et nylon ?
 
-Le TAC polarisé est un film stratifié réservé aux montures cerclées et peu adapté aux climats très chauds. Le PC est injecté ou thermoformé pour résister aux chocs et former des masques enveloppants. Le nylon réunit légèreté, clarté et tenue au perçage pour le luxe et le percé.
+**Le TAC est un film polarisant stratifié pour lignes cerclées économiques, le PC est un plastique injecté/thermoformé antichoc et le nylon allie légèreté optique et tenue au perçage.**
+
+- Le TAC polarisé est réservé aux montures cerclées et déconseillé dans les climats très chauds et humides où la chaleur prolongée fragilise les adhésifs.
+- Le PC gère les masques sport thermoformés très galbés ; le nylon convient au solaire luxe, au titane, à la fibre de carbone et aux montures percées.
 
 ### 3. Quel matériau offre la plus grande netteté optique ?
 
-Le CR-39 fait référence avec un nombre d'Abbe proche de 58, tandis que le nylon (PA) combine haute netteté (Abbe ~52) et poids plume. La qualité finale dépend aussi du galbe, des couches et des contraintes d'assemblage contrôlées sur échantillon validé.
+**Le CR-39 est la référence de clarté optique (Abbe ~58), suivi de près par le nylon (Abbe ~52) avec un poids moindre.**
+
+- La netteté visuelle finale dépend aussi du galbe (base), des traitements, de l'historique thermique et des contraintes de montage.
+- Kssmi vérifie le front d'onde optique et les contraintes sur l'échantillon physique validé plutôt que de se fier au seul nom de la résine.
 
 ### 4. Quels MOQ s'appliquent aux couleurs et s'ajoutent-ils au minimum monture ?
 
-Oui : ils s'ajoutent au MOQ monture par couleur. Les teintes unies catalogue démarrent à 100 paires/couleur, les dégradés à 150 paires/couleur (~USD 0,60 de plus par paire) et les miroirs ou teintes custom hors catalogue à 300 paires/couleur, même sur un ordre monture de 300 paires en 3 couleurs.
+**Oui : les minimums par couleur de verre s'appliquent par teinte directement en plus des MOQ monture, sans option de supplément sous le seuil.**
+
+- Les teintes unies standard du catalogue démarrent à 100 paires/couleur, les dégradés catalogue à 150 paires/couleur (~USD 0,60 de plus par paire qu'une teinte unie) et les miroirs (Revo) ou teintes hors catalogue à 300 paires/couleur.
+- Spécifier un coloris miroir impose 300 paires de cette couleur de verre même sur une commande monture de 300 paires / 3 coloris.
 
 ### 5. Une teinte foncée ou un miroir prononcé garantissent-ils UV400 ou CAT.3 ?
 
-Non. Opacité visible (VLT / CAT), effet miroir, polarisation et filtration UV400 sont des paramètres distincts. Un verre clair formulé peut offrir l'UV400, tandis qu'un verre très miroir peut ne pas atteindre CAT.3 ni protection UV sans essai sur pièce finie.
+**Non : l'assombrissement VLT (CAT 0–4), la réflectivité miroir, la polarisation et la filtration UV400 sont des propriétés optiques indépendantes.**
+
+- Un verre clair ou légèrement teinté peut atteindre l'UV400 s'il est formulé pour absorber les UV, tandis qu'un verre foncé ou très miroir ne garantit ni CAT.3 ni protection UV.
+- Chaque métrique optique doit être confirmée sur le verre fini testé plutôt que jugée à l'œil.
 
 ### 6. Les traitements durci (HC) et antireflet interne (AR) sont-ils inclus d'office ?
 
-Non : HC et AR doivent être précisés dans la demande de devis. Sur solaire haut de gamme, UV400 + HC constitue la base usuelle, complétée par un AR face interne sur bases plates 2 ou miroirs foncés contre les reflets parasites.
+**Non : les traitements durci (HC) et antireflet interne (AR) ne sont pas inclus par défaut et doivent figurer explicitement dans votre RFQ.**
+
+- L'association UV400 + traitement durci (HC) constitue une base courante pour un solaire premium équilibré.
+- Les verres mode plats 2-base et les verres miroir foncés bénéficient d'un AR face interne pour supprimer les reflets parasites côté œil.
 
 ### 7. Comment spécifier les verres de masques sportifs galbés monoblocs ?
 
-Précisez PC thermoformé ou grades nylon adaptés, et mentionnez sur le plan longueur d'arc développée et largeur de corde droite. Kssmi thermoforme jusqu'en base 7 / 151° avec métallisation miroir intégrale homogène du centre aux bords.
+**Spécifiez du polycarbonate (PC) thermoformé ou des grades nylon adaptés, et verrouillez sur le plan la longueur d'arc développée et la corde linéaire.**
+
+- Kssmi thermoforme des écrans PC monoblocs jusqu'à une courbe 7-base avec un galbe inclus de 151°, figeant l'épaisseur de paroi afin que les drageoirs correspondent exactement au verre formé.
+- Notre bâti sous vide pleine surface traite simultanément l'avant et l'arrière sans trace directionnelle, gardant la teinte miroir uniforme du centre aux bords.
 
 ### 8. Quelle différence entre biseau standard et bord facetté diamant ?
 
-Le biseau poli standard est compris au tarif normal du verre sans frais d'initialisation. Le facettage diamant usiné passe par passe ajoute un forfait unique de réglage machine de USD 350 ainsi qu'un coût unitaire de taillage plus élevé.
+**Le biseau poli standard ne comporte aucun frais de mise en route, tandis que le bord facetté diamant ajoute un forfait unique de réglage et un coût unitaire supérieur.**
+
+- Les biseaux polis standards se finissent proprement au tarif normal du verre.
+- Les bords facettés (taille diamant) sont usinés par passes successives, ajoutant un forfait unique de USD 350 de réglage machine plus un coût de détourage par paire plus élevé.
 
 ### 9. Peut-on commander des verres de rechange avec la production ?
 
-Oui : ils s'ajoutent en ligne distincte à une commande de production confirmée, dès 100 pièces minimum facturées à part. Sur monture percée, le remplacement doit être effectué par un opticien professionnel.
+**Oui : des verres de rechange peuvent être commandés en ligne distincte en accompagnement d'une production de lunettes confirmée.**
+
+- Les verres de rechange sont soumis à un minimum de 100 pièces, facturées séparément avec spécification et quantité validées avant production.
+- Sur les montures percées, le remplacement des verres doit toujours être effectué par un opticien professionnel et non par l'utilisateur final.
 
 ### 10. Produisez-vous des verres correcteurs et les optiques suivent-elles la norme solaire ?
 
-Non, Kssmi ne fabrique pas de verres correcteurs (Rx) ; nos montures optiques partent avec verres démo neutres ou anti-lumière bleue sans correction. Les montures nues destinées au montage Rx relèvent de l'ISO 12870, distincte de la norme solaire EN ISO 12312-1.
+**Non : Kssmi ne fabrique pas de verres correcteurs (Rx), et les montures optiques relèvent d'une norme distincte des solaires.**
+
+- Les montures optiques sont livrées avec des verres de présentation neutres pour montage chez l'opticien local (ou verres filtrant la lumière bleue sans Rx) et relèvent de la norme ISO 12870.
+- Les lunettes de soleil neutres d'usage général relèvent de la norme EN ISO 12312-1 ou des normes solaires régionales ; monter un verre démo ne soumet pas une monture optique aux normes solaires.
 
 ### 11. Comment gérez-vous courbes spectrales et essais de conformité tiers ?
 
-Kssmi fournit gratuitement les mesures usine et des courbes 280–780 nm (pas de 5 nm) avec fichier CSV brut pour les formules testées. Les essais EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 ou FDA 21 CFR 801.410 passent par SGS, Intertek ou TÜV à prix coûtant sur le SKU fini.
+**Kssmi fournit gratuitement des données de référence internes et coordonne les essais en laboratoire indépendant par SKU fini au coût réel.**
+
+- Les courbes de transmission spectrale mesurées sur 280–780 nm (pas de 5 nm), les données colorimétriques CIE et les fichiers CSV natifs sont disponibles pour les formulations testées.
+- Les essais en laboratoire tiers (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) sont organisés via SGS, Intertek ou TÜV au coût réel (AS/NZS 1067.1 récemment autour de USD 1,139 par modèle) et s'appliquent strictement au SKU testé.
 
 ---
 

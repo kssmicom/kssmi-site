@@ -18,6 +18,7 @@ tags:
   - private-label-sunglasses-hardware
 seoTitle: "Eyewear Logo Techniques, Wire Cores & Custom Hardware | Kssmi"
 seoDescription: "Plan custom eyewear logos, 3D hydraulic metal ornaments, copper wire cores, 18-color PVD plating, hinges, interior serials, and retail packaging coordination."
+seoKeywords: "custom eyewear branding, eyewear logo engraving, custom eyewear hardware, custom copper wire core eyewear, pvd eyewear plating, eyewear hinges manufacturer, private label eyewear branding"
 ---
 
 ## The short answer
@@ -81,7 +82,7 @@ Browse reference wire-core patterns on our [custom core wires page](/customizati
 
 ## Hinges, nose pads and 18-color PVD plating finishes
 
-**Hardware reliability depends on matching hinge barrels, plating passes, and nose pads to your frame material — with 18 PVD plated color options, multi-pass mirror plating at roughly USD 0.60 per pair per pass, and a ~3,000-pair-per-model threshold when specifying an international optical hinge brand.**
+**Hardware reliability depends on matching hinge barrels, plating passes, and nose pads to your [frame material](/blog/eyewear-frame-materials-comparison/) — with 18 PVD plated color options, multi-pass mirror plating at roughly USD 0.60 per pair per pass, and a ~3,000-pair-per-model threshold when specifying an international optical hinge brand.**
 
 Standard 300-pair collections run smoothly on Shenzhen-engineered **3-barrel, 5-barrel, and 7-barrel hinges** calibrated for comparable tension and durability across [metal sunglasses](/product/metal-sunglasses/) and [titanium sunglasses](/product/titanium-sunglasses/). When a buyer explicitly specifies an **international optical hinge brand**, supply carries an independent minimum of roughly **3,000 pairs per model** and cannot be split across different styles.
 
@@ -114,7 +115,7 @@ Separating eyewear manufacturing from specialty box and cloth printing keeps qua
 - **Free factory assembly & packing:** Once you confirm packaging dimensions, specifications, and delivery arrival dates in advance with our team, finished inspected sunglasses or [optical frames](/product/optical-frames/) are packed directly into your customer-supplied packaging at no extra charge before shipment.
 - **Timeline coordination:** Send packaging specifications early alongside bulk sample approval so printed cases arrive at our Shenzhen facility right before pre-shipment QC finishes, avoiding warehouse holding delays.
 
-For broader project scope and commercial terms, see our [FAQ](/faq/) or [about page](/about-us/).
+For broader project routes, MOQs and commercial terms, see our [OEM vs ODM eyewear guide](/blog/oem-vs-odm-eyewear/), [FAQ](/faq/), or [about page](/about-us/).
 
 ![Gunmetal sculpted titanium temple silhouette showing finished dark PVD plating](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -122,43 +123,73 @@ For broader project scope and commercial terms, see our [FAQ](/faq/) or [about p
 
 ### 1. What logo file format does Kssmi need to start a branded eyewear sample?
 
-Send vector artwork in AI, PDF, EPS, or SVG format along with exact width/height dimensions and target placement (left temple, right temple, front endpiece, or lens). Vector files allow our engineers to drop your mark directly into the 2D drawing for scale and spacing sign-off.
+**Send vector artwork in AI, PDF, EPS, or SVG format with exact dimensions and placement.**
+
+- Vector files drop directly into your 2D technical drawing so logo position and scale (left temple, right temple, front endpiece, or lens) are signed off before tooling or sampling.
+- If you need a new brand identity from scratch, finalize vector assets with a branding designer first before engineering integration.
 
 ### 2. What is the difference between laser engraving and hydraulic stamping for eyewear logos?
 
-Laser engraving cuts clean flat surface lines and lettering (available plain or color-filled in gold, silver, white, black, or red). Hydraulic (oil-press) stamping is Kssmi's standard route for raised-relief 3D logos, bridges, and decorative plaques, typically holding fine pattern detail down to roughly 1 mm as confirmed at engineering review and on the approved physical sample.
+**Laser engraving makes flat surface marks, while hydraulic (oil-press) stamping produces raised-relief 3D hardware.**
+
+- **Laser engraving:** clean flat lines and lettering, plain or color-filled in gold, silver, white, black, or red.
+- **Hydraulic (oil-press) stamping:** raised-relief 3D logos, bridges, and decorative plaques holding fine pattern detail down to roughly 1 mm (confirmed at engineering review and on the physical sample).
 
 ### 3. Can intricate AI-generated crests or filigree patterns be reproduced 1:1 on temples?
 
-Usually not without engineered simplification. Patterns generated for large screens often feature tight internal details that fill solid at a 10–20 mm eyewear emblem size. We give a scale verdict up front and prepare an adapted line-opened drawing for approval before tooling.
+**Usually not without engineered simplification for eyewear scale.**
+
+- Patterns drawn for large monitors often contain tight internal hairlines that fuse solid when shrunk to a 10–20 mm emblem.
+- Kssmi gives a scale verdict up front and prepares an adapted, line-opened drawing for approval before tooling.
 
 ### 4. What is the MOQ and mold fee for a custom temple copper wire core?
 
-A fully custom copper wire core requires a dedicated USD 200 mold (owned exclusively by you once paid) and carries its own minimum of 300 pieces (pcs) per pattern (starting from roughly USD 0.35 per piece). Each plating finish (gold, champagne gold, silver, or gunmetal) counts as a separate variant with its own 300-piece minimum.
+**A custom copper wire core requires a USD 200 dedicated mold and 300 pieces (`pcs`) per pattern and plating finish.**
+
+- The USD 200 mold belongs exclusively to you once paid, with unit pricing starting around USD 0.35 per piece depending on complexity.
+- Each plating finish (gold, champagne gold, silver, or gunmetal) counts as a separate variant with its own 300-piece minimum.
 
 ### 5. What plating finishes are supported on metal eyewear and temple hardware?
 
-We offer 18 standard PVD plated color options including gold, rose gold, silver/chrome, and gunmetal. Large mirror-gloss plated surfaces run through multi-pass plating (typically 2–3 passes billed separately at roughly USD 0.60 per pair per pass, confirmed in the quotation) and require higher MOQs and extra production lead time.
+**We offer 18 standard PVD plated color options, including gold, rose gold, silver/chrome, and gunmetal.**
+
+- Broad mirror-gloss surfaces use multi-pass plating (typically 2–3 passes, occasionally more, billed separately at roughly USD 0.60 per pair per pass as confirmed in the quotation).
+- Multi-pass mirror finishes carry higher MOQs and extra plating lead time compared with standard finishes.
 
 ### 6. When should I specify custom Shenzhen hinges vs. an international hinge brand?
 
-Standard 3-barrel, 5-barrel, and 7-barrel Shenzhen hinges match standard 300-pair frame MOQs cleanly. If your specification mandates a specific international optical hinge brand, supply requires roughly 3,000 pairs per model and cannot be shared across styles.
+**Use Shenzhen-engineered 3-, 5-, or 7-barrel hinges for standard 300-pair launches; specify an international hinge brand only at higher volume.**
+
+- Standard Shenzhen hinges match 300-pair frame MOQs cleanly with comparable tension and durability.
+- Mandating a specific international optical hinge brand carries an independent supply minimum of roughly 3,000 pairs per model and cannot be shared across styles.
 
 ### 7. Can we add individual limited-edition numbers or CE/regulatory markings inside temples?
 
-Yes. Model numbers, colorway codes, regulatory wording supplied by you, and limited-edition serials can be marked inside temples. Concise serials such as No. 001 look sharper on temple walls and are more practical than long "of 300" formats.
+**Yes — model codes, colorway references, customer-supplied regulatory wording, and limited-edition serials can be marked inside temples.**
+
+- Concise serials such as `No. 001` look sharper on narrow temple walls and are more practical than verbose `No. 001 of 300` strings.
+- Supply exact regulatory or certification wording before final 2D drawing sign-off.
 
 ### 8. Can production start if my trademark registration is still pending?
 
-For compatible surface logos (such as laser engraving or printed branding), frame production can proceed on schedule and logo application can be arranged at the final stage once timing and customer requirements are agreed in advance. Integrated or molded hardware such as custom copper wire cores, inlaid plaques, or 3D emblems still must be confirmed before production starts.
+**Yes, for compatible surface logos; no, for molded or integrated hardware.**
+
+- Surface branding such as laser engraving or printed temple marks can be scheduled near the final production stage once timing and customer requirements are agreed in advance.
+- Custom copper wire cores, inlaid metal plaques, and sculpted 3D emblems must be finalized before frame production begins.
 
 ### 9. Does Kssmi supply custom boxes, cases, or cleaning cloths?
 
-No. We do not manufacture, supply, or resell custom retail packaging. You order your boxes, cases, cleaning cloths, and warranty cards directly from a specialist packaging supplier and ship them to our factory, where we pack finished eyewear into them free of charge.
+**No — we do not manufacture, supply, or resell custom retail packaging.**
+
+- Order cases, boxes, cleaning cloths, and warranty cards directly from a specialist packaging supplier and ship them to our Shenzhen factory.
+- Once specs and arrival timing are confirmed in advance, we pack finished eyewear into your customer-supplied packaging free of charge.
 
 ### 10. Can branding details on catalog models trigger custom tooling fees?
 
-Changing only logo printing, temple laser engraving, or standard colorways keeps an existing catalog shape intact without frame tooling. Adding raised 3D metal plaques, custom copper wire cores, altered temple geometry, or new front shapes introduces dedicated hardware tooling confirmed in the quotation before payment.
+**Surface logos and standard colorways avoid frame tooling; custom 3D hardware triggers dedicated tooling.**
+
+- Printed logos, temple laser engraving, and standard finishes keep an existing catalog shape intact with no frame mold fee.
+- Adding raised 3D metal plaques, custom copper wire cores, altered temple geometry, or new front shapes introduces dedicated tooling confirmed in the quotation before payment.
 
 ---
 

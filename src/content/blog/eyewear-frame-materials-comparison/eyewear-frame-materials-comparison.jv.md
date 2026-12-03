@@ -18,6 +18,7 @@ tags:
   - manufaktur-kacamata-kustom
 seoTitle: "Bahan Bingkai Kacamata: Asetat, Titanium & TR-90 | Kssmi"
 seoDescription: "Bandhingake asetat, baja tahan karat, nikel perak, titanium murni & beta, serat karbon lan TR-90 miturut proses, MOQ, beda rega, finishing lan wektu."
+seoKeywords: "bahan bingkai kacamata, bingkai asetat vs titanium, produsen kacamata titanium, kacamata asetat Mazzucchelli, pabrik kacamata serat karbon, produksi kacamata ireng TR-90, bahan bingkai kacamata khusus"
 ---
 
 ## Ringkesan cepet
@@ -59,7 +60,7 @@ Jelajahi [kacamata srengenge asetat](/jv/product/acetate-sunglasses/) lan [bingk
 
 **Baja tahan karat 316 cocog kanggo profil tipis padinan, dene nikel perak (paduan tembaga–nikel–seng) minangka jalur logam hemat biaya dibanding titanium nalika desain mbutuhake ornamen cor.**
 
-Loro-lorone ngetutake minimal standar 300 pasang saben model (nganti 3 warna × 100 pasang) lan ndhukung 18 warna PVD kalebu emas, rose gold, krom lan gunmetal:
+Loro-lorone ngetutake minimal standar 300 pasang saben model (nganti 3 warna × 100 pasang) lan ndhukung [18 warna PVD](/jv/blog/eyewear-branding-logo-hardware/) kalebu emas, rose gold, krom lan gunmetal:
 
 - **Baja tahan karat 316** menehi ngarep tipis, gagang bisa diatur lan biaya praktis, cocog karo gagang asetat utawa TR-90, nanging ora bisa nyetak ornamen cor cilik kanthi tajem.
 - **Nikel perak (paduan tembaga–nikel–seng)** gampang dimesin, nampa lapisan emas kanthi resik lan njaga detail ornamen cor kanthi cetha. Bagian logame udakara 1,9× luwih padhet tinimbang titanium (≈8,7 vs ≈4,5 g/cm³), menehi bobot luwih mantep tanpa wates cor baja.
@@ -119,7 +120,7 @@ Loro aturan komersial ngatur TR-90:
 
 ![Kacamata srengenge tanpa bingkai nganggo lensa dibor lan jembatan logam](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Deleng rincian bahan lan lapisan ing [halaman pilihan lensa](/jv/customization/lenses/) lan [halaman kustomisasi](/jv/customization/).
+Deleng rincian bahan lan lapisan ing [halaman pilihan lensa](/jv/customization/lenses/), bandhingake substrat ing [panduan bahan lensa](/jv/blog/eyewear-lens-materials-comparison/), lan deleng opsi komponen ing [halaman kustomisasi](/jv/customization/).
 
 ## Cara milih bahan sing tepat kanggo koleksi sampeyan
 
@@ -149,47 +150,80 @@ Biaya sampel, pangembangan lan cetakan dibayar 100% ing ngarep; produksi massal 
 
 ### 1. Bahan bingkai kacamata endi sing paling entheng?
 
-Serat karbon lan titanium (murni utawa beta titanium) minangka pilihan paling entheng ing jajaran kita, diterusake cedhak karo TR-90. Bobot persis gumantung kekandelan ngarep, profil rim, komponen lan ukuran lensa, lan diverifikasi ing sampel fisik sing disetujoni.
+**Serat karbon lan titanium (murni utawa beta titanium) minangka pilihan bingkai paling entheng ing jajaran kita, diterusake cedhak dening TR-90.**
+
+- Serat karbon nggabungake bobot ultra-entheng karo kekakuan komposit dhuwur; titanium murni lan beta menehi kenyamanan entheng lan tahan korosi.
+- Bobot pungkasan sing persis gumantung kekandelan ngarep, profil rim, komponen lan ukuran lensa, diverifikasi ing sampel fisik sing disetujoni.
 
 ### 2. Apa bingkai melengkung utawa bentuk bubble bisa digawe saka asetat selulosa?
 
-Kanggo nggawe wujud shield melengkung kaya TR-90 nganggo asetat, kudu ditambah penyangga vertikal ing panggonan jembatan irung. Konstruksi sing nyambung tanpa penyangga kuwi ora bisa langsung ditiru; struktur jembatan sing wis diowahi kudu disetujoni ing gambar sadurunge nggawe sampel.
+**Ora minangka salinan langsung 1:1 saka shield melengkung tanpa putus ing TR-90.**
+
+- Kanggo nggawe wujud shield melengkung kaya TR-90 nganggo asetat, kudu ditambah penyangga vertikal ing panggonan jembatan irung.
+- Konfirmasi struktur jembatan sing wis diowahi ing gambar teknis 2D sadurunge miwiti cetakan lan sampel.
 
 ### 3. Apa bedane titanium murni lan beta titanium?
 
-Titanium murni entheng lan tahan korosi. Beta titanium iku paduan titanium kanthi kekuatan lan elastisitas luwih dhuwur sing menehi daya balik luwih apik kanggo gagang tipis lan profil angel, saengga luwih umum kanggo bingkai premium modern.
+**Titanium murni ngutamakake bobot minimal lan tahan korosi; beta titanium nambahake kekuatan luwih dhuwur lan daya balik elastis.**
+
+- Beta titanium iku paduan titanium sing disenengi kanggo gagang tipis, jembatan lentur lan siluet optik utawa srengenge premium modern.
+- Loro-lorone nuduhake MOQ 300 pasang saben model lan ndhukung finishing PVD sarta sambungan tanpa sekrup lan tanpa solder yen konstruksi ngidini.
 
 ### 4. Kapan merek kudu milih nikel perak tinimbang baja tahan karat?
 
-Pilih nikel perak (paduan tembaga–nikel–seng) nalika desain mbutuhake ornamen dekoratif cor tajem lan lapisan emas kanthi biaya luwih murah tinimbang titanium. Baja tahan karat cocog kanggo profil tipis resik nanging ora bisa ngasilake detail cor alus; cathet yen komponen nikel perak udakara 1,9 kaping luwih padhet tinimbang titanium.
+**Pilih nikel perak nalika bingkai mbutuhake ornamen dekoratif cor tajem lan lapisan emas kanthi biaya luwih murah tinimbang titanium.**
+
+- Baja tahan karat 316 cocog kanggo profil resik lan tipis kanthi biaya praktis, nanging ora bisa ngasilake detail cor alus kanthi cetha.
+- Nikel perak gampang dimesin lan nampa lapisan emas/PVD kanthi tajem, sanajan bagian logame udakara 1,9 kaping luwih padhet tinimbang titanium (≈8,7 vs ≈4,5 g/cm³).
 
 ### 5. Kepiye pilihan bahan lan finishing mengaruhi biaya saben unit?
 
-Ing Kssmi, panduan rega ngetutake kerumitan bahan lan finishing: titanium udakara USD 3,70 luwih larang saben pasang tinimbang baja tahan karat; asetat Italia Mazzucchelli udakara USD 3–5 luwih larang ing warna standar (lan USD 5–10 ing tortoise) tinimbang asetat standar; lan pelapisan pangilon multi-lapis udakara USD 0,60 saben pasang saben lapis kanggo 2–3 lapis utawa luwih. Kanggo logam nganggo ornamen cor, nikel perak ngurangi biaya tinimbang titanium; rega persis dikonfirmasi ing penawaran sawise tinjauan teknik.
+**Biaya saben unit ngetutake kelas bahan, asal pabrik asetat lan jumlah lapisan pelapisan, dikonfirmasi ing penawaran proyek.**
+
+- Panduan rega: titanium udakara USD 3,70/pasang luwih larang tinimbang baja tahan karat; asetat Mazzucchelli udakara USD 3–5/pasang luwih larang ing warna standar (lan USD 5–10/pasang ing tortoise) tinimbang asetat standar.
+- Pelapisan pangilon multi-lapis mbutuhake udakara USD 0,60/pasang saben lapis ing 2–3 lapis utawa luwih, dene nikel perak ngurangi biaya logam ornamen cor dibanding titanium.
 
 ### 6. Apa bisa nggawe engsel sing bener-bener ora katon ing njero gagang asetat?
 
-Engsel sing didhelikake 100% tanpa celah iku ora mungkin sacara fisik amarga engsel butuh jarak mekanik kanggo mbukak. Solusi premium sing bisa digawe yaiku engsel pegas terpasang ing njero gagang asetat, kanthi posisi sing dituduhake ing gambar 2D sadurunge cetakan; ing asetat transparan isih katon sithik.
+**Engsel sing didhelikake babar blas tanpa celah iku ora mungkin sacara fisik amarga engsel butuh celah kanggo muter.**
+
+- Jalur premium sing bisa ditindakake yaiku engsel pegas terpasang ing njero gagang asetat, kanthi dudukan internal sing dirinci ing gambar 2D sadurunge cetakan.
+- Cathet yen ing gagang asetat transparan utawa setengah transparan, mekanisme engsel internal isih katon sebagéyan.
 
 ### 7. Geneya asetat Italia mengaruhi pemisahan warna pesenan pisanan?
 
-Bingkai asetat dadi diwiwiti saka 300 pasang saben model (nganti 3 warna × 100 pasang). Nanging lembaran Mazzucchelli Italia nduwe minimal bahan baku padha karo udakara 1.000 pasang kanggo siji gaya siji warna, saengga batch pisanan 300 pasang dadi siji warna saben model. Pabrik China unggulan (JIMEI / JINYU) ngidini 100 pasang saben warna.
+**Lembaran Mazzucchelli Italia nggawa minimal bahan baku udakara 1.000 pasang kanggo siji gaya ing siji warna.**
+
+- Sanajan MOQ asetat dadi yaiku 300 pasang saben model (nganti 3 warna × 100), peluncuran 300 pasang ing Mazzucchelli Italia sacara efektif mlaku siji warna saben gaya.
+- Pabrik asetat China unggulan (JIMEI / JINYU) ndhukung pamisahan standar 100 pasang saben warna nganti telung warna.
 
 ### 8. Pira MOQ saben bahan lan apa warna lensa nambah minimal ekstra?
 
-Asetat, logam (baja tahan karat lan nikel perak) lan titanium diwiwiti saka 300 pasang saben model; serat karbon saka 200 pasang saben model; TR-90 mbutuhake paling ora 1.200 pasang saben model lan paling ora 600 pasang saben werna. Minimal lensa ditambahake ing ndhuwure: warna solid standar saka 100 pasang, gradasi saka 150, lan pangilon utawa kustom saka 300 pasang saben warna.
+**MOQ bingkai ditrapake saben model, lan minimal warna lensa ditambahake langsung ing ndhuwure saben varian warna.**
+
+- MOQ bingkai: 300 pasang/model kanggo asetat, logam lan titanium; 200 pasang/model kanggo serat karbon; 1.200 pasang/model kanggo TR-90 (≥600 pasang/werna).
+- Minimal warna lensa: 100 pasang solid standar, 150 pasang gradasi, lan 300 pasang lapisan pangilon utawa warna kustom njaba katalog saben warna.
 
 ### 9. Suwene pira sampel kustom lan produksi massal?
 
-Gambar teknis butuh 3–10 dina kerja. Sampel kustom lengkap, kalebu cetakan yen dibutuhake, butuh 60 dina kerja sawise persetujuan gambar lan pembayaran lunas. Produksi massal butuh 60 dina kerja sawise persetujuan sampel lan panampa DP 50%, kanggo kabeh bahan kalebu TR-90.
+**Saka awal nganti pungkasan, koleksi kustom pisanan biasane butuh lima nganti nem sasi ditambah pengiriman.**
+
+- Gambar teknis 2D butuh 3–10 dina kerja; sampel kustom nganggo cetakan butuh udakara 60 dina kerja sawise persetujuan gambar lan pembayaran lunas.
+- Produksi massal butuh udakara 60 dina kerja sawise persetujuan sampel lan panampa DP 50% ing kabeh bahan kalebu TR-90.
 
 ### 10. Apa siji bingkai bisa nggabungake bahan beda utawa digawe tanpa bingkai?
 
-Ya. Konstruksi hibrida — kayata ngarep logam karo gagang asetat utawa TR-90 — iku standar, lan bingkai tanpa bingkai dibor bisa digawe ing logam, titanium, asetat lan TR-90 (karo lensa nilon disaranake kanggo pinggir katon). Saben owah-owahan bahan utawa konstruksi nggawe model kapisah kanthi MOQ lan tinjauan cetakan dhewe.
+**Ya — konstruksi hibrida lan bingkai tanpa bingkai lensa dibor loro-lorone didhukung ing pirang-pirang bahan.**
+
+- Kombinasi hibrida (kayata ngarep logam karo gagang asetat utawa TR-90) ngimbangi gaya tipis lan genggeman gagang sing luwih anget.
+- Konstruksi tanpa bingkai iku standar ing logam/titanium lan bisa ing asetat/TR-90 (lensa nilon disaranake kanggo pinggir katon); saben owah-owahan nggawe model kapisah kanthi MOQ dhewe.
 
 ### 11. Apa sampeyan nyedhiyakake kemasan ritel utawa lensa resep?
 
-Ora. Kita ora nggawe utawa nyedhiyakake kemasan ritel, sanajan kita ngepak bingkai dadi menyang kemasan sing dikirim pelanggan tanpa biaya tambahan. Kita ora nggawe lensa resep; bingkai optik dikirim nganggo lensa demo.
+**Ora — kita ora nggawe kemasan ritel utawa ngasilake lensa resep.**
+
+- Wadhah, kothak lan kain pembersih sing disedhiyakake pelanggan bisa dikirim menyang pabrik kita lan dikemas karo kacamata dadi tanpa biaya tambahan.
+- Bingkai optik dikirim nganggo lensa demo sing siap dipasang dening ahli optik lokal sampeyan.
 
 ---
 

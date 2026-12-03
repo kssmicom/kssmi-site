@@ -29,9 +29,9 @@ For brand owners, independent designers, private-label buyers and retailers sour
 
 ## 1. Verify the company before the catalog
 
-**Start with the legal entity and the factory, not the catalog.** Ask for the registered company name and number, factory address, business license, and a live or recorded factory tour. Check which processes are in-house — design, engineering, tooling, polishing, assembly, quality control — and which are outsourced. Ask which markets the factory exports to and what audit or capacity evidence it can share. A supplier that cannot name its legal entity, factory address or bank account holder is a red flag.
+**Start with the legal entity and the factory, not the catalog.** Ask for the registered company name and number, factory address, business license, and a live or recorded factory tour. During a video tour, ask to see active CNC, polishing, assembly and QC benches rather than only a showroom wall, and confirm that the bank account holder matches the contracting legal entity. Check which processes are in-house and which are outsourced, which markets the factory exports to, and what audit or capacity evidence it can share. A supplier that cannot name its legal entity, factory address or bank account holder is a red flag.
 
-For reference, our contracting entity is **Kssmi Technology Co., Limited** (Hong Kong, Company No. 81461007); our office and factory are at **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. The factory has produced eyewear in Shenzhen since **2003**, with design, engineering, CNC, polishing, assembly and QC in-house; basic raw materials are sourced externally. Visits are by appointment, and we share factory, production and QC videos. Client lists remain confidential under NDA.
+For reference, our contracting entity is **Kssmi Technology Co., Limited** (Hong Kong, Company No. 81461007); our office and factory are at **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000**. The factory has produced eyewear in Shenzhen since **2003**, with design, engineering, CNC, polishing, assembly and QC in-house while sourcing basic raw materials externally. Visits are by appointment, we share factory, production and QC videos, and client lists remain confidential under NDA.
 
 ![Eyewear factory production floor in Shenzhen](/media/blogs/eyewear-manufacturer-checklist/factory-verification.webp)
 
@@ -45,86 +45,47 @@ For reference, our contracting entity is **Kssmi Technology Co., Limited** (Hong
 | ODM | The factory's design team, from your direction | A sketch, photo, reference or AI concept | Design development, 2D drawings, tooling, sampling, production and QC |
 | Private label | An existing catalog construction, or a custom OEM/ODM design | Brand/logo artwork, color, lens and hardware choices | Applies your brand to a catalog-based or custom specification |
 
-A catalog-based private-label project usually reuses existing construction and tooling; a custom private-label project follows OEM/ODM tooling. Route, material and construction determine tooling, MOQ and lead time, not the label alone.
-
-Catalog models are **design references, not stock**. Every production pair is made to order; samples are for evaluation, not small orders. Exclusivity requires a custom design with paid tooling; a catalog shape with your logo cannot be exclusive. See the [OEM vs ODM eyewear guide](/blog/oem-vs-odm-eyewear/).
+Route, material and construction determine tooling, MOQ and lead time, not the label alone. Catalog models are **design references, not stock**: every production pair is made to order, samples are for evaluation rather than small orders, and exclusivity requires a custom design with paid tooling. See the [OEM vs ODM eyewear guide](/blog/oem-vs-odm-eyewear/).
 
 ## 3. Check materials, lenses and hardware capability
 
-**Ask what the factory builds regularly, and whether your materials and lenses fall inside that range or are sourced ad hoc for your order.**
+**Ask what the factory builds regularly versus what it sources ad hoc for your order.** A supplier claiming every material without clear construction limits often subcontracts unfamiliar processes without tight quality control.
 
-Frame materials include acetate, pure and beta titanium, 316 stainless steel, nickel silver (cupronickel), carbon fiber and TR-90. [Lens options](/customization/lenses/) include TAC, CR-39, PC, nylon (including composite nylon) and Trivex on specification, with UV400 sun lenses standard and polarized, gradient, mirrored, photochromic, high-contrast or blue-light-filtering options. See the [frame materials](/blog/eyewear-frame-materials-comparison/) and [lens materials](/blog/eyewear-lens-materials-comparison/) guides. Optical frames ship with demo lenses; we do not produce prescription lenses. We can develop prescription-compatible frames, with final lenses fitted by the customer's local optician.
+Frame capabilities should be verified alongside lens and hardware options: acetate, pure and beta titanium, 316 stainless steel, nickel silver (cupronickel), carbon fiber and TR-90; UV400 sun lenses in TAC, CR-39, PC, nylon (including composite nylon) and Trivex on specification with polarized, gradient, mirrored, photochromic, high-contrast or blue-light-filtering options ([lens options](/customization/lenses/)). Optical frames ship with demo lenses; we do not produce prescription lenses, though we develop prescription-compatible frames for fitting by a local optician.
 
-Hardware is part of the same check: [hinge type](/customization/hinges/) and barrel count, [plating color](/customization/plating/) and logo method depend on material and finish. The [branding and hardware guide](/blog/eyewear-branding-logo-hardware/) and [customization pages](/customization/) cover the options.
+Hardware belongs in the same check: [hinge type](/customization/hinges/) and barrel count, [plating color](/customization/plating/) and logo method depend on material and finish. Browse our [sunglasses catalog](/product/sunglasses/), [optical frames catalog](/product/optical-frames/) and [customization pages](/customization/), or review the [frame materials](/blog/eyewear-frame-materials-comparison/), [lens materials](/blog/eyewear-lens-materials-comparison/) and [branding and hardware](/blog/eyewear-branding-logo-hardware/) guides.
 
 ![Custom eyewear hinge hardware](/media/blogs/eyewear-manufacturer-checklist/custom-hinge.webp)
 
-Ask which materials, lenses and hardware are built in-house, which are sourced, and which lens colors need a custom run. Browse the [sunglasses catalog](/product/sunglasses/) and [optical frames catalog](/product/optical-frames/).
-
 ## 4. Agree MOQ, samples and fee credit
 
-**Minimums are per model, per material, in one production run.** Quantities cannot be pooled across models, and a partial first batch is not completed later.
+**Check three traps before paying any deposit:** whether minimums apply per model rather than across an order, whether lens-color minimums sit on top of frame minimums, and whether sample fee credit and stop/refund rules are written into the quotation. Suppliers that stay silent on lens-color MOQs before deposit often force color swaps or unexpected surcharges later, and factories promising "negotiable" minimums without written terms rarely hold them at production.
 
-| Material | Minimum order |
-| --- | --- |
-| Most custom acetate, metal and titanium models | 300 pairs per model; normally 3 colorways × 100 pairs |
-| Carbon fiber | 200 pairs per model |
-| TR-90 | 1,200 pairs per style; normally 2 colorways × 600 pairs |
-
-A fourth standard color on a 300-pair model = **400 pairs** (4 × 100), not 4 × 75. A construction, material or geometry change is a separate model with its own minimum. Special materials may differ; the quotation confirms. A catalog-based private-label order still follows the per-model minimum. For a lean launch, reduce the number of models, not the per-model MOQ: one model × 300 pairs is valid; each extra model carries its own minimum. See the [custom eyewear MOQ guide](/faq/custom-eyewear-moq/).
-
-Lens colors carry separate minimums, counted per color and **on top of** the frame minimum:
-
-| Lens color | Minimum per color |
-| --- | --- |
-| Standard solid color | 100 pairs |
-| Gradient | 150 pairs |
-| Mirror-coated (Revo) | 300 pairs |
-| Custom color outside the standard catalog | 300 pairs |
-
-Gradient starts at 150; mirror-coated or custom at 300, even when the frame route allows 100 per color. There is no surcharge route below these minimums.
-
-**Samples follow two routes: catalog evaluation samples and custom development samples.** Availability, fees and courier costs are confirmed first; samples are for evaluation, not stock sales or small orders. Standard custom acetate, metal or titanium development is typically **USD 300–600**, including one sample; additional samples are quoted separately. TR-90 injection projects need dedicated steel molds and separate tooling, confirmed in the quotation. 2D includes **three free minor revisions**, then about **USD 150 each**; a standalone 2D drawing is about **USD 200**.
-
-Eligible fees are credited against bulk:
-
-- **Non-TR-90:** development, design, tooling, sample and logo fees at **1,000 cumulative pairs within 12 months** (freight excluded).
-- **TR-90:** tooling and sample fees at **30,000 cumulative pairs within 24 months** (freight and taxes excluded).
-
-If you stop **before tooling begins** — which begins only after your written approval of the 2D drawings — **USD 200** is retained and the remainder, including any courier fee not yet incurred, is refunded within **10 working days**, less **0.5%**; the 2D PDFs remain yours. Once tooling begins, fees are non-refundable. See the [sample and development fee terms](/faq/oem-sample-development-fees/).
+**Kssmi reference benchmark:** Minimums apply **per model, per material, in one production run** (never pooled across models or split into partial batches; a construction, material or geometry change is a separate model, and catalog-based private-label orders follow the same per-model rules). Most custom acetate, metal and titanium models start at **300 pairs per model** (normally 3 colorways × 100 pairs; a fourth color means 400 pairs), carbon fiber starts at **200 pairs**, and TR-90 requires **1,200 pairs per style** (normally 2 × 600). Lens colors sit on top at **100 pairs** (standard solid), **150** (gradient) and **300** (mirror-coated or custom non-catalog), with no below-minimum surcharge option. For a lean launch, reduce model count rather than trying to negotiate per-model MOQ. Standard custom acetate, metal or titanium development is typically **USD 300–600** including one sample (TR-90 steel molds quoted separately); 2D drawings include **three free minor revisions** (then ~**USD 150** each; standalone 2D ~**USD 200**). Eligible fees credit toward bulk at **1,000 cumulative pairs within 12 months** (non-TR-90, freight excluded) or **30,000 pairs within 24 months** (TR-90, freight and taxes excluded). Stopping **before tooling begins** (after written 2D approval) retains **USD 200** and refunds the remainder within **10 working days**, less **0.5%**; once tooling starts, fees are non-refundable. See the [custom eyewear MOQ guide](/faq/custom-eyewear-moq/) and [sample and development fee terms](/faq/oem-sample-development-fees/).
 
 ## 5. Map the process gates and timeline
 
-**A reliable program has visible approval gates:** engineering review and quotation → 2D drawing approval → tooling where required → sample approval → bulk production.
+**Spot realistic schedules by checking whether every stage has a written start trigger.** A reliable factory runs sequential gates — engineering review and quotation → 2D drawing approval → tooling where required → sample approval → bulk production — tied to explicit approvals and payments, never a vague "30–45 days" promise or a firm unit price quoted before seeing your design.
 
-Current published timing: 2D drawings take **3–10 working days** after quotation confirmation and receipt of the applicable design or development payment; a custom sample, including tooling where required, takes about **60 working days** after drawing approval and full payment; bulk production takes about **60 working days** after sample approval and the 50% deposit, for all materials including TR-90 and acetate/plate. A first custom series typically takes **five to six months end to end**, plus shipping. Material and construction can affect the bulk schedule; binding dates are in the quotation.
+**Kssmi reference benchmark:** Once a complete brief arrives, an itemized quotation typically follows within **three working days** after engineering review. Published lead times are **3–10 working days** for 2D drawings (after quote confirmation and applicable payment), about **60 working days** for a custom sample including tooling (after drawing approval and full payment), and about **60 working days** for bulk production across all materials including TR-90 and acetate/plate (after sample approval and the 50% deposit). End-to-end, a first custom series typically takes **five to six months** plus shipping; larger quantities do not shorten sequential stages, and binding dates sit in the quotation. See [OEM/ODM production lead times](/faq/oem-odm-production-lead-times/).
 
 ![Eyewear frame checked against a technical drawing](/media/blogs/eyewear-manufacturer-checklist/engineering-drawing.webp)
 
-The clock starts at approvals and payments, not first contact; bank clearing, holidays and late approvals shift dates. Stages run in sequence, and larger quantities do not shorten them. Ask for a written schedule with the start trigger and approval owner for each gate.
-
-A credible factory will not quote a firm unit price before seeing your design or reference. Once a complete brief is in hand, an itemized quotation typically follows within three working days after engineering review. See the [OEM/ODM production lead times](/faq/oem-odm-production-lead-times/).
-
 ## 6. Document ownership, NDA and exclusivity
 
-**Before sharing confidential designs, agree how information and assets are handled.** We can review your NDA or provide our mutual NDA on request; it protects your designs and our quotations, costs and supplier information.
+**Do not confuse an NDA with an ownership or exclusivity agreement.** An NDA protects confidentiality before you share files; ownership, release and exclusivity require separate project-specific written terms before tooling begins. Any supplier promising exclusivity on a catalog frame with your logo is a red flag.
 
-For a fully custom project based on your design:
+**Kssmi reference benchmark:** We sign your NDA or provide our mutual NDA (covering your designs and our quotes, costs and supplier details). On a fully custom project:
 
-- The **2D drawings, renders and production drawings belong to you** once development fees are paid; 3D/CAD files are separate paid deliverables, only when agreed.
-- **Fully paid tooling belongs to you**, is used only for your project, and can be released once all sums due are settled, with transport at your cost. Repeat orders carry no new tooling fee while the mold is usable and no new parts or design changes are introduced. Any modification requiring new tooling is quoted separately.
-
-Catalog models and know-how remain Kssmi's. **A catalog-based project cannot be exclusive.** Exclusivity requires a custom design with paid tooling, confirmed in writing before mold production. Project-specific ownership, storage, release and exclusivity terms are a separate written confirmation, not just an NDA clause. See the [NDA and tooling ownership terms](/faq/eyewear-nda-and-tooling-ownership/).
+- **Drawings:** 2D drawings, renders and production drawings belong to you once development fees are paid; 3D/CAD files are separate paid deliverables when explicitly agreed.
+- **Tooling:** Fully paid tooling belongs to you, is used exclusively for your project, and can be released once all sums due are settled (transport at your cost); repeat orders carry no new tooling fee while the mold remains usable without new parts or design changes.
+- **Exclusivity:** Catalog models and manufacturing know-how remain Kssmi's, so catalog-based projects cannot be exclusive — exclusivity requires a custom design with paid tooling confirmed in writing before mold production. See [NDA and tooling ownership terms](/faq/eyewear-nda-and-tooling-ownership/).
 
 ## 7. Verify quality and market documents
 
-**100% of every order is inspected before shipment** against the approved sample and agreed specification. Incoming materials and components are checked, production is monitored, and every pair gets visual, dimensional, assembly, hinge and lens checks, plus fit and finish. The model also passes **5,000 hinge cycles** and a **1-meter drop test**. AQL, extra tests and inspection records are agreed per project. See the [100% pre-shipment inspection process](/faq/eyewear-factory-quality-inspection/).
+**Verify inspection discipline and reject recycled test reports.** Watch out for suppliers that treat a CE mark as a certificate, or present one third-party lab report from an unrelated style as blanket factory certification — a test report for one SKU never certifies another.
 
-![CNC drilling and inspection of an eyewear frame](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
-
-Check the goods on arrival and report any issue **within 3 days of receipt** with the order reference, affected quantity and clear photos or videos. We review against the specification and inspection records; additional warranty is stated project by project in the quotation. See the [warranty and arrival claim policy](/faq/eyewear-manufacturer-warranty-policy/).
-
-Documents depend on the market and finished specification: an **ISO 9001** certificate copy after the order, a manufacturer's **Declaration of Conformity**, our own factory test report (free, but not a replacement for market documents), and **third-party testing** through a recognized laboratory at actual cost. A report for one style does not certify another.
+**Kssmi reference benchmark:** **100% of every order is inspected before shipment** against the approved sample and specification across incoming materials, in-process checks, and finished visual, dimensional, assembly, hinge, lens, fit and finish checks; models also pass **5,000 hinge cycles** and a **1-meter drop test**, with AQL and extra records agreed per project ([100% pre-shipment inspection process](/faq/eyewear-factory-quality-inspection/)). Report arrival issues **within 3 days of receipt** with order reference, affected quantity and clear photos or videos; additional warranty is stated per project in the quotation ([warranty and arrival claim policy](/faq/eyewear-manufacturer-warranty-policy/)). Available compliance documents depend on the finished specification: an **ISO 9001** certificate copy after the order, a manufacturer's **Declaration of Conformity**, our free factory test report (not a substitute for market compliance), and **third-party lab testing** billed at actual cost.
 
 | Product / market | Standard or document to confirm |
 | --- | --- |
@@ -135,15 +96,17 @@ Documents depend on the market and finished specification: an **ISO 9001** certi
 | Sunglasses, UK | Great Britain: CE or UKCA; Northern Ireland: CE (UKNI where a UK body performs a required assessment) |
 | Quality management | ISO 9001 certificate |
 
-This table is a starting point; the applicable edition, marking, test scope and documents are confirmed for your finished specification. CE is a conformity marking, not a test report or third-party certificate. We do not promise a compliance result before the specification and test scope are confirmed. More detail: [compliance documents page](/faq/sunglasses-compliance-documents/).
+Confirm edition, marking and test scope for your finished specification — CE is a conformity marking, not a test report, and no compliance result is promised before specification and test scope are locked. More detail: [compliance documents page](/faq/sunglasses-compliance-documents/).
+
+![CNC drilling and inspection of an eyewear frame](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
 
 ## 8. Compare payment, trade and logistics terms
 
-**Sample, development and tooling charges are paid before their stages begin.** Bulk production starts with a **50% deposit after sample approval**; the remaining **50% is due before shipment**. Payment on delivery is not accepted.
+**Verify the beneficiary account and separate one-time charges from unit price.** Sample, development and tooling charges are paid before their stages begin; bulk starts with a **50% deposit after sample approval** and **50% before shipment** (no payment on delivery).
 
-The standard route is **USD bank transfer (T/T)**. Verify beneficiary bank details through the supplier's official website before any transfer. Pay only to the account on the **proforma invoice** issued in the name of **Kssmi Technology Co., Limited**; if details change, the proforma invoice is reissued. Send the **remittance slip**; paid stages begin when receipt is confirmed against our bank record, not the transfer date. See the [supplier payment verification guide](/faq/sunglasses-supplier-payment-verification/).
+Use **USD bank transfer (T/T)** and verify bank details on the supplier's official website before transferring. Pay only the account on the **proforma invoice** issued by **Kssmi Technology Co., Limited** (if details change, the invoice is reissued) and send the **remittance slip** — paid stages start when receipt clears against our bank record, not the transfer date ([supplier payment verification guide](/faq/sunglasses-supplier-payment-verification/)).
 
-Unit prices are **EXW Shenzhen by default**; delivered terms are quoted separately. Shipping can be arranged by **DHL** or your nominated forwarder; door-to-door service and customs clearance are quoted per destination. **Duties, taxes and destination compliance are the customer's responsibility.** Sample courier, bulk freight and third-party testing are itemized separately. Protective packing for shipment is free; share special requirements in advance. We do not manufacture, supply or resell custom retail packaging; customer-supplied cases, boxes and cleaning cloths can be packed with the finished eyewear at no extra charge. See the [shipping and Incoterms FAQ](/faq/sunglasses-factory-shipping-incoterms/).
+Unit prices are **EXW Shenzhen by default**, with delivered terms, **DHL** or nominated-forwarder shipping, sample courier and third-party testing quoted separately; **duties, taxes and destination compliance belong to the customer**. Protective shipment packing is free. We do not manufacture, supply or resell custom retail packaging, though customer-supplied cases, boxes and cloths are packed with finished eyewear at no extra charge ([shipping and Incoterms FAQ](/faq/sunglasses-factory-shipping-incoterms/)).
 
 ## Supplier shortlist scorecard
 
@@ -230,97 +193,74 @@ The approved sample and written specification become the reference for bulk prod
 
 ### 1. What should I check first when comparing eyewear manufacturers in China?
 
-**Start with the company and factory, then the production terms.**
+**Start with the legal entity and active production line, then compare terms.**
 
-- Verify the legal entity, factory address, business license and a live or recorded factory tour.
-- Compare route fit, material and lens range, MOQ and sample terms, process gates, ownership, quality documents and payment terms.
-- Use the scorecard in this guide so every supplier is judged on the same evidence.
+- Verify the registered entity, factory address, business license and a live video tour showing active CNC, polishing, assembly and QC benches rather than only a showroom.
+- Confirm the beneficiary bank account matches the contracting legal entity.
+- Use the scorecard above to compare route fit, MOQ, ownership, QC and payment terms on the same evidence.
 
 ### 2. Should I choose OEM, ODM or private label for my first eyewear order?
 
-**OEM and ODM are the two design routes; private label is a branding layer.**
+**OEM and ODM are the two design routes; private label is a branding layer on top of either.**
 
-- **OEM:** the factory manufactures to your approved design or specification.
-- **ODM:** the factory develops the design from your concept or references.
-- **Private label:** your brand on a catalog-based model or a custom project.
-
-Choose based on what you have: a specification, a reference style, a sketch, or only a market concept. Route, material and construction determine tooling, MOQ and lead time.
+- **OEM:** you supply an approved specification or technical drawing; the factory manufactures to it.
+- **ODM:** the factory develops the design from your sketch, photo or reference.
+- **Private label:** your brand applied to a catalog-based construction (fastest start) or a custom OEM/ODM project.
 
 ### 3. What MOQ should I expect, including lens colors?
 
 **Most custom acetate, metal and titanium models start at 300 pairs per model.**
 
-- Acetate, metal and titanium: 300 pairs/model, normally 3 colors × 100.
-- Carbon fiber: 200 pairs/model.
-- TR-90: 1,200 pairs/style, normally 2 colors × 600.
-- Lens colors: 100 solid, 150 gradient, 300 mirror-coated or custom, per color and on top of the frame minimum.
-
-Minimums cannot be pooled across models; a catalog-based private-label order follows the per-model minimum for its material.
+- Frame MOQ: 300 pairs/model for acetate, metal and titanium (up to 3 colors × 100); 200 for carbon fiber; 1,200 for TR-90 (2 × 600).
+- Lens color MOQ (on top of frame MOQ): 100 pairs solid, 150 gradient, 300 mirror-coated or custom.
+- Minimums apply per model in one production run, including catalog-based private-label orders.
 
 ### 4. How do sample and tooling fees work, and can I stop before tooling?
 
-**Standard custom development is typically USD 300–600; TR-90 injection tooling is separate.**
+**Standard custom development is typically USD 300–600 including one sample; TR-90 molds are quoted separately.**
 
-- Catalog evaluation and custom development samples follow different routes; availability, fees and courier are confirmed first.
-- Acetate, metal or titanium development: USD 300–600, including one sample; extra samples are quoted separately.
-- TR-90 injection: dedicated steel molds and separate tooling, quoted separately.
-- 2D: three free minor revisions, then about USD 150 each; a standalone 2D drawing is about USD 200.
-- Fee credit: 1,000 pairs/12 months for non-TR-90, or 30,000 pairs/24 months for TR-90.
-
-Before tooling begins — after your written approval of the 2D drawings — USD 200 is retained and the remainder, including any courier fee not yet incurred, is refunded within 10 working days, less 0.5%; after tooling begins, fees are non-refundable.
+- 2D includes 3 free minor revisions (then ~USD 150 each); standalone 2D is ~USD 200.
+- Fee credit: eligible fees credit toward bulk at 1,000 cumulative pairs/12 months (30,000 pairs/24 months for TR-90).
+- Pre-tooling stop (after written 2D approval): USD 200 is retained and the balance is refunded within 10 working days less 0.5%; non-refundable once tooling starts.
 
 ### 5. How long does an order take from design brief to delivery?
 
-**A first custom series usually takes five to six months end to end.**
+**A first custom series typically takes five to six months end to end, plus shipping.**
 
-- 2D drawings: 3–10 working days after quotation confirmation and payment of the applicable design or development fee.
-- Custom sample: about 60 working days after drawing approval and full payment.
-- Bulk production: about 60 working days after sample approval and the 50% deposit, for all materials including TR-90.
-
-Shipping is additional; the clock starts at approvals and payments, and binding dates are in the quotation.
+- 2D drawings: 3–10 working days after quote confirmation and applicable payment.
+- Custom sample with tooling: ~60 working days after drawing approval and full payment.
+- Bulk production: ~60 working days after sample approval and 50% deposit (all materials, including TR-90).
 
 ### 6. Who owns my designs and tooling — and can a catalog model be exclusive?
 
 **Custom drawings and paid tooling belong to you; catalog models cannot be exclusive.**
 
-- 2D drawings, renders and production drawings: yours once development fees are paid.
-- 3D/CAD: separate paid deliverables, only when agreed.
-- Paid tooling: yours, used only for your project, released once all sums due are settled, with transport at your cost; repeat orders carry no new tooling fee while the mold is usable and no new parts or design changes are introduced.
-
-Catalog models and know-how remain Kssmi's. Exclusivity requires a custom design with paid tooling, confirmed in writing before mold production.
+- 2D drawings, renders and production drawings belong to you after development fees are paid; 3D/CAD files are separate paid deliverables when agreed.
+- Paid tooling is exclusive to your project and releasable once all sums due are settled (transport at your cost).
+- Catalog models and know-how remain Kssmi's; exclusivity requires a custom design with paid tooling confirmed in writing.
 
 ### 7. How is quality controlled before shipment?
 
-**Every order is 100% inspected before shipment.**
+**Every order is 100% inspected before shipment against the approved sample and specification.**
 
-- Incoming materials and components are checked; production is monitored.
-- Every pair gets visual, dimensional, assembly, hinge and lens checks, plus fit and finish.
-- The model also passes 5,000 hinge cycles and a 1-meter drop test.
-- AQL, extra tests and inspection records are agreed per project.
-
-Report any issue within 3 days of receipt; additional warranty is stated in the quotation.
+- Covers incoming materials, in-process checks and finished visual, dimensional, assembly, hinge and lens checks.
+- Models pass 5,000 hinge cycles and a 1-meter drop test, with AQL agreed per project.
+- Report arrival issues within 3 days of receipt with order reference, affected quantity and clear photos or videos.
 
 ### 8. What payment and trade terms should I expect?
 
-**Sample, development and tooling fees are prepaid; bulk is 50% deposit plus 50% before shipment.**
+**Development and tooling fees are prepaid; bulk is 50% deposit plus 50% before shipment via USD T/T.**
 
-- Standard route: USD T/T.
-- Verify bank details through the supplier's official website before transferring.
-- Pay only the account on the proforma invoice issued by Kssmi Technology Co., Limited; if details change, the invoice is reissued.
-- Send the remittance slip; paid stages begin when receipt is confirmed against the bank record.
-- Prices are EXW Shenzhen by default; delivered terms, duties/taxes, freight and third-party testing are quoted separately.
+- Pay only the account on Kssmi Technology Co., Limited's proforma invoice after verifying bank details on the official website.
+- Paid stages begin once receipt clears against our bank record (send the remittance slip).
+- Unit prices are EXW Shenzhen by default; delivered terms, freight, duties, taxes and third-party testing are quoted separately.
 
 ### 9. What documents should I request for my market?
 
-**Ask for ISO 9001, the Declaration of Conformity, the factory test report and third-party reports for your finished specification.**
+**Request ISO 9001, a Declaration of Conformity, a factory test report and third-party lab testing for your finished SKU.**
 
-- Optical frames: ISO 12870.
-- EU sunglasses: EN ISO 12312-1 / CE.
-- US sunglasses: ANSI Z80.3 plus FDA 21 CFR 801.410.
-- Australia: AS/NZS 1067.1.
-- UK: Great Britain CE or UKCA; Northern Ireland CE (UKNI where applicable).
-
-Confirm the edition, marking and test scope for your market; one style's report does not certify another.
+- Standards by market: ISO 12870 (optical), EN ISO 12312-1 / CE (EU), ANSI Z80.3 + FDA 21 CFR 801.410 (US), AS/NZS 1067.1 (Australia), CE or UKCA / UKNI (UK).
+- Confirm edition, marking and test scope for your exact style — one model's report never certifies another.
 
 ---
 

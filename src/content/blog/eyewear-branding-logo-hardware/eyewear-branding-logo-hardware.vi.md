@@ -18,6 +18,7 @@ tags:
   - dong-goi-kinh-nhan-rieng
 seoTitle: "Logo Kính Mắt, Lõi Đồng & Phụ Kiện Tùy Chỉnh | Kssmi"
 seoDescription: "Lập kế hoạch khắc logo kính mắt, phụ kiện 3D dập thủy lực, lõi đồng từ 300 chiếc, 18 màu PVD, bản lề, khắc mã trong càng và đóng gói hộp khách gửi."
+seoKeywords: "xây dựng thương hiệu kính mắt tùy chỉnh, khắc logo kính mắt, phụ kiện kim loại kính mắt tùy chỉnh, kính mắt lõi đồng tùy chỉnh, mạ PVD kính mắt, nhà sản xuất bản lề kính mắt, thương hiệu kính mắt nhãn riêng"
 ---
 
 ## Tóm tắt nhanh
@@ -65,7 +66,7 @@ Nhiều mẫu huy hiệu vẽ trên màn hình lớn bị bít đặc khe rỗng
 
 ## Bản lề, đệm mũi và 18 màu mạ PVD
 
-**Độ bền cơ khí phụ thuộc vào việc phối hợp đúng số đốt bản lề, số lượt mạ và đệm mũi — với 18 màu mạ PVD, mạ gương nhiều lượt khoảng USD 0,60/cặp/lượt và ngưỡng ~3.000 cặp/mẫu nếu chỉ định thương hiệu bản lề quốc tế.**
+**Độ bền cơ khí phụ thuộc vào việc phối hợp đúng số đốt bản lề, số lượt mạ và đệm mũi theo [chất liệu gọng kính](/vi/blog/eyewear-frame-materials-comparison/) — với 18 màu mạ PVD, mạ gương nhiều lượt khoảng USD 0,60/cặp/lượt và ngưỡng ~3.000 cặp/mẫu nếu chỉ định thương hiệu bản lề quốc tế.**
 
 Đơn tiêu chuẩn 300 cặp vận hành mượt trên **bản lề 3, 5, 7 đốt** chuẩn Thâm Quyến cho [kính kim loại](/vi/product/metal-sunglasses/) và [titan](/vi/product/titanium-sunglasses/). Nếu bạn yêu cầu cụ thể một **thương hiệu bản lề quang học quốc tế**, định mức tối thiểu riêng vào khoảng **3.000 cặp mỗi mẫu**.
 
@@ -89,7 +90,7 @@ Nhiều mẫu huy hiệu vẽ trên màn hình lớn bị bít đặc khe rỗng
 **Chúng tôi không sản xuất, không cung ứng và không bán lại bao bì bán lẻ tùy chỉnh — hộp cứng, bao da, túi vải, khăn lau hay bộ phụ kiện — nên khách hàng đặt trực tiếp từ nhà máy bao bì chuyên dụng và gửi tới xưởng Kssmi để đóng gói miễn phí.**
 
 - **Bộ 4 món phổ biến:** Khăn lau, hộp kính, hộp giấy ngoài và thẻ bảo hành theo vật liệu của xưởng bao bì bạn chọn.
-- **Đóng gói miễn phí tại xưởng:** Khi thống nhất kích thước và lịch hàng về trước, kính mát hoặc [gọng kính thuốc](/vi/product/optical-frames/) đã qua KCS sẽ được đóng hộp miễn phí trước khi xuất xưởng. Xem thêm [FAQ](/vi/faq/) và [giới thiệu](/vi/about-us/).
+- **Đóng gói miễn phí tại xưởng:** Khi thống nhất kích thước và lịch hàng về trước, kính mát hoặc [gọng kính thuốc](/vi/product/optical-frames/) đã qua KCS sẽ được đóng hộp miễn phí trước khi xuất xưởng. Để biết thêm về lộ trình dự án, MOQ và điều khoản thương mại, hãy xem [hướng dẫn OEM vs ODM kính mắt](/vi/blog/oem-vs-odm-eyewear/), [FAQ](/vi/faq/) và [giới thiệu](/vi/about-us/).
 
 ![Chi tiết càng titan điêu khắc hoàn thiện mạ PVD gunmetal tối màu](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -97,43 +98,73 @@ Nhiều mẫu huy hiệu vẽ trên màn hình lớn bị bít đặc khe rỗng
 
 ### 1. Cần gửi logo định dạng nào để làm mẫu kính thương hiệu riêng?
 
-Hãy gửi file vector AI, PDF, EPS hoặc SVG kèm kích thước rộng/cao và vị trí mong muốn để kỹ sư chèn thẳng vào bản vẽ 2D.
+**Hãy gửi file vector định dạng AI, PDF, EPS hoặc SVG kèm kích thước và vị trí chính xác.**
+
+- File vector được đưa thẳng vào bản vẽ kỹ thuật 2D để chốt vị trí và tỷ lệ logo (càng trái, càng phải, đầu gọng trước hoặc tròng kính) trước khi làm khuôn hay ra mẫu.
+- Nếu bạn cần xây dựng bộ nhận diện thương hiệu mới hoàn toàn, hãy hoàn thiện file vector với nhà thiết kế thương hiệu trước khi tích hợp kỹ thuật.
 
 ### 2. Khắc laser khác gì dập thủy lực (ép dầu)?
 
-Laser tạo nét phẳng trên bề mặt (mộc hoặc tô 5 màu). Dập thủy lực tạo khối nổi 3D thực thụ cho cầu mũi, huy hiệu với độ chi tiết hoa văn ~1 mm được xác nhận trên mẫu duyệt.
+**Khắc laser tạo nét phẳng trên bề mặt, còn dập thủy lực (ép dầu) tạo chi tiết kim loại 3D dập nổi.**
+
+- **Khắc laser:** đường nét và chữ phẳng sắc sảo, không tô màu hoặc tô 5 màu vàng, bạc, trắng, đen, đỏ.
+- **Dập thủy lực (ép dầu):** logo 3D nổi, cầu mũi và huy hiệu trang trí giữ chi tiết hoa văn tinh xảo xuống tới ~1 mm, được xác nhận khi rà soát kỹ thuật và trên mẫu vật lý.
 
 ### 3. Huy hiệu phức tạp tạo bằng AI có làm giống 1:1 lên càng kính được không?
 
-Thường cần tinh giản kỹ thuật vì khi thu xuống 10–20 mm các khe hở mảnh sẽ bít đặc. Chúng tôi đánh giá tỷ lệ trước và gửi bản vẽ điều chỉnh để bạn duyệt.
+**Thường là không nếu chưa tinh giản kỹ thuật cho phù hợp tỷ lệ gọng kính.**
+
+- Hoa văn vẽ cho màn hình lớn thường có các nét mảnh sát nhau bị dính bết khi thu nhỏ xuống huy hiệu 10–20 mm.
+- Kssmi đưa ra đánh giá tỷ lệ ngay từ đầu và chuẩn bị bản vẽ điều chỉnh với khoảng hở thoáng hơn để bạn duyệt trước khi mở khuôn.
 
 ### 4. Phí khuôn và MOQ cho lõi đồng càng kính riêng là bao nhiêu?
 
-Khuôn riêng phí USD 200 (thuộc quyền sở hữu của bạn) và MOQ riêng 300 chiếc (`pcs`) cho mỗi họa văn (từ ~USD 0,35/chiếc), trong đó mỗi màu mạ tính là một biến thể 300 chiếc riêng.
+**Lõi dây đồng tùy chỉnh cần khuôn riêng USD 200 và MOQ 300 chiếc (`pcs`) cho mỗi họa văn và mỗi màu mạ.**
+
+- Khuôn USD 200 thuộc quyền sở hữu độc quyền của bạn sau khi thanh toán, với đơn giá từ khoảng USD 0,35 mỗi chiếc tùy độ phức tạp.
+- Mỗi màu mạ (vàng, vàng champagne, bạc hoặc gunmetal) được tính là một biến thể riêng với mức tối thiểu 300 chiếc.
 
 ### 5. Có những lựa chọn mạ PVD và mạ gương nào?
 
-Có 18 màu PVD tiêu chuẩn. Bề mặt bóng gương rộng thường cần 2–3 lượt mạ tính riêng khoảng USD 0,60/cặp/lượt theo báo giá cùng MOQ cao hơn.
+**Chúng tôi cung cấp 18 màu mạ PVD tiêu chuẩn, gồm vàng, vàng hồng, bạc/crôm và gunmetal.**
+
+- Bề mặt bóng gương rộng sử dụng mạ nhiều lượt (thường 2–3 lượt, đôi khi nhiều hơn), tính riêng khoảng USD 0,60 mỗi cặp mỗi lượt theo xác nhận trong báo giá.
+- Lớp mạ gương nhiều lượt có MOQ cao hơn và thời gian mạ lâu hơn so với màu tiêu chuẩn.
 
 ### 6. Khi nào chọn bản lề chuẩn Thâm Quyến vs bản lề hãng quốc tế?
 
-Bản lề 3, 5, 7 đốt chuẩn Thâm Quyến khớp đơn 300 cặp. Nếu chỉ định bản lề hãng quang học quốc tế, cần tối thiểu ~3.000 cặp/mẫu.
+**Dùng bản lề 3, 5 hoặc 7 đốt của Thâm Quyến cho đơn ra mắt tiêu chuẩn 300 cặp; chỉ định hãng quốc tế khi sản lượng lớn hơn.**
+
+- Bản lề chuẩn Thâm Quyến khớp gọn với MOQ 300 cặp gọng cùng độ căng và độ bền tương đương.
+- Yêu cầu riêng một thương hiệu bản lề quang học quốc tế kéo theo mức tối thiểu độc lập khoảng 3.000 cặp mỗi mẫu và không thể chia chung giữa nhiều kiểu dáng.
 
 ### 7. Có thể khắc số sê-ri từng chiếc hoặc ký hiệu CE mặt trong càng không?
 
-Có: mã mẫu, văn bản hợp quy do bạn cung cấp và số ngắn gọn như `No. 001` có thể khắc một bên hoặc cả hai bên càng.
+**Có — mã mẫu, mã màu, văn bản quy định do khách cung cấp và số sê-ri giới hạn đều có thể đánh dấu mặt trong càng kính.**
+
+- Số sê-ri ngắn gọn như `No. 001` hiển thị sắc nét trên thành càng hẹp hơn hẳn các chuỗi dài như `No. 001 of 300`.
+- Vui lòng cung cấp đúng nguyên văn chứng nhận hoặc quy định trước khi ký duyệt bản vẽ 2D cuối cùng.
 
 ### 8. Nhãn hiệu đang chờ duyệt có sản xuất khung trước được không?
 
-Với logo bề mặt tương thích (khắc laser hoặc in ấn), có thể sản xuất gọng trước và áp dụng logo ở khâu cuối nếu đã thống nhất tiến độ; lõi đồng riêng và tem 3D phải chốt trước khi chạy hàng.
+**Có đối với logo bề mặt tương thích; không đối với phụ kiện đúc khuôn hoặc tích hợp.**
+
+- Các phương pháp logo bề mặt như khắc laser hoặc in càng kính có thể sắp xếp vào công đoạn sản xuất cuối khi lịch trình và yêu cầu được thống nhất trước.
+- Lõi dây đồng riêng, tem kim loại khảm và huy hiệu 3D điêu khắc bắt buộc phải chốt trước khi bắt đầu sản xuất gọng.
 
 ### 9. Kssmi có cung cấp hộp đựng, vỏ hộp và khăn lau in logo không?
 
-Không: chúng tôi không làm hay bán bao bì bán lẻ. Bạn đặt từ nhà cung cấp chuyên môn và gửi về xưởng để chúng tôi đóng gói miễn phí.
+**Không — chúng tôi không sản xuất, cung ứng hay bán lại bao bì bán lẻ tùy chỉnh.**
+
+- Hãy đặt hộp kính, hộp giấy, khăn lau và thẻ bảo hành trực tiếp từ nhà cung cấp bao bì chuyên dụng rồi gửi tới xưởng Thâm Quyến của chúng tôi.
+- Khi thông số và ngày hàng về được xác nhận trước, chúng tôi đóng gói miễn phí kính thành phẩm vào bao bì bạn cung cấp.
 
 ### 10. Gắn logo lên mẫu catalogue có phát sinh phí khuôn không?
 
-Chỉ đổi logo bề mặt và màu chuẩn không cần mở khuôn gọng; thêm phù điêu 3D, lõi đồng riêng hoặc sửa dáng sẽ có phí khuôn tương ứng trong báo giá.
+**Logo bề mặt và màu tiêu chuẩn không tốn khuôn gọng; phụ kiện 3D tùy chỉnh sẽ phát sinh khuôn riêng.**
+
+- Logo in, khắc laser càng kính và màu hoàn thiện tiêu chuẩn giữ nguyên phom catalogue hiện có mà không mất phí khuôn gọng.
+- Bổ sung tem kim loại 3D nổi, lõi đồng tùy chỉnh, thay đổi hình học càng hoặc phom mặt trước mới sẽ phát sinh phí khuôn riêng được xác nhận trong báo giá trước khi thanh toán.
 
 ---
 

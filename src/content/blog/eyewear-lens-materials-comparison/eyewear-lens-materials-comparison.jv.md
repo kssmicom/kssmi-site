@@ -18,6 +18,7 @@ tags:
   - manufaktur-kacamata-kustom
 seoTitle: "Lensa TAC vs CR-39 vs Nylon lan PC: Pandhuan | Kssmi"
 seoDescription: "Bandhingake lensa srengenge TAC, CR-39, nylon, polikarbonat lan Trivex miturut kajelasan optik, kekuatan rimless, lapisan, MOQ warna, pinggiran lan pengujian laboratorium."
+seoKeywords: "bahan lensa kacamata, lensa TAC vs CR-39, lensa nylon vs polikarbonat, produsen lensa srengenge polarized, lapisan lensa srengenge khusus, lensa srengenge nylon rimless, spesifikasi lensa kacamata srengenge OEM"
 ---
 
 ## Wangsulan cekak
@@ -113,11 +114,11 @@ Deleng [opsi lensa blue-blocking](/jv/customization/lenses/blue-blocking/) lan k
 
 ![Lapisan metalik rata sakabehe permukaan ing sampel lensa shield srengenge lengkung](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Jelajahi 122 conto warna ing [kaca opsi lensa](/jv/customization/lenses/) lan fitur ing [kustomisasi](/jv/customization/).
+Jelajahi 122 conto warna ing [kaca opsi lensa](/jv/customization/lenses/), deleng [opsi logo lan piranti gagang](/jv/blog/eyewear-branding-logo-hardware/) lan fitur lengkap ing [kustomisasi](/jv/customization/).
 
 ## Cara milih lensa sing pas kanggo koleksi sampeyan
 
-Cocogake bahan lensa lan finishing karo pigura, iklim lan jumlah peluncuran:
+Cocogake bahan lensa lan finishing karo [konstruksi pigura](/jv/blog/eyewear-frame-materials-comparison/), iklim lan jumlah peluncuran:
 
 - **Pigura rimless utawa pinggiran mbukak:** pilih **nylon (PA)** utawa **PC**; aja nganggo **CR-39** utawa **TAC**.
 - **Iklim tujuan panas lan lembab:** hindari laminasi polarized **TAC**; gunakake **nylon polarized** utawa **PC polarized**.
@@ -158,47 +159,80 @@ Kssmi ora nyamarake laporan gaya liya dadi sertifikat pabrik umum lan tansah ver
 
 ### 1. Bahan lensa apa sing paling apik kanggo kacamata srengenge rimless?
 
-Pilih nylon (PA) utawa polikarbonat (PC) kanggo desain rimless sing dibor lan half-rim senar. CR-39 lan film TAC rentan retak ing bolongan utawa nglotok ing pinggiran.
+**Pilih nilon (PA) utawa polikarbonat (PC) kanggo desain rimless bor lan setengah-bingkai nganggo senar tegangan.**
+
+- Nilon menehi kajelasan optik dhuwur (Abbe ~52) lan tahan retak ing sekitar bolongan bor lan alur senar; PC menehi daya tahan olahraga sing tahan benturan.
+- Aja nganggo CR-39 lan film TAC ing konstruksi rimless, amarga ngebor ngrusak CR-39 lan pinggiran sing kebukak gampang nggawe lapisan TAC ngelupas amarga lembap.
 
 ### 2. Apa bedane lensa TAC polarized, PC lan nylon?
 
-TAC polarized iku laminasi multi-lapisan mung kanggo pigura penuh lan ora cocok ing iklim panas banget. PC dicetak utawa dithermoform kanggo tahan benturan lan shield jero. Nylon menehi bobot super entheng, kajelasan dhuwur lan kekuwatan bolongan kanggo mewah lan rimless.
+**TAC iku film polarisasi laminasi kanggo lini pigura kebak sing ekonomis, PC iku plastik injeksi/termoforming tahan benturan, lan nilon ngimbangake kajelasan entheng karo kekuwatan bolongan bor.**
+
+- TAC polarisasi mung cocok kanggo pigura kebak lan ora disaranake kanggo iklim panas banget lan lembap amarga panas suwe ngrusak lapisan lem.
+- PC cocok kanggo tameng olahraga termoforming jero; nilon pas kanggo kacamata srengenge mewah, titanium, serat karbon, lan pigura rimless.
 
 ### 3. Bahan lensa endi sing menehi optik paling bening?
 
-CR-39 dadi standar kajelasan kanthi nilai Abbe sekitar 58, dene nylon (PA) uga menehi kajelasan dhuwur (Abbe ~52) kanthi bobot luwih entheng. Kualitas pungkasan tetep diverifikasi ing sampel rakitan.
+**CR-39 dadi patokan kajelasan optik (Abbe ~58), diikuti rapet dening nilon (Abbe ~52) kanthi bobot luwih entheng.**
+
+- Kajelasan visual pungkasan uga gumantung marang lengkungan dhasar, tumpukan lapisan, riwayat panas, lan tegangan pemasangan.
+- Kssmi verifikasi gelombang optik lan kahanan tegangan ing sampel fisik sing disetujoni tinimbang mung ngandelake jeneng resin.
 
 ### 4. Pira MOQ warna lensa lan apa nambah MOQ pigura?
 
-Ya: minimum warna lensa nambah MOQ pigura saben warna. Warna solid katalog wiwit 100 pasang, gradasi wiwit 150 pasang (~USD 0,60 luwih larang), lan cermin utawa warna kustom wiwit 300 pasang saben warna.
+**Iya: minimal warna lensa (MOQ) ditrapake saben warna langsung ing ndhuwur MOQ pigura, tanpa opsi biaya tambahan ing ngisor minimal.**
+
+- Warna solid standar katalog diwiwiti saka 100 pasang/warna, gradasi katalog 150 pasang/warna (~USD 0.60 luwih larang saben pasang tinimbang solid), lan lapisan cermin (Revo) utawa warna khusus njaba katalog 300 pasang/warna.
+- Milih varian warna cermin mbutuhake 300 pasang warna lensa kasebut sanajan pesenan pigura 300 pasang / 3 warna.
 
 ### 5. Apa warna peteng utawa cermin kandel otomatis tegese UV400 utawa CAT.3?
 
-Ora. Kepetengan (VLT / CAT), pantulan cermin, polarisasi lan UV400 iku sifat sing kapisah. Lensa entheng bisa nyegah UV400 yen diformulasikake, dene cermin kandel ora njamin CAT.3 utawa UV tanpa tes rampung.
+**Ora: pepeteng VLT (CAT 0–4), pantulan cermin, polarisasi, lan panyaringan UV400 iku sifat optik sing kapisah.**
+
+- Lensa bening utawa warna entheng tetep bisa entuk UV400 yen diracik kanggo nyerep UV, dene lensa peteng utawa cermin kandel ora njamin pepeteng CAT.3 utawa perlindungan UV.
+- Saben ukuran optik kudu dikonfirmasi ing lensa pungkasan sing wis dites tinimbang mung dideleng nganggo mripat.
 
 ### 6. Apa Hard Coating (HC) lan Inner AR wis kalebu standar?
 
-Ora: HC lan AR kudu ditulis ing panjalukan rega. Kanggo kacamata srengenge premium, UV400 + HC dadi dhasar umum, ditambah AR njero ing base 2 datar utawa cermin peteng.
+**Ora: Lapisan Keras (HC) lan lapisan Anti-Reflektif (AR) njero ora klebu kanthi otomatis lan kudu ditulis cetha ing RFQ sampeyan.**
+
+- UV400 sing dipasangake karo Hard Coating (HC) dadi dhasar umum kanggo kacamata srengenge premium sing seimbang.
+- Lensa fashion rata 2-base lan lensa cermin peteng entuk manfaat saka lapisan AR mburi njero kanggo ngilangi pantulan bali menyang mripat.
 
 ### 7. Kepiye cara nemtokake lensa kanggo shield olahraga sak-potongan?
 
-Pilih PC thermoformed utawa kelas nylon sing cocog, lan kunci dawa busur uga jembar tali ing gambar. Kssmi nggawe shield nganti base 7 / 151° nganggo lapisan cermin merata.
+**Temtokake polikarbonat (PC) termoforming utawa kelas nilon sing cocog, lan kunci dawa busur lengkung uga jembar tali lurus ing gambar teknik.**
+
+- Kssmi nggawe lensa tameng PC siji-potong nganti lengkungan 7-base kanthi bungkus 151°, ngunci kekandelan tembok kanthi permanen supaya alur pigura cocog karo lensa sing dibentuk.
+- Mesin vakum permukaan kebak kita nglapisi ngarep lan mburi bebarengan tanpa bekas arah, njaga warna cermin tetep rata saka tengah tekan pinggir.
 
 ### 8. Apa bedane pinggiran bevel standar lan potongan berlian faset?
 
-Bevel poles standar kalebu rega lensa biasa tanpa biaya setup. Potongan berlian faset mbutuhake biaya setup mesin sepisan USD 350 lan biaya saben pasang luwih dhuwur.
+**Pinggiran bevel poles standar ora duwe biaya persiyapan, dene pinggiran faset potongan berlian nambah biaya persiyapan sapisan lan biaya edging saben unit sing luwih dhuwur.**
+
+- Pinggiran bevel poles standar rampung kanthi resik ing rega lensa normal.
+- Pinggiran faset (potongan berlian) dipotong bertahap saben jalur ing mesin edging, nambah biaya persiyapan mesin sapisan USD 350 ditambah biaya edging saben pasang sing luwih dhuwur.
 
 ### 9. Apa bisa pesen lensa cadangan bebarengan karo produksi?
 
-Ya: bisa ditambahake ing pesenan produksi sing wis dikonfirmasi, minimal 100 lembar lan ditagih kapisah. Ing rimless, ganti lensa kudu ditindakake dening optisien profesional.
+**Iya: lensa panggantos cadangan bisa dipesen minangka item kapisah bebarengan karo produksi kacamata sing wis dikonfirmasi.**
+
+- Lensa panggantos duwe minimal 100 lembar, ditagih kapisah kanthi spesifikasi lan jumlah sing dikonfirmasi sadurunge produksi.
+- Kanggo pigura rimless, ganti lensa kudu tansah ditindakake dening ahli optik profesional, dudu pangguna pungkasan.
 
 ### 10. Apa nyedhiyakake lensa resep lan apa standar pigura optik padha karo srengenge?
 
-Ora, Kssmi ora gawe lensa resep (Rx); pigura optik dikirim nganggo lensa demo utawa filter cahya biru non-Rx. Pigura optik tanpa lensa Rx melu ISO 12870, beda karo EN ISO 12312-1 kanggo kacamata srengenge.
+**Ora: Kssmi ora nggawe lensa resep (Rx), lan pigura optik ana ing standar sing beda karo kacamata srengenge.**
+
+- Pigura optik dikirim nganggo lensa demo plano bening kanggo dipasang ing optik lokal (utawa lensa panyaring cahya biru non-Rx) lan mlebu ing ISO 12870.
+- Kacamata srengenge plano umum mlebu ing EN ISO 12312-1 utawa standar kacamata srengenge regional; masang lensa demo ora ndadekake pigura optik tundhuk marang standar kacamata srengenge.
 
 ### 11. Kepiye kurva spektral lan uji kepatuhan pihak katelu ditangani?
 
-Kssmi nyedhiyakake data pabrik gratis lan kurva 280–780 nm (langkah 5 nm) sarta CSV asli. Uji EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 utawa FDA 21 CFR 801.410 diatur liwat SGS, Intertek utawa TÜV kanthi biaya asli saben SKU rampung.
+**Kssmi nyedhiyakake referensi tes pabrik gratis lan ngoordinasi tes laboratorium pihak katelu independen saben SKU rampung kanthi biaya nyata.**
+
+- Kurva transmisi spektral sing diukur ing 280–780 nm (langkah 5 nm), data warna CIE, lan file CSV asli kasedhiya kanggo formulasi sing wis dites.
+- Tes laboratorium pihak katelu (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) diatur liwat SGS, Intertek, utawa TÜV kanthi biaya nyata (AS/NZS 1067.1 bubar iki udakara USD 1,139 saben model) lan mung ditrapake kanggo SKU sing dites.
 
 ---
 

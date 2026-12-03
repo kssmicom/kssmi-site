@@ -18,6 +18,7 @@ tags:
   - sviluppo-occhiali-su-misura
 seoTitle: "Occhiali OEM vs ODM: qual è la differenza? | Kssmi"
 seoDescription: "OEM vs ODM nell'eyewear: chi progetta la montatura, chi detiene la proprietà dello stampo, qual è il vero ordine minimo e perché il costo del campione non coincide con il prezzo dell'ordine."
+seoKeywords: "occhiali oem vs odm, produttore occhiali su misura, fabbrica occhiali da sole odm, produzione occhiali private label, sviluppo occhiali su misura, produttore occhiali da sole oem, percorsi di produzione occhiali"
 ---
 
 ## La risposta in breve
@@ -65,11 +66,9 @@ Ecco perché due progetti entrambi definiti «OEM» possono avere preventivi mol
 
 **Nell'OEM il compito della fabbrica è produrre, non progettare.** Voi portate il design approvato; noi gestiamo materiali, stampi, assemblaggio, controllo qualità e imballaggio.
 
-Una specifica OEM operativa copre dimensioni della montatura e calzata, materiale e colore, materiale e funzione delle lenti, file grafico e posizionamento del logo, cerniere e minuteria metallica, oltre alle quantità per modello e per colore. Se la specifica è incompleta, le lacune vanno risolte attraverso cicli di campionatura, con un dispendio di tempo di calendario maggiore rispetto alla definizione su carta.
+Una specifica OEM operativa copre dimensioni della montatura e calzata, materiale e colore, materiale e funzione delle lenti, [file grafico e posizionamento del logo, cerniere e minuteria metallica](/it/blog/eyewear-branding-logo-hardware/), oltre alle quantità per modello e per colore. Se la specifica è incompleta, le lacune vanno risolte attraverso cicli di campionatura, con un dispendio di tempo di calendario maggiore rispetto alla definizione su carta.
 
-La sequenza prevede: verifica ingegneristica e preventivo, conferma 2D con fino a tre cicli di revisione, attrezzature e stampi ove richiesti, campione fisico e infine produzione di massa dopo l'approvazione del campione.
-
-Per un progetto interamente su misura basato sul vostro design, i disegni 2D, i rendering e i disegni esecutivi di produzione diventano di vostra proprietà una volta saldati i relativi costi di sviluppo e non vengono riutilizzati per altri clienti. Anche gli stampi interamente pagati sono di vostra proprietà e vengono impiegati esclusivamente per il vostro progetto confermato.
+La sequenza prevede: verifica ingegneristica e preventivo, conferma 2D con fino a tre cicli di revisione, attrezzature e stampi ove richiesti, campione fisico e infine produzione di massa dopo l'approvazione del campione. Le regole sulla proprietà dei disegni personalizzati e degli stampi pagati sono illustrate nella sezione sulla proprietà più in basso.
 
 ## L'ODM nella pratica
 
@@ -78,15 +77,15 @@ Per un progetto interamente su misura basato sul vostro design, i disegni 2D, i 
 Un brief che consenta di ottenere un primo disegno utilizzabile copre sei elementi:
 
 1. Tipologia di montatura — occhiali da sole, da vista, glasant (senza montatura), sportivi o ibridi.
-2. Direzione sui materiali — acetato, titanio, metallo, fibra di carbonio o TR-90.
-3. Requisiti delle lenti — categoria, tonalità, polarizzazione, fotocromatiche o filtro luce blu.
+2. [Direzione sui materiali](/it/blog/eyewear-frame-materials-comparison/) — acetato, titanio, metallo, fibra di carbonio o TR-90.
+3. [Requisiti delle lenti](/it/blog/eyewear-lens-materials-comparison/) — categoria, tonalità, polarizzazione, fotocromatiche o filtro luce blu.
 4. Mercato di riferimento e prezzo retail — orientano le scelte su materiali e minuteria più di qualsiasi altro fattore.
 5. Branding — grafica del logo, tecnica di applicazione e posizionamento.
 6. Quantità per modello e data di lancio prevista.
 
 L'ODM segue gli stessi passaggi dell'OEM: disegno tecnico 2D in 3–10 giorni lavorativi, fino a tre cicli di revisione, vostra approvazione scritta, poi stampi e campione fisico, quindi produzione di massa.
 
-Contano due confini chiari. Le immagini di riferimento servono a orientare un design originale, non costituiscono una licenza per copiare la montatura di un altro marchio: vi chiediamo di fornire solo design e loghi di cui detenete i diritti d'uso. Inoltre, l'origine del design non determina la proprietà finale: per sviluppi su misura realizzati a partire dal vostro brief, i disegni appartengono a voi una volta pagati i costi di sviluppo.
+Le immagini di riferimento servono a orientare un design originale, non costituiscono una licenza per copiare la montatura di un altro marchio: vi chiediamo di fornire solo design e loghi di cui detenete i diritti d'uso. Anche quando il nostro team realizza il disegno 2D a partire dal vostro brief, i disegni su misura appartengono a voi una volta pagati i costi di sviluppo.
 
 ## Private label su base catalogo
 
@@ -116,27 +115,23 @@ Regole che conviene conoscere subito anziché dopo:
 - **L'esistenza di uno stampo non annulla il minimo.** Riutilizzare una costruzione a catalogo fa risparmiare lo stampo, non la quantità.
 - **I campioni servono per la valutazione, non per forniture in piccoli lotti.** Aprono la strada a un ordine di produzione; non sono un modo per acquistare 20 o 50 paia.
 
-Un dettaglio legato al materiale cambia il piano colori. La lastra in acetato Mazzucchelli prevede un minimo di materia prima molto più elevato — materiale sufficiente per circa 1.000 paia di un modello in un solo colore — quindi un primo ordine in acetato italiano equivale di fatto a un colore per modello. Con l'acetato JIMEI o JINYU, invece, la suddivisione in tre colori è operativa a partire da 100 paia per colore.
+Un dettaglio legato al materiale cambia il piano colori. La lastra in acetato Mazzucchelli prevede un minimo di materia prima molto più elevato — materiale sufficiente per circa 1.000 paia di un modello in un solo colore — quindi un primo ordine in acetato italiano equivale di fatto a un colore per modello. Con l'acetato JIMEI o JINYU, invece, la suddivisione in tre colori è operativa a partire da 100 paia per colore. Per i dettagli completi, consultate la [guida al MOQ per occhiali su misura](/it/faq/custom-eyewear-moq/).
 
 ![MOQ per occhiali in acetato e suddivisione produttiva in tre colori](/media/blogs/oem-vs-odm-eyewear/moq-colour-split.webp)
 
-## Il costo del campione non è il prezzo del vostro ordine
+## Costi del campione, condizioni di pagamento e cosa viene riconosciuto indietro
 
-Questo è l'equivoco più frequente che riscontriamo. Un campione su misura non è una mini-produzione. Una singola montatura concentra su di sé il lavoro di progettazione, l'attrezzaggio, l'approvvigionamento dei materiali, i componenti personalizzati e le lavorazioni manuali che altrimenti verrebbero ripartiti su centinaia di paia: per questo la tariffa del campione è molto più alta del prezzo unitario in produzione di massa.
-
-I costi ammissibili per campione, sviluppo, stampi e disegni 2D vengono accreditati a scomputo sui pagamenti della produzione di massa una volta che lo stesso design raggiunge un volume cumulativo di 1.000 paia entro 12 mesi; il trasporto è escluso. Per le costruzioni in TR-90 a iniezione si applica una soglia cumulativa distinta e più elevata, indicata nel preventivo. Quando un primo preventivo appare alto per singolo paio, separate le voci una tantum da quelle ricorrenti: è il valore ricorrente a contare sui volumi.
-
-## Cosa si paga e cosa viene riconosciuto indietro
+**Un campione su misura non è una mini-produzione — una singola montatura concentra il lavoro di progettazione, l'attrezzaggio, l'approvvigionamento dei materiali, i componenti personalizzati e le lavorazioni manuali, quindi la tariffa del campione è molto più alta del prezzo unitario di massa.** Quando un primo preventivo appare alto per singolo paio, separate le voci una tantum dal prezzo unitario ricorrente.
 
 I costi di campionatura, sviluppo e stampi vengono saldati per intero prima dell'avvio della rispettiva fase; la fabbrica non anticipa i costi di sviluppo a valere su un ordine futuro. La produzione di massa richiede un acconto del 50% tramite T/T dopo l'approvazione del campione, con il saldo prima della spedizione. I pagamenti sono in USD tramite bonifico bancario, i prezzi unitari sono EXW per impostazione predefinita e la spedizione avviene tramite DHL o vostro spedizioniere designato, con nolo, dazi e imposte quotati separatamente.
 
-Tre condizioni riducono il rischio di sostenere spese di sviluppo che non portano a nulla:
+Tre condizioni riducono il rischio di pagare lo sviluppo prima di impegnarsi sui volumi:
 
-- **Credito delle spese.** Come indicato sopra: i costi ammissibili vengono accreditati quando lo stesso design raggiunge 1.000 paia entro 12 mesi, trasporto escluso. Il TR-90 segue una soglia dedicata.
-- **Interruzione prima degli stampi.** Se esaminate i disegni 2D e decidete di fermarvi prima che inizi la realizzazione degli stampi, il costo del lavoro di progettazione 2D già svolto viene trattenuto e il saldo residuo viene rimborsato sul conto di pagamento originario entro 10 giorni lavorativi, al netto di una commissione di trasferimento dello 0,5%. I disegni 2D completati restano di vostra proprietà.
-- **Proprietà degli stampi.** Gli stampi e le attrezzature pagati dal cliente appartengono al cliente. Di norma restano presso il nostro stabilimento per la produzione, non vengono mai usati per un altro cliente e possono essere restituiti su richiesta una volta saldati tutti gli importi dovuti. Le riordinazioni sullo stesso design non comportano nuovi costi di stampo finché l'attrezzatura resta utilizzabile.
+- **Credito delle spese.** I costi ammissibili per campione, sviluppo, stampi e disegni 2D vengono accreditati sui pagamenti di massa una volta che lo stesso design raggiunge un volume cumulativo di 1.000 paia entro 12 mesi, trasporto escluso. Per le costruzioni in TR-90 a iniezione, i costi di stampo e campione vengono accreditati quando lo stesso modello raggiunge un volume cumulativo di 30.000 paia entro 24 mesi (esclusi trasporto e imposte), come indicato nel preventivo.
+- **Interruzione prima degli stampi.** Se vi fermate prima che inizi la realizzazione degli stampi — dopo aver esaminato e approvato i disegni 2D — vengono trattenuti USD 200 per il lavoro 2D completato e il saldo residuo viene rimborsato sul conto di pagamento originario entro 10 giorni lavorativi, al netto di una commissione di trasferimento dello 0,5%. I disegni 2D completati restano di vostra proprietà.
+- **Nessun rimborso una volta avviati gli stampi.** Una volta avviata la costruzione dello stampo, la fresatura viene eseguita per il vostro design e non è previsto alcun rimborso, sebbene gli stampi pagati restino di vostra proprietà secondo le regole riportate sotto.
 
-Una volta avviata la costruzione dello stampo, la fresatura viene eseguita per il vostro design e non è previsto alcun rimborso.
+Consultate le [condizioni complete su costi di campione e sviluppo](/it/faq/oem-sample-development-fees/).
 
 ## Tempistiche e da quando decorre il conteggio
 
@@ -148,7 +143,7 @@ Una volta avviata la costruzione dello stampo, la fresatura viene eseguita per i
 | Stampi e campione interamente su misura | 60 giorni lavorativi | Disegno approvato e relative spese saldate integralmente |
 | Produzione di massa | 60 giorni lavorativi | Campione approvato e acconto del 50% ricevuto |
 
-Pianificate a ritroso rispetto alla data di lancio. Una prima collezione interamente su misura richiede realisticamente circa cinque-sei mesi dall'inizio alla fine, includendo conferma del design, approvazione del campione e produzione. Se la vostra finestra temporale è più stretta, l'alternativa realistica è un progetto su base catalogo oppure l'adattamento di una costruzione esistente.
+Pianificate a ritroso rispetto alla data di lancio. Una prima collezione interamente su misura richiede realisticamente circa cinque-sei mesi dall'inizio alla fine, includendo conferma del design, approvazione del campione e produzione. Se la vostra finestra temporale è più stretta, l'alternativa realistica è un progetto su base catalogo oppure l'adattamento di una costruzione esistente. Consultate i [tempi di produzione OEM/ODM](/it/faq/oem-odm-production-lead-times/).
 
 ![Lavorazione artigianale, sviluppo stampi e tempistiche di campionatura eyewear](/media/blogs/oem-vs-odm-eyewear/tooling-sampling-timeline.webp)
 
@@ -156,13 +151,13 @@ Pianificate a ritroso rispetto alla data di lancio. Una prima collezione interam
 
 La proprietà segue il pagamento e varia in base al percorso scelto:
 
-- **Disegni.** Per un progetto interamente su misura sviluppato dal vostro design, i disegni 2D, i rendering e i disegni di produzione appartengono a voi e non vengono riutilizzati per altri clienti.
-- **Stampi.** Gli stampi interamente pagati sono vostri, riservati al vostro design confermato e custoditi presso la nostra fabbrica per la produzione, salvo vostra richiesta di restituzione.
+- **Disegni e CAD.** Per un progetto interamente su misura sviluppato dal vostro design, i disegni 2D, i rendering e i disegni di produzione appartengono a voi una volta saldati i relativi costi di sviluppo e non vengono riutilizzati per altri clienti; i file 3D/CAD sono deliverable a pagamento separati, prodotti solo se concordati esplicitamente.
+- **Stampi.** Gli stampi interamente pagati sono vostri, riservati esclusivamente al vostro progetto confermato e di norma restano presso la nostra fabbrica per la produzione (i riordini non comportano nuovi costi di stampo finché lo stampo resta utilizzabile senza nuove parti su misura). Una volta saldati tutti gli importi dovuti, gli stampi pagati possono essere rilasciati con costi di trasporto a vostro carico.
 - **Modelli a catalogo e know-how.** Restano di proprietà di Kssmi, motivo per cui un progetto private label su base catalogo non può essere esclusivo.
 - **NDA.** Possiamo esaminare e firmare il vostro NDA, oppure fornire su richiesta il nostro NDA reciproco, prima che vengano condivisi design riservati.
 - **Riservatezza sui clienti.** Non confermiamo né divulghiamo per quali marchi produciamo.
 
-Se l'esclusività è prioritaria, il percorso è un design su misura con stampo pagato: lo stampo viene utilizzato esclusivamente per il vostro progetto. Una forma a catalogo con il vostro logo non può essere resa esclusiva.
+Se l'esclusività è prioritaria, il percorso è un design su misura con stampo pagato: lo stampo viene utilizzato esclusivamente per il vostro progetto. Una forma a catalogo con il vostro logo non può essere resa esclusiva. Consultate le [condizioni su NDA e proprietà degli stampi](/it/faq/eyewear-nda-and-tooling-ownership/).
 
 ## Cosa non facciamo
 
@@ -190,43 +185,73 @@ Non quotiamo un progetto prima di vedere il design o il riferimento. Per iniziar
 
 ### 1. Qual è la differenza tra OEM, ODM e private label?
 
-OEM significa che produciamo secondo il vostro design confermato. ODM significa che sviluppiamo il design dalle vostre indicazioni. Private label indica di chi è il marchio apposto sul prodotto e può applicarsi sia a un progetto su base catalogo sia a un progetto su misura.
+**OEM e ODM sono percorsi di progettazione; private label è un livello di branding.**
+
+- **OEM:** produciamo secondo il vostro design o la vostra specifica tecnica confermata.
+- **ODM:** sviluppiamo il design dal vostro schizzo, foto o concept, mentre il private label appone il vostro marchio su una montatura a catalogo o su misura.
 
 ### 2. Per un nuovo brand eyewear è meglio OEM o ODM?
 
-Dipende da ciò che potete inviare oggi. Con un concept ma senza progetto esecutivo finito, l'ODM è la via più breve perché il nostro team realizza il disegno. Con una specifica confermata, l'OEM evita di pagare due volte il lavoro di progettazione. Senza né l'uno né l'altro, partite dai riferimenti a catalogo e valutate i campioni.
+**Scegliete in base ai materiali di design che potete inviare oggi.**
+
+- **L'ODM** si adatta a un concept o a una foto di riferimento perché il nostro team di ingegneria realizza il disegno 2D; **l'OEM** si adatta a una specifica finita senza pagare due volte il lavoro di progettazione.
+- Se non avete ancora né l'uno né l'altro, iniziate valutando i campioni di riferimento a catalogo prima di decidere se personalizzare.
 
 ### 3. Qual è l'ordine minimo?
 
-La maggior parte dei modelli su misura in acetato, metallo e titanio parte da 300 paia per modello, normalmente suddivisi fino a tre varianti colore da 100 paia. La fibra di carbonio parte da 200 paia per modello. Il TR-90 richiede 1.200 paia per modello, con almeno 600 paia per colore. Il minimo è per modello, non per ordine.
+**La maggior parte dei modelli su misura in acetato, metallo e titanio parte da 300 paia per modello.**
+
+- **MOQ montatura:** 300 paia/modello per acetato, metallo e titanio (fino a 3 varianti colore × 100); 200 per fibra di carbonio; 1.200 per TR-90 (almeno 600 paia per colore).
+- **Regola per modello:** i minimi si applicano per modello, non per ordine, e non possono essere cumulati tra stili diversi.
 
 ### 4. Posso suddividere il minimo tra più modelli o colori?
 
-Tra colori dello stesso modello sì: 300 paia possono essere tre varianti da 100. Tra modelli diversi no. Ogni modello comporta un proprio sviluppo e avviamento produttivo, e non si produce un primo lotto parziale da completare in seguito.
+**Tra colori dello stesso modello sì; tra modelli diversi no.**
+
+- Un modello standard da 300 paia si divide in fino a tre varianti colore da 100 paia (salvo utilizzo di lastre italiane Mazzucchelli, che operano di fatto su un solo colore per lotto da 300 paia).
+- Ogni modello richiede i propri stampi e la propria preparazione produttiva, e non vengono prodotti primi lotti parziali da completare in seguito.
 
 ### 5. Il costo del campione corrisponde al prezzo del mio ordine?
 
-No. Un campione su misura concentra in una sola montatura i costi una tantum di design, stampi e avviamento, quindi costa molto più del prezzo unitario di serie. I costi ammissibili vengono accreditati sui pagamenti di massa una volta che lo stesso design raggiunge 1.000 paia entro 12 mesi, trasporto escluso; il TR-90 segue una soglia separata.
+**No — un campione concentra costi una tantum di design, stampi e avviamento in una singola montatura.**
+
+- I costi del campione sono sempre superiori al prezzo unitario di massa perché l'avviamento una tantum non è ripartito su centinaia di paia.
+- I costi ammissibili vengono accreditati sulla produzione di massa al raggiungimento di 1.000 paia cumulative entro 12 mesi (30.000 paia entro 24 mesi per TR-90), esclusi trasporto e imposte TR-90.
 
 ### 6. Servono file CAD o un designer per iniziare?
 
-No. Uno schizzo, una foto di prodotto, un'immagine di riferimento o un concept generato con l'AI sono sufficienti per la verifica ingegneristica. Il nostro team produce il disegno tecnico 2D per la vostra approvazione.
+**No — bastano uno schizzo, una foto di prodotto, un'immagine di riferimento o un concept generato con l'AI.**
+
+- Il nostro team di ingegneria esamina il vostro brief e realizza il disegno tecnico 2D in 3–10 giorni lavorativi per la vostra approvazione scritta.
+- I file 3D/CAD vengono prodotti solo come deliverable a pagamento separati quando concordati esplicitamente.
 
 ### 7. Chi è proprietario dello stampo e dei disegni?
 
-Per un progetto interamente su misura basato sul vostro design, i disegni appartengono a voi una volta saldati i costi di sviluppo, e gli stampi interamente pagati sono vostri e riservati al vostro progetto. I modelli a catalogo e il know-how produttivo restano di Kssmi.
+**I disegni 2D personalizzati e gli stampi interamente pagati appartengono a voi; i modelli a catalogo restano di Kssmi.**
+
+- Una volta pagati i costi di sviluppo, i disegni 2D, i rendering e i disegni di produzione sono vostri e non vengono mai riutilizzati per un altro acquirente.
+- Gli stampi pagati sono esclusivi per il vostro progetto e possono essere rilasciati una volta saldati tutti gli importi dovuti (trasporto a vostro carico).
 
 ### 8. Posso ottenere un design esclusivo?
 
-Sì, tramite un design su misura con stampi pagati: lo stampo viene utilizzato solo per il vostro progetto. Una costruzione a catalogo usata in private label resta disponibile per altri acquirenti e non può essere resa esclusiva.
+**Sì, tramite un design su misura con stampi pagati confermato per iscritto.**
+
+- Gli stampi personalizzati sono riservati esclusivamente al vostro progetto e non vengono mai utilizzati per altri clienti.
+- Una forma a catalogo con il vostro logo non può essere resa esclusiva e rimane disponibile per altri acquirenti.
 
 ### 9. Vendete merce pronta in stock?
 
-No. I modelli a catalogo sono riferimenti e campioni di valutazione; ogni paio prodotto è realizzato per un brand. I campioni a stock servono per valutare la qualità e conducono a un ordine di produzione.
+**No — ogni paio prodotto viene realizzato su ordinazione per un brand.**
+
+- I modelli a catalogo fungono esclusivamente da riferimenti di design anziché da inventario all'ingrosso.
+- I campioni di valutazione a stock richiedono 2–5 giorni lavorativi (o ~10 giorni lavorativi con logo standard a US$15/modello) per verificare la qualità costruttiva prima della produzione di massa.
 
 ### 10. Potete fornire packaging retail o lenti graduate?
 
-No. Non produciamo né forniamo packaging retail e non produciamo lenti graduate. Le montature da vista vengono spedite con lenti dimostrative.
+**No — non produciamo packaging retail né lenti graduate.**
+
+- Potete ordinare astucci, scatole e panni da un fornitore specializzato e inviarceli per l'imballaggio gratuito insieme agli occhiali finiti.
+- Le montature da vista vengono spedite con lenti dimostrative pronte per il montaggio presso un ottico locale.
 ---
 
 ## Riepilogo

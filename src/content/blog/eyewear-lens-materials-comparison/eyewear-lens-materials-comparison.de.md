@@ -18,6 +18,7 @@ tags:
   - massgefertigte-brillenproduktion
 seoTitle: "TAC vs CR-39 vs Nylon & PC Gläser: Leitfaden | Kssmi"
 seoDescription: "Vergleichen Sie TAC-, CR-39-, Nylon-, Polycarbonat- und Trivex-Sonnengläser nach Abbildungsqualität, Randlos-Festigkeit, Beschichtungen, Farb-MOQs, Kantenfinish und Labortests."
+seoKeywords: "Brillenglas-Materialien, TAC vs CR-39 Gläser, Nylon- vs Polycarbonat-Gläser, Hersteller polarisierter Sonnengläser, individuelle Sonnenglas-Beschichtungen, randlose Nylon-Sonnengläser, OEM-Sonnenglas-Spezifikation"
 ---
 
 ## Kurzantwort
@@ -113,11 +114,11 @@ Entdecken Sie [Blaulichtfilter-Optionen](/de/customization/lenses/blue-blocking/
 
 ![Gleichmäßige Vollflächen-Verspiegelung auf einem gewölbten Sonnenglas-Muster](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Stöbern Sie in unseren 122 Farbmustern auf [Glasoptionen](/de/customization/lenses/) und Details auf [Individualisierung](/de/customization/).
+Stöbern Sie in unseren 122 Farbmustern auf [Glasoptionen](/de/customization/lenses/), prüfen Sie [Logo- und Bügelhardware-Optionen](/de/blog/eyewear-branding-logo-hardware/) und sehen Sie alle Details auf [Individualisierung](/de/customization/).
 
 ## So wählen Sie das richtige Glas für Ihre Kollektion
 
-Richten Sie Substrat und Veredelung nach Fassungsbau, Zielklima und Bestellmenge aus:
+Richten Sie Substrat und Veredelung nach [Fassungsbau](/de/blog/eyewear-frame-materials-comparison/), Zielklima und Bestellmenge aus:
 
 - **Randlos- oder offene Halbrandfassungen:** Spezifizieren Sie **Nylon (PA)** oder **Polycarbonat (PC)**. Nutzen Sie weder **CR-39** noch **TAC**, um Bohrloch-Risse oder Rand-Delamination auszuschließen.
 - **Heiße, feuchte Zielmärkte:** Verzichten Sie bei Dauerhitze auf **TAC**-Polfilterlaminate und setzen Sie auf **Nylon polarisiert** oder **PC polarisiert**.
@@ -158,47 +159,80 @@ Kssmi reicht keine Berichte anderer Modelle als Werkszertifikat weiter, sondern 
 
 ### 1. Welches Glasmaterial eignet sich am besten für randlose Sonnenbrillen?
 
-Wählen Sie Nylon (PA) oder Polycarbonat (PC) für gebohrte Randlos- und Nylor-Fassungen. CR-39 und TAC-Laminate neigen an Bohrungen zu Spannungsrissen oder Delamination an offenen Kanten.
+**Wählen Sie Nylon (PA) oder Polycarbonat (PC) für randlose Bohrfassungen und Halbrand-Fadenfassungen.**
+
+- Nylon bietet hohe Klarheit (Abbe ~52) und Spannungsrissbeständigkeit an Bohrlöchern und Fadennuten; PC liefert bruchsichere Sport-Robustheit.
+- Vermeiden Sie CR-39 und TAC-Folien bei randlosen Konstruktionen, da Bohren CR-39 reißt und offene Kanten Feuchtigkeits-Delamination bei TAC begünstigen.
 
 ### 2. Worin unterscheiden sich TAC-Polfilter-, PC- und Nylon-Gläser?
 
-TAC-Polfilter ist eine Mehrschichtfolie ausschließlich für Vollrandfassungen und nicht optimal für extrem heiße Regionen. PC wird für hohe Schlagfestigkeit und tiefe Sportshields gespritzt oder thermogeformt. Nylon verbindet Leichtigkeit, optische Klarheit und Bohrlochfestigkeit für Luxus- und Randlosmodelle.
+**TAC ist ein laminierter Polarisationsfilm für preiswerte Vollrand-Linien, PC ein schlagzäher Spritzguss-/Thermoform-Kunststoff und Nylon verbindet leichte Optik mit Bohrlochsicherheit.**
+
+- TAC-Polarisation ist auf Vollrandfassungen beschränkt und für sehr heiße, feuchte Klimazonen ungeeignet, da Dauerhitze den Klebeverbund belastet.
+- PC eignet sich für tief thermogeformte Sportscheiben; Nylon passt zu Luxus-Sonnenbrillen, Titan, Carbon und randlosen Fassungen.
 
 ### 3. Welches Glasmaterial bietet die höchste Abbildungsqualität?
 
-CR-39 gilt mit einer Abbe-Zahl um 58 als Klarheitsreferenz, während Nylon (PA) ebenfalls hohe Schärfe (Abbe ~52) bei deutlich geringerem Gewicht bietet. Entscheidend bleiben zudem Basiskurve, Beschichtungen und spannungsfreie Montage am Prüfmuster.
+**CR-39 ist der Maßstab für optische Klarheit (Abbe ~58), dicht gefolgt von Nylon (Abbe ~52) bei geringerem Gewicht.**
+
+- Die endgültige Sehschärfe hängt zudem von Basiskurve, Beschichtungspaket, Wärmehistorie und Montagespannung ab.
+- Kssmi prüft optische Wellenfront und Spannungszustand am freigegebenen Muster statt sich allein auf den Harznamen zu verlassen.
 
 ### 4. Welche Farb-MOQs gelten bei Gläsern und addieren sie sich zum Fassungs-MOQ?
 
-Ja: Glas-Farbmindestmengen gelten zusätzlich je Farbe. Standard-Volltonfarben starten ab 100 Paar/Farbe, Verläufe ab 150 Paar/Farbe (~USD 0,60 Aufpreis/Paar) und Spiegel- oder Sonderfarben außerhalb des Katalogs ab 300 Paar/Farbe – auch bei 300-Paar-/3-Farb-Fassungsaufträgen.
+**Ja: Glas-Farb-MOQs gelten pro Farbe zusätzlich zu den Fassungs-MOQs, ohne Aufpreis-Option unterhalb des Minimums.**
+
+- Standard-Katalog-Vollfarben starten bei 100 Paar/Farbe, Katalog-Verläufe bei 150 Paar/Farbe (~USD 0,60 mehr pro Paar als Vollfarbe) und verspiegelte (Revo) oder Sonderfarben außerhalb des Katalogs bei 300 Paar/Farbe.
+- Eine verspiegelte Farbvariante erfordert 300 Paar dieser Glasfarbe – auch bei einem Fassungsauftrag über 300 Paar / 3 Farben.
 
 ### 5. Bedeuten dunkle Tönung oder starker Spiegel automatisch UV400 oder CAT.3?
 
-Nein. Lichtdurchlässigkeit (VLT/CAT), Spiegelreflexion, Polarisation und UV400-Blockung sind unabhängige Eigenschaften. Ein helles Glas kann mit passender Additivierung UV400 erreichen, während ein starker Spiegel ohne Prüfung weder CAT.3 noch UV-Schutz garantiert.
+**Nein: VLT-Tönung (CAT 0–4), Spiegelreflexion, Polarisation und UV400-Filterung sind unabhängige optische Eigenschaften.**
+
+- Ein klares oder leicht getöntes Glas kann bei entsprechender UV-Formulierung UV400 erreichen, während ein dunkles oder stark verspiegeltes Glas weder CAT.3 noch UV-Schutz garantiert.
+- Jeder optische Wert muss am fertigen, geprüften Glas bestätigt werden und lässt sich nicht per Augenschein beurteilen.
 
 ### 6. Sind Hartschicht (HC) und Innen-Entspiegelung (AR) standardmäßig enthalten?
 
-Nein: HC und AR sind kein automatischer Standard und müssen in der Anfrage genannt werden. Für hochwertige Sonnenbrillen empfiehlt sich UV400 + HC sowie bei flachen 2er-Basen oder dunklen Spiegeln eine rückseitige AR-Schicht gegen störende Innenreflexe.
+**Nein: Hartbeschichtung (HC) und innere Entspiegelung (AR) sind nicht standardmäßig enthalten und müssen in Ihrer RFQ ausdrücklich genannt werden.**
+
+- UV400 in Kombination mit Hartbeschichtung (HC) ist eine gängige Basis für ausgewogene Premium-Sonnenbrillen.
+- Flache 2-Base-Fashiongläser und dunkle Spiegelgläser profitieren von einer inneren Rückflächen-AR gegen augenseitige Rückreflexionen.
 
 ### 7. Wie werden Gläser für einteilige Sportshields spezifiziert?
 
-Wählen Sie thermogeformtes PC oder geeignete Nylongrade und geben Sie in der Zeichnung sowohl Bogenlänge als auch Sehnenbreite an. Kssmi thermoformt Shields bis Basiskurve 7 / 151° mit gleichmäßiger Vollflächen-Verspiegelung bis zum Rand.
+**Spezifizieren Sie thermogeformtes Polycarbonat (PC) oder geeignete Nylon-Typen und legen Sie sowohl Bogenlänge als auch gerade Sehnenbreite in der Zeichnung fest.**
+
+- Kssmi formt einteilige PC-Schutzscheiben bis zu einer 7-base-Kurve mit 151° Gesamtumschließung, wobei die Wandstärke dauerhaft fixiert wird und die Fassungsnut exakt passen muss.
+- Unser Vollflächen-Vakuumbeschichter beschichtet Vorder- und Rückseite gleichzeitig ohne Richtungsstreifen und hält den Spiegelton von der Mitte bis zum Rand gleichmäßig.
 
 ### 8. Was unterscheidet Standardfase und facettierten Diamantschliff?
 
-Die polierte Standardfase ist ohne Rüstkosten im regulären Glaspreis enthalten. Beim Diamantschliff mit mehrfachen Facettenstufen fallen einmalig USD 350 Maschinenrüstkosten plus höherer Stückpreis an.
+**Eine standardpolierte Facettenkante hat keine Einrichtungskosten, während ein Diamant-Facettenschliff eine einmalige Einrichtungsgebühr und höhere Stückkosten verursacht.**
+
+- Standardpolierte Kanten werden sauber zum regulären Glaspreis gefertigt.
+- Facettierte (Diamantschliff-)Kanten werden schrittweise auf der Schleifmaschine bearbeitet und verursachen eine einmalige Maschineneinrichtungsgebühr von USD 350 sowie höhere Schleifkosten pro Paar.
 
 ### 9. Kann ich Ersatzgläser zusammen mit der Serienfertigung bestellen?
 
-Ja: Ersatzgläser lassen sich als separate Position zu einem bestätigten Brillenauftrag ab 100 Stück mitbestellen und separat abrechnen. Bei Randlosmodellen darf der Glaswechsel nur durch Fachoptiker erfolgen.
+**Ja: Ersatzgläser können als separate Position zusammen mit einer bestätigten Brillenproduktion bestellt werden.**
+
+- Für Ersatzgläser gilt ein Minimum von 100 Stück, separat berechnet mit vor Produktionsbeginn bestätigter Spezifikation und Menge.
+- Bei randlosen Fassungen sollte der Glaswechsel stets durch einen Augenoptiker erfolgen und nicht durch Endverbraucher.
 
 ### 10. Liefern Sie Korrektionsgläser und gelten für optische Fassungen dieselben Normen?
 
-Nein, Kssmi fertigt keine Korrektionsgläser (Rx); Korrektionsfassungen werden mit Demogläsern oder Blaulichtfilter ohne Stärke geliefert. Unverglaste Korrektionsfassungen unterliegen ISO 12870, getrennt von Sonnenglas-Normen wie EN ISO 12312-1.
+**Nein: Kssmi fertigt keine Korrektionsgläser (Rx), und Korrektionsfassungen unterliegen einer anderen Norm als Sonnenbrillen.**
+
+- Korrektionsfassungen werden mit klaren Plano-Demogläsern für die lokale Verglasung (oder nicht-Rx-Blaulichtfiltergläsern) geliefert und fallen unter ISO 12870.
+- Allgemeine Plano-Sonnenbrillen fallen unter EN ISO 12312-1 oder regionale Sonnenschutznormen; eingesetzte Demogläser unterwerfen eine Korrektionsfassung nicht den Sonnenbrillennormen.
 
 ### 11. Wie laufen Spektraldaten und externe Konformitätsprüfungen ab?
 
-Kssmi stellt Werksdaten sowie 280–780-nm-Kurven (5-nm-Schritte) mit CSV-Rohdaten kostenfrei für getestete Rezepturen bereit. Offizielle Prüfungen nach EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 oder FDA 21 CFR 801.410 organisieren wir über SGS, Intertek oder TÜV zu Selbstkosten je fertigem SKU.
+**Kssmi stellt interne Prüfdaten kostenlos als Referenz bereit und koordiniert unabhängige Drittlaborprüfungen je fertiger SKU zum Selbstkostenpreis.**
+
+- Gemessene spektrale Transmissionskurven über 280–780 nm (5 nm-Schritte), CIE-Farbdaten und originäre CSV-Dateien sind für geprüfte Rezepturen verfügbar.
+- Drittlaborprüfungen (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) werden über SGS, Intertek oder TÜV zum Selbstkostenpreis (AS/NZS 1067.1 zuletzt rund USD 1,139 pro Modell) organisiert und gelten ausschließlich für die geprüfte SKU.
 
 ---
 

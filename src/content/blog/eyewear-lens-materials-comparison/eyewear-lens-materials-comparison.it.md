@@ -18,6 +18,7 @@ tags:
   - produzione-occhiali-su-misura
 seoTitle: "Lenti TAC vs CR-39 vs Nylon e PC: Guida Tecnica | Kssmi"
 seoDescription: "Confronta lenti da sole TAC, CR-39, nylon, policarbonato e Trivex per nitidezza ottica, tenuta rimless, trattamenti, MOQ per colore, lavorazione bordi e test di laboratorio."
+seoKeywords: "materiali delle lenti per occhiali, lenti TAC vs CR-39, lenti in nylon vs policarbonato, produttore lenti solari polarizzate, trattamenti personalizzati lenti da sole, lenti da sole in nylon rimless, specifiche lenti occhiali da sole OEM"
 ---
 
 ## La risposta breve
@@ -113,11 +114,11 @@ Consulta le [opzioni lenti filtro luce blu](/it/customization/lenses/blue-blocki
 
 ![Rivestimento metallizzato uniforme a copertura totale su campione di lente solare curva](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Esplora tutti i 122 campioni sulla pagina [opzioni lenti](/it/customization/lenses/) e le personalizzazioni su [personalizzazione](/it/customization/).
+Esplora tutti i 122 campioni sulla pagina [opzioni lenti](/it/customization/lenses/), scopri le [opzioni di logo e minuteria delle aste](/it/blog/eyewear-branding-logo-hardware/) e vedi tutte le personalizzazioni su [personalizzazione](/it/customization/).
 
 ## Come scegliere la lente giusta per la tua collezione
 
-Abbina substrato e finitura a costruzione della montatura, clima di vendita e volumi di lancio:
+Abbina substrato e finitura a [costruzione della montatura](/it/blog/eyewear-frame-materials-comparison/), clima di vendita e volumi di lancio:
 
 - **Montature rimless o con bordo esposto:** scegli **nylon (PA)** o **policarbonato (PC)**. Evita **CR-39** e **TAC**, esposti rispettivamente a fessurazioni ai fori e delaminazione perimetrale.
 - **Climi di destinazione caldi e umidi:** evita laminati polarizzati **TAC** per uso prolungato; preferisci **nylon polarizzato** o **PC polarizzato**.
@@ -158,47 +159,80 @@ Kssmi non presenta certificati di altri articoli come attestazioni valide per tu
 
 ### 1. Quale materiale funziona meglio per gli occhiali da sole rimless?
 
-Scegli nylon (PA) o policarbonato (PC) per modelli rimless forati e semi-cerchio con filo di tensione. CR-39 e laminati TAC rischiano fessurazioni attorno ai fori o delaminazione ai bordi e non sono adatti a costruzioni senza cerchio.
+**Scegli nylon (PA) o policarbonato (PC) per modelli rimless forati e semi-cerchio con filo di tensione.**
+
+- Il nylon offre elevata nitidezza (Abbe ~52) e resistenza alle fessurazioni attorno a fori e gole del filo; il PC garantisce durabilità sportiva antiurto.
+- Evita CR-39 e film TAC nelle costruzioni rimless, poiché la foratura fessura il CR-39 e i bordi esposti favoriscono la delaminazione per umidità del TAC.
 
 ### 2. Che differenza c'è tra lenti TAC polarizzate, PC e nylon?
 
-Il TAC polarizzato è un film laminato multistrato riservato a montature a cerchio intero e non ideale per climi torridi. Il PC è stampato o termoformato per alta resistenza agli urti e forti avvolgenze sportive. Il nylon combina peso minimo, ottica nitida e resistenza ai fori per linee lusso e rimless.
+**Il TAC è un film polarizzato laminato per linee cerchio intero accessibili, il PC è plastica stampata/termoformata antiurto e il nylon unisce leggerezza ottica e tenuta ai fori.**
+
+- Il TAC polarizzato è limitato alle montature a cerchio intero e sconsigliato nei climi molto caldi e umidi, dove il calore prolungato stressa gli strati adesivi.
+- Il PC gestisce avvolgenze sportive termoformate profonde; il nylon è ideale per solari lusso, titanio, fibra de carbonio e montature rimless.
 
 ### 3. Quale materiale offre la massima nitidezza ottica?
 
-Il CR-39 è il riferimento con numero di Abbe intorno a 58, mentre il nylon (PA) raggiunge ottima nitidezza (Abbe ~52) con peso nettamente inferiore. La resa finale dipende comunque anche da curvatura, trattamenti e tensioni di montaggio verificate sul campione approvato.
+**Il CR-39 è il riferimento di nitidezza ottica (Abbe ~58), seguito da vicino dal nylon (Abbe ~52) a peso inferiore.**
+
+- La resa visiva finale dipende anche da curva base, pacchetto di rivestimenti, storia termica e tensioni di montaggio.
+- Kssmi verifica fronte d'onda ottico e stato di stress sul campione fisico approvato anziché basarsi sul solo nome della resina.
 
 ### 4. Quali MOQ si applicano ai colori lente e si sommano al minimo della montatura?
 
-Sì: i minimi per colore lente si aggiungono a quelli della montatura. Le tinte unite standard a catalogo partono da 100 paia/colore, le sfumate da 150 paia/colore (circa USD 0,60 in più al paio) e le specchiate o tinte custom fuori catalogo da 300 paia/colore anche su ordini montatura da 300 paia divisi in 3 colori.
+**Sì: i minimi per colore lente si applicano per singolo colore direttamente in aggiunta ai MOQ della montatura, senza deroghe con sovrapprezzo.**
+
+- Le tinte unite standard a catalogo partono da 100 paia/colore, le sfumate a catalogo da 150 paia/colore (~USD 0,60 in più al paio rispetto alla tinta unita) e le specchiate (Revo) o tinte custom fuori catalogo da 300 paia/colore.
+- Specificare una variante specchiata richiede 300 paia di quel colore lente anche su un ordine montatura da 300 paia / 3 colori.
 
 ### 5. Lente molto scura o specchiatura intensa garantiscono automaticamente UV400 o CAT.3?
 
-No. Oscuramento visibile (VLT / CAT), riflessione specchiata, polarizzazione e filtraggio UV400 sono proprietà indipendenti. Una lente chiara può offrire UV400 se additivata, mentre una lente fortemente specchiata può non raggiungere CAT.3 o protezione UV senza verifica strumentale.
+**No: oscuramento VLT (CAT 0–4), riflettività specchiata, polarizzazione e filtraggio UV400 sono proprietà ottiche indipendenti.**
+
+- Una lente chiara o leggermente tinta può comunque raggiungere UV400 se formulata per assorbire gli UV, mentre una lente scura o molto specchiata non garantisce CAT.3 né protezione UV.
+- Ogni parametro ottico va verificato sulla lente finita testata invece che giudicato a occhio.
 
 ### 6. Hard coating (HC) e antiriflesso interno (AR) sono inclusi di serie?
 
-No: HC e AR non sono inclusi automaticamente e vanno specificati nella richiesta preventivo. Per solari di fascia alta lo standard consigliato è UV400 + HC, aggiungendo un AR interno su lenti piatte base 2 o scure specchiate per eliminare i riflessi posteriori.
+**No: i rivestimenti HC e AR non sono inclusi automaticamente e devono essere indicati esplicitamente nella RFQ.**
+
+- UV400 abbinato a Hard Coating (HC) è una base comune per solari premium bilanciati.
+- Le lenti fashion piatte 2-base e le lenti specchiate scure beneficiano di un antiriflesso (AR) interno per eliminare i riflessi di ritorno verso l'occhio.
 
 ### 7. Come vanno specificate le lenti per maschere sportive avvolgenti monopezzo?
 
-Indica PC termoformato o gradi nylon idonei e riporta sul disegno tecnico sia lo sviluppo ad arco curvo sia la corda lineare. Kssmi termoforma visiere fino a base 7 / 151° con specchiatura a copertura totale uniforme dal centro ai bordi.
+**Specifica policarbonato (PC) termoformato o gradi nylon idonei e blocca sul disegno tecnico sia lo sviluppo ad arco sia la corda lineare.**
+
+- Kssmi termoforma visiere monopezzo in PC fino a curva 7-base con avvolgenza inclusa di 151°, fissando lo spessore parete in modo permanente così che le gole del cerchio combacino con la lente formata.
+- Il nostro impianto sottovuoto a copertura totale riveste fronte e retro simultaneamente senza segni direzionali, mantenendo uniforme il colore specchiato dal centro ai bordi.
 
 ### 8. Che differenza passa tra smusso standard e bordo sfaccettato diamante?
 
-Lo smusso lucido standard rientra nella quotazione base della lente senza costi di avviamento. Il taglio sfaccettato diamante prevede fresature multiple a gradini con un contributo setup macchina una tantum di USD 350 oltre al maggiore costo unitario di lavorazione.
+**Lo smusso lucido standard non ha costi di avviamento, mentre il bordo sfaccettato diamante aggiunge un setup una tantum e un costo unitario superiore.**
+
+- Gli smussi lucidi standard si rifiniscono in modo pulito al normale prezzo della lente.
+- I bordi sfaccettati (taglio diamante) vengono fresati a gradini passata dopo passata, aggiungendo un costo una tantum di USD 350 per il setup macchina più un costo di molatura per paio più elevato.
 
 ### 9. Posso ordinare lenti di ricambio insieme alla produzione?
 
-Sì: possono essere aggiunte come voce separata accanto a un ordine di produzione confermato, con minimo di 100 pezzi fatturati separatamente. Sui rimless la sostituzione va sempre effettuata da un ottico professionista.
+**Sì: le lenti di ricambio possono essere ordinate come voce separata insieme a una produzione occhiali confermata.**
+
+- Le lenti di ricambio prevedono un minimo di 100 pezzi, fatturati separatamente con specifiche e quantità confermate prima della produzione.
+- Sulle montature rimless, la sostituzione delle lenti deve essere sempre eseguita da un ottico professionista e non dall'utente finale.
 
 ### 10. Fornite lenti graduate e le montature da vista seguono la stessa norma dei solari?
 
-No, Kssmi non produce lenti graduate (Rx): le montature da vista escono con lenti demo neutre o filtro luce blu non graduato. Le montature oftalmiche prive di lenti correttive rientrano nella norma ISO 12870, distinta dalla EN ISO 12312-1 dei solari finiti.
+**No: Kssmi non produce lenti graduate (Rx) e le montature da vista rientrano in una norma distinta rispetto agli occhiali da sole.**
+
+- Le montature da vista vengono spedite con lenti demo neutre per il montaggio ottico locale (o lenti non Rx filtro luce blu) e rientrano nella norma ISO 12870.
+- Gli occhiali da sole neutri di uso generale rientrano nella EN ISO 12312-1 o nelle norme solari regionali; montare lenti demo non assoggetta una montatura da vista alle norme solari.
 
 ### 11. Come gestite curve spettrali e test di conformità indipendenti?
 
-Kssmi fornisce gratuitamente dati interni di riferimento e curve spettrali 280–780 nm (passo 5 nm) con file CSV grezzi per le formulazioni testate. I test formali EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 o FDA 21 CFR 801.410 sono coordinati tramite SGS, Intertek o TÜV al costo reale di laboratorio sul singolo SKU finito.
+**Kssmi fornisce gratuitamente riferimenti di test interni e coordina test di laboratorio indipendenti per singolo SKU finito al costo effettivo.**
+
+- Curve di trasmissione spettrale misurate su 280–780 nm (passi da 5 nm), dati colore CIE e file CSV nativi sono disponibili per le formulazioni testate.
+- I test di laboratorio terzi (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) sono gestiti tramite SGS, Intertek o TÜV al costo reale (AS/NZS 1067.1 recentemente intorno a USD 1,139 per modello) e valgono solo per lo SKU testato.
 
 ---
 

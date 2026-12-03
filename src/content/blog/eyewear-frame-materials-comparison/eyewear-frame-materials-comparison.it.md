@@ -18,6 +18,7 @@ tags:
   - produzione-occhiali-personalizzati
 seoTitle: "Materiali montature occhiali: acetato, titanio e TR-90 | Kssmi"
 seoDescription: "Confronta acetato, acciaio inox, alpacca, titanio puro e beta, fibra di carbonio e TR-90 per processo produttivo, MOQ, differenze di costo, finiture e tempi."
+seoKeywords: "materiali montature occhiali, montature in acetato vs titanio, produttore occhiali in titanio, occhiali in acetato Mazzucchelli, fabbrica occhiali in fibra di carbonio, produzione occhiali da sole TR-90, materiali per montature occhiali su misura"
 ---
 
 ## Risposta breve
@@ -59,7 +60,7 @@ Scopri i nostri [occhiali da sole in acetato](/it/product/acetate-sunglasses/) e
 
 **L'acciaio inox 316 è indicato per profili sottili ed essenziali, mentre l'alpacca (nickel silver) è l'alternativa metallica più economica rispetto al titanio quando il design prevede fregi fusi in rilievo.**
 
-Entrambi i metalli seguono il minimo standard di 300 paia per modello (fino a 3 colori × 100 paia) e supportano 18 finiture PVD tra cui oro, oro rosa, cromo/argento e canna di fucile, ma differiscono per resa dettagli:
+Entrambi i metalli seguono il minimo standard di 300 paia per modello (fino a 3 colori × 100 paia) e supportano [18 finiture PVD](/it/blog/eyewear-branding-logo-hardware/) tra cui oro, oro rosa, cromo/argento e canna di fucile, ma differiscono per resa dettagli:
 
 - **Acciaio inox 316** offre frontali sottili, aste regolabili e un buon equilibrio di costo; si abbina bene ad aste in acetato o TR-90 nei modelli ibridi, ma non riproduce con nitidezza micro-ornamenti fusi.
 - **Alpacca (nickel silver)** si lavora con facilità, accetta bene la doratura e mantiene dettagli fusi molto definiti (ad esempio emblemi geometrici su musetto o asta). I suoi componenti metallici hanno una densità circa 1,9× superiore al titanio (≈8,7 vs. ≈4,5 g/cm³), risultando più consistenti in mano rispetto al titanio senza i limiti fusori dell'acciaio.
@@ -119,7 +120,7 @@ Due regole commerciali regolano il TR-90:
 
 ![Occhiali da sole glasant a lente forata con ponte e aste in metallo](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Consulta materiali e trattamenti nella pagina [opzioni lenti](/it/customization/lenses/) e i dettagli costruttivi nella pagina [personalizzazione](/it/customization/).
+Consulta materiali e trattamenti nella pagina [opzioni lenti](/it/customization/lenses/), confronta i substrati nella nostra [guida ai materiali per lenti](/it/blog/eyewear-lens-materials-comparison/) e verifica i dettagli costruttivi nella pagina [personalizzazione](/it/customization/).
 
 ## Come scegliere il materiale giusto per la tua collezione
 
@@ -149,47 +150,80 @@ Campioni, sviluppo e stampi sono pagati al 100% in anticipo; la produzione in se
 
 ### 1. Qual è il materiale più leggero per montature di occhiali?
 
-Fibra di carbonio e titanio (puro o beta titanio) sono i materiali più leggeri della nostra gamma, seguiti dal TR-90. Il peso esatto dipende da spessore del frontale, profilo del cerchio, minuteria e misura delle lenti, e si verifica sul campione fisico approvato.
+**Fibra di carbonio e titanio (titanio puro o beta titanio) sono i nostri materiali più leggeri, seguiti da vicino dal TR-90.**
+
+- La fibra di carbonio unisce peso ultraleggero e alta rigidità del composito; titanio puro e beta titanio offrono comfort leggero e resistenza alla corrosione.
+- Il peso finito esatto dipende da spessore del frontale, profilo del cerchio, minuteria e misura delle lenti, verificato sul campione fisico approvato.
 
 ### 2. È possibile realizzare montature scolpite o "a bolla" in acetato di cellulosa?
 
-Per realizzare in acetato una silhouette a mascherina avvolgente come quelle in TR-90, occorre aggiungere un supporto verticale in corrispondenza del ponte. Non si può riprodurre la stessa struttura continua senza tale supporto; il ponte adattato va confermato sul disegno prima della campionatura.
+**Non come copia diretta 1:1 di una maschera avvolgente continua in TR-90.**
+
+- Per realizzare in acetato una silhouette a mascherina avvolgente come quelle in TR-90, occorre aggiungere un supporto verticale in corrispondenza del ponte.
+- Conferma la struttura adattata del ponte sul disegno tecnico 2D prima di avviare attrezzature e campionatura.
 
 ### 3. Qual è la differenza tra titanio puro e beta titanio?
 
-Il titanio puro è leggero e resistente alla corrosione. Il beta titanio è una lega di titanio con maggiore resistenza meccanica ed elasticità, che garantisce un ritorno elastico superiore per aste sottili e profili impegnativi, rendendolo oggi la scelta più frequente per montature premium.
+**Il titanio puro privilegia peso minimo e resistenza alla corrosione; il beta titanio aggiunge maggiore resistenza meccanica e ritorno elastico.**
+
+- Il beta titanio è una lega di titanio preferita per aste sottili, ponti flessibili e moderne silhouette premium da vista o da sole.
+- Entrambi condividono il MOQ di 300 paia per modello e supportano finiture PVD e incastri senza viti né saldature dove la struttura lo consente.
 
 ### 4. Quando conviene scegliere l'alpacca al posto dell'acciaio inox?
 
-Scegli l'alpacca (nickel silver) quando il design richiede fregi decorativi fusi nitidi e doratura a un costo inferiore rispetto al titanio. L'acciaio inox è adatto a linee pulite e sottili ma non riproduce micro-ornamenti fusi; tieni presente che i componenti in alpacca hanno densità circa 1,9 volte superiore al titanio.
+**Scegli l'alpacca quando la montatura prevede fregi decorativi fusi nitidi e doratura a un costo inferiore rispetto al titanio.**
+
+- L'acciaio inox 316 è adatto a profili puliti e sottili a un livello di costo pratico, ma non riproduce con nitidezza dettagli fusi fini.
+- L'alpacca si lavora bene e trattiene in modo definito la placcatura oro/PVD, sebbene le parti metalliche siano circa 1,9 volte più dense del titanio (≈8,7 vs. ≈4,5 g/cm³).
 
 ### 5. Come incidono materiale e finitura sul costo unitario?
 
-In Kssmi, i riferimenti indicativi di costo seguono complessità di materiale e finitura: il titanio costa circa USD 3,70 in più al paio rispetto all'acciaio inox; l'acetato italiano Mazzucchelli costa circa USD 3–5 in più nei colori standard (e USD 5–10 nei tartaruga) rispetto all'acetato standard; la placcatura a specchio multipassaggio costa circa USD 0,60 al paio per passaggio per 2–3 o più passaggi. Su modelli metallici con fregi fusi l'alpacca riduce il costo rispetto al titanio; il prezzo esatto è confermato in preventivo dopo l'analisi tecnica.
+**Il costo unitario segue grado del materiale, origine della lastra in acetato e numero di passaggi di placcatura, confermati nel preventivo di progetto.**
+
+- Riferimenti indicativi: il titanio costa circa USD 3,70 al paio in più rispetto all'acciaio inox; l'acetato Mazzucchelli costa circa USD 3–5 al paio in più nei colori standard (e USD 5–10 al paio in più nel tartaruga) rispetto all'acetato standard.
+- La placcatura a specchio multipassaggio costa circa USD 0,60 al paio per passaggio su 2–3 o più passaggi, mentre l'alpacca riduce il costo metallico per fregi fusi rispetto al titanio.
 
 ### 6. È possibile realizzare cerniere completamente invisibili dentro aste in acetato?
 
-Cerniere totalmente nascoste a gioco zero sono fisicamente impossibili perché la cerniera necessita di spazio meccanico per ruotare. La soluzione affidabile è una cerniera a molla integrata alloggiata nell'asta in acetato, con sede mostrata sul disegno 2D prima dello stampo; sull'acetato traslucido resta parzialmente visibile.
+**Cerniere totalmente nascoste a gioco zero sono fisicamente impossibili perché la cerniera richiede spazio per ruotare.**
+
+- La soluzione premium praticabile è una cerniera a molla integrata alloggiata nell'asta in acetato, con sede definita sul disegno 2D prima dello stampo.
+- Su aste in acetato traslucido o trasparente, il meccanismo interno della cerniera resta parzialmente visibile.
 
 ### 7. Perché l'acetato italiano influisce sulla divisione colori del primo ordine?
 
-Le montature finite in acetato partono da 300 paia per modello (fino a 3 colori da 100 paia). Tuttavia le lastre italiane Mazzucchelli richiedono un minimo materia prima equivalente a circa 1.000 paia di un modello in un colore, rendendo un primo ordine da 300 paia di fatto monocolore. I produttori cinesi di fascia alta (JIMEI / JINYU) consentono 100 paia per colore.
+**Le lastre italiane Mazzucchelli prevedono un minimo materia prima di circa 1.000 paia di un modello in un colore.**
+
+- Sebbene il MOQ dell'acetato finito sia di 300 paia per modello (fino a 3 colori × 100), un lancio da 300 paia in Mazzucchelli italiano comporta di fatto un solo colore per modello.
+- Le migliori fabbriche cinesi di acetato (JIMEI / JINYU) supportano la suddivisione standard di 100 paia per colore fino a tre colori.
 
 ### 8. Qual è il MOQ per ciascun materiale e i colori delle lenti aggiungono minimi extra?
 
-Acetato, metallo (acciaio inox e alpacca) e titanio partono da 300 paia per modello; fibra di carbonio da 200 paia per modello; il TR-90 richiede almeno 1.200 paia per modello e almeno 600 paia per colore. I minimi delle lenti si sommano: tinte unite standard da 100 paia, sfumate da 150 e specchiate o custom da 300 paia per colore.
+**I MOQ delle montature si applicano per modello e i minimi colore delle lenti si sommano per ogni variante colore.**
+
+- MOQ montature: 300 paia/modello per acetato, metallo e titanio; 200 paia/modello per fibra di carbonio; 1.200 paia/modello per TR-90 (≥600 paia/colore).
+- Minimi colore lenti: 100 paia tinte unite standard, 150 paia sfumate e 300 paia specchiate o colori custom fuori catalogo per colore.
 
 ### 9. Quanto durano campionatura personalizzata e produzione in serie?
 
-I disegni tecnici richiedono 3–10 giorni lavorativi. Un campione completamente custom, inclusi gli eventuali stampi, richiede 60 giorni lavorativi dall'approvazione dei disegni e dal pagamento integrale. La produzione richiede 60 giorni lavorativi dall'approvazione del campione e dal ricevimento dell'acconto del 50%, per tutti i materiali incluso il TR-90.
+**Dall'inizio alla fine, una prima collezione personalizzata richiede in genere cinque o sei mesi più spedizione.**
+
+- I disegni tecnici 2D richiedono 3–10 giorni lavorativi; un campione custom con attrezzature richiede circa 60 giorni lavorativi dopo l'approvazione del disegno e il pagamento integrale.
+- La produzione in serie richiede circa 60 giorni lavorativi dopo l'approvazione del campione e il ricevimento dell'acconto del 50% per tutti i materiali, incluso il TR-90.
 
 ### 10. Una montatura può combinare materiali diversi o essere senza montatura (glasant)?
 
-Sì. Le costruzioni ibride — come frontale in metallo con aste in acetato o TR-90 — sono standard, e le montature glasant a lente forata sono realizzabili in metallo, titanio, acetato e TR-90 (con lenti in nylon consigliate per bordi esposti). Ogni cambio di materiale o struttura genera un modello distinto con proprio MOQ e revisione stampi.
+**Sì — sia le costruzioni ibride sia le montature glasant a lente forata sono supportate su più materiali.**
+
+- Le combinazioni ibride (come frontale in metallo con aste in acetato o TR-90) bilanciano estetica sottile e presa più calda sulle aste.
+- Il glasant è standard in metallo/titanio e realizzabile in acetato/TR-90 (con lenti in nylon consigliate per bordi esposti); ogni cambio di materiale o struttura crea un modello distinto con proprio MOQ.
 
 ### 11. Fornite packaging retail o lenti graduate da vista?
 
-No. Non produciamo né forniamo packaging retail, ma confezioniamo gratuitamente gli occhiali finiti nel packaging inviato dal cliente. Non produciamo lenti graduate; le montature ottiche vengono consegnate con lenti dimostrative neutre.
+**No — non produciamo packaging retail né lenti graduate da vista.**
+
+- Astucci, scatole e panni forniti dal cliente possono essere spediti al nostro stabilimento e confezionati con gli occhiali finiti senza costi aggiuntivi.
+- Le montature da vista vengono spedite con lenti dimostrative pronte per il montaggio presso il tuo ottico locale.
 
 ---
 

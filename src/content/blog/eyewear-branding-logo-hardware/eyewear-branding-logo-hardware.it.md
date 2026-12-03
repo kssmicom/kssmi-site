@@ -18,6 +18,7 @@ tags:
   - private-label-componenti
 seoTitle: "Loghi Occhiali, Anime in Rame e Componenti | Kssmi"
 seoDescription: "Pianifica loghi su occhiali, fregi metallici 3D stampati a olio, anime in rame da 300 pezzi, 18 colori PVD, cerniere, marcature interne e packaging fornito dal cliente."
+seoKeywords: "branding occhiali personalizzato, incisione logo occhiali, componenti occhiali personalizzati, anime in rame personalizzate per occhiali, placcatura PVD occhiali, produttore cerniere per occhiali, branding occhiali private label"
 ---
 
 ## La risposta breve
@@ -81,7 +82,7 @@ Scopri gli esempi sulla pagina [anime interne personalizzate](/it/customization/
 
 ## Cerniere, naselli e 18 colorazioni di rivestimento PVD
 
-**La durata meccanica dipende dall'abbinamento corretto tra cerniere, passaggi di rivestimento e naselli — con 18 colorazioni PVD, specchiatura multipassaggio intorno a USD 0,60 al paio per passaggio e una soglia di circa 3.000 paia/modello se richiedi un marchio internazionale specifico di cerniere.**
+**La durata meccanica dipende dall'abbinamento corretto tra cerniere, passaggi di rivestimento e naselli rispetto al [materiale della montatura](/it/blog/eyewear-frame-materials-comparison/) — con 18 colorazioni PVD, specchiatura multipassaggio intorno a USD 0,60 al paio per passaggio e una soglia di circa 3.000 paia/modello se richiedi un marchio internazionale specifico di cerniere.**
 
 Le collezioni da 300 paia lavorano in piena affidabilità con cerniere di precisione di Shenzhen a **3, 5 o 7 snodi** su [occhiali da sole in metallo](/it/product/metal-sunglasses/) e [titanio](/it/product/titanium-sunglasses/). Solo quando il cliente specifica un **marchio ottico internazionale di cerniere** scatta un minimo separato di circa **3.000 paia per modello**.
 
@@ -112,7 +113,7 @@ Tre accorgimenti pratici:
 - **Confezionamento gratuito in fabbrica:** concordando in anticipo misure, specifiche e date di arrivo, gli occhiali finiti da sole o le [montature da vista](/it/product/optical-frames/) vengono inseriti gratuitamente negli astucci inviati dal cliente prima della spedizione.
 - **Allineamento consegne:** avvia la stampa degli astucci insieme all'approvazione del campione finale per evitare attese a fine linea.
 
-Per i termini generali consulta [FAQ](/it/faq/) e [chi siamo](/it/about-us/).
+Per opzioni di progetto più ampie, MOQ e termini commerciali, consulta la nostra [guida OEM vs ODM per occhiali](/it/blog/oem-vs-odm-eyewear/), le [FAQ](/it/faq/) e [chi siamo](/it/about-us/).
 
 ![Profilo laterale asta scultorea in titanio con finitura PVD canna di fucile](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -120,43 +121,73 @@ Per i termini generali consulta [FAQ](/it/faq/) e [chi siamo](/it/about-us/).
 
 ### 1. Che formato file serve per inserire il logo sul campione?
 
-Invia file vettoriali AI, PDF, EPS o SVG indicando larghezza, altezza e posizionamento esatto (asta esterna, interna, frontale o lente) così da inserirli subito nel disegno 2D.
+**Invia file vettoriali in formato AI, PDF, EPS o SVG con dimensioni e posizionamento esatti.**
+
+- I file vettoriali vengono inseriti direttamente nel disegno tecnico 2D per approvare scala e posizione (asta sinistra, asta destra, frontale o lente) prima di stampi o campioni.
+- Se parti da zero con l'identità del marchio, finalizza prima gli asset vettoriali con un brand designer.
 
 ### 2. Che differenza c'è tra incisione laser e stampaggio idraulico?
 
-Il laser incide linee piane superficiali (neutre o oro/argento/bianco/nero/rosso). Lo stampaggio idraulico a olio è la lavorazione Kssmi per rilievi 3D, ponti e placche fino a dettagli indicativi di ~1 mm verificati su campione reale.
+**L'incisione laser realizza segni piani superficiali, mentre lo stampaggio idraulico (a olio) produce componenti 3D in rilievo.**
+
+- **Incisione laser:** linee e scritte piane pulite, neutre o con riempimento in oro, argento, bianco, nero o rosso.
+- **Stampaggio idraulico a olio:** loghi 3D in rilievo, ponti e placche decorative con dettagli fino a circa 1 mm verificati in revisione tecnica e sul campione fisico.
 
 ### 3. Gli stemmi complessi generati con AI possono essere riprodotti 1:1 sull'asta?
 
-Di norma richiedono un adattamento geometrico: scendendo a 10–20 mm gli spazi troppo stretti si chiudono. Forniamo subito una valutazione di scala e una tavola adattata per approvazione prima degli stampi.
+**Di solito non senza una semplificazione tecnica per la scala dell'occhiale.**
+
+- I motivi disegnati su schermi grandi hanno spesso linee interne fitte che si fondono quando vengono ridotte a un emblema di 10–20 mm.
+- Kssmi fornisce subito una valutazione di scala e prepara un disegno adattato con spaziature aperte per l'approvazione prima degli stampi.
 
 ### 4. Quali sono stampo e MOQ per un'anima interna in rame personalizzata?
 
-Lo stampo esclusivo costa USD 200 (di proprietà del cliente) e ogni motivo ha un MOQ di 300 pezzi (da circa USD 0,35/pz), calcolato separatamente per ogni finitura di rivestimento (oro, oro champagne, argento o gunmetal).
+**Un'anima in rame personalizzata richiede uno stampo dedicato da USD 200 e 300 pezzi (`pcs`) per motivo e per finitura di rivestimento.**
+
+- Lo stampo da USD 200 resta di tua proprietà esclusiva una volta pagato, con prezzo unitario a partire da circa USD 0,35 per pezzo in base alla complessità.
+- Ogni finitura (oro, oro champagne, argento o gunmetal) conta come variante separata con il proprio minimo di 300 pezzi.
 
 ### 5. Quali finiture PVD e specchio sono disponibili sui componenti metallici?
 
-Offriamo 18 colori PVD standard. Le ampie superfici effetto specchio richiedono normalmente 2–3 passaggi di rivestimento fatturati intorno a USD 0,60 al paio per passaggio, confermati in preventivo con MOQ dedicato.
+**Offriamo 18 opzioni cromatiche PVD standard, inclusi oro, oro rosa, argento/cromo e gunmetal.**
+
+- Le superfici ampie effetto specchio richiedono rivestimento multipassaggio (in genere 2–3 passaggi, talvolta di più, quotati separatamente intorno a USD 0,60 al paio per passaggio).
+- Le finiture specchio multipassaggio comportano MOQ più elevati e tempi di lavorazione maggiori rispetto alle finiture standard.
 
 ### 6. Quando scegliere cerniere standard di Shenzhen rispetto a un marchio internazionale?
 
-Le cerniere di Shenzhen a 3, 5 e 7 snodi si abbinano senza sovrapprezzi agli ordini da 300 paia. Specificare un marchio ottico internazionale richiede circa 3.000 paia per singolo modello.
+**Usa cerniere di Shenzhen a 3, 5 o 7 snodi per lanci standard da 300 paia; specifica un marchio internazionale solo su volumi elevati.**
+
+- Le cerniere standard di Shenzhen si integrano senza sovrapprezzi con il MOQ di 300 paia garantendo tenuta e durata comparabili.
+- Richiedere un marchio ottico internazionale specifico comporta un minimo indipendente di circa 3.000 paia per modello, non frazionabile su più stili.
 
 ### 7. È possibile incidere numeri progressivi o marcature normative all'interno delle aste?
 
-Sì: numeri modello, codici colore, testi normativi forniti dal cliente e seriali limitati come `No. 001` su una o entrambe le aste.
+**Sì: codici modello, riferimenti colore, testi normativi forniti dal cliente e seriali limitati possono essere marcati all'interno delle aste.**
+
+- Seriali brevi come `No. 001` risultano più nitidi sulle pareti sottili dell'asta rispetto a stringhe lunghe come `No. 001 of 300`.
+- Fornisci i testi normativi o di certificazione esatti prima della firma finale del disegno 2D.
 
 ### 8. Possiamo avviare la produzione mentre il marchio è ancora in attesa di registrazione?
 
-Per loghi superficiali compatibili (incisione laser o stampa), sì: previo accordo su tempi e modalità, la marcatura viene eseguita nella fase finale. Componenti integrati come anime in rame o placche 3D vanno invece definiti prima di produrre.
+**Sì per loghi superficiali compatibili; no per componenti stampati o integrati.**
+
+- Marcature superficiali come incisione laser o stampa possono essere programmate nella fase finale previa intesa su tempi e requisiti.
+- Anime in rame su misura, placche incassate ed emblemi 3D scolpiti devono essere definiti prima dell'avvio produttivo.
 
 ### 9. Kssmi fornisce scatole, astucci o panni brandizzati?
 
-No: non produciamo né forniamo packaging retail. Il cliente li acquista presso uno specialista e ce li invia per il confezionamento gratuito prima della spedizione.
+**No: non produciamo, forniamo né rivendiamo packaging retail su misura.**
+
+- Ordina astucci, scatole, panni e carte di garanzia direttamente presso un fornitore specializzato e spediscili alla nostra fabbrica di Shenzhen.
+- Concordate in anticipo specifiche e date di arrivo, confezioniamo gratuitamente gli occhiali finiti nel tuo packaging prima della spedizione.
 
 ### 10. L'aggiunta del logo su un modello a catalogo comporta costi di stampo?
 
-Logo stampato o laser e colori standard non richiedono stampi montatura; l'aggiunta di placche 3D, anime in rame su misura o modifiche geometriche comporta attrezzature dedicate confermate in preventivo.
+**Loghi superficiali e colori standard evitano stampi montatura; l'hardware 3D su misura richiede attrezzature dedicate.**
+
+- Loghi stampati, incisione laser sull'asta e finiture standard mantengono la forma a catalogo senza costi di stampo montatura.
+- L'aggiunta di placche 3D in rilievo, anime in rame personalizzate, geometrie d'asta modificate o nuovi frontali comporta costi di attrezzatura confermati in preventivo prima del pagamento.
 
 ---
 

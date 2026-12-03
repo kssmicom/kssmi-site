@@ -18,6 +18,7 @@ tags:
   - individuelle-Brillenentwicklung
 seoTitle: "OEM- vs. ODM-Brillen: Was ist der Unterschied? | Kssmi"
 seoDescription: "OEM vs. ODM bei Brillen: Wer die Fassung entwirft, wem das Werkzeug gehört, wie hoch die Mindestbestellmenge wirklich ist und warum die Mustergebühr nicht dem Serienpreis entspricht."
+seoKeywords: "oem vs odm brillen, individueller brillenhersteller, odm sonnenbrillen fabrik, private label brillenherstellung, individuelle brillenentwicklung, oem sonnenbrillen hersteller, brillen fertigungswege"
 ---
 
 ## Die kurze Antwort
@@ -65,11 +66,9 @@ Deshalb können zwei Projekte, die beide als „OEM“ bezeichnet werden, preisl
 
 **Bei OEM liegt die Aufgabe der Fabrik in der Fertigung, nicht im Design.** Sie liefern das freigegebene Design; wir kümmern uns um Materialien, Werkzeuge, Montage, Qualitätskontrolle und Verpackung.
 
-Eine belastbare OEM-Spezifikation umfasst Fassungsmaße und Passform, Material und Farbe, Glasmaterial und -funktion, Logo-Grafik und Platzierung, Scharniere und Metallteile sowie Stückzahlen je Modell und Farbe. Ist die Spezifikation unvollständig, müssen Lücken über Musterrunden geschlossen werden – was deutlich mehr Kalenderzeit kostet als eine Klärung auf dem Papier.
+Eine belastbare OEM-Spezifikation umfasst Fassungsmaße und Passform, Material und Farbe, Glasmaterial und -funktion, [Logo-Grafik und Platzierung, Scharniere und Metallteile](/de/blog/eyewear-branding-logo-hardware/) sowie Stückzahlen je Modell und Farbe. Ist die Spezifikation unvollständig, müssen Lücken über Musterrunden geschlossen werden – was deutlich mehr Kalenderzeit kostet als eine Klärung auf dem Papier.
 
-Der Ablauf lautet: technische Prüfung und Angebot, danach 2D-Abstimmung mit bis zu drei Korrekturschleifen, anschließend Werkzeugbau sofern erforderlich, dann ein physisches Muster und nach Musterfreigabe die Serienproduktion.
-
-Bei einem vollständig individuellen Projekt auf Basis Ihres Designs gehen 2D-Zeichnungen, Renderings und Fertigungszeichnungen nach Begleichung der jeweiligen Entwicklungskosten in Ihr Eigentum über und werden für keinen anderen Kunden verwendet. Vollständig bezahlte Werkzeuge gehören ebenfalls Ihnen und werden ausschließlich für Ihr bestätigtes Projekt eingesetzt.
+Der Ablauf lautet: technische Prüfung und Angebot, danach 2D-Abstimmung mit bis zu drei Korrekturschleifen, anschließend Werkzeugbau sofern erforderlich, dann ein physisches Muster und nach Musterfreigabe die Serienproduktion. Die Eigentumsregeln für individuelle Zeichnungen und bezahlte Werkzeuge sind im Abschnitt zum Eigentum weiter unten beschrieben.
 
 ## ODM in der Praxis
 
@@ -78,15 +77,15 @@ Bei einem vollständig individuellen Projekt auf Basis Ihres Designs gehen 2D-Ze
 Ein Briefing, das direkt zu einer brauchbaren ersten Zeichnung führt, deckt sechs Punkte ab:
 
 1. Fassungstyp – Sonnenbrille, Korrektionsbrille, randlos, Sportbrille oder Hybrid.
-2. Materialrichtung – Acetat, Titan, Metall, Carbonfaser oder TR-90.
-3. Glasanforderungen – Filterkategorie, Tönung, Polarisation, selbsttönend (photochrom) oder Blaulichtfilter.
+2. [Materialrichtung](/de/blog/eyewear-frame-materials-comparison/) – Acetat, Titan, Metall, Carbonfaser oder TR-90.
+3. [Glasanforderungen](/de/blog/eyewear-lens-materials-comparison/) – Filterkategorie, Tönung, Polarisation, selbsttönend (photochrom) oder Blaulichtfilter.
 4. Zielmarkt und Verkaufspreis – diese bestimmen Material- und Beschlagwahl stärker als alles andere.
 5. Branding – Logo-Grafik, Veredelungsverfahren und Platzierung.
 6. Stückzahl je Modell und geplanter Launch-Termin.
 
 ODM durchläuft dieselben Meilensteine wie OEM: eine technische 2D-Zeichnung in 3–10 Werktagen, bis zu drei Revisionsrunden, Ihre schriftliche Freigabe, anschließend Werkzeugbau und physisches Muster, danach Serienfertigung.
 
-Zwei Grenzen sind entscheidend. Referenzbilder geben die Richtung für ein eigenständiges Design vor; sie sind keine Lizenz zum Kopieren der Fassung einer anderen Marke, und wir bitten Sie, ausschließlich Designs und Logos bereitzustellen, an denen Sie Nutzungsrechte halten. Zudem entscheidet die Designherkunft nicht über das Eigentum: Bei Sonderentwicklungen auf Basis Ihres Briefings gehören die Zeichnungen nach Zahlung der Entwicklungskosten Ihnen.
+Referenzbilder geben die Richtung für ein eigenständiges Design vor; sie sind keine Lizenz zum Kopieren der Fassung einer anderen Marke, und wir bitten Sie, ausschließlich Designs und Logos bereitzustellen, an denen Sie Nutzungsrechte halten. Selbst wenn unser Team die 2D-Zeichnung nach Ihrem Briefing erstellt, gehören individuelle Zeichnungen nach Zahlung der Entwicklungskosten Ihnen.
 
 ## Katalogbasiertes Private Label
 
@@ -116,27 +115,23 @@ Regeln, die man besser vorab kennt als später:
 - **Vorhandene Werkzeuge setzen das MOQ nicht außer Kraft.** Die Nutzung einer Katalogkonstruktion spart das Werkzeug, nicht die Stückzahl.
 - **Muster dienen der Bewertung, nicht der Kleinserienversorgung.** Sie bereiten einen Produktionsauftrag vor und sind kein Weg, 20 oder 50 Paare zu beziehen.
 
-Ein Materialdetail verändert die Farbplanung. Acetatplatten von Mazzucchelli unterliegen einer deutlich höheren Rohmaterial-Mindestmenge – genug Material für rund 1.000 Paare eines Modells in einer Farbe –, sodass eine Erstbestellung in italienischem Acetat faktisch auf eine Farbe pro Modell hinausläuft. Mit Acetat von JIMEI oder JINYU funktioniert die Aufteilung auf drei Farben ab 100 Paaren pro Farbe.
+Ein Materialdetail verändert die Farbplanung. Acetatplatten von Mazzucchelli unterliegen einer deutlich höheren Rohmaterial-Mindestmenge – genug Material für rund 1.000 Paare eines Modells in einer Farbe –, sodass eine Erstbestellung in italienischem Acetat faktisch auf eine Farbe pro Modell hinausläuft. Mit Acetat von JIMEI oder JINYU funktioniert die Aufteilung auf drei Farben ab 100 Paaren pro Farbe. Alle Details finden Sie im [Leitfaden zu den Mindestbestellmengen (MOQ)](/de/faq/custom-eyewear-moq/).
 
 ![Acetatbrillen-MOQ und Produktionsaufteilung in drei Farben](/media/blogs/oem-vs-odm-eyewear/moq-colour-split.webp)
 
-## Die Mustergebühr ist nicht der Preis Ihrer Bestellung
+## Mustergebühren, Zahlungsbedingungen und Rückerstattung
 
-Das ist das häufigste Missverständnis, das wir sehen. Ein individuelles Muster ist keine Mini-Serienfertigung. Eine einzige Fassung trägt Konstruktionsarbeit, Werkzeugbereitstellung, Materialbeschaffung, Sonderkomponenten und manuelle Einzelschritte, die sich sonst auf Hunderte von Paaren verteilen – deshalb liegt die Mustergebühr deutlich über dem Serien-Stückpreis.
-
-Anrechenbare Muster-, Entwicklungs-, Werkzeug- und 2D-Gebühren werden auf Serienzahlungen gutgeschrieben, sobald dasselbe Design innerhalb von 12 Monaten kumulativ 1.000 Paare erreicht; Frachtkosten sind ausgenommen. Für TR-90-Spritzgusskonstruktionen gilt ein eigener, höherer Schwellenwert, der im Angebot ausgewiesen wird. Wenn ein erstes Angebot pro Paar hoch wirkt, trennen Sie einmalige Positionen von laufenden Stückkosten – für das Volumen zählt allein der laufende Preis.
-
-## Was Sie zahlen und was zurückfließt
+**Ein individuelles Muster ist keine Mini-Serienfertigung – eine einzige Fassung bündelt Designarbeit, Werkzeugbereitstellung, Materialbeschaffung, Sonderkomponenten und manuelle Einzelschritte, sodass die Mustergebühr deutlich über dem Serien-Stückpreis liegt.** Wenn ein erstes Angebot pro Paar hoch wirkt, trennen Sie einmalige Positionen vom laufenden Stückpreis.
 
 Muster-, Entwicklungs- und Werkzeugkosten werden vor Beginn der jeweiligen Phase vollständig bezahlt; die Fabrik finanziert keine Entwicklungskosten gegen einen späteren Auftrag vor. Die Serienproduktion erfordert eine Anzahlung von 50 % per T/T nach Musterfreigabe, der Restbetrag ist vor Versand fällig. Zahlungen erfolgen in USD per Banküberweisung, Stückpreise gelten standardmäßig EXW, und der Versand erfolgt per DHL oder über Ihren benannten Spediteur, wobei Fracht, Zölle und Steuern separat ausgewiesen werden.
 
-Drei Regelungen verringern das Risiko, in eine Entwicklung zu investieren, die nicht weitergeführt wird:
+Drei Regelungen verringern das Risiko, in Entwicklung zu investieren, bevor Sie sich auf Stückzahlen festlegen:
 
-- **Gebührengutschrift.** Wie oben beschrieben: Anrechenbare Gebühren werden gutgeschrieben, sobald dasselbe Design innerhalb von 12 Monaten 1.000 Paare erreicht, Fracht ausgenommen. TR-90 unterliegt einem eigenen Schwellenwert.
-- **Abbruch vor Werkzeugbau.** Wenn Sie die 2D-Zeichnungen prüfen und das Projekt vor Beginn des Werkzeugbaus stoppen, werden die Kosten der bereits geleisteten 2D-Designarbeit einbehalten und der Restbetrag innerhalb von 10 Werktagen abzüglich 0,5 % Überweisungsgebühr auf das ursprüngliche Zahlungskonto erstattet. Die fertiggestellten 2D-Zeichnungen bleiben Ihr Eigentum.
-- **Werkzeugeigentum.** Vom Kunden bezahlte Formen und Werkzeuge gehören dem Kunden. Sie verbleiben normalerweise zur Produktion in unserem Werk, werden niemals für andere Kunden eingesetzt und können auf Wunsch herausgegeben werden, sobald alle fälligen Beträge beglichen sind. Nachbestellungen desselben Designs verursachen keine neuen Werkzeugkosten, solange das Werkzeug einsatzfähig bleibt.
+- **Gebührengutschrift.** Anrechenbare Muster-, Entwicklungs-, Werkzeug- und 2D-Gebühren werden auf Serienzahlungen gutgeschrieben, sobald dasselbe Design innerhalb von 12 Monaten kumulativ 1.000 Paare erreicht, Frachtkosten ausgenommen. Bei TR-90-Spritzgusskonstruktionen werden Werkzeug- und Mustergebühren gutgeschrieben, sobald dasselbe Modell innerhalb von 24 Monaten kumulativ 30.000 Paare erreicht (ohne Fracht und Steuern), wie im Angebot angegeben.
+- **Abbruch vor Werkzeugbau.** Wenn Sie vor Beginn des Werkzeugbaus abbrechen – nach Prüfung und Freigabe der 2D-Zeichnungen –, werden USD 200 für die abgeschlossene 2D-Arbeit einbehalten und der Restbetrag innerhalb von 10 Werktagen abzüglich 0,5 % Überweisungsgebühr auf das ursprüngliche Zahlungskonto erstattet. Die fertiggestellten 2D-Zeichnungen bleiben Ihr Eigentum.
+- **Keine Erstattung nach Beginn des Werkzeugbaus.** Sobald der Werkzeugbau beginnt, wird die Form für Ihr Design gefräst und eine Erstattung ist ausgeschlossen; bezahlte Werkzeuge bleiben jedoch gemäß den folgenden Eigentumsregeln Ihr Eigentum.
 
-Sobald der Werkzeugbau beginnt, wird die Form für Ihr Design gefräst und eine Erstattung ist ausgeschlossen.
+Siehe die vollständigen [Bedingungen zu Muster- und Entwicklungsgebühren](/de/faq/oem-sample-development-fees/).
 
 ## Zeitplan und ab wann die Uhr läuft
 
@@ -148,7 +143,7 @@ Sobald der Werkzeugbau beginnt, wird die Form für Ihr Design gefräst und eine 
 | Werkzeugbau und vollständig individuelles Muster | 60 Werktage | Zeichnung freigegeben und zugehörige Gebühren vollständig bezahlt |
 | Serienproduktion | 60 Werktage | Muster freigegeben und 50 % Anzahlung eingegangen |
 
-Planen Sie rückwärts von Ihrem Launch-Termin. Eine erste vollständig maßgeschneiderte Kollektion dauert von Anfang bis Ende realistischerweise rund fünf bis sechs Monate inklusive Designfreigabe, Musterabnahme und Produktion. Ist Ihr Zeitfenster enger, bietet ein katalogbasiertes Projekt oder die Anpassung einer bestehenden Konstruktion die realistische Alternative.
+Planen Sie rückwärts von Ihrem Launch-Termin. Eine erste vollständig maßgeschneiderte Kollektion dauert von Anfang bis Ende realistischerweise rund fünf bis sechs Monate inklusive Designfreigabe, Musterabnahme und Produktion. Ist Ihr Zeitfenster enger, bietet ein katalogbasiertes Projekt oder die Anpassung einer bestehenden Konstruktion die realistische Alternative. Siehe [OEM-/ODM-Produktionsdurchlaufzeiten](/de/faq/oem-odm-production-lead-times/).
 
 ![Handwerkliche Werkzeugentwicklung und Zeitplan für Brillen-Musterbau](/media/blogs/oem-vs-odm-eyewear/tooling-sampling-timeline.webp)
 
@@ -156,13 +151,13 @@ Planen Sie rückwärts von Ihrem Launch-Termin. Eine erste vollständig maßgesc
 
 Das Eigentum folgt der Bezahlung und unterscheidet sich je nach Weg:
 
-- **Zeichnungen.** Bei einem vollständig individuellen Projekt auf Grundlage Ihres Designs gehören die 2D-Zeichnungen, Renderings und Fertigungszeichnungen Ihnen und werden nicht für andere Kunden weiterverwendet.
-- **Werkzeuge.** Vollständig bezahlte Werkzeuge gehören Ihnen, sind für Ihr bestätigtes Design reserviert und werden für die Fertigung in unserem Werk gelagert, sofern Sie keine Herausgabe wünschen.
+- **Zeichnungen und CAD.** Bei einem vollständig individuellen Projekt auf Grundlage Ihres Designs gehören die 2D-Zeichnungen, Renderings und Fertigungszeichnungen Ihnen, sobald die zugehörigen Entwicklungskosten bezahlt sind, und werden nicht für andere Kunden weiterverwendet; 3D-/CAD-Dateien sind separate, kostenpflichtige Leistungen, die nur bei ausdrücklicher Vereinbarung erstellt werden.
+- **Werkzeuge.** Vollständig bezahlte Werkzeuge gehören Ihnen, sind ausschließlich für Ihr bestätigtes Projekt reserviert und verbleiben normalerweise zur Fertigung in unserem Werk (bei Nachbestellungen fällt keine neue Werkzeuggebühr an, solange die Form ohne neue Sonderteile nutzbar bleibt). Sobald alle fälligen Beträge beglichen sind, können bezahlte Werkzeuge auf Ihre Transportkosten herausgegeben werden.
 - **Katalogmodelle und Know-how.** Diese verbleiben bei Kssmi – weshalb ein katalogbasiertes Private-Label-Projekt nicht exklusiv sein kann.
 - **NDA.** Wir prüfen und unterzeichnen gern Ihren NDA oder stellen auf Wunsch unseren gegenseitigen NDA bereit, bevor vertrauliche Designs geteilt werden.
 - **Kundenvertraulichkeit.** Wir bestätigen oder nennen nicht, für welche Marken wir produzieren.
 
-Wenn Exklusivität entscheidend ist, führt der Weg über ein individuelles Design mit bezahltem Werkzeug: Die Form wird ausschließlich für Ihr Projekt genutzt. Eine Katalogform mit Ihrem Logo lässt sich nicht exklusiv sperren.
+Wenn Exklusivität entscheidend ist, führt der Weg über ein individuelles Design mit bezahltem Werkzeug: Die Form wird ausschließlich für Ihr Projekt genutzt. Eine Katalogform mit Ihrem Logo lässt sich nicht exklusiv sperren. Siehe die [Bedingungen zu NDA und Werkzeugeigentum](/de/faq/eyewear-nda-and-tooling-ownership/).
 
 ## Was wir nicht tun
 
@@ -190,43 +185,73 @@ Wir kalkulieren kein Projekt, bevor wir das Design oder die Referenz gesehen hab
 
 ### 1. Was ist der Unterschied zwischen OEM, ODM und Private Label?
 
-OEM bedeutet, dass wir nach Ihrem bestätigten Design fertigen. ODM bedeutet, dass wir das Design anhand Ihrer Vorgaben entwickeln. Private Label beschreibt, wessen Marke auf dem Produkt steht, und kann sowohl für katalogbasierte als auch für individuelle Projekte gelten.
+**OEM und ODM sind Designwege; Private Label ist eine Markenebene.**
+
+- **OEM:** Wir fertigen nach Ihrem bestätigten Design oder Ihrer technischen Spezifikation.
+- **ODM:** Wir entwickeln das Design aus Ihrer Skizze, Ihrem Foto oder Konzept, während Private Label Ihre Marke auf einer Katalog- oder Sonderfassung platziert.
 
 ### 2. Ist OEM oder ODM für eine neue Brillenmarke besser?
 
-Das hängt davon ab, was Sie heute bereitstellen können. Mit einem Konzept ohne fertige Konstruktion ist ODM der kürzere Weg, da unser Team die Zeichnung erstellt. Mit einer fertigen Spezifikation vermeiden Sie bei OEM, Designarbeit doppelt zu bezahlen. Liegt keines von beiden vor, starten Sie mit Katalogreferenzen und prüfen Muster.
+**Entscheiden Sie danach, welche Designunterlagen Sie heute senden können.**
+
+- **ODM** passt zu einem Konzept oder Referenzfoto, da unser Engineering-Team die 2D-Zeichnung erstellt; **OEM** passt zu einer fertigen Spezifikation, ohne Designarbeit doppelt zu bezahlen.
+- Liegt keines von beiden vor, prüfen Sie zunächst Katalog-Referenzmuster, bevor Sie über Anpassungen entscheiden.
 
 ### 3. Wie hoch ist die Mindestbestellmenge?
 
-Die meisten individuellen Modelle aus Acetat, Metall und Titan starten bei 300 Paaren pro Modell, üblicherweise aufgeteilt in bis zu drei Farbvarianten à 100 Paare. Carbonfaser beginnt bei 200 Paaren pro Modell. TR-90 erfordert 1.200 Paare pro Modell bei mindestens 600 Paaren pro Farbe. Das Minimum gilt pro Modell, nicht pro Bestellung.
+**Die meisten individuellen Modelle aus Acetat, Metall und Titan starten bei 300 Paaren pro Modell.**
+
+- **Fassungs-MOQs:** 300 Paare/Modell für Acetat, Metall und Titan (bis zu 3 Farbvarianten × 100); 200 für Carbonfaser; 1.200 für TR-90 (mindestens 600 Paare pro Farbe).
+- **Modellregel:** Mindestmengen gelten pro Modell, nicht pro Bestellung, und lassen sich nicht modellübergreifend bündeln.
 
 ### 4. Kann ich das Minimum auf mehrere Modelle oder Farben aufteilen?
 
-Auf Farben desselben Modells ja: 300 Paare können drei Farbvarianten à 100 Stück sein. Auf verschiedene Modelle nein. Jedes Modell hat seine eigene Entwicklung und Produktionsrüstung, und eine Teilcharge wird nicht vorab produziert, um später ergänzt zu werden.
+**Auf Farben desselben Modells ja; auf verschiedene Modelle nein.**
+
+- Ein Standardmodell mit 300 Paaren lässt sich in bis zu drei Farbvarianten à 100 Paare aufteilen (außer bei italienischen Mazzucchelli-Platten, die faktisch eine Farbe pro 300er-Charge erfordern).
+- Jedes Modell hat sein eigenes Werkzeug und seine eigene Produktionsrüstung, und erste Teilchargen werden nicht vorab gefertigt, um später ergänzt zu werden.
 
 ### 5. Ist die Mustergebühr der Preis für meine Bestellung?
 
-Nein. Ein individuelles Muster bündelt einmalige Design-, Werkzeug- und Rüstkosten in einer einzelnen Fassung und liegt daher über dem Serien-Stückpreis. Anrechenbare Gebühren werden auf Serienzahlungen gutgeschrieben, sobald dasselbe Design innerhalb von 12 Monaten 1.000 Paare erreicht, Fracht ausgenommen; für TR-90 gilt ein eigener Schwellenwert.
+**Nein – ein Muster bündelt einmalige Design-, Werkzeug- und Rüstkosten in einer einzigen Fassung.**
+
+- Mustergebühren liegen immer über dem Serien-Stückpreis, da einmalige Rüstkosten nicht auf Hunderte Paare verteilt werden.
+- Anrechenbare Gebühren werden ab 1.000 kumulierten Paaren innerhalb von 12 Monaten auf Serienzahlungen gutgeschrieben (30.000 Paare innerhalb von 24 Monaten für TR-90), ohne Fracht und TR-90-Steuern.
 
 ### 6. Brauche ich CAD-Dateien oder einen Designer zum Starten?
 
-Nein. Eine Skizze, ein Produktfoto, ein Referenzbild oder ein KI-Konzept reicht für die technische Prüfung aus. Unser Team erstellt die technische 2D-Zeichnung zur Freigabe.
+**Nein – eine Skizze, ein Produktfoto, ein Referenzbild oder ein KI-Konzept genügt.**
+
+- Unser Engineering-Team prüft Ihr Briefing und erstellt die technische 2D-Zeichnung in 3–10 Werktagen zur schriftlichen Freigabe.
+- 3D-/CAD-Dateien werden nur als separate, kostenpflichtige Leistungen erstellt, wenn dies ausdrücklich vereinbart wird.
 
 ### 7. Wem gehören Form und Zeichnungen?
 
-Bei einem vollständig individuellen Projekt auf Basis Ihres Designs gehören die Zeichnungen nach Zahlung der Entwicklungskosten Ihnen, und vollständig bezahlte Werkzeuge sind Ihr Eigentum und für Ihr Projekt reserviert. Katalogmodelle und Fertigungs-Know-how verbleiben bei Kssmi.
+**Individuelle 2D-Zeichnungen und vollständig bezahlte Werkzeuge gehören Ihnen; Katalogmodelle verbleiben bei Kssmi.**
+
+- Sobald Entwicklungskosten bezahlt sind, gehören 2D-Zeichnungen, Renderings und Fertigungszeichnungen Ihnen und werden nie für andere Käufer wiederverwendet.
+- Bezahlte Werkzeuge sind exklusiv für Ihr Projekt bestimmt und können nach Begleichung aller fälligen Beträge herausgegeben werden (Transport auf Ihre Kosten).
 
 ### 8. Kann ich ein exklusives Design erhalten?
 
-Ja, über ein individuelles Design mit bezahltem Werkzeug: Die Form wird ausschließlich für Ihr Projekt verwendet. Eine im Private Label genutzte Katalogkonstruktion bleibt anderen Einkäufern zugänglich und kann nicht exklusiv vergeben werden.
+**Ja, durch ein individuelles Design mit schriftlich bestätigtem, bezahltem Werkzeug.**
+
+- Individuelle Formen sind ausschließlich für Ihr Projekt reserviert und werden niemals für andere Kunden eingesetzt.
+- Eine Katalogform mit Ihrem Logo kann nicht exklusiv gesperrt werden und bleibt anderen Einkäufern zugänglich.
 
 ### 9. Verkaufen Sie fertige Lagerware?
 
-Nein. Katalogmodelle sind Referenzen und Bewertungsmuster; jedes gefertigte Paar entsteht im Auftrag einer Marke. Lagermuster dienen der Qualitätsprüfung und führen zu einem Produktionsauftrag.
+**Nein – jedes Serienpaar wird auf Bestellung für eine Marke gefertigt.**
+
+- Katalogmodelle dienen ausschließlich als Designreferenzen und nicht als Großhandelslager.
+- Bewertungsmuster ab Lager benötigen 2–5 Werktage (oder ~10 Werktage mit Standardlogo zu US$15/Modell) zur Qualitätsprüfung vor der Serienproduktion.
 
 ### 10. Können Sie Verkaufsverpackungen oder Korrektionsgläser liefern?
 
-Nein. Wir fertigen und liefern weder Verkaufsverpackungen noch Korrektionsgläser mit Sehstärke. Korrektionsfassungen werden mit Demonstrationsgläsern ausgeliefert.
+**Nein – wir fertigen weder Verkaufsverpackungen noch Korrektionsgläser mit Sehstärke.**
+
+- Sie können Etuis, Boxen und Tücher bei einem Fachlieferanten bestellen und uns zusenden, damit wir sie kostenlos mit den fertigen Brillen verpacken.
+- Korrektionsfassungen werden mit Demonstrationsgläsern für die Verglasung beim Optiker vor Ort ausgeliefert.
 ---
 
 ## Zusammenfassung

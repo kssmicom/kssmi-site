@@ -18,6 +18,7 @@ tags:
   - fabricacao-oculos-sob-medida
 seoTitle: "Lentes TAC vs CR-39 vs Nylon e PC: Guia Técnico | Kssmi"
 seoDescription: "Compare lentes solares TAC, CR-39, nylon, policarbonato e Trivex por nitidez óptica, resistência sem aro, revestimentos, MOQs por cor, lapidação de borda e testes laboratoriais."
+seoKeywords: "materiais de lentes para óculos, lentes TAC vs CR-39, lentes de nylon vs policarbonato, fabricante de lentes solares polarizadas, revestimentos personalizados para lentes solares, lentes solares de nylon sem aro, especificações de lentes para óculos de sol OEM"
 ---
 
 ## A resposta curta
@@ -113,11 +114,11 @@ Explore as [opções filtro de luz azul](/pt/customization/lenses/blue-blocking/
 
 ![Revestimento metálico uniforme de cobertura total em amostra de lente solar curva](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Veja os 122 padrões na página de [opções de lentes](/pt/customization/lenses/) e personalizações em [customização](/pt/customization/).
+Veja os 122 padrões na página de [opções de lentes](/pt/customization/lenses/), confira as [opções de logotipo e ferragens de haste](/pt/blog/eyewear-branding-logo-hardware/) e explore personalizações em [customização](/pt/customization/).
 
 ## Como escolher a lente ideal para sua coleção
 
-Alinhe substrato e acabamento ao tipo de armação, clima e volume de pedido:
+Alinhe substrato e acabamento à [construção da armação](/pt/blog/eyewear-frame-materials-comparison/), clima e volume de pedido:
 
 - **Armações sem aro ou borda exposta:** escolha **nylon (PA)** ou **policarbonato (PC)**. Evite **CR-39** e **TAC**, sujeitos a trincas nos furos ou delaminação.
 - **Climas quentes e úmidos:** evite laminados polarizados **TAC** para uso prolongado; adote **nylon polarizado** ou **PC polarizado**.
@@ -158,47 +159,80 @@ A Kssmi não usa laudos de outros modelos como certificados genéricos de fábri
 
 ### 1. Qual material de lente funciona melhor para óculos de sol sem aro?
 
-Escolha nylon (PA) ou policarbonato (PC) para modelos parafusados sem aro e meio-aro com fio. CR-39 e filmes TAC tendem a trincar ao redor de furos ou delaminar nas bordas expostas.
+**Escolha nylon (PA) ou policarbonato (PC) para óculos sem aro perfurados e modelos meio-aro com fio de nylon.**
+
+- O nylon oferece alta nitidez (Abbe ~52) e resistência a trincas por tensão ao redor dos furos e canais do fio; o PC garante durabilidade esportiva resistente a impactos.
+- Evite CR-39 e películas TAC em construções sem aro, pois a furação trinca o CR-39 e as bordas expostas favorecem a delaminação por umidade no TAC.
 
 ### 2. Qual a diferença entre lentes TAC polarizadas, PC e nylon?
 
-TAC polarizado é um filme laminado multicamada restrito a aro fechado e menos indicado para climas muito quentes. PC é injetado ou termoformado para alto impacto e máscaras curvas. Nylon oferece peso mínimo, alta clareza e firmeza em furações para luxo e sem aro.
+**O TAC é um filme polarizado laminado para linhas econômicas de aro fechado, o PC é plástico injetado/termoformado anti-impacto e o nylon equilibra leveza óptica e resistência à furação.**
+
+- O TAC polarizado restringe-se a armações de aro fechado e não é recomendado para climas muito quentes e úmidos onde o calor prolongado estressa os adesivos.
+- O PC atende escudos esportivos termoformados profundos; o nylon combina com solares de luxo, titânio, fibra de carbono e armações sem aro.
 
 ### 3. Qual material oferece a maior clareza óptica?
 
-O CR-39 é a referência com número Abbe em torno de 58, enquanto o nylon (PA) também entrega alta clareza (Abbe ~52) com peso menor. A nitidez final depende ainda da curvatura, camadas e tensões de montagem confirmadas na amostra aprovada.
+**O CR-39 é a referência em clareza óptica (Abbe ~58), seguido de perto pelo nylon (Abbe ~52) com menor peso.**
+
+- A nitidez visual final também depende da curva base, do pacote de revestimentos, do histórico térmico e da tensão de montagem.
+- A Kssmi verifica a frente de onda óptica e o estado de tensão na amostra física aprovada em vez de presumir pelo nome da resina.
 
 ### 4. Quais MOQs valem para cores de lente e eles somam ao mínimo da armação?
 
-Sim: somam-se ao MOQ da armação por cor. Cores sólidas de catálogo começam em 100 pares/cor, degradês em 150 pares/cor (~USD 0,60 a mais por par) e espelhados ou cores custom fora do catálogo em 300 pares/cor, inclusive em pedidos de 300 pares com 3 cores.
+**Sim: os mínimos por cor de lente aplicam-se por cor diretamente sobre os MOQs da armação, sem opção de taxa extra abaixo do mínimo.**
+
+- Cores sólidas padrão de catálogo partem de 100 pares/cor, degradês de catálogo de 150 pares/cor (~USD 0,60 a mais por par que a cor sólida) e espelhadas (Revo) ou cores customizadas fora de catálogo de 300 pares/cor.
+- Especificar uma variante espelhada exige 300 pares dessa cor de lente mesmo em um pedido de armação de 300 pares / 3 cores.
 
 ### 5. Tonalidade escura ou espelhamento forte garantem UV400 ou CAT.3?
 
-Não. Escurecimento visível (VLT / CAT), espelhamento, polarização e UV400 são propriedades independentes. Uma lente clara formulada pode ter UV400, enquanto um espelhado forte pode não atingir CAT.3 nem proteção UV sem teste na peça final.
+**Não: escurecimento VLT (CAT 0–4), refletividade espelhada, polarização e filtragem UV400 são propriedades ópticas independentes.**
+
+- Uma lente clara ou levemente tingida pode atingir UV400 se formulada para absorção UV, enquanto uma lente escura ou muito espelhada não garante CAT.3 nem proteção UV.
+- Cada métrica óptica deve ser confirmada na lente final testada em vez de avaliada a olho nu.
 
 ### 6. Verniz rígido (HC) e antirreflexo interno (AR) vêm inclusos por padrão?
 
-Não: HC e AR devem ser solicitados expressamente na cotação. Para solares premium, UV400 + HC é a base usual, somando AR na face interna em bases planas 2 ou espelhos escuros contra reflexos traseiros.
+**Não: revestimento duro (HC) e antirreflexo interno (AR) não vêm incluídos por padrão e devem ser informados explicitamente na sua RFQ.**
+
+- UV400 combinado com Hard Coating (HC) é uma base comum para óculos de sol premium equilibrados.
+- Lentes fashion planas 2-base e lentes espelhadas escuras beneficiam-se de AR na face interna para eliminar reflexos de retorno para o olho.
 
 ### 7. Como especificar lentes para máscaras esportivas inteiriças?
 
-Especifique policarbonato (PC) termoformado ou graus adequados de nylon e informe no desenho comprimento de arco e largura de corda. A Kssmi termoforma até base 7 / 151° com espelhamento integral uniforme do centro às bordas.
+**Especifique policarbonato (PC) termoformado ou graus adequados de nylon, e trave no desenho técnico tanto o comprimento do arco quanto a largura reta da corda.**
+
+- A Kssmi termoforma escudos inteiriços em PC até curva 7-base com curvatura envolvente de 151°, fixando a espessura da parede permanentemente para que os canais do aro acompanhem a lente formada.
+- Nossa câmara a vácuo de cobertura total reveste frente e verso simultaneamente sem marcas direcionais, mantendo a cor espelhada uniforme do centro às bordas.
 
 ### 8. Qual a diferença entre chanfro padrão e borda facetada diamante?
 
-O chanfro polido padrão integra o preço normal da lente sem taxa de ajuste. O corte facetado diamante usinado em múltiplas faces adiciona taxa única de máquina de USD 350 além de maior custo unitário.
+**O bisel polido padrão não tem taxa de preparação, enquanto a borda facetada diamante adiciona uma taxa única de setup e maior custo unitário de lapidação.**
+
+- Biséis polidos padrão têm acabamento limpo no preço normal da lente.
+- Bordas facetadas (corte diamante) são usinadas passo a passo na lapidadora, somando uma taxa única de USD 350 de setup de máquina mais um custo maior de lapidação por par.
 
 ### 9. Posso encomendar lentes de reposição junto com a produção?
 
-Sim: podem ser adicionadas em item separado junto a um pedido produtivo confirmado, a partir de 100 peças cobradas à parte. Em modelos sem aro, a troca deve ser feita por um óptico profissional.
+**Sim: lentes de reposição podem ser pedidas como item separado junto a uma produção confirmada de óculos.**
+
+- As lentes de reposição têm mínimo de 100 peças, faturadas à parte com especificação e quantidade confirmadas antes da produção.
+- Em armações sem aro, a troca de lentes deve ser sempre feita por um óptico profissional e não pelo consumidor final.
 
 ### 10. Vocês fornecem lentes com grau e armações ópticas usam a mesma norma que solares?
 
-Não, a Kssmi não produz lentes com grau (Rx); armações ópticas seguem com demo planas ou filtro azul sem prescrição. Armações destinadas a montagem com grau seguem a ISO 12870, distinta de normas solares como EN ISO 12312-1.
+**Não: a Kssmi não fabrica lentes com grau (Rx), e armações ópticas seguem uma norma distinta da dos óculos de sol.**
+
+- Armações ópticas seguem com lentes demo neutras para montagem local em óptica (ou lentes sem Rx com filtro de luz azul) e enquadram-se na norma ISO 12870.
+- Óculos de sol planos de uso geral seguem a EN ISO 12312-1 ou normas solares regionais; montar lentes demo não sujeita uma armação óptica às normas de solares.
 
 ### 11. Como funcionam curvas espectrais e ensaios independentes de conformidade?
 
-A Kssmi fornece gratuitamente dados de fábrica e curvas 280–780 nm (passos de 5 nm) com arquivos CSV brutos para formulações testadas. Ensaios EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 ou FDA 21 CFR 801.410 são coordenados com SGS, Intertek ou TÜV a custo real por SKU acabado.
+**A Kssmi fornece dados internos de referência gratuitamente e coordena testes laboratoriais independentes por SKU acabado ao custo real.**
+
+- Curvas de transmissão espectral medidas em 280–780 nm (passos de 5 nm), dados de cor CIE e arquivos CSV nativos estão disponíveis para formulações testadas.
+- Ensaios em laboratórios terceirizados (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) são organizados via SGS, Intertek ou TÜV ao custo real (AS/NZS 1067.1 recentemente em torno de USD 1,139 por modelo) e aplicam-se estritamente ao SKU testado.
 
 ---
 

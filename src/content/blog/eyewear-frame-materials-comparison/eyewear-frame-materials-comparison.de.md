@@ -18,6 +18,7 @@ tags:
   - oem-brillenfertigung
 seoTitle: "Brillen-Materialien: Acetat, Titan, Carbon & TR-90 | Kssmi"
 seoDescription: "Vergleichen Sie Acetat, Edelstahl, Neusilber, Rein- und Beta-Titan, Carbonfaser und TR-90 nach Bauart, MOQ, Preisdifferenz, Finish und Lieferzeit."
+seoKeywords: "Materialien für Brillenfassungen, Acetat vs. Titan Brillenfassungen, Titan-Brillen Hersteller, Mazzucchelli Acetat-Brillen, Carbonfaser-Brillenfabrik, TR-90 Sonnenbrillen Herstellung, maßgefertigte Brillenfassung-Materialien"
 ---
 
 ## Kurzantwort
@@ -59,7 +60,7 @@ Entdecken Sie unsere [Acetat-Sonnenbrillen](/de/product/acetate-sunglasses/) und
 
 **316-Edelstahl eignet sich für schlanke, klare Alltagslinien, während Neusilber (Kupfer-Nickel-Zink-Legierung) bei Entwürfen mit gegossenen Schmuckornamenten die wirtschaftliche Metallalternative zu Titan darstellt.**
 
-Beide Metalle folgen dem Standard-MOQ von 300 Stück pro Modell (bis 3 Farben × 100 Stück) und bieten 18 PVD-Galvanikfarben wie Gold, Roségold, Silber/Chrom und Gunmetal, unterscheiden sich jedoch in Details:
+Beide Metalle folgen dem Standard-MOQ von 300 Stück pro Modell (bis 3 Farben × 100 Stück) und bieten [18 PVD-Galvanikfarben](/de/blog/eyewear-branding-logo-hardware/) wie Gold, Roségold, Silber/Chrom und Gunmetal, unterscheiden sich jedoch in Details:
 
 - **316-Edelstahl** ermöglicht schmale Fronten, verstellbare Bügel und attraktive Kosten sowie Mischbauweisen mit Acetat- oder TR-90-Bügeln, bildet feine Gussornamente jedoch nicht scharf ab.
 - **Neusilber (Kupfer-Nickel-Zink-Legierung)** lässt sich gut zerspanen, nimmt Vergoldung sauber an und hält präzise gegossene Ornamente an Backen oder Bügeln. Seine Metallteile haben rund die 1,9-fache Dichte von Titan (≈8,7 vs. ≈4,5 g/cm³), wodurch die Fassung spürbar satter in der Hand liegt ohne die Gussgrenzen von Edelstahl.
@@ -119,7 +120,7 @@ Zwei kaufmännische Regeln gelten für TR-90:
 
 ![Randlose Sonnenbrille mit gebohrten Gläsern und Metallbrücke](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Übersicht zu Glasarten und Beschichtungen auf der Seite [Glasoptionen](/de/customization/lenses/) sowie weitere Details unter [Anpassungsoptionen](/de/customization/).
+Übersicht zu Glasarten und Beschichtungen auf der Seite [Glasoptionen](/de/customization/lenses/), Werkstoffvergleiche in unserem [Leitfaden zu Glasmaterialien](/de/blog/eyewear-lens-materials-comparison/) sowie weitere Details unter [Anpassungsoptionen](/de/customization/).
 
 ## So wählen Sie das passende Material für Ihre Kollektion
 
@@ -149,47 +150,80 @@ Muster-, Entwicklungs- und Werkzeugkosten werden zu 100 % vorab bezahlt; Seriena
 
 ### 1. Welches Brillenmaterial ist am leichtesten?
 
-Carbonfaser und Titan (Rein- oder Beta-Titan) sind unsere leichtesten Fassungsmaterialien, dicht gefolgt von TR-90. Das exakte Gewicht hängt von Frontstärke, Randprofil, Hardware und Glasgröße ab und wird am freigegebenen Muster geprüft.
+**Carbonfaser und Titan (Reintitan oder Beta-Titan) sind unsere leichtesten Fassungsmaterialien, dicht gefolgt von TR-90.**
+
+- Carbonfaser verbindet ultraleichtes Gewicht mit hoher Verbundsteifigkeit; Reintitan und Beta-Titan bieten federleichten Komfort und Korrosionsschutz.
+- Das exakte Endgewicht hängt von Frontstärke, Randprofil, Hardware und Glasgröße ab und wird am freigegebenen Muster geprüft.
 
 ### 2. Lassen sich voluminöse „Bubble“-Fassungen aus Celluloseacetat fräsen?
 
-Für eine Acetatausführung der bei TR-90 üblichen umlaufenden Shield-Form muss an der Brücke eine zusätzliche senkrechte Stütze vorgesehen werden. Die gleiche durchgehende Konstruktion ohne Stütze lässt sich nicht unverändert übernehmen; die angepasste Brücke ist vor dem Musterbau in der Zeichnung freizugeben.
+**Nicht als direkte 1:1-Kopie eines durchgehenden TR-90-Wrap-Shields.**
+
+- Für eine Acetatausführung der bei TR-90 üblichen umlaufenden Shield-Form muss an der Brücke eine zusätzliche senkrechte Stütze vorgesehen werden.
+- Bestätigen Sie die angepasste Brückenkonstruktion vor Werkzeugbau und Musterung auf der technischen 2D-Zeichnung.
 
 ### 3. Was ist der Unterschied zwischen Reintitan und Beta-Titan?
 
-Reintitan ist leicht und korrosionsbeständig. Beta-Titan ist eine Titanlegierung mit höherer Festigkeit und Elastizität, die dünnen Bügeln und anspruchsvollen Profilen eine bessere Rückstellkraft verleiht und daher heute bei Premium-Fassungen häufiger eingesetzt wird.
+**Reintitan setzt auf minimales Gewicht und Korrosionsbeständigkeit; Beta-Titan bietet höhere Festigkeit und elastische Rückstellkraft.**
+
+- Beta-Titan ist eine Titanlegierung, die für schlanke Bügel, flexible Brücken und moderne Premium-Korrektions- oder Sonnenbrillen bevorzugt wird.
+- Beide teilen das MOQ von 300 Stück pro Modell und unterstützen PVD-Beschichtungen sowie schrauben- und lotfreie Steckverbindungen, wo es die Konstruktion erlaubt.
 
 ### 4. Wann sollte man Neusilber statt Edelstahl wählen?
 
-Wählen Sie Neusilber (Kupfer-Nickel-Zink-Legierung), wenn Ihr Design scharfe gegossene Schmuckornamente und Vergoldung zu geringeren Kosten als Titan erfordert. Edelstahl passt für schlanke, klare Profile, bildet feine Gussdetails aber nicht ab; beachten Sie, dass Neusilber-Metallteile rund 1,9-mal dichter als Titan sind.
+**Wählen Sie Neusilber, wenn Ihre Fassung scharfe gegossene Schmuckornamente und Vergoldung zu geringeren Kosten als Titan erfordert.**
+
+- 316-Edelstahl eignet sich für klare, schlanke Profile zu praktischen Kosten, bildet feine Gussdetails aber nicht scharf ab.
+- Neusilber lässt sich gut bearbeiten und nimmt Gold-/PVD-Galvanik präzise an, wobei seine Metallteile rund 1,9-mal dichter als Titan sind (≈8,7 vs. ≈4,5 g/cm³).
 
 ### 5. Wie wirken sich Material und Finish auf den Stückpreis aus?
 
-Bei Kssmi orientieren sich Richtwerte am Material- und Finishaufwand: Titan liegt rund USD 3,70 pro Stück über Edelstahl; italienisches Mazzucchelli-Acetat rund USD 3–5 bei Standardfarben bzw. USD 5–10 bei Havanna-Mustern über Standardacetat; großflächige Mehrfach-Spiegelgalvanik rund USD 0,60 pro Stück und Durchgang bei 2–3 oder mehr Gängen. Bei Metallmodellen mit Gussornamenten senkt Neusilber die Kosten gegenüber Titan; der genaue Stückpreis wird nach technischer Prüfung angeboten.
+**Der Stückpreis richtet sich nach Materialgüte, Acetat-Herkunft und Anzahl der Beschichtungsdurchgänge laut Projektangebot.**
+
+- Preisrichtwerte: Titan liegt etwa USD 3,70/Stück über Edelstahl; Mazzucchelli-Acetat etwa USD 3–5/Stück bei Standardfarben (und USD 5–10/Stück bei Havanna) über Standardacetat.
+- Mehrfach-Spiegelgalvanik liegt bei rund USD 0,60/Stück und Durchgang über 2–3 oder mehr Gänge, während Neusilber die Metallkosten bei Gussornamenten gegenüber Titan senkt.
 
 ### 6. Sind völlig unsichtbare Scharniere im Acetatbügel möglich?
 
-Völlig verdeckte Scharniere ohne Spiel sind physikalisch unmöglich, da jedes Scharnier Bewegungsspiel zum Öffnen braucht. Die bewährte Premium-Lösung ist ein integriertes Federscharnier im Acetatbügel, dessen Sitz vor dem Werkzeugbau in der 2D-Zeichnung gezeigt wird; bei transluzentem Acetat bleibt es teilweise sichtbar.
+**Völlig verdeckte Scharniere ohne Spiel sind physikalisch unmöglich, da jedes Scharnier Bewegungsspiel zum Öffnen benötigt.**
+
+- Die praxisbewährte Premium-Lösung ist ein integriertes Federscharnier im Acetatbügel, dessen Einbauraum vor dem Werkzeugbau in der 2D-Zeichnung festgelegt wird.
+- Bei transluzenten oder transparenten Acetatbügeln bleibt der innere Scharniermechanismus teilweise sichtbar.
 
 ### 7. Warum beeinflusst italienisches Acetat die Farbaufteilung der Erstbestellung?
 
-Fertige Acetatfassungen starten ab 300 Stück pro Modell (bis 3 Farben à 100 Stück). Italienische Mazzucchelli-Platten haben jedoch eine Rohmaterial-Mindestmenge von rund 1.000 Stück je Modell und Farbe, sodass eine erste 300er-Charge faktisch einfarbig läuft. Führende chinesische Plattenwerke (JIMEI / JINYU) erlauben ab 100 Stück pro Farbe.
+**Italienische Mazzucchelli-Platten erfordern eine Rohmaterial-Mindestmenge von rund 1.000 Stück eines Modells in einer Farbe.**
+
+- Obwohl das MOQ fertiger Acetatfassungen bei 300 Stück pro Modell liegt (bis 3 Farben × 100), läuft ein 300er-Start in italienischem Mazzucchelli faktisch einfarbig je Modell.
+- Führende chinesische Acetatwerke (JIMEI / JINYU) unterstützen die Standardaufteilung von 100 Stück pro Farbe auf bis zu drei Farben.
 
 ### 8. Welches MOQ gilt je Material und erhöhen Glasfarben das Minimum?
 
-Acetat, Metall (Edelstahl und Neusilber) sowie Titan starten ab 300 Stück pro Modell; Carbonfaser ab 200 Stück; TR-90 erfordert mindestens 1.200 Stück pro Modell und mindestens 600 Stück pro Farbe. Glas-MOQs kommen hinzu: Standard-Vollfarben ab 100 Paar, Verlaufsgläser ab 150 Paar und verspiegelte oder Sonderfarben ab 300 Paar je Farbe.
+**Fassungs-MOQs gelten pro Modell, und die Mindestmengen für Glasfarben kommen je Farbvariante direkt hinzu.**
+
+- Fassungs-MOQs: 300 Stück/Modell für Acetat, Metall und Titan; 200 Stück/Modell für Carbonfaser; 1.200 Stück/Modell für TR-90 (≥600 Stück/Farbe).
+- Glasfarben-MOQs: 100 Paar Standard-Vollfarben, 150 Paar Verlaufsgläser und 300 Paar verspiegelte oder Sonderfarben außerhalb des Katalogs pro Farbe.
 
 ### 9. Wie lange dauern Custom-Musterung und Serienproduktion?
 
-Technische Zeichnungen benötigen 3–10 Arbeitstage. Ein vollständig individuelles Muster einschließlich nötiger Werkzeuge dauert 60 Arbeitstage nach Zeichnungsfreigabe und Vollzahlung. Die Serienproduktion dauert 60 Arbeitstage nach Musterfreigabe und Eingang der 50 %-Anzahlung für alle Materialien inklusive TR-90.
+**Von Anfang bis Ende dauert eine erste Custom-Kollektion typischerweise fünf bis sechs Monate zuzüglich Versand.**
+
+- Technische 2D-Zeichnungen benötigen 3–10 Arbeitstage; ein Custom-Muster mit Werkzeugbau dauert rund 60 Arbeitstage nach Zeichnungsfreigabe und Vollzahlung.
+- Die Serienproduktion dauert rund 60 Arbeitstage nach Musterfreigabe und Eingang der 50 %-Anzahlung für alle Materialien inklusive TR-90.
 
 ### 10. Kann eine Fassung Materialien kombinieren oder randlos gebaut werden?
 
-Ja. Hybrid-Bauweisen — etwa eine Metallfront mit Acetat- oder TR-90-Bügeln — sind Standard, und gebohrte randlose Fassungen sind in Metall, Titan, Acetat und TR-90 machbar (mit Nylongläsern für offene Kanten). Jeder Material- oder Bauartwechsel bildet ein eigenes Modell mit eigenem MOQ und Werkzeugcheck.
+**Ja — sowohl Hybrid-Bauweisen als auch gebohrte randlose Fassungen werden über mehrere Materialien hinweg unterstützt.**
+
+- Hybrid-Kombinationen (etwa Metallfront mit Acetat- oder TR-90-Bügeln) verbinden schlanke Optik mit angenehmem Bügelhalt.
+- Randlose Bauweisen sind bei Metall/Titan Standard und bei Acetat/TR-90 machbar (Nylongläser für offene Kanten empfohlen); jeder Wechsel ergibt ein eigenes Modell mit eigenem MOQ.
 
 ### 11. Liefern Sie Verkaufsverpackungen oder geschliffene Korrektionsgläser?
 
-Nein. Wir fertigen und liefern keine Verkaufsverpackungen, verpacken fertige Fassungen jedoch kostenlos in kundenseitig bereitgestellte Verpackungen. Wir stellen keine Korrektionsgläser her; optische Fassungen erhalten Demogläser.
+**Nein — wir fertigen weder Verkaufsverpackungen noch Korrektionsgläser.**
+
+- Kundenseitig bereitgestellte Etuis, Boxen und Putztücher können an unser Werk gesendet und ohne Aufpreis mit den fertigen Brillen verpackt werden.
+- Korrektionsfassungen werden mit Demogläsern ausgeliefert, bereit für die Verglasung durch Ihren Optiker vor Ort.
 
 ---
 

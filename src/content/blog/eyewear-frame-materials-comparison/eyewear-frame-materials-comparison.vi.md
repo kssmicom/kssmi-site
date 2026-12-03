@@ -18,6 +18,7 @@ tags:
   - san-xuat-kinh-mat-OEM
 seoTitle: "So sánh chất liệu gọng kính: Acetate, Titan & TR-90 | Kssmi"
 seoDescription: "So sánh acetate, thép không gỉ, niken bạc, titan nguyên chất & beta, sợi carbon và TR-90 theo công nghệ, MOQ, chênh lệch chi phí, hoàn thiện và tiến độ."
+seoKeywords: "vật liệu gọng kính, gọng acetate và titan, nhà sản xuất kính titan, kính acetate Mazzucchelli, nhà máy kính sợi carbon, sản xuất kính mát TR-90, vật liệu gọng kính tùy chỉnh"
 ---
 
 ## Câu trả lời ngắn gọn
@@ -59,7 +60,7 @@ Khám phá [kính râm acetate](/vi/product/acetate-sunglasses/) và [gọng kí
 
 **Thép không gỉ 316 phù hợp dáng mảnh tối giản hằng ngày, trong khi niken bạc (hợp kim đồng–niken–kẽm) là lựa chọn thay thế titan tiết kiệm chi phí khi thiết kế có chi tiết đúc nổi.**
 
-Cả hai kim loại đều áp dụng MOQ chuẩn 300 chiếc/mẫu (tối đa 3 màu × 100 chiếc) và hỗ trợ 18 màu mạ PVD gồm vàng, vàng hồng, crôm và xám súng, nhưng khác biệt ở độ chi tiết:
+Cả hai kim loại đều áp dụng MOQ chuẩn 300 chiếc/mẫu (tối đa 3 màu × 100 chiếc) và hỗ trợ [18 màu mạ PVD](/vi/blog/eyewear-branding-logo-hardware/) gồm vàng, vàng hồng, crôm và xám súng, nhưng khác biệt ở độ chi tiết:
 
 - **Thép không gỉ 316** cho mặt gọng mảnh, càng dễ chỉnh và chi phí hợp lý, phối tốt với càng acetate hoặc TR-90 ở dòng gọng lai, nhưng không thể hiện sắc nét các họa tiết đúc nhỏ.
 - **Niken bạc (hợp kim đồng–niken–kẽm)** dễ gia công, bám mạ vàng đẹp và giữ rõ nét các chi tiết đúc nổi trên gối kính hoặc càng. Bộ phận kim loại có khối lượng riêng gấp khoảng 1,9 lần titan (≈8,7 so với ≈4,5 g/cm³), tạo độ đầm chắc mà không vướng giới hạn đúc của thép.
@@ -119,7 +120,7 @@ Hai quy tắc thương mại áp dụng cho TR-90:
 
 ![Kính râm không viền khoan lỗ kết hợp cầu và càng kim loại](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Xem vật liệu và lớp phủ tại [trang tùy chọn tròng kính](/vi/customization/lenses/) và các hạng mục tại [trang tùy chỉnh](/vi/customization/).
+Xem vật liệu và lớp phủ tại [trang tùy chọn tròng kính](/vi/customization/lenses/), so sánh các loại phôi trong [hướng dẫn vật liệu tròng kính](/vi/blog/eyewear-lens-materials-comparison/) và xem các hạng mục tại [trang tùy chỉnh](/vi/customization/).
 
 ## Cách chọn đúng chất liệu cho bộ sưu tập của bạn
 
@@ -149,47 +150,80 @@ Chi phí mẫu, phát triển và khuôn thanh toán 100% trước khi bắt đ�
 
 ### 1. Chất liệu gọng kính nào nhẹ nhất?
 
-Sợi carbon và titan (nguyên chất hoặc beta titan) là các chất liệu nhẹ nhất trong danh mục của chúng tôi, ngay sau đó là TR-90. Trọng lượng thực tế phụ thuộc độ dày mặt trước, viền gọng, phụ kiện và kích thước tròng, được kiểm chứng trên mẫu thật đã duyệt.
+**Sợi carbon và titan (titan nguyên chất hoặc beta titan) là các lựa chọn gọng nhẹ nhất của chúng tôi, theo sát là TR-90.**
+
+- Sợi carbon kết hợp trọng lượng siêu nhẹ với độ cứng composite cao; titan nguyên chất và beta titan mang lại sự nhẹ nhàng cùng khả năng chống ăn mòn.
+- Trọng lượng thành phẩm chính xác phụ thuộc độ dày mặt trước, viền gọng, phụ kiện và kích thước tròng, được kiểm chứng trên mẫu thực tế đã duyệt.
 
 ### 2. Gọng dáng phồng tròn 3D có làm từ cellulose acetate được không?
 
-Để làm bằng acetate một dáng kính chắn ôm mặt kiểu TR-90, phải thêm thanh đỡ dọc tại vị trí cầu kính. Không thể sao chép nguyên kết cấu liền mạch không có thanh đỡ đó; cần duyệt kết cấu cầu kính đã điều chỉnh trên bản vẽ trước khi làm mẫu.
+**Không thể làm bản sao 1:1 trực tiếp của dáng kính chắn ôm mặt liền mạch bằng TR-90.**
+
+- Để làm bằng acetate một dáng kính chắn ôm mặt kiểu TR-90, phải thêm thanh đỡ dọc tại vị trí cầu kính.
+- Xác nhận kết cấu cầu kính đã điều chỉnh trên bản vẽ kỹ thuật 2D trước khi bắt đầu làm khuôn và làm mẫu.
 
 ### 3. Sự khác biệt giữa titan nguyên chất và beta titan là gì?
 
-Titan nguyên chất nhẹ và chống ăn mòn. Beta titan là hợp kim titan có độ bền và độ đàn hồi cao hơn, tạo lực bật tốt cho càng mảnh và các cấu trúc đòi hỏi kỹ thuật cao nên phổ biến hơn ở dòng cao cấp hiện nay.
+**Titan nguyên chất ưu tiên trọng lượng tối thiểu và chống ăn mòn; beta titan bổ sung độ bền cao hơn và độ bật đàn hồi.**
+
+- Beta titan là hợp kim titan được ưa chuộng cho càng mảnh, cầu linh hoạt và các dáng kính cận hoặc kính râm cao cấp hiện đại.
+- Cả hai đều có chung MOQ 300 chiếc/mẫu và hỗ trợ mạ PVD cũng như khớp nối không ốc, không hàn khi kết cấu cho phép.
 
 ### 4. Khi nào thương hiệu nên chọn niken bạc thay vì thép không gỉ?
 
-Hãy chọn niken bạc (hợp kim đồng–niken–kẽm) khi thiết kế cần chi tiết đúc trang trí sắc nét và mạ vàng với chi phí thấp hơn titan. Thép không gỉ hợp dáng mảnh gọn nhưng không thể hiện tốt chi tiết đúc nhỏ; lưu ý phụ kiện niken bạc đặc hơn titan khoảng 1,9 lần.
+**Hãy chọn niken bạc khi gọng kính cần họa tiết đúc trang trí sắc nét và mạ vàng với chi phí thấp hơn titan.**
+
+- Thép không gỉ 316 phù hợp dáng mảnh gọn với chi phí thực tế, nhưng không thể hiện sắc nét các chi tiết đúc nhỏ.
+- Niken bạc dễ gia công và bám mạ vàng/PVD sắc nét, dù các chi tiết kim loại nặng hơn titan khoảng 1,9 lần (≈8,7 so với ≈4,5 g/cm³).
 
 ### 5. Lựa chọn chất liệu và hoàn thiện ảnh hưởng thế nào đến giá thành?
 
-Tại Kssmi, mức chênh lệch tham khảo phụ thuộc độ phức tạp vật liệu và bề mặt: titan cao hơn thép không gỉ khoảng USD 3,70/chiếc; acetate Ý Mazzucchelli cao hơn acetate thường khoảng USD 3–5/chiếc ở màu chuẩn (và USD 5–10 ở vân đồi mồi); mạ gương nhiều lượt diện tích lớn khoảng USD 0,60 mỗi chiếc mỗi lượt với 2–3 lượt trở lên. Với mẫu kim loại có chi tiết đúc, niken bạc giúp giảm chi phí so với titan; đơn giá chính xác được xác nhận trên báo giá sau khi duyệt kỹ thuật.
+**Đơn giá phụ thuộc cấp chất liệu, nguồn gốc tấm acetate và số lượt mạ, được xác nhận trong báo giá dự án.**
+
+- Mức tham khảo giá: titan cao hơn thép không gỉ khoảng USD 3,70/chiếc; acetate Mazzucchelli cao hơn acetate thường khoảng USD 3–5/chiếc ở màu chuẩn (và USD 5–10/chiếc ở vân đồi mồi).
+- Mạ gương nhiều lượt tốn khoảng USD 0,60/chiếc mỗi lượt qua 2–3 lượt trở lên, trong khi niken bạc giảm chi phí kim loại có họa tiết đúc so với titan.
 
 ### 6. Có làm được bản lề ẩn hoàn toàn không lộ chút nào trong càng acetate không?
 
-Bản lề ẩn 100% không khe hở là bất khả thi về mặt vật lý vì bản lề cần khoảng hở cơ khí để gập mở. Giải pháp cao cấp khả thi là bản lề lò xo lắp âm trong càng acetate, được thể hiện vị trí trên bản vẽ 2D trước khi làm khuôn; trên acetate bán trong suốt vẫn nhìn thấy một phần cơ cấu.
+**Bản lề ẩn hoàn toàn với khe hở bằng 0 là bất khả thi về mặt vật lý vì bản lề cần khoảng hở để xoay.**
+
+- Giải pháp cao cấp khả thi là bản lề lò xo lắp âm bên trong càng acetate, với vị trí lắp đặt được thể hiện trên bản vẽ 2D trước khi làm khuôn.
+- Lưu ý rằng trên càng acetate bán trong suốt hoặc trong suốt, cơ cấu bản lề bên trong vẫn nhìn thấy một phần.
 
 ### 7. Vì sao acetate Ý ảnh hưởng đến số lượng màu của đơn hàng đầu tiên?
 
-Gọng acetate thành phẩm bắt đầu từ 300 chiếc/mẫu (tối đa 3 màu × 100 chiếc). Tuy nhiên tấm Mazzucchelli của Ý có mức tối thiểu nguyên liệu tương đương khoảng 1.000 chiếc cho 1 kiểu 1 màu, khiến lô đầu 300 chiếc thực tế chỉ làm được 1 màu/mẫu. Các nhà máy hàng đầu Trung Quốc (JIMEI / JINYU) cho phép từ 100 chiếc/màu.
+**Tấm Mazzucchelli của Ý có mức tối thiểu nguyên liệu khoảng 1.000 chiếc cho một kiểu dáng và một màu.**
+
+- Dù MOQ acetate thành phẩm là 300 chiếc/mẫu (tối đa 3 màu × 100), lô đầu 300 chiếc bằng Mazzucchelli Ý trên thực tế chỉ chạy một màu mỗi mẫu.
+- Các nhà máy acetate hàng đầu Trung Quốc (JIMEI / JINYU) hỗ trợ chia chuẩn 100 chiếc/màu lên tới ba màu.
 
 ### 8. MOQ của từng chất liệu là bao nhiêu và màu tròng kính có cộng thêm tối thiểu không?
 
-Acetate, kim loại (thép không gỉ và niken bạc) và titan bắt đầu từ 300 chiếc/mẫu; sợi carbon từ 200 chiếc/mẫu; TR-90 yêu cầu tối thiểu 1.200 chiếc mỗi mẫu và tối thiểu 600 chiếc mỗi màu. MOQ màu tròng cộng thêm bên trên: màu đặc chuẩn từ 100 cặp, chuyển sắc từ 150 cặp và tráng gương hoặc màu riêng từ 300 cặp/màu.
+**MOQ gọng áp dụng theo từng mẫu, và mức tối thiểu màu tròng cộng trực tiếp lên trên theo từng phối màu.**
+
+- MOQ gọng: 300 chiếc/mẫu cho acetate, kim loại và titan; 200 chiếc/mẫu cho sợi carbon; 1.200 chiếc/mẫu cho TR-90 (≥600 chiếc/màu).
+- Tối thiểu màu tròng: 100 cặp màu đặc chuẩn, 150 cặp chuyển sắc và 300 cặp tráng gương hoặc màu riêng ngoài danh mục mỗi màu.
 
 ### 9. Thời gian làm mẫu custom và sản xuất hàng loạt là bao lâu?
 
-Bản vẽ kỹ thuật mất 3–10 ngày làm việc. Mẫu custom hoàn chỉnh (bao gồm khuôn nếu cần) mất 60 ngày làm việc sau khi duyệt bản vẽ và thanh toán đủ phí. Sản xuất hàng loạt mất 60 ngày làm việc sau khi duyệt mẫu và nhận đặt cọc 50%, áp dụng cho mọi chất liệu kể cả TR-90.
+**Từ đầu đến cuối, một bộ sưu tập custom đầu tiên thường mất năm đến sáu tháng cộng thời gian vận chuyển.**
+
+- Bản vẽ kỹ thuật 2D mất 3–10 ngày làm việc; mẫu custom kèm khuôn mất khoảng 60 ngày làm việc sau khi duyệt bản vẽ và thanh toán đủ.
+- Sản xuất hàng loạt mất khoảng 60 ngày làm việc sau khi duyệt mẫu và nhận đặt cọc 50% cho mọi chất liệu, bao gồm cả TR-90.
 
 ### 10. Một gọng kính có thể kết hợp nhiều chất liệu hoặc làm không viền không?
 
-Có. Kết cấu lai — như mặt kim loại với càng acetate hoặc TR-90 — là tiêu chuẩn, và kính khoan không viền làm được trên kim loại, titan, acetate và TR-90 (khuyên dùng tròng nylon cho cạnh hở). Mỗi thay đổi chất liệu hoặc cấu trúc tạo thành một mẫu riêng với MOQ và rà soát khuôn riêng.
+**Có — cả kết cấu lai và gọng khoan không viền đều được hỗ trợ trên nhiều chất liệu.**
+
+- Kết hợp lai (như mặt kim loại với càng acetate hoặc TR-90) cân bằng dáng mảnh và độ êm ấm áp ở càng.
+- Kính không viền là chuẩn ở kim loại/titan và khả thi ở acetate/TR-90 (khuyên dùng tròng nylon cho cạnh hở); mọi thay đổi tạo thành mẫu riêng với MOQ riêng.
 
 ### 11. Các bạn có cung cấp bao bì bán lẻ hoặc tròng kính thuốc không?
 
-Không. Chúng tôi không sản xuất hay cung cấp bao bì bán lẻ, nhưng đóng gói miễn phí gọng hoàn thiện vào bao bì do khách hàng gửi tới. Chúng tôi cũng không sản xuất tròng thuốc có độ; gọng cận được giao kèm tròng demo.
+**Không — chúng tôi không sản xuất bao bì bán lẻ cũng như không sản xuất tròng kính thuốc có độ.**
+
+- Hộp, bao kính và khăn lau do khách hàng cung cấp có thể gửi về nhà máy để đóng gói cùng kính hoàn thiện mà không tính thêm phí.
+- Gọng kính cận được giao kèm tròng demo sẵn sàng để lắp tròng tại cửa hàng quang học địa phương của bạn.
 
 ---
 

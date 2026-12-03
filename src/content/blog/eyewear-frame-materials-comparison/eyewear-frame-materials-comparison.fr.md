@@ -18,6 +18,7 @@ tags:
   - fabrication-lunettes-sur-mesure
 seoTitle: "Matériaux de montures : acétate, titane et TR-90 | Kssmi"
 seoDescription: "Comparez acétate, acier inoxydable, maillechort, titane pur et bêta, fibre de carbone et TR-90 selon fabrication, MOQ, écarts de coût, finitions et délais."
+seoKeywords: "matériaux de montures de lunettes, montures acétate vs titane, fabricant de lunettes en titane, lunettes en acétate Mazzucchelli, usine de lunettes en fibre de carbone, fabrication de lunettes de soleil TR-90, matériaux de montures sur mesure"
 ---
 
 ## Réponse courte
@@ -59,7 +60,7 @@ Découvrez nos [solaires en acétate](/fr/product/acetate-sunglasses/) et [montu
 
 **L'acier inox 316 convient aux profils fins et épurés, tandis que le maillechort (nickel silver) constitue l'alternative métallique économique au titane lorsque le design comporte des ornements moulés.**
 
-Ces deux métaux suivent le minimum standard de 300 paires par modèle (jusqu'à 3 coloris × 100 paires) et acceptent 18 teintes PVD (or, or rose, chrome/argent, gunmetal, etc.), tout en se distinguant sur les détails :
+Ces deux métaux suivent le minimum standard de 300 paires par modèle (jusqu'à 3 coloris × 100 paires) et acceptent [18 teintes PVD](/fr/blog/eyewear-branding-logo-hardware/) (or, or rose, chrome/argent, gunmetal, etc.), tout en se distinguant sur les détails :
 
 - **Acier inoxydable 316** permet des faces fines, des branches réglables et un tarif maîtrisé, tout en s'associant bien à des branches acétate ou TR-90 en montage mixte, mais il restitue mal les micro-ornements moulés.
 - **Maillechort (nickel silver)** s'usine aisément, prend parfaitement le plaquage or et restitue avec netteté les pièces décoratives moulées sur tenon ou branche. Ses composants métalliques ont une densité environ 1,9× supérieure au titane (≈8,7 contre ≈4,5 g/cm³), offrant plus de poids sans les limites de fonderie de l'acier.
@@ -119,7 +120,7 @@ Deux règles commerciales encadrent le TR-90 :
 
 ![Lunettes de soleil percées sans cerclage avec pont et branches métalliques](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Consultez la page [options de verres](/fr/customization/lenses/) et la page [personnalisation](/fr/customization/) pour les matériaux et composants disponibles.
+Consultez la page [options de verres](/fr/customization/lenses/), comparez les substrats dans notre [guide des matériaux de verres](/fr/blog/eyewear-lens-materials-comparison/) et parcourez la page [personnalisation](/fr/customization/) pour les matériaux et composants disponibles.
 
 ## Comment choisir le bon matériau pour votre collection
 
@@ -149,47 +150,80 @@ Les frais d'échantillons, de développement et d'outillage sont réglés à 100
 
 ### 1. Quel matériau de monture est le plus léger ?
 
-La fibre de carbone et le titane (pur ou bêta) sont les plus légers de notre gamme, suivis de près par le TR-90. Le poids exact dépend de l'épaisseur de face, du cerclage, de la quincaillerie et de la taille des verres, et se vérifie sur l'échantillon validé.
+**La fibre de carbone et le titane (titane pur ou titane bêta) sont nos options de montures les plus légères, suivies de près par le TR-90.**
+
+- La fibre de carbone allie poids plume et grande rigidité composite ; le titane pur et le titane bêta offrent légèreté et résistance à la corrosion.
+- Le poids fini exact dépend de l'épaisseur de face, du profil de cercle, de la quincaillerie et de la taille des verres, vérifiés sur l'échantillon physique approuvé.
 
 ### 2. Peut-on fabriquer des montures sculptées ou « bulle » en acétate de cellulose ?
 
-Pour réaliser en acétate une silhouette de masque enveloppant de type TR-90, il faut ajouter un renfort vertical au niveau du pont. La même structure continue sans renfort ne peut pas être reprise telle quelle ; le pont adapté doit être validé sur le plan avant prototypage.
+**Pas en copie directe 1:1 d'un masque enveloppant continu en TR-90.**
+
+- Pour réaliser en acétate une silhouette de masque enveloppant de type TR-90, il faut ajouter un renfort vertical au niveau du pont.
+- Validez la structure adaptée du pont sur le plan technique 2D avant de lancer l'outillage et l'échantillonnage.
 
 ### 3. Quelle est la différence entre titane pur et titane bêta ?
 
-Le titane pur est léger et résistant à la corrosion. Le titane bêta est un alliage offrant une résistance mécanique et une élasticité supérieures, avec un meilleur rappel élastique pour les branches fines et profils exigeants, ce qui en fait le choix le plus courant en haut de gamme.
+**Le titane pur privilégie la légèreté et la résistance à la corrosion ; le titane bêta ajoute une résistance mécanique et un rappel élastique supérieurs.**
+
+- Le titane bêta est un alliage privilégié pour les branches fines, les ponts souples et les silhouettes haut de gamme modernes, optiques ou solaires.
+- Les deux partagent le MOQ de 300 paires par modèle et acceptent les finitions PVD ainsi que l'assemblage sans vis ni soudure lorsque la conception le permet.
 
 ### 4. Quand choisir le maillechort plutôt que l'acier inoxydable ?
 
-Choisissez le maillechort (nickel silver) lorsque votre design exige des ornements décoratifs coulés nets et un plaquage or à moindre coût que le titane. L'acier inoxydable convient aux profils fins et sobres mais restitue mal les ornements coulés ; notez que les pièces en maillechort sont environ 1,9 fois plus denses que le titane.
+**Choisissez le maillechort lorsque votre monture exige des ornements décoratifs coulés nets et un plaquage or à moindre coût que le titane.**
+
+- L'acier inoxydable 316 convient aux profils fins et épurés à coût maîtrisé, mais restitue mal les ornements coulés fins.
+- Le maillechort s'usine bien et prend nettement le plaquage or/PVD, bien que ses pièces métalliques soient environ 1,9 fois plus denses que le titane (≈8,7 contre ≈4,5 g/cm³).
 
 ### 5. Comment les choix de matériau et de finition influencent-ils le coût unitaire ?
 
-Chez Kssmi, les repères de coût reflètent la complexité matière et finition : le titane coûte environ USD 3,70 de plus par paire que l'acier inoxydable ; l'acétate italien Mazzucchelli coûte environ USD 3–5 de plus en coloris standards (et USD 5–10 en écaille) que l'acétate standard ; un placage miroir multipasse coûte environ USD 0,60 par paire et par passe sur 2–3 passes ou plus. Pour les modèles métalliques à ornements coulés, le maillechort réduit le coût par rapport au titane ; le prix exact est confirmé sur devis après étude technique.
+**Le coût unitaire dépend de la nuance du matériau, de l'origine de l'acétate et du nombre de passes de plaquage, confirmés dans le devis.**
+
+- Repères de prix : le titane coûte environ USD 3,70/paire de plus que l'acier inoxydable ; l'acétate Mazzucchelli coûte environ USD 3–5/paire de plus en coloris standards (et USD 5–10/paire de plus en écaille) que l'acétate standard.
+- Le plaquage miroir multipasse revient à environ USD 0,60/paire par passe sur 2–3 passes ou plus, tandis que le maillechort réduit le coût métal des ornements coulés par rapport au titane.
 
 ### 6. Peut-on intégrer des charnières totalement invisibles dans des branches en acétate ?
 
-Des charnières totalement cachées sans jeu sont physiquement impossibles car une charnière a besoin de jeu mécanique pour pivoter. La solution haut de gamme fiable est une charnière à ressort intégrée logée dans la branche en acétate, dont l'implantation figure sur le plan 2D avant moule ; sur acétate translucide, elle reste partiellement visible.
+**Des charnières totalement cachées sans jeu sont physiquement impossibles car une charnière a besoin de jeu pour pivoter.**
+
+- La solution haut de gamme viable est une charnière à ressort intégrée logée dans la branche en acétate, avec logement précisé sur le plan 2D avant outillage.
+- Sur des branches en acétate translucide ou transparent, le mécanisme interne de la charnière reste partiellement visible.
 
 ### 7. Pourquoi l'acétate italien influence-t-il le nombre de coloris de la première commande ?
 
-Les montures finies en acétate démarrent à 300 paires par modèle (jusqu'à 3 coloris de 100 paires). Cependant les plaques italiennes Mazzucchelli imposent un minimum matière première équivalent à environ 1 000 paires d'un modèle en un coloris, limitant de fait une première commande de 300 paires à un seul coloris. Les fabricants chinois de référence (JIMEI / JINYU) permettent 100 paires par coloris.
+**Les plaques italiennes Mazzucchelli imposent un minimum matière première d'environ 1 000 paires d'un style en un coloris.**
+
+- Bien que le MOQ d'acétate fini soit de 300 paires par modèle (jusqu'à 3 coloris × 100), un lancement de 300 paires en Mazzucchelli italien se fait en pratique sur un seul coloris par modèle.
+- Les grands fabricants chinois d'acétate (JIMEI / JINYU) permettent la répartition standard de 100 paires par coloris jusqu'à trois coloris.
 
 ### 8. Quel est le MOQ par matériau et les teintes de verres ajoutent-elles des minimums ?
 
-Acétate, métal (acier inoxydable et maillechort) et titane démarrent à 300 paires par modèle ; fibre de carbone à 200 paires par modèle ; le TR-90 exige au moins 1 200 paires par modèle et au moins 600 paires par couleur. Les minimums de verres s'y ajoutent : teintes unies standards dès 100 paires, dégradés dès 150 et miroirs ou teintes sur mesure dès 300 paires par coloris.
+**Les MOQ monture s'appliquent par modèle, et les minimums de couleur des verres s'y ajoutent directement par coloris.**
+
+- MOQ montures : 300 paires/modèle pour acétate, métal et titane ; 200 paires/modèle pour la fibre de carbone ; 1 200 paires/modèle pour le TR-90 (≥600 paires/coloris).
+- Minimums couleur de verres : 100 paires teintes unies standards, 150 paires dégradées et 300 paires miroirs ou teintes hors catalogue par coloris.
 
 ### 9. Quels sont les délais d'échantillonnage sur mesure et de production ?
 
-Les plans techniques prennent 3–10 jours ouvrés. Un échantillon entièrement personnalisé, outillage compris si nécessaire, demande 60 jours ouvrés après validation du plan et paiement intégral. La production en série demande 60 jours ouvrés après accord échantillon et réception de l'acompte de 50 %, tous matériaux confondus dont le TR-90.
+**De bout en bout, une première collection personnalisée prend généralement cinq à six mois plus expédition.**
+
+- Les plans techniques 2D prennent 3–10 jours ouvrés ; un échantillon sur mesure avec outillage demande environ 60 jours ouvrés après validation du plan et paiement intégral.
+- La production en série demande environ 60 jours ouvrés après validation de l'échantillon et réception de l'acompte de 50 % pour tous les matériaux, y compris le TR-90.
 
 ### 10. Une monture peut-elle combiner plusieurs matériaux ou être percée (glasant) ?
 
-Oui. Les montages hybrides — face métal avec branches acétate ou TR-90 — sont courants, et les montures percées fonctionnent en métal, titane, acétate et TR-90 (avec verres nylon recommandés pour les bords exposés). Chaque variation de matériau ou de structure constitue un modèle distinct avec son propre MOQ et son étude d'outillage.
+**Oui — les montages hybrides et les montures percées sont tous deux pris en charge sur plusieurs matériaux.**
+
+- Les combinaisons hybrides (face métal avec branches acétate ou TR-90) associent finesse frontale et maintien plus chaleureux aux branches.
+- Le montage percé est standard en métal/titane et réalisable en acétate/TR-90 (verres nylon recommandés pour bords exposés) ; tout changement crée un modèle distinct avec son propre MOQ.
 
 ### 11. Fournissez-vous le packaging retail ou les verres correcteurs ?
 
-Non. Nous ne fabriquons ni ne fournissons de packaging retail, mais conditionnons gratuitement les montures finies dans le packaging envoyé par le client. Nous ne produisons pas de verres correcteurs ; les montures optiques sont expédiées avec des verres de démonstration.
+**Non — nous ne fabriquons ni packaging retail ni verres correcteurs.**
+
+- Les étuis, boîtes et chiffons fournis par le client peuvent être expédiés à notre usine et conditionnés avec les lunettes finies sans frais supplémentaires.
+- Les montures optiques sont expédiées avec des verres de démonstration prêts pour le montage chez votre opticien local.
 
 ---
 

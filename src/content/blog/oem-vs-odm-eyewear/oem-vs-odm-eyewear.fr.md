@@ -18,6 +18,7 @@ tags:
   - developpement-lunettes-sur-mesure
 seoTitle: "Lunettes OEM vs ODM : quelle est la différence ? | Kssmi"
 seoDescription: "OEM vs ODM en lunetterie : qui conçoit la monture, à qui appartient le moule, quel est le vrai minimum de commande et pourquoi le tarif d'échantillon n'est pas le prix de votre commande."
+seoKeywords: "lunettes oem vs odm, fabricant de lunettes sur mesure, usine de lunettes de soleil odm, fabrication lunettes marque blanche, développement lunettes sur mesure, fabricant lunettes de soleil oem, parcours de fabrication lunettes"
 ---
 
 ## La réponse en bref
@@ -65,11 +66,9 @@ C'est pourquoi deux projets tous deux qualifiés d'« OEM » peuvent recevoir de
 
 **En OEM, le rôle de l'usine est la fabrication, pas la conception.** Vous apportez le design validé ; nous gérons les matières, les outillages, l'assemblage, le contrôle qualité et le conditionnement.
 
-Une spécification OEM exploitable couvre les cotes de la monture et l'ergonomie, le matériau et le coloris, le matériau et la fonction des verres, le fichier graphique du logo et son placement, les charnières et la visserie/quincaillerie, ainsi que les quantités par modèle et par coloris. Si la spécification est incomplète, les zones d'ombre sont résolues via des séries d'échantillons, ce qui prend plus de temps calendaire que de les trancher sur papier.
+Une spécification OEM exploitable couvre les cotes de la monture et l'ergonomie, le matériau et le coloris, le matériau et la fonction des verres, [le fichier graphique du logo et son placement, les charnières et la quincaillerie](/fr/blog/eyewear-branding-logo-hardware/), ainsi que les quantités par modèle et par coloris. Si la spécification est incomplète, les zones d'ombre sont résolues via des séries d'échantillons, ce qui prend plus de temps calendaire que de les trancher sur papier.
 
-L'enchaînement est le suivant : revue d'ingénierie et devis, validation 2D avec jusqu'à trois séries de révisions, outillages si nécessaire, échantillon physique, puis production en série après validation de l'échantillon.
-
-Pour un projet entièrement sur mesure basé sur votre design, les plans 2D, rendus et plans de fabrication vous appartiennent une fois les frais de développement correspondants réglés. Ils ne sont pas réutilisés pour un autre client. L'outillage intégralement payé vous appartient également et n'est utilisé que pour votre projet confirmé.
+L'enchaînement est le suivant : revue d'ingénierie et devis, validation 2D avec jusqu'à trois séries de révisions, outillages si nécessaire, échantillon physique, puis production en série après validation de l'échantillon. Les règles de propriété des plans personnalisés et de l'outillage payé sont détaillées dans la section sur la propriété ci-dessous.
 
 ## L'ODM en pratique
 
@@ -78,15 +77,15 @@ Pour un projet entièrement sur mesure basé sur votre design, les plans 2D, ren
 Un brief permettant d'aboutir à un premier plan exploitable couvre six points :
 
 1. Type de monture — solaire, optique, percée, sport ou hybride.
-2. Orientation matière — acétate, titane, métal, fibre de carbone ou TR-90.
-3. Exigences verres — catégorie, teinte, polarisation, photochromique ou filtre lumière bleue.
+2. [Orientation matière](/fr/blog/eyewear-frame-materials-comparison/) — acétate, titane, métal, fibre de carbone ou TR-90.
+3. [Exigences verres](/fr/blog/eyewear-lens-materials-comparison/) — catégorie, teinte, polarisation, photochromique ou filtre lumière bleue.
 4. Marché cible et prix public — ces paramètres guident le choix des matières et composants plus que tout autre élément.
 5. Marquage — fichier logo, procédé et emplacement.
 6. Quantité par modèle et date de lancement visée.
 
 L'ODM suit les mêmes jalons que l'OEM : un plan technique 2D en 3–10 jours ouvrés, jusqu'à trois séries de révisions, votre accord écrit, puis outillage et échantillon physique, puis production de masse.
 
-Deux limites comptent. Les images de référence orientent un design original ; elles ne constituent pas une licence pour copier la monture d'une autre marque, et nous vous demandons de ne fournir que des designs et logos que vous êtes en droit d'utiliser. Par ailleurs, l'origine du design ne décide pas de la propriété : pour un développement sur mesure conçu à partir de votre brief, les plans vous appartiennent une fois les frais de développement acquittés.
+Les images de référence orientent un design original ; elles ne constituent pas une licence pour copier la monture d'une autre marque, et nous vous demandons de ne fournir que des designs et logos que vous êtes en droit d'utiliser. Même lorsque notre équipe réalise le plan 2D à partir de votre brief, les plans sur mesure vous appartiennent une fois les frais de développement acquittés.
 
 ## Private label sur base catalogue
 
@@ -116,27 +115,23 @@ Quelques règles qu'il vaut mieux connaître dès le départ :
 - **L'existence d'un outillage ne lève pas le minimum.** Réutiliser une construction catalogue économise le moule, pas la quantité.
 - **Les échantillons servent à l'évaluation, pas à l'approvisionnement en petites quantités.** Ils préparent une commande de production ; ils ne permettent pas d'acheter 20 ou 50 paires.
 
-Un détail matière modifie le plan de coloris. Les plaques d'acétate Mazzucchelli imposent un minimum de matière première nettement plus élevé — de quoi produire environ 1 000 paires d'un modèle dans un seul coloris — si bien qu'une première commande en acétate italien équivaut en pratique à un coloris par modèle. Avec l'acétate JIMEI ou JINYU, le fractionnement en trois coloris fonctionne dès 100 paires par coloris.
+Un détail matière modifie le plan de coloris. Les plaques d'acétate Mazzucchelli imposent un minimum de matière première nettement plus élevé — de quoi produire environ 1 000 paires d'un modèle dans un seul coloris — si bien qu'une première commande en acétate italien équivaut en pratique à un coloris par modèle. Avec l'acétate JIMEI ou JINYU, le fractionnement en trois coloris fonctionne dès 100 paires par coloris. Pour le détail complet, consultez le [guide MOQ des lunettes sur mesure](/fr/faq/custom-eyewear-moq/).
 
 ![MOQ lunettes en acétate et répartition de production en trois coloris](/media/blogs/oem-vs-odm-eyewear/moq-colour-split.webp)
 
-## Le prix de l'échantillon n'est pas le prix de votre commande
+## Frais d'échantillon, conditions de paiement et ce qui vous revient
 
-C'est l'erreur d'interprétation la plus fréquente que nous observons. Un échantillon sur mesure n'est pas une petite série de production. Une monture unique supporte le travail de conception, l'outillage, l'approvisionnement matière, les composants dédiés et les opérations manuelles qui seraient autrement amortis sur des centaines de paires ; le tarif d'échantillon est donc bien supérieur au prix unitaire de série.
-
-Les frais éligibles d'échantillon, de développement, d'outillage et de plans 2D sont crédités sur les paiements de série dès que le même design atteint un cumul de 1 000 paires sous 12 mois, hors transport. Pour les constructions en injection TR-90, un seuil cumulé distinct et plus élevé s'applique et figure dans le devis. Lorsqu'un premier devis paraît élevé à la paire, séparez les postes ponctuels des coûts récurrents : c'est le coût récurrent qui compte en volume.
-
-## Ce que vous payez, et ce qui vous revient
+**Un échantillon sur mesure n'est pas une petite série de production — une seule monture concentre le travail de conception, l'outillage, l'approvisionnement matière, les composants sur mesure et les opérations manuelles, si bien que le tarif d'échantillon est nettement supérieur au prix unitaire de série.** Lorsqu'un premier devis paraît élevé à la paire, séparez les postes ponctuels du prix unitaire récurrent.
 
 Les frais d'échantillonnage, de développement et d'outillage sont réglés en totalité avant le démarrage de chaque étape ; l'usine ne porte pas les coûts de développement en attente d'une commande ultérieure. La production de masse nécessite un acompte de 50 % par T/T après approbation de l'échantillon, le solde étant dû avant expédition. Les règlements s'effectuent en USD par virement bancaire, les prix unitaires sont EXW par défaut et l'expédition passe par DHL ou votre transitaire désigné, fret, droits et taxes étant chiffrés séparément.
 
-Trois clauses limitent le risque de financer un développement sans suite :
+Trois clauses limitent le risque de payer un développement avant de vous engager sur les volumes :
 
-- **Crédit des frais.** Comme indiqué ci-dessus : les frais éligibles sont crédités dès que le même design atteint 1 000 paires sous 12 mois, hors fret. Le TR-90 suit son propre seuil.
-- **Arrêt avant l'outillage.** Si vous examinez les plans 2D et arrêtez avant le lancement de l'outillage, le coût du travail de conception 2D déjà réalisé est retenu et le solde restant est remboursé sur le compte d'origine sous 10 jours ouvrés, déduction faite de 0,5 % de frais de transfert. Les plans 2D finalisés restent votre propriété.
-- **Propriété des outillages.** Les moules et outillages payés par le client appartiennent au client. Ils restent normalement dans notre usine pour la production, ne sont jamais utilisés pour un autre client et peuvent être restitués sur demande une fois toutes les sommes dues réglées. Les réassorts sur le même design n'entraînent aucun nouveau coût de moule tant que l'outillage reste exploitable.
+- **Crédit des frais.** Les frais éligibles d'échantillon, de développement, d'outillage et de plans 2D sont crédités sur les paiements de série dès que le même design atteint un cumul de 1 000 paires sous 12 mois, hors transport. Pour les constructions en injection TR-90, les frais d'outillage et d'échantillon sont crédités dès que le même modèle atteint un cumul de 30 000 paires sous 24 mois (hors transport et taxes), comme indiqué dans le devis.
+- **Arrêt avant l'outillage.** Si vous vous arrêtez avant le lancement de l'outillage — après avoir examiné et approuvé les plans 2D — USD 200 sont retenus pour le travail 2D réalisé et le solde restant est remboursé sur le compte d'origine sous 10 jours ouvrés, déduction faite de 0,5 % de frais de transfert. Les plans 2D finalisés restent votre propriété.
+- **Non remboursable une fois l'outillage lancé.** Une fois l'outillage lancé, le moule est usiné pour votre design et aucun remboursement ne s'applique, bien que l'outillage payé reste votre propriété selon les règles ci-dessous.
 
-Une fois l'outillage lancé, le moule est usiné pour votre design et aucun remboursement ne s'applique.
+Consultez les [conditions complètes des frais d'échantillon et de développement](/fr/faq/oem-sample-development-fees/).
 
 ## Calendrier et point de départ du décompte
 
@@ -148,7 +143,7 @@ Une fois l'outillage lancé, le moule est usiné pour votre design et aucun remb
 | Outillage et échantillon entièrement sur mesure | 60 jours ouvrés | Plan approuvé et frais correspondants réglés en totalité |
 | Production de masse | 60 jours ouvrés | Échantillon approuvé et acompte de 50 % reçu |
 
-Planifiez à rebours depuis votre date de lancement. Une première collection entièrement sur mesure prend de manière réaliste environ cinq à six mois de bout en bout une fois intégrées la validation du design, l'approbation des échantillons et la fabrication. Si ce délai dépasse votre fenêtre de tir, un projet sur base catalogue ou l'adaptation d'une construction existante constitue l'alternative réaliste.
+Planifiez à rebours depuis votre date de lancement. Une première collection entièrement sur mesure prend de manière réaliste environ cinq à six mois de bout en bout une fois intégrées la validation du design, l'approbation des échantillons et la fabrication. Si ce délai dépasse votre fenêtre de tir, un projet sur base catalogue ou l'adaptation d'une construction existante constitue l'alternative réaliste. Consultez les [délais de production OEM/ODM](/fr/faq/oem-odm-production-lead-times/).
 
 ![Savoir-faire, développement d'outillage et calendrier d'échantillonnage en lunetterie](/media/blogs/oem-vs-odm-eyewear/tooling-sampling-timeline.webp)
 
@@ -156,13 +151,13 @@ Planifiez à rebours depuis votre date de lancement. Une première collection en
 
 La propriété suit le paiement et varie selon la voie retenue :
 
-- **Plans.** Pour un projet entièrement sur mesure développé à partir de votre design, les plans 2D, rendus et plans de fabrication vous appartiennent et ne sont pas réutilisés pour un autre client.
-- **Outillages.** Les outillages intégralement payés sont les vôtres, réservés à votre design confirmé et stockés dans notre usine pour la production, sauf demande de restitution de votre part.
+- **Plans et CAO/CAD.** Pour un projet entièrement sur mesure développé à partir de votre design, les plans 2D, rendus et plans de fabrication vous appartiennent une fois les frais de développement correspondants réglés et ne sont pas réutilisés pour un autre client ; les fichiers 3D/CAD sont des livrables payants distincts produits uniquement lorsqu'ils sont explicitement convenus.
+- **Outillages.** L'outillage intégralement payé est à vous, réservé exclusivement à votre projet confirmé, et reste normalement dans notre usine pour la production (les réassorts n'entraînent aucun nouveau coût de moule tant que le moule reste exploitable sans nouvelles pièces sur mesure). Une fois toutes les sommes dues réglées, l'outillage payé peut être restitué à vos frais de transport.
 - **Modèles catalogue et savoir-faire.** Ils restent la propriété de Kssmi, raison pour laquelle un projet private label sur base catalogue ne peut pas être exclusif.
 - **NDA.** Nous pouvons relire et signer votre NDA, ou fournir notre NDA mutuel sur demande, avant tout partage de designs confidentiels.
 - **Confidentialité clients.** Nous ne confirmons ni ne révélons les marques pour lesquelles nous fabriquons.
 
-Si l'exclusivité compte, la voie adaptée est un design sur mesure avec outillage payé : le moule est utilisé exclusivement pour votre projet. Une forme catalogue portant votre logo ne peut pas devenir exclusive.
+Si l'exclusivité compte, la voie adaptée est un design sur mesure avec outillage payé : le moule est utilisé exclusivement pour votre projet. Une forme catalogue portant votre logo ne peut pas devenir exclusive. Consultez les [conditions de NDA et de propriété d'outillage](/fr/faq/eyewear-nda-and-tooling-ownership/).
 
 ## Ce que nous ne faisons pas
 
@@ -190,43 +185,73 @@ Nous ne chiffrons pas un projet avant de voir le design ou la référence. Un cr
 
 ### 1. Quelle est la différence entre OEM, ODM et private label ?
 
-L'OEM signifie que nous fabriquons selon votre design confirmé. L'ODM signifie que nous développons le design à partir de vos orientations. Le private label décrit à qui appartient la marque apposée sur le produit et peut s'appliquer à un projet catalogue ou sur mesure.
+**OEM et ODM sont des voies de conception ; le private label est une couche de marque.**
+
+- **OEM :** nous fabriquons selon votre design ou spécification technique confirmée.
+- **ODM :** nous développons le design à partir de votre croquis, photo ou concept, tandis que le private label appose votre marque sur une monture catalogue ou sur mesure.
 
 ### 2. OEM ou ODM : qu'est-ce qui convient le mieux à une nouvelle marque de lunettes ?
 
-Cela dépend de ce que vous pouvez envoyer aujourd'hui. Avec un concept mais sans design finalisé, l'ODM est le chemin le plus court car notre équipe réalise le plan. Avec une spécification confirmée, l'OEM évite de payer deux fois le travail de conception. Sans l'un ni l'autre, partez des références catalogue et évaluez des échantillons.
+**Choisissez selon les éléments de design que vous pouvez envoyer aujourd'hui.**
+
+- **L'ODM** convient à un concept ou une photo de référence car notre équipe d'ingénierie réalise le plan 2D ; **l'OEM** convient à une spécification finalisée sans payer deux fois le travail de conception.
+- Si vous n'avez ni l'un ni l'autre, commencez par évaluer des échantillons de référence catalogue avant de décider de personnaliser.
 
 ### 3. Quel est le minimum de commande ?
 
-La plupart des modèles sur mesure en acétate, métal et titane démarrent à 300 paires par modèle, généralement réparties jusqu'à trois coloris de 100 paires. La fibre de carbone démarre à 200 paires par modèle. Le TR-90 exige 1 200 paires par modèle, avec au moins 600 paires par coloris. Le minimum s'applique par modèle, pas par commande.
+**La plupart des modèles sur mesure en acétate, métal et titane démarrent à 300 paires par modèle.**
+
+- **MOQ montures :** 300 paires/modèle pour acétate, métal et titane (jusqu'à 3 coloris × 100) ; 200 pour la fibre de carbone ; 1 200 pour le TR-90 (au moins 600 paires par coloris).
+- **Règle par modèle :** les minimums s'appliquent par modèle, et non par commande, et ne peuvent pas être mutualisés entre modèles.
 
 ### 4. Puis-je répartir le minimum entre plusieurs modèles ou coloris ?
 
-Entre coloris d'un même modèle, oui : 300 paires peuvent représenter trois coloris de 100. Entre modèles différents, non. Chaque modèle implique son propre développement et lancement en fabrication, et un premier lot partiel n'est pas produit pour être complété plus tard.
+**Entre coloris d'un même modèle, oui ; entre modèles différents, non.**
+
+- Un modèle standard à 300 paires se répartit en jusqu'à trois coloris de 100 paires (sauf utilisation de plaques italiennes Mazzucchelli, qui fonctionnent en pratique sur un seul coloris par lot de 300 paires).
+- Chaque modèle implique son propre outillage et sa propre mise en fabrication, et aucun premier lot partiel n'est produit pour être complété plus tard.
 
 ### 5. Le tarif de l'échantillon correspond-il au prix de ma commande ?
 
-Non. Un échantillon sur mesure concentre sur une seule monture les coûts ponctuels de design, d'outillage et de réglage ; il coûte donc plus cher qu'un prix unitaire de série. Les frais éligibles sont crédités sur les paiements de masse une fois que le même design atteint 1 000 paires sous 12 mois, hors transport ; le TR-90 suit un seuil distinct.
+**Non — un échantillon concentre sur une seule monture les coûts ponctuels de conception, d'outillage et de réglage.**
+
+- Les frais d'échantillon sont toujours supérieurs au prix unitaire de série car la préparation ponctuelle n'est pas répartie sur des centaines de paires.
+- Les frais éligibles sont crédités sur la production de série à 1 000 paires cumulées sous 12 mois (30 000 paires sous 24 mois pour le TR-90), hors transport et taxes TR-90.
 
 ### 6. Faut-il des fichiers CAD ou un designer pour démarrer ?
 
-Non. Un croquis, une photo produit, une image de référence ou un concept généré par IA suffit pour la revue d'ingénierie. Notre équipe réalise le plan technique 2D pour votre validation.
+**Non — un croquis, une photo produit, une image de référence ou un concept généré par IA suffit.**
+
+- Notre équipe d'ingénierie étudie votre brief et réalise le plan technique 2D en 3–10 jours ouvrés pour votre accord écrit.
+- Les fichiers 3D/CAD ne sont produits qu'en tant que livrables payants distincts lorsqu'ils sont explicitement convenus.
 
 ### 7. À qui appartiennent le moule et les plans ?
 
-Pour un projet entièrement sur mesure basé sur votre design, les plans vous appartiennent une fois les frais de développement payés, et l'outillage intégralement payé est à vous, réservé à votre projet. Les modèles catalogue et le savoir-faire de fabrication restent la propriété de Kssmi.
+**Les plans 2D sur mesure et l'outillage intégralement payé vous appartiennent ; les modèles catalogue restent à Kssmi.**
+
+- Une fois les frais de développement payés, les plans 2D, rendus et plans de fabrication sont à vous et ne sont jamais réutilisés pour un autre acheteur.
+- L'outillage payé est exclusif à votre projet et peut être restitué une fois toutes les sommes dues réglées (transport à votre charge).
 
 ### 8. Puis-je obtenir un design exclusif ?
 
-Oui, via un design sur mesure avec outillage payé : le moule est utilisé uniquement pour votre projet. Une construction catalogue employée en private label reste disponible pour d'autres acheteurs et ne peut pas devenir exclusive.
+**Oui, via un design sur mesure avec outillage payé confirmé par écrit.**
+
+- Les moules personnalisés sont réservés exclusivement à votre projet et ne sont jamais utilisés pour d'autres clients.
+- Une forme catalogue portant votre logo ne peut pas devenir exclusive et reste disponible pour d'autres acheteurs.
 
 ### 9. Vendez-vous du stock prêt à l'expédition ?
 
-Non. Les modèles catalogue sont des références et des échantillons d'évaluation ; chaque paire produite est fabriquée pour une marque. Les échantillons sur stock servent à évaluer la qualité et mènent à une commande de production.
+**Non — chaque paire produite est fabriquée sur commande pour une marque.**
+
+- Les modèles catalogue servent strictement de références de design et non de stock de gros.
+- Les échantillons d'évaluation sur stock prennent 2–5 jours ouvrés (ou ~10 jours ouvrés avec un logo standard à US$15/modèle) pour vérifier la qualité de fabrication avant la production en série.
 
 ### 10. Pouvez-vous fournir un packaging retail ou des verres correcteurs ?
 
-Non. Nous ne fabriquons ni ne fournissons de packaging retail, et nous ne produisons pas de verres correcteurs. Les montures optiques sont expédiées avec des verres de démonstration.
+**Non — nous ne fabriquons ni packaging retail ni verres correcteurs.**
+
+- Vous pouvez commander étuis, coffrets et chiffons auprès d'un fournisseur spécialisé et nous les expédier pour un conditionnement gratuit avec les lunettes finies.
+- Les montures optiques sont expédiées avec des verres de démonstration prêts pour le montage par un opticien local.
 ---
 
 ## Résumé

@@ -18,6 +18,7 @@ tags:
   - private-label-komponenten
 seoTitle: "Brillen-Logos, Drahtkerne & Sonderteile | Kssmi"
 seoDescription: "Planen Sie Brillenlogos, 3D-Ölpress-Metalldekore, Kupfer-Drahtkerne ab 300 Stk., 18 PVD-Farben, Scharniere, Innengravur und beigestellte Etuis."
+seoKeywords: "individuelles Brillen-Branding, Brillen-Logogravur, maßgefertigte Brillen-Metallteile, individuelle Kupfer-Drahtkerne für Brillen, PVD-Beschichtung für Brillen, Hersteller von Brillenscharnieren, Private-Label-Brillen-Branding"
 ---
 
 ## Kurzantwort
@@ -73,7 +74,7 @@ Weitere 3D-Optionen umfassen: **Ölpress-Reliefs**, **durchbrochene Openwork-Pla
 
 ## Scharniere, Nasenpads und 18 PVD-Beschichtungsfarben
 
-**Zuverlässige Mechanik entsteht durch passende Scharnierglieder, Beschichtungsdurchgänge und Pads – bei 18 PVD-Farben, Spiegelbeschichtung ca. USD 0,60 pro Paar und Durchgang sowie rund 3.000 Paar/Modell für explizite internationale Scharniermarken.**
+**Zuverlässige Mechanik entsteht durch passende Scharnierglieder, Beschichtungsdurchgänge und Pads abgestimmt auf das [Rahmenmaterial](/de/blog/eyewear-frame-materials-comparison/) – bei 18 PVD-Farben, Spiegelbeschichtung ca. USD 0,60 pro Paar und Durchgang sowie rund 3.000 Paar/Modell für explizite internationale Scharniermarken.**
 
 Standardaufträge ab 300 Paar laufen zuverlässig auf präzisen **3-, 5- und 7-teiligen** Shenzhen-Scharnieren für [Metall-](/de/product/metal-sunglasses/) und [Titanfassungen](/de/product/titanium-sunglasses/). Verlangt ein Projekt eine bestimmte **internationale Scharniermarke**, gilt dafür ein separates Mindestvolumen von rund **3.000 Paar je Modell**.
 
@@ -97,7 +98,7 @@ Standardaufträge ab 300 Paar laufen zuverlässig auf präzisen **3-, 5- und 7-t
 **Wir produzieren, liefern oder vermitteln keine eigenen Retail-Verpackungen – weder Etuis noch Hardcases, Boxen oder Tücher – Sie bestellen diese direkt beim Verpackungsspezialisten und senden sie uns zum kostenfreien Einpacken ins Werk.**
 
 - **Gängiges 4-teiliges Set:** Putztuch, Etui, Umkarton und Garantiekarte nach Materialien Ihrer Verpackungsfabrik.
-- **Kostenloses Verpacken vor Versand:** nach rechtzeitiger Abstimmung von Maßen und Liefertermin packen wir Ihre Sonnenbrillen oder [Korrektionsfassungen](/de/product/optical-frames/) kostenfrei vor dem Versand ein. Siehe [FAQ](/de/faq/) und [Über uns](/de/about-us/).
+- **Kostenloses Verpacken vor Versand:** nach rechtzeitiger Abstimmung von Maßen und Liefertermin packen wir Ihre Sonnenbrillen oder [Korrektionsfassungen](/de/product/optical-frames/) kostenfrei vor dem Versand ein. Weitere Details zu Projektabläufen, MOQs und Konditionen finden Sie im [OEM-vs-ODM-Brillenleitfaden](/de/blog/oem-vs-odm-eyewear/), in den [FAQ](/de/faq/) und unter [Über uns](/de/about-us/).
 
 ![Seitenansicht eines geformten Titanbügels mit dunkler PVD-Gunmetal-Veredelung](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -105,43 +106,73 @@ Standardaufträge ab 300 Paar laufen zuverlässig auf präzisen **3-, 5- und 7-t
 
 ### 1. Welches Dateiformat benötigt Kssmi für das Logo auf Mustern?
 
-Vektordateien als AI, PDF, EPS oder SVG inklusive exakter Abmessungen und Wunschposition, damit sie direkt im 2D-Plan vermaßt werden.
+**Senden Sie Vektordateien im Format AI, PDF, EPS oder SVG mit exakten Abmessungen und Positionierung.**
+
+- Vektordateien werden direkt in Ihre technische 2D-Zeichnung übernommen, sodass Logoposition und Proportion (linker Bügel, rechter Bügel, Front oder Glas) vor Werkzeugbau und Musterung freigegeben werden.
+- Wenn Sie eine komplett neue Markenidentität benötigen, finalisieren Sie die Vektordaten zunächst mit einem Brand-Designer.
 
 ### 2. Worin unterscheiden sich Lasergravur und hydraulisches Prägen?
 
-Laser erzeugt flache Oberflächenlinien (natur oder Gold/Silber/Weiß/Schwarz/Rot). Hydraulisches Ölpress-Prägen ist unsere Standardroute für echte 3D-Reliefs bis ca. 1 mm Musterdetail nach Prüfung am realen Muster.
+**Lasergravur erzeugt flache Oberflächenmarkierungen, während hydraulisches Prägen (Ölpresse) erhabene 3D-Komponenten formt.**
+
+- **Lasergravur:** feine flache Linien und Schriftzüge, naturbelassen oder farbig gefüllt in Gold, Silber, Weiß, Schwarz oder Rot.
+- **Hydraulisches Ölpress-Prägen:** erhabene 3D-Logos, Stege und Zierplaketten mit feinen Musterdetails bis ca. 1 mm, bestätigt in der technischen Prüfung und am physischen Muster.
 
 ### 3. Lassen sich detailreiche KI-Wappen 1:1 auf Bügel übertragen?
 
-Meist erst nach technischer Vereinfachung: bei 10–20 mm schließen enge Innenräume. Wir liefern vorab eine klare Skaleneinschätzung und eine angepasste 2D-Vorlage.
+**In der Regel nicht ohne technische Vereinfachung für den Brillenmaßstab.**
+
+- Für große Monitore gezeichnete Muster enthalten oft enge Innenlinien, die bei Verkleinerung auf ein 10–20 mm-Emblem zulaufen.
+- Kssmi gibt vorab eine klare Skaleneinschätzung und bereitet vor dem Werkzeugbau eine angepasste Zeichnung mit geöffneten Abständen zur Freigabe vor.
 
 ### 4. Wie hoch sind Werkzeugkosten und MOQ für eigene Kupfer-Drahtkerne?
 
-USD 200 Werkzeugkosten (in Ihrem Eigentum) plus eigenes MOQ von 300 Stück (`pcs`) je Muster ab ca. USD 0,35/Stk.; jede Beschichtungsfarbe zählt als separate 300-Stück-Variante.
+**Ein individueller Kupfer-Drahtkern erfordert ein eigenes Werkzeug für USD 200 sowie 300 Stück (`pcs`) je Muster und Beschichtungsfarbe.**
+
+- Das Werkzeug für USD 200 geht nach Zahlung vollständig in Ihr Eigentum über; die Stückpreise beginnen je nach Komplexität bei etwa USD 0,35 pro Stück.
+- Jede Beschichtungsfarbe (Gold, Champagnergold, Silber oder Gunmetal) zählt als eigene Variante mit separatem 300-Stück-Minimum.
 
 ### 5. Welche PVD- und Spiegelfinishes gibt es für Metall?
 
-18 Standard-PVD-Farben stehen bereit. Breite Spiegelflächen laufen meist über 2–3 Durchgänge zu etwa USD 0,60/Paar/Durchgang laut Angebot bei höherem MOQ.
+**Wir bieten 18 Standard-PVD-Farboptionen, darunter Gold, Roségold, Silber/Chrom und Gunmetal.**
+
+- Breite Spiegelflächen erfordern eine Mehrfachbeschichtung (typischerweise 2–3 Durchgänge, gelegentlich mehr), die laut Angebot separat mit rund USD 0,60 pro Paar und Durchgang berechnet wird.
+- Mehrfach-Spiegelfinishes haben höhere MOQs und längere Durchlaufzeiten als Standardbeschichtungen.
 
 ### 6. Wann Shenzhen-Standardscharniere vs. internationale Scharniermarke?
 
-3-, 5- und 7-teilige Standardscharniere decken 300-Paar-Serien nahtlos ab; eine explizite internationale Scharniermarke erfordert rund 3.000 Paar je Modell.
+**Nutzen Sie 3-, 5- oder 7-teilige Shenzhen-Scharniere für Standard-Launches ab 300 Paar; wählen Sie eine internationale Marke nur bei höheren Stückzahlen.**
+
+- Standard-Shenzhen-Scharniere passen bei vergleichbarer Spannung und Haltbarkeit nahtlos zum 300-Paar-MOQ.
+- Die Vorgabe einer bestimmten internationalen Scharniermarke löst ein unabhängiges Mindestvolumen von rund 3.000 Paar je Modell aus und ist nicht auf mehrere Modelle aufteilbar.
 
 ### 7. Sind laufende Nummerierungen oder CE-Hinweise innen möglich?
 
-Ja, inklusive Modellcodes, Kundentexten und knapper Limitierung wie `No. 001` ein- oder beidseitig.
+**Ja – Modellcodes, Farbreferenzen, kundenseitig gelieferte Normtexte und limitierte Seriennummern lassen sich in den Bügelinnenseiten anbringen.**
+
+- Kurze Seriennummern wie `No. 001` wirken auf schmalen Bügelflächen sauberer als lange Angaben wie `No. 001 of 300`.
+- Liefern Sie exakte Norm- oder Zertifizierungstexte vor der finalen 2D-Zeichnungsfreigabe an.
 
 ### 8. Kann die Produktion starten, solange die Marke noch angemeldet wird?
 
-Für kompatible Oberflächenlogos (Laser oder Druck) ja – vorbehaltlich abgestimmtem Zeitplan am Produktionsende; Drahtkerne, Plaketten und 3D-Teile müssen vorab fixiert sein.
+**Ja für kompatible Oberflächenlogos; nein für gegossene oder integrierte Bauteile.**
+
+- Oberflächen-Branding wie Lasergravur oder Bügeldruck kann bei vorab vereinbartem Zeitplan in die finale Produktionsphase gelegt werden.
+- Maßgefertigte Kupferkerne, eingelegte Metallplaketten und geprägte 3D-Embleme müssen vor Produktionsbeginn feststehen.
 
 ### 9. Liefert Kssmi eigene Boxen, Etuis oder Tücher?
 
-Nein. Verpackungen bestellen Sie beim Spezialanbieter und senden sie für den kostenlosen Einpackservice ins Werk.
+**Nein – wir fertigen, liefern und vertreiben keine individuellen Retail-Verpackungen.**
+
+- Bestellen Sie Etuis, Boxen, Tücher und Garantiekarten direkt beim Verpackungsspezialisten und senden Sie diese an unser Werk in Shenzhen.
+- Nach vorab bestätigten Maßen und Lieferterminen verpacken wir fertige Brillen kostenfrei in Ihre beigestellte Verpackung.
 
 ### 10. Fallen bei Logoänderungen an Katalogmodellen Werkzeugkosten an?
 
-Reiner Logodruck, Lasergravur oder Standardfarben lösen keine Rahmen-Werkzeugkosten aus; 3D-Plaketten, eigene Kupferkerne oder Formänderungen erfordern eigenes Werkzeug laut Angebot.
+**Oberflächenlogos und Standardfarben vermeiden Rahmenwerkzeuge; individuelle 3D-Hardware löst eigenes Werkzeug aus.**
+
+- Gedruckte Logos, Lasergravuren auf dem Bügel und Standardfinishes belassen die Katalogform ohne Rahmen-Werkzeugkosten.
+- Erhabene 3D-Metallplaketten, eigene Kupfer-Drahtkerne, geänderte Bügelgeometrien oder neue Frontformen erfordern vorab im Angebot bestätigtes Spezialwerkzeug.
 
 ---
 

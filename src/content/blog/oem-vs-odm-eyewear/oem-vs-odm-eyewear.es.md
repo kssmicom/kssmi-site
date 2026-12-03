@@ -18,6 +18,7 @@ tags:
   - desarrollo-gafas-a-medida
 seoTitle: "Gafas OEM vs ODM: ¿cuál es la diferencia? | Kssmi"
 seoDescription: "OEM vs ODM en gafas: quién diseña la montura, a quién pertenece el molde, cuál es realmente el pedido mínimo y por qué el coste de la muestra no es el precio de su pedido."
+seoKeywords: "gafas oem vs odm, fabricante de gafas personalizadas, fábrica de gafas de sol odm, fabricación de gafas marca blanca, desarrollo de gafas a medida, fabricante de gafas de sol oem, rutas de fabricación de gafas"
 ---
 
 ## La respuesta breve
@@ -65,11 +66,9 @@ Por eso dos proyectos descritos ambos como «OEM» pueden cotizar de manera muy 
 
 **En OEM, la labor de la fábrica es producir, no diseñar.** Usted aporta el diseño aprobado; nosotros nos encargamos de los materiales, moldes, montaje, control de calidad y embalaje.
 
-Una especificación OEM operativa cubre medidas de la montura y ajuste, material y color, material y función de las lentes, arte final del logotipo y ubicación, bisagras y fornituras, y cantidades por modelo y por color. Si la especificación está incompleta, las lagunas se resuelven mediante rondas de muestras, lo que consume más tiempo de calendario que resolverlas sobre el papel.
+Una especificación OEM operativa cubre medidas de la montura y ajuste, material y color, material y función de las lentes, [arte final del logotipo y ubicación, bisagras y fornituras](/es/blog/eyewear-branding-logo-hardware/), y cantidades por modelo y por color. Si la especificación está incompleta, las lagunas se resuelven mediante rondas de muestras, lo que consume más tiempo de calendario que resolverlas sobre el papel.
 
-La secuencia es: revisión de ingeniería y cotización, confirmación 2D con hasta tres rondas de revisión, moldes cuando proceda, muestra física y producción en serie tras la aprobación de la muestra.
-
-En un proyecto totalmente a medida basado en su diseño, los planos 2D, renders y planos de producción pasan a ser suyos una vez abonados los honorarios de desarrollo correspondientes y no se reutilizan para otro cliente. El utillaje íntegramente pagado también es suyo y se utiliza únicamente para su proyecto confirmado.
+La secuencia es: revisión de ingeniería y cotización, confirmación 2D con hasta tres rondas de revisión, moldes cuando proceda, muestra física y producción en serie tras la aprobación de la muestra. Las reglas de titularidad de los planos personalizados y del utillaje pagado se detallan en el apartado de titularidad más abajo.
 
 ## ODM en la práctica
 
@@ -78,15 +77,15 @@ En un proyecto totalmente a medida basado en su diseño, los planos 2D, renders 
 Un brief capaz de generar un primer plano utilizable cubre seis puntos:
 
 1. Tipo de montura — gafas de sol, graduado (óptico), al aire, deportivo o híbrido.
-2. Dirección de material — acetato, titanio, metal, fibra de carbono o TR-90.
-3. Requisitos de lentes — categoría, tinte, polarizado, fotocromático o filtro de luz azul.
+2. [Dirección de material](/es/blog/eyewear-frame-materials-comparison/) — acetato, titanio, metal, fibra de carbono o TR-90.
+3. [Requisitos de lentes](/es/blog/eyewear-lens-materials-comparison/) — categoría, tinte, polarizado, fotocromático o filtro de luz azul.
 4. Mercado objetivo y precio de venta al público — determinan la elección de materiales y fornituras más que cualquier otro factor.
 5. Branding — arte final del logotipo, método y ubicación.
 6. Cantidad por modelo y fecha objetivo de lanzamiento.
 
 El ODM sigue los mismos hitos que el OEM: un plano técnico 2D en 3–10 días laborables, hasta tres rondas de revisión, su aprobación por escrito, después moldes y muestra física, y por último producción en serie.
 
-Importan dos límites. Las imágenes de referencia orientan un diseño original; no constituyen licencia para copiar la montura de otra marca, por lo que le pedimos enviar solo diseños y logotipos que tenga derecho a utilizar. Además, el origen del diseño no decide la titularidad: en desarrollos a medida creados a partir de su brief, los planos son suyos una vez pagados los honorarios de desarrollo.
+Las imágenes de referencia orientan un diseño original; no constituyen licencia para copiar la montura de otra marca, por lo que le pedimos enviar solo diseños y logotipos que tenga derecho a utilizar. Incluso cuando nuestro equipo crea el plano 2D a partir de su brief, los planos personalizados son suyos una vez pagados los honorarios de desarrollo.
 
 ## Marca blanca basada en catálogo
 
@@ -116,27 +115,23 @@ Reglas que conviene saber ahora mejor que más adelante:
 - **El utillaje existente no exime del mínimo.** Reutilizar una construcción de catálogo ahorra el molde, no la cantidad.
 - **Las muestras son para evaluación, no para suministro de pedidos pequeños.** Conducen a una orden de producción; no son una vía para comprar 20 o 50 pares.
 
-Un detalle de material cambia el plan de color. La plancha de acetato Mazzucchelli exige un mínimo de materia prima mucho mayor — material suficiente para unos 1.000 pares de un modelo en un solo color —, por lo que un primer pedido en acetato italiano equivale en la práctica a un color por modelo. Con acetato JIMEI o JINYU, el desglose en tres colores funciona desde 100 pares por color.
+Un detalle de material cambia el plan de color. La plancha de acetato Mazzucchelli exige un mínimo de materia prima mucho mayor — material suficiente para unos 1.000 pares de un modelo en un solo color —, por lo que un primer pedido en acetato italiano equivale en la práctica a un color por modelo. Con acetato JIMEI o JINYU, el desglose en tres colores funciona desde 100 pares por color. Para el desglose completo, consulte la [guía de MOQ para gafas a medida](/es/faq/custom-eyewear-moq/).
 
 ![MOQ de gafas de acetato y división de producción en tres colores](/media/blogs/oem-vs-odm-eyewear/moq-colour-split.webp)
 
-## El coste de la muestra no es el precio de su pedido
+## Costes de muestra, condiciones de pago y qué se recupera
 
-Es el malentendido más habitual que vemos. Una muestra a medida no es una pequeña tirada de producción. Una sola montura absorbe el trabajo de diseño, el utillaje, el aprovisionamiento de materiales, los componentes personalizados y el procesado manual que de otro modo se repartirían entre cientos de pares, por lo que el coste de la muestra es mucho mayor que el precio unitario en serie.
-
-Los gastos elegibles de muestra, desarrollo, moldes y 2D se abonan a cuenta de los pagos de producción en serie cuando el mismo diseño alcanza un acumulado de 1.000 pares en un plazo de 12 meses; el transporte queda excluido. Para las construcciones de TR-90 por inyección se aplica un umbral acumulado distinto y superior, indicado en la cotización. Cuando un primer presupuesto parezca elevado por par, separe las partidas únicas de las recurrentes: el importe recurrente es el que cuenta con volumen.
-
-## Qué se paga y qué se recupera
+**Una muestra a medida no es una pequeña tirada de producción — una sola montura concentra el trabajo de diseño, el utillaje, el aprovisionamiento de materiales, los componentes personalizados y el procesado manual, por lo que el coste de la muestra es muy superior al precio unitario en serie.** Cuando un primer presupuesto parezca elevado por par, separe las partidas únicas del precio unitario recurrente.
 
 Los cargos de muestras, desarrollo y moldes se pagan íntegramente antes de que comience su fase; la fábrica no financia costes de desarrollo a cuenta de un pedido posterior. La producción en serie requiere un depósito del 50% por T/T tras la aprobación de la muestra, y el saldo antes del envío. Los pagos se realizan en USD por transferencia bancaria, los precios unitarios son EXW por defecto y el envío se efectúa por DHL o su transitario designado, con flete, aranceles e impuestos cotizados aparte.
 
-Tres condiciones reducen el riesgo de pagar por un desarrollo que no prospere:
+Tres condiciones reducen el riesgo de pagar por un desarrollo antes de comprometer volumen:
 
-- **Crédito de honorarios.** Como se ha indicado: los gastos elegibles se acreditan cuando el mismo diseño alcanza 1.000 pares en 12 meses, excluido el flete. El TR-90 sigue su propio umbral.
-- **Detenerse antes del utillaje.** Si revisa los planos 2D y decide parar antes de que empiece el utillaje, se retiene el coste del trabajo de diseño 2D ya realizado y el saldo restante se reembolsa a la cuenta bancaria original en un plazo de 10 días laborables, menos una comisión de transferencia del 0,5%. Los planos 2D completados siguen siendo suyos.
-- **Propiedad del utillaje.** Los moldes y utillajes pagados por el cliente pertenecen al cliente. Normalmente permanecen en nuestra fábrica para producción, nunca se utilizan para otro cliente y pueden entregarse previa solicitud una vez liquidados todos los importes pendientes. Las repeticiones de producción sobre el mismo diseño no conllevan nuevo coste de molde mientras el utillaje siga siendo utilizable.
+- **Crédito de honorarios.** Los gastos elegibles de muestra, desarrollo, utillaje y 2D se abonan a cuenta de los pagos de producción en serie cuando el mismo diseño alcanza un acumulado de 1.000 pares en un plazo de 12 meses, excluido el transporte. Para las construcciones de TR-90 por inyección, los costes de utillaje y muestra se abonan cuando el mismo modelo alcanza un acumulado de 30.000 pares en un plazo de 24 meses (excluidos flete e impuestos), según se indica en la cotización.
+- **Detenerse antes del utillaje.** Si se detiene antes de que empiece el utillaje — tras revisar y aprobar los planos 2D — se retienen USD 200 por el trabajo 2D completado y el saldo restante se reembolsa a la cuenta pagadora original en un plazo de 10 días laborables, menos una comisión de transferencia del 0,5%. Los planos 2D completados siguen siendo suyos.
+- **No reembolsable una vez iniciado el utillaje.** Una vez que comienza el utillaje, el molde se mecaniza para su diseño y no se aplica reembolso, aunque el utillaje pagado sigue siendo suyo según las reglas de titularidad que figuran más abajo.
 
-Una vez que comienza el utillaje, el molde se mecaniza para su diseño y no se aplica reembolso.
+Consulte las [condiciones completas de tarifas de muestra y desarrollo](/es/faq/oem-sample-development-fees/).
 
 ## Plazos y cuándo empieza a correr el reloj
 
@@ -148,7 +143,7 @@ Una vez que comienza el utillaje, el molde se mecaniza para su diseño y no se a
 | Moldes y muestra totalmente a medida | 60 días laborables | Plano aprobado y gastos correspondientes abonados íntegramente |
 | Producción en serie | 60 días laborables | Muestra aprobada y depósito del 50% recibido |
 
-Planifique hacia atrás desde su fecha de lanzamiento. De manera realista, una primera colección totalmente a medida tarda unos cinco o seis meses de principio a fin una vez sumadas la confirmación del diseño, la aprobación de muestras y la producción. Si ese plazo supera su margen disponible, la alternativa realista es un proyecto basado en catálogo o la adaptación de una construcción existente.
+Planifique hacia atrás desde su fecha de lanzamiento. De manera realista, una primera colección totalmente a medida tarda unos cinco o seis meses de principio a fin una vez sumadas la confirmación del diseño, la aprobación de muestras y la producción. Si ese plazo supera su margen disponible, la alternativa realista es un proyecto basado en catálogo o la adaptación de una construcción existente. Consulte los [plazos de producción OEM/ODM](/es/faq/oem-odm-production-lead-times/).
 
 ![Desarrollo de utillaje y plazos de muestreo artesanal en fabricación de gafas](/media/blogs/oem-vs-odm-eyewear/tooling-sampling-timeline.webp)
 
@@ -156,13 +151,13 @@ Planifique hacia atrás desde su fecha de lanzamiento. De manera realista, una p
 
 La titularidad sigue al pago y difiere según la ruta:
 
-- **Planos.** En un proyecto totalmente a medida desarrollado a partir de su diseño, los planos 2D, renders y planos de producción le pertenecen y no se reutilizan para otro cliente.
-- **Utillaje.** Los moldes íntegramente pagados son suyos, quedan reservados para su diseño confirmado y se almacenan en nuestra fábrica para producción salvo que solicite su devolución.
+- **Planos y CAD.** En un proyecto totalmente a medida desarrollado a partir de su diseño, los planos 2D, renders y planos de producción le pertenecen una vez pagados los honorarios de desarrollo correspondientes y no se reutilizan para otro cliente; los archivos 3D/CAD son entregables de pago independientes que solo se producen cuando se acuerdan expresamente.
+- **Utillaje.** El utillaje íntegramente pagado es suyo, queda reservado exclusivamente para su proyecto confirmado y normalmente permanece en nuestra fábrica para la producción (los pedidos repetidos no conllevan nuevo coste de molde mientras el molde siga siendo utilizable sin nuevas piezas personalizadas). Una vez liquidados todos los importes debidos, el utillaje pagado puede liberarse con coste de transporte a su cargo.
 - **Modelos de catálogo y know-how.** Siguen siendo propiedad de Kssmi, razón por la cual un proyecto de marca blanca basado en catálogo no puede ser exclusivo.
 - **NDA.** Podemos revisar y firmar su NDA, o facilitar nuestro NDA mutuo previa solicitud, antes de compartir diseños confidenciales.
 - **Confidencialidad de clientes.** No confirmamos ni comentamos para qué marcas fabricamos.
 
-Si la exclusividad es clave, la vía es un diseño a medida con molde pagado: el molde se usa únicamente para su proyecto. Una forma de catálogo con su logotipo no puede hacerse exclusiva.
+Si la exclusividad es clave, la vía es un diseño a medida con molde pagado: el molde se usa únicamente para su proyecto. Una forma de catálogo con su logotipo no puede hacerse exclusiva. Consulte las [condiciones de NDA y titularidad de moldes](/es/faq/eyewear-nda-and-tooling-ownership/).
 
 ## Qué no hacemos
 
@@ -190,43 +185,73 @@ No cotizamos un proyecto antes de ver el diseño o la referencia. Basta un bocet
 
 ### 1. ¿Cuál es la diferencia entre OEM, ODM y marca blanca?
 
-OEM significa que fabricamos según su diseño confirmado. ODM significa que desarrollamos el diseño a partir de sus directrices. Marca blanca describe de quién es la marca que lleva el producto y puede aplicarse a un proyecto basado en catálogo o a medida.
+**OEM y ODM son rutas de diseño; marca blanca es una capa de branding.**
+
+- **OEM:** fabricamos según su diseño o especificación técnica confirmada.
+- **ODM:** desarrollamos el diseño a partir de su boceto, foto o concepto, mientras que la marca blanca coloca su marca sobre una montura de catálogo o a medida.
 
 ### 2. ¿Es mejor OEM u ODM para una nueva marca de gafas?
 
-Depende de lo que pueda enviar hoy. Con un concepto pero sin diseño terminado, ODM es el camino más corto porque nuestro equipo elabora el plano. Con una especificación confirmada, OEM evita pagar dos veces por el trabajo de diseño. Sin ninguno de los dos, empiece por referencias de catálogo y evalúe muestras.
+**Elija según los activos de diseño que pueda enviar hoy.**
+
+- **ODM** encaja con un concepto o foto de referencia porque nuestro equipo de ingeniería elabora el plano 2D; **OEM** encaja con una especificación terminada sin pagar dos veces por el trabajo de diseño.
+- Si no dispone de ninguno, empiece evaluando muestras de referencia del catálogo antes de decidir si personalizar.
 
 ### 3. ¿Cuál es el pedido mínimo?
 
-La mayoría de los modelos a medida en acetato, metal y titanio parten de 300 pares por modelo, normalmente divididos en hasta tres combinaciones de color de 100 pares. La fibra de carbono parte de 200 pares por modelo. El TR-90 requiere 1.200 pares por modelo, con al menos 600 pares por color. El mínimo es por modelo, no por pedido.
+**La mayoría de los modelos a medida en acetato, metal y titanio parten de 300 pares por modelo.**
+
+- **MOQ de montura:** 300 pares/modelo para acetato, metal y titanio (hasta 3 combinaciones de color × 100); 200 para fibra de carbono; 1.200 para TR-90 (al menos 600 pares por color).
+- **Regla por modelo:** los mínimos se aplican por modelo, no por pedido, y no pueden agruparse entre estilos.
 
 ### 4. ¿Puedo repartir el mínimo entre varios modelos o colores?
 
-Entre colores del mismo modelo sí: 300 pares pueden ser tres combinaciones de 100. Entre modelos distintos no. Cada modelo conlleva su propio desarrollo y puesta en marcha, y no se fabrica un primer lote parcial para completarlo más tarde.
+**Entre colores del mismo modelo, sí; entre modelos distintos, no.**
+
+- Un modelo estándar de 300 pares se divide en hasta tres combinaciones de color de 100 pares (salvo si se usa plancha italiana Mazzucchelli, que en la práctica funciona con un color por lote de 300 pares).
+- Cada modelo conlleva su propio utillaje y puesta en marcha productiva, y no se fabrican primeros lotes parciales para completarlos más tarde.
 
 ### 5. ¿El coste de la muestra es el precio de mi pedido?
 
-No. Una muestra a medida concentra en una sola montura los costes únicos de diseño, utillaje y preparación, por lo que cuesta más que el precio unitario en serie. Los gastos elegibles se acreditan contra pagos de producción en serie cuando el mismo diseño alcanza 1.000 pares en 12 meses, excluido el transporte; el TR-90 sigue un umbral independiente.
+**No — una muestra concentra costes únicos de diseño, utillaje y preparación en una sola montura.**
+
+- Los cargos de muestra son siempre superiores al precio unitario en serie porque la preparación única no se reparte entre cientos de pares.
+- Los gastos elegibles se acreditan contra producción en serie al alcanzar 1.000 pares acumulados en 12 meses (30.000 pares en 24 meses para TR-90), excluidos el flete y los impuestos de TR-90.
 
 ### 6. ¿Necesito archivos CAD o un diseñador para empezar?
 
-No. Un boceto, foto de producto, imagen de referencia o concepto generado con IA es suficiente para la revisión de ingeniería. Nuestro equipo elabora el plano técnico 2D para su aprobación.
+**No — basta un boceto, foto de producto, imagen de referencia o concepto generado con IA.**
+
+- Nuestro equipo de ingeniería revisa su brief y elabora el plano técnico 2D en 3–10 días laborables para su aprobación por escrito.
+- Los archivos 3D/CAD solo se producen como entregables de pago independientes cuando se acuerdan expresamente.
 
 ### 7. ¿A quién pertenecen el molde y los planos?
 
-En un proyecto totalmente a medida basado en su diseño, los planos le pertenecen una vez pagados los gastos de desarrollo, y el utillaje íntegramente pagado es suyo, reservado para su proyecto. Los modelos de catálogo y el know-how de fabricación siguen siendo de Kssmi.
+**Los planos 2D personalizados y el utillaje íntegramente pagado le pertenecen; los modelos de catálogo siguen siendo de Kssmi.**
+
+- Una vez pagados los gastos de desarrollo, los planos 2D, renders y planos de producción son suyos y nunca se reutilizan para otro comprador.
+- El utillaje pagado es exclusivo para su proyecto y puede liberarse una vez liquidados todos los importes debidos (transporte a su cargo).
 
 ### 8. ¿Puedo conseguir un diseño exclusivo?
 
-Sí, mediante un diseño a medida con molde pagado: el molde se utiliza solo para su proyecto. Una construcción de catálogo usada en marca blanca sigue disponible para otros compradores y no puede hacerse exclusiva.
+**Sí, mediante un diseño a medida con utillaje pagado confirmado por escrito.**
+
+- Los moldes personalizados se reservan exclusivamente para su proyecto y nunca se utilizan para otros clientes.
+- Una forma de catálogo con su logotipo no puede hacerse exclusiva y sigue disponible para otros compradores.
 
 ### 9. ¿Venden stock listo para entrega?
 
-No. Los modelos de catálogo son referencias y muestras de evaluación; cada par fabricado se produce para una marca. Las muestras de stock sirven para evaluar la calidad y conducen a un pedido de producción.
+**No — cada par de producción se fabrica bajo pedido para una marca.**
+
+- Los modelos de catálogo sirven estrictamente como referencias de diseño y no como inventario mayorista.
+- Las muestras de evaluación de stock tardan 2–5 días laborables (o ~10 días laborables con un logotipo estándar a US$15/modelo) para verificar la calidad constructiva antes de la producción en serie.
 
 ### 10. ¿Pueden suministrar packaging retail o lentes graduadas?
 
-No. No fabricamos ni suministramos packaging de venta al público ni producimos lentes graduadas. Las monturas ópticas se envían con lentes de demostración.
+**No — ni fabricamos packaging retail ni producimos lentes graduadas.**
+
+- Puede encargar estuches, cajas y gamuzas a un proveedor especializado y enviárnoslos para su empaquetado gratuito con las gafas terminadas.
+- Las monturas ópticas se envían con lentes de demostración listas para el montaje por un óptico local.
 ---
 
 ## Resumen

@@ -18,6 +18,7 @@ tags:
   - pembuatan-cermin-mata-tersuai
 seoTitle: "Bahan Bingkai Cermin Mata: Asetat, Titanium & TR-90 | Kssmi"
 seoDescription: "Bandingkan asetat, keluli tahan karat, nikel perak, titanium tulen & beta, gentian karbon dan TR-90 mengikut proses, MOQ, perbezaan kos, kemasan dan tempoh."
+seoKeywords: "bahan bingkai cermin mata, bingkai asetat vs titanium, pengilang cermin mata titanium, cermin mata asetat Mazzucchelli, kilang cermin mata gentian karbon, pembuatan cermin mata hitam TR-90, bahan bingkai cermin mata tersuai"
 ---
 
 ## Jawapan ringkas
@@ -59,7 +60,7 @@ Terokai [cermin mata hitam asetat](/ms/product/acetate-sunglasses/) dan [bingkai
 
 **Keluli tahan karat 316 sesuai untuk profil harian yang nipis dan kemas, manakala nikel perak (aloi kuprum–nikel–zink) ialah laluan logam penjimatan kos berbanding titanium apabila reka bentuk melibatkan hiasan tuangan.**
 
-Kedua-dua logam mengikut minimum standard 300 pasang setiap model (hingga 3 warna × 100 pasang) dan menyokong 18 pilihan warna PVD termasuk emas, rose gold, krom dan gunmetal:
+Kedua-dua logam mengikut minimum standard 300 pasang setiap model (hingga 3 warna × 100 pasang) dan menyokong [18 pilihan warna PVD](/ms/blog/eyewear-branding-logo-hardware/) termasuk emas, rose gold, krom dan gunmetal:
 
 - **Keluli tahan karat 316** memberi bahagian hadapan nipis, kaki boleh laras dan kos praktikal serta serasi dengan kaki asetat atau TR-90, namun tidak menghasilkan hiasan tuangan halus dengan tajam.
 - **Nikel perak (aloi kuprum–nikel–zink)** mudah dimesin, menerima saduran emas dengan bersih dan mengekalkan perincian hiasan tuangan tajam. Komponen logamnya kira-kira 1.9× lebih tumpat daripada titanium (≈8.7 berbanding ≈4.5 g/cm³), memberi rasa lebih padu tanpa had tuangan keluli.
@@ -119,7 +120,7 @@ Dua peraturan komersial mengawal TR-90:
 
 ![Cermin mata hitam tanpa bingkai dengan kanta berlubang dan jambatan logam](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Lihat pilihan bahan dan salutan pada [halaman pilihan kanta](/ms/customization/lenses/) serta perincian di [halaman penyesuaian](/ms/customization/).
+Lihat pilihan bahan dan salutan pada [halaman pilihan kanta](/ms/customization/lenses/), bandingkan substrat dalam [panduan bahan kanta](/ms/blog/eyewear-lens-materials-comparison/) kami, serta semak perincian di [halaman penyesuaian](/ms/customization/).
 
 ## Cara memilih bahan yang tepat untuk koleksi anda
 
@@ -149,47 +150,80 @@ Caj sampel, pembangunan dan acuan dibayar 100% terlebih dahulu; pesanan pukal me
 
 ### 1. Bahan bingkai cermin mata manakah yang paling ringan?
 
-Gentian karbon dan titanium (tulen atau beta titanium) ialah pilihan paling ringan dalam rangkaian kami, diikuti rapat oleh TR-90. Berat sebenar bergantung pada ketebalan hadapan, profil rim, perkakasan dan saiz kanta, dan disahkan pada sampel fizikal yang diluluskan.
+**Gentian karbon dan titanium (titanium tulen atau beta titanium) ialah pilihan bingkai paling ringan kami, diikuti rapat oleh TR-90.**
+
+- Gentian karbon menggabungkan berat ultra-ringan dengan ketegaran komposit tinggi; titanium tulen dan beta memberi keselesaan ringan serta tahan kakisan.
+- Berat akhir sebenar bergantung pada ketebalan hadapan, profil rim, perkakasan dan saiz kanta, yang disahkan pada sampel fizikal yang diluluskan.
 
 ### 2. Bolehkah bingkai berukir atau berbentuk gelembung dibuat daripada asetat selulosa?
 
-Untuk menghasilkan bentuk perisai melilit seperti TR-90 menggunakan asetat, sokongan menegak mesti ditambah pada bahagian jambatan hidung. Struktur berterusan yang sama tanpa sokongan itu tidak boleh disalin terus; sahkan struktur jambatan yang diubah pada lukisan sebelum membuat sampel.
+**Tidak sebagai salinan langsung 1:1 bagi perisai melilit berterusan dalam TR-90.**
+
+- Untuk menghasilkan bentuk perisai melilit seperti TR-90 menggunakan asetat, sokongan menegak mesti ditambah pada bahagian jambatan hidung.
+- Sahkan struktur jambatan yang diubah pada lukisan teknikal 2D sebelum memulakan acuan dan persampelan.
 
 ### 3. Apakah perbezaan antara titanium tulen dan beta titanium?
 
-Titanium tulen ringan dan tahan kakisan. Beta titanium ialah aloi titanium dengan kekuatan dan keanjalan lebih tinggi, memberikan pemulihan spring lebih baik untuk kaki nipis dan profil mencabar, menjadikannya pilihan lebih lazim untuk bingkai premium moden.
+**Titanium tulen mengutamakan berat minimum dan tahan kakisan; beta titanium menambah kekuatan serta pemulihan spring yang lebih tinggi.**
+
+- Beta titanium ialah aloi titanium yang digemari untuk kaki nipis, jambatan lentur dan siluet optik atau suria premium moden.
+- Kedua-duanya berkongsi MOQ 300 pasang setiap model dan menyokong kemasan PVD serta sambungan tanpa skru dan tanpa pateri apabila binaan membenarkan.
 
 ### 4. Bilakah jenama perlu memilih nikel perak berbanding keluli tahan karat?
 
-Pilih nikel perak (aloi kuprum–nikel–zink) apabila reka bentuk memerlukan hiasan tuangan halus dan saduran emas pada kos lebih rendah daripada titanium. Keluli tahan karat sesuai untuk profil nipis kemas tetapi tidak menghasilkan perincian tuangan tajam; ambil perhatian bahawa bahagian logam nikel perak kira-kira 1.9 kali lebih tumpat daripada titanium.
+**Pilih nikel perak apabila bingkai memerlukan hiasan tuangan halus yang tajam dan saduran emas pada kos lebih rendah daripada titanium.**
+
+- Keluli tahan karat 316 sesuai untuk profil kemas dan nipis pada kos praktikal, tetapi tidak menghasilkan perincian tuangan halus dengan tajam.
+- Nikel perak mudah dimesin dan menerima saduran emas/PVD dengan tajam, walaupun bahagian logamnya kira-kira 1.9 kali lebih tumpat daripada titanium (≈8.7 berbanding ≈4.5 g/cm³).
 
 ### 5. Bagaimanakah pilihan bahan dan kemasan mempengaruhi kos seunit?
 
-Di Kssmi, panduan harga mengikut kerumitan bahan dan kemasan: titanium sekitar USD 3.70 lebih tinggi sepasang berbanding keluli tahan karat; asetat Itali Mazzucchelli sekitar USD 3–5 lebih tinggi dalam warna standard (dan USD 5–10 dalam corak tortoise) berbanding asetat standard; dan saduran cermin berbilang laluan sekitar USD 0.60 sepasang bagi setiap laluan bagi 2–3 atau lebih laluan. Untuk logam berhiasan tuangan, nikel perak mengurangkan kos berbanding titanium; harga tepat disahkan dalam sebut harga selepas semakan kejuruteraan.
+**Kos seunit mengikut gred bahan, asal kilang asetat dan bilangan laluan saduran, yang disahkan dalam sebut harga projek.**
+
+- Panduan harga: titanium sekitar USD 3.70/pasang lebih tinggi daripada keluli tahan karat; asetat Mazzucchelli sekitar USD 3–5/pasang lebih tinggi dalam warna standard (dan USD 5–10/pasang dalam corak tortoise) berbanding asetat standard.
+- Saduran cermin berbilang laluan sekitar USD 0.60/pasang setiap laluan merentasi 2–3 atau lebih laluan, manakala nikel perak menurunkan kos logam berhiasan tuangan berbanding titanium.
 
 ### 6. Bolehkah anda membina engsel tersembunyi sepenuhnya di dalam bingkai asetat?
 
-Engsel tersembunyi 100% tanpa kelegaan mustahil secara fizikal kerana engsel memerlukan ruang mekanikal untuk bergerak. Penyelesaian premium yang praktikal ialah engsel spring terbina dalam di dalam kaki asetat dengan kedudukannya ditunjukkan pada lukisan 2D sebelum acuan; dalam asetat lut cahaya ia kekal kelihatan sebahagiannya.
+**Engsel tersembunyi sepenuhnya tanpa kelegaan adalah mustahil secara fizikal kerana engsel memerlukan kelegaan untuk berayun.**
+
+- Laluan premium yang praktikal ialah engsel spring terbina dalam yang ditempatkan di dalam kaki asetat, dengan kedudukan dalaman diperincikan pada lukisan 2D sebelum acuan.
+- Ambil perhatian bahawa pada kaki asetat lut cahaya atau lut sinar, mekanisme engsel dalaman kekal kelihatan sebahagiannya.
 
 ### 7. Mengapakah asetat Itali mempengaruhi pecahan warna pesanan pertama saya?
 
-Bingkai asetat siap bermula pada 300 pasang setiap model (hingga 3 warna pada 100 pasang setiap satu). Namun kepingan Mazzucchelli Itali membawa minimum bahan mentah bersamaan kira-kira 1,000 pasang bagi satu gaya satu warna, menjadikan kumpulan pertama 300 pasang secara praktiknya satu warna. Pengilang terkemuka China (JIMEI / JINYU) membenarkan 100 pasang setiap warna.
+**Kepingan Mazzucchelli Itali membawa minimum bahan mentah sekitar 1,000 pasang bagi satu gaya dalam satu warna.**
+
+- Walaupun MOQ asetat siap ialah 300 pasang setiap model (hingga 3 warna × 100), pelancaran 300 pasang dalam Mazzucchelli Itali secara praktikalnya berjalan satu warna setiap gaya.
+- Kilang asetat terkemuka China (JIMEI / JINYU) menyokong pecahan standard 100 pasang setiap warna sehingga tiga warna.
 
 ### 8. Apakah MOQ untuk setiap bahan dan adakah warna kanta menambah minimum tambahan?
 
-Asetat, logam (keluli tahan karat dan nikel perak) dan titanium bermula pada 300 pasang setiap model; gentian karbon bermula pada 200 pasang; TR-90 memerlukan sekurang-kurangnya 1,200 pasang setiap model dan sekurang-kurangnya 600 pasang setiap warna. Minimum warna kanta ditambah di atasnya: warna pejal standard bermula pada 100 pasang, kecerunan pada 150, dan bersalut cermin atau tersuai pada 300 pasang setiap warna.
+**MOQ bingkai dikenakan bagi setiap model, dan minimum warna kanta ditambah terus di atasnya bagi setiap varian warna.**
+
+- MOQ bingkai: 300 pasang/model bagi asetat, logam dan titanium; 200 pasang/model bagi gentian karbon; 1,200 pasang/model bagi TR-90 (≥600 pasang/warna).
+- Minimum warna kanta: 100 pasang pejal standard, 150 pasang kecerunan, dan 300 pasang bersalut cermin atau warna tersuai luar katalog bagi setiap warna.
 
 ### 9. Berapa lamakah masa persampelan tersuai dan pengeluaran pukal?
 
-Lukisan teknikal mengambil 3–10 hari bekerja. Sampel tersuai penuh, termasuk acuan jika perlu, mengambil 60 hari bekerja selepas kelulusan lukisan dan bayaran penuh. Pengeluaran pukal mengambil 60 hari bekerja selepas kelulusan sampel dan penerimaan deposit 50%, merangkumi semua bahan termasuk TR-90.
+**Dari mula hingga akhir, koleksi tersuai pertama lazimnya mengambil masa lima hingga enam bulan termasuk masa sebelum penghantaran.**
+
+- Lukisan teknikal 2D mengambil 3–10 hari bekerja; sampel tersuai dengan acuan mengambil kira-kira 60 hari bekerja selepas kelulusan lukisan dan bayaran penuh.
+- Pengeluaran pukal mengambil kira-kira 60 hari bekerja selepas kelulusan sampel dan penerimaan deposit 50% merentasi semua bahan termasuk TR-90.
 
 ### 10. Bolehkah satu bingkai menggabungkan bahan berbeza atau dibuat tanpa bingkai?
 
-Ya. Binaan hibrid — seperti hadapan logam dengan kaki asetat atau TR-90 — adalah standard, dan binaan tanpa bingkai berlubang boleh dibuat dalam logam, titanium, asetat dan TR-90 (kanta nilon disyorkan untuk tepi terdedah). Setiap perubahan bahan atau binaan mewujudkan model berasingan dengan MOQ dan semakan acuan tersendiri.
+**Ya — kedua-dua binaan hibrid dan bingkai tanpa bingkai kanta berlubang disokong merentasi pelbagai bahan.**
+
+- Gabungan hibrid (seperti hadapan logam dengan kaki asetat atau TR-90) mengimbangi gaya nipis dengan cengkaman kaki yang lebih selesa.
+- Binaan tanpa bingkai adalah standard dalam logam/titanium dan boleh dibuat dalam asetat/TR-90 (kanta nilon disyorkan untuk tepi terdedah); sebarang perubahan mewujudkan model berasingan dengan MOQ tersendiri.
 
 ### 11. Adakah anda membekalkan pembungkusan runcit atau kanta preskripsi?
 
-Tidak. Kami tidak mengeluar atau membekalkan pembungkusan runcit, walaupun kami membungkus bingkai siap ke dalam pembungkusan yang dihantar pelanggan secara percuma. Kami tidak menghasilkan kanta preskripsi; bingkai optik dihantar dengan kanta demo.
+**Tidak — kami tidak mengeluarkan pembungkusan runcit mahupun menghasilkan kanta preskripsi.**
+
+- Bekas, kotak dan kain pembersih yang dibekalkan pelanggan boleh dihantar ke kilang kami dan dibungkus bersama cermin mata siap tanpa caj tambahan.
+- Bingkai optik dihantar dengan kanta demo yang sedia untuk dipasang oleh ahli optik tempatan anda.
 
 ---
 

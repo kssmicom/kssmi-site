@@ -18,6 +18,7 @@ tags:
   - private-label-composants
 seoTitle: "Logos Lunettes, Âmes Cuivre et Composants | Kssmi"
 seoDescription: "Planifiez logos lunettes, décors métal 3D estampés, âmes en cuivre 300 pièces, 18 teintes PVD, charnières, marquages internes et coordination packaging."
+seoKeywords: "branding lunettes sur mesure, gravure logo lunettes, composants métalliques lunettes sur mesure, âmes en cuivre personnalisées pour lunettes, placage PVD lunettes, fabricant charnières lunettes, branding lunettes marque blanche"
 ---
 
 ## L'essentiel en bref
@@ -79,7 +80,7 @@ Voir les exemples sur [âmes métalliques sur mesure](/fr/customization/core-wir
 
 ## Charnières, plaquettes nasales et 18 teintes PVD
 
-**La tenue mécanique repose sur l'accord entre charnons, passes PVD et plaquettes — avec 18 finitions PVD, un plaquage miroir multi-passes autour de USD 0,60 par paire et par passe, et un seuil d'environ 3 000 paires/modèle pour une marque internationale de charnières.**
+**La tenue mécanique repose sur l'accord entre charnons, passes PVD et plaquettes selon le [matériau de la monture](/fr/blog/eyewear-frame-materials-comparison/) — avec 18 finitions PVD, un plaquage miroir multi-passes autour de USD 0,60 par paire et par passe, et un seuil d'environ 3 000 paires/modèle pour une marque internationale de charnières.**
 
 Les commandes de 300 paires utilisent des charnières de Shenzhen à **3, 5 ou 7 charnons** adaptées aux [solaires métal](/fr/product/metal-sunglasses/) et [titane](/fr/product/titanium-sunglasses/). En cas de prescription d'une **marque internationale dédiée**, le minimum fournisseur avoisine **3 000 paires par modèle**.
 
@@ -105,7 +106,7 @@ Les commandes de 300 paires utilisent des charnières de Shenzhen à **3, 5 ou 7
 - **Kit retail courant en 4 éléments :** chiffon, étui, boîte extérieure et carte de garantie selon la gamme du fournisseur d'emballage.
 - **Mise en étui gratuite :** sur spécifications et dates d'arrivée validées d'avance, nos solaires et [montures optiques](/fr/product/optical-frames/) sont emballées sans frais avant expédition.
 
-Voir aussi la [FAQ](/fr/faq/) et [à propos](/fr/about-us/).
+Pour les options de projet plus larges, les MOQ et les conditions commerciales, consultez notre [guide OEM vs ODM lunetterie](/fr/blog/oem-vs-odm-eyewear/), la [FAQ](/fr/faq/) ou [à propos](/fr/about-us/).
 
 ![Profil de branche sculptée en titane finition PVD gunmetal](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -113,43 +114,73 @@ Voir aussi la [FAQ](/fr/faq/) et [à propos](/fr/about-us/).
 
 ### 1. Quel format de fichier faut-il envoyer pour le logo ?
 
-Envoyez des fichiers vectoriels AI, PDF, EPS ou SVG avec dimensions et emplacement précis afin de les positionner directement sur le plan 2D.
+**Envoyez des fichiers vectoriels au format AI, PDF, EPS ou SVG avec dimensions et emplacement précis.**
+
+- Les fichiers vectoriels s'intègrent directement dans votre plan technique 2D pour valider position et échelle (branche gauche, droite, face ou verre) avant outillage ou échantillonnage.
+- Si vous créez une nouvelle identité visuelle de zéro, finalisez d'abord les fichiers vectoriels avec un designer de marque.
 
 ### 2. Quelle différence entre gravure laser et estampage hydraulique ?
 
-Le laser réalise des traits plats de surface (bruts ou laqués en 5 couleurs). L'estampage hydraulique à huile est notre voie standard pour les décors 3D en relief jusqu'à ~1 mm de finesse validée sur échantillon physique.
+**La gravure laser réalise des marquages plats en surface, tandis que l'estampage hydraulique (à huile) produit des pièces 3D en relief.**
+
+- **Gravure laser :** lignes et lettrages plats nets, bruts ou laqués en or, argent, blanc, noir ou rouge.
+- **Estampage hydraulique à huile :** logos 3D en relief, ponts et plaques décoratives tenant une finesse jusqu'à ~1 mm validée en revue technique et sur échantillon physique.
 
 ### 3. Un blason complexe généré par IA peut-il être reproduit à l'identique ?
 
-Généralement non sans simplification technique : à 10–20 mm, les interstices trop serrés se bouchent. Nous donnons un verdict d'échelle et soumettons une version adaptée avant outillage.
+**Généralement non sans une simplification technique adaptée à l'échelle de la lunetterie.**
+
+- Les motifs dessinés pour grand écran comportent souvent des traits internes serrés qui fusionnent une fois réduits à un emblème de 10–20 mm.
+- Kssmi rend un verdict d'échelle dès le départ et soumet un plan adapté aux espacements ouverts avant outillage.
 
 ### 4. Quels sont le coût de moule et le MOQ d'une âme en cuivre personnalisée ?
 
-Le moule dédié coûte USD 200 (propriété client) avec un MOQ de 300 pièces (`pcs`) par motif (à partir de ~USD 0,35/pièce), chaque finition de revêtement comptant comme variante séparée de 300 pièces.
+**Une âme en cuivre personnalisée requiert un moule dédié de USD 200 et 300 pièces (`pcs`) par motif et par finition de revêtement.**
+
+- Une fois réglé, le moule à USD 200 vous appartient exclusivement, avec un prix unitaire démarrant vers USD 0,35 par pièce selon la complexité.
+- Chaque finition (or, or champagne, argent ou gunmetal) compte comme variante distincte avec son propre minimum de 300 pièces.
 
 ### 5. Quels traitements PVD et miroir proposez-vous ?
 
-18 coloris PVD standard sont proposés. Les grandes surfaces miroir nécessitent généralement 2–3 passes facturées ~USD 0,60/paire/passe selon devis, avec MOQ et délai adaptés.
+**Nous proposons 18 coloris PVD standard, dont or, or rose, argent/chrome et gunmetal.**
+
+- Les larges surfaces miroir utilisent un plaquage multi-passes (généralement 2–3 passes, parfois plus, facturées séparément vers USD 0,60 par paire et par passe selon devis).
+- Les finitions miroir multi-passes entraînent des MOQ plus élevés et un délai de traitement supplémentaire par rapport aux finitions standard.
 
 ### 6. Quand choisir les charnières standard de Shenzhen ou une marque internationale ?
 
-Les charnières de Shenzhen à 3, 5 et 7 charnons accompagnent les séries de 300 paires. Imposer une marque internationale implique environ 3 000 paires par modèle.
+**Utilisez les charnières Shenzhen à 3, 5 ou 7 charnons pour les lancements standard de 300 paires ; imposez une marque internationale uniquement sur de plus gros volumes.**
+
+- Les charnières standard de Shenzhen s'alignent sans friction sur le MOQ de 300 paires avec une tension et une durabilité comparables.
+- Exiger une marque optique internationale spécifique implique un minimum fournisseur indépendant d'environ 3 000 paires par modèle, non répartissable entre styles.
 
 ### 7. Peut-on ajouter une numérotation limitée ou un marquage CE interne ?
 
-Oui : références, textes réglementaires fournis par vos soins et séries sobres comme `No. 001` sur une ou deux branches.
+**Oui : codes modèles, références couleur, mentions réglementaires fournies par vos soins et séries limitées peuvent être marqués à l'intérieur des branches.**
+
+- Les numéros courts tels que `No. 001` restent plus nets sur les parois fines des branches que les longues mentions comme `No. 001 of 300`.
+- Fournissez les formulations réglementaires ou de certification exactes avant la validation finale du plan 2D.
 
 ### 8. Peut-on lancer la fabrication pendant l'enregistrement d'une marque ?
 
-Oui pour les logos de surface compatibles (laser ou impression), apposés en fin de chaîne selon accord préalable ; les âmes cuivre ou plaques 3D doivent être arrêtées avant production.
+**Oui pour les logos de surface compatibles ; non pour les pièces moulées ou intégrées.**
+
+- Les marquages de surface (gravure laser ou impression) peuvent être planifiés en phase finale une fois le calendrier et les exigences convenus d'avance.
+- Les âmes en cuivre sur mesure, plaques incrustées et emblèmes 3D sculptés doivent être arrêtés avant le début de la fabrication.
 
 ### 9. Kssmi fournit-elle des étuis, boîtes ou chiffons personnalisés ?
 
-Non : nous ne produisons ni ne fournissons de packaging retail. Vous les commandez chez un spécialiste et nous les expédiez pour conditionnement gratuit.
+**Non : nous ne fabriquons, ne fournissons et ne revendons aucun packaging retail sur mesure.**
+
+- Commandez étuis, boîtes, chiffons et cartes de garantie directement auprès d'un fournisseur spécialisé et expédiez-les à notre usine de Shenzhen.
+- Une fois les spécifications et dates d'arrivée validées d'avance, nous conditionnons gratuitement vos lunettes finies dans votre packaging avant expédition.
 
 ### 10. Personnaliser un modèle du catalogue déclenche-t-il des frais de moule ?
 
-Modifier uniquement logo de surface et coloris standard évite tout moule de monture ; ajouter plaques 3D, âmes cuivre dédiées ou retouches de forme nécessite un outillage chiffré au devis.
+**Les logos de surface et coloris standard évitent tout moule de monture ; le matériel 3D sur mesure déclenche un outillage dédié.**
+
+- Logos imprimés, gravure laser sur branche et finitions standard conservent la forme du catalogue sans frais de moule de monture.
+- L'ajout de plaques métalliques 3D en relief, d'âmes en cuivre personnalisées, d'une géométrie de branche modifiée ou de nouvelles faces entraîne un outillage dédié confirmé au devis avant paiement.
 
 ---
 

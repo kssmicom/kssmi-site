@@ -18,6 +18,7 @@ tags:
   - custom-eyewear-manufacturing
 seoTitle: "TAC vs CR-39 vs Nylon & PC Lenses: Eyewear Guide | Kssmi"
 seoDescription: "Compare TAC, CR-39, nylon, polycarbonate and Trivex sunglass lenses by clarity, rimless strength, coatings, color MOQs, edge finishes and lab testing."
+seoKeywords: "eyewear lens materials, tac vs cr-39 lenses, nylon vs polycarbonate lenses, polarized sunglass lenses manufacturer, custom sunglass lens coatings, rimless nylon sunglass lenses, oem sunglasses lens specification"
 ---
 
 ## The short answer
@@ -114,11 +115,11 @@ Browse [blue-blocking lens options](/customization/lenses/blue-blocking/) and ou
 
 ![Uniform full-surface metallic coating on a curved custom sun shield lens sample](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Explore our 122 lens swatches on the [lens options page](/customization/lenses/) and full hardware options on the [customization page](/customization/).
+Explore our 122 lens swatches on the [lens options page](/customization/lenses/), review [logo and temple hardware options](/blog/eyewear-branding-logo-hardware/), and see full hardware options on the [customization page](/customization/).
 
 ## How to choose the right lens for your collection
 
-Match the lens substrate and finish to your frame construction, target climate, and launch volume:
+Match the lens substrate and finish to your [frame construction](/blog/eyewear-frame-materials-comparison/), target climate, and launch volume:
 
 - **Rimless or exposed-edge frames:** Specify **nylon (PA)** or **polycarbonate (PC)**. Do not use **CR-39** or **TAC**, because drilling or exposed edges crack CR-39 and invite moisture delamination into TAC layers.
 - **Hot or humid destination climates:** Avoid **TAC** polarized laminates for long-term exposure; choose **nylon polarized** or **PC polarized** instead.
@@ -159,47 +160,80 @@ At Kssmi, we do not present third-party product test reports from other styles a
 
 ### 1. Which lens material works best for rimless sunglasses?
 
-Choose nylon (PA) or polycarbonate (PC) for rimless drill-mount and half-rim tension-cord designs. Standard CR-39 and TAC films are vulnerable to stress cracking or edge delamination around drill holes, so they are not specified for rimless constructions.
+**Choose nylon (PA) or polycarbonate (PC) for rimless drill-mount and half-rim tension-cord designs.**
+
+- Nylon offers high clarity (Abbe ~52) and stress-crack resistance around drilled holes and tension-cord grooves; PC provides shatter-resistant sport durability.
+- Avoid CR-39 and TAC films in rimless constructions, as drilling cracks CR-39 and exposed edges invite moisture delamination into TAC layers.
 
 ### 2. What is the difference between TAC polarized, PC, and nylon lenses?
 
-TAC polarized is a multi-layer laminated film around an oriented polarizing layer, restricted to full-rim frames and not preferred for very hot climates. PC is injection-molded or thermoformed for high impact resistance and deep sport wraps. Nylon delivers ultra-light weight, high optical clarity, and drill-mount strength across luxury and rimless frames.
+**TAC is a laminated polarizing film stack for full-rim value lines, PC is impact-resistant injection/thermoformed plastic, and nylon balances ultra-light clarity with drill-mount strength.**
+
+- TAC polarized is restricted to full-rim frames and not recommended for very hot, humid climates where prolonged heat stresses the adhesive stack.
+- PC handles deep thermoformed sport wraps; nylon suits luxury sunwear, titanium, carbon fiber, and rimless frames.
 
 ### 3. Which lens material offers the clearest optics?
 
-CR-39 is the clarity benchmark with an Abbe value around 58, while nylon (PA) also offers high clarity (Abbe ~52) at lower weight. However, finished visual clarity also depends on base curve, coating stack, and assembly stress, so final optical quality is always verified on the approved sample.
+**CR-39 is the clarity benchmark (Abbe ~58), followed closely by nylon (Abbe ~52) at lower weight.**
+
+- Final visual clarity also depends on base curve, coating stack, thermal history, and mounting stress.
+- Kssmi verifies optical wavefront and stress condition on the approved physical sample rather than assuming performance from the resin name alone.
 
 ### 4. What MOQs apply to lens colors, and do they add to frame minimums?
 
-Yes. Lens color minimums sit on top of frame MOQs and are counted per color: solid standard catalog colors start at 100 pairs, gradient tints at 150 pairs (around USD 0.60 more per pair than solid), and mirror-coated or custom non-catalog colors at 300 pairs per color. A mirror-coated colorway therefore starts at 300 pairs even on a 300-pair / 3-color frame order.
+**Yes — lens color minimums apply per color directly on top of frame MOQs, with no below-minimum surcharge option.**
+
+- Solid standard catalog tints start at 100 pairs/color, catalog gradients at 150 pairs/color (~USD 0.60 more per pair than solid), and mirror-coated (Revo) or custom non-catalog colors at 300 pairs/color.
+- Specifying a mirror-coated colorway requires 300 pairs of that lens color even on a 300-pair / 3-color frame order.
 
 ### 5. Do dark tints or heavy mirror coatings automatically mean UV400 or CAT.3?
 
-No. Visible darkness (VLT / CAT), mirror reflectivity, polarization, and UV400 filtration are separate optical properties. A light lens can block UV400 if formulated for it, while a heavy mirror coating does not guarantee CAT.3 darkness or UV protection; every metric must be verified on the finished lens.
+**No — VLT darkness (CAT 0–4), mirror reflectivity, polarization, and UV400 filtration are independent optical properties.**
+
+- A clear or light fashion tint can still achieve UV400 when formulated for UV absorption, while a dark or heavily mirrored lens does not guarantee CAT.3 darkness or UV protection.
+- Every optical metric must be confirmed on the finished tested lens rather than judged by appearance.
 
 ### 6. Are Hard Coating (HC) and inner Anti-Reflective (AR) coating included by default?
 
-No. Hard coating and anti-reflective coating are not automatic defaults and must be stated in your quotation request. For premium sunwear, UV400 with HC is a common baseline, and flat 2-base or dark mirror lenses benefit from an inner backside AR coating to eliminate bounce-back glare.
+**No — HC and AR coatings are not automatic defaults and must be stated explicitly in your RFQ.**
+
+- UV400 paired with Hard Coating (HC) is a common baseline for balanced premium sunwear.
+- Flat 2-base fashion lenses and dark mirror lenses benefit from an inner backside AR coating to eliminate eye-side bounce-back glare.
 
 ### 7. How should lenses be specified for one-piece wraparound sport shields?
 
-Specify thermoformed polycarbonate (PC) or suitable nylon grades, and confirm both the developed arc length and straight-line chord width on the drawing. Kssmi thermoforms shields up to a 7-base curve with a 151° wrap and uses a full-surface vacuum coater so mirror finishes remain uniform from center to edge.
+**Specify thermoformed polycarbonate (PC) or suitable nylon grades, and lock both arc length and straight chord width on the drawing.**
+
+- Kssmi thermoforms one-piece PC shield lenses up to a 7-base curve with a 151° included wrap, locking wall thickness permanently so rim grooves must match the formed lens.
+- Our full-surface vacuum coater coats front and back simultaneously without directional sweep marks, keeping mirror color uniform from center to edge.
 
 ### 8. What is the difference between a standard bevel edge and a faceted diamond-cut edge?
 
-A standard polished bevel edge has a clean single bevel at standard lens pricing with no setup charge. A faceted (diamond-cut) edge cuts multi-facet jewelry-style steps pass by pass, adding a one-time USD 350 machine setup charge plus a higher per-pair edging cost.
+**A standard polished bevel edge carries no setup charge, while a faceted diamond-cut edge adds a one-time setup fee and higher unit edging cost.**
+
+- Standard polished bevel edges finish cleanly at normal lens pricing.
+- Faceted (diamond-cut) edges are step-cut pass by pass on the edging machine, adding a one-time USD 350 machine setup fee plus a higher per-pair edging cost.
 
 ### 9. Can I order spare replacement lenses with my eyewear production?
 
-Yes. Replacement lenses can be added as a separate line item alongside a confirmed eyewear production order, starting at a 100-piece minimum and billed separately. For rimless frames, lens replacement must be performed by a professional optician rather than end wearers.
+**Yes — spare replacement lenses can be ordered as a separate line item alongside a confirmed eyewear production run.**
+
+- Replacement lenses carry a 100-piece minimum, billed separately with specification and quantity confirmed pre-production.
+- For rimless frames, lens swaps should always be handled by a professional optician rather than end wearers.
 
 ### 10. Do you supply prescription lenses, and do optical frames use the same standard as sunglasses?
 
-No, Kssmi does not produce prescription (Rx) lenses; optical frames ship with clear demo lenses or non-Rx blue-light-filtering lenses. Unglazed optical frames for Rx fitting fall under ISO 12870, which is separate from finished plano sunglass standards such as EN ISO 12312-1.
+**No — Kssmi does not produce prescription (Rx) lenses, and optical frames fall under a separate standard from sunglasses.**
+
+- Optical frames ship with clear plano demo lenses for local optician glazing (or non-Rx blue-light-filtering lenses) and fall under ISO 12870.
+- General-use plano sunglasses fall under EN ISO 12312-1 or regional sunwear standards; fitting demo lenses does not bring an optical frame under sunglass standards.
 
 ### 11. How are spectral curves and third-party compliance tests handled?
 
-Kssmi provides factory test references free of charge and can supply 280–780 nm spectral transmission data (5 nm steps) and raw CSV files for tested formulations. Independent third-party testing under EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, or FDA 21 CFR 801.410 is coordinated through labs like SGS, Intertek, or TÜV at actual lab cost and applies to the tested finished SKU.
+**Kssmi provides factory test references free of charge and coordinates independent third-party lab testing per finished SKU at actual cost.**
+
+- Measured spectral transmission curves across 280–780 nm (5 nm steps), CIE color data, and born-digital CSV files are available for tested formulations.
+- Third-party lab testing (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) is arranged via SGS, Intertek, or TÜV at actual cost (AS/NZS 1067.1 recently referenced around USD 1,139 per style) and applies strictly to the tested SKU.
 
 ---
 

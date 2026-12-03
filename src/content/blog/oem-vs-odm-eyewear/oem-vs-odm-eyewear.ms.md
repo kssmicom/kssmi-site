@@ -18,6 +18,7 @@ tags:
   - "pembangunan-cermin-mata-tersuai"
 seoTitle: "Cermin Mata OEM vs ODM: Apakah Perbezaannya? | Kssmi"
 seoDescription: "Cermin mata OEM vs ODM: siapa yang mereka bentuk bingkai, siapa pemilik acuan, berapakah pesanan minimum sebenar, dan mengapa yuran sampel bukan harga pesanan anda."
+seoKeywords: "cermin mata oem vs odm, pengilang cermin mata tersuai, kilang cermin mata hitam odm, pembuatan cermin mata label peribadi, pembangunan cermin mata tersuai, pengilang cermin mata hitam oem, laluan pembuatan cermin mata"
 ---
 
 ## Jawapan ringkas
@@ -65,11 +66,9 @@ Inilah sebabnya dua projek yang kedua-duanya digelar "OEM" boleh mendapat sebut 
 
 **Dalam OEM, tugas kilang ialah pengeluaran, bukan reka bentuk.** Anda membawa reka bentuk yang diluluskan; kami menguruskan bahan, acuan dan jig, pemasangan, kawalan kualiti dan pembungkusan.
 
-Spesifikasi OEM yang boleh dilaksanakan merangkumi dimensi dan kesesuaian bingkai, bahan dan warna, bahan dan fungsi kanta, karya seni logo serta kedudukannya, engsel dan komponen logam, serta kuantiti bagi setiap model dan warna. Jika spesifikasi tidak lengkap, jurang diselesaikan melalui pusingan sampel, yang memakan lebih banyak masa kalendar berbanding menyelesaikannya di atas kertas.
+Spesifikasi OEM yang boleh dilaksanakan merangkumi dimensi dan kesesuaian bingkai, bahan dan warna, bahan dan fungsi kanta, [karya seni logo serta kedudukannya, engsel dan komponen logam](/ms/blog/eyewear-branding-logo-hardware/), serta kuantiti bagi setiap model dan warna. Jika spesifikasi tidak lengkap, jurang diselesaikan melalui pusingan sampel, yang memakan lebih banyak masa kalendar berbanding menyelesaikannya di atas kertas.
 
-Urutannya ialah: semakan kejuruteraan dan sebut harga, kemudian pengesahan 2D dengan sehingga tiga pusingan semakan, kemudian acuan dan jig jika perlu, kemudian sampel fizikal, kemudian pengeluaran pukal selepas sampel diluluskan.
-
-Bagi projek tersuai sepenuhnya berdasarkan reka bentuk anda, lukisan 2D, paparan (rendering) dan lukisan pengeluaran menjadi milik anda sebaik sahaja yuran pembangunan berkaitan dibayar. Ia tidak digunakan semula untuk pelanggan lain. Acuan dan jig yang telah dibayar penuh juga milik anda, dan hanya digunakan untuk projek anda yang disahkan.
+Urutannya ialah: semakan kejuruteraan dan sebut harga, kemudian pengesahan 2D dengan sehingga tiga pusingan semakan, kemudian acuan dan jig jika perlu, kemudian sampel fizikal, kemudian pengeluaran pukal selepas sampel diluluskan. Peraturan pemilikan lukisan tersuai dan acuan dan jig berbayar diterangkan dalam bahagian pemilikan di bawah.
 
 ## ODM dalam amalan
 
@@ -78,15 +77,15 @@ Bagi projek tersuai sepenuhnya berdasarkan reka bentuk anda, lukisan 2D, paparan
 Taklimat yang menghasilkan lukisan pertama yang boleh digunakan merangkumi enam perkara:
 
 1. Jenis bingkai — cermin mata hitam, optik, tanpa bingkai, sukan atau hibrid.
-2. Arah bahan — asetat, titanium, logam, gentian karbon atau TR-90.
-3. Keperluan kanta — kategori, warna (tint), pengutuban, fotokromik atau penapisan cahaya biru.
+2. [Arah bahan](/ms/blog/eyewear-frame-materials-comparison/) — asetat, titanium, logam, gentian karbon atau TR-90.
+3. [Keperluan kanta](/ms/blog/eyewear-lens-materials-comparison/) — kategori, warna (tint), pengutuban, fotokromik atau penapisan cahaya biru.
 4. Pasaran sasaran dan harga runcit — ini memacu pilihan bahan dan komponen lebih daripada perkara lain.
 5. Penjenamaan — karya seni logo, kaedah dan kedudukan.
 6. Kuantiti setiap model dan tarikh pelancaran sasaran.
 
 ODM melalui pintu semakan yang sama seperti OEM: lukisan teknikal 2D dalam 3–10 hari bekerja, sehingga tiga pusingan semakan, kelulusan bertulis anda, kemudian acuan dan jig dan sampel fizikal, kemudian pengeluaran pukal.
 
-Dua sempadan adalah penting. Imej rujukan membimbing reka bentuk asli; ia bukan lesen untuk meniru bingkai jenama lain, dan kami meminta anda membekalkan hanya reka bentuk dan logo yang anda berhak gunakan. Dan asal usul reka bentuk tidak menentukan pemilikan: bagi kerja tersuai yang dibangunkan daripada taklimat anda, lukisan menjadi milik anda sebaik sahaja yuran pembangunan dibayar.
+Imej rujukan membimbing reka bentuk asli; ia bukan lesen untuk meniru bingkai jenama lain, dan kami meminta anda membekalkan hanya reka bentuk dan logo yang anda berhak gunakan. Malah apabila pasukan kami mencipta lukisan 2D daripada taklimat anda, lukisan tersuai tetap menjadi milik anda sebaik sahaja yuran pembangunan dibayar.
 
 ## Label peribadi berasaskan katalog
 
@@ -116,27 +115,23 @@ Peraturan yang lebih mudah diketahui sekarang daripada kemudian:
 - **Acuan dan jig sedia ada tidak mengecualikan minimum.** Menggunakan semula pembinaan katalog menjimatkan acuan dan jig, bukan kuantiti.
 - **Sampel adalah untuk penilaian, bukan bekalan pesanan kecil.** Ia membawa kepada pesanan pengeluaran; ia bukan cara untuk membeli 20 atau 50 pasang.
 
-Satu perincian bahan mengubah pelan warna. Kepingan asetat Mazzucchelli membawa minimum bahan mentah yang jauh lebih tinggi — bahan yang mencukupi untuk kira-kira 1,000 pasang bagi satu gaya dalam satu warna — jadi pesanan pertama dalam asetat Itali secara praktikalnya ialah satu warna bagi setiap gaya. Dengan asetat JIMEI atau JINYU, pecahan tiga warna berfungsi bermula dari 100 pasang setiap warna.
+Satu perincian bahan mengubah pelan warna. Kepingan asetat Mazzucchelli membawa minimum bahan mentah yang jauh lebih tinggi — bahan yang mencukupi untuk kira-kira 1,000 pasang bagi satu gaya dalam satu warna — jadi pesanan pertama dalam asetat Itali secara praktikalnya ialah satu warna bagi setiap gaya. Dengan asetat JIMEI atau JINYU, pecahan tiga warna berfungsi bermula dari 100 pasang setiap warna. Untuk pecahan penuh, lihat [panduan MOQ cermin mata tersuai](/ms/faq/custom-eyewear-moq/).
 
 ![MOQ cermin mata asetat dan pecahan pengeluaran tiga warna](/media/blogs/oem-vs-odm-eyewear/moq-colour-split.webp)
 
-## Yuran sampel bukan harga pesanan anda
+## Yuran sampel, terma pembayaran dan apa yang kembali
 
-Ini ialah salah tafsir paling biasa yang kami lihat. Sampel tersuai bukanlah larian pengeluaran kecil. Satu bingkai menanggung kerja reka bentuk, acuan dan jig, pencarian bahan, komponen tersuai dan pemprosesan manual yang sepatutnya diagihkan kepada ratusan pasang, jadi yuran sampel jauh lebih tinggi daripada harga seunit pukal.
-
-Yuran sampel, pembangunan, acuan dan jig dan 2D yang layak akan dikreditkan terhadap pembayaran pukal sebaik sahaja reka bentuk yang sama mencapai jumlah terkumpul 1,000 pasang dalam tempoh 12 bulan; tambang pengangkutan dikecualikan. Bagi pembinaan suntikan TR-90, ambang terkumpul yang berasingan dan lebih tinggi terpakai serta dinyatakan dalam sebut harga. Apabila sebut harga pertama kelihatan mahal bagi setiap pasang, asingkan item sekali bayar daripada item berulang — itulah angka yang penting pada jumlah besar.
-
-## Apa yang anda bayar, dan apa yang kembali
+**Sampel tersuai bukanlah larian pengeluaran kecil — satu bingkai menumpukan kerja reka bentuk, acuan dan jig, pencarian bahan, komponen tersuai dan pemprosesan manual, jadi yuran sampel jauh lebih tinggi daripada harga seunit pukal.** Apabila sebut harga pertama kelihatan mahal bagi setiap pasang, asingkan item sekali bayar daripada harga seunit berulang.
 
 Caj sampel, pembangunan dan acuan dan jig dibayar penuh sebelum peringkatnya bermula; kilang tidak menanggung kos pembangunan terhadap pesanan kemudian. Pengeluaran pukal memerlukan deposit T/T 50% selepas kelulusan sampel, dengan baki sebelum penghantaran. Pembayaran adalah dalam USD melalui pindahan bank, harga unit adalah EXW secara lalai, dan penghantaran adalah melalui DHL atau penghantar (forwarder) lantikan anda dengan tambang, duti dan cukai disebut secara berasingan.
 
-Tiga terma mengurangkan risiko membayar pembangunan yang tidak diteruskan:
+Tiga terma mengurangkan risiko membayar pembangunan sebelum memberi komitmen kepada jumlah pesanan:
 
-- **Kredit yuran.** Seperti di atas: yuran yang layak dikreditkan sebaik sahaja reka bentuk yang sama mencapai 1,000 pasang dalam tempoh 12 bulan, tidak termasuk tambang. TR-90 mengikut ambangnya sendiri.
-- **Berhenti sebelum acuan dan jig.** Jika anda menyemak lukisan 2D dan berhenti sebelum pembuatan acuan dan jig bermula, kos kerja reka bentuk 2D yang telah disiapkan ditolak dan bakinya dipulangkan ke akaun pembayaran asal dalam tempoh 10 hari bekerja, ditolak yuran pindahan 0.5%. Lukisan 2D yang telah siap kekal milik anda.
-- **Pemilikan acuan dan jig.** Acuan dan jig yang dibayar oleh pelanggan adalah milik pelanggan. Ia biasanya kekal di kilang kami untuk pengeluaran, tidak pernah digunakan untuk pelanggan lain, dan boleh dilepaskan atas permintaan sebaik sahaja semua jumlah terhutang diselesaikan. Pengeluaran ulangan pada reka bentuk yang sama tidak dikenakan caj acuan dan jig baharu selagi acuan dan jig masih boleh digunakan.
+- **Kredit yuran.** Yuran sampel, pembangunan, acuan dan jig dan 2D yang layak dikreditkan terhadap pembayaran pukal sebaik sahaja reka bentuk yang sama mencapai jumlah terkumpul 1,000 pasang dalam tempoh 12 bulan, tidak termasuk tambang. Bagi pembinaan suntikan TR-90, yuran acuan dan sampel dikreditkan sebaik sahaja gaya yang sama mencapai jumlah terkumpul 30,000 pasang dalam tempoh 24 bulan (tidak termasuk tambang dan cukai), seperti yang dinyatakan dalam sebut harga.
+- **Berhenti sebelum acuan dan jig.** Jika anda berhenti sebelum pembuatan acuan dan jig bermula — selepas menyemak dan meluluskan lukisan 2D — USD 200 ditahan untuk kerja 2D yang telah disiapkan dan bakinya dipulangkan ke akaun pembayaran asal dalam tempoh 10 hari bekerja, ditolak yuran pindahan 0.5%. Lukisan 2D yang telah siap kekal milik anda.
+- **Tiada bayaran balik sebaik sahaja acuan dan jig bermula.** Sebaik sahaja pembuatan acuan dan jig bermula, acuan dipotong untuk reka bentuk anda dan tiada bayaran balik terpakai, walaupun acuan dan jig yang telah dibayar kekal milik anda di bawah peraturan pemilikan di bawah.
 
-Sebaik sahaja pembuatan acuan dan jig bermula, acuan dipotong untuk reka bentuk anda dan tiada bayaran balik terpakai.
+Lihat [terma penuh yuran sampel dan pembangunan](/ms/faq/oem-sample-development-fees/).
 
 ## Garis masa, dan bila masa mula dikira
 
@@ -148,7 +143,7 @@ Sebaik sahaja pembuatan acuan dan jig bermula, acuan dipotong untuk reka bentuk 
 | Acuan dan jig dan sampel tersuai sepenuhnya | 60 hari bekerja | Lukisan diluluskan dan yuran berkaitan dibayar penuh |
 | Pengeluaran pukal | 60 hari bekerja | Sampel diluluskan dan deposit 50% diterima |
 
-Rancang ke belakang dari tarikh pelancaran anda. Koleksi tersuai sepenuhnya yang pertama secara realistiknya mengambil masa kira-kira lima hingga enam bulan dari awal hingga akhir sebaik sahaja anda memasukkan pengesahan reka bentuk, kelulusan sampel dan pengeluaran. Jika tempoh itu lebih lama daripada ruang masa anda, projek berasaskan katalog atau menyesuaikan pembinaan sedia ada ialah alternatif yang realistik.
+Rancang ke belakang dari tarikh pelancaran anda. Koleksi tersuai sepenuhnya yang pertama secara realistiknya mengambil masa kira-kira lima hingga enam bulan dari awal hingga akhir sebaik sahaja anda memasukkan pengesahan reka bentuk, kelulusan sampel dan pengeluaran. Jika tempoh itu lebih lama daripada ruang masa anda, projek berasaskan katalog atau menyesuaikan pembinaan sedia ada ialah alternatif yang realistik. Lihat [masa tunggu pengeluaran OEM/ODM](/ms/faq/oem-odm-production-lead-times/).
 
 ![Ketukangan pembangunan acuan dan jig cermin mata dan garis masa persampelan](/media/blogs/oem-vs-odm-eyewear/tooling-sampling-timeline.webp)
 
@@ -156,13 +151,13 @@ Rancang ke belakang dari tarikh pelancaran anda. Koleksi tersuai sepenuhnya yang
 
 Pemilikan mengikut pembayaran, dan ia berbeza mengikut laluan:
 
-- **Lukisan.** Bagi projek tersuai sepenuhnya yang dibangunkan daripada reka bentuk anda, lukisan 2D, paparan dan lukisan pengeluaran adalah milik anda dan tidak digunakan semula untuk pelanggan lain.
-- **Acuan dan jig.** Acuan dan jig yang telah dibayar penuh adalah milik anda, dikhaskan untuk reka bentuk anda yang disahkan, disimpan di kilang kami untuk pengeluaran melainkan anda meminta pemulangannya.
+- **Lukisan dan CAD.** Bagi projek tersuai sepenuhnya yang dibangunkan daripada reka bentuk anda, lukisan 2D, paparan dan lukisan pengeluaran menjadi milik anda sebaik sahaja yuran pembangunan berkaitan dibayar dan tidak digunakan semula untuk pelanggan lain; fail 3D/CAD ialah serahan berbayar berasingan yang dihasilkan hanya apabila dipersetujui secara jelas.
+- **Acuan dan jig.** Acuan dan jig yang telah dibayar penuh adalah milik anda, dikhaskan semata-mata untuk projek anda yang disahkan, dan biasanya kekal di kilang kami untuk pengeluaran (pesanan ulangan tidak dikenakan caj acuan baharu selagi acuan kekal boleh digunakan tanpa alat ganti tersuai baharu). Sebaik sahaja semua jumlah terhutang diselesaikan, acuan dan jig berbayar boleh dilepaskan atas kos pengangkutan anda.
 - **Model katalog dan kepakaran teknikal.** Ini kekal milik Kssmi, sebab itulah projek label peribadi berasaskan katalog tidak boleh menjadi eksklusif.
 - **NDA.** Kami boleh menyemak dan menandatangani NDA anda, atau menyediakan NDA bersama kami atas permintaan, sebelum reka bentuk sulit dikongsi.
 - **Kerahsiaan pelanggan.** Kami tidak mengesahkan atau membincangkan jenama mana yang kami hasilkan.
 
-Jika eksklusiviti penting, laluannya ialah reka bentuk tersuai dengan acuan dan jig berbayar: acuan hanya digunakan untuk projek anda. Bentuk katalog dengan logo anda padanya tidak boleh dijadikan eksklusif.
+Jika eksklusiviti penting, laluannya ialah reka bentuk tersuai dengan acuan dan jig berbayar: acuan hanya digunakan untuk projek anda. Bentuk katalog dengan logo anda padanya tidak boleh dijadikan eksklusif. Lihat [terma NDA dan pemilikan acuan dan jig](/ms/faq/eyewear-nda-and-tooling-ownership/).
 
 ## Apa yang tidak kami lakukan
 
@@ -190,43 +185,73 @@ Kami tidak menetapkan harga projek sebelum melihat reka bentuk atau rujukan. Lak
 
 ### 1. Apakah perbezaan antara OEM, ODM dan label peribadi?
 
-OEM bermaksud kami mengilang mengikut reka bentuk anda yang disahkan. ODM bermaksud kami membangunkan reka bentuk daripada arahan anda. Label peribadi menerangkan jenama siapa yang tertera pada produk dan boleh digunakan pada projek berasaskan katalog atau tersuai.
+**OEM dan ODM ialah laluan reka bentuk; label peribadi ialah lapisan penjenamaan.**
+
+- **OEM:** kami mengilang mengikut reka bentuk atau spesifikasi teknikal anda yang telah disahkan.
+- **ODM:** kami membangunkan reka bentuk daripada lakaran, foto atau konsep anda, manakala label peribadi meletakkan jenama anda pada bingkai berasaskan katalog atau tersuai.
 
 ### 2. Adakah OEM atau ODM lebih baik untuk jenama cermin mata baharu?
 
-Ia bergantung pada apa yang boleh anda hantar hari ini. Dengan konsep tetapi tiada reka bentuk siap, ODM ialah laluan lebih singkat kerana pasukan kami menghasilkan lukisan. Dengan spesifikasi yang disahkan, OEM mengelakkan pembayaran dua kali untuk kerja reka bentuk. Tanpa kedua-duanya, mulakan daripada rujukan katalog dan nilai sampel.
+**Pilih berdasarkan aset reka bentuk yang boleh anda hantar hari ini.**
+
+- **ODM** sesuai untuk konsep atau foto rujukan kerana pasukan kejuruteraan kami menghasilkan lukisan 2D; **OEM** sesuai untuk spesifikasi siap tanpa membayar dua kali untuk kerja reka bentuk.
+- Jika tiada kedua-duanya yang sedia, mulakan dengan menilai sampel rujukan katalog sebelum memutuskan untuk membuat penyesuaian.
 
 ### 3. Berapakah pesanan minimum?
 
-Kebanyakan model asetat, logam dan titanium tersuai bermula pada 300 pasang setiap model, biasanya dipecahkan kepada sehingga tiga pilihan warna sebanyak 100 pasang. Gentian karbon bermula pada 200 pasang setiap model. TR-90 memerlukan 1,200 pasang setiap gaya, dengan sekurang-kurangnya 600 pasang setiap warna. Minimum adalah mengikut model, bukan mengikut pesanan.
+**Kebanyakan model asetat, logam dan titanium tersuai bermula pada 300 pasang setiap model.**
+
+- **MOQ bingkai:** 300 pasang/model untuk asetat, logam dan titanium (sehingga 3 pilihan warna × 100); 200 untuk gentian karbon; 1,200 untuk TR-90 (sekurang-kurangnya 600 pasang setiap warna).
+- **Peraturan per model:** minimum terpakai bagi setiap model, bukan setiap pesanan, dan tidak boleh digabungkan merentasi gaya.
 
 ### 4. Bolehkah saya membahagikan minimum merentasi beberapa model atau warna?
 
-Merentasi warna bagi model yang sama, ya: 300 pasang boleh menjadi tiga pilihan warna sebanyak 100. Merentasi model yang berbeza, tidak. Setiap model membawa persediaan pembangunan dan pengeluarannya sendiri, dan kumpulan pertama separa tidak dikeluarkan untuk disiapkan kemudian.
+**Merentasi warna bagi model yang sama, ya; merentasi model yang berbeza, tidak.**
+
+- Model standard 300 pasang boleh dipecahkan kepada sehingga tiga pilihan warna sebanyak 100 pasang (melainkan menggunakan kepingan Mazzucchelli Itali, yang secara praktikalnya berjalan satu warna bagi setiap kelompok 300 pasang).
+- Setiap model membawa acuan dan jig serta persediaan pengeluarannya sendiri, dan kelompok pertama separa tidak dikeluarkan untuk disiapkan kemudian.
 
 ### 5. Adakah yuran sampel merupakan harga pesanan saya?
 
-Tidak. Sampel tersuai menumpukan kos reka bentuk, acuan dan jig dan persediaan sekali bayar ke dalam satu bingkai, jadi kosnya lebih tinggi daripada harga seunit pukal. Yuran yang layak dikreditkan terhadap pembayaran pukal sebaik sahaja reka bentuk yang sama mencapai 1,000 pasang dalam tempoh 12 bulan, tidak termasuk tambang; TR-90 mengikut ambang berasingan.
+**Tidak — sampel menumpukan kos reka bentuk, acuan dan jig serta persediaan sekali bayar ke dalam satu bingkai.**
+
+- Caj sampel sentiasa lebih tinggi daripada harga seunit pukal kerana persediaan sekali bayar tidak diagihkan merentasi ratusan pasang.
+- Yuran yang layak dikreditkan terhadap pukal pada 1,000 pasang terkumpul dalam tempoh 12 bulan (30,000 pasang dalam tempoh 24 bulan bagi TR-90), tidak termasuk tambang dan cukai TR-90.
 
 ### 6. Adakah saya memerlukan fail CAD atau pereka untuk bermula?
 
-Tidak. Lakaran, foto produk, imej rujukan atau konsep janaan AI sudah mencukupi untuk semakan kejuruteraan. Pasukan kami menghasilkan lukisan teknikal 2D untuk kelulusan anda.
+**Tidak — lakaran, foto produk, imej rujukan atau konsep janaan AI sudah mencukupi.**
+
+- Pasukan kejuruteraan kami menyemak taklimat anda dan menghasilkan lukisan teknikal 2D dalam 3–10 hari bekerja untuk kelulusan bertulis anda.
+- Fail 3D/CAD hanya dihasilkan sebagai serahan berbayar berasingan apabila dipersetujui secara jelas.
 
 ### 7. Siapa yang memiliki acuan dan lukisan?
 
-Bagi projek tersuai sepenuhnya berdasarkan reka bentuk anda, lukisan menjadi milik anda sebaik sahaja yuran pembangunan dibayar, dan acuan dan jig yang telah dibayar penuh menjadi milik anda, dikhaskan untuk projek anda. Model katalog dan kepakaran pengilangan kekal milik Kssmi.
+**Lukisan 2D tersuai dan acuan dan jig yang telah dibayar penuh adalah milik anda; model katalog kekal milik Kssmi.**
+
+- Sebaik sahaja yuran pembangunan dibayar, lukisan 2D, paparan dan lukisan pengeluaran adalah milik anda dan tidak pernah digunakan semula untuk pembeli lain.
+- Acuan dan jig berbayar adalah eksklusif untuk projek anda dan boleh dilepaskan sebaik sahaja semua jumlah terhutang diselesaikan (pengangkutan atas kos anda).
 
 ### 8. Bolehkah saya mendapatkan reka bentuk eksklusif?
 
-Ya, melalui reka bentuk tersuai dengan acuan dan jig berbayar: acuan hanya digunakan untuk projek anda. Pembinaan katalog yang digunakan untuk label peribadi kekal tersedia kepada pembeli lain dan tidak boleh dijadikan eksklusif.
+**Ya, melalui reka bentuk tersuai dengan acuan dan jig berbayar yang disahkan secara bertulis.**
+
+- Acuan tersuai dikhaskan secara eksklusif untuk projek anda dan tidak pernah digunakan untuk pelanggan lain.
+- Bentuk katalog dengan logo anda tidak boleh dijadikan eksklusif dan kekal tersedia untuk pembeli lain.
 
 ### 9. Adakah anda menjual stok sedia ada?
 
-Tidak. Model katalog ialah rujukan dan sampel penilaian; setiap pasang pengeluaran dibuat untuk sesuatu jenama. Sampel stok adalah untuk penilaian kualiti dan membawa kepada pesanan pengeluaran.
+**Tidak — setiap pasang pengeluaran dibuat mengikut pesanan untuk sesuatu jenama.**
+
+- Model katalog berfungsi semata-mata sebagai rujukan reka bentuk dan bukannya inventori borong.
+- Sampel penilaian stok mengambil masa 2–5 hari bekerja (atau ~10 hari bekerja dengan logo standard pada US$15/model) untuk mengesahkan kualiti binaan sebelum pengeluaran pukal.
 
 ### 10. Bolehkah anda membekalkan pembungkusan runcit atau kanta preskripsi?
 
-Tidak. Kami tidak mengilang atau membekalkan pembungkusan runcit, dan kami tidak menghasilkan kanta preskripsi. Bingkai optik dihantar dengan kanta demo.
+**Tidak — kami tidak mengilang pembungkusan runcit mahupun menghasilkan kanta preskripsi.**
+
+- Anda boleh memesan bekas, kotak dan kain lap daripada pembekal pakar dan menghantarnya kepada kami untuk pembungkusan percuma bersama cermin mata siap.
+- Bingkai optik dihantar dengan kanta demo yang sedia untuk pemasangan oleh pakar optik tempatan.
 ---
 
 ## Rumusan

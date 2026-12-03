@@ -18,6 +18,7 @@ tags:
   - custom-eyewear-manufacturing
 seoTitle: "Eyewear Frame Materials Compared: Acetate, Titanium & TR-90 | Kssmi"
 seoDescription: "Compare acetate, stainless steel, nickel silver, titanium, carbon fiber and TR-90 eyewear frames by construction, MOQ, cost gaps, finishes and lead time."
+seoKeywords: "eyewear frame materials, acetate vs titanium frames, titanium eyewear manufacturer, mazzucchelli acetate eyewear, carbon fiber eyewear factory, tr-90 sunglasses manufacturing, custom eyewear frame materials"
 ---
 
 ## The short answer
@@ -59,7 +60,7 @@ Explore our [acetate sunglasses](/product/acetate-sunglasses/) and [acetate opti
 
 **316 stainless steel suits clean, slim everyday profiles, while nickel silver (copper–nickel–zinc alloy) is the workable cost-down metal route when your design relies on cast decorative ornaments.**
 
-Both metals follow the standard 300-pair-per-model minimum (up to 3 colors × 100 pairs) and support 18 PVD plated color options, including gold, rose gold, silver/chrome and gunmetal. However, they behave differently in tooling and detail:
+Both metals follow the standard 300-pair-per-model minimum (up to 3 colors × 100 pairs) and support [18 PVD plated color options](/blog/eyewear-branding-logo-hardware/), including gold, rose gold, silver/chrome and gunmetal. However, they behave differently in tooling and detail:
 
 - **316 Stainless steel** delivers slim, structured fronts and adjustable temples at a practical cost tier, and pairs well with acetate or TR-90 temples in mixed-material builds. It does not reproduce fine cast ornaments cleanly.
 - **Nickel silver (copper–nickel–zinc alloy)** machines well, takes gold plating cleanly and holds crisp cast ornament details (such as geometric brow or temple emblems). Its metal components are roughly 1.9× denser than titanium (≈8.7 vs. ≈4.5 g/cm³), so the frame feels noticeably heavier than titanium while avoiding stainless steel's casting limits.
@@ -119,7 +120,7 @@ Two commercial rules govern TR-90:
 
 ![Drilled-lens rimless sunglasses construction with metal bridge and temples](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-See available lens materials, tints and coatings on the [lens options page](/customization/lenses/), and review component options on the [customization page](/customization/).
+See available lens materials, tints and coatings on the [lens options page](/customization/lenses/), compare substrates in our [lens materials guide](/blog/eyewear-lens-materials-comparison/), and review component options on the [customization page](/customization/).
 
 ## How to choose the right material for your collection
 
@@ -149,47 +150,80 @@ Sample, development and tooling charges are paid 100% in advance; bulk orders re
 
 ### 1. Which eyewear frame material is the lightest?
 
-Carbon fiber and titanium (pure or beta titanium) are the lightest frame options in our range, followed closely by TR-90. Exact frame weight depends on front thickness, rim profile, hardware and lens size, and is verified against the approved physical sample.
+**Carbon fiber and titanium (pure or beta titanium) are our lightest frame options, followed closely by TR-90.**
+
+- Carbon fiber combines ultra-light weight with high composite stiffness; pure and beta titanium deliver featherweight comfort with corrosion resistance.
+- Exact finished weight depends on front thickness, rim profile, hardware and lens size, verified on your approved physical sample.
 
 ### 2. Can sculpted or bubble-shaped frames be made in cellulose acetate?
 
-For a TR-90-style wraparound shield silhouette, an acetate version requires an additional vertical support at the bridge. It cannot copy the same uninterrupted shield construction; confirm the adapted bridge structure on the drawing before sampling.
+**Not as a direct 1:1 copy of an uninterrupted TR-90 wraparound shield.**
+
+- An acetate version of a TR-90 wraparound shield requires an additional vertical support at the bridge.
+- Confirm the adapted bridge structure on the 2D technical drawing before tooling and sampling begin.
 
 ### 3. What is the difference between pure titanium and beta titanium?
 
-Pure titanium is lightweight and corrosion-resistant. Beta titanium is a titanium alloy with higher strength and elasticity, giving better spring-back for thin temples and demanding profiles, which makes it the more common choice for modern premium frames.
+**Pure titanium prioritizes minimal weight and corrosion resistance; beta titanium adds higher strength and elastic spring-back.**
+
+- Beta titanium is a titanium alloy favored for slim temples, flexible bridges and modern premium optical or sun silhouettes.
+- Both share the 300-pair-per-model MOQ and support PVD plated finishes and screwless, solderless joinery where construction permits.
 
 ### 4. When should a brand choose nickel silver instead of stainless steel?
 
-Choose nickel silver (copper–nickel–zinc alloy) when your design requires fine cast decorative ornaments and gold plating at a lower cost than titanium. Stainless steel suits clean, slim profiles but cannot reproduce sharp cast ornament details; note that nickel silver metal parts are roughly 1.9 times denser than titanium.
+**Choose nickel silver when your frame relies on fine cast decorative ornaments and gold plating at a lower cost than titanium.**
+
+- 316 stainless steel suits clean, slim profiles at a practical cost tier, but cannot reproduce sharp cast ornament details cleanly.
+- Nickel silver machines well and takes gold/PVD plating sharply, though its metal parts are roughly 1.9 times denser than titanium (≈8.7 vs. ≈4.5 g/cm³).
 
 ### 5. How do frame material and finish choices affect unit cost?
 
-At Kssmi, pricing guides follow material and finishing complexity: titanium runs roughly USD 3.70 more per pair than stainless steel; Italian Mazzucchelli acetate runs roughly USD 3–5 more per pair in standard colors (and USD 5–10 more in tortoiseshell patterns) than standard acetate; and large multi-pass mirror plating runs roughly USD 0.60 per pair per pass across 2–3 or more passes. For metal builds with cast ornaments, nickel silver lowers cost compared with titanium, while exact unit pricing is confirmed in the project quotation after engineering review.
+**Unit cost follows material grade, acetate mill origin and plating pass count, confirmed in the project quotation.**
+
+- Pricing guides: titanium runs roughly USD 3.70/pair more than stainless steel; Mazzucchelli acetate runs roughly USD 3–5/pair more in standard colors (and USD 5–10/pair more in tortoiseshell) than standard acetate.
+- Multi-pass mirror plating runs roughly USD 0.60/pair per pass across 2–3 or more passes, while nickel silver lowers cast-ornament metal cost compared with titanium.
 
 ### 6. Can you build completely concealed hinges inside acetate frames?
 
-Zero-clearance, completely concealed hinges are physically impossible because a hinge needs mechanical clearance to swing. The workable premium solution is a built-in spring hinge housed inside the acetate temple, with the internal seating shown on the 2D drawing before tooling; in translucent acetate, the hinge remains partly visible.
+**Zero-clearance, completely concealed hinges are physically impossible because a hinge needs clearance to swing.**
+
+- The workable premium route is a built-in spring hinge housed inside the acetate temple, with internal seating detailed on the 2D drawing before tooling.
+- Note that on translucent or transparent acetate temples, the internal hinge mechanism remains partly visible.
 
 ### 7. Why does Italian acetate affect my first-order color split?
 
-Finished acetate frames start at 300 pairs per model (up to 3 colors at 100 pairs each). However, Italian Mazzucchelli sheet carries a raw-material minimum equal to roughly 1,000 pairs of one style in one color, making a 300-pair first batch effectively one color per style. Top-tier Chinese acetate mills (JIMEI / JINYU) allow 100 pairs per color.
+**Italian Mazzucchelli sheet carries a raw-material minimum of roughly 1,000 pairs of one style in one color.**
+
+- While finished acetate MOQ is 300 pairs per model (up to 3 colors × 100), a 300-pair launch in Italian Mazzucchelli effectively runs one color per style.
+- Top-tier Chinese acetate mills (JIMEI / JINYU) support the standard 100-pair-per-color split across up to three colors.
 
 ### 8. What MOQ applies to each frame material, and do lens colors add extra minimums?
 
-Acetate, metal (stainless steel and nickel silver) and titanium start at 300 pairs per model; carbon fiber starts at 200 pairs per model; TR-90 requires at least 1,200 pairs per model and at least 600 pairs per color. Lens color minimums sit on top: solid standard tints start at 100 pairs, gradient at 150, and mirror-coated or custom tints at 300 pairs per color.
+**Frame MOQs apply per model, and lens color minimums sit directly on top per colorway.**
+
+- Frame MOQs: 300 pairs/model for acetate, metal and titanium; 200 pairs/model for carbon fiber; 1,200 pairs/model for TR-90 (≥600 pairs/color).
+- Lens color minimums: 100 pairs solid standard, 150 pairs gradient, and 300 pairs mirror-coated or custom non-catalog per color.
 
 ### 9. How long do custom sampling and bulk production take?
 
-Technical drawings take 3–10 working days. A fully custom sample, including tooling where required, takes 60 working days after drawing approval and full fee payment. Bulk production takes 60 working days after sample approval and receipt of the 50% deposit, across all materials including TR-90.
+**End-to-end, a first custom collection typically takes five to six months plus shipping.**
+
+- 2D technical drawings take 3–10 working days; a custom sample with tooling takes about 60 working days after drawing approval and full fee payment.
+- Bulk production takes about 60 working days after sample approval and receipt of the 50% deposit across all materials including TR-90.
 
 ### 10. Can one frame combine different materials or use rimless construction?
 
-Yes. Hybrid builds — such as a metal front with acetate or TR-90 temples — are standard, and rimless drilled-lens builds work in metal, titanium, acetate and TR-90 (with nylon lenses recommended for exposed edges). Each material or construction change creates a separate model with its own MOQ and tooling review.
+**Yes — hybrid builds and rimless drilled-lens frames are both supported across multiple materials.**
+
+- Hybrid combinations (such as a metal front with acetate or TR-90 temples) balance slim styling with warmer temple grip.
+- Rimless builds are standard in metal/titanium and feasible in acetate/TR-90 (nylon lenses recommended for exposed edges); any material or construction change creates a separate model with its own MOQ.
 
 ### 11. Do you supply retail packaging or prescription lenses?
 
-No. We do not manufacture or supply retail packaging, though we pack finished frames into customer-supplied packaging at no extra charge. We do not produce prescription lenses; optical frames ship with demo lenses.
+**No — we neither manufacture retail packaging nor produce prescription lenses.**
+
+- Customer-supplied cases, boxes and cleaning cloths can be shipped to our factory and packed with finished eyewear at no extra charge.
+- Optical frames ship with demo lenses ready for fitting by your local optician.
 
 ---
 

@@ -18,6 +18,7 @@ tags:
   - gia-cong-mat-kinh-oem
 seoTitle: "So Sánh Tròng TAC, CR-39, Nylon và PC: Hướng Dẫn | Kssmi"
 seoDescription: "So sánh tròng kính mát TAC, CR-39, nylon, polycarbonate và Trivex theo độ trong quang học, độ bền không viền, lớp phủ, MOQ theo màu, mài cạnh và kiểm nghiệm phòng lab."
+seoKeywords: "chất liệu tròng kính, tròng kính TAC và CR-39, tròng kính nylon và polycarbonate, nhà sản xuất tròng kính mát phân cực, lớp phủ tròng kính mát tùy chỉnh, tròng kính mát nylon không viền, thông số kỹ thuật tròng kính mát OEM"
 ---
 
 ## Tóm tắt nhanh
@@ -113,11 +114,11 @@ Xem [tùy chọn tròng lọc ánh sáng xanh](/vi/customization/lenses/blue-blo
 
 ![Lớp phủ kim loại đồng đều toàn bề mặt trên mẫu tròng kính mát shield cong](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-Khám phá 122 mẫu màu tại [tùy chọn tròng kính](/vi/customization/lenses/) và phụ kiện tại [trang tùy chỉnh](/vi/customization/).
+Khám phá 122 mẫu màu tại [tùy chọn tròng kính](/vi/customization/lenses/), xem [tùy chọn logo và phụ kiện càng kính](/vi/blog/eyewear-branding-logo-hardware/) và toàn bộ phụ kiện tại [trang tùy chỉnh](/vi/customization/).
 
 ## Cách chọn đúng tròng kính cho bộ sưu tập của bạn
 
-Ghép chất liệu nền và xử lý bề mặt theo cấu trúc gọng, khí hậu bán hàng và sản lượng ra mắt:
+Ghép chất liệu nền và xử lý bề mặt theo [cấu trúc gọng](/vi/blog/eyewear-frame-materials-comparison/), khí hậu bán hàng và sản lượng ra mắt:
 
 - **Gọng không viền hoặc hở mép:** chỉ định **nylon (PA)** hoặc **PC**; không dùng **CR-39** hay **TAC**.
 - **Thị trường nóng ẩm:** tránh màng **TAC** phân cực cho khí hậu nóng kéo dài; chọn **nylon phân cực** hoặc **PC phân cực**.
@@ -158,47 +159,80 @@ Kssmi không dùng báo cáo của mẫu khác làm chứng nhận chung cho nh�
 
 ### 1. Chất liệu tròng nào tốt nhất cho kính mát không viền?
 
-Chọn nylon (PA) hoặc polycarbonate (PC) cho thiết kế khoan không viền và nửa viền xẻ cước. CR-39 và màng TAC dễ nứt quanh lỗ khoan hoặc tách lớp ở mép hở nên không sử dụng.
+**Hãy chọn nylon (PA) hoặc polycarbonate (PC) cho gọng khoan không viền và thiết kế nửa viền dây cước.**
+
+- Nylon mang lại độ trong quang học cao (Abbe ~52) và khả năng chống nứt ứng suất quanh lỗ khoan, rãnh dây; PC cho độ bền thể thao chống va đập.
+- Tránh dùng CR-39 và màng TAC cho gọng không viền, vì khoan lỗ làm nứt CR-39 còn mép hở khiến hơi ẩm làm tách lớp TAC.
 
 ### 2. Tròng TAC phân cực, PC và nylon khác nhau thế nào?
 
-TAC phân cực là màng ép đa lớp chỉ hợp gọng nguyên viền và không tối ưu cho khí hậu rất nóng. PC được đúc hoặc uốn nhiệt cho chống va đập và mặt cong thể thao sâu. Nylon kết hợp siêu nhẹ, độ nét cao và chịu khoan lỗ cho dòng cao cấp và không viền.
+**TAC là màng phân cực ép lớp cho dòng gọng nguyên vành tiết kiệm, PC là nhựa đúc/ép nhiệt chống va đập, còn nylon cân bằng độ nhẹ quang học với độ bền khoan bắt ốc.**
+
+- TAC phân cực chỉ dùng cho gọng nguyên vành và không phù hợp với khí hậu quá nóng ẩm nơi nhiệt kéo dài làm suy yếu lớp keo.
+- PC đáp ứng tròng khiên thể thao ép nhiệt uốn sâu; nylon hợp với kính mát cao cấp, titan, sợi carbon và gọng khoan không viền.
 
 ### 3. Chất liệu tròng nào cho độ nét quang học cao nhất?
 
-CR-39 là chuẩn tham chiếu với chỉ số Abbe khoảng 58, còn nylon (PA) cũng đạt độ nét cao (Abbe ~52) ở trọng lượng nhẹ hơn. Tuy nhiên độ nét thực tế còn phụ thuộc độ cong, lớp phủ và ứng suất lắp ráp kiểm chứng trên mẫu duyệt.
+**CR-39 là chuẩn mực về độ trong quang học (Abbe ~58), theo sát ngay sau là nylon (Abbe ~52) với trọng lượng nhẹ hơn.**
+
+- Độ sắc nét thực tế còn phụ thuộc vào độ cong nền, hệ lớp phủ, lịch sử gia nhiệt và ứng suất lắp gọng.
+- Kssmi kiểm tra mặt sóng quang học và trạng thái ứng suất trên mẫu vật lý đã duyệt thay vì suy đoán chỉ từ tên nhựa.
 
 ### 4. MOQ theo màu tròng áp dụng ra sao và có cộng lên MOQ gọng không?
 
-Có: MOQ màu tròng cộng chồng lên MOQ gọng theo từng màu. Màu đặc catalogue từ 100 cặp/màu, màu chuyển sắc từ 150 cặp/màu (+khoảng USD 0,60/cặp), còn tráng gương và màu đặt riêng ngoài catalogue từ 300 cặp/màu ngay cả trên đơn gọng 300 cặp / 3 màu.
+**Có: MOQ màu tròng áp dụng riêng theo từng màu chồng lên MOQ gọng và không có tùy chọn phụ phí để đặt dưới mức tối thiểu.**
+
+- Màu trơn tiêu chuẩn trong danh mục bắt đầu từ 100 cặp/màu, màu chuyển sắc danh mục từ 150 cặp/màu (cao hơn màu trơn khoảng USD 0.60/cặp), còn tráng gương (Revo) hoặc màu pha riêng ngoài danh mục từ 300 cặp/màu.
+- Nếu chọn một phối màu tráng gương, riêng màu tròng đó vẫn cần đủ 300 cặp ngay cả trên đơn gọng 300 cặp / 3 màu.
 
 ### 5. Tròng nhuộm đậm hay tráng gương mạnh có tự động đạt UV400 hay CAT.3 không?
 
-Không. Độ tối (VLT / CAT), phản xạ gương, phân cực và lọc UV400 là các thuộc tính độc lập. Tròng sáng vẫn có thể đạt UV400 nếu có phụ gia chuẩn, còn tròng gương đậm chưa chắc đạt CAT.3 hay chống UV nếu chưa đo thực tế.
+**Không: độ tối VLT (CAT 0–4), độ phản quang tráng gương, tính phân cực và khả năng lọc UV400 là các đặc tính quang học độc lập.**
+
+- Tròng trong suốt hoặc nhuộm nhạt vẫn đạt UV400 nếu có phụ gia hấp thụ UV, trong khi tròng tối màu hay tráng gương dày không đảm bảo đạt CAT.3 hoặc chống UV.
+- Mọi thông số quang học đều phải được xác nhận trên tròng thành phẩm đã đo kiểm chứ không đánh giá bằng mắt thường.
 
 ### 6. Phủ cứng (HC) và chống phản quang mặt trong (AR) có mặc định sẵn không?
 
-Không: HC và AR không tự động mặc định và phải ghi rõ trong yêu cầu báo giá. Với kính mát cao cấp, UV400 + HC là nền tảng phổ biến và nên thêm AR mặt trong cho tròng base 2 phẳng hoặc gương tối màu.
+**Không: lớp phủ cứng (HC) và phủ chống phản quang mặt trong (AR) không có sẵn mặc định mà phải ghi rõ trong RFQ của bạn.**
+
+- UV400 kết hợp lớp phủ cứng (HC) là cấu hình nền phổ biến cho kính mát cao cấp cân bằng.
+- Tròng thời trang phẳng 2-base và tròng tráng gương tối màu nên thêm lớp AR mặt trong để triệt tiêu phản xạ ngược vào mắt.
 
 ### 7. Nên ghi thông số thế nào cho tròng shield thể thao liền khối?
 
-Chỉ định PC tạo hình nhiệt hoặc mác nylon phù hợp, đồng thời chốt cả chiều dài cung cong lẫn chiều rộng dây cung thẳng trên bản vẽ. Kssmi tạo hình nhiệt tới base 7 / 151° và phủ gương toàn bề mặt đồng đều từ tâm ra mép.
+**Hãy chỉ định polycarbonate (PC) ép nhiệt hoặc cấp nylon phù hợp, đồng thời chốt cả chiều dài cung cong và chiều rộng dây cung thẳng trên bản vẽ.**
+
+- Kssmi ép nhiệt tròng khiên PC liền khối tới độ cong 7-base với góc ôm 151°, khóa cố định độ dày thành tròng nên rãnh gọng phải khớp với tròng sau định hình.
+- Buồng phủ chân không toàn bề mặt của chúng tôi phủ đồng thời hai mặt không để lại vệt quét định hướng, giữ màu gương đồng đều từ tâm ra mép.
 
 ### 8. Cạnh vát tiêu chuẩn khác gì cạnh giác kim cương (diamond-cut)?
 
-Cạnh vát bóng tiêu chuẩn nằm trong đơn giá tròng thông thường và không mất phí cài đặt. Cạnh giác kim cương cắt nhiều mặt theo từng lượt mất phí cài máy một lần USD 350 cùng đơn giá gia công cao hơn.
+**Mép vát bóng tiêu chuẩn không tính phí cài đặt, trong khi mép vát đa diện cắt kim cương phát sinh phí thiết lập một lần và chi phí gia công đơn vị cao hơn.**
+
+- Mép vát bóng tiêu chuẩn được hoàn thiện gọn đẹp trong mức giá tròng thông thường.
+- Mép đa diện (cắt kim cương) được phay từng bước theo từng lượt trên máy mài, cộng thêm phí cài đặt máy một lần USD 350 và chi phí mài mép mỗi cặp cao hơn.
 
 ### 9. Tôi có thể đặt thêm tròng thay thế cùng đơn sản xuất không?
 
-Có: có thể thêm thành một mục riêng kèm đơn sản xuất gọng đã chốt, tối thiểu 100 chiếc và tính phí riêng. Với gọng không viền, việc thay tròng phải do kỹ thuật viên chuyên nghiệp thực hiện.
+**Có: bạn có thể đặt thêm tròng thay thế dự phòng thành một hạng mục riêng cùng với đơn sản xuất kính đã xác nhận.**
+
+- Tròng thay thế có mức tối thiểu 100 chiếc, tính phí riêng với quy cách và số lượng được chốt trước sản xuất.
+- Với gọng không viền, việc thay tròng phải luôn do kỹ thuật viên quang học chuyên nghiệp thực hiện chứ không phải người dùng cuối.
 
 ### 10. Kssmi có làm tròng cận/viễn có độ không và gọng kính thuốc có cùng chuẩn với kính mát không?
 
-Không, Kssmi không sản xuất tròng độ (Rx); gọng kính thuốc xuất xưởng với tròng demo phẳng hoặc lọc ánh sáng xanh không độ. Gọng kính chưa lắp tròng độ thuộc chuẩn ISO 12870, tách biệt với chuẩn kính mát hoàn chỉnh như EN ISO 12312-1.
+**Không: Kssmi không sản xuất tròng có độ (Rx), và gọng kính thuốc tuân theo tiêu chuẩn khác với kính mát.**
+
+- Gọng kính thuốc được giao kèm tròng demo trong suốt không độ để cửa hàng mắt kính địa phương lắp tròng (hoặc tròng lọc ánh sáng xanh không Rx) và thuộc tiêu chuẩn ISO 12870.
+- Kính mát không độ thông thường thuộc EN ISO 12312-1 hoặc các tiêu chuẩn kính mát khu vực; việc lắp tròng demo không đưa gọng kính thuốc sang nhóm tiêu chuẩn kính mát.
 
 ### 11. Báo cáo quang phổ và thử nghiệm hợp chuẩn độc lập được xử lý ra sao?
 
-Kssmi cấp miễn phí dữ liệu xưởng và có thể cung cấp dữ liệu 280–780 nm (bước 5 nm) kèm file CSV gốc cho công thức đã đo. Các phép thử EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 hay FDA 21 CFR 801.410 được điều phối qua SGS, Intertek hoặc TÜV theo chi phí thực tế cho từng SKU hoàn chỉnh.
+**Kssmi cung cấp miễn phí dữ liệu đo kiểm nội bộ để tham khảo và điều phối kiểm định phòng lab độc lập theo từng SKU thành phẩm với chi phí thực tế.**
+
+- Đường cong truyền qua phổ đo trong dải 280–780 nm (bước 5 nm), dữ liệu màu CIE và tệp CSV gốc luôn sẵn sàng cho các công thức đã thử nghiệm.
+- Kiểm định phòng lab bên thứ ba (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) được sắp xếp qua SGS, Intertek hoặc TÜV theo chi phí thực tế (AS/NZS 1067.1 gần đây khoảng USD 1,139 mỗi mẫu) và chỉ áp dụng cho đúng SKU đã kiểm.
 
 ---
 

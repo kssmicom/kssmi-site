@@ -18,6 +18,7 @@ tags:
   - fabricacao-oculos-personalizados
 seoTitle: "Materiais de armações: acetato, titânio e TR-90 | Kssmi"
 seoDescription: "Compare acetato, aço inoxidável, alpaca, titânio puro e beta, fibra de carbono e TR-90 por construção, MOQ, diferenças de custo, acabamentos e prazos."
+seoKeywords: "materiais para armações de óculos, armações de acetato vs titânio, fabricante de óculos de titânio, óculos de acetato Mazzucchelli, fábrica de óculos de fibra de carbono, fabricação de óculos de sol TR-90, materiais personalizados para armações"
 ---
 
 ## Resposta rápida
@@ -59,7 +60,7 @@ Explore os nossos [óculos de sol em acetato](/pt/product/acetate-sunglasses/) e
 
 **O aço inoxidável 316 adapta-se a perfis finos do quotidiano, enquanto a alpaca (nickel silver) é a rota metálica mais económica face ao titânio quando o design exige ornamentos fundidos.**
 
-Ambos os metais seguem o mínimo padrão de 300 pares por modelo (até 3 cores × 100 pares) e suportam 18 acabamentos PVD, incluindo ouro, ouro rosa, cromo/prata e gunmetal, com diferenças no detalhe:
+Ambos os metais seguem o mínimo padrão de 300 pares por modelo (até 3 cores × 100 pares) e suportam [18 acabamentos PVD](/pt/blog/eyewear-branding-logo-hardware/), incluindo ouro, ouro rosa, cromo/prata e gunmetal, com diferenças no detalhe:
 
 - **Aço inoxidável 316** oferece frentes finas, hastes ajustáveis e custo prático, combinando bem com hastes de acetato ou TR-90 em modelos híbridos, mas não reproduz ornamentos fundidos finos com nitidez.
 - **Alpaca (nickel silver)** maquina bem, aceita banho dourado limpo e define com precisão ornamentos fundidos no frontal ou haste. As suas peças metálicas são cerca de 1,9× mais densas que o titânio (≈8,7 vs. ≈4,5 g/cm³), dando sensação mais sólida sem as limitações de fundição do aço.
@@ -119,7 +120,7 @@ Duas regras comerciais regem o TR-90:
 
 ![Óculos de sol sem aro com lentes furadas e ponte metálica](/media/blogs/eyewear-frame-materials-comparison/rimless-hybrid-frames.webp)
 
-Consulte materiais e tratamentos em [opções de lentes](/pt/customization/lenses/) e opções de componentes em [personalização](/pt/customization/).
+Consulte materiais e tratamentos em [opções de lentes](/pt/customization/lenses/), compare substratos no nosso [guia de materiais para lentes](/pt/blog/eyewear-lens-materials-comparison/) e veja opções de componentes em [personalização](/pt/customization/).
 
 ## Como escolher o material certo para a sua coleção
 
@@ -149,47 +150,80 @@ Amostras, desenvolvimento e moldes são pagos 100% antecipadamente; a produção
 
 ### 1. Qual é o material de armação mais leve?
 
-Fibra de carbono e titânio (puro ou beta) são as opções mais leves da nossa linha, seguidos de perto pelo TR-90. O peso exato depende da espessura frontal, perfil do aro, ferragens e tamanho da lente, sendo verificado na amostra física aprovada.
+**Fibra de carbono e titânio (titânio puro ou titânio beta) são as nossas opções de armação mais leves, seguidas de perto pelo TR-90.**
+
+- A fibra de carbono combina peso ultraleve com alta rigidez composta; o titânio puro e o titânio beta oferecem conforto leve e resistência à corrosão.
+- O peso final exato depende da espessura frontal, perfil do aro, ferragens e tamanho da lente, verificado na amostra física aprovada.
 
 ### 2. É possível fazer armações esculpidas ou abauladas em acetato de celulose?
 
-Para fabricar em acetato uma silhueta de máscara envolvente como as de TR-90, é necessário adicionar um suporte vertical na ponte. A mesma estrutura contínua sem esse suporte não pode ser copiada diretamente; confirme a ponte adaptada no desenho antes da amostra.
+**Não como uma cópia direta 1:1 de uma máscara envolvente contínua em TR-90.**
+
+- Para fabricar em acetato uma silhueta de máscara envolvente como as de TR-90, é necessário adicionar um suporte vertical na ponte.
+- Confirme a estrutura adaptada da ponte no desenho técnico 2D antes de iniciar moldes e amostragem.
 
 ### 3. Qual é a diferença entre titânio puro e titânio beta?
 
-O titânio puro é leve e resistente à corrosão. O titânio beta é uma liga com maior resistência e elasticidade, oferecendo melhor retorno elástico para hastes finas e perfis exigentes, sendo a escolha mais frequente em armações premium atuais.
+**O titânio puro prioriza peso mínimo e resistência à corrosão; o titânio beta acrescenta maior resistência mecânica e retorno elástico.**
+
+- O titânio beta é uma liga preferida para hastes finas, pontes flexíveis e silhuetas premium modernas de sol ou ótica.
+- Ambos partilham o MOQ de 300 pares por modelo e suportam acabamentos PVD e encaixes sem parafusos nem solda onde a construção permite.
 
 ### 4. Quando escolher alpaca em vez de aço inoxidável?
 
-Escolha alpaca (nickel silver) quando o design exigir ornamentos decorativos fundidos nítidos e banho dourado a menor custo que o titânio. O aço inox funciona bem para perfis limpos e finos, mas não reproduz detalhes fundidos finos; note que peças em alpaca são cerca de 1,9 vezes mais densas que o titânio.
+**Escolha alpaca quando a armação exigir ornamentos decorativos fundidos nítidos e banho dourado a um custo menor que o titânio.**
+
+- O aço inoxidável 316 adapta-se a perfis limpos e finos com custo prático, mas não reproduz detalhes fundidos finos com nitidez.
+- A alpaca maquina bem e recebe banho de ouro/PVD de forma definida, embora as peças metálicas sejam cerca de 1,9 vezes mais densas que o titânio (≈8,7 vs. ≈4,5 g/cm³).
 
 ### 5. Como a escolha do material e do acabamento afeta o custo unitário?
 
-Na Kssmi, os guias de preço acompanham a complexidade do material e acabamento: o titânio custa cerca de USD 3,70 a mais por par que o aço inoxidável; o acetato italiano Mazzucchelli custa cerca de USD 3–5 a mais por par em cores padrão (e USD 5–10 em tartaruga) face ao acetato padrão; e o banho espelhado multipassagem custa cerca de USD 0,60 por par e por passagem em 2–3 ou mais passagens. Em metais com ornamentos fundidos, a alpaca reduz o custo face ao titânio, confirmando-se o preço exato na cotação após análise técnica.
+**O custo unitário acompanha grau do material, origem do acetato e número de passagens de banho, confirmados na cotação do projeto.**
+
+- Guias de preço: o titânio custa cerca de USD 3,70/par a mais que o aço inoxidável; o acetato Mazzucchelli custa cerca de USD 3–5/par a mais em cores padrão (e USD 5–10/par a mais em tartaruga) que o acetato padrão.
+- O banho espelhado multipassagem custa cerca de USD 0,60/par por passagem em 2–3 ou mais passagens, enquanto a alpaca reduz o custo metálico de ornamentos fundidos face ao titânio.
 
 ### 6. É possível fazer dobradiças totalmente invisíveis dentro de hastes de acetato?
 
-Dobradiças totalmente ocultas sem folga são fisicamente impossíveis porque a dobradiça precisa de folga mecânica para abrir. A solução premium viável é uma dobradiça de mola integrada dentro da haste de acetato, com alojamento mostrado no desenho 2D antes do molde; em acetato translúcido permanece parcialmente visível.
+**Dobradiças totalmente ocultas com folga zero são fisicamente impossíveis porque a dobradiça precisa de folga para girar.**
+
+- A solução premium viável é uma dobradiça de mola integrada alojada dentro da haste de acetato, com alojamento definido no desenho 2D antes do molde.
+- Em hastes de acetato translúcido ou transparente, o mecanismo interno da dobradiça permanece parcialmente visível.
 
 ### 7. Porque o acetato italiano afeta a divisão de cores do primeiro pedido?
 
-Armações acabadas em acetato começam em 300 pares por modelo (até 3 cores de 100 pares). Contudo, a chapa italiana Mazzucchelli exige um mínimo de matéria-prima equivalente a cerca de 1.000 pares de um estilo numa cor, tornando um primeiro lote de 300 pares praticamente monocolor. Os principais fabricantes chineses (JIMEI / JINYU) permitem desde 100 pares por cor.
+**A chapa italiana Mazzucchelli exige um mínimo de matéria-prima de cerca de 1.000 pares de um estilo numa cor.**
+
+- Embora o MOQ de acetato acabado seja de 300 pares por modelo (até 3 cores × 100), um lançamento de 300 pares em Mazzucchelli italiano funciona na prática com uma cor por modelo.
+- Os principais fabricantes chineses de acetato (JIMEI / JINYU) suportam a divisão padrão de 100 pares por cor até três cores.
 
 ### 8. Qual o MOQ por material e as cores de lentes adicionam mínimos extras?
 
-Acetato, metal (aço inox e alpaca) e titânio começam em 300 pares por modelo; fibra de carbono em 200 pares por modelo; o TR-90 exige pelo menos 1.200 pares por modelo e pelo menos 600 pares por cor. Os mínimos de lente somam-se: cores sólidas padrão desde 100 pares, degradês desde 150 e espelhadas ou custom desde 300 pares por cor.
+**Os MOQs de armação aplicam-se por modelo, e os mínimos de cor de lente somam-se diretamente por variação de cor.**
+
+- MOQs de armação: 300 pares/modelo para acetato, metal e titânio; 200 pares/modelo para fibra de carbono; 1.200 pares/modelo para TR-90 (≥600 pares/cor).
+- Mínimos de cor de lente: 100 pares sólidos padrão, 150 pares degradês e 300 pares espelhados ou cores personalizadas fora de catálogo por cor.
 
 ### 9. Quanto tempo demoram as amostras personalizadas e a produção em série?
 
-Desenhos técnicos levam 3–10 dias úteis. Uma amostra totalmente custom, incluindo moldes se necessário, leva 60 dias úteis após aprovação do desenho e pagamento integral. A produção em série leva 60 dias úteis após aprovação da amostra e depósito de 50%, para todos os materiais incluindo TR-90.
+**De ponta a ponta, uma primeira coleção personalizada leva tipicamente cinco a seis meses mais envio.**
+
+- Desenhos técnicos 2D levam 3–10 dias úteis; uma amostra personalizada com moldes leva cerca de 60 dias úteis após aprovação do desenho e pagamento integral.
+- A produção em série leva cerca de 60 dias úteis após aprovação da amostra e recebimento do depósito de 50% para todos os materiais, incluindo TR-90.
 
 ### 10. Uma armação pode combinar materiais diferentes ou ser sem aro?
 
-Sim. Construções híbridas — como frente metálica com hastes de acetato ou TR-90 — são padrão, e montagens sem aro furadas funcionam em metal, titânio, acetato e TR-90 (recomendando-se lentes em nylon para bordas expostas). Cada alteração de material ou estrutura gera um modelo separado com MOQ e análise de molde próprios.
+**Sim — construções híbridas e armações sem aro com lente furada são ambas suportadas em vários materiais.**
+
+- Combinações híbridas (como frente metálica com hastes de acetato ou TR-90) equilibram estilo fino e conforto mais quente nas hastes.
+- A construção sem aro é padrão em metal/titânio e viável em acetato/TR-90 (lentes em nylon recomendadas para bordas expostas); qualquer alteração cria um modelo distinto com MOQ próprio.
 
 ### 11. Fornecem embalagens de retalho ou lentes graduadas?
 
-Não. Não fabricamos nem fornecemos embalagens de retalho, embora embalemos gratuitamente as armações acabadas nas embalagens enviadas pelo cliente. Não produzimos lentes graduadas; as armações óticas seguem com lentes demonstrativas.
+**Não — não fabricamos embalagens de retalho nem produzimos lentes graduadas.**
+
+- Estojos, caixas e panos fornecidos pelo cliente podem ser enviados à nossa fábrica e embalados com os óculos acabados sem custo adicional.
+- Armações óticas seguem com lentes demonstrativas prontas para montagem pelo seu ótico local.
 
 ---
 

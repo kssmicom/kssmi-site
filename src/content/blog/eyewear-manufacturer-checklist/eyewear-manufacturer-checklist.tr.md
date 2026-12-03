@@ -29,9 +29,9 @@ Marka sahipleri, bağımsız tasarımcılar, özel marka alıcıları ve Çin'de
 
 ## 1. Kataloğdan önce şirketi doğrulayın
 
-**Katalogla değil, tüzel kişilik ve fabrikayla başlayın.** Kayıtlı şirket adı ve numarası, fabrika adresi, işletme ruhsatı ve canlı veya kayıtlı bir fabrika turu isteyin. Hangi süreçlerin kendi bünyesinde olduğunu — tasarım, mühendislik, kalıp, polisaj, montaj, kalite kontrol — hangilerinin dışarıya verildiğini kontrol edin. Fabrikanın hangi pazarlara ihracat yaptığını ve hangi denetim veya kapasite kanıtını paylaşabileceğini sorun. Tüzel kişiliğini, fabrika adresini veya banka hesap sahibini söyleyemeyen tedarikçi bir kırmızı bayraktır.
+**Katalogla değil, tüzel kişilik ve fabrikayla başlayın.** Kayıtlı şirket adı ve numarası, fabrika adresi, işletme ruhsatı ve canlı veya kayıtlı bir fabrika turu isteyin. Video turu sırasında yalnızca bir showroom duvarı yerine aktif CNC, polisaj, montaj ve kalite kontrol tezgâhlarını görmeyi isteyin ve banka hesap sahibinin sözleşme yapan tüzel kişilikle eşleştiğini doğrulayın. Hangi süreçlerin kendi bünyesinde, hangilerinin dışarıya verildiğini, fabrikanın hangi pazarlara ihracat yaptığını ve hangi denetim veya kapasite kanıtlarını paylaşabileceğini kontrol edin. Tüzel kişiliğini, fabrika adresini veya banka hesap sahibini söyleyemeyen tedarikçi bir kırmızı bayraktır.
 
-Referans olarak, sözleşme kuruluşumuz **Kssmi Technology Co., Limited** (Hong Kong, Şirket No. 81461007); ofis ve fabrikamız **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000** adresindedir. Fabrika **2003** yılından bu yana Shenzhen'de gözlük üretiyor; tasarım, mühendislik, CNC, polisaj, montaj ve kalite kontrol kendi bünyesinde, temel hammaddeler dışarıdan temin ediliyor. Ziyaretler randevuyla yapılır; fabrika, üretim ve kalite kontrol videolarını paylaşıyoruz. Müşteri listeleri NDA kapsamında gizli kalır.
+Referans olarak, sözleşme kuruluşumuz **Kssmi Technology Co., Limited** (Hong Kong, Şirket No. 81461007); ofis ve fabrikamız **905, Bldg. 1, Baiwangda Health Tech Park, Yuanshan St., Longgang Dist., Shenzhen, Guangdong, China, 518000** adresindedir. Fabrika **2003** yılından bu yana Shenzhen'de gözlük üretiyor; tasarım, mühendislik, CNC, polisaj, montaj ve kalite kontrol kendi bünyesinde, temel hammaddeler ise dışarıdan temin ediliyor. Ziyaretler randevuyla yapılır; fabrika, üretim ve kalite kontrol videolarını paylaşıyoruz ve müşteri listeleri NDA kapsamında gizli kalır.
 
 ![Shenzhen'de bir gözlük fabrikasının üretim alanı](/media/blogs/eyewear-manufacturer-checklist/factory-verification.webp)
 
@@ -45,86 +45,47 @@ Referans olarak, sözleşme kuruluşumuz **Kssmi Technology Co., Limited** (Hong
 | ODM | Fabrikanın tasarım ekibi, sizin yönlendirmenizle | Eskiz, fotoğraf, referans veya yapay zekâ konsepti | Tasarım geliştirme, 2D çizimler, kalıp, numune, üretim ve kalite kontrol |
 | Özel marka | Mevcut katalog konstrüksiyonu veya özel OEM/ODM tasarımı | Marka ve logo görseli, renk, cam ve donanım seçimleri | Markanızı katalog veya özel şartnameye uygular |
 
-Katalog tabanlı özel marka projesi genellikle mevcut konstrüksiyonu ve kalıbı yeniden kullanır; özel özel marka projesi OEM/ODM kalıp sürecini izler. Kalıbı, MOQ'yu ve teslim süresini rota, malzeme ve konstrüksiyon belirler, tek başına etiket değil.
-
-Katalog modelleri **tasarım referansıdır, stok değildir**. Her üretim çifti siparişe göre yapılır; numuneler değerlendirme içindir, küçük sipariş değildir. Münhasırlık, ücretli kalıpla birlikte özel tasarım gerektirir; logonuzu taşıyan katalog formu münhasır olamaz. [OEM ve ODM gözlük rehberine](/tr/blog/oem-vs-odm-eyewear/) bakın.
+Kalıbı, MOQ'yu ve teslim süresini rota, malzeme ve konstrüksiyon belirler, tek başına etiket değil. Katalog modelleri **tasarım referansıdır, stok değildir**: her üretim çifti siparişe göre yapılır, numuneler küçük sipariş yerine değerlendirme içindir ve münhasırlık, ücretli kalıpla birlikte özel tasarım gerektirir. [OEM ve ODM gözlük üretimi rehberine](/tr/blog/oem-vs-odm-eyewear/) bakın.
 
 ## 3. Malzeme, cam ve donanım kapasitesini kontrol edin
 
-**Fabrikanın düzenli olarak ne ürettiğini ve sizin malzemeleriniz ile camlarınızın bu aralıkta mı olduğunu yoksa siparişiniz için mi tedarik edildiğini sorun.**
+**Fabrikanın düzenli olarak ne ürettiğini ve siparişiniz için neleri sonradan tedarik ettiğini sorun.** Net konstrüksiyon sınırları olmadan her malzemeyi yaptığını iddia eden bir tedarikçi, genellikle aşina olmadığı süreçleri sıkı kalite kontrol olmadan taşerona verir.
 
-Çerçeve malzemeleri arasında asetat, saf ve beta titanyum, 316 paslanmaz çelik, alpaka (bakır-nikel), karbon fiber ve TR-90 bulunur. [Cam seçenekleri](/tr/customization/lenses/) TAC, CR-39, PC, naylon (kompozit naylon dahil) ve şartnameye göre Trivex'i içerir; UV400 güneş camları standarttır, polarize, degrade, aynalı, fotokromik, yüksek kontrastlı veya mavi ışık filtreli versiyonlar da mevcuttur. [Çerçeve malzemeleri](/tr/blog/eyewear-frame-materials-comparison/) ve [cam malzemeleri](/tr/blog/eyewear-lens-materials-comparison/) rehberlerine bakın. Optik çerçeveler demo camlarla sevk edilir; reçeteli cam üretmiyoruz. Reçeteli cama uygun çerçeve geliştirebiliyoruz; nihai cam montajı müşterinin yerel optisyeni tarafından yapılır.
+Çerçeve kapasiteleri cam ve donanım seçenekleriyle birlikte doğrulanmalıdır: asetat, saf ve beta titanyum, 316 paslanmaz çelik, alpaka (bakır-nikel), karbon fiber ve TR-90; polarize, degrade, aynalı, fotokromik, yüksek kontrastlı veya mavi ışık filtreli seçeneklerle şartnameye göre TAC, CR-39, PC, naylon (kompozit naylon dahil) ve Trivex UV400 güneş camları ([cam seçenekleri](/tr/customization/lenses/)). Optik çerçeveler demo camlarla sevk edilir; reçeteli cam üretmiyoruz, ancak yerel bir optisyen tarafından cam takılmasına uygun çerçeveler geliştiriyoruz.
 
-Donanım da aynı kontrolün parçasıdır: [menteşe tipi](/tr/customization/hinges/) ve gövde sayısı, [kaplama rengi](/tr/customization/plating/) ve logo yöntemi malzeme ve yüzey işlemine bağlıdır. [Markalama ve donanım rehberi](/tr/blog/eyewear-branding-logo-hardware/) ile [özelleştirme sayfaları](/tr/customization/) seçenekleri açıklar.
+Donanım da aynı kontrolün parçasıdır: [menteşe tipi](/tr/customization/hinges/) ve gövde sayısı, [kaplama rengi](/tr/customization/plating/) ve logo yöntemi malzeme ve yüzey işlemine bağlıdır. [Güneş gözlüğü kataloğumuza](/tr/product/sunglasses/), [optik çerçeve kataloğumuza](/tr/product/optical-frames/) ve [özelleştirme sayfalarımıza](/tr/customization/) göz atın veya [çerçeve malzemeleri](/tr/blog/eyewear-frame-materials-comparison/), [cam malzemeleri](/tr/blog/eyewear-lens-materials-comparison/) ve [markalama ve sap donanımı](/tr/blog/eyewear-branding-logo-hardware/) rehberlerini inceleyin.
 
 ![Gözlükler için özel menteşe donanımı](/media/blogs/eyewear-manufacturer-checklist/custom-hinge.webp)
 
-Hangi malzeme, cam ve donanımın kendi bünyesinde üretildiğini, hangisinin satın alındığını ve hangi cam renklerinin özel üretim gerektirdiğini sorun. [Güneş gözlüğü kataloğuna](/tr/product/sunglasses/) ve [optik çerçeve kataloğuna](/tr/product/optical-frames/) göz atın.
-
 ## 4. MOQ, numune ve ücret mahsubunu kararlaştırın
 
-**Minimumlar model, malzeme ve tek üretim partisi bazındadır.** Miktarlar modeller arasında birleştirilemez ve eksik ilk parti sonradan tamamlanmaz.
+**Herhangi bir ön ödeme yapmadan önce üç tuzağı kontrol edin:** minimumların tüm sipariş yerine model başına uygulanıp uygulanmadığını, cam rengi minimumlarının çerçeve minimumlarına eklenip eklenmediğini ve numune ücreti mahsubu ile durdurma/iade kurallarının teklifte yazılı olup olmadığını. Ön ödemeden önce cam rengi MOQ'ları konusunda sessiz kalan tedarikçiler genellikle sonradan renk değişimi veya beklenmedik ek ücretler dayatır ve yazılı şartlar olmadan "pazarlık edilebilir" minimumlar vaat eden fabrikalar bunları üretimde nadiren korur.
 
-| Malzeme | Minimum sipariş |
-| --- | --- |
-| Çoğu özel asetat, metal ve titanyum model | Model başına 300 çift; genellikle 3 renk × 100 çift |
-| Karbon fiber | Model başına 200 çift |
-| TR-90 | Stil başına 1.200 çift; genellikle 2 renk × 600 çift |
-
-300 çiftlik bir modele dördüncü standart renk = **400 çift** (4 × 100), 4 × 75 değil. Konstrüksiyon, malzeme veya geometri değişikliği ayrı bir modeldir ve kendi minimumunu taşır. Özel malzemeler farklı olabilir; teklif teyit eder. Katalog tabanlı özel marka siparişi de model başına minimuma uyar. Yalın bir lansman için model sayısını azaltın, model başına MOQ'yu düşürmeyin: bir model × 300 çift geçerlidir; her ek model kendi minimumunu getirir. [Özel gözlük MOQ rehberine](/tr/faq/custom-eyewear-moq/) bakın.
-
-Cam renklerinin ayrı minimumları vardır; renk başına sayılır ve çerçeve minimumuna **eklenir**:
-
-| Cam rengi | Renk başına minimum |
-| --- | --- |
-| Standart düz renk | 100 çift |
-| Degrade | 150 çift |
-| Aynalı kaplama (Revo) | 300 çift |
-| Standart katalog dışı özel renk | 300 çift |
-
-Degrade 150'den, aynalı veya özel renk 300'den başlar; çerçeve rotası renk başına 100'e izin verse bile. Bu minimumların altında ek ücretli bir yol yoktur.
-
-**Numuneler iki rotayı izler: katalog değerlendirme numuneleri ve özel geliştirme numuneleri.** Bulunabilirlik, ücretler ve kargo önce teyit edilir; numuneler değerlendirme içindir, stok satışı veya küçük sipariş değildir. Standart özel asetat, metal veya titanyum geliştirme genellikle **USD 300–600** arasındadır ve bir numune içerir; ek numuneler ayrıca fiyatlanır. TR-90 enjeksiyon projeleri özel çelik kalıp ve ayrı kalıp maliyeti gerektirir, teklifte teyit edilir. 2D **üç ücretsiz küçük revizyon** içerir, sonrası yaklaşık **USD 150**; tek başına 2D çizim yaklaşık **USD 200**'dür.
-
-Uygun ücretler toplu üretimden mahsup edilir:
-
-- **TR-90 dışı:** geliştirme, tasarım, kalıp, numune ve logo ücretleri, **12 ay içinde kümülatif 1.000 çiftte** (navlun hariç).
-- **TR-90:** kalıp ve numune ücretleri, **24 ay içinde kümülatif 30.000 çiftte** (navlun ve vergiler hariç).
-
-**Kalıp üretimi başlamadan** durursanız — kalıp yalnızca 2D çizimlere yazılı onayınızdan sonra başlar — **USD 200** alıkonur ve henüz oluşmamış kargo ücreti dahil kalan tutar **10 iş günü** içinde **%0,5** kesilerek iade edilir; 2D PDF'ler sizde kalır. Kalıp başladıktan sonra ücretler iade edilmez. [Numune ve geliştirme ücretleri](/tr/faq/oem-sample-development-fees/) sayfasına bakın.
+**Kssmi referans ölçütü:** Minimumlar **model başına, malzeme başına, tek bir üretim partisinde** uygulanır (asla modeller arasında birleştirilmez veya kısmi partilere bölünmez; konstrüksiyon, malzeme veya geometri değişikliği ayrı bir modeldir ve katalog tabanlı özel marka siparişleri de aynı model başı kurallara uyar). Çoğu özel asetat, metal ve titanyum model **model başına 300 çiftten** başlar (normalde 3 renk × 100 çift; dördüncü renk 400 çift anlamına gelir), karbon fiber **200 çiftten** başlar ve TR-90 **stil başına 1.200 çift** gerektirir (normalde 2 × 600). Cam renkleri **100 çift** (standart düz renk), **150** (degrade) ve **300** (aynalı kaplama veya katalog dışı özel renk) olarak üzerine eklenir ve minimum altı ek ücret seçeneği yoktur. Yalın bir lansman için model başına MOQ'yu pazarlık etmeye çalışmak yerine model sayısını azaltın. Standart özel asetat, metal veya titanyum geliştirme genellikle bir numune dahil **USD 300–600** tutar (TR-90 çelik kalıpları ayrıca fiyatlanır); 2D çizimler **üç ücretsiz küçük revizyon** içerir (sonrası her biri ~**USD 150**; tek başına 2D ~**USD 200**). Uygun ücretler **12 ay içinde kümülatif 1.000 çiftte** (TR-90 dışı, navlun hariç) veya **24 ay içinde 30.000 çiftte** (TR-90, navlun ve vergiler hariç) toplu üretime mahsup edilir. **Kalıp başlamadan önce** (yazılı 2D onayından sonra) durdurmak **USD 200** tutarını alıkoyar ve kalanını **10 iş günü** içinde **%0,5** kesintiyle iade eder; kalıp başladıktan sonra ücretler iade edilmez. [Özel gözlük MOQ rehberine](/tr/faq/custom-eyewear-moq/) ve [numune ve geliştirme ücretleri koşullarına](/tr/faq/oem-sample-development-fees/) bakın.
 
 ## 5. Süreç kapılarını ve takvimi haritalayın
 
-**Güvenilir bir programda görünür onay kapıları vardır:** mühendislik incelemesi ve teklif → 2D çizim onayı → gerektiğinde kalıp → numune onayı → seri üretim.
+**Her aşamanın yazılı bir başlangıç tetikleyicisi olup olmadığını kontrol ederek gerçekçi takvimleri ayırt edin.** Güvenilir bir fabrika, sıralı kapıları — mühendislik incelemesi ve teklif → 2D çizim onayı → gerektiğinde kalıp → numune onayı → seri üretim — açık onaylara ve ödemelere bağlar; asla belirsiz bir "30–45 gün" vaadi veya tasarımınızı görmeden kesin birim fiyat vermez.
 
-Mevcut yayımlanmış süreler: 2D çizimler teklif onayı ve ilgili tasarım veya geliştirme ödemesinin alınmasından sonra **3–10 iş günü**; özel numune, gerektiğinde kalıp dahil, çizim onayı ve tam ödemeden sonra yaklaşık **60 iş günü**; seri üretim, numune onayı ve %50 ön ödemeden sonra yaklaşık **60 iş günü** olup TR-90 ve asetat dahil tüm malzemeler için geçerlidir. İlk özel seri genellikle baştan sona **beş ila altı ay** sürer, nakliye hariç. Malzeme ve konstrüksiyon seri takvimini etkileyebilir; bağlayıcı tarihler teklifte yer alır.
+**Kssmi referans ölçütü:** Eksiksiz bir brief ulaştığında, mühendislik incelemesinden sonra genellikle **üç iş günü** içinde kalem kalem teklif gelir. Yayımlanan süreler 2D çizimler için **3–10 iş günü** (teklif onayı ve ilgili ödemeden sonra), kalıp dahil özel numune için yaklaşık **60 iş günü** (çizim onayı ve tam ödemeden sonra) ve TR-90 ile asetat/plaka dahil tüm malzemelerde seri üretim için yaklaşık **60 iş günüdür** (numune onayı ve %50 ön ödemeden sonra). Baştan sona ilk özel seri genellikle **beş ila altı ay** artı nakliye sürer; daha yüksek miktarlar sıralı aşamaları kısaltmaz ve bağlayıcı tarihler teklifte yer alır. [OEM/ODM üretim sürelerine](/tr/faq/oem-odm-production-lead-times/) bakın.
 
 ![Teknik çizimle karşılaştırılan gözlük çerçevesi](/media/blogs/eyewear-manufacturer-checklist/engineering-drawing.webp)
 
-Saat ilk temastan değil onay ve ödemelerden başlar; banka takası, tatiller ve geç onaylar tarihleri kaydırır. Aşamalar sırayla ilerler ve daha büyük miktarlar bunları kısaltmaz. Her kapı için başlangıç tetikleyicisi ve onay sahibini içeren yazılı bir takvim isteyin.
-
-Güvenilir bir fabrika, tasarımınızı veya referansınızı görmeden kesin birim fiyat vermez. Eksiksiz bir brief elde edildiğinde, kalem kalem teklif genellikle mühendislik incelemesinden sonra üç iş günü içinde gelir. [OEM/ODM üretim sürelerine](/tr/faq/oem-odm-production-lead-times/) bakın.
-
 ## 6. Mülkiyet, NDA ve münhasırlığı belgeleyin
 
-**Gizli tasarımları paylaşmadan önce bilgi ve varlıkların nasıl ele alınacağını kararlaştırın.** NDA'nızı inceleyebilir veya talep üzerine karşılıklı NDA'mızı sağlayabiliriz; hem tasarımlarınızı hem de tekliflerimizi, maliyetlerimizi ve tedarikçi bilgilerimizi korur.
+**Bir NDA'yı mülkiyet veya münhasırlık sözleşmesiyle karıştırmayın.** NDA dosyaları paylaşmadan önce gizliliği korur; mülkiyet, teslim ve münhasırlık, kalıp başlamadan önce projeye özel ayrı yazılı şartlar gerektirir. Logonuzu taşıyan bir katalog çerçevesinde münhasırlık vaat eden her tedarikçi kırmızı bayraktır.
 
-Tasarımınıza dayanan tamamen özel bir projede:
+**Kssmi referans ölçütü:** Sizin NDA'nızı imzalar veya karşılıklı NDA'mızı sunarız (tasarımlarınızı ve bizim tekliflerimizi, maliyetlerimizi ve tedarikçi bilgilerimizi kapsar). Tamamen özel bir projede:
 
-- **2D çizimler, renderlar ve üretim çizimleri**, geliştirme ücretleri ödendiğinde size aittir; 3D/CAD dosyaları ayrı ücretli teslimatlardır ve yalnızca anlaşıldığında verilir.
-- **Tamamen ödenmiş kalıp size aittir**, yalnızca sizin projenizde kullanılır ve tüm borçlar kapatıldığında, nakliye size ait olmak üzere teslim edilebilir. Kalıp kullanılabilir olduğu ve yeni parça veya tasarım değişikliği eklenmediği sürece tekrar siparişlerde yeni kalıp ücreti alınmaz. Yeni kalıp gerektiren her değişiklik ayrıca fiyatlanır.
-
-Katalog modelleri ve know-how Kssmi'ye aittir. **Katalog tabanlı bir proje münhasır olamaz.** Münhasırlık, kalıp üretiminden önce yazılı olarak teyit edilen, ücretli kalıpla birlikte özel tasarım gerektirir. Projeye özel mülkiyet, saklama, teslim ve münhasırlık koşulları yalnızca bir NDA maddesi değil, ayrı bir yazılı teyittir. [NDA ve kalıp mülkiyeti koşullarına](/tr/faq/eyewear-nda-and-tooling-ownership/) bakın.
+- **Çizimler:** Geliştirme ücretleri ödendiğinde 2D çizimler, renderlar ve üretim çizimleri size ait olur; 3D/CAD dosyaları açıkça kararlaştırıldığında ayrı ücretli teslimatlardır.
+- **Kalıp:** Tamamen ödenmiş kalıp size aittir, yalnızca projeniz için kullanılır ve tüm borçlar kapatıldığında teslim edilebilir (nakliye size ait); kalıp yeni parça veya tasarım değişikliği olmadan kullanılabilir kaldığı sürece tekrar siparişlerde yeni kalıp ücreti alınmaz.
+- **Münhasırlık:** Katalog modelleri ve know-how Kssmi'ye aittir, bu nedenle katalog tabanlı projeler münhasır olamaz — münhasırlık, kalıp üretiminden önce yazılı olarak teyit edilen ücretli kalıplı özel tasarım gerektirir. [NDA ve kalıp mülkiyeti koşullarına](/tr/faq/eyewear-nda-and-tooling-ownership/) bakın.
 
 ## 7. Kaliteyi ve pazar belgelerini doğrulayın
 
-**Her siparişin %100'ü sevkiyattan önce denetlenir**; onaylı numune ve kararlaştırılan şartnameye göre. Gelen malzeme ve parçalar kontrol edilir, üretim izlenir ve her çift görsel, ölçüsel, montaj, menteşe ve cam kontrollerinin yanı sıra uyum ve yüzey kontrolünden geçer. Model ayrıca **5.000 menteşe döngüsü** ve **1 metreden düşme testini** geçer. AQL, ek testler ve denetim kayıtları proje bazında kararlaştırılır. [Sevkiyat öncesi %100 denetim sürecine](/tr/faq/eyewear-factory-quality-inspection/) bakın.
+**Denetim disiplinini doğrulayın ve geri dönüştürülmüş test raporlarını reddedin.** CE işaretini sertifika gibi sunan veya ilgisiz bir stile ait tek bir üçüncü taraf laboratuvar raporunu genel fabrika sertifikası olarak gösteren tedarikçilere dikkat edin — bir SKU'nun test raporu asla başka birini sertifikalandırmaz.
 
-![Bir gözlük çerçevesinin CNC delme ve denetimi](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
-
-Ürünü teslimatta kontrol edin ve herhangi bir sorunu **teslimattan sonra 3 gün içinde** sipariş referansı, etkilenen miktar ve net fotoğraf veya videolarla bildirin. Şartname ve denetim kayıtlarına göre inceliyoruz; ek garanti proje bazında teklifte belirtilir. [Garanti ve teslimat talebi politikasına](/tr/faq/eyewear-manufacturer-warranty-policy/) bakın.
-
-Belgeler pazara ve nihai şartnameye bağlıdır: sipariş sonrası **ISO 9001** sertifika kopyası, üreticinin **Uygunluk Beyanı**, kendi fabrika test raporumuz (ücretsiz, ancak pazar belgelerinin yerini tutmaz) ve akredite laboratuvarda **üçüncü taraf testleri** (gerçek maliyetle). Bir stilin raporu başka bir stili sertifikalandırmaz.
+**Kssmi referans ölçütü:** **Her siparişin %100'ü sevkiyattan önce denetlenir**; onaylı numune ve şartnameye göre gelen malzemeler, süreç içi kontroller ve bitmiş görsel, ölçüsel, montaj, menteşe, cam, uyum ve yüzey kontrolleri yapılır; modeller ayrıca **5.000 menteşe döngüsünü** ve **1 metreden düşme testini** geçer, AQL ve ek kayıtlar proje bazında kararlaştırılır ([sevkiyat öncesi %100 denetim sürecine](/tr/faq/eyewear-factory-quality-inspection/) bakın). Teslimat sorunlarını **teslimattan sonra 3 gün içinde** sipariş referansı, etkilenen miktar ve net fotoğraf veya videolarla bildirin; ek garanti proje bazında teklifte belirtilir ([garanti ve teslimat talebi politikası](/tr/faq/eyewear-manufacturer-warranty-policy/)). Mevcut uygunluk belgeleri nihai şartnameye bağlıdır: sipariş sonrası **ISO 9001** sertifika kopyası, üreticinin **Uygunluk Beyanı**, ücretsiz fabrika test raporumuz (pazar uygunluğunun yerini tutmaz) ve gerçek maliyetle faturalanan **üçüncü taraf laboratuvar testleri**.
 
 | Ürün / pazar | Teyit edilecek standart veya belge |
 | --- | --- |
@@ -135,15 +96,17 @@ Belgeler pazara ve nihai şartnameye bağlıdır: sipariş sonrası **ISO 9001**
 | Güneş gözlükleri, Birleşik Krallık | Büyük Britanya: CE veya UKCA; Kuzey İrlanda: CE (gerekli bir değerlendirmeyi Birleşik Krallık kuruluşu yapıyorsa UKNI) |
 | Kalite yönetimi | ISO 9001 sertifikası |
 
-Bu tablo bir başlangıç noktasıdır; geçerli baskı, işaretleme, test kapsamı ve belgeler nihai şartnameniz için teyit edilir. CE bir uygunluk işaretidir; test raporu veya üçüncü taraf sertifikası değildir. Şartname ve test kapsamı teyit edilmeden uygunluk sonucu vaat etmiyoruz. Daha fazla bilgi: [uygunluk belgeleri](/tr/faq/sunglasses-compliance-documents/).
+Nihai şartnameniz için baskı, işaretleme ve test kapsamını teyit edin — CE bir uygunluk işaretidir, test raporu değildir ve şartname ile test kapsamı kilitlenmeden uygunluk sonucu vaat edilmez. Daha fazla bilgi: [uygunluk belgeleri](/tr/faq/sunglasses-compliance-documents/).
+
+![Bir gözlük çerçevesinin CNC delme ve denetimi](/media/blogs/eyewear-manufacturer-checklist/quality-inspection.webp)
 
 ## 8. Ödeme, ticaret ve lojistik koşullarını karşılaştırın
 
-**Numune, geliştirme ve kalıp ücretleri ilgili aşamalar başlamadan önce ödenir.** Seri üretim **numune onayından sonra %50 ön ödeme** ile başlar; kalan **%50 sevkiyat öncesi** ödenir. Teslimatta ödeme kabul edilmez.
+**Lehdar hesabını doğrulayın ve tek seferlik ücretleri birim fiyattan ayırın.** Numune, geliştirme ve kalıp ücretleri aşamaları başlamadan önce ödenir; seri üretim **numune onayından sonra %50 ön ödeme** ve **sevkiyat öncesi %50** ile başlar (teslimatta ödeme yok).
 
-Standart yol **USD banka havalesi (T/T)**'dir. Herhangi bir transferden önce lehdar banka bilgilerini tedarikçinin resmî web sitesinden doğrulayın. Yalnızca **Kssmi Technology Co., Limited** adına düzenlenen **proforma faturadaki** hesaba ödeme yapın; bilgiler değişirse proforma fatura yeniden düzenlenir. **Havale dekontunu** gönderin; ödenen aşamalar transfer tarihinde değil, banka kaydımıza göre tahsilat teyit edildiğinde başlar. [Tedarikçi ödeme doğrulama rehberine](/tr/faq/sunglasses-supplier-payment-verification/) bakın.
+**USD banka havalesi (T/T)** kullanın ve transferden önce tedarikçinin resmî web sitesinden banka bilgilerini doğrulayın. Yalnızca **Kssmi Technology Co., Limited** tarafından düzenlenen **proforma faturadaki** hesaba ödeme yapın (bilgiler değişirse fatura yeniden düzenlenir) ve **havale dekontunu** gönderin — ödenen aşamalar transfer tarihinde değil, banka kaydımıza göre tahsilat onaylandığında başlar ([tedarikçi ödeme doğrulama rehberi](/tr/faq/sunglasses-supplier-payment-verification/)).
 
-Birim fiyatlar **varsayılan olarak EXW Shenzhen**'dir; teslim koşulları ayrıca fiyatlanır. Sevkiyat **DHL** veya sizin belirlediğiniz forwarder ile organize edilebilir; kapıdan kapıya hizmet ve gümrük işlemleri varış yerine göre fiyatlanır. **Gümrük vergileri, vergiler ve varış ülkesi uygunluğu müşterinin sorumluluğundadır.** Numune kuryesi, toplu navlun ve üçüncü taraf testleri ayrı kalemlerdir. Sevkiyat için koruyucu ambalaj ücretsizdir; özel talepleri önceden iletin. Özel perakende ambalajı üretmiyor, tedarik etmiyor veya yeniden satmıyoruz; müşteri tarafından sağlanan kutular, kasalar ve temizlik bezleri bitmiş gözlüklerle ek ücretsiz paketlenebilir. [Sevkiyat ve Incoterms SSS](/tr/faq/sunglasses-factory-shipping-incoterms/) sayfasına bakın.
+Birim fiyatlar **varsayılan olarak EXW Shenzhen**'dir; teslim koşulları, **DHL** veya belirlenen forwarder sevkiyatı, numune kuryesi ve üçüncü taraf testleri ayrıca fiyatlanır; **gümrük vergileri, vergiler ve varış ülkesi uygunluğu müşteriye aittir**. Sevkiyat için koruyucu ambalaj ücretsizdir. Özel perakende ambalajı üretmiyor, tedarik etmiyor veya yeniden satmıyoruz; ancak müşteri tarafından sağlanan kutular, kasalar ve temizlik bezleri bitmiş gözlüklerle ek ücretsiz paketlenir ([sevkiyat ve Incoterms SSS](/tr/faq/sunglasses-factory-shipping-incoterms/)).
 
 ## Tedarikçi kısa listesi puan kartı
 
@@ -230,97 +193,74 @@ Onaylı numune ve yazılı şartname, seri üretim referansı olur.
 
 ### 1. Çin'deki gözlük üreticilerini karşılaştırırken önce neyi kontrol etmeliyim?
 
-**Önce şirket ve fabrika, sonra üretim koşulları.**
+**Tüzel kişilik ve aktif üretim hattıyla başlayın, sonra koşulları karşılaştırın.**
 
-- Tüzel kişilik, fabrika adresi, işletme ruhsatı ve canlı veya kayıtlı fabrika turunu doğrulayın.
-- Ardından rota uyumu, malzeme ve cam aralığı, MOQ ve numune koşulları, süreç kapıları, mülkiyet, kalite belgeleri ve ödeme koşullarını karşılaştırın.
-- Bu rehberdeki puan kartını kullanarak her tedarikçiyi aynı kanıtlarla değerlendirin.
+- Kayıtlı tüzel kişiliği, fabrika adresini, işletme ruhsatını ve yalnızca showroom yerine aktif CNC, polisaj, montaj ve kalite kontrol tezgâhlarını gösteren canlı bir video turunu doğrulayın.
+- Lehdar banka hesabının sözleşme yapan tüzel kişilikle eşleştiğini teyit edin.
+- Rota uyumu, MOQ, mülkiyet, kalite kontrol ve ödeme koşullarını aynı kanıtlar üzerinde karşılaştırmak için yukarıdaki puan kartını kullanın.
 
 ### 2. İlk gözlük siparişimde OEM, ODM veya özel marka mı seçmeliyim?
 
-**OEM ve ODM iki tasarım rotasıdır; özel marka bir marka katmanıdır.**
+**OEM ve ODM iki tasarım rotasıdır; özel marka her ikisinin üzerine eklenen bir marka katmanıdır.**
 
-- **OEM:** fabrika onayladığınız tasarım veya şartnameye göre üretir.
-- **ODM:** fabrika tasarımı sizin konseptinizden veya referanslarınızdan geliştirir.
-- **Özel marka:** katalog modeli veya özel proje üzerinde sizin markanız.
-
-Elinizde ne olduğuna göre seçin: bir şartname, bir referans stil, bir eskiz ya da yalnızca bir pazar fikri. Kalıbı, MOQ'yu ve teslim süresini rota, malzeme ve konstrüksiyon belirler.
+- **OEM:** onaylı bir şartname veya teknik çizim sağlarsınız; fabrika buna göre üretir.
+- **ODM:** fabrika tasarımı eskiziniz, fotoğrafınız veya referansınızdan geliştirir.
+- **Özel marka:** katalog tabanlı bir konstrüksiyona (en hızlı başlangıç) veya özel bir OEM/ODM projesine uygulanan markanız.
 
 ### 3. Hangi MOQ'yu beklemeliyim, cam renkleri dahil?
 
 **Çoğu özel asetat, metal ve titanyum model model başına 300 çiftten başlar.**
 
-- Asetat, metal ve titanyum: model başına 300 çift, genellikle 3 renk × 100.
-- Karbon fiber: model başına 200 çift.
-- TR-90: stil başına 1.200 çift, genellikle 2 renk × 600.
-- Cam renkleri: düz 100, degrade 150, aynalı veya özel 300; renk başına ve çerçeve minimumuna ek olarak.
-
-Minimumlar modeller arasında birleştirilemez; katalog tabanlı özel marka siparişi malzemesinin model başına minimumuna uyar.
+- Çerçeve MOQ: asetat, metal ve titanyum için 300 çift/model (en fazla 3 renk × 100); karbon fiber için 200; TR-90 için 1.200 (2 × 600).
+- Cam rengi MOQ (çerçeve MOQ'sunun üzerine): düz 100 çift, degrade 150, aynalı veya özel 300.
+- Minimumlar katalog tabanlı özel marka siparişleri dahil tek üretim partisinde model başına uygulanır.
 
 ### 4. Numune ve kalıp ücretleri nasıl işler, kalıptan önce durabilir miyim?
 
-**Standart özel geliştirme genellikle USD 300–600 arasındadır; TR-90 enjeksiyon kalıbı ayrıdır.**
+**Standart özel geliştirme genellikle bir numune dahil USD 300–600 tutar; TR-90 kalıpları ayrıca fiyatlanır.**
 
-- Katalog değerlendirme numuneleri ve geliştirme numuneleri farklı rotalar izler; bulunabilirlik, ücretler ve kargo önce teyit edilir.
-- Asetat, metal veya titanyum geliştirme: USD 300–600, bir numune dahil; ek numuneler ayrı.
-- TR-90 enjeksiyon: özel çelik kalıplar ve ayrı kalıp maliyeti, ayrıca fiyatlanır.
-- 2D: üç ücretsiz küçük revizyon, sonra yaklaşık USD 150; tek başına 2D çizim yaklaşık USD 200.
-- Ücret mahsubu: TR-90 dışı 1.000 çift/12 ay, TR-90 30.000 çift/24 ay.
-
-Kalıp başlamadan — 2D çizimlere yazılı onayınızdan sonra — USD 200 alıkonur ve henüz oluşmamış kargo dahil kalan tutar 10 iş günü içinde %0,5 kesilerek iade edilir; kalıp başladıktan sonra ücretler iade edilmez.
+- 2D çizimler 3 ücretsiz küçük revizyon içerir (sonrası her biri ~USD 150); tek başına 2D ~USD 200'dür.
+- Ücret mahsubu: uygun ücretler 12 ayda kümülatif 1.000 çiftte (TR-90 için 24 ayda 30.000 çift) toplu üretime mahsup edilir.
+- Kalıp öncesi durdurma (yazılı 2D onayından sonra): USD 200 alıkonur ve bakiye 10 iş günü içinde %0,5 kesilerek iade edilir; kalıp başladıktan sonra iade edilmez.
 
 ### 5. Bir sipariş brief'ten teslimata ne kadar sürer?
 
-**İlk özel seri genellikle baştan sona beş ila altı ay sürer.**
+**İlk özel seri genellikle baştan sona beş ila altı ay artı nakliye sürer.**
 
-- 2D çizimler: teklif onayı ve ilgili tasarım veya geliştirme ücretinin ödenmesinden sonra 3–10 iş günü.
-- Özel numune: çizim onayı ve tam ödemeden sonra yaklaşık 60 iş günü.
-- Seri üretim: numune onayı ve %50 ön ödemeden sonra yaklaşık 60 iş günü, TR-90 dahil tüm malzemeler için.
-
-Nakliye ayrıdır; saat onay ve ödemelerle başlar, bağlayıcı tarihler teklifte yer alır.
+- 2D çizimler: teklif onayı ve ilgili ödemeden sonra 3–10 iş günü.
+- Kalıp dahil özel numune: çizim onayı ve tam ödemeden sonra ~60 iş günü.
+- Seri üretim: numune onayı ve %50 ön ödemeden sonra ~60 iş günü (TR-90 dahil tüm malzemeler).
 
 ### 6. Tasarımlarım ve kalıbım kime ait — katalog modeli münhasır olabilir mi?
 
 **Özel çizimler ve ödenmiş kalıp size aittir; katalog modelleri münhasır olamaz.**
 
-- 2D çizimler, renderlar ve üretim çizimleri: geliştirme ücretleri ödendiğinde sizin.
-- 3D/CAD: ayrı ücretli teslimatlar, yalnızca anlaşıldığında.
-- Ödenmiş kalıp: sizin, yalnızca projenizde kullanılır, tüm borçlar kapatıldığında teslim edilir, nakliye size ait; kalıp kullanılabilir olduğu ve yeni parça veya tasarım değişikliği olmadığı sürece tekrar siparişlerde yeni kalıp ücreti yok.
-
-Katalog modelleri ve know-how Kssmi'ye aittir. Münhasırlık, kalıp üretiminden önce yazılı olarak teyit edilen, ücretli kalıpla birlikte özel tasarım gerektirir.
+- Geliştirme ücretleri ödendikten sonra 2D çizimler, renderlar ve üretim çizimleri size aittir; 3D/CAD dosyaları kararlaştırıldığında ayrı ücretli teslimatlardır.
+- Ödenmiş kalıp projenize özeldir ve tüm borçlar kapatıldığında teslim edilebilir (nakliye size ait).
+- Katalog modelleri ve know-how Kssmi'ye aittir; münhasırlık yazılı olarak teyit edilmiş ücretli kalıplı özel tasarım gerektirir.
 
 ### 7. Sevkiyat öncesi kalite nasıl kontrol edilir?
 
-**Her sipariş sevkiyattan önce %100 denetlenir.**
+**Her sipariş sevkiyattan önce onaylı numune ve şartnameye göre %100 denetlenir.**
 
-- Gelen malzeme ve parçalar kontrol edilir; üretim izlenir.
-- Her çift görsel, ölçüsel, montaj, menteşe ve cam kontrollerinin yanı sıra uyum ve yüzey kontrolünden geçer.
-- Model ayrıca 5.000 menteşe döngüsü ve 1 metreden düşme testini geçer.
-- AQL, ek testler ve denetim kayıtları proje bazında kararlaştırılır.
-
-Herhangi bir sorunu teslimattan sonra 3 gün içinde bildirin; ek garanti teklifte belirtilir.
+- Gelen malzemeleri, süreç içi kontrolleri ve bitmiş görsel, ölçüsel, montaj, menteşe ve cam kontrollerini kapsar.
+- Modeller proje bazında kararlaştırılan AQL ile 5.000 menteşe döngüsünü ve 1 metreden düşme testini geçer.
+- Teslimat sorunlarını teslimattan sonra 3 gün içinde sipariş referansı, etkilenen miktar ve net fotoğraf veya videolarla bildirin.
 
 ### 8. Hangi ödeme ve ticaret koşullarını beklemeliyim?
 
-**Numune, geliştirme ve kalıp ücretleri önceden ödenir; seri %50 ön ödeme ve sevkiyat öncesi %50 ile yürür.**
+**Geliştirme ve kalıp ücretleri önceden ödenir; seri USD T/T ile %50 ön ödeme artı sevkiyat öncesi %50'dir.**
 
-- Standart yol: USD T/T.
-- Transferden önce banka bilgilerini tedarikçinin resmî sitesinden doğrulayın.
-- Yalnızca Kssmi Technology Co., Limited tarafından düzenlenen proforma faturadaki hesaba ödeyin; bilgiler değişirse fatura yeniden düzenlenir.
-- Havale dekontunu gönderin; ödenen aşamalar banka kaydına göre tahsilat teyidiyle başlar.
-- Fiyatlar varsayılan EXW Shenzhen; teslim koşulları, vergiler, navlun ve üçüncü taraf testleri ayrıca fiyatlanır.
+- Resmî web sitesinden banka bilgilerini doğruladıktan sonra yalnızca Kssmi Technology Co., Limited'in proforma faturasındaki hesaba ödeyin.
+- Ödenen aşamalar tahsilat banka kaydımızda onaylandığında başlar (havale dekontunu gönderin).
+- Birim fiyatlar varsayılan olarak EXW Shenzhen'dir; teslim koşulları, navlun, gümrük vergileri, vergiler ve üçüncü taraf testleri ayrıca fiyatlanır.
 
 ### 9. Pazarım için hangi belgeleri istemeliyim?
 
-**Nihai şartnameniz için ISO 9001, Uygunluk Beyanı, fabrika test raporu ve üçüncü taraf raporları isteyin.**
+**Bitmiş SKU'nuz için ISO 9001, Uygunluk Beyanı, fabrika test raporu ve üçüncü taraf laboratuvar testleri isteyin.**
 
-- Optik çerçeveler: ISO 12870.
-- AB güneş gözlükleri: EN ISO 12312-1 / CE.
-- ABD güneş gözlükleri: ANSI Z80.3 ve FDA 21 CFR 801.410.
-- Avustralya: AS/NZS 1067.1.
-- Birleşik Krallık: Büyük Britanya CE veya UKCA; Kuzey İrlanda CE (gerektiğinde UKNI).
-
-Pazarınız için baskı, işaretleme ve test kapsamını teyit edin; bir stilin raporu başka bir stili sertifikalandırmaz.
+- Pazarlara göre standartlar: ISO 12870 (optik), EN ISO 12312-1 / CE (AB), ANSI Z80.3 + FDA 21 CFR 801.410 (ABD), AS/NZS 1067.1 (Avustralya), CE veya UKCA / UKNI (Birleşik Krallık).
+- Tam stiliniz için baskı, işaretleme ve test kapsamını teyit edin — bir modelin raporu asla başka bir modeli sertifikalandırmaz.
 
 ---
 

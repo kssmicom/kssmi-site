@@ -18,6 +18,7 @@ tags:
   - ozel-gozluk-uretimi
 seoTitle: "TAC vs CR-39 vs Naylon ve PC Camlar: Rehber | Kssmi"
 seoDescription: "TAC, CR-39, naylon, polikarbonat ve Trivex güneş gözlüğü camlarını optik netlik, çerçevesiz dayanım, kaplamalar, renk MOQ'ları, kenar işçiliği ve testlere göre karşılaştırın."
+seoKeywords: "gözlük camı materyalleri, TAC ve CR-39 camlar, naylon ve polikarbonat camlar, polarize güneş gözlüğü camı üreticisi, özel güneş gözlüğü camı kaplamaları, çerçevesiz naylon güneş gözlüğü camları, OEM güneş gözlüğü camı teknik özellikleri"
 ---
 
 ## Kısa yanıt
@@ -113,11 +114,11 @@ Numarasız ekran gözlüğü sipariş ederken iki teknik ayrımı netleştirin:
 
 ![Kavisli güneş gözlüğü kalkan camı numunesinde homojen tam yüzey metalik kaplama](/media/blogs/eyewear-lens-materials-comparison/lens-coatings-edge-finish.webp)
 
-122 cam kartelamızı [cam seçenekleri sayfasında](/tr/customization/lenses/) ve donanımları [özelleştirme sayfasında](/tr/customization/) inceleyin.
+122 cam kartelamızı [cam seçenekleri sayfasında](/tr/customization/lenses/), [logo ve sap donanımı seçeneklerini](/tr/blog/eyewear-branding-logo-hardware/) ve tüm donanımları [özelleştirme sayfasında](/tr/customization/) inceleyin.
 
 ## Koleksiyonunuz için doğru camı nasıl seçersiniz?
 
-Cam substratını ve bitişini çerçeve yapısına, hedef iklime ve sipariş hacmine göre eşleştirin:
+Cam substratını ve bitişini [çerçeve yapısına](/tr/blog/eyewear-frame-materials-comparison/), hedef iklime ve sipariş hacmine göre eşleştirin:
 
 - **Çerçevesiz veya açık kenarlı çerçeveler:** **Naylon (PA)** veya **polikarbonat (PC)** belirleyin; delik çatlaması ve katman ayrılmasına açık olan **CR-39** veya **TAC** kullanmayın.
 - **Sıcak ve nemli hedef iklimler:** Uzun süreli maruziyette **TAC** polarize laminatlardan kaçının; **naylon polarize** veya **PC polarize** tercih edin.
@@ -158,47 +159,80 @@ Kssmi başka modellere ait raporları genel fabrika sertifikası gibi sunmaz ve 
 
 ### 1. Çerçevesiz güneş gözlükleri için en iyi cam materyali hangisidir?
 
-Delikli çerçevesiz ve misinalı yarı çerçevesiz tasarımlar için naylon (PA) veya polikarbonat (PC) seçin. Standart CR-39 ve TAC filmler delik çevresinde çatlama veya kenardan ayrılma riski taşır.
+**Vidalanan çerçevesiz (rimless) ve gergi ipli yarım çerçeveli tasarımlar için naylon (PA) veya polikarbonat (PC) seçin.**
+
+- Naylon yüksek optik netlik (Abbe ~52) ile vida delikleri ve ip kanalları çevresinde çatlama direnci sunar; PC ise darbeye dayanıklı spor sağlamlığı verir.
+- Çerçevesiz yapılarda CR-39 ve TAC filmlerden kaçının; delme işlemi CR-39'u çatlatır, açık kenarlar ise TAC katmanlarında nem kaynaklı açılmaya yol açar.
 
 ### 2. TAC polarize, PC ve naylon camlar arasındaki fark nedir?
 
-TAC polarize yalnızca tam çerçevelere uygun çok katmanlı lamine bir filmdir ve çok sıcak iklimler için ideal değildir. PC yüksek darbe dayanımı ve derin spor bombeleri için enjeksiyon veya termoformla üretilir. Naylon ise lüks ve çerçevesiz modeller için ultra hafiflik, netlik ve delik mukavemeti sunar.
+**TAC tam çerçeveli ekonomik seriler için lamine polarize film, PC darbeye dayanıklı enjeksiyon/termoform plastik, naylon ise ultra hafif netlik ile delik dayanımının dengesidir.**
+
+- TAC polarize yalnızca tam çerçeveli modellere uygundur ve uzun süreli sıcak-nemli iklimlerde yapışkan katmanları zorladığı için önerilmez.
+- PC derin termoform spor siperlikleri taşır; naylon lüks güneş gözlüğü, titanyum, karbon fiber ve çerçevesiz modellere uyar.
 
 ### 3. En net optik görüşü hangi cam materyali sağlar?
 
-CR-39 yaklaşık 58 Abbe değeriyle netlik referansıdır; naylon (PA) da daha düşük ağırlıkla yüksek netlik (Abbe ~52) sunar. Nihai netlik baz eğrisi, kaplama ve montaj gerilimine de bağlı olduğundan onaylı numunede doğrulanır.
+**Optik netlik referansı CR-39'dur (Abbe ~58); onu daha hafif yapısıyla naylon (Abbe ~52) yakından izler.**
+
+- Nihai görüş netliği baz eğrisi, kaplama paketi, ısıl geçmiş ve montaj gerilimine de bağlıdır.
+- Kssmi performansı yalnızca reçine adına göre varsaymak yerine onaylı fiziksel numunede optik dalga cephesini ve gerilim durumunu doğrular.
 
 ### 4. Cam renk MOQ'ları nedir ve çerçeve minimumuna eklenir mi?
 
-Evet. Cam renk minimumları çerçeve MOQ'sunun üzerine eklenir: düz katalog renkleri 100 çift/renk, degradeler 150 çift/renk (çift başı ~USD 0,60 fark) ve aynalı ya da özel katalog dışı renkler 300 çift/renk ile başlar.
+**Evet: cam renk MOQ'ları çerçeve MOQ'larının üzerine renk başına doğrudan eklenir ve minimum altı ek ücret çözümü yoktur.**
+
+- Standart katalog düz renkleri 100 çift/renk, katalog degradeleri 150 çift/renk (düz renge göre çift başına ~USD 0,60 fazla) ve aynalı (Revo) veya katalog dışı özel renkler 300 çift/renk ile başlar.
+- Aynalı bir renk varyantı belirtmek, 300 çift / 3 renkli bir çerçeve siparişinde bile o cam renginden 300 çift gerektirir.
 
 ### 5. Koyu boyama veya yoğun ayna kaplama otomatik olarak UV400 veya CAT.3 sağlar mı?
 
-Hayır. Görünür koyuluk (VLT / CAT), ayna yansıması, polarizasyon ve UV400 birbirinden bağımsız özelliklerdir. Uygun formüllü açık bir cam UV400 sağlarken yoğun aynalı bir cam test edilmeden CAT.3 veya UV korumasını garanti etmez.
+**Hayır: VLT koyuluğu (CAT 0–4), ayna yansıtıcılığı, polarizasyon ve UV400 filtrasyonu birbirinden bağımsız optik özelliklerdir.**
+
+- UV emici formüle sahip şeffaf veya açık renkli bir cam UV400 sağlayabilirken, koyu veya yoğun aynalı bir cam CAT.3 koyuluğunu ya da UV korumasını garanti etmez.
+- Her optik değer görünüşe göre değil, bitmiş test edilmiş cam üzerinde doğrulanmalıdır.
 
 ### 6. Sert Kaplama (HC) ve iç Yansıma Önleyici (AR) kaplama varsayılan olarak dahil midir?
 
-Hayır. HC ve AR otomatik standart değildir ve teklif talebinde mutlaka yazılmalıdır. Premium güneş gözlüklerinde UV400 + HC yaygın temeldir; düz 2-base veya koyu aynalı camlara iç AR eklenmesi arka parlamayı önler.
+**Hayır: Sert Kaplama (HC) ve iç Yansıma Önleyici (AR) kaplama varsayılan olarak dahil değildir ve RFQ'nuzda açıkça belirtilmelidir.**
+
+- Dengeli premium güneş gözlükleri için UV400 + Sert Kaplama (HC) yaygın bir temel eşleşmedir.
+- Düz 2-base moda camları ve koyu aynalı camlar, göz tarafındaki geri yansımaları kesmek için iç arka yüzey AR kaplamasından fayda görür.
 
 ### 7. Tek parça sarmal spor kalkan camlar nasıl tanımlanmalıdır?
 
-Termoform PC veya uygun naylon sınıfları belirleyin ve çizimde hem eğri yay uzunluğunu hem düz kiriş genişliğini kilitleyin. Kssmi 7-base / 151°'ye kadar termoform ve merkezden kenara eşit tam yüzey ayna kaplama uygular.
+**Termoform polikarbonat (PC) veya uygun naylon sınıfları belirtin ve teknik çizimde hem yay uzunluğunu hem düz kiriş genişliğini kilitleyin.**
+
+- Kssmi tek parça PC siperlik camlarını 7-base eğriye ve 151° sarım açısına kadar termoformlar; et kalınlığı kalıcı sabitlendiğinden çerçeve kanalları oluşan camla eşleşmelidir.
+- Tam yüzey vakumlu kaplayıcımız ön ve arka yüzeyi yönsel iz bırakmadan eşzamanlı kaplayarak merkezden kenara homojen ayna rengi sağlar.
 
 ### 8. Standart pahlı kenar ile elmas kesim fasetli kenar arasındaki fark nedir?
 
-Standart parlatılmış pahlı kenar kurulum ücreti olmadan normal cam fiyatına dahildir. Çok yüzeyli elmas kesim faset ise çift başı daha yüksek işçiliğe ek olarak tek seferlik USD 350 makine kurulum ücreti ekler.
+**Standart parlatılmış pahlı kenarda kurulum ücreti yoktur; fasetli (elmas kesim) kenar ise tek seferlik kurulum ücreti ve daha yüksek birim kesim maliyeti ekler.**
+
+- Standart parlatılmış pahlı kenarlar normal cam fiyatıyla temiz şekilde bitirilir.
+- Fasetli (elmas kesim) kenarlar kesim makinesinde kademeli olarak işlenir; tek seferlik USD 350 makine kurulum ücreti ve çift başına daha yüksek kenar işleme maliyeti doğurur.
 
 ### 9. Üretim siparişimle birlikte yedek cam sipariş edebilir miyim?
 
-Evet. Onaylı bir gözlük üretim siparişiyle birlikte en az 100 adet ve ayrı faturalandırma koşuluyla yedek cam eklenebilir. Çerçevesiz modellerde değişim yalnızca uzman optisyen tarafından yapılmalıdır.
+**Evet: onaylı bir gözlük üretim siparişiyle birlikte ayrı bir kalem olarak yedek cam sipariş edebilirsiniz.**
+
+- Yedek camlar minimum 100 adet olup, üretim öncesi teknik özellik ve miktar netleştirilerek ayrı faturalandırılır.
+- Çerçevesiz modellerde cam değişimi son kullanıcı tarafından değil, daima profesyonel bir optisyen tarafından yapılmalıdır.
 
 ### 10. Numaralı cam üretiyor musunuz ve optik çerçeveler aynı standarda mı tabidir?
 
-Hayır, Kssmi reçeteli (Rx) cam üretmez; optik çerçeveler şeffaf demo cam veya numarasız mavi ışık filtresiyle sevk edilir. Reçeteli montaj için cam takılmamış optik çerçeveler ISO 12870'e, güneş gözlükleri ise EN ISO 12312-1 gibi standartlara tabidir.
+**Hayır: Kssmi reçeteli (Rx) cam üretmez ve optik çerçeveler güneş gözlüklerinden farklı bir standarda tabidir.**
+
+- Optik çerçeveler yerel optisyende cam montajına hazır şeffaf plano demo camlarla (veya Rx olmayan mavi ışık filtreli camlarla) sevk edilir ve ISO 12870 kapsamındadır.
+- Genel amaçlı plano güneş gözlükleri EN ISO 12312-1 veya bölgesel güneş gözlüğü standartlarına tabidir; demo cam takılması optik çerçeveyi güneş gözlüğü standardına sokmaz.
 
 ### 11. Spektral eğriler ve üçüncü taraf uygunluk testleri nasıl yürütülür?
 
-Kssmi fabrika referans verilerini ücretsiz sunar ve test edilmiş formüller için 280–780 nm (5 nm adım) spektral veri ile ham CSV paylaşabilir. EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1 veya FDA 21 CFR 801.410 testleri bitmiş SKU için SGS, Intertek veya TÜV üzerinden gerçek maliyetiyle koordine edilir.
+**Kssmi fabrika test referanslarını ücretsiz sağlar ve bitmiş SKU başına bağımsız üçüncü taraf laboratuvar testlerini gerçek maliyetle koordine eder.**
+
+- Test edilen formülasyonlar için 280–780 nm (5 nm adımlarla) ölçülmüş spektral geçirgenlik eğrileri, CIE renk verileri ve ham CSV dosyaları sunulur.
+- Üçüncü taraf laboratuvar testleri (EN ISO 12312-1, ANSI Z80.3, AS/NZS 1067.1, FDA 21 CFR 801.410) SGS, Intertek veya TÜV üzerinden gerçek maliyetle (AS/NZS 1067.1 son dönemde model başına yaklaşık USD 1,139) düzenlenir ve yalnızca test edilen SKU için geçerlidir.
 
 ---
 

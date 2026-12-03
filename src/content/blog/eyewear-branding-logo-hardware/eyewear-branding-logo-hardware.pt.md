@@ -18,6 +18,7 @@ tags:
   - private-label-componentes
 seoTitle: "Logotipos em Óculos, Almas de Cobre e Ferragens | Kssmi"
 seoDescription: "Planeje logotipos, apliques 3D estampados, almas de cobre a partir de 300 peças, 18 tons PVD, dobradiças, gravações internas e embalagem fornecida pelo cliente."
+seoKeywords: "branding personalizado para óculos, gravação de logotipo em óculos, ferragens personalizadas para óculos, almas de cobre personalizadas para óculos, revestimento PVD para óculos, fabricante de dobradiças para óculos, branding de óculos marca própria"
 ---
 
 ## A resposta curta
@@ -71,7 +72,7 @@ Brasões complexos criados em tela grande perdem as folgas internas quando reduz
 
 ## Dobradiças, plaquetas nasais e 18 cores PVD
 
-**A durabilidade vem da combinação certa de barris de dobradiça, passos de banho e plaquetas — com 18 opções PVD, acabamento espelhado em cerca de USD 0,60 por par por passo e mínimo em torno de 3.000 pares/modelo para marcas internacionais específicas de dobradiças.**
+**A durabilidade vem da combinação certa de barris de dobradiça, passos de banho e plaquetas ao [material da armação](/pt/blog/eyewear-frame-materials-comparison/) — com 18 opções PVD, acabamento espelhado em cerca de USD 0,60 por par por passo e mínimo em torno de 3.000 pares/modelo para marcas internacionais específicas de dobradiças.**
 
 Pedidos de 300 pares operam com dobradiças de precisão de Shenzhen de **3, 5 e 7 barris** em [óculos de metal](/pt/product/metal-sunglasses/) e [titânio](/pt/product/titanium-sunglasses/). Ao especificar uma **marca óptica internacional de dobradiças**, aplica-se um mínimo independente próximo a **3.000 pares/modelo**.
 
@@ -95,7 +96,7 @@ Pedidos de 300 pares operam com dobradiças de precisão de Shenzhen de **3, 5 e
 **Não fabricamos, fornecemos nem revendemos embalagens retail personalizadas — estojos, caixas rígidas, panos ou kits — portanto o cliente os encomenda diretamente a uma fábrica de embalagens e envia para nós embalarmos gratuitamente.**
 
 - **Kit comum de 4 peças:** flanela, estojo, caixa externa e certificado conforme materiais do fabricante de estojos.
-- **Embalagem gratuita na fábrica:** mediante confirmação prévia de medidas e datas de chegada, óculos de sol ou [armações de grau](/pt/product/optical-frames/) são acondicionados sem custo adicional antes do embarque. Veja também [FAQ](/pt/faq/) e [sobre nós](/pt/about-us/).
+- **Embalagem gratuita na fábrica:** mediante confirmação prévia de medidas e datas de chegada, óculos de sol ou [armações de grau](/pt/product/optical-frames/) são acondicionados sem custo adicional antes do embarque. Para rotas de projeto mais amplas, MOQs e termos comerciais, veja nosso [guia OEM vs ODM para óculos](/pt/blog/oem-vs-odm-eyewear/), [FAQ](/pt/faq/) e [sobre nós](/pt/about-us/).
 
 ![Detalhe lateral de haste esculpida em titânio com banho PVD gunmetal](/media/blogs/eyewear-branding-logo-hardware/gunmetal-temple-detail.webp)
 
@@ -103,43 +104,73 @@ Pedidos de 300 pares operam com dobradiças de precisão de Shenzhen de **3, 5 e
 
 ### 1. Qual formato de arquivo de logo a Kssmi precisa para amostrar?
 
-Envie arquivos vetoriais AI, PDF, EPS ou SVG com dimensões exatas e posição para posicionamento direto no desenho técnico 2D.
+**Envie arquivos vetoriais em formato AI, PDF, EPS ou SVG com dimensões e posicionamento exatos.**
+
+- Arquivos vetoriais entram diretamente no seu desenho técnico 2D para aprovar posição e proporção do logo (haste esquerda, haste direita, frente ou lente) antes de ferramental ou amostra.
+- Se precisar criar uma identidade de marca do zero, finalize primeiro os arquivos vetoriais com um designer de marca.
 
 ### 2. Qual a diferença entre gravação a laser e estampagem hidráulica?
 
-O laser cria linhas planas de superfície (sem tinta ou em 5 cores). A estampagem hidráulica a óleo é nosso padrão para relevos 3D, pontes e placas com detalhe de ~1 mm confirmado na amostra aprovada.
+**A gravação a laser faz marcações planas de superfície, enquanto a estampagem hidráulica (prensa a óleo) produz peças 3D em alto-relevo.**
+
+- **Gravação a laser:** linhas e letras planas limpas, sem tinta ou preenchidas em ouro, prata, branco, preto ou vermelho.
+- **Estampagem hidráulica a óleo:** logos 3D em alto-relevo, pontes e placas decorativas com detalhes finos de até cerca de 1 mm confirmados na revisão técnica e na amostra física.
 
 ### 3. Brasões complexos gerados por IA podem ser copiados 1:1 na haste?
 
-Em geral exigem simplificação técnica, pois ao reduzir a 10–20 mm as frestas internas se fecham. Enviamos parecer de escala e desenho adaptado antes do molde.
+**Em geral não sem simplificação técnica para a escala dos óculos.**
+
+- Padrões desenhados em telas grandes costumam ter linhas internas muito juntas que se fecham quando reduzidas a um emblema de 10–20 mm.
+- A Kssmi fornece um parecer de escala antecipado e prepara um desenho adaptado com espaçamentos abertos para aprovação antes do molde.
 
 ### 4. Qual o custo do molde e MOQ de uma alma de cobre exclusiva?
 
-Molde dedicado de USD 200 (propriedade do cliente) e MOQ de 300 peças (`pcs`) por desenho a partir de ~USD 0,35/peça, contando cada banho (ouro, ouro champanhe, prata ou gunmetal) como variante de 300 peças.
+**Uma alma de cobre personalizada exige molde dedicado de USD 200 e 300 peças (`pcs`) por desenho e por acabamento de banho.**
+
+- O molde de USD 200 pertence exclusivamente a você após o pagamento, com preço unitário a partir de cerca de USD 0,35 por peça conforme a complexidade.
+- Cada acabamento (ouro, ouro champanhe, prata ou gunmetal) conta como variante separada com seu próprio mínimo de 300 peças.
 
 ### 5. Quais acabamentos PVD e espelhados estão disponíveis?
 
-São 18 cores PVD padrão. Superfícies espelhadas amplas passam por 2–3 ciclos cobrados ~USD 0,60/par/passo conforme cotação, com MOQ e prazo maiores.
+**Oferecemos 18 opções padrão de cores PVD, incluindo ouro, ouro rosé, prata/cromo e gunmetal.**
+
+- Superfícies amplas de brilho espelhado usam banho multipassos (tipicamente 2–3 passos, às vezes mais, faturados à parte em torno de USD 0,60 por par por passo conforme cotação).
+- Acabamentos espelhados multipassos têm MOQ maior e prazo adicional em relação aos acabamentos padrão.
 
 ### 6. Quando escolher dobradiças padrão de Shenzhen vs. marca internacional?
 
-Dobradiças de Shenzhen de 3, 5 e 7 barris atendem lotes de 300 pares; exigir marca óptica internacional requer cerca de 3.000 pares por modelo.
+**Use dobradiças de Shenzhen de 3, 5 ou 7 barris para lançamentos padrão de 300 pares; especifique marca internacional apenas em volumes maiores.**
+
+- Dobradiças padrão de Shenzhen atendem ao MOQ de 300 pares com tensão e durabilidade comparáveis.
+- Exigir uma marca óptica internacional específica gera um mínimo independente de cerca de 3.000 pares por modelo e não pode ser dividido entre estilos.
 
 ### 7. Podemos gravar numeração limitada ou textos CE no interior das hastes?
 
-Sim: referências, normas fornecidas por você e séries curtas como `No. 001` em uma ou duas hastes.
+**Sim — códigos de modelo, referências de cor, textos normativos fornecidos pelo cliente e seriais limitados podem ser gravados no interior das hastes.**
+
+- Seriais curtos como `No. 001` ficam mais nítidos em hastes estreitas do que textos longos como `No. 001 of 300`.
+- Envie a redação exata de certificação ou normativa antes da assinatura final do desenho 2D.
 
 ### 8. A produção pode começar enquanto o registro da marca está pendente?
 
-Para logotipos superficiais compatíveis (laser ou impressão), sim, aplicando na etapa final conforme cronograma acordado; almas de cobre e placas 3D precisam ser fechadas antes da fabricação.
+**Sim para logotipos superficiais compatíveis; não para ferragens moldadas ou integradas.**
+
+- Marcações superficiais como gravação a laser ou impressão podem ser agendadas para o estágio final da produção mediante acordo prévio de prazo e requisitos.
+- Almas de cobre personalizadas, placas encastradas e emblemas 3D esculpidos precisam ser fechados antes do início da produção.
 
 ### 9. A Kssmi fornece caixas, estojos ou panos personalizados?
 
-Não: não produzimos nem fornecemos embalagens retail. O cliente envia os kits de sua fornecedora para acondicionamento gratuito na fábrica.
+**Não — não fabricamos, fornecemos nem revendemos embalagens retail personalizadas.**
+
+- Encomende estojos, caixas, flanelas e cartões de garantia diretamente a um fornecedor especializado e envie para nossa fábrica em Shenzhen.
+- Com especificações e datas de chegada confirmadas antes, embalamos seus óculos prontos gratuitamente na sua embalagem.
 
 ### 10. Personalizar modelos de catálogo gera custo de molde?
 
-Mudar apenas logo superficial e cores padrão dispensa molde de armação; incluir placas 3D, almas de cobre próprias ou alteração estrutural exige ferramental confirmado na cotação.
+**Logotipos superficiais e cores padrão evitam molde de armação; ferragens 3D personalizadas exigem ferramental dedicado.**
+
+- Logos impressos, gravação a laser na haste e acabamentos padrão mantêm o formato de catálogo sem taxa de molde da armação.
+- Adicionar placas metálicas 3D em relevo, almas de cobre exclusivas, geometria de haste alterada ou novos frontais gera ferramental dedicado confirmado na cotação antes do pagamento.
 
 ---
 

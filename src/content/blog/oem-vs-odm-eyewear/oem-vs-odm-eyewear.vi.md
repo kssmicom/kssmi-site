@@ -18,6 +18,7 @@ tags:
   - "phát-triển-kính-mắt-tùy-chỉnh"
 seoTitle: "Kính mắt OEM và ODM: Sự khác biệt là gì? | Kssmi"
 seoDescription: "Kính mắt OEM và ODM: ai thiết kế gọng kính, ai sở hữu khuôn đúc, số lượng đặt hàng tối thiểu thực tế là bao nhiêu và vì sao phí làm mẫu không phải là giá đơn hàng."
+seoKeywords: "kính mắt oem và odm, nhà sản xuất kính mắt tùy chỉnh, xưởng kính râm odm, sản xuất kính mắt nhãn riêng, phát triển kính mắt tùy chỉnh, nhà sản xuất kính râm oem, lộ trình sản xuất kính mắt"
 ---
 
 ## Câu trả lời ngắn gọn
@@ -65,11 +66,9 @@ Bốn biến số quyết định báo giá, và không biến số nào là b�
 
 **Với OEM, nhiệm vụ của nhà máy là sản xuất, không phải thiết kế.** Bạn mang đến thiết kế đã chốt; chúng tôi lo vật liệu, làm khuôn, lắp ráp, kiểm soát chất lượng và đóng gói.
 
-Một bộ thông số OEM khả thi bao gồm kích thước và độ ôm của gọng, vật liệu và màu sắc, vật liệu và tính năng tròng kính, file thiết kế logo và vị trí đặt logo, bản lề và phụ kiện kim loại, cùng số lượng theo từng mẫu và từng màu. Nếu thông số chưa đầy đủ, các khoảng trống sẽ phải xử lý qua nhiều vòng làm mẫu, tốn nhiều thời gian lịch hơn so với việc giải quyết trên bản vẽ.
+Một bộ thông số OEM khả thi bao gồm kích thước và độ ôm của gọng, vật liệu và màu sắc, vật liệu và tính năng tròng kính, [file thiết kế logo và vị trí đặt logo, bản lề và phụ kiện kim loại](/vi/blog/eyewear-branding-logo-hardware/), cùng số lượng theo từng mẫu và từng màu. Nếu thông số chưa đầy đủ, các khoảng trống sẽ phải xử lý qua nhiều vòng làm mẫu, tốn nhiều thời gian lịch hơn so với việc giải quyết trên bản vẽ.
 
-Trình tự thực hiện gồm: rà soát kỹ thuật và báo giá, sau đó là xác nhận 2D với tối đa ba vòng chỉnh sửa, tiếp theo là làm khuôn khi cần, rồi mẫu vật lý, và sản xuất hàng loạt sau khi duyệt mẫu.
-
-Đối với dự án tùy chỉnh hoàn toàn dựa trên thiết kế của bạn, bản vẽ 2D, ảnh dựng (render) và bản vẽ sản xuất thuộc về bạn sau khi các khoản phí phát triển liên quan được thanh toán. Chúng không được tái sử dụng cho khách hàng khác. Khuôn đã thanh toán đầy đủ cũng thuộc về bạn và chỉ được dùng cho dự án đã xác nhận của bạn.
+Trình tự thực hiện gồm: rà soát kỹ thuật và báo giá, sau đó là xác nhận 2D với tối đa ba vòng chỉnh sửa, tiếp theo là làm khuôn khi cần, rồi mẫu vật lý, và sản xuất hàng loạt sau khi duyệt mẫu. Quy tắc sở hữu bản vẽ tùy chỉnh và khuôn đã thanh toán được nêu trong phần quyền sở hữu bên dưới.
 
 ## ODM trong thực tế
 
@@ -78,15 +77,15 @@ Trình tự thực hiện gồm: rà soát kỹ thuật và báo giá, sau đó 
 Một bản brief giúp tạo ra bản vẽ đầu tiên dùng được ngay gồm sáu nội dung:
 
 1. Loại gọng — kính râm, kính cận/viễn, không viền (rimless), kính thể thao hoặc kết hợp.
-2. Định hướng vật liệu — acetate, titan, kim loại, sợi carbon hoặc TR-90.
-3. Yêu cầu tròng kính — cấp độ lọc sáng, màu nhuộm, phân cực (polarized), đổi màu (photochromic) hoặc lọc ánh sáng xanh.
+2. [Định hướng vật liệu](/vi/blog/eyewear-frame-materials-comparison/) — acetate, titan, kim loại, sợi carbon hoặc TR-90.
+3. [Yêu cầu tròng kính](/vi/blog/eyewear-lens-materials-comparison/) — cấp độ lọc sáng, màu nhuộm, phân cực (polarized), đổi màu (photochromic) hoặc lọc ánh sáng xanh.
 4. Thị trường mục tiêu và giá bán lẻ — những yếu tố này quyết định lựa chọn vật liệu và phụ kiện hơn bất kỳ yếu tố nào khác.
 5. Thương hiệu — file thiết kế logo, phương pháp gia công và vị trí.
 6. Số lượng cho mỗi mẫu và ngày ra mắt dự kiến.
 
 ODM đi qua các mốc tương tự OEM: bản vẽ kỹ thuật 2D trong 3–10 ngày làm việc, tối đa ba vòng chỉnh sửa, xác nhận bằng văn bản của bạn, sau đó là làm khuôn và mẫu vật lý, rồi sản xuất hàng loạt.
 
-Có hai ranh giới quan trọng. Hình ảnh tham khảo dùng để định hướng cho một thiết kế nguyên bản; chúng không phải là giấy phép để sao chép gọng kính của thương hiệu khác, và chúng tôi đề nghị bạn chỉ cung cấp các thiết kế và logo mà bạn có quyền sử dụng. Ngoài ra, nguồn gốc thiết kế không quyết định quyền sở hữu: đối với dự án tùy chỉnh phát triển từ brief của bạn, bản vẽ thuộc về bạn sau khi phí phát triển đã được thanh toán.
+Hình ảnh tham khảo dùng để định hướng cho một thiết kế nguyên bản; chúng không phải là giấy phép để sao chép gọng kính của thương hiệu khác, và chúng tôi đề nghị bạn chỉ cung cấp các thiết kế và logo mà bạn có quyền sử dụng. Ngay cả khi đội ngũ của chúng tôi tạo bản vẽ 2D từ brief của bạn, các bản vẽ tùy chỉnh vẫn thuộc về bạn sau khi phí phát triển đã được thanh toán.
 
 ## Private label theo catalogue
 
@@ -116,27 +115,23 @@ Những quy tắc nên biết ngay từ đầu hơn là để sau này:
 - **Khuôn có sẵn không làm giảm hoặc miễn mức tối thiểu.** Tái sử dụng kết cấu catalogue giúp tiết kiệm tiền khuôn, không giảm số lượng.
 - **Mẫu chỉ dùng để đánh giá, không phải nguồn cung cho đơn hàng nhỏ.** Mẫu dẫn đến đơn đặt hàng sản xuất; chúng không phải là cách để mua 20 hay 50 chiếc.
 
-Một chi tiết về vật liệu làm thay đổi kế hoạch chia màu. Tấm acetate Mazzucchelli có mức tối thiểu nguyên liệu đầu vào cao hơn nhiều — đủ nguyên liệu cho khoảng 1,000 chiếc của một kiểu dáng ở một màu — nên đơn hàng đầu tiên bằng acetate Ý thực tế là một màu cho mỗi kiểu. Với acetate JIMEI hoặc JINYU, việc chia ba màu hoạt động từ mức 100 chiếc mỗi màu.
+Một chi tiết về vật liệu làm thay đổi kế hoạch chia màu. Tấm acetate Mazzucchelli có mức tối thiểu nguyên liệu đầu vào cao hơn nhiều — đủ nguyên liệu cho khoảng 1,000 chiếc của một kiểu dáng ở một màu — nên đơn hàng đầu tiên bằng acetate Ý thực tế là một màu cho mỗi kiểu. Với acetate JIMEI hoặc JINYU, việc chia ba màu hoạt động từ mức 100 chiếc mỗi màu. Xem chi tiết đầy đủ tại [hướng dẫn MOQ kính mắt tùy chỉnh](/vi/faq/custom-eyewear-moq/).
 
 ![MOQ kính mắt acetate và cách chia sản xuất ba màu](/media/blogs/oem-vs-odm-eyewear/moq-colour-split.webp)
 
-## Phí làm mẫu không phải là giá đơn hàng của bạn
+## Phí làm mẫu, điều khoản thanh toán và những gì được hoàn lại
 
-Đây là hiểu nhầm phổ biến nhất mà chúng tôi gặp. Một mẫu tùy chỉnh không phải là một lô sản xuất thu nhỏ. Một chiếc gọng mẫu gánh toàn bộ công thiết kế, làm khuôn, tìm nguồn vật liệu, linh kiện tùy chỉnh và gia công thủ công mà lẽ ra được chia đều cho hàng trăm chiếc, nên phí làm mẫu cao hơn nhiều so với đơn giá hàng loạt.
-
-Các khoản phí mẫu, phát triển, khuôn và bản vẽ 2D đủ điều kiện sẽ được khấu trừ vào tiền hàng sản xuất hàng loạt khi cùng thiết kế đó đạt tổng cộng 1,000 chiếc trong vòng 12 tháng; không bao gồm cước vận chuyển. Đối với kết cấu ép phun TR-90, một ngưỡng tích lũy riêng và cao hơn được áp dụng và ghi rõ trong báo giá. Khi báo giá đầu tiên trông có vẻ đắt trên từng chiếc, hãy tách các hạng mục chi phí một lần khỏi chi phí lặp lại — đó mới là con số có ý nghĩa khi lên sản lượng lớn.
-
-## Bạn trả gì, và bạn nhận lại quyền lợi gì
+**Một mẫu tùy chỉnh không phải là một lô sản xuất nhỏ — một chiếc gọng tập trung toàn bộ công thiết kế, làm khuôn, tìm nguồn vật liệu, linh kiện tùy chỉnh và gia công thủ công, nên phí làm mẫu cao hơn nhiều so với đơn giá hàng loạt.** Khi báo giá đầu tiên trông có vẻ đắt trên từng chiếc, hãy tách các hạng mục chi phí một lần khỏi đơn giá lặp lại.
 
 Phí làm mẫu, phát triển và khuôn được thanh toán đầy đủ trước khi giai đoạn tương ứng bắt đầu; nhà máy không ứng trước chi phí phát triển để cấn trừ cho đơn hàng sau. Sản xuất hàng loạt yêu cầu đặt cọc 50% bằng T/T sau khi duyệt mẫu, phần còn lại thanh toán trước khi giao hàng. Thanh toán bằng USD qua chuyển khoản ngân hàng, đơn giá mặc định là EXW, và vận chuyển qua DHL hoặc đơn vị giao nhận (forwarder) do bạn chỉ định với cước phí, thuế nhập khẩu và các loại thuế được báo riêng.
 
-Ba điều khoản giúp giảm rủi ro phải trả tiền cho khâu phát triển nhưng dự án không đi tiếp:
+Ba điều khoản giúp giảm rủi ro phải trả tiền cho khâu phát triển trước khi cam kết sản lượng:
 
-- **Khấu trừ phí.** Như trên: các khoản phí đủ điều kiện được khấu trừ khi cùng thiết kế đạt 1,000 chiếc trong vòng 12 tháng, không gồm cước vận chuyển. TR-90 theo ngưỡng riêng của nó.
-- **Dừng trước khi làm khuôn.** Nếu bạn xem bản vẽ 2D và dừng lại trước khi bắt đầu làm khuôn, phần phí thiết kế 2D được giữ lại và số dư còn lại được hoàn về tài khoản thanh toán ban đầu trong vòng 10 ngày làm việc, trừ đi 0.5% phí chuyển khoản. Các bản vẽ 2D đã hoàn thành vẫn thuộc về bạn.
-- **Quyền sở hữu khuôn.** Khuôn và dụng cụ do khách hàng chi trả thuộc về khách hàng. Thông thường chúng được lưu tại nhà máy của chúng tôi để phục vụ sản xuất, không bao giờ dùng cho khách hàng khác, và có thể được bàn giao theo yêu cầu sau khi mọi khoản công nợ đến hạn đã được thanh toán. Các đơn sản xuất lặp lại trên cùng thiết kế không mất phí khuôn mới khi khuôn vẫn còn sử dụng được.
+- **Khấu trừ phí.** Các khoản phí mẫu, phát triển, khuôn và bản vẽ 2D đủ điều kiện sẽ được khấu trừ vào tiền hàng sản xuất hàng loạt khi cùng thiết kế đó đạt tổng cộng 1,000 chiếc trong vòng 12 tháng, không bao gồm cước vận chuyển. Đối với kết cấu ép phun TR-90, phí khuôn và phí mẫu được khấu trừ khi cùng kiểu dáng đạt tổng cộng 30,000 chiếc trong vòng 24 tháng (không bao gồm cước vận chuyển và thuế), như nêu trong báo giá.
+- **Dừng trước khi làm khuôn.** Nếu bạn dừng lại trước khi bắt đầu làm khuôn — sau khi đã xem và duyệt bản vẽ 2D — khoản USD 200 sẽ được giữ lại cho công việc thiết kế 2D đã hoàn thành và số dư còn lại được hoàn về tài khoản thanh toán ban đầu trong vòng 10 ngày làm việc, trừ đi 0.5% phí chuyển khoản. Các bản vẽ 2D đã hoàn thành vẫn thuộc về bạn.
+- **Không hoàn tiền khi đã bắt đầu làm khuôn.** Một khi quá trình làm khuôn bắt đầu, khuôn đã được cắt cho thiết kế của bạn và sẽ không hoàn tiền, dù khuôn đã thanh toán vẫn thuộc về bạn theo các quy tắc sở hữu bên dưới.
 
-Một khi quá trình làm khuôn bắt đầu, khuôn đã được cắt cho thiết kế của bạn và sẽ không hoàn tiền.
+Xem đầy đủ [điều khoản phí làm mẫu và phát triển](/vi/faq/oem-sample-development-fees/).
 
 ## Tiến độ, và đồng hồ bắt đầu chạy từ khi nào
 
@@ -148,7 +143,7 @@ Một khi quá trình làm khuôn bắt đầu, khuôn đã được cắt cho t
 | Làm khuôn và mẫu tùy chỉnh hoàn toàn | 60 ngày làm việc | Bản vẽ được duyệt và các khoản phí liên quan được thanh toán đủ |
 | Sản xuất hàng loạt | 60 ngày làm việc | Mẫu được duyệt và nhận đủ 50% tiền cọc |
 
-Hãy lập kế hoạch lùi từ ngày ra mắt của bạn. Một bộ sưu tập tùy chỉnh hoàn toàn đầu tiên trên thực tế mất khoảng năm đến sáu tháng từ đầu đến cuối khi tính cả thời gian xác nhận thiết kế, duyệt mẫu và sản xuất. Nếu khoảng thời gian đó dài hơn kế hoạch của bạn, dự án theo catalogue hoặc điều chỉnh từ một kết cấu hiện có là lựa chọn thay thế thực tế.
+Hãy lập kế hoạch lùi từ ngày ra mắt của bạn. Một bộ sưu tập tùy chỉnh hoàn toàn đầu tiên trên thực tế mất khoảng năm đến sáu tháng từ đầu đến cuối khi tính cả thời gian xác nhận thiết kế, duyệt mẫu và sản xuất. Nếu khoảng thời gian đó dài hơn kế hoạch của bạn, dự án theo catalogue hoặc điều chỉnh từ một kết cấu hiện có là lựa chọn thay thế thực tế. Xem [thời gian sản xuất OEM/ODM](/vi/faq/oem-odm-production-lead-times/).
 
 ![Chế tác khuôn kính mắt và tiến độ làm mẫu](/media/blogs/oem-vs-odm-eyewear/tooling-sampling-timeline.webp)
 
@@ -156,13 +151,13 @@ Hãy lập kế hoạch lùi từ ngày ra mắt của bạn. Một bộ sưu t�
 
 Quyền sở hữu đi theo việc thanh toán, và khác nhau tùy lộ trình:
 
-- **Bản vẽ.** Đối với dự án tùy chỉnh hoàn toàn phát triển từ thiết kế của bạn, bản vẽ 2D, ảnh dựng và bản vẽ sản xuất thuộc về bạn và không được tái sử dụng cho khách hàng khác.
-- **Khuôn.** Khuôn đã thanh toán đầy đủ thuộc về bạn, dành riêng cho thiết kế đã xác nhận của bạn, được lưu giữ tại nhà máy của chúng tôi để sản xuất trừ khi bạn yêu cầu trả lại.
+- **Bản vẽ và CAD.** Đối với dự án tùy chỉnh hoàn toàn phát triển từ thiết kế của bạn, bản vẽ 2D, ảnh dựng và bản vẽ sản xuất thuộc về bạn sau khi các khoản phí phát triển liên quan được thanh toán và không được tái sử dụng cho khách hàng khác; file 3D/CAD là sản phẩm bàn giao tính phí riêng, chỉ được thực hiện khi có thỏa thuận rõ ràng.
+- **Khuôn.** Khuôn đã thanh toán đầy đủ thuộc về bạn, dành riêng cho dự án đã xác nhận của bạn, và thông thường được lưu giữ tại nhà máy của chúng tôi để sản xuất (các đơn đặt lại không mất phí khuôn mới khi khuôn vẫn còn sử dụng được mà không cần linh kiện tùy chỉnh mới). Sau khi mọi khoản công nợ đến hạn được thanh toán, khuôn đã trả tiền có thể được bàn giao với chi phí vận chuyển do bạn chịu.
 - **Mẫu catalogue và bí quyết sản xuất.** Những tài sản này vẫn thuộc về Kssmi, đó là lý do một dự án private label theo catalogue không thể độc quyền.
 - **NDA.** Chúng tôi có thể xem xét và ký NDA của bạn, hoặc cung cấp NDA song phương của chúng tôi theo yêu cầu, trước khi các thiết kế bảo mật được chia sẻ.
 - **Bảo mật khách hàng.** Chúng tôi không xác nhận hay thảo luận về việc mình sản xuất cho những thương hiệu nào.
 
-Nếu tính độc quyền là điều quan trọng, lộ trình phù hợp là thiết kế tùy chỉnh có trả phí khuôn: bộ khuôn chỉ được dùng cho dự án của bạn. Một dáng gọng trong catalogue gắn logo của bạn không thể được làm thành độc quyền.
+Nếu tính độc quyền là điều quan trọng, lộ trình phù hợp là thiết kế tùy chỉnh có trả phí khuôn: bộ khuôn chỉ được dùng cho dự án của bạn. Một dáng gọng trong catalogue gắn logo của bạn không thể được làm thành độc quyền. Xem [điều khoản NDA và quyền sở hữu khuôn](/vi/faq/eyewear-nda-and-tooling-ownership/).
 
 ## Những gì chúng tôi không làm
 
@@ -190,43 +185,73 @@ Chúng tôi không báo giá một dự án trước khi xem thiết kế hoặc
 
 ### 1. Sự khác biệt giữa OEM, ODM và private label là gì?
 
-OEM nghĩa là chúng tôi sản xuất theo thiết kế đã được bạn chốt. ODM nghĩa là chúng tôi phát triển thiết kế từ định hướng của bạn. Private label cho biết thương hiệu của ai được gắn trên sản phẩm và có thể áp dụng cho dự án theo catalogue hoặc dự án tùy chỉnh.
+**OEM và ODM là lộ trình thiết kế; private label là lớp nhận diện thương hiệu.**
+
+- **OEM:** chúng tôi sản xuất theo thiết kế hoặc thông số kỹ thuật đã được bạn chốt.
+- **ODM:** chúng tôi phát triển thiết kế từ bản phác thảo, ảnh hoặc ý tưởng của bạn, còn private label đặt thương hiệu của bạn lên gọng catalogue hoặc gọng tùy chỉnh.
 
 ### 2. OEM hay ODM tốt hơn cho một thương hiệu kính mắt mới?
 
-Điều đó tùy thuộc vào những gì bạn có thể gửi ngay hôm nay. Nếu có ý tưởng nhưng chưa có thiết kế hoàn chỉnh, ODM là con đường ngắn hơn vì đội ngũ của chúng tôi sẽ tạo bản vẽ. Nếu đã có thông số hoàn chỉnh, OEM giúp tránh phải trả tiền hai lần cho công việc thiết kế. Nếu chưa có cả hai, hãy bắt đầu từ các mẫu tham khảo trong catalogue và đánh giá mẫu.
+**Hãy chọn dựa trên tài liệu thiết kế bạn có thể gửi ngay hôm nay.**
+
+- **ODM** phù hợp với ý tưởng hoặc ảnh tham khảo vì đội ngũ kỹ thuật của chúng tôi tạo bản vẽ 2D; **OEM** phù hợp với thông số hoàn chỉnh mà không phải trả tiền hai lần cho công việc thiết kế.
+- Nếu chưa sẵn sàng cả hai, hãy bắt đầu bằng việc đánh giá mẫu tham khảo từ catalogue trước khi quyết định tùy chỉnh.
 
 ### 3. Đơn hàng tối thiểu (MOQ) là bao nhiêu?
 
-Hầu hết các mẫu tùy chỉnh bằng acetate, kim loại và titan bắt đầu từ 300 chiếc mỗi mẫu, thường chia tối đa thành ba phối màu, mỗi màu 100 chiếc. Sợi carbon bắt đầu từ 200 chiếc mỗi mẫu. TR-90 yêu cầu 1,200 chiếc mỗi kiểu, với ít nhất 600 chiếc mỗi màu. Mức tối thiểu áp dụng theo từng mẫu, không theo cả đơn hàng.
+**Hầu hết các mẫu tùy chỉnh bằng acetate, kim loại và titan bắt đầu từ 300 chiếc mỗi mẫu.**
+
+- **MOQ gọng kính:** 300 chiếc/mẫu cho acetate, kim loại và titan (tối đa 3 phối màu × 100); 200 cho sợi carbon; 1,200 cho TR-90 (ít nhất 600 chiếc mỗi màu).
+- **Quy tắc theo mẫu:** mức tối thiểu áp dụng cho từng mẫu, không theo cả đơn hàng, và không thể gộp giữa các kiểu dáng.
 
 ### 4. Tôi có thể chia mức tối thiểu cho nhiều mẫu hoặc nhiều màu không?
 
-Chia theo các màu của cùng một mẫu thì được: 300 chiếc có thể chia thành ba phối màu, mỗi màu 100 chiếc. Chia giữa các mẫu khác nhau thì không. Mỗi mẫu có quy trình thiết lập phát triển và sản xuất riêng, và không sản xuất một lô một phần để làm nốt sau.
+**Chia theo các màu của cùng một mẫu thì được; chia giữa các mẫu khác nhau thì không.**
+
+- Một mẫu tiêu chuẩn 300 chiếc chia thành tối đa ba phối màu 100 chiếc (trừ khi dùng tấm acetate Ý Mazzucchelli, vốn thực tế chạy một màu cho mỗi lô 300 chiếc).
+- Mỗi mẫu có bộ khuôn và khâu chuẩn bị sản xuất riêng, và các lô đầu tiên một phần không được sản xuất để làm nốt sau.
 
 ### 5. Phí làm mẫu có phải là giá đơn hàng của tôi không?
 
-Không. Một mẫu tùy chỉnh dồn toàn bộ chi phí thiết kế, làm khuôn và thiết lập một lần vào một chiếc gọng duy nhất, nên giá cao hơn đơn giá sản xuất hàng loạt. Các khoản phí đủ điều kiện sẽ được khấu trừ vào tiền hàng sản xuất hàng loạt khi cùng thiết kế đạt 1,000 chiếc trong vòng 12 tháng, chưa tính cước vận chuyển; TR-90 áp dụng ngưỡng riêng.
+**Không — một mẫu tập trung chi phí thiết kế, làm khuôn và thiết lập một lần vào một chiếc gọng duy nhất.**
+
+- Phí làm mẫu luôn cao hơn đơn giá hàng loạt vì chi phí thiết lập một lần không được chia đều cho hàng trăm chiếc.
+- Các khoản phí đủ điều kiện được khấu trừ vào sản xuất hàng loạt khi đạt 1,000 chiếc tích lũy trong 12 tháng (30,000 chiếc trong 24 tháng đối với TR-90), không bao gồm cước vận chuyển và thuế TR-90.
 
 ### 6. Tôi có cần file CAD hoặc nhà thiết kế để bắt đầu không?
 
-Không. Một bản phác thảo, ảnh sản phẩm, ảnh tham khảo hoặc ý tưởng tạo bằng AI là đủ để rà soát kỹ thuật. Đội ngũ của chúng tôi sẽ tạo bản vẽ kỹ thuật 2D để bạn phê duyệt.
+**Không — một bản phác thảo, ảnh sản phẩm, ảnh tham khảo hoặc ý tưởng tạo bằng AI là đủ.**
+
+- Đội ngũ kỹ thuật của chúng tôi rà soát brief của bạn và tạo bản vẽ kỹ thuật 2D trong 3–10 ngày làm việc để bạn phê duyệt bằng văn bản.
+- File 3D/CAD chỉ được tạo dưới dạng sản phẩm bàn giao tính phí riêng khi có thỏa thuận rõ ràng.
 
 ### 7. Ai sở hữu khuôn và bản vẽ?
 
-Đối với dự án tùy chỉnh hoàn toàn dựa trên thiết kế của bạn, bản vẽ thuộc về bạn sau khi phí phát triển được thanh toán, và khuôn đã thanh toán đầy đủ thuộc về bạn, dành riêng cho dự án của bạn. Các mẫu catalogue và bí quyết sản xuất vẫn thuộc về Kssmi.
+**Bản vẽ 2D tùy chỉnh và khuôn đã thanh toán đầy đủ thuộc về bạn; các mẫu catalogue vẫn thuộc về Kssmi.**
+
+- Sau khi phí phát triển được thanh toán, bản vẽ 2D, ảnh dựng và bản vẽ sản xuất thuộc về bạn và không bao giờ được tái sử dụng cho người mua khác.
+- Khuôn đã thanh toán dành riêng cho dự án của bạn và có thể được bàn giao sau khi mọi khoản công nợ đến hạn được thanh toán (chi phí vận chuyển do bạn chịu).
 
 ### 8. Tôi có thể có một thiết kế độc quyền không?
 
-Có, thông qua thiết kế tùy chỉnh có trả phí khuôn: khuôn chỉ được sử dụng cho dự án của bạn. Một kết cấu catalogue dùng cho private label vẫn mở cho người mua khác và không thể chuyển thành độc quyền.
+**Có, thông qua thiết kế tùy chỉnh với khuôn đã thanh toán được xác nhận bằng văn bản.**
+
+- Khuôn tùy chỉnh được dành riêng cho dự án của bạn và không bao giờ dùng cho khách hàng khác.
+- Một dáng gọng catalogue gắn logo của bạn không thể trở thành độc quyền và vẫn mở cho những người mua khác.
 
 ### 9. Bạn có bán hàng có sẵn (ready stock) không?
 
-Không. Các mẫu catalogue là mẫu tham khảo và mẫu đánh giá; mọi chiếc kính sản xuất đều được làm riêng cho một thương hiệu. Mẫu có sẵn dùng để đánh giá chất lượng và dẫn đến đơn đặt hàng sản xuất.
+**Không — mọi chiếc kính sản xuất đều được làm theo đơn đặt hàng cho một thương hiệu.**
+
+- Các mẫu catalogue chỉ đóng vai trò tài liệu tham khảo thiết kế chứ không phải tồn kho bán buôn.
+- Mẫu đánh giá có sẵn mất 2–5 ngày làm việc (hoặc ~10 ngày làm việc với logo tiêu chuẩn ở mức US$15/mẫu) để kiểm tra chất lượng chế tác trước khi sản xuất hàng loạt.
 
 ### 10. Bạn có thể cung cấp bao bì bán lẻ hoặc tròng kính thuốc không?
 
-Không. Chúng tôi không sản xuất hay cung cấp bao bì bán lẻ, và không sản xuất tròng kính có độ. Gọng kính cận được giao kèm tròng demo.
+**Không — chúng tôi không sản xuất bao bì bán lẻ cũng như không sản xuất tròng kính thuốc.**
+
+- Bạn có thể đặt hộp đựng, hộp giấy và khăn lau từ nhà cung cấp chuyên dụng và gửi đến cho chúng tôi để đóng gói miễn phí cùng kính thành phẩm.
+- Gọng kính cận được giao kèm tròng demo sẵn sàng để tiệm kính địa phương lắp tròng.
 ---
 
 ## Tóm tắt
