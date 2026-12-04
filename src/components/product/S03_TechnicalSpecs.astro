@@ -107,7 +107,7 @@ for (const k of orderedKeys) {
 ---
 
 
-<section class="w-full bg-white py-14 lg:py-20 border-b border-[#E7E5E0]" dir={isRTL ? 'rtl' : 'ltr'}>
+<section class="w-full bg-white py-14 lg:py-20 border-b border-[#E2E8F0]" dir={isRTL ? 'rtl' : 'ltr'}>
 
   <div class="w-[95%] lg:w-[90%] 2xl:w-[84%] max-w-[1660px] mx-auto px-4 lg:px-0">
     <div class="lg:pe-6 2xl:pe-0">
@@ -128,8 +128,8 @@ for (const k of orderedKeys) {
           </div>
 
           <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-[#52525B]">
-            <span class="inline-flex items-center gap-2 rounded-full border border-[#E7E5E0] bg-[#FAF9F7] px-3.5 py-1.5">
-              <span class="text-[#71717A]">{pt.docRef || 'Doc. Ref'}:</span>
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-1.5 hover:border-[#CBD5E1] active:border-[#CBD5E1] focus-visible:border-[#CBD5E1] focus-within:border-[#CBD5E1] hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white transition-[background-color,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+              <span class="text-[#52525B]">{pt.docRef || 'Doc. Ref'}:</span>
               <span class="font-semibold text-[#18181B] tabular-nums">SPEC-{docRef}-REV.A</span>
             </span>
             <span class="inline-flex items-center gap-1.5 font-semibold text-[#B45309]">
@@ -140,17 +140,17 @@ for (const k of orderedKeys) {
         </div>
 
         <!-- Architectural 2-Column Hairline Spec Matrix -->
-        <div class="rounded-2xl border border-[#E7E5E0] bg-[#E7E5E0] overflow-hidden shadow-2xs">
+        <div class="rounded-2xl border border-[#E2E8F0] bg-[#E2E8F0] overflow-hidden">
           <dl class="grid grid-cols-1 md:grid-cols-2 gap-px">
             {rows.map((row, idx) => {
               const spanFull = rows.length % 2 === 1 && idx === rows.length - 1;
               const num = String(idx + 1).padStart(2, '0');
               return (
                 <div class:list={[
-                  'bg-[#FAF9F7] hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white transition-colors duration-200 px-5 py-4 lg:px-7 lg:py-5 flex flex-col gap-1.5 text-start',
+                  'bg-[#F8FAFC] hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white transition-[background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none px-5 py-4 lg:px-7 lg:py-5 flex flex-col gap-1.5 text-start',
                   spanFull && 'md:col-span-2',
                 ]}>
-                  <dt class="flex items-center gap-2.5 text-[13px] font-medium text-[#71717A]">
+                  <dt class="flex items-center gap-2.5 text-[13px] font-medium text-[#52525B]">
                     <span class="text-[#B45309]/80 font-semibold tabular-nums">{num}</span>
                     <span>{row.label}</span>
                   </dt>
@@ -164,8 +164,8 @@ for (const k of orderedKeys) {
         </div>
 
         <!-- Subtle QC caption -->
-        <p class="mt-4 text-[13px] text-[#71717A] text-start">
-          {pt.securedBy || 'Secured by Kssmi Quality Control'}
+        <p class="mt-4 text-[13px] text-[#52525B] text-start">
+          {pt.securedBy || 'Secured by Kssmi Quality Control Team'}
         </p>
 
       </div>

@@ -33,7 +33,7 @@ const benefits = [pt.benefit1, pt.benefit2, pt.benefit3, pt.benefit4, pt.benefit
         {benefits.map((benefit, index) => {
           const num = String(index + 1).padStart(2, '0');
           return (
-            <li class="group rounded-2xl border border-white/10 bg-white/[0.04] p-5 lg:p-6 flex flex-col gap-3.5 text-start hover:border-[#E09145]/45 active:border-[#E09145]/45 focus-visible:border-[#E09145]/45 focus-within:border-[#E09145]/45 hover:bg-white/[0.07] active:bg-white/[0.07] focus-visible:bg-white/[0.07] focus-within:bg-white/[0.07] transition-[background-color,border-color] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+            <li class="group rounded-2xl border border-white/10 bg-white/[0.04] p-5 lg:p-6 flex flex-col gap-3.5 text-start hover:border-[#E09145]/30 active:border-[#E09145]/30 focus-visible:border-[#E09145]/30 focus-within:border-[#E09145]/30 hover:bg-white/[0.06] active:bg-white/[0.06] focus-visible:bg-white/[0.06] focus-within:bg-white/[0.06] hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px transition-[background-color,border-color,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
               <div class="flex items-center gap-3">
                 <span class="text-[13px] font-semibold tracking-wider text-[#E09145] tabular-nums">{num}</span>
                 <span class="h-px flex-1 bg-white/10 group-hover:bg-[#E09145]/30 group-active:bg-[#E09145]/30 group-focus-visible:bg-[#E09145]/30 group-focus-within:bg-[#E09145]/30 transition-colors duration-200" aria-hidden="true"></span>

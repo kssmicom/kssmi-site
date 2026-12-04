@@ -13,7 +13,7 @@ const copy = productVideoCopy[lang] || productVideoCopy.en;
 ---
 
 {videoUrl && (
-  <section id="product-video" class="w-full scroll-mt-[100px] border-b border-[#E7E5E0] bg-white py-12 lg:py-16" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+  <section id="product-video" class="w-full scroll-mt-[100px] border-b border-[#E2E8F0] bg-white py-12 lg:py-16" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
     <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
       <div class="mx-auto max-w-[1100px]">
         <div class="mb-7 lg:mb-9">
@@ -22,7 +22,7 @@ const copy = productVideoCopy[lang] || productVideoCopy.en;
         </div>
 
         <product-video-player class="block" data-video-url={videoUrl}>
-          <div class="relative aspect-video overflow-hidden rounded-2xl border border-[#E7E5E0] bg-[#1C140F] shadow-sm">
+          <div class="relative aspect-video overflow-hidden rounded-2xl border border-[#E2E8F0] bg-[#1C140F] shadow-sm hover:border-[#B45309]/25 active:border-[#B45309]/25 focus-visible:border-[#B45309]/25 focus-within:border-[#B45309]/25 hover:shadow-[0_12px_28px_-12px_rgba(15,23,42,0.2)] active:shadow-[0_12px_28px_-12px_rgba(15,23,42,0.2)] focus-visible:shadow-[0_12px_28px_-12px_rgba(15,23,42,0.2)] focus-within:shadow-[0_12px_28px_-12px_rgba(15,23,42,0.2)] transition-[border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
             <video class="hidden h-full w-full object-contain bg-black" controls playsinline preload="none" aria-label={`${copy.play}: ${productName}`} tabindex="0"></video>
             <button type="button" data-video-play aria-label={`${copy.play}: ${productName}`} class="group absolute inset-0 h-full w-full cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-[-5px] focus-visible:outline-[#B45309]">
               {poster && <img src={poster} alt="" width="1100" height="619" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-contain" />}

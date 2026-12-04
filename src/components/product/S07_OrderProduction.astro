@@ -1,0 +1,259 @@
+---
+import { samplePricing } from '../../config/samplePricing';
+import { formatDayRange, formatUsd, orderProduction } from '../../config/orderProduction';
+import { orderProductionCopy, orderProductionCta } from '../../content/orderProductionCopy';
+
+interface Props {
+  lang?: string;
+  itemNo?: string;
+}
+
+const { lang = 'en', itemNo = '' } = Astro.props;
+const copy = orderProductionCopy[lang] || orderProductionCopy.en;
+const isRTL = lang === 'ar';
+
+const values: Record<string, string | number> = {
+  logoFee: formatUsd(orderProduction.logoFeePerModel),
+  revisions: orderProduction.renderingRevisionRounds,
+  standardMoq: orderProduction.standardMoq,
+  colors: orderProduction.colorsPerModel,
+  perColor: orderProduction.minimumPerColor,
+  tr90Moq: orderProduction.tr90Moq,
+  deposit: orderProduction.bulkDepositPercent,
+  samplePayment: orderProduction.sampleAdvancePercent,
+  readyPrice: formatUsd(samplePricing.readyStock),
+  customMin: formatUsd(samplePricing.customMin),
+  customMax: formatUsd(samplePricing.customMax),
+};
+
+const fill = (text: string) => Object.entries(values).reduce(
+  (result, [key, value]) => result.replaceAll(`{${key}}`, String(value)),
+  text,
+);
+
+const leadTimes = [
+  {
+    label: copy.readyLabel,
+    value: formatDayRange(orderProduction.readyStockMinDays, orderProduction.readyStockMaxDays),
+  },
+  {
+    label: copy.readyLogoLabel,
+    value: String(orderProduction.readyStockWithLogoDays),
+  },
+  {
+    label: copy.renderingLabel,
+    value: formatDayRange(orderProduction.renderingMinDays, orderProduction.renderingMaxDays),
+  },
+  {
+    label: copy.customSampleLabel,
+    value: formatDayRange(orderProduction.customSampleMinDays, orderProduction.customSampleMaxDays),
+  },
+  {
+    label: copy.bulkLabel,
+    value: formatDayRange(orderProduction.bulkProductionMinDays, orderProduction.bulkProductionMaxDays),
+  },
+];
+
+const customProjectLabel = itemNo
+  ? `${orderProductionCta[lang] || orderProductionCta.en} — ${itemNo}`
+  : orderProductionCta[lang] || orderProductionCta.en;
+---
+
+<section
+  id="order-production"
+  class="w-full bg-[#F8FAFC] py-14 lg:py-20 border-b border-[#E2E8F0] contain-below-fold"
+  dir={isRTL ? 'rtl' : 'ltr'}
+>
+  <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
+    <div class="lg:pe-6 2xl:pe-0">
+      <header class="max-w-3xl text-start">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-block w-7 h-[1.5px] shrink-0 rounded-full bg-[#B45309]" aria-hidden="true"></span>
+          <span class="text-[13px] font-semibold tracking-wide text-[#B45309]">
+            {copy.eyebrow}
+          </span>
+        </div>
+        <h2 class="text-2xl lg:text-3xl font-bold tracking-tight text-[#18181B] mt-2">
+          {copy.title}
+        </h2>
+        <p class="mt-3 text-[15px] lg:text-base leading-relaxed text-[#2E2E33] text-pretty">
+          {copy.intro}
+        </p>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-6 items-stretch mt-9 lg:mt-10">
+        <!-- 01 -->
+        <article class="rounded-2xl border border-[#E2E8F0] bg-white p-6 lg:p-7 flex flex-col text-start hover:border-[#CBD5E1] active:border-[#CBD5E1] focus-visible:border-[#CBD5E1] focus-within:border-[#CBD5E1] hover:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] active:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-visible:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-within:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] transition-[border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#E2E8F0]/80">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">01</span>
+            <span class="h-3.5 w-px bg-[#CBD5E1]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.routesTitle}</h3>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4 flex-1">
+            <div class="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-5 flex flex-col hover:border-[#B45309]/25 active:border-[#B45309]/25 focus-visible:border-[#B45309]/25 focus-within:border-[#B45309]/25 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px hover:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] active:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] focus-visible:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] focus-within:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] transition-[background-color,border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+              <div class="mb-3 h-[2px] w-7 rounded-full bg-[#94A3B8]" aria-hidden="true"></div>
+              <h4 class="font-semibold text-[#18181B] mb-2">{copy.readyTitle}</h4>
+              <p class="text-sm leading-relaxed text-[#2E2E33]">{fill(copy.readyBody)}</p>
+            </div>
+            <div class="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-5 flex flex-col hover:border-[#B45309]/25 active:border-[#B45309]/25 focus-visible:border-[#B45309]/25 focus-within:border-[#B45309]/25 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px hover:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] active:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] focus-visible:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] focus-within:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.07)] transition-[background-color,border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+              <div class="mb-3 h-[2px] w-7 rounded-full bg-[#B45309]" aria-hidden="true"></div>
+              <h4 class="font-semibold text-[#18181B] mb-2">{copy.customTitle}</h4>
+              <p class="text-sm leading-relaxed text-[#2E2E33]">{copy.customBody}</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article class="rounded-2xl border border-[#E2E8F0] bg-white p-6 lg:p-7 flex flex-col text-start hover:border-[#CBD5E1] active:border-[#CBD5E1] focus-visible:border-[#CBD5E1] focus-within:border-[#CBD5E1] hover:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] active:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-visible:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-within:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] transition-[border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#E2E8F0]/80">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">02</span>
+            <span class="h-3.5 w-px bg-[#CBD5E1]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.optionsTitle}</h3>
+          </div>
+          <p class="text-sm lg:text-[15px] leading-relaxed text-[#2E2E33]">{copy.optionsBody}</p>
+          <div class="mt-auto pt-5">
+            <div class="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-3 flex items-start gap-3 text-[13px] leading-relaxed text-[#2E2E33] hover:border-[#CBD5E1] active:border-[#CBD5E1] focus-visible:border-[#CBD5E1] focus-within:border-[#CBD5E1] hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white transition-[background-color,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+              <svg class="h-4 w-4 shrink-0 mt-0.5 text-[#52525B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 7.5 12 3l7.5 4.5v9L12 21l-7.5-4.5v-9Z M4.8 7.7 12 12l7.2-4.3 M12 12v9" />
+              </svg>
+              <span>{copy.packaging}</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article class="rounded-2xl border border-[#E2E8F0] bg-white p-6 lg:p-7 flex flex-col text-start hover:border-[#CBD5E1] active:border-[#CBD5E1] focus-visible:border-[#CBD5E1] focus-within:border-[#CBD5E1] hover:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] active:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-visible:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-within:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] transition-[border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#E2E8F0]/80">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">03</span>
+            <span class="h-3.5 w-px bg-[#CBD5E1]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.processTitle}</h3>
+          </div>
+          <ol class="grid sm:grid-cols-2 gap-2.5 mb-5">
+            {copy.processSteps.map((step, index) => (
+              <li class="flex items-center gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-3 text-sm leading-snug text-[#18181B] hover:border-[#B45309]/25 active:border-[#B45309]/25 focus-visible:border-[#B45309]/25 focus-within:border-[#B45309]/25 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px hover:shadow-[0_4px_12px_-6px_rgba(15,23,42,0.07)] active:shadow-[0_4px_12px_-6px_rgba(15,23,42,0.07)] focus-visible:shadow-[0_4px_12px_-6px_rgba(15,23,42,0.07)] focus-within:shadow-[0_4px_12px_-6px_rgba(15,23,42,0.07)] transition-[background-color,border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+                <span class="text-[13px] font-semibold text-[#B45309] tabular-nums shrink-0">{String(index + 1).padStart(2, '0')}</span>
+                <span class="font-medium">{step}</span>
+              </li>
+            ))}
+          </ol>
+          <p class="mt-auto pt-4 border-t border-[#E2E8F0]/80 text-[13px] leading-relaxed text-[#3F3F46]">{fill(copy.processNote)}</p>
+        </article>
+
+        <!-- 04 -->
+        <article class="rounded-2xl border border-[#E2E8F0] bg-white p-6 lg:p-7 flex flex-col text-start hover:border-[#CBD5E1] active:border-[#CBD5E1] focus-visible:border-[#CBD5E1] focus-within:border-[#CBD5E1] hover:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] active:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-visible:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] focus-within:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.08)] transition-[border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-[#E2E8F0]/80">
+            <span class="text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">04</span>
+            <span class="h-3.5 w-px bg-[#CBD5E1]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold tracking-tight text-[#18181B]">{copy.leadTimesTitle}</h3>
+          </div>
+          <dl class="divide-y divide-[#E2E8F0]/70 mb-5">
+            {leadTimes.map((leadTime) => (
+              <div class="flex flex-col items-start justify-between gap-1.5 py-3 px-2 -mx-2 rounded-lg text-sm leading-6 sm:flex-row sm:items-center sm:gap-5 first:pt-2 last:pb-2 hover:bg-[#F8FAFC] active:bg-[#F8FAFC] focus-visible:bg-[#F8FAFC] focus-within:bg-[#F8FAFC] transition-[background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+                <dt class="text-[#2E2E33]">{leadTime.label}</dt>
+                <dd class="rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-0.5 text-[13px] font-semibold text-[#18181B] whitespace-nowrap tabular-nums">
+                  {leadTime.value} {copy.workingDays}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p class="mt-auto pt-4 border-t border-[#E2E8F0]/80 text-[13px] leading-relaxed text-[#3F3F46]">{fill(copy.timingNote)}</p>
+        </article>
+      </div>
+
+      <!-- Dark Commercial Terms & CTA Card -->
+      <div class="mt-6 lg:mt-7 rounded-2xl bg-[#201D1B] border border-white/10 text-[#FAF9F7] overflow-hidden">
+        <div class="p-6 lg:p-9">
+          <div class="mb-7 text-start">
+            <span class="inline-block w-8 h-[2px] rounded-full bg-[#E09145] mb-3" aria-hidden="true"></span>
+            <h3 class="text-xl lg:text-2xl font-bold tracking-tight text-[#FAF9F7]">{copy.termsTitle}</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5">
+            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col hover:border-[#E09145]/30 active:border-[#E09145]/30 focus-visible:border-[#E09145]/30 focus-within:border-[#E09145]/30 hover:bg-white/[0.06] active:bg-white/[0.06] focus-visible:bg-white/[0.06] focus-within:bg-white/[0.06] hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px transition-[background-color,border-color,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+              <div class="mb-3 flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rotate-45 bg-[#E09145] shrink-0" aria-hidden="true"></span>
+                <h4 class="text-sm font-semibold text-[#E09145]">{copy.paymentTitle}</h4>
+              </div>
+              <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.paymentBody)}</p>
+            </div>
+
+            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5 text-start flex flex-col hover:border-[#E09145]/30 active:border-[#E09145]/30 focus-visible:border-[#E09145]/30 focus-within:border-[#E09145]/30 hover:bg-white/[0.06] active:bg-white/[0.06] focus-visible:bg-white/[0.06] focus-within:bg-white/[0.06] hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px transition-[background-color,border-color,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+              <div class="mb-3 flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rotate-45 bg-[#E09145] shrink-0" aria-hidden="true"></span>
+                <h4 class="text-sm font-semibold text-[#E09145]">{copy.deliveryTitle}</h4>
+              </div>
+              <p class="text-sm leading-relaxed text-[#D8D3CC]">{copy.deliveryBody}</p>
+            </div>
+          </div>
+
+          <div id="sample-credit-terms" tabindex="-1" class="scroll-mt-28 mt-4 lg:mt-5 rounded-xl border border-white/10 bg-white/[0.04] p-5 lg:p-6 text-start hover:border-[#E09145]/30 active:border-[#E09145]/30 focus-visible:border-[#E09145]/30 focus-within:border-[#E09145]/30 hover:bg-white/[0.06] active:bg-white/[0.06] focus-visible:bg-white/[0.06] focus-within:bg-white/[0.06] transition-[background-color,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+            <div class="mb-4 flex items-center gap-2.5">
+              <span class="w-1.5 h-1.5 rotate-45 bg-[#E09145] shrink-0" aria-hidden="true"></span>
+              <h4 class="text-sm font-semibold text-[#E09145]">{copy.samplesToolingTitle}</h4>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 lg:gap-6">
+              <div>
+                <h5 class="text-[13px] font-semibold text-[#FAF9F7] mb-1.5">{copy.nonTr90Title}</h5>
+                <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.nonTr90CreditBody)}</p>
+              </div>
+              <div class="border-t border-white/10 pt-4 lg:border-t-0 lg:border-s lg:pt-0 lg:ps-6">
+                <h5 class="text-[13px] font-semibold text-[#FAF9F7] mb-1.5">{copy.tr90Title}</h5>
+                <p class="text-sm leading-relaxed text-[#D8D3CC]">{fill(copy.tr90CreditBody)}</p>
+              </div>
+              <div class="border-t border-white/10 pt-4 lg:border-t-0 lg:border-s lg:pt-0 lg:ps-6">
+                <h5 class="text-[13px] font-semibold text-[#FAF9F7] mb-1.5">{copy.toolingOwnershipTitle}</h5>
+                <p class="text-sm leading-relaxed text-[#D8D3CC]">{copy.toolingBody}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-white/10 bg-white/[0.025] px-6 py-8 lg:px-9 lg:py-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6 text-start">
+          <div class="max-w-2xl">
+            <h3 class="text-xl lg:text-2xl font-bold tracking-tight text-[#FAF9F7] mb-2">{copy.quoteTitle}</h3>
+            <p class="text-sm leading-relaxed text-[#C8C3BC]">{copy.quoteBody}</p>
+          </div>
+          <div class="flex flex-col items-start lg:items-end gap-2.5 shrink-0">
+            <a
+              href="#inquiry-form-lazy"
+              class="order-project-cta inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#FAF9F7] text-[#201D1B] px-6 py-3.5 text-sm font-semibold shadow-sm hover:bg-[#E09145] active:bg-[#E09145] focus-within:bg-[#E09145] hover:text-[#18181B] active:text-[#18181B] focus-within:text-[#18181B] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 active:translate-y-0 focus-visible:bg-[#E09145] focus-visible:text-[#18181B] transition-[background-color,color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+            >
+              <span>{customProjectLabel}</span>
+              <svg class="order-project-arrow h-4 w-4 shrink-0 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <p class="text-[13px] text-[#A8A29E]">{copy.reply}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+  /* Resolve this deep link against real section heights instead of deferred placeholders. */
+  main:has(#sample-credit-terms:target) :is(.contain-below-fold, .contain-below-fold--sm, .contain-below-fold--lg) {
+    content-visibility: visible;
+  }
+</style>
+
+<style>
+  .order-project-cta {
+    --project-arrow-shift: 4px;
+  }
+
+  .order-project-cta:dir(rtl) {
+    --project-arrow-shift: -4px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .order-project-arrow {
+      transition: translate 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .order-project-cta:is(:hover, :active, :focus-visible, :focus-within) .order-project-arrow {
+      translate: var(--project-arrow-shift) 0;
+    }
+  }
+</style>

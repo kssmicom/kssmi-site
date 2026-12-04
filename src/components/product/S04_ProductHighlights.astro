@@ -9,7 +9,7 @@ const pt = t.product || {};
 
 <!-- PRODUCT HIGHLIGHTS SECTION — rendered from markdown via slot -->
 {Astro.slots.has('highlights') && (
-<section class="w-full bg-[#F3F2EF] py-12 lg:py-16 border-b border-[#E7E5E0]" dir={isRTL ? 'rtl' : 'ltr'}>
+<section class="w-full bg-[#F8FAFC] py-12 lg:py-16 border-b border-[#E2E8F0]" dir={isRTL ? 'rtl' : 'ltr'}>
   <div class="w-[95%] lg:w-[90%] 2xl:w-[84%] max-w-[1660px] mx-auto px-4 lg:px-0">
     <div class="lg:pe-6 2xl:pe-0">
       <div>
@@ -91,20 +91,22 @@ const pt = t.product || {};
 
   .product-highlights-content > ul:first-of-type li {
     min-width: 0;
-    background: #FAF9F7;
-    border: 1px solid #E7E5E0;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
     border-radius: 0.875rem;
     padding: 1.125rem 1.25rem;
     font-size: 0.875rem;
     line-height: 1.65;
-    color: #3F3F46;
+    color: #2E2E33;
     text-align: start;
-    transition: border-color 200ms cubic-bezier(0.22, 1, 0.36, 1), background-color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: border-color 300ms cubic-bezier(0.22, 1, 0.36, 1), background-color 300ms cubic-bezier(0.22, 1, 0.36, 1), transform 300ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .product-highlights-content > ul:first-of-type li:is(:hover, :focus-within) {
-    border-color: rgba(180, 83, 9, 0.35);
+    border-color: rgba(180, 83, 9, 0.24);
     background: #FFFFFF;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px -10px rgba(15, 23, 42, 0.08);
   }
 
   .product-highlights-content > ul:first-of-type li strong,
@@ -131,8 +133,8 @@ const pt = t.product || {};
     align-items: center;
     gap: 0.5rem;
     max-width: 100%;
-    background: #FAF9F7;
-    border: 1px solid #E2DFD9;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
     border-radius: 9999px;
     padding: 0.5rem 1rem;
     font-size: 0.875rem;
@@ -140,6 +142,13 @@ const pt = t.product || {};
     color: #272422;
     line-height: 1.4;
     text-align: start;
+    transition: border-color 300ms cubic-bezier(0.22, 1, 0.36, 1), transform 300ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .product-highlights-content > ul:nth-of-type(2) li:is(:hover, :focus-within) {
+    border-color: rgba(180, 83, 9, 0.28);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px -6px rgba(15, 23, 42, 0.08);
   }
 
   .product-highlights-content > ul:nth-of-type(2) li::before {
@@ -153,12 +162,12 @@ const pt = t.product || {};
 
   /* 3. Overview — clean editorial summary block (RTL-safe logical borders) */
   .product-highlights-content > p {
-    background: #FAF9F7;
-    border-inline: 1px solid #E7E5E0;
+    background: #FFFFFF;
+    border-inline: 1px solid #E2E8F0;
     padding: 0.5rem 1.5rem;
     font-size: 0.9375rem;
     line-height: 1.75;
-    color: #3F3F46;
+    color: #2E2E33;
     margin: 0;
     text-align: start;
   }
@@ -166,14 +175,14 @@ const pt = t.product || {};
   .product-highlights-content > p:first-of-type {
     margin-block-start: 2rem;
     padding-block-start: 1.375rem;
-    border-block-start: 1px solid #E7E5E0;
+    border-block-start: 1px solid #E2E8F0;
     border-start-start-radius: 1rem;
     border-start-end-radius: 1rem;
   }
 
   .product-highlights-content > p:last-of-type {
     padding-block-end: 1.375rem;
-    border-block-end: 1px solid #E7E5E0;
+    border-block-end: 1px solid #E2E8F0;
     border-end-start-radius: 1rem;
     border-end-end-radius: 1rem;
   }
@@ -206,8 +215,10 @@ const pt = t.product || {};
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .product-highlights-content > ul:first-of-type li {
+    .product-highlights-content > ul:first-of-type li,
+    .product-highlights-content > ul:nth-of-type(2) li {
       transition: none;
+      transform: none;
     }
   }
 </style>

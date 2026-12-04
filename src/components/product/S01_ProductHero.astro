@@ -23,7 +23,7 @@ const pt = t.product || {};
 const [customizationBefore, customizationAfter] = pt.customizationPositioning.split(pt.customizationOptionsLink);
 ---
 
-    <section class="py-5 lg:py-8 bg-[#F3F2EF]">
+    <section class="py-5 lg:py-8 bg-white border-b border-[#E2E8F0]">
       <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-start">
 
@@ -47,39 +47,39 @@ const [customizationBefore, customizationAfter] = pt.customizationPositioning.sp
             {itemNo && (
               <div class="flex flex-wrap items-center gap-2 mb-3">
                 <span class="text-[13px] font-medium text-[#52525B]">{pt.itemNo}:</span>
-                <span class="inline-flex items-center rounded-md border border-[#DDDAD3] bg-[#FAF9F7] px-2.5 py-0.5 text-[13px] font-semibold tracking-wider text-[#B45309] shadow-2xs tabular-nums">
+                <span class="inline-flex items-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-0.5 text-[13px] font-semibold tracking-wider text-[#B45309] tabular-nums">
                   {itemNo}
                 </span>
               </div>
             )}
-            <p class="text-sm leading-relaxed text-[#3F3F46] mb-4">
+            <p class="text-sm leading-relaxed text-[#2E2E33] mb-4">
               {customizationBefore}<a href={`/${currentPath}customization/`} class="font-medium text-[#92400E] underline underline-offset-4 hover:text-[#272422] active:text-[#272422] focus-visible:text-[#272422] focus-within:text-[#272422]">{pt.customizationOptionsLink}</a>{customizationAfter}
             </p>
 
             <div class="mb-4">
-              <div class="rounded-2xl border border-[#E7E5E0] bg-[#FAF9F7] px-4 py-1 shadow-2xs divide-y divide-[#F0EFEA]">
+              <div class="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-1 divide-y divide-[#E2E8F0]/70 hover:border-[#CBD5E1] active:border-[#CBD5E1] focus-visible:border-[#CBD5E1] focus-within:border-[#CBD5E1] transition-[border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
                 {colors && (
-                  <div class="flex items-start gap-2.5 py-2">
+                  <div class="flex items-start gap-2.5 py-2 rounded-lg px-2 -mx-2 hover:bg-white/80 active:bg-white/80 focus-visible:bg-white/80 focus-within:bg-white/80 transition-[background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
                     <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
-                    <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.color}:</span>
+                    <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#52525B] sm:w-auto sm:min-w-[140px]">{pt.color}:</span>
                     <span class="min-w-0 break-words text-sm font-medium text-[#18181B]">{colors}</span>
                   </div>
                 )}
                 {materials && (
-                  <div class="flex items-start gap-2.5 py-2">
+                  <div class="flex items-start gap-2.5 py-2 rounded-lg px-2 -mx-2 hover:bg-white/80 active:bg-white/80 focus-visible:bg-white/80 focus-within:bg-white/80 transition-[background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
                     <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
-                    <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.materials}:</span>
+                    <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#52525B] sm:w-auto sm:min-w-[140px]">{pt.materials}:</span>
                     <span class="min-w-0 break-words text-sm font-medium text-[#18181B]">{materials}</span>
                   </div>
                 )}
-                <div class="flex items-start gap-2.5 py-2">
+                <div class="flex items-start gap-2.5 py-2 rounded-lg px-2 -mx-2 hover:bg-white/80 active:bg-white/80 focus-visible:bg-white/80 focus-within:bg-white/80 transition-[background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
                   <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
-                  <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.serviceMode}:</span>
+                  <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#52525B] sm:w-auto sm:min-w-[140px]">{pt.serviceMode}:</span>
                   <span class="min-w-0 break-words text-sm font-medium text-[#18181B]">{serviceMode || 'OEM / ODM'}</span>
                 </div>
-                <div class="flex items-start gap-2.5 py-2">
+                <div class="flex items-start gap-2.5 py-2 rounded-lg px-2 -mx-2 hover:bg-white/80 active:bg-white/80 focus-visible:bg-white/80 focus-within:bg-white/80 transition-[background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
                   <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
-                  <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#71717A] sm:w-auto sm:min-w-[140px]">{pt.moq}:</span>
+                  <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#52525B] sm:w-auto sm:min-w-[140px]">{pt.moq}:</span>
                   <span class="min-w-0 break-words text-sm font-medium text-[#18181B] tabular-nums">{moq || '100 Pair/Model'}</span>
                 </div>
               </div>
@@ -94,7 +94,7 @@ const [customizationBefore, customizationAfter] = pt.customizationPositioning.sp
                 </svg>
                 <span>{pt.customizeModel || 'Customize for Your Brand'}</span>
               </a>
-              <a href={`/${currentPath}product`} class="flex-1 min-w-[200px] border border-[#DBD8D2] bg-[#FAF9F7] text-[#272422] px-5 py-3.5 rounded-xl font-semibold shadow-2xs hover:bg-[#92400E] active:bg-[#92400E] focus-within:bg-[#92400E] hover:border-[#92400E] active:border-[#92400E] focus-visible:border-[#92400E] focus-within:border-[#92400E] hover:text-white active:text-white focus-within:text-white hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 hover:shadow-sm active:shadow-sm focus-visible:shadow-sm focus-within:shadow-sm active:translate-y-0 focus-visible:bg-[#92400E] focus-visible:text-white transition-[background-color,border-color,color,transform,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none text-center flex items-center justify-center gap-2">
+              <a href={`/${currentPath}product`} class="flex-1 min-w-[200px] border border-[#E2E8F0] bg-white text-[#18181B] px-5 py-3.5 rounded-xl font-semibold hover:bg-[#92400E] active:bg-[#92400E] focus-within:bg-[#92400E] hover:border-[#92400E] active:border-[#92400E] focus-visible:border-[#92400E] focus-within:border-[#92400E] hover:text-white active:text-white focus-within:text-white hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 hover:shadow-sm active:shadow-sm focus-visible:shadow-sm focus-within:shadow-sm active:translate-y-0 focus-visible:bg-[#92400E] focus-visible:text-white transition-[background-color,border-color,color,transform,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none text-center flex items-center justify-center gap-2">
                 <svg class="w-4 h-4 shrink-0 rtl:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />
                 </svg>
@@ -102,9 +102,9 @@ const [customizationBefore, customizationAfter] = pt.customizationPositioning.sp
               </a>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[13px] leading-relaxed text-[#3F3F46]">
-              <p class="rounded-xl border border-[#E7E5E0] bg-[#FAF9F7] px-3.5 py-2.5 shadow-2xs"><span class="font-semibold text-[#18181B]">{pt.referenceModelStart} </span>{pt.referenceModelStartDetail}</p>
-              <p class="rounded-xl border border-[#E7E5E0] bg-[#FAF9F7] px-3.5 py-2.5 shadow-2xs"><span class="font-semibold text-[#18181B]">{pt.ownDesignStart} </span>{pt.ownDesignStartDetail}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[13px] leading-relaxed text-[#2E2E33]">
+              <p class="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 hover:border-[#B45309]/25 active:border-[#B45309]/25 focus-visible:border-[#B45309]/25 focus-within:border-[#B45309]/25 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px hover:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] active:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] focus-visible:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] focus-within:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] transition-[background-color,border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"><span class="font-semibold text-[#18181B]">{pt.referenceModelStart} </span>{pt.referenceModelStartDetail}</p>
+              <p class="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 hover:border-[#B45309]/25 active:border-[#B45309]/25 focus-visible:border-[#B45309]/25 focus-within:border-[#B45309]/25 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px hover:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] active:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] focus-visible:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] focus-within:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] transition-[background-color,border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"><span class="font-semibold text-[#18181B]">{pt.ownDesignStart} </span>{pt.ownDesignStartDetail}</p>
             </div>
           </div>
         </div>

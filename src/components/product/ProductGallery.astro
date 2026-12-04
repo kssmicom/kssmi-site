@@ -34,7 +34,7 @@ const imageCount = (current: number) => copy.imageOf
 ---
 
 <div class="product-gallery space-y-4 flex flex-col items-center" data-product-gallery dir={isRTL ? 'rtl' : 'ltr'}>
-  <div class="relative aspect-square bg-[#FAF9F7] border border-[#E6E4DE] rounded-2xl overflow-hidden shadow-xs w-full max-w-[480px]">
+  <div class="relative aspect-square bg-white border border-[#E2E8F0] rounded-2xl overflow-hidden shadow-xs w-full max-w-[480px]">
     {images.length > 0 ? (
       <button
         type="button"
@@ -73,7 +73,7 @@ const imageCount = (current: number) => copy.imageOf
     )}
 
     {images.length > 0 && (
-      <div class="absolute bottom-3.5 end-3.5 z-10 pointer-events-none flex h-8 w-8 items-center justify-center rounded-full border border-[#E6E4DE] bg-[#FAF9F7]/92 text-[#272422] shadow-xs backdrop-blur-xs" aria-hidden="true">
+      <div class="absolute bottom-3.5 end-3.5 z-10 pointer-events-none flex h-8 w-8 items-center justify-center rounded-full border border-[#E2E8F0] bg-white/92 text-[#18181B] shadow-xs backdrop-blur-xs" aria-hidden="true">
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
           <circle cx="11" cy="11" r="7" />
           <path stroke-linecap="round" d="m20 20-3.5-3.5M11 8v6M8 11h6" />

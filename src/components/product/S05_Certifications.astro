@@ -25,7 +25,7 @@ const certifications = [
 ---
 
 <!-- CERTIFICATIONS SECTION -->
-<section class="w-full bg-white py-12 lg:py-16 border-b border-[#E7E5E0] contain-below-fold--sm" dir={isRTL ? 'rtl' : 'ltr'}>
+<section class="w-full bg-white py-12 lg:py-16 border-b border-[#E2E8F0] contain-below-fold--sm" dir={isRTL ? 'rtl' : 'ltr'}>
   <div class="w-[95%] lg:w-[90%] 2xl:w-[84%] max-w-[1660px] mx-auto px-4 lg:px-0">
     <div class="lg:pe-6 2xl:pe-0">
 
@@ -39,7 +39,7 @@ const certifications = [
         <h3 class="text-xl lg:text-2xl font-bold tracking-tight text-[#18181B] mt-1.5">
           {pt.certificationsSubtitle || 'International Quality Standards'}
         </h3>
-        <p class="text-sm text-[#52525B] mt-1.5">
+        <p class="text-sm text-[#3F3F46] mt-1.5">
           {pt.certificationsActive || 'Active certifications — verified & compliant'}
         </p>
       </div>
@@ -47,8 +47,8 @@ const certifications = [
       <!-- Certifications Grid — 2 / 4 / 5 / 7 cols -->
       <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 gap-3 md:gap-3.5 mt-7">
         {certifications.map((cert) => (
-          <div class="group min-w-0 flex flex-col items-center bg-[#FAF9F7] border border-[#E7E5E0] rounded-xl p-3 md:p-3.5 hover:border-[#B45309]/40 active:border-[#B45309]/40 focus-visible:border-[#B45309]/40 focus-within:border-[#B45309]/40 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:shadow-xs active:shadow-xs focus-visible:shadow-xs focus-within:shadow-xs transition-[background-color,border-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
-            <div class="aspect-square w-full max-w-[68px] md:max-w-[76px] mb-2 overflow-hidden rounded-lg shrink-0 border border-[#E7E5E0]/80 bg-white">
+          <div class="group min-w-0 flex flex-col items-center bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-3 md:p-3.5 hover:border-[#B45309]/25 active:border-[#B45309]/25 focus-visible:border-[#B45309]/25 focus-within:border-[#B45309]/25 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:-translate-y-px active:translate-y-0 focus-visible:-translate-y-px focus-within:-translate-y-px hover:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] active:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] focus-visible:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] focus-within:shadow-[0_6px_18px_-8px_rgba(15,23,42,0.08)] transition-[background-color,border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+            <div class="aspect-square w-full max-w-[68px] md:max-w-[76px] mb-2 overflow-hidden rounded-lg shrink-0 border border-[#E2E8F0] bg-white">
               <img
                 src={cert.image}
                 alt={cert.label}
@@ -59,7 +59,7 @@ const certifications = [
                 class="w-full h-full object-cover"
               />
             </div>
-            <span class="text-[13px] text-[#3F3F46] text-center font-medium leading-snug group-hover:text-[#18181B] group-active:text-[#18181B] group-focus-visible:text-[#18181B] group-focus-within:text-[#18181B] transition-colors duration-200 line-clamp-2">
+            <span class="text-[13px] text-[#2E2E33] text-center font-medium leading-snug group-hover:text-[#18181B] group-active:text-[#18181B] group-focus-visible:text-[#18181B] group-focus-within:text-[#18181B] transition-colors duration-200 line-clamp-2">
               {cert.label}
             </span>
           </div>

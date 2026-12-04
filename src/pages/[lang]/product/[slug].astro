@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import { getProductLang } from '../../../utils/language';
 import { LANGUAGES } from '../../../translations';
-import ProductDetailPage from '../../../components/Product/ProductDetailPage.astro';
+import ProductDetailPage from '../../../components/product/ProductDetailPage.astro';
 
 export async function getStaticPaths() {
   const products = await getCollection('products');
