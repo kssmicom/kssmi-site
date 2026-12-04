@@ -538,8 +538,10 @@ probe_real_runtime_capabilities() {
     private_modules_read password_hash_read gsc_read_if_present \
     email_atomic_write rate_limit_atomic_write \
     sqlite_transaction_rollback sqlite_wal_shm_modes; do
-    printf '%s\n' "$response" | grep -Fxq "$capability=PASS" ||
+    if ! printf '%s\n' "$response" | grep -Fxq "$capability=PASS"; then
+      [ -n "$response" ] && printf '%s\n' "$response" >&2
       fail "LSAPI runtime capability failed: $capability"
+    fi
   done
 
   runtime_user="$(getent passwd "$actual_uid" | cut -d: -f1 || true)"
