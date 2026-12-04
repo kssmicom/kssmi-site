@@ -3,7 +3,7 @@
     "description": "KSSMI Contact Form Email Handler",
     "type": "project",
     "require": {
-        "phpmailer/phpmailer": "^6.9"
+        "phpmailer/phpmailer": "^7.4"
     },
     "config": {
         "vendor-dir": "vendor"
