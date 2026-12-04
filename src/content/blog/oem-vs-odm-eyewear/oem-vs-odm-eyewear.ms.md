@@ -256,6 +256,6 @@ Kami tidak menetapkan harga projek sebelum melihat reka bentuk atau rujukan. Lak
 
 ## Rumusan
 
-Mulakan terus dengan fail yang anda miliki hari ini: spesifikasi lengkap terus ke OEM, lakaran atau gambar rujukan bermula dengan ODM, dan bingkai katalog membolehkan anda menguji kualiti binaan sebelum melabur pada acuan khas. Sebelum persampelan, selaraskan MOQ setiap model (300 pasang asetat, logam dan titanium; 200 gentian karbon; 1,200 TR-90), kelulusan lukisan, pemilikan acuan dan syarat kredit.
+Mulakan terus dengan fail yang anda miliki hari ini: spesifikasi lengkap terus ke OEM, lakaran atau gambar rujukan bermula dengan ODM, dan bingkai katalog membolehkan anda menguji kualiti binaan sebelum melabur pada acuan khas. Sebelum persampelan, gunakan [senarai semak pengeluar cermin mata](/ms/blog/eyewear-manufacturer-checklist/) untuk mengesahkan pembekal, dan selaraskan MOQ setiap model (300 pasang asetat, logam dan titanium; 200 gentian karbon; 1,200 TR-90), kelulusan lukisan, pemilikan acuan dan syarat kredit.
 
 Hantar reka bentuk, rujukan atau konsep bersama kuantiti sasaran dan tarikh pelancaran melalui [borang pertanyaan di bawah](#inquiry-form-section) untuk mengesahkan laluan, minimum dan kos sebelum kerja berbayar dimulakan.

@@ -256,6 +256,6 @@ Non quotiamo un progetto prima di vedere il design o il riferimento. Per iniziar
 
 ## Riepilogo
 
-Parti dai file che hai già pronti oggi: con una specifica confermata si va direttamente in OEM, con uno schizzo o immagine di riferimento si parte in ODM, mentre i modelli a catalogo permettono di verificare la costruzione prima di investire in stampi. Prima della campionatura, allinea il MOQ per modello (300 paia acetato, metallo e titanio; 200 fibra di carbonio; 1.200 TR-90) insieme ad approvazione disegni, proprietà stampi e rimborso costi.
+Parti dai file che hai già pronti oggi: con una specifica confermata si va direttamente in OEM, con uno schizzo o immagine di riferimento si parte in ODM, mentre i modelli a catalogo permettono di verificare la costruzione prima di investire in stampi. Prima della campionatura, utilizza la [checklist per produttori di occhiali](/it/blog/eyewear-manufacturer-checklist/) per verificare il fornitore e allinea il MOQ per modello (300 paia acetato, metallo e titanio; 200 fibra di carbonio; 1.200 TR-90) insieme ad approvazione disegni, proprietà stampi e rimborso costi.
 
 Invia design, riferimento o concept con quantità e data di lancio tramite il [modulo di richiesta qui sotto](#inquiry-form-section) per confermare percorso, minimo e costi di sviluppo prima di avviare lavori a pagamento.

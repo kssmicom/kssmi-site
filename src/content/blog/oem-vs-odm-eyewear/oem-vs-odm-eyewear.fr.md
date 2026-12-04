@@ -256,6 +256,6 @@ Nous ne chiffrons pas un projet avant de voir le design ou la référence. Un cr
 
 ## Résumé
 
-Partez des éléments dont vous disposez déjà : une spécification validée passe directement en OEM, un croquis ou visuel de référence démarre en ODM et les modèles catalogue permettent de tester la qualité avant d'investir dans des moules. Avant l'échantillonnage, alignez le MOQ par modèle (300 paires acétate, métal et titane ; 200 fibre de carbone ; 1 200 TR-90), la validation des plans, la propriété des moules et les conditions d'avoir.
+Partez des éléments dont vous disposez déjà : une spécification validée passe directement en OEM, un croquis ou visuel de référence démarre en ODM et les modèles catalogue permettent de tester la qualité avant d'investir dans des moules. Avant l'échantillonnage, appuyez-vous sur la [check-list pour choisir un fabricant de lunettes](/fr/blog/eyewear-manufacturer-checklist/) pour vérifier le fournisseur, et alignez le MOQ par modèle (300 paires acétate, métal et titane ; 200 fibre de carbone ; 1 200 TR-90), la validation des plans, la propriété des moules et les conditions d'avoir.
 
 Envoyez votre design, référence ou concept avec quantité cible et date de lancement via le [formulaire de demande ci-dessous](#inquiry-form-section) pour valider la voie, le minimum et le budget avant tout engagement payant.

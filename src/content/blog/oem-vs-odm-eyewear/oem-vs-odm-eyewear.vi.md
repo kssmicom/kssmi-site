@@ -256,6 +256,6 @@ Chúng tôi không báo giá một dự án trước khi xem thiết kế hoặc
 
 ## Tóm tắt
 
-Hãy bắt đầu từ chính tài liệu bạn đang có hôm nay: bản thông số hoàn chỉnh đi thẳng vào OEM, bản phác thảo hoặc ảnh tham khảo bắt đầu với ODM, còn mẫu catalogue giúp kiểm chứng chất lượng trước khi đầu tư khuôn riêng. Trước khi làm mẫu, thống nhất rõ MOQ từng mẫu (300 cặp acetate, kim loại, titan; 200 cặp sợi carbon; 1.200 cặp TR-90), duyệt bản vẽ, quyền sở hữu khuôn và điều kiện khấu trừ.
+Hãy bắt đầu từ chính tài liệu bạn đang có hôm nay: bản thông số hoàn chỉnh đi thẳng vào OEM, bản phác thảo hoặc ảnh tham khảo bắt đầu với ODM, còn mẫu catalogue giúp kiểm chứng chất lượng trước khi đầu tư khuôn riêng. Trước khi làm mẫu, hãy dùng [danh sách kiểm tra nhà sản xuất kính mắt](/vi/blog/eyewear-manufacturer-checklist/) để đánh giá nhà cung cấp, đồng thời thống nhất rõ MOQ từng mẫu (300 cặp acetate, kim loại, titan; 200 cặp sợi carbon; 1.200 cặp TR-90), duyệt bản vẽ, quyền sở hữu khuôn và điều kiện khấu trừ.
 
 Hãy gửi thiết kế, mẫu tham khảo hoặc ý tưởng kèm số lượng và ngày ra mắt qua [biểu mẫu yêu cầu báo giá bên dưới](#inquiry-form-section) để xác nhận lộ trình, mức tối thiểu và chi phí phát triển trước khi phát sinh phí.

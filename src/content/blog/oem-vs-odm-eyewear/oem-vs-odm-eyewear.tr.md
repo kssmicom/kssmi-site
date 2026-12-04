@@ -256,6 +256,6 @@ Tasarımı veya referansı görmeden bir projeye fiyat vermiyoruz. Başlamak iç
 
 ## Özet
 
-Bugün elinizde hazır olan dosyalarla yola çıkın: onaylı teknik şartname doğrudan OEM'e gider, eskiz veya referans görsel ODM ile başlar, katalog çerçeveler ise özel kalıp maliyetine girmeden önce kaliteyi test etmenizi sağlar. Numune öncesi model başı MOQ'u (asetat, metal, titanyum 300 çift; karbon fiber 200 çift; TR-90 1.200 çift), çizim onayını, kalıp mülkiyetini ve ücret iadesini netleştirin.
+Bugün elinizde hazır olan dosyalarla yola çıkın: onaylı teknik şartname doğrudan OEM'e gider, eskiz veya referans görsel ODM ile başlar, katalog çerçeveler ise özel kalıp maliyetine girmeden önce kaliteyi test etmenizi sağlar. Numune öncesi tedarikçiyi doğrulamak için [gözlük üreticisi kontrol listesi](/tr/blog/eyewear-manufacturer-checklist/) rehberinden yararlanın; model başı MOQ'u (asetat, metal, titanyum 300 çift; karbon fiber 200 çift; TR-90 1.200 çift), çizim onayını, kalıp mülkiyetini ve ücret iadesini netleştirin.
 
 Herhangi bir ücretli işlem başlamadan önce rotayı, minimum adedi ve geliştirme maliyetini teyit etmek için tasarımınızı, hedef adedini ve lansman tarihini [aşağıdaki teklif formu](#inquiry-form-section) üzerinden gönderin.

@@ -256,6 +256,6 @@ No cotizamos un proyecto antes de ver el diseño o la referencia. Basta un bocet
 
 ## Resumen
 
-Parte de los archivos que ya tienes hoy: una especificación confirmada va directo a OEM, un boceto o foto de referencia arranca en ODM y las monturas de catálogo permiten validar la construcción antes de invertir en moldes. Antes de muestrear, alinea el MOQ por modelo (300 pares en acetato, metal y titanio; 200 en fibra de carbono; 1.200 en TR-90) junto con planos, propiedad de moldes y reembolso de costes.
+Parte de los archivos que ya tienes hoy: una especificación confirmada va directo a OEM, un boceto o foto de referencia arranca en ODM y las monturas de catálogo permiten validar la construcción antes de invertir en moldes. Antes de muestrear, utiliza la [lista de verificación para fabricantes de gafas](/es/blog/eyewear-manufacturer-checklist/) para evaluar al proveedor y alinea el MOQ por modelo (300 pares en acetato, metal y titanio; 200 en fibra de carbono; 1.200 en TR-90) junto con planos, propiedad de moldes y reembolso de costes.
 
 Envía tu diseño, referencia o idea junto con cantidad y fecha de lanzamiento en el [formulario de consulta de abajo](#inquiry-form-section) para confirmar ruta, mínimo y coste antes de cualquier pago.

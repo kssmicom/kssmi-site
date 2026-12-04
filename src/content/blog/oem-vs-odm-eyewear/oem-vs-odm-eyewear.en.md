@@ -256,6 +256,6 @@ We do not price a project before we see the design or reference. A clear sketch 
 
 ## Summary
 
-Start with the files you have on hand today: a confirmed specification goes straight to OEM, a sketch or reference photo starts with ODM, and catalog frames let you test build quality before committing to custom tooling. Before sampling begins, align your per-model MOQ (300 pairs for acetate, metal, and titanium; 200 pairs for carbon fiber; 1,200 pairs for TR-90) together with drawing approval, tooling ownership, and fee-credit terms.
+Start with the files you have on hand today: a confirmed specification goes straight to OEM, a sketch or reference photo starts with ODM, and catalog frames let you test build quality before committing to custom tooling. Before sampling begins, use the [eyewear manufacturer checklist](/blog/eyewear-manufacturer-checklist/) to verify the supplier, and align your per-model MOQ (300 pairs for acetate, metal, and titanium; 200 pairs for carbon fiber; 1,200 pairs for TR-90) together with drawing approval, tooling ownership, and fee-credit terms.
 
 Send your design, reference, or concept with your target quantity and launch date through the [inquiry form below](#inquiry-form-section) to confirm your route, minimum, and development cost before any paid work starts.

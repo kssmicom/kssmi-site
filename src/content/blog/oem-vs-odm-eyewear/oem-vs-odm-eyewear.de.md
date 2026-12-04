@@ -256,6 +256,6 @@ Wir kalkulieren kein Projekt, bevor wir das Design oder die Referenz gesehen hab
 
 ## Zusammenfassung
 
-Starten Sie mit den Unterlagen, die Ihnen heute vorliegen: eine bestätigte Spezifikation geht direkt in OEM, eine Skizze oder Referenz startet als ODM und Katalogmodelle prüfen die Bauqualität vor eigenen Werkzeugkosten. Klären Sie vor dem Musterbau Modell-MOQ (300 Paar Acetat, Metall, Titan; 200 Carbonfaser; 1.200 TR-90), Zeichnungsfreigabe, Werkzeug-Eigentum und Kostenanrechnung.
+Starten Sie mit den Unterlagen, die Ihnen heute vorliegen: eine bestätigte Spezifikation geht direkt in OEM, eine Skizze oder Referenz startet als ODM und Katalogmodelle prüfen die Bauqualität vor eigenen Werkzeugkosten. Prüfen Sie vor dem Musterbau den Anbieter anhand der [Checkliste für Brillenhersteller](/de/blog/eyewear-manufacturer-checklist/) und klären Sie Modell-MOQ (300 Paar Acetat, Metall, Titan; 200 Carbonfaser; 1.200 TR-90), Zeichnungsfreigabe, Werkzeug-Eigentum und Kostenanrechnung.
 
 Senden Sie Entwurf, Referenz oder Konzept samt Zielmenge und Launch-Termin über das [Anfrageformular weiter unten](#inquiry-form-section), damit wir Weg, Mindestmenge und Entwicklungskosten vorab bestätigen.

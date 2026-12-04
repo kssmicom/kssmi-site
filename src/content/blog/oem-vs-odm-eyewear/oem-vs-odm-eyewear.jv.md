@@ -256,6 +256,6 @@ Awake dhewe ora menehi rega proyek sadurunge ndeleng desain utawa referensine. S
 
 ## Ringkesan
 
-Miwiti saka berkas sing wis sampeyan duweni dina iki: spesifikasi mateng langsung mlebu OEM, sketsa utawa foto referensi diwiwiti nganggo ODM, lan pigura katalog mbantu nguji kualitas sadurunge nggawe cetakan khusus. Sadurunge sampel, selarasake MOQ saben model (300 pasang asetat, logam, titanium; 200 serat karbon; 1.200 TR-90), persetujuan gambar, kepemilikan cetakan, lan kredit biaya.
+Miwiti saka berkas sing wis sampeyan duweni dina iki: spesifikasi mateng langsung mlebu OEM, sketsa utawa foto referensi diwiwiti nganggo ODM, lan pigura katalog mbantu nguji kualitas sadurunge nggawe cetakan khusus. Sadurunge sampel, gunakake [daftar priksa produsen kacamata](/jv/blog/eyewear-manufacturer-checklist/) kanggo mriksa supplier, lan selarasake MOQ saben model (300 pasang asetat, logam, titanium; 200 serat karbon; 1.200 TR-90), persetujuan gambar, kepemilikan cetakan, lan kredit biaya.
 
 Kirim desain, referensi, utawa konsep bebarengan karo jumlah lan tanggal peluncuran liwat [formulir panjalukan ing ngisor iki](#inquiry-form-section) kanggo mastekake rute, minimum, lan biaya sadurunge tahap berbayar.

@@ -256,6 +256,6 @@ Não precificamos um projeto antes de ver o design ou a referência. Um esboço 
 
 ## Resumo
 
-Comece pelos arquivos que você já tem em mãos: uma especificação confirmada segue direto para OEM, um esboço ou foto de referência inicia em ODM e modelos de catálogo validam a qualidade antes de investir em moldes. Antes das amostras, alinhe o MOQ por modelo (300 pares acetato, metal e titânio; 200 fibra de carbono; 1.200 TR-90), aprovação de desenhos, posse dos moldes e reembolso de taxas.
+Comece pelos arquivos que você já tem em mãos: uma especificação confirmada segue direto para OEM, um esboço ou foto de referência inicia em ODM e modelos de catálogo validam a qualidade antes de investir em moldes. Antes das amostras, use o [checklist de fabricante de óculos](/pt/blog/eyewear-manufacturer-checklist/) para avaliar o fornecedor e alinhe o MOQ por modelo (300 pares acetato, metal e titânio; 200 fibra de carbono; 1.200 TR-90), aprovação de desenhos, posse dos moldes e reembolso de taxas.
 
 Envie seu design, referência ou conceito com quantidade e data de lançamento pelo [formulário de cotação abaixo](#inquiry-form-section) para confirmar rota, mínimo e custos antes de iniciar etapas pagas.
