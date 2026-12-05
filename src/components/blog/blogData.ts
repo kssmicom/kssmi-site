@@ -52,6 +52,8 @@ export interface BlogTopicNode {
   subtopics: BlogSubtopicLink[];
 }
 
+export const MIN_BLOG_ARCHIVE_INDEX_COUNT = 3;
+
 export const blogPath = (lang: string, segment?: string) =>
   `${lang === 'en' ? '' : `/${lang}`}/blog/${segment ? `${segment}/` : ''}`;
 

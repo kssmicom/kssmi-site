@@ -1,20 +1,20 @@
 ---
 s10_team:
-  eyebrow: "Pasukan"
-  heading: "Pasukan di sebalik pesanan anda."
-  intro: "Satu kilang, satu pasukan yang bertanggungjawab — daripada lukisan pertama hingga pemeriksaan akhir."
+  eyebrow: Pasukan
+  heading: Pasukan di sebalik pesanan anda.
+  intro: Satu kilang, satu pasukan yang bertanggungjawab — daripada lukisan pertama hingga pemeriksaan akhir.
   members:
-    - name: "Kejuruteraan dan reka bentuk"
-      role: "Kebolehlaksanaan, lukisan dan penyelarasan perkakasan"
-      description: "Meneliti reka bentuk dari segi kebolehkilangan, menyediakan lukisan 2D, dan mengesahkan laluan sebelum apa-apa dipotong."
-    - name: "Perkakasan dan pensampelan"
-      role: "Perkakasan, sampel pertama dan pusingan kelulusan"
-      description: "Mengurus perkakasan untuk struktur yang diluluskan, menghasilkan sampel pertama, dan berkongsi foto atau video sebelum ia dihantar."
-    - name: "Pengeluaran dan pemasangan"
-      role: "Pemesinan, penggilapan, pemasangan dan pembungkusan"
-      description: "Menjalankan pengeluaran berdasarkan sampel yang diluluskan, dengan pemesinan CNC, penggilapan, pemasangan dan pembungkusan di dalam kilang."
-    - name: "Kawalan kualiti"
-      role: "Semakan bahan, pemeriksaan dalam proses dan sebelum penghantaran"
-      description: "Menyemak bahan dan komponen, memantau pengeluaran, dan memeriksa 100% setiap pesanan sebelum penghantaran."
-  closing: "Projek anda dikendalikan oleh empat fungsi ini di dalam kilang — tidak dihantar berulang-alik antara syarikat dagangan luar."
+    - name: Cassie Qi
+      image: /media/collection/about/010-team/010-team-cassie-qi.webp
+      description: Setiap bingkai tersuai bermula dengan memastikan kesesuaian pemakaian, keseimbangan engsel dan spesifikasi bahan tepat sebelum sehelai asetat dipotong.
+    - name: David Du
+      image: /media/collection/about/010-team/010-team-david-du.webp
+      description: Daripada prototaip pertama hingga pengeluaran pukal, kami memastikan cermin mata siap anda sepadan dengan sampel yang diluluskan hingga ke milimeter terakhir.
+    - name: Jack Gou
+      image: /media/collection/about/010-team/010-team-jack-gou.webp
+      description: Penggilapan yang konsisten, perkakasan kaki bingkai yang kemas dan tempoh siap yang boleh dipercayai menukar reka bentuk anda menjadi cermin mata sedia untuk jualan.
+    - name: Sophia Liu
+      image: /media/collection/about/010-team/010-team-sophia-liu.webp
+      description: Kami memeriksa setiap bingkai yang telah siap sebelum penghantaran supaya jenama anda menerima cermin mata yang sedia untuk pelanggan anda, tanpa kejutan.
+  closing: Projek anda dikendalikan oleh empat fungsi ini di dalam kilang — tidak dihantar berulang-alik antara syarikat dagangan luar.
 ---

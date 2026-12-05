@@ -1,20 +1,20 @@
 ---
 s10_team:
-  eyebrow: "팀"
-  heading: "귀사의 주문을 맡는 팀."
-  intro: "하나의 공장, 하나의 책임 팀 — 첫 도면부터 최종 검사까지."
+  eyebrow: 팀
+  heading: 귀사의 주문을 맡는 팀.
+  intro: 하나의 공장, 하나의 책임 팀 — 첫 도면부터 최종 검사까지.
   members:
-    - name: "엔지니어링 및 디자인"
-      role: "실행 가능성 검토, 도면, 금형 조율"
-      description: "제조 가능성을 검토하고 2D 도면을 작성하며, 절삭 전에 공정을 확정합니다."
-    - name: "금형 및 샘플링"
-      role: "금형, 첫 샘플, 승인 라운드"
-      description: "승인된 구조의 금형을 관리하고 첫 샘플을 제작하며, 출고 전에 사진이나 영상을 공유합니다."
-    - name: "생산 및 조립"
-      role: "가공, 연마, 조립, 포장"
-      description: "승인된 샘플에 맞춰 생산하며, CNC, 연마, 조립, 포장을 자체 수행합니다."
-    - name: "품질 관리"
-      role: "소재 검사, 공정 중 검사, 출고 전 검사"
-      description: "소재와 부품을 검사하고 생산을 모니터링하며, 출고 전 모든 주문을 100% 검사합니다."
-  closing: "귀사의 프로젝트는 외부 무역상사를 거치지 않고 공장 내 이 네 가지 기능이 담당합니다."
+    - name: Cassie Qi
+      image: /media/collection/about/010-team/010-team-cassie-qi.webp
+      description: 모든 맞춤 안경테는 아세테이트 시트를 재단하기 전에 착용감과 힌지 밸런스, 소재 사양을 정확히 맞추는 것부터 시작합니다.
+    - name: David Du
+      image: /media/collection/about/010-team/010-team-david-du.webp
+      description: 첫 시제품 제작부터 대량 생산까지, 완성된 아이웨어가 승인된 샘플과 마지막 1밀리미터까지 일치하도록 관리합니다.
+    - name: Jack Gou
+      image: /media/collection/about/010-team/010-team-jack-gou.webp
+      description: 균일한 폴리싱, 깔끔한 템플 하드웨어, 신뢰할 수 있는 납기로 여러분의 디자인을 바로 진열 가능한 아이웨어로 완성합니다.
+    - name: Sophia Liu
+      image: /media/collection/about/010-team/010-team-sophia-liu.webp
+      description: 출고 전 모든 완성 프레임을 검수하여 브랜드가 고객에게 바로 선보일 수 있는 완벽한 제품만 받아보실 수 있도록 합니다.
+  closing: 귀사의 프로젝트는 외부 무역상사를 거치지 않고 공장 내 이 네 가지 기능이 담당합니다.
 ---

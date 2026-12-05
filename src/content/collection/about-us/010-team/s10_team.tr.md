@@ -1,20 +1,20 @@
 ---
 s10_team:
-  eyebrow: "Ekip"
-  heading: "Siparişinizin arkasındaki ekip."
-  intro: "Tek fabrika, tek sorumlu ekip — ilk çizimden son kontrole kadar."
+  eyebrow: Ekip
+  heading: Siparişinizin arkasındaki ekip.
+  intro: Tek fabrika, tek sorumlu ekip — ilk çizimden son kontrole kadar.
   members:
-    - name: "Mühendislik ve tasarım"
-      role: "Uygulanabilirlik, çizimler ve kalıp koordinasyonu"
-      description: "Tasarımı üretilebilirlik açısından inceler, 2D çizimi hazırlar ve herhangi bir kesim yapılmadan önce üretim yolunu teyit eder."
-    - name: "Kalıp ve numune"
-      role: "Kalıp, ilk numuneler ve onay turları"
-      description: "Onaylanan konstrüksiyon için kalıbı yönetir, ilk numuneyi üretir ve sevkiyattan önce fotoğraf veya video paylaşır."
-    - name: "Üretim ve montaj"
-      role: "İşleme, parlatma, montaj ve paketleme"
-      description: "Üretimi onaylanan numuneye göre yürütür; CNC, parlatma, montaj ve paketleme kendi bünyemizdedir."
-    - name: "Kalite kontrol"
-      role: "Malzeme kontrolleri, süreç içi ve sevkiyat öncesi kontrol"
-      description: "Malzemeleri ve bileşenleri kontrol eder, üretimi izler ve her siparişin %100'ünü sevkiyattan önce kontrol eder."
-  closing: "Projeniz, fabrika içindeki bu dört fonksiyon tarafından yürütülür — dışarıdaki ticaret şirketleri arasında dolaştırılmaz."
+    - name: Cassie Qi
+      image: /media/collection/about/010-team/010-team-cassie-qi.webp
+      description: Her özel tasarım çerçeve, tek bir asetat plakası kesilmeden önce oturma dengesi, menteşe uyumu ve malzeme teknik özelliklerinin doğru belirlenmesiyle başlar.
+    - name: David Du
+      image: /media/collection/about/010-team/010-team-david-du.webp
+      description: İlk prototipten seri üretime kadar, bitmiş gözlüklerinizin onaylanan numuneyle milimetresine kadar eşleşmesini sağlıyoruz.
+    - name: Jack Gou
+      image: /media/collection/about/010-team/010-team-jack-gou.webp
+      description: Tutarlı polisaj, temiz sap aksesuarları ve güvenilir teslim süreleriyle tasarımlarınızı rafa hazır gözlüklere dönüştürüyoruz.
+    - name: Sophia Liu
+      image: /media/collection/about/010-team/010-team-sophia-liu.webp
+      description: Sevkiyat öncesinde her bitmiş çerçeveyi kontrol ederek markanızın sürprizlerle değil, müşterilerinize sunulmaya hazır gözlüklerle buluşmasını sağlıyoruz.
+  closing: Projeniz, fabrika içindeki bu dört fonksiyon tarafından yürütülür — dışarıdaki ticaret şirketleri arasında dolaştırılmaz.
 ---

@@ -1,20 +1,20 @@
 ---
 s10_team:
-  eyebrow: "Tim"
-  heading: "Tim ing wingkingipun pesanan panjenengan."
-  intro: "Setunggal pabrik, setunggal tim ingkang tanggung jawab — saking gambar kapisan ngantos pamriksan pungkasan."
+  eyebrow: Tim
+  heading: Tim ing wingkingipun pesanan panjenengan.
+  intro: Setunggal pabrik, setunggal tim ingkang tanggung jawab — saking gambar kapisan ngantos pamriksan pungkasan.
   members:
-    - name: "Rékayasa lan desain"
-      role: "Kelayakan, gambar, lan koordinasi cetakan"
-      description: "Nliti desain kagem katrampilan produksi, nyiapaken gambar 2D, lan mastikaken jalur saderengipun wonten ingkang dipunkethok."
-    - name: "Cetakan lan sampling"
-      role: "Cetakan, sampel kapisan, lan babak persetujuan"
-      description: "Ngatur cetakan kagem konstruksi ingkang dipunsarujuki, damel sampel kapisan, lan ngaturaken foto utawi video saderengipun kiriman."
-    - name: "Produksi lan perakitan"
-      role: "Pamesinan, poles, perakitan, lan pengemasan"
-      description: "Nindakaken produksi miturut sampel ingkang dipunsarujuki, kanthi CNC, poles, perakitan, lan pengemasan ing njero pabrik."
-    - name: "Kontrol kualitas"
-      role: "Pamriksan bahan, ing salebeting proses, lan saderengipun kirim"
-      description: "Mriksa bahan lan komponèn, ngawasi produksi, lan mriksa 100% saben pesanan saderengipun kiriman."
-  closing: "Proyèk panjenengan dipunlampahi déning sekawan fungsi punika ing jero pabrik — boten dipunpindhah-pindhah ing antawisipun perusahaan dagang njawi."
+    - name: Cassie Qi
+      image: /media/collection/about/010-team/010-team-cassie-qi.webp
+      description: Saben pigura kaca mata khusus diwiwiti kanthi nyelarasake ukuran pas, keseimbangan engsel, lan spesifikasi bahan sadurunge siji lembar asetat dipotong.
+    - name: David Du
+      image: /media/collection/about/010-team/010-team-david-du.webp
+      description: Saka prototipe pisanan nganti produksi massal, kita mesthekake kaca mata dadi cocog karo conto sing wis disetujoni nganti milimeter pungkasan.
+    - name: Jack Gou
+      image: /media/collection/about/010-team/010-team-jack-gou.webp
+      description: Polesan sing ajeg, piranti gagang sing rapi, lan wektu pangiriman sing bisa dipercaya ngowahi desain sampeyan dadi kaca mata siap pajang.
+    - name: Sophia Liu
+      image: /media/collection/about/010-team/010-team-sophia-liu.webp
+      description: Kita mriksa saben pigura sing wis dadi sadurunge dikirim supaya merek sampeyan nampa kaca mata sing siap kanggo pelanggan, tanpa kejutan.
+  closing: Proyèk panjenengan dipunlampahi déning sekawan fungsi punika ing jero pabrik — boten dipunpindhah-pindhah ing antawisipun perusahaan dagang njawi.
 ---

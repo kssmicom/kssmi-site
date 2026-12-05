@@ -1,20 +1,20 @@
 ---
 s10_team:
-  eyebrow: "チーム"
-  heading: "ご注文を支えるチーム。"
-  intro: "一つの工場、一つの責任あるチーム。最初の図面から最終検査まで。"
+  eyebrow: チーム
+  heading: ご注文を支えるチーム。
+  intro: 一つの工場、一つの責任あるチーム。最初の図面から最終検査まで。
   members:
-    - name: "設計・デザイン"
-      role: "実現可能性、図面、金型調整"
-      description: "製造可能性の観点でデザインを検討し、2D図面を作成し、裁断前にルートを確定します。"
-    - name: "金型・試作"
-      role: "金型、初回サンプル、承認ラウンド"
-      description: "承認された構造の金型を管理し、初回サンプルを製作し、発送前に写真や動画をお送りします。"
-    - name: "生産・組立"
-      role: "加工、研磨、組立、梱包"
-      description: "承認サンプルに基づいて生産を実行し、CNC加工、研磨、組立、梱包を社内で行います。"
-    - name: "品質管理"
-      role: "材料確認、工程内検査、出荷前検査"
-      description: "材料と部品を確認し、生産を監視し、出荷前に各注文を100%検査します。"
-  closing: "お客様のプロジェクトは、工場内のこの4つの機能が担当します。外部の商社間を渡り歩くことはありません。"
+    - name: Cassie Qi
+      image: /media/collection/about/010-team/010-team-cassie-qi.webp
+      description: すべてのカスタムフレームは、アセテート生地を裁断する前に、フィット感・丁番バランス・素材仕様を正確に決めることから始まります。
+    - name: David Du
+      image: /media/collection/about/010-team/010-team-david-du.webp
+      description: 初回の試作から量産まで、完成品アイウェアが承認済みサンプルとミリ単位まで一致するよう徹底しています。
+    - name: Jack Gou
+      image: /media/collection/about/010-team/010-team-jack-gou.webp
+      description: 安定した研磨仕上げ、丁寧なテンプル金具、確実な納期によって、お客様のデザインをそのまま店頭に並べられる製品へと仕上げます。
+    - name: Sophia Liu
+      image: /media/collection/about/010-team/010-team-sophia-liu.webp
+      description: 出荷前にすべての完成フレームを検品し、お客様のブランドにすぐ販売できるアイウェアだけをお届けします。
+  closing: お客様のプロジェクトは、工場内のこの4つの機能が担当します。外部の商社間を渡り歩くことはありません。
 ---

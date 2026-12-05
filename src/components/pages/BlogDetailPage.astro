@@ -19,6 +19,7 @@ import {
   buildBlogTopicTree,
   getBlogAvailableLangs,
   getBlogPosts,
+  MIN_BLOG_ARCHIVE_INDEX_COUNT,
 } from '../blog/blogData';
 import { getBlogUi, getTopicTitle } from '../../data/blogTaxonomy';
 import '../blog/blog-theme.css';
@@ -70,10 +71,10 @@ const breadcrumbItems: Array<{ label: string; href: string }> = [
   { label: t.nav.home, href: currentPath ? `/${currentPath.replace(/\/$/, '')}` : '/' },
   { label: blogLabel, href: hubUrl },
 ];
-if (topicObj?.href) {
+if (topicObj?.href && topicObj.count >= MIN_BLOG_ARCHIVE_INDEX_COUNT) {
   breadcrumbItems.push({ label: topicObj.title, href: topicObj.href });
 }
-if (subtopicObj?.href) {
+if (subtopicObj?.href && subtopicObj.count >= MIN_BLOG_ARCHIVE_INDEX_COUNT) {
   breadcrumbItems.push({ label: subtopicObj.title, href: subtopicObj.href });
 }
 breadcrumbItems.push({ label: post.title, href: '#' });

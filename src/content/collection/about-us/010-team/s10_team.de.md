@@ -1,20 +1,20 @@
 ---
 s10_team:
-  eyebrow: "Das Team"
-  heading: "Das Team hinter Ihrem Auftrag."
-  intro: "Eine Fabrik, ein verantwortliches Team – von der ersten Zeichnung bis zur Endkontrolle."
+  eyebrow: Das Team
+  heading: Das Team hinter Ihrem Auftrag.
+  intro: Eine Fabrik, ein verantwortliches Team – von der ersten Zeichnung bis zur Endkontrolle.
   members:
-    - name: "Konstruktion und Design"
-      role: "Machbarkeit, Zeichnungen und Werkzeugkoordination"
-      description: "Prüft das Design auf Fertigbarkeit, erstellt die 2D-Zeichnung und bestätigt den Weg, bevor etwas geschnitten wird."
-    - name: "Werkzeugbau und Bemusterung"
-      role: "Werkzeuge, Erstmuster und Freigaberunden"
-      description: "Steuert den Werkzeugbau für die freigegebene Konstruktion, fertigt das erste Muster und teilt Fotos oder Video vor dem Versand."
-    - name: "Produktion und Montage"
-      role: "Bearbeitung, Polieren, Montage und Verpacken"
-      description: "Führt die Produktion gegen das freigegebene Muster aus, mit CNC, Politur, Montage und Verpackung im Haus."
-    - name: "Qualitätskontrolle"
-      role: "Materialprüfungen, Prüfung im Prozess und vor dem Versand"
-      description: "Prüft Materialien und Komponenten, überwacht die Produktion und kontrolliert 100 % jedes Auftrags vor dem Versand."
-  closing: "Ihr Projekt wird von diesen vier Funktionen innerhalb der Fabrik bearbeitet – nicht zwischen externen Handelsfirmen hin- und hergereicht."
+    - name: Cassie Qi
+      image: /media/collection/about/010-team/010-team-cassie-qi.webp
+      description: Jede maßgefertigte Brille beginnt damit, Passform, Scharnierbalance und Materialspezifikationen festzulegen, bevor auch nur eine Acetatplatte zugeschnitten wird.
+    - name: David Du
+      image: /media/collection/about/010-team/010-team-david-du.webp
+      description: Vom ersten Prototyp bis zur Serienproduktion stellen wir sicher, dass Ihre fertige Brille bis auf den letzten Millimeter dem freigegebenen Muster entspricht.
+    - name: Jack Gou
+      image: /media/collection/about/010-team/010-team-jack-gou.webp
+      description: Gleichmäßige Politur, saubere Bügelbeschläge und verlässliche Lieferzeiten machen aus Ihren Entwürfen verkaufsfertige Brillen.
+    - name: Sophia Liu
+      image: /media/collection/about/010-team/010-team-sophia-liu.webp
+      description: Wir prüfen jede fertige Fassung vor dem Versand, damit Ihre Marke verkaufsfertige Brillen für Ihre Kunden erhält – ohne Überraschungen.
+  closing: Ihr Projekt wird von diesen vier Funktionen innerhalb der Fabrik bearbeitet – nicht zwischen externen Handelsfirmen hin- und hergereicht.
 ---

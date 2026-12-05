@@ -8,6 +8,13 @@ const d = entry?.data?.contact_hero as any;
 
 if (!d) throw new Error(`Missing contact hero data for ${lang}`);
 
+const teamEntry =
+  (await getEntry('collection', `about-us/010-team/s10_team.${lang}`)) ??
+  (await getEntry('collection', 'about-us/010-team/s10_team.en'));
+const teamData = teamEntry?.data?.s10_team as any;
+const teamMembers: Array<{ name?: string; image?: string }> = (teamData?.members || []).filter((m: any) => Boolean(m?.image));
+const teamHeading: string = teamData?.heading || 'The team behind your order.';
+
 const phoneHref = d.phoneHref ? `tel:${d.phoneHref}` : '#';
 const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
 ---
@@ -97,6 +104,25 @@ const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
           <p class="mt-5 text-[13px] font-medium leading-relaxed text-stone-200 sm:text-sm">
             {d.responseNote}
           </p>
+        )}
+
+        {teamMembers.length > 0 && (
+          <div class="mt-4 inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/[0.05] py-1.5 ps-1.5 pe-4 text-[13px] font-medium text-stone-200 sm:text-sm">
+            <span class="flex items-center" aria-hidden="true">
+              {teamMembers.map((member) => (
+                <img
+                  src={member.image}
+                  alt=""
+                  width="36"
+                  height="36"
+                  loading="lazy"
+                  decoding="async"
+                  class="-ms-2.5 h-9 w-9 rounded-full object-cover object-top ring-2 ring-[#18100a] first:ms-0"
+                />
+              ))}
+            </span>
+            <span>{teamHeading}</span>
+          </div>
         )}
       </div>
 
