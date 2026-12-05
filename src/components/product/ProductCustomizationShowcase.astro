@@ -1,0 +1,109 @@
+---
+import { productCustomizationCopy } from './productCustomizationCopy';
+interface Props { lang: string }
+const { lang } = Astro.props;
+const copy = productCustomizationCopy[lang] ?? productCustomizationCopy.en;
+const images = ['eyewear-design-from-idea','eyewear-frame-construction','eyewear-acetate-materials','eyewear-metal-colors-finishes','eyewear-temple-core-wires','eyewear-carbon-fiber-frames','eyewear-tr90-design','eyewear-lens-options','eyewear-project-requirements'];
+const controls: Record<string, [string, string]> = { en:['Pause animation','Resume animation'], zh:['暂停滚动','继续滚动'], it:['Pausa animazione','Riprendi animazione'], es:['Pausar animación','Reanudar animación'], fr:['Mettre en pause','Reprendre'], de:['Animation anhalten','Animation fortsetzen'], pt:['Pausar animação','Retomar animação'], ru:['Приостановить','Продолжить'], ja:['スクロールを停止','スクロールを再開'], tr:['Animasyonu duraklat','Animasyonu sürdür'], ar:['إيقاف الحركة','استئناف الحركة'], ko:['움직임 일시 정지','움직임 재개'], hi:['एनीमेशन रोकें','एनीमेशन फिर चलाएं'], vi:['Tạm dừng chuyển động','Tiếp tục chuyển động'], jv:['Ngaso animasi','Terusake animasi'], ms:['Jeda animasi','Sambung animasi'], tg:['Таваққуф','Идома додан'] };
+const [pause, resume] = controls[lang] ?? controls.en;
+const href = lang === 'en' ? '/customization/' : `/${lang}/customization/`;
+---
+<section class="custom-showcase" aria-labelledby="custom-showcase-title">
+  <div class="custom-showcase-inner">
+    <div class="custom-showcase-head">
+      <div>
+        <p class="custom-showcase-eyebrow">{copy.eyebrow}</p>
+        <h2 id="custom-showcase-title">{copy.title}</h2>
+        <p class="custom-showcase-intro">{copy.intro}</p>
+      </div>
+      <a class="custom-showcase-link" href={href}>{copy.link}<span aria-hidden="true"> ↗</span></a>
+    </div>
+    <div class="custom-showcase-viewport" tabindex="0" aria-label={copy.title}>
+      <div class="custom-showcase-marquee">
+        {[0, 1].map((duplicate) => <div class="custom-showcase-group" aria-hidden={duplicate ? 'true' : undefined}>
+          {images.map((image, i) => <article class="custom-showcase-card" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+            <div class="custom-showcase-image"><img src={`/media/customization/products-components/${image}.webp`} alt="" draggable="false" width="800" height="533" loading="lazy" decoding="async" /></div>
+            <div class="custom-showcase-caption"><span aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><h3>{copy.items[i]}</h3></div>
+          </article>)}
+        </div>)}
+      </div>
+    </div>
+    <div class="custom-showcase-foot">
+      <p>{copy.example}</p>
+      <button class="custom-showcase-pause" type="button" data-custom-pause data-pause={pause} data-resume={resume} aria-pressed="false">{pause}</button>
+    </div>
+  </div>
+</section>
+<style>
+  .custom-showcase { background:#f7f3ed; padding:3.5rem 0; color:#1c1917; }
+  .custom-showcase-inner { container-type:inline-size; width:95%; max-width:1860px; margin-inline:auto; padding-inline:1rem; }
+  .custom-showcase-head { display:flex; align-items:end; justify-content:space-between; gap:1.5rem; margin-bottom:1.5rem; }
+  .custom-showcase-eyebrow { color:#6b5340; font-size:13px; font-weight:700; letter-spacing:.08em; margin:0 0 .5rem; }
+  .custom-showcase h2 { font-size:clamp(1.65rem, 2.3vw, 2.3rem); line-height:1.2; font-weight:700; margin:0; }
+  .custom-showcase-intro { color:#57534e; max-width:46rem; margin:.65rem 0 0; line-height:1.5; font-size:1rem; }
+  .custom-showcase-link { color:#3b2f26; font-weight:700; text-decoration:underline; text-underline-offset:.25em; flex-shrink:0; }
+  .custom-showcase-viewport { overflow-x:auto; direction:ltr; scrollbar-width:none; -ms-overflow-style:none; touch-action:pan-y; cursor:grab; }
+  .custom-showcase-viewport[data-dragging] { cursor:grabbing; }
+  .custom-showcase-viewport::-webkit-scrollbar { display:none; }
+  .custom-showcase-marquee { display:flex; width:max-content; animation:custom-marquee 65s linear infinite; }
+  .custom-showcase-group { display:flex; gap:1rem; padding-right:1rem; }
+  .custom-showcase-card { width:calc((100cqw - 6rem)/5); min-width:0; }
+  .custom-showcase-viewport:focus-visible .custom-showcase-marquee, .custom-showcase-viewport[data-dragging] .custom-showcase-marquee, .custom-showcase[data-paused] .custom-showcase-marquee { animation-play-state:paused; }
+  @keyframes custom-marquee { to { transform:translateX(-50%); } }
+  .custom-showcase-image { aspect-ratio: 3/2; overflow:hidden; border-radius:.75rem; }
+  .custom-showcase-image img { width:100%; height:100%; object-fit:contain; display:block; }
+  .custom-showcase-caption { display:flex; gap:.65rem; align-items:center; justify-content:center; text-align:center; min-height:3.5rem; padding-top:.75rem; }
+  .custom-showcase-caption span { color:#6b5340; font-size:13px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .custom-showcase-caption h3 { font-size:1rem; line-height:1.35; font-weight:700; margin:0; }
+  .custom-showcase-foot { display:flex; justify-content:space-between; gap:1rem; align-items:center; margin-top:1rem; }
+  .custom-showcase-foot p { margin:0; color:#57534e; font-size:13px; line-height:1.5; }
+  .custom-showcase-pause { flex-shrink:0; padding:.5rem .8rem; border:1px solid #a8a29e; border-radius:999px; color:#3b2f26; font-size:13px; font-weight:600; background:transparent; cursor:pointer; }
+  .custom-showcase-pause:focus-visible { outline:2px solid #3b2f26; outline-offset:2px; }
+  .custom-showcase-pause:active { background:#eae4da; }
+  @media (prefers-reduced-motion:reduce) { .custom-showcase-viewport { touch-action:auto; } .custom-showcase-marquee { animation:none; } .custom-showcase-group[aria-hidden='true'] { display:none; } .custom-showcase-pause { display:none; } }
+  @media (min-width:1024px) { .custom-showcase-inner { width:92%; padding-inline:1rem 2.5rem; } }
+  @media (min-width:1536px) { .custom-showcase-inner { width:87%; padding-inline:1rem; } }
+  @media (min-width:1024px) and (max-width:1279px) { .custom-showcase-card { width:calc((100cqw - 5rem)/4); } }
+  @media (max-width:767px) { .custom-showcase { padding:2.75rem 0; } .custom-showcase-head { align-items:start; flex-direction:column; gap:1rem; } .custom-showcase-card { width:calc(62cqw - 1.25rem); } }
+  @media (min-width:768px) and (max-width:1023px) { .custom-showcase-card { width:calc((100cqw - 4rem)/3); } }
+</style>
+<script>
+  let drag: { viewport: HTMLElement; pointer: number; lastX: number; moved: number; animation: Animation; groupWidth: number } | undefined;
+  const cycle = 65000;
+  document.addEventListener('pointerdown', (event) => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || event.button !== 0) return;
+    const viewport = (event.target as Element).closest<HTMLElement>('.custom-showcase-viewport');
+    const marquee = viewport?.querySelector<HTMLElement>('.custom-showcase-marquee');
+    const group = marquee?.querySelector<HTMLElement>('.custom-showcase-group');
+    const animation = marquee?.getAnimations()[0];
+    if (!viewport || !group || !animation || !group.offsetWidth) return;
+    viewport.setPointerCapture(event.pointerId);
+    viewport.setAttribute('data-dragging', '');
+    drag = { viewport, pointer: event.pointerId, lastX: event.clientX, moved: 0, animation, groupWidth: group.offsetWidth };
+  });
+  document.addEventListener('pointermove', (event) => {
+    if (!drag || drag.pointer !== event.pointerId) return;
+    const delta = event.clientX - drag.lastX;
+    if (!delta) return;
+    drag.moved += delta;
+    drag.lastX = event.clientX;
+    const time = Number(drag.animation.currentTime) || 0;
+    drag.animation.currentTime = ((time - delta / drag.groupWidth * cycle) % cycle + cycle) % cycle + cycle * 10000;
+  });
+  const finishDrag = (event: PointerEvent) => {
+    if (!drag || drag.pointer !== event.pointerId) return;
+    if (Math.abs(drag.moved) > 3) drag.animation.playbackRate = drag.moved > 0 ? -1 : 1;
+    drag.viewport.removeAttribute('data-dragging');
+    drag = undefined;
+  };
+  document.addEventListener('pointerup', finishDrag);
+  document.addEventListener('pointercancel', finishDrag);
+  document.addEventListener('click', (event) => {
+    const button = (event.target as Element).closest<HTMLButtonElement>('[data-custom-pause]');
+    const section = button?.closest<HTMLElement>('.custom-showcase');
+    if (!button || !section) return;
+    const paused = section.toggleAttribute('data-paused');
+    button.setAttribute('aria-pressed', String(paused));
+    button.textContent = paused ? button.dataset.resume ?? '' : button.dataset.pause ?? '';
+  });
+</script>

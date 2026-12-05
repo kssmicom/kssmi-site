@@ -14,6 +14,7 @@ import ProductHighlights from './S04_ProductHighlights.astro';
 import AcetateVideoShow from './components-product-acetate-video-show.astro';
 import FrameConstructionVideoShow from './components-product-Frame-construction-video-show.astro';
 import Certifications from './S05_Certifications.astro';
+import ProductCustomizationShowcase from './ProductCustomizationShowcase.astro';
 import PartnerBenefits from './S06_PartnerBenefits.astro';
 import OrderProduction from './S07_OrderProduction.astro';
 import InquirySection from './S08_InquirySection.astro';
@@ -319,6 +320,7 @@ const evidenceKind = isAcetateEvidence ? 'acetate' : 'metal';
       {evidenceKind === 'metal' && <FrameConstructionVideoShow slot="evidence" lang={lang} />}
     </ProductHighlights>
 
+    <ProductCustomizationShowcase lang={lang} />
     <Certifications lang={lang} />
     <PartnerBenefits lang={lang} />
     <OrderProduction lang={lang} itemNo={itemNo} />
