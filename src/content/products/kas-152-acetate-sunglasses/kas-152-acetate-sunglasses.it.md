@@ -53,7 +53,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Produttore OEM di occhiali da sole tondi in acetato su misura | KAS-152"
-seoDescription: "Adatta questo design tondo vintage in acetato Mazzucchelli alla produzione di occhiali da sole private label con supporto OEM/ODM. Ordine minimo: 300 paia/modello."
+seoDescription: "Personalizza per il tuo marchio questo design di occhiali da sole rotondi in acetato d’ispirazione vintage, oppure porta la tua idea a Kssmi, il tuo produttore di occhiali."
 seoKeywords: "produttore di occhiali da sole su misura, occhiali da sole tondi in acetato su misura OEM, produttore di occhiali da sole in acetato Mazzucchelli, produttore di occhiali da sole private label, fabbrica di occhiali da sole tondi vintage, adattamento del design di occhiali da sole in acetato, sviluppo di occhiali da sole ODM"
 ---
 

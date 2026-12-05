@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Hersteller maßgefertigter geometrischer Acetat-Sonnenbrillen | KAS-146"
-seoDescription: "Markante geometrische Sonnenbrillen aus Mazzucchelli-Acetat mit OEM/ODM-Designanpassung für Eigenmarkenfertigung. Mindestmenge: 300 Paar/Modell."
+seoDescription: "Markante geometrische Sonnenbrille aus Acetat mit kräftiger, kantiger Form. Kssmi kann das Design per OEM- oder ODM-Fertigung für Ihre Marke anpassen."
 seoKeywords: "hersteller maßgefertigter sonnenbrillen, hersteller von acetat-sonnenbrillen, hersteller von eigenmarken-sonnenbrillen, geometrische acetat-sonnenbrillen oem, fabrik für mazzucchelli-acetat-sonnenbrillen, odm-designanpassung für sonnenbrillen, hersteller markanter acetat-sonnenbrillen"
 ---
 

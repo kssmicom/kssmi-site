@@ -155,7 +155,7 @@ export default {
       oem: "위탁생산",
       odm: "디자인 제조",
       systemGenerated: "시스템 생성",
-      securedBy: "Kssmi 품질 관리로 보호됨",
+      securedBy: "Kssmi 품질 관리팀이 품질을 보장합니다",
       // Product Highlights Section
       highlightsLabel: "제품 하이라이트",
       highlightsTitle: "특징 및 응용",
@@ -177,7 +177,7 @@ export default {
       secure256: "안전한 제출 · 구매 의무 없음",
       ndasAvailable: "NDA 체결 가능 · 영업일 기준 1일 이내 1차 답변",
       contactDirectly: "또는 직접 연락주세요:",
-      relatedSeries: "관련 시리즈",
+      relatedSeries: "관련 제품",
       viewAllCollections: "모든 컬렉션 보기",
       allProducts: "모든 상품",
       productsInCategory: "이 카테고리의 제품수",

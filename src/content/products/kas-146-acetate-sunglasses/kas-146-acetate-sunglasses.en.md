@@ -29,7 +29,7 @@ gallery:
 customizable: true
 featured: true
 seoTitle: "Custom Geometric Acetate Sunglasses Manufacturer | KAS-146"
-seoDescription: "Bold geometric sunglasses in Mazzucchelli acetate, with OEM/ODM design adaptation for private-label production. Minimum order: 300 pairs/model."
+seoDescription: "Bold geometric acetate sunglasses with a thick, angular silhouette. Kssmi can customize this design for your brand through OEM or ODM manufacturing."
 seoKeywords: "custom sunglasses manufacturer, acetate sunglasses manufacturer, private label sunglasses manufacturer, geometric acetate sunglasses oem, mazzucchelli acetate sunglasses factory, odm sunglasses design adaptation, bold acetate sunglasses manufacturer"
 ---
 

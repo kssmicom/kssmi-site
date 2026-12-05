@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Özel Geometrik Asetat Güneş Gözlüğü Üreticisi | KAS-146"
-seoDescription: "Mazzucchelli asetattan cesur geometrik güneş gözlükleri; özel marka üretimi için OEM/ODM tasarım uyarlaması. Minimum sipariş: 300 çift/model."
+seoDescription: "Kalın ve köşeli hatlara sahip, iddialı geometrik asetat güneş gözlüğü. Kssmi bu tasarımı OEM veya ODM üretimiyle markanıza göre özelleştirebilir."
 seoKeywords: "özel güneş gözlüğü üreticisi, asetat güneş gözlüğü üreticisi, özel marka güneş gözlüğü üreticisi, geometrik asetat güneş gözlüğü oem, mazzucchelli asetat güneş gözlüğü fabrikası, odm güneş gözlüğü tasarım uyarlaması, cesur tasarımlı asetat güneş gözlüğü üreticisi"
 ---
 

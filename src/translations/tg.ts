@@ -155,7 +155,7 @@ export default {
       oem: "Истехсолоти Шартномавӣ",
       odm: "Тарроҳӣ ва Истехсолот",
       systemGenerated: "Аз Ҷониби Система Тавлид Шудааст",
-      securedBy: "Бо Назорати Сифати Kssmi Таъмин Карда Шудааст",
+      securedBy: "Аз ҷониби гурӯҳи назорати сифати Kssmi таъмин шудааст",
       // Product Highlights Section
       highlightsLabel: "Хусусиятҳои Асосӣ",
       highlightsTitle: "Зухумот ва Коркард",
@@ -177,7 +177,7 @@ export default {
       secure256: "Ирсоли бехатар · Бе уҳдадории харид",
       ndasAvailable: "NDA дастрас · Ҷавоби аввал дар давоми як рӯзи корӣ",
       contactDirectly: "Ё мустақиман бо мо тамос гиред:",
-      relatedSeries: "Силсилаҳои Алоқаманд",
+      relatedSeries: "Маҳсулоти марбут",
       viewAllCollections: "Дидани Ҳамаи Коллексияҳо",
       allProducts: "Ҳамаи Маҳсулот",
       productsInCategory: "маҳсулот дар ин категория",

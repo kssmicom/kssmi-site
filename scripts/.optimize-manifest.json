@@ -62745,6 +62745,356 @@
     "size": 2482,
     "date": "2026-12-03T15:47:15.695Z"
   },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-1-400.webp": {
+    "sourceHash": "a2b10b5bcc7e1d24dd6d83b833b72a91aca0bfb20c99a88838f17c5e9e454e19",
+    "outputHash": "85b23dec2cdffc5f6b0566fdd652a24d0070859fad78059e500ebd1f6705b728",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5398,
+    "date": "2026-12-03T23:21:25.938Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-1-240w.webp": {
+    "sourceHash": "a2b10b5bcc7e1d24dd6d83b833b72a91aca0bfb20c99a88838f17c5e9e454e19",
+    "outputHash": "d182ddffc6f9fbf7f873c676c9f89fb5bdb48f51c7c287fdfaa27524d256cef0",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3392,
+    "date": "2026-12-03T23:21:25.946Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-10-400.webp": {
+    "sourceHash": "b688cfffddab45c492e8b48559be23c28ffcee15592d86d4be20477d90458025",
+    "outputHash": "287989b0c9b7f975a3b3ffa381a1c72ea2022aa50cb80418e425b4e66de400ee",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3292,
+    "date": "2026-12-03T23:21:25.952Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-10-240w.webp": {
+    "sourceHash": "b688cfffddab45c492e8b48559be23c28ffcee15592d86d4be20477d90458025",
+    "outputHash": "803341d5dcdc94651283760320fc6e920a37b42bc35c90ab820e5367f10d5758",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2180,
+    "date": "2026-12-03T23:21:25.957Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-11-400.webp": {
+    "sourceHash": "a60298322484a7bb4ec678f8b4e193edd8e80cb8cb13a60a51722113173cedf5",
+    "outputHash": "cccfbf73e2e79df60e69505700864a0807185665543e69dfd5cb2e42d13479a3",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4180,
+    "date": "2026-12-03T23:21:25.965Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-11-240w.webp": {
+    "sourceHash": "a60298322484a7bb4ec678f8b4e193edd8e80cb8cb13a60a51722113173cedf5",
+    "outputHash": "b11ac0914888aa370ddfb27280a44f1d3211b828c962d4bc384b138c2dfe3c51",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2522,
+    "date": "2026-12-03T23:21:25.971Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-12-400.webp": {
+    "sourceHash": "cbc659bd084df22da81610c89f75b11e5719f8ada7521cdc67b012148e54e404",
+    "outputHash": "270c75ee07df6d7657bc8d95320d82545ecc47d894897ce01a7942fd3f7af6cc",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3434,
+    "date": "2026-12-03T23:21:25.979Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-12-240w.webp": {
+    "sourceHash": "cbc659bd084df22da81610c89f75b11e5719f8ada7521cdc67b012148e54e404",
+    "outputHash": "73c71e6c0de5bb30b67b8a5caa3d5a5da07d1198b88d55d91251b6d79a47c83f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2154,
+    "date": "2026-12-03T23:21:25.984Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-13-400.webp": {
+    "sourceHash": "6cccdef40b83c8e953d32a25ae09ab0cb02f37534eba6a67ef0a0c7aa191ff1c",
+    "outputHash": "fbc25e5e34947e06e3cfeab618e705c69ff3a9111480d95d53a72e44c5fd1219",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2538,
+    "date": "2026-12-03T23:21:25.991Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-13-240w.webp": {
+    "sourceHash": "6cccdef40b83c8e953d32a25ae09ab0cb02f37534eba6a67ef0a0c7aa191ff1c",
+    "outputHash": "588a4db4553514fd179a7eb39d07aa7faf5f8e0b1645d0afb91d229df8af0de2",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1624,
+    "date": "2026-12-03T23:21:25.997Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-14-400.webp": {
+    "sourceHash": "18484e6ef58e0dfa2824565372d6825ba546d9a9dc598da4dd7107873fc92bd0",
+    "outputHash": "49fe7ef21c65111d2d29b0cd2261b64df56d5b89558117e2f70ede50ab5e6786",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5750,
+    "date": "2026-12-03T23:21:26.006Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-14-240w.webp": {
+    "sourceHash": "18484e6ef58e0dfa2824565372d6825ba546d9a9dc598da4dd7107873fc92bd0",
+    "outputHash": "f4eb0ed3bcf403af2288a821b241d7ed76bda7231b07e12ca41aa7b313a6702f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3506,
+    "date": "2026-12-03T23:21:26.014Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-15-400.webp": {
+    "sourceHash": "cfdc4dd4d6bc5b5f238f9b29e54b08d903967ac81638bcaa5450b22815bf2cba",
+    "outputHash": "59ee4918cbd6c6d397986b5fe0cd7ccd303f69e3f4c6c8f3268dcacae4199c21",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3476,
+    "date": "2026-12-03T23:21:26.021Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-15-240w.webp": {
+    "sourceHash": "cfdc4dd4d6bc5b5f238f9b29e54b08d903967ac81638bcaa5450b22815bf2cba",
+    "outputHash": "cc78f66ac58a8188af77f6e372b77e039152d4ba92bdc02dc1c7a648b4d26eed",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2274,
+    "date": "2026-12-03T23:21:26.026Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-16-400.webp": {
+    "sourceHash": "698143030470dd9ea27a9f67a83e6d24e25b8925701e808b5c8c3efd0bb4601d",
+    "outputHash": "e3dbaa7bdba2494b45d2a379bd981e8a74e4604fe77b9301b0602c18241f95de",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4106,
+    "date": "2026-12-03T23:21:26.034Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-16-240w.webp": {
+    "sourceHash": "698143030470dd9ea27a9f67a83e6d24e25b8925701e808b5c8c3efd0bb4601d",
+    "outputHash": "b55b6b3b6a867449d2f839bdf1b890ae63f028e0c9970d5cae2c304bfad6a02e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2520,
+    "date": "2026-12-03T23:21:26.041Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-17-400.webp": {
+    "sourceHash": "1550811aba60705f7bf773e0f865a1b26ef2e0bb49d7b5d7391007167d672d61",
+    "outputHash": "5c8bfc33cce49cb0864ce634f0c21dbd106ce2df1bb138442b7a25f30ad3fc6f",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3210,
+    "date": "2026-12-03T23:21:26.048Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-17-240w.webp": {
+    "sourceHash": "1550811aba60705f7bf773e0f865a1b26ef2e0bb49d7b5d7391007167d672d61",
+    "outputHash": "19c527b1460d75c9d0194da22565e72ad2c726455df781a28dbe4729a0f81467",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1864,
+    "date": "2026-12-03T23:21:26.054Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-18-400.webp": {
+    "sourceHash": "ea6d95492ec7a73a795b75983cda0b3795a5da9927122efee99bf18d7c39a5c3",
+    "outputHash": "93da2f98e6d01f44c00212155cb4e515f05b999ac2918fc1adf085afd13d3f5b",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2172,
+    "date": "2026-12-03T23:21:26.061Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-18-240w.webp": {
+    "sourceHash": "ea6d95492ec7a73a795b75983cda0b3795a5da9927122efee99bf18d7c39a5c3",
+    "outputHash": "289708678cc9104565ab46f337b764d7c3bc11ce03069ba73fab9ac575dde699",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1352,
+    "date": "2026-12-03T23:21:26.066Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-19-400.webp": {
+    "sourceHash": "793e7fe279a4f52df670b16862abf15824a0f850f03ebf4506873a767df79dd0",
+    "outputHash": "75a6d8af29e7061e0ac2371cea8096b5210b50589508b120c1a1c2ba5924c111",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 6722,
+    "date": "2026-12-03T23:21:26.076Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-19-240w.webp": {
+    "sourceHash": "793e7fe279a4f52df670b16862abf15824a0f850f03ebf4506873a767df79dd0",
+    "outputHash": "52efb988ece8259ebe79ed91f473a1a523d5666039b1cb8bb120eadc03c5b68a",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4054,
+    "date": "2026-12-03T23:21:26.085Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-2-400.webp": {
+    "sourceHash": "83b187a325fae249d00fd4213885a119f7f870847ea5a04f57a9922497940769",
+    "outputHash": "47efc3a458da716b7ea996bfe4640cda9350914a3ede36850fd89bc0054fe497",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5042,
+    "date": "2026-12-03T23:21:26.093Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-2-240w.webp": {
+    "sourceHash": "83b187a325fae249d00fd4213885a119f7f870847ea5a04f57a9922497940769",
+    "outputHash": "41f6d98c40ea10ba215629d866a2496d0f78cfa704893237e1b9ca0f338b292f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3188,
+    "date": "2026-12-03T23:21:26.100Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-20-400.webp": {
+    "sourceHash": "ba668e9166ffd49bb9b4874c9897e8e772d3629a1ed3e1595a19886e4d2f71c0",
+    "outputHash": "8b464853850e7b85826c4a0954fccc325b5cf7f7097dd2e09a2bfbf87c0dea1d",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4164,
+    "date": "2026-12-03T23:21:26.107Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-20-240w.webp": {
+    "sourceHash": "ba668e9166ffd49bb9b4874c9897e8e772d3629a1ed3e1595a19886e4d2f71c0",
+    "outputHash": "9d9bb03ff334ae86851e0a05a09f666d34373616506bc77e321f7e91915a1c5f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2580,
+    "date": "2026-12-03T23:21:26.113Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-21-400.webp": {
+    "sourceHash": "698373b3d24fbf9d5408a763b3f0dde2f7f819d21657ba5c4cef87d92082bf2f",
+    "outputHash": "f1ba8840bf134f2d745bdde2bb36c59c582471b0ef2e1b945bac27b27e47fe1d",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4998,
+    "date": "2026-12-03T23:21:26.121Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-21-240w.webp": {
+    "sourceHash": "698373b3d24fbf9d5408a763b3f0dde2f7f819d21657ba5c4cef87d92082bf2f",
+    "outputHash": "cf8d07beab44adac81490b43012768604634b19537591a599935da773520e7d6",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3278,
+    "date": "2026-12-03T23:21:26.128Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-22-400.webp": {
+    "sourceHash": "c1450e7b7e008b64edebf2998ca537b1c74d6b25093ac5384bf53e353779e404",
+    "outputHash": "6c24544140fc9a4ba57d1dbf5bc1a3d19ba019bb12ca28b41474b3d1ebdbbcf5",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4140,
+    "date": "2026-12-03T23:21:26.135Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-22-240w.webp": {
+    "sourceHash": "c1450e7b7e008b64edebf2998ca537b1c74d6b25093ac5384bf53e353779e404",
+    "outputHash": "a1b5bf986a57360db717ed3ebc70ff7b8c4842ae08b2414add3f745036cff990",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2634,
+    "date": "2026-12-03T23:21:26.141Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-23-400.webp": {
+    "sourceHash": "4c330f7719cb4fdaae5f7c513ed782d92b9f098e55b60170795e5fa273ad1d65",
+    "outputHash": "92d2f1740f8349759b9cc060c8c175a5a297639ba300444c0b2b9d08f5a4dda4",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3160,
+    "date": "2026-12-03T23:21:26.148Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-23-240w.webp": {
+    "sourceHash": "4c330f7719cb4fdaae5f7c513ed782d92b9f098e55b60170795e5fa273ad1d65",
+    "outputHash": "9b7474ff7d04ffbda510cce999172a66d4f5f2500bf3707f0eaf7f26ab609522",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2002,
+    "date": "2026-12-03T23:21:26.153Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-24-400.webp": {
+    "sourceHash": "4c95e8874dd7bf3258f3885351fcdf593fe9ab5bfff1f7194e0f3414853946c9",
+    "outputHash": "03bfb019047f35f9039194db67eac19744b51709f476c7a747af45ed9891b8a9",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 7474,
+    "date": "2026-12-03T23:21:26.163Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-24-240w.webp": {
+    "sourceHash": "4c95e8874dd7bf3258f3885351fcdf593fe9ab5bfff1f7194e0f3414853946c9",
+    "outputHash": "2372831ed2db6bc04fd88e84bd34ff80308414aea58339e0a911a61b0b582139",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4728,
+    "date": "2026-12-03T23:21:26.172Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-25-400.webp": {
+    "sourceHash": "0fc864b0a9907c72f94498f1481dce8b25fdd905cfe192fea435209b98f8b981",
+    "outputHash": "e82042456540777b26ead605d7d63b9325e2064c9d24bd2169531923d7bfbe49",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4424,
+    "date": "2026-12-03T23:21:26.178Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-25-240w.webp": {
+    "sourceHash": "0fc864b0a9907c72f94498f1481dce8b25fdd905cfe192fea435209b98f8b981",
+    "outputHash": "9427640f9452deb9bdc7c352f3c26af7224a46b63a25888824e12edd1967cd7d",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2764,
+    "date": "2026-12-03T23:21:26.184Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-3-400.webp": {
+    "sourceHash": "6b1f1f52956f99d6aae9ea5aea929410b8c855a4b1e2e471eafc50825b1f3247",
+    "outputHash": "b419afb572f09b5f81efae584f0143c6933d51587af329124d277281a4768e55",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4372,
+    "date": "2026-12-03T23:21:26.191Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-3-240w.webp": {
+    "sourceHash": "6b1f1f52956f99d6aae9ea5aea929410b8c855a4b1e2e471eafc50825b1f3247",
+    "outputHash": "9b559f32b58181a7952163527bcb69a4267d37d5bfba250bb9c8189289a810fc",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2774,
+    "date": "2026-12-03T23:21:26.197Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-4-400.webp": {
+    "sourceHash": "f4d75e0e416c0c956e1fd6ae54b9a5016c59487dd9855a5fcf117a5a11964779",
+    "outputHash": "415871edef6151296894bdf5220b746c01758ed23df5f07479bb99de01f559c7",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 8134,
+    "date": "2026-12-03T23:21:26.208Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-4-240w.webp": {
+    "sourceHash": "f4d75e0e416c0c956e1fd6ae54b9a5016c59487dd9855a5fcf117a5a11964779",
+    "outputHash": "dd9457e8d8c31a3c84333689fd4fb49602729dd3bc950d864c26be581e27ee07",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4984,
+    "date": "2026-12-03T23:21:26.217Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-5-400.webp": {
+    "sourceHash": "d1b02ad4901347452650ad7c68e0f17d9aeeae15318b6fc9fcbf369a8105b476",
+    "outputHash": "2ec88548a3cd4ab615e470db236e3dfb1888047edc2b4662413c4680d12d1a2d",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5558,
+    "date": "2026-12-03T23:21:26.224Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-5-240w.webp": {
+    "sourceHash": "d1b02ad4901347452650ad7c68e0f17d9aeeae15318b6fc9fcbf369a8105b476",
+    "outputHash": "c32494d944f3cd4911c8bcaf40b8824acb65137acb70ce639c662d586700984a",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3488,
+    "date": "2026-12-03T23:21:26.231Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-6-400.webp": {
+    "sourceHash": "d28128d03ae15147426a95560976febe0b1d3066fa9deed966a30cd6bbc6ba23",
+    "outputHash": "cc3bc1e2073630cf1b26e52fd96f2757ec3b8745f89a7a098f7312cfe064d8bb",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3232,
+    "date": "2026-12-03T23:21:26.238Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-6-240w.webp": {
+    "sourceHash": "d28128d03ae15147426a95560976febe0b1d3066fa9deed966a30cd6bbc6ba23",
+    "outputHash": "bffd19c2c4a2c848c3433c17046fece84fac440855e5976b0587a176537854a7",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2060,
+    "date": "2026-12-03T23:21:26.244Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-7-400.webp": {
+    "sourceHash": "c97cb3edf3bd0ffbbca68603c277c304e839051c81ddd6e157ea34490871b1da",
+    "outputHash": "dc2808ace4e3ce4d4e5e31591ab1dfa21972f9a86e9c1f3ce9351c9806d22cca",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3458,
+    "date": "2026-12-03T23:21:26.250Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-7-240w.webp": {
+    "sourceHash": "c97cb3edf3bd0ffbbca68603c277c304e839051c81ddd6e157ea34490871b1da",
+    "outputHash": "d531205c8f711d5aeccfc9259491eabe48b90ee6618e9e44130ff30808b07d76",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2264,
+    "date": "2026-12-03T23:21:26.256Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-8-400.webp": {
+    "sourceHash": "91309b4515bb093261c5a52b8311bd2e5a8a8ec933f1a7798ab02e893adc64f3",
+    "outputHash": "449dfc5fe6ed60e2a554e86402424dfd5011901cff6025e849cf9650268908e3",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2542,
+    "date": "2026-12-03T23:21:26.263Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-8-240w.webp": {
+    "sourceHash": "91309b4515bb093261c5a52b8311bd2e5a8a8ec933f1a7798ab02e893adc64f3",
+    "outputHash": "23ca5804102a607054fee4e9c690f416b80e83f725c8318a0d6d24eb895761bc",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1660,
+    "date": "2026-12-03T23:21:26.268Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-9-400.webp": {
+    "sourceHash": "c236e08fdb213976a33e9f591a919d155fa0a137889e72f77b7b628b11d0a85f",
+    "outputHash": "75525bc1134b9010c6c245336b776882c694122f2f1ff1b1150d0331a9dd89cf",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5000,
+    "date": "2026-12-03T23:21:26.276Z"
+  },
+  "media/products/kas-151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-151-9-240w.webp": {
+    "sourceHash": "c236e08fdb213976a33e9f591a919d155fa0a137889e72f77b7b628b11d0a85f",
+    "outputHash": "3c691cd623a4e0e2d06c8122de4199f919c988cffa56fba21275f3f1068064e3",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3188,
+    "date": "2026-12-03T23:21:26.283Z"
+  },
   "media/products/kas-152-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-152-1-400.webp": {
     "sourceHash": "7395193b2dfa94727072922bbf42aa853e8c6eddd2326ea7c46dc1eb4bcc2497",
     "outputHash": "cd4d443f98d7abc7138c029c0dc0e04ca88c27d7f87575a545174e73a55ce354",
@@ -63094,6 +63444,174 @@
     "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
     "size": 4428,
     "date": "2026-12-04T00:40:43.699Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-1-400.webp": {
+    "sourceHash": "c0fa37d58f60a29c8de081c032186f631932c51d3a1d4c1834943debfab92d79",
+    "outputHash": "682811df77ca8800c52f33ff2f81fe6501d79f49ca322e5bb308c3b2c4d4b37d",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4902,
+    "date": "2026-12-04T10:36:34.954Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-1-240w.webp": {
+    "sourceHash": "c0fa37d58f60a29c8de081c032186f631932c51d3a1d4c1834943debfab92d79",
+    "outputHash": "9c10269d50f69536db947ed08c2a6e5961b13431222377fc2c55e4f748c4107a",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3084,
+    "date": "2026-12-04T10:36:34.961Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-10-400.webp": {
+    "sourceHash": "8320299c69627b720d423174cb6d65dab05b15194ccb65d3713293a21cd05556",
+    "outputHash": "fbd4c66acbd60cbc2b8bd8cc3d71bf4d75951a4ed76114581d0451799ecc2a6c",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3964,
+    "date": "2026-12-04T10:36:34.966Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-10-240w.webp": {
+    "sourceHash": "8320299c69627b720d423174cb6d65dab05b15194ccb65d3713293a21cd05556",
+    "outputHash": "3dc7117f1cd73312b3b36826ab66616d0d3e968855698ebc85d02e5928731de7",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2492,
+    "date": "2026-12-04T10:36:34.971Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-11-400.webp": {
+    "sourceHash": "3e95e45aaa8c98ec08eac8845f99b158c7c4ca82342de6d7afb7a0d8e5138f15",
+    "outputHash": "ff264ed6696e10ecc240161d10f8f1ca65eac958a8450281fcfedfb1edb81f6f",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5802,
+    "date": "2026-12-04T10:36:34.977Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-11-240w.webp": {
+    "sourceHash": "3e95e45aaa8c98ec08eac8845f99b158c7c4ca82342de6d7afb7a0d8e5138f15",
+    "outputHash": "0708dc0e2136de42bc994137895f31294c6f9d2926ff6ac34a8c2a4c85480285",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3630,
+    "date": "2026-12-04T10:36:34.982Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-12-400.webp": {
+    "sourceHash": "dda37388e6874b21d3dbcd0c613940a1eb9e14a69ee96858434ba877c969396c",
+    "outputHash": "a89a3374e7b94077b70baa9b26a400a23705143727056f9ca83ab9940fd455d1",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3064,
+    "date": "2026-12-04T10:36:34.992Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-12-240w.webp": {
+    "sourceHash": "dda37388e6874b21d3dbcd0c613940a1eb9e14a69ee96858434ba877c969396c",
+    "outputHash": "c6ecad99d97d43c9339d5c4b8d16ead9868e3c8bfe5afcf47ba6fd1472aa7888",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2078,
+    "date": "2026-12-04T10:36:34.999Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-2-400.webp": {
+    "sourceHash": "a48002c0cfd8f0979e3525583106cfaaf380da36331e00134d64bf03678ff458",
+    "outputHash": "7b71de1d37309633195a84a38be82a13b4b170dad2a4b935c97b458a9b2c9d13",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5212,
+    "date": "2026-12-04T10:36:35.004Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-2-240w.webp": {
+    "sourceHash": "a48002c0cfd8f0979e3525583106cfaaf380da36331e00134d64bf03678ff458",
+    "outputHash": "56856e9d24895d348c926cd2b5e5727bc51d6b772bbbabeeacdaf395f9393719",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3174,
+    "date": "2026-12-04T10:36:35.009Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-3-400.webp": {
+    "sourceHash": "a099b0aea80807aa6b7cbd52bf26b3bb0df4c8be5189823ff726bac1e3b69482",
+    "outputHash": "de38d9fa7af454fc92f87e0859d440a24c58b6ef4f63e2f50dc58233d3a73803",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 7522,
+    "date": "2026-12-04T10:36:35.015Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-3-240w.webp": {
+    "sourceHash": "a099b0aea80807aa6b7cbd52bf26b3bb0df4c8be5189823ff726bac1e3b69482",
+    "outputHash": "26ccf772d3a14dc8895cec964e90727a13e556bb37902cda53fd77313ac38693",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4706,
+    "date": "2026-12-04T10:36:35.020Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-4-400.webp": {
+    "sourceHash": "a3a2acaa8dc7d0e959edf8cbef8869e677a6041aaf4df343ffca5e87e255efd7",
+    "outputHash": "faab2219ff107e171365630afcacfdf9c6dcbc084c2e2d4c42ead6dbf2326847",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4346,
+    "date": "2026-12-04T10:36:35.028Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-4-240w.webp": {
+    "sourceHash": "a3a2acaa8dc7d0e959edf8cbef8869e677a6041aaf4df343ffca5e87e255efd7",
+    "outputHash": "4aecf1445e076c0e03c6d164ffe50e4c04a82db800b0d0e6fc691a6da548dc35",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2836,
+    "date": "2026-12-04T10:36:35.035Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-5-400.webp": {
+    "sourceHash": "db80874e39567c05797cd3098fc2f8c5a23e38ae85768249e92b29ae87c00359",
+    "outputHash": "f9f70b881dae4047fbac6085f137533010963c7636481b130d29d8279b68a69e",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3434,
+    "date": "2026-12-04T10:36:35.040Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-5-240w.webp": {
+    "sourceHash": "db80874e39567c05797cd3098fc2f8c5a23e38ae85768249e92b29ae87c00359",
+    "outputHash": "b8494388e2fe324b03ff6af84e461d59bcb32ab8d0056e94c9cde8f7d5fda1c7",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2224,
+    "date": "2026-12-04T10:36:35.045Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-6-400.webp": {
+    "sourceHash": "ea19e5b0adb9d698eb047199c57e4e99864666cbcd0acd192f0054211892a159",
+    "outputHash": "54dd9d20b827faeff25161310851b584cedf7da8de7a5aebb021e55d0348c0eb",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3530,
+    "date": "2026-12-04T10:36:35.050Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-6-240w.webp": {
+    "sourceHash": "ea19e5b0adb9d698eb047199c57e4e99864666cbcd0acd192f0054211892a159",
+    "outputHash": "2562d50c1fe02b6f7e5e57246aed81cebca6aef2284b8a6481d6d22115c8bb0e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2272,
+    "date": "2026-12-04T10:36:35.054Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-7-400.webp": {
+    "sourceHash": "f7410a18dfd3cd289c73c31ce7fb193192c3f58b9d32bb75cde7aca330956ed1",
+    "outputHash": "a9265e6ab5cfae917f711e88585c784c8b77424f70093215ae1a88a9720d9b55",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5058,
+    "date": "2026-12-04T10:36:35.060Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-7-240w.webp": {
+    "sourceHash": "f7410a18dfd3cd289c73c31ce7fb193192c3f58b9d32bb75cde7aca330956ed1",
+    "outputHash": "5fbb06f8e7bd0fedd48ba94e4c694b6dc38a31ae1fd992dbc6e1cbb96d5cd2e7",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3350,
+    "date": "2026-12-04T10:36:35.065Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-8-400.webp": {
+    "sourceHash": "45050b8ce53968685704dbf3fc182b3aa79f96ba8508ef8895fbbc8511ef23cc",
+    "outputHash": "f81e4791aab1d3e3d7feff4f882f456506b3082e9ffe5b2af660836aa5676767",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2620,
+    "date": "2026-12-04T10:36:35.072Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-8-240w.webp": {
+    "sourceHash": "45050b8ce53968685704dbf3fc182b3aa79f96ba8508ef8895fbbc8511ef23cc",
+    "outputHash": "fce0454b93c1ba6aef6426e0681193a9d9c315cd18fb9eb69bec0e48a8e8de18",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1866,
+    "date": "2026-12-04T10:36:35.079Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-9-400.webp": {
+    "sourceHash": "e0a8eb7f1323a195b57bde60c25bd4382d7f0b0dd20f715e0414c3dbc7733b78",
+    "outputHash": "4222b5195a540df456f2ad004eac456ef6d93a4c723ff1ada02cdd6849368f75",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3856,
+    "date": "2026-12-04T10:36:35.084Z"
+  },
+  "media/products/kas-165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-165-9-240w.webp": {
+    "sourceHash": "e0a8eb7f1323a195b57bde60c25bd4382d7f0b0dd20f715e0414c3dbc7733b78",
+    "outputHash": "08d736b08038ef3b1c0fc957ceff747aa7bebe0020da1dcba9e963116fae4cae",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2404,
+    "date": "2026-12-04T10:36:35.088Z"
   },
   "media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-1-400.webp": {
     "sourceHash": "91870d48733c7f9bc0a7be806054466e73881935f54fe27ad3cd7c303f8fa2ed",

@@ -155,7 +155,7 @@ export default {
       oem: "Gia công",
       odm: "Thiết kế & SX",
       systemGenerated: "Hệ thống Tạo",
-      securedBy: "Được bảo mật bởi Kiểm soát Chất lượng Kssmi",
+      securedBy: "Được bảo đảm bởi đội ngũ kiểm soát chất lượng Kssmi",
       // Product Highlights Section
       highlightsLabel: "Điểm Nổi Bật",
       highlightsTitle: "Tính Năng và Ứng Dụng",
@@ -177,7 +177,7 @@ export default {
       secure256: "Gửi an toàn · Không bắt buộc mua hàng",
       ndasAvailable: "Có NDA · Phản hồi đầu tiên trong vòng một ngày làm việc",
       contactDirectly: "Hoặc liên hệ với chúng tôi trực tiếp:",
-      relatedSeries: "Dòng sản phẩm liên quan",
+      relatedSeries: "Sản phẩm liên quan",
       viewAllCollections: "Xem Tất cả Các bộ sưu tập",
       allProducts: "Tất cả sản phẩm",
       productsInCategory: "Sản phẩm trong danh mục này",

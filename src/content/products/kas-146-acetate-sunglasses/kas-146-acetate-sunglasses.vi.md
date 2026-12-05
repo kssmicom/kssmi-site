@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Nhà sản xuất kính mát axetat hình học theo yêu cầu | KAS-146"
-seoDescription: "Kính mát hình học táo bạo bằng axetat Mazzucchelli, điều chỉnh thiết kế OEM/ODM để sản xuất thương hiệu riêng. Đơn tối thiểu: 300 cặp/mẫu."
+seoDescription: "Kính râm axetat dáng hình học nổi bật với đường nét dày và góc cạnh. Kssmi có thể tùy chỉnh thiết kế này cho thương hiệu của bạn qua sản xuất OEM hoặc ODM."
 seoKeywords: "nhà sản xuất kính mát theo yêu cầu, nhà sản xuất kính mát axetat, nhà sản xuất kính mát thương hiệu riêng, kính mát axetat hình học oem, nhà máy kính mát axetat mazzucchelli, điều chỉnh thiết kế kính mát odm, nhà sản xuất kính mát axetat thiết kế táo bạo"
 ---
 

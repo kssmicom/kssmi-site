@@ -155,7 +155,7 @@ export default {
       oem: "Produksi Kontrak",
       odm: "Desain lan Produksi",
       systemGenerated: "Sistem Terbit",
-      securedBy: "Wis Aman Dikontrol Kualitas Kssmi",
+      securedBy: "Dijamin dening tim kontrol kualitas Kssmi",
       // Product Highlights Section
       highlightsLabel: "Titikan Unggulan",
       highlightsTitle: "Fitur lan Aplikasi",
@@ -177,7 +177,7 @@ export default {
       secure256: "Pangiriman aman · Ora ana kewajiban tuku",
       ndasAvailable: "NDA kasedhiya · Wangsulan awal sajrone sedina kerja",
       contactDirectly: "Bakal Dikontak Langsung:",
-      relatedSeries: "Seri Produk Kula",
+      relatedSeries: "Produk sing gegandhengan",
       viewAllCollections: "Kaca Panjaluk Kabeh Jinis",
       allProducts: "Kabeh Produk",
       productsInCategory: "Produk Ing Bab Niki",

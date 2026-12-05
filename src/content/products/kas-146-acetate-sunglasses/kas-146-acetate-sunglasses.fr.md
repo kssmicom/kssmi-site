@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Fabricant de lunettes de soleil géométriques en acétate sur mesure | KAS-146"
-seoDescription: "Lunettes de soleil géométriques au design affirmé en acétate Mazzucchelli, adaptées en OEM/ODM pour une production en marque propre. Minimum : 300 paires/modèle."
+seoDescription: "Lunettes de soleil géométriques en acétate au profil épais et anguleux. Kssmi peut personnaliser ce modèle pour votre marque en fabrication OEM ou ODM."
 seoKeywords: "fabricant de lunettes de soleil sur mesure, fabricant de lunettes de soleil en acétate, fabricant de lunettes de soleil en marque propre, lunettes de soleil géométriques en acétate oem, usine de lunettes de soleil en acétate mazzucchelli, adaptation de design de lunettes de soleil odm, fabricant de lunettes de soleil en acétate au design affirmé"
 ---
 

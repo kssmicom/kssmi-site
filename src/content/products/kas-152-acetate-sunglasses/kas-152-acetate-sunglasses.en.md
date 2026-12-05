@@ -52,7 +52,7 @@ gallery:
 customizable: true
 featured: true
 seoTitle: "Custom Round Acetate Sunglasses OEM Manufacturer | KAS-152"
-seoDescription: "Adapt this round vintage design in Mazzucchelli acetate for private-label sunglasses production with OEM/ODM support. Minimum order: 300 pairs/model."
+seoDescription: "Customize this vintage-inspired round acetate sunglasses design for your brand, or bring your own idea to Kssmi, your eyewear manufacturer."
 seoKeywords: "custom sunglasses manufacturer, custom round acetate sunglasses oem, mazzucchelli acetate sunglasses manufacturer, private label sunglasses manufacturer, vintage round sunglasses factory, acetate sunglasses design adaptation, odm sunglasses development"
 ---
 

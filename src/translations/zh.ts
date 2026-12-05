@@ -155,7 +155,7 @@ export default {
       oem: "代工生产",
       odm: "设计制造",
       systemGenerated: "系统生成",
-      securedBy: "受 可米 质量控制保障",
+      securedBy: "由可米质量控制团队保障",
       // Product Highlights Section
       highlightsLabel: "产品亮点",
       highlightsTitle: "特点与应用",
@@ -177,7 +177,7 @@ export default {
       secure256: "安全提交 · 无购买义务",
       ndasAvailable: "可签署保密协议 · 一个工作日内初步回复",
       contactDirectly: "或直接联系我们：",
-      relatedSeries: "相关系列",
+      relatedSeries: "相关产品",
       viewAllCollections: "查看所有系列",
       allProducts: "所有产品",
       productsInCategory: "此分类下的产品",

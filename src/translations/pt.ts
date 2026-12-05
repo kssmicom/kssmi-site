@@ -162,7 +162,7 @@ export default {
       oem: "Fabricação por Encomenda",
       odm: "Design e Fabricação",
       systemGenerated: "Gerado pelo Sistema",
-      securedBy: "Protegido por Controle de Qualidade Kssmi",
+      securedBy: "Assegurado pela equipe de controle de qualidade Kssmi",
       // Product Highlights Section
       highlightsLabel: "Destaques do Produto",
       highlightsTitle: "Características e Aplicações",
@@ -184,7 +184,7 @@ export default {
       secure256: "Envio seguro · Sem compromisso de compra",
       ndasAvailable: "NDA disponível · Resposta inicial num dia útil",
       contactDirectly: "Ou contate-nos diretamente:",
-      relatedSeries: "Series Relacionadas",
+      relatedSeries: "Produtos relacionados",
       viewAllCollections: "Ver Todas as Coleções",
       allProducts: "Todos os Produtos",
       productsInCategory: "produtos nesta categoria",

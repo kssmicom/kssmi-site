@@ -50,8 +50,8 @@ const href = lang === 'en' ? '/customization/' : `/${lang}/customization/`;
   .custom-showcase-card { width:calc((100cqw - 6rem)/5); min-width:0; }
   .custom-showcase-viewport:focus-visible .custom-showcase-marquee, .custom-showcase-viewport[data-dragging] .custom-showcase-marquee, .custom-showcase[data-paused] .custom-showcase-marquee { animation-play-state:paused; }
   @keyframes custom-marquee { to { transform:translateX(-50%); } }
-  .custom-showcase-image { aspect-ratio: 3/2; overflow:hidden; border-radius:.75rem; }
-  .custom-showcase-image img { width:100%; height:100%; object-fit:contain; display:block; }
+  .custom-showcase-image { aspect-ratio: 3/2; display:flex; align-items:center; justify-content:center; }
+  .custom-showcase-image img { width:auto; height:auto; max-width:100%; max-height:100%; object-fit:contain; display:block; border-radius:.75rem; }
   .custom-showcase-caption { display:flex; gap:.65rem; align-items:center; justify-content:center; text-align:center; min-height:3.5rem; padding-top:.75rem; }
   .custom-showcase-caption span { color:#6b5340; font-size:13px; font-weight:700; font-variant-numeric:tabular-nums; }
   .custom-showcase-caption h3 { font-size:1rem; line-height:1.35; font-weight:700; margin:0; }

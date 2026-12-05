@@ -53,7 +53,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Nhà sản xuất OEM kính mát axetat tròn theo yêu cầu | KAS-152"
-seoDescription: "Điều chỉnh thiết kế tròn hoài cổ bằng axetat Mazzucchelli này để sản xuất kính mát nhãn riêng với hỗ trợ OEM/ODM. Đặt hàng tối thiểu: 300 cặp/mẫu."
+seoDescription: "Tùy chỉnh thiết kế kính râm tròn bằng axetat phong cách cổ điển cho thương hiệu của bạn, hoặc gửi ý tưởng riêng tới Kssmi, nhà sản xuất kính mắt của bạn."
 seoKeywords: "nhà sản xuất kính mát theo yêu cầu, kính mát axetat tròn theo yêu cầu OEM, nhà sản xuất kính mát axetat Mazzucchelli, nhà sản xuất kính mát nhãn riêng, nhà máy kính mát tròn hoài cổ, điều chỉnh thiết kế kính mát axetat, phát triển kính mát ODM"
 ---
 

@@ -155,7 +155,7 @@ export default {
       oem: "تصنيع بالتفويض",
       odm: "تصميم وتصنيع",
       systemGenerated: "تم إنشاؤه بواسطة النظام",
-      securedBy: "مؤمن بواسطة مراقبة جودة Kssmi",
+      securedBy: "بضمان فريق مراقبة الجودة في Kssmi",
       // Product Highlights Section
       highlightsLabel: "لمحات المنتج",
       highlightsTitle: "الميزات والتطبيقات",
@@ -177,7 +177,7 @@ export default {
       secure256: "إرسال آمن · دون التزام بالشراء",
       ndasAvailable: "اتفاقية عدم إفصاح متاحة · رد أولي خلال يوم عمل واحد",
       contactDirectly: "أو اتصل بنا مباشرة:",
-      relatedSeries: "السلاسل ذات الصلة",
+      relatedSeries: "منتجات ذات صلة",
       viewAllCollections: "عرض جميع المجموعات",
       allProducts: "جميع المنتجات",
       productsInCategory: "منتج في هذه الفئة",

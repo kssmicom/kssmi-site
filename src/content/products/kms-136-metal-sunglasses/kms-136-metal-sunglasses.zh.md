@@ -23,7 +23,7 @@ centerBeam: "双中梁设计"
 nosePads: "硅胶鼻托"
 hinge: "2+1 桶形结构铰链 & 定制服务"
 electroplating: "离子电镀"
-logo: "印刷, 镭射, 镭射填油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
 service: "代工生产 / 设计制造 定制服务"
 acetateFeature: "轻巧 & 耐用 & 鲜艳"
 

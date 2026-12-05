@@ -162,7 +162,7 @@ export default {
       oem: "Контрактное Производство",
       odm: "Проектирование и Производство",
       systemGenerated: "Сгенерировано Системой",
-      securedBy: "Защищено Контролем Качества Kssmi",
+      securedBy: "Обеспечено командой контроля качества Kssmi",
       // Product Highlights Section
       highlightsLabel: "Ключевые Особенности",
       highlightsTitle: "Характеристики и Применение",
@@ -184,7 +184,7 @@ export default {
       secure256: "Безопасная отправка · Без обязательства покупки",
       ndasAvailable: "NDA доступно · Первый ответ в течение одного рабочего дня",
       contactDirectly: "Или свяжитесь с нами напрямую:",
-      relatedSeries: "Связанные Серии",
+      relatedSeries: "Похожие товары",
       viewAllCollections: "Смотреть Все Коллекции",
       allProducts: "Все Продукты",
       productsInCategory: "продуктов в этой категории",

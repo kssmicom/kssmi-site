@@ -162,7 +162,7 @@ export default {
       oem: "受託製造",
       odm: "設計製造",
       systemGenerated: "システム生成",
-      securedBy: "Kssmi 品質管理による保護",
+      securedBy: "Kssmi品質管理チームが品質を確保",
       // Product Highlights Section
       highlightsLabel: "製品のハイライト",
       highlightsTitle: "特徴と応用",
@@ -184,7 +184,7 @@ export default {
       secure256: "安全な送信 · 購入義務なし",
       ndasAvailable: "NDA対応可能 · 1営業日以内に初回返信",
       contactDirectly: "または直接お問い合わせください：",
-      relatedSeries: "関連シリーズ",
+      relatedSeries: "関連商品",
       viewAllCollections: "すべてのコレクションを見る",
       allProducts: "すべての製品",
       productsInCategory: "カテゴリ内の製品",

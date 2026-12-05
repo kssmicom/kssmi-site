@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Fabricante de óculos de sol geométricos de acetato sob medida | KAS-146"
-seoDescription: "Óculos de sol geométricos ousados em acetato Mazzucchelli, com adaptação de design OEM/ODM para produção de marca própria. Mínimo: 300 pares/modelo."
+seoDescription: "Óculos de sol geométricos em acetato, com silhueta espessa e angulosa. A Kssmi pode personalizar o design para sua marca por meio de fabricação OEM ou ODM."
 seoKeywords: "fabricante de óculos de sol sob medida, fabricante de óculos de sol de acetato, fabricante de óculos de sol de marca própria, óculos de sol geométricos de acetato oem, fábrica de óculos de sol de acetato mazzucchelli, adaptação de design de óculos de sol odm, fabricante de óculos de sol de acetato de design ousado"
 ---
 

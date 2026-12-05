@@ -155,7 +155,7 @@ export default {
       oem: "Pengeluaran Kontrak",
       odm: "Reka Bentuk dan Pengeluaran",
       systemGenerated: "Dijanakan Sistem",
-      securedBy: "Dilindungi oleh Kawalan Kualiti Kssmi",
+      securedBy: "Dijamin oleh pasukan kawalan kualiti Kssmi",
       // Product Highlights Section
       highlightsLabel: "Ciri-ciri Utama",
       highlightsTitle: "Ciri dan Aplikasi",
@@ -177,7 +177,7 @@ export default {
       secure256: "Penghantaran selamat · Tiada komitmen pembelian",
       ndasAvailable: "NDA tersedia · Maklum balas awal dalam satu hari bekerja",
       contactDirectly: "Atau hubungi kami terus:",
-      relatedSeries: "Siri Berkaitan",
+      relatedSeries: "Produk berkaitan",
       viewAllCollections: "Lihat Semua Koleksi",
       allProducts: "Semua Produk",
       productsInCategory: "produk dalam kategori ini",

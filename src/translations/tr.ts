@@ -162,7 +162,7 @@ export default {
       oem: "Sözleşmeli Üretim",
       odm: "Tasarım ve Üretim",
       systemGenerated: "Sistem Tarafından Oluşturuldu",
-      securedBy: "Kssmi Kalite Kontrol ile Güvende",
+      securedBy: "Kssmi Kalite Kontrol Ekibinin Güvencesiyle",
       // Product Highlights Section
       highlightsLabel: "Ürün Özellikleri",
       highlightsTitle: "Özellikler ve Uygulamalar",
@@ -184,7 +184,7 @@ export default {
       secure256: "Güvenli gönderim · Satın alma zorunluluğu yok",
       ndasAvailable: "NDA mevcut · İlk yanıt bir iş günü içinde",
       contactDirectly: "Veya doğrudan bizimle iletişime geçin:",
-      relatedSeries: "İlgili Seriler",
+      relatedSeries: "İlgili ürünler",
       viewAllCollections: "Tüm Koleksiyonları Gör",
       allProducts: "Tüm Ürünler",
       productsInCategory: "bu kategorideki ürün",

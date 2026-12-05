@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Produsen Kacamata Ireng Asetat Geometris Kustom | KAS-146"
-seoDescription: "Kacamata ireng geometris kendel saka asetat Mazzucchelli, kanthi adaptasi desain OEM/ODM kanggo produksi label pribadi. Pesenan minimal: 300 pasang/model."
+seoDescription: "Kacamata srengenge asetat geometris sing kandel lan nyiku. Kssmi bisa nyesuaikake desain iki kanggo merek sampeyan liwat produksi OEM utawa ODM."
 seoKeywords: "produsen kacamata ireng kustom, produsen kacamata ireng asetat, produsen kacamata ireng label pribadi, kacamata ireng asetat geometris oem, pabrik kacamata ireng asetat mazzucchelli, adaptasi desain kacamata ireng odm, produsen kacamata ireng asetat desain kendel"
 ---
 

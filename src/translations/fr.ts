@@ -162,7 +162,7 @@ export default {
       oem: "Fabrication sous Contrat",
       odm: "Conception et Fabrication",
       systemGenerated: "Généré par le Système",
-      securedBy: "Sécurisé par le Contrôle Qualité Kssmi",
+      securedBy: "Assuré par l’équipe de contrôle qualité Kssmi",
       // Product Highlights Section
       highlightsLabel: "Points Forts",
       highlightsTitle: "Caractéristiques et Applications",
@@ -184,7 +184,7 @@ export default {
       secure256: "Envoi sécurisé · Aucun engagement d’achat",
       ndasAvailable: "NDA disponible · Première réponse sous un jour ouvré",
       contactDirectly: "Ou contactez-nous directement :",
-      relatedSeries: "Series Connexes",
+      relatedSeries: "Produits associés",
       viewAllCollections: "Voir Toutes les Collections",
       allProducts: "Tous les Produits",
       productsInCategory: "produits dans cette categorie",

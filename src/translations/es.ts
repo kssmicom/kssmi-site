@@ -162,7 +162,7 @@ export default {
       oem: "Fabricación por Cuenta de Terceros",
       odm: "Diseño y Fabricación",
       systemGenerated: "Generado por Sistema",
-      securedBy: "Asegurado por Control de Calidad Kssmi",
+      securedBy: "Respaldado por el equipo de control de calidad de Kssmi",
       // Product Highlights Section
       highlightsLabel: "Puntos Destacados",
       highlightsTitle: "Características y Aplicaciones",
@@ -184,7 +184,7 @@ export default {
       secure256: "Envío seguro · Sin compromiso de compra",
       ndasAvailable: "NDA disponible · Primera respuesta en un día hábil",
       contactDirectly: "O contáctenos directamente:",
-      relatedSeries: "Series Relacionadas",
+      relatedSeries: "Productos relacionados",
       viewAllCollections: "Ver Todas las Colecciones",
       allProducts: "Todos los Productos",
       productsInCategory: "productos en esta categoría",

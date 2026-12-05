@@ -155,7 +155,7 @@ export default {
       oem: "अनुबंध निर्माण",
       odm: "डिजाइन और निर्माण",
       systemGenerated: "सिस्टम जनरेटेड",
-      securedBy: "Kssmi गुणवत्ता नियंत्रण द्वारा सुरक्षित",
+      securedBy: "Kssmi गुणवत्ता नियंत्रण टीम द्वारा सुनिश्चित",
       // Product Highlights Section
       highlightsLabel: "उत्पाद हाइलाइट्स",
       highlightsTitle: "विशेषताएं और अनुप्रयोग",
@@ -177,7 +177,7 @@ export default {
       secure256: "सुरक्षित सबमिशन · खरीदारी की कोई बाध्यता नहीं",
       ndasAvailable: "NDA उपलब्ध · एक कारोबारी दिन में प्रारंभिक उत्तर",
       contactDirectly: "या हमसे सीधे संपर्क करें:",
-      relatedSeries: "संबंधित सीरीज",
+      relatedSeries: "संबंधित उत्पाद",
       viewAllCollections: "सभी संग्रह देखें",
       allProducts: "सभी उत्पाद",
       productsInCategory: "इस श्रेणी में उत्पाद",

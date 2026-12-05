@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Fabricante de gafas de sol geométricas de acetato a medida | KAS-146"
-seoDescription: "Gafas de sol geométricas de diseño audaz en acetato Mazzucchelli, con adaptación OEM/ODM para producción de marca propia. Mínimo: 300 pares/modelo."
+seoDescription: "Gafas de sol de acetato de diseño geométrico audaz, con una silueta gruesa y angulosa. Kssmi puede personalizarlas para tu marca mediante fabricación OEM u ODM."
 seoKeywords: "fabricante de gafas de sol a medida, fabricante de gafas de sol de acetato, fabricante de gafas de sol de marca propia, gafas de sol geométricas de acetato oem, fábrica de gafas de sol de acetato mazzucchelli, adaptación de diseño de gafas de sol odm, fabricante de gafas de sol de acetato de diseño audaz"
 ---
 

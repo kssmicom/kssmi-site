@@ -53,7 +53,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Fabricant OEM de lunettes de soleil rondes en acétate sur mesure | KAS-152"
-seoDescription: "Adaptez ce modèle rond vintage en acétate Mazzucchelli à une production de lunettes de soleil en marque propre avec un accompagnement OEM/ODM. Minimum : 300 paires/modèle."
+seoDescription: "Personnalisez ce modèle de lunettes de soleil rondes en acétate d’inspiration vintage pour votre marque, ou confiez votre idée à Kssmi, votre fabricant de lunettes."
 seoKeywords: "fabricant de lunettes de soleil sur mesure, lunettes de soleil rondes en acétate sur mesure OEM, fabricant de lunettes de soleil en acétate Mazzucchelli, fabricant de lunettes de soleil en marque propre, usine de lunettes de soleil rondes vintage, adaptation de design de lunettes de soleil en acétate, développement de lunettes de soleil ODM"
 ---
 

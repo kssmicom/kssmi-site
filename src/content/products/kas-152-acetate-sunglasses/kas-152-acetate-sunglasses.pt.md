@@ -53,7 +53,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Fabricante OEM de óculos de sol redondos de acetato sob medida | KAS-152"
-seoDescription: "Adapte este design redondo vintage em acetato Mazzucchelli à produção de óculos de sol de marca própria com apoio OEM/ODM. Pedido mínimo: 300 pares/modelo."
+seoDescription: "Personalize este design de óculos de sol redondos em acetato com inspiração vintage para sua marca, ou apresente sua ideia à Kssmi, sua fabricante de óculos."
 seoKeywords: "fabricante de óculos de sol sob medida, óculos de sol redondos de acetato sob medida OEM, fabricante de óculos de sol de acetato Mazzucchelli, fabricante de óculos de sol de marca própria, fábrica de óculos de sol redondos vintage, adaptação de design de óculos de sol de acetato, desenvolvimento de óculos de sol ODM"
 ---
 

@@ -34,7 +34,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Produttore di occhiali da sole geometrici in acetato su misura | KAS-146"
-seoDescription: "Occhiali da sole geometrici audaci in acetato Mazzucchelli, con adattamento del design OEM/ODM per produzione private label. Minimo: 300 paia/modello."
+seoDescription: "Occhiali da sole in acetato dalla forma geometrica decisa, spessa e spigolosa. Kssmi può personalizzare il design per il tuo marchio con produzione OEM o ODM."
 seoKeywords: "produttore di occhiali da sole su misura, produttore di occhiali da sole in acetato, produttore di occhiali da sole private label, occhiali da sole geometrici in acetato oem, fabbrica di occhiali da sole in acetato mazzucchelli, adattamento del design di occhiali da sole odm, produttore di occhiali da sole in acetato dal design audace"
 ---
 

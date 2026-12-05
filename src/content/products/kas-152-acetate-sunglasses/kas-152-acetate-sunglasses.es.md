@@ -53,7 +53,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Fabricante OEM de gafas de sol redondas de acetato a medida | KAS-152"
-seoDescription: "Adapta este diseño redondo vintage en acetato Mazzucchelli a la producción de gafas de sol de marca propia con apoyo OEM/ODM. Pedido mínimo: 300 pares/modelo."
+seoDescription: "Personaliza este diseño de gafas de sol redondas de acetato de inspiración vintage para tu marca, o presenta tu propia idea a Kssmi, tu fabricante de gafas."
 seoKeywords: "fabricante de gafas de sol a medida, gafas de sol redondas de acetato a medida OEM, fabricante de gafas de sol de acetato Mazzucchelli, fabricante de gafas de sol de marca propia, fábrica de gafas de sol redondas vintage, adaptación de diseño de gafas de sol de acetato, desarrollo de gafas de sol ODM"
 ---
 

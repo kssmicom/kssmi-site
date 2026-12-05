@@ -172,7 +172,7 @@ export default {
       oem: "Contract Manufacturing",
       odm: "Design Manufacturing",
       systemGenerated: "System Generated",
-      securedBy: "Secured by Kssmi Quality Control",
+      securedBy: "Secured by Kssmi Quality Control Team",
       // Product Highlights Section
       highlightsLabel: "Product Highlights",
       highlightsTitle: "Features & Applications",
@@ -197,7 +197,7 @@ export default {
       ndasAvailable: "NDA available · Initial reply within one business day",
       contactDirectly: "Or contact us directly:",
       // Related Products
-      relatedSeries: "Related Series",
+      relatedSeries: "Related Product",
       viewAllCollections: "View All Collections",
       allProducts: "All Products",
       productsInCategory: "products in this category",

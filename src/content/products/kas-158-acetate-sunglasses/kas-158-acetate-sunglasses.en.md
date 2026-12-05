@@ -38,18 +38,18 @@ gallery:
 customizable: true
 featured: true
 seoTitle: "Custom Acetate Sunglasses Manufacturer | KAS-158"
-seoDescription: "Develop classic acetate sunglasses for your private label with Kssmi OEM and ODM manufacturing. Minimum order: 300 pairs per model."
+seoDescription: "Adapt this classic acetate sunglasses design with subtly upswept corners for your brand, or bring your own idea to Kssmi for OEM/ODM manufacturing."
 seoKeywords: "custom acetate sunglasses manufacturer, classic sunglasses OEM, private label acetate sunglasses, custom sunglasses factory, ODM eyewear manufacturing, Mazzucchelli acetate sunglasses manufacturer"
 ---
 
 ## Technical Features
 
 - **Classic Frame Profile:** Gently upswept outer corners give the full-rim design a classic profile. The reference images show Black, Tortoise and Transparent Brown frames.
-- **Acetate Selection:** Mazzucchelli, JIMEI and JINYU offer high-quality acetate for KAS-158. JIMEI and JINYU offer comparable quality and greater value for money than Mazzucchelli, with JIMEI a particularly strong choice for buyers who prioritize material quality.
+- **Acetate Selection:** Develop KAS-158 with premium acetate from JIMEI, JINYU or Mazzucchelli. JIMEI and JINYU offer high-quality material with a strong balance of quality and cost, while Mazzucchelli provides an Italian acetate option. Choose the material and color to match your collection’s look and target price.
 - **3+2 Barrel Hinge:** The hinge uses a 3+2 interlocking barrel arrangement to connect the frame front and temples around a shared pivot, supporting controlled opening and folding in everyday use. Kssmi’s standard durability checks include a <a href="#hinge-testing" class="feature-evidence-link">5,000-cycle hinge test</a>.
-- **Polished Acetate Finish:** Our acetate frames go through polishing and <a href="#hand-finishing" class="feature-evidence-link">hand finishing</a> to create a smooth surface and refined edges for a comfortable feel. Before shipment, every order is fully inspected for appearance, assembly, hinges, lenses and finish. Inspection reports are available.
+- **Polished Acetate Finish:** KAS-158’s acetate frame is polished and <a href="#hand-finishing" class="feature-evidence-link">hand-finished</a> for smooth surfaces and refined edges that feel comfortable against the skin. Before shipment, every pair is inspected for appearance, assembly, hinges, lenses and finish. Inspection reports are available.
 - **Custom Branding:** Make KAS-158 your own with printed, laser-engraved, color-filled, hot-stamped, metal or crystal logos. Explore the options in our <a href="#logo-artwork" class="feature-evidence-link">Logo artwork solutions</a>.
-- **Custom Lens Options:** KAS-158 features nylon lenses, our <a href="#nylon-lenses" class="feature-evidence-link">premium and most durable lens material</a>. CR-39 and TAC are also available to suit your collection’s positioning and budget.
+- **Custom Lens Options:** The KAS-158 reference model features nylon lenses, a <a href="#nylon-lenses" class="feature-evidence-link">premium choice</a> for brands seeking a durable lens option. CR-39 and TAC lenses are also available, giving you options for different collection positions and budgets. Choose the lens color to complement your frame design.
 
 ## Perfect For
 
@@ -62,8 +62,8 @@ seoKeywords: "custom acetate sunglasses manufacturer, classic sunglasses OEM, pr
 
 ## Overview
 
-KAS-158 brings a classic shape with a subtle upswept detail to everyday sunglasses. Its understated look is easy to pair with different personal styles, offering wearers a design that feels distinctive without being overly bold.
+KAS-158 is a classic acetate sunglasses design with gently upswept outer corners. The subtle detail adds character to the frame while keeping its overall look understated, making it easy to pair with a range of everyday styles.
 
-For eyewear brands, KAS-158 can serve as a versatile style within a private-label collection. Its balanced appearance sits comfortably alongside more expressive frames, giving customers a quieter option within the range. Choose your preferred frame material, colors, lenses and branding to develop a version that fits your collection’s identity and price positioning.
+For eyewear brands, KAS-158 can bring a quieter option to a collection alongside more expressive designs. Start with the reference model, then choose your frame material, colors, lenses and branding to develop a version that reflects your collection’s identity and target price.
 
 Share your collection direction with Kssmi, and our team can help develop a version for your brand, from the initial brief through sampling and production.

@@ -155,7 +155,7 @@ export default {
       oem: "Produzione per Conto Terzi",
       odm: "Design e Produzione",
       systemGenerated: "Generato dal Sistema",
-      securedBy: "Protetto da Controllo Qualità Kssmi",
+      securedBy: "Garantito dal team di controllo qualità Kssmi",
       // Product Highlights Section
       highlightsLabel: "In Evidenza",
       highlightsTitle: "Caratteristiche e Applicazioni",
@@ -177,7 +177,7 @@ export default {
       secure256: "Invio sicuro · Nessun obbligo di acquisto",
       ndasAvailable: "NDA disponibile · Prima risposta entro un giorno lavorativo",
       contactDirectly: "Oppure contattaci direttamente:",
-      relatedSeries: "Serie Correlate",
+      relatedSeries: "Prodotti correlati",
       viewAllCollections: "Vedi Tutte le Collezioni",
       allProducts: "Tutti i Prodotti",
       productsInCategory: "prodotti in questa categoria",

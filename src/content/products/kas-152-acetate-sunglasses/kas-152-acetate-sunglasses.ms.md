@@ -53,7 +53,7 @@ customizable: true
 featured: true
 # ─────────────────────────────────────────────────────
 seoTitle: "Pengilang OEM Cermin Mata Hitam Asetat Bulat Tersuai | KAS-152"
-seoDescription: "Sesuaikan reka bentuk bulat vintaj daripada asetat Mazzucchelli ini untuk pengeluaran cermin mata hitam label sendiri dengan sokongan OEM/ODM. Pesanan minimum: 300 pasang/model."
+seoDescription: "Sesuaikan reka bentuk cermin mata hitam bulat asetat berinspirasikan vintaj ini untuk jenama anda, atau bawa idea anda kepada Kssmi, pengeluar cermin mata anda."
 seoKeywords: "pengilang cermin mata hitam tersuai, cermin mata hitam asetat bulat tersuai OEM, pengilang cermin mata hitam asetat Mazzucchelli, pengilang cermin mata hitam label sendiri, kilang cermin mata hitam bulat vintaj, penyesuaian reka bentuk cermin mata hitam asetat, pembangunan cermin mata hitam ODM"
 ---
 

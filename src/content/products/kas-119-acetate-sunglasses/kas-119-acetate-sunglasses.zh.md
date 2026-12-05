@@ -21,7 +21,7 @@ lensMaterial: "坚韧尼龙镜片 & 定制"
 designStyle: "大胆, 奢华, 独特, 流行, 时尚, 中性"
 nosePads: "一体式鼻托"
 hinge: "4+3结构铰链 & 定制"
-logo: "印刷, 镭射, 镭射填油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
 service: "OEM / ODM 定制"
 acetateFeature: "轻盈 & 耐用 & 鲜艳"
 
