@@ -1,0 +1,69 @@
+---
+title: "맞춤 아세테이트 선글라스"
+slug: "kas-158-acetate-sunglasses"
+itemNo: "KAS-158"
+date: "2026-12-04"
+colors: "블랙 & 토터스 & 투명 브라운"
+materials: "프리미엄 Mazzucchelli, JIMEI, JINYU 아세테이트 & 맞춤 제작"
+serviceMode: "OEM & ODM (맞춤 제작)"
+moq: "300 개/모델 (색상당 100 개)"
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+size: "50-21-145mm & 맞춤 서비스"
+frameMaterial: "프리미엄 아세테이트 전면과 다리"
+lensMaterial: "나일론 렌즈 & 맞춤 제작 ( CR-39 / TAC )"
+designStyle: "클래식, 스타일리시, 유니섹스"
+nosePads: "일체형 아세테이트 코받침"
+hinge: "3+2 배럴 구조 힌지 & 맞춤 제작"
+logo: "인쇄, 레이저, 레이저 색상 채움, 핫스탬핑, 금속, 크리스털, 스티커"
+specService: "OEM / ODM 제조 맞춤 서비스"
+cover: "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-1.webp"
+gallery:
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-2.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-3.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-4.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-5.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-6.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-7.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-8.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-9.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-10.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-11.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-12.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-13.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-14.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-15.webp"
+  - "/media/products/kas-158-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-158-16.webp"
+customizable: true
+featured: true
+seoTitle: "맞춤 아세테이트 선글라스 제조업체 | KAS-158"
+seoDescription: "Kssmi의 OEM 및 ODM 제조로 자체 브랜드를 위한 클래식 아세테이트 선글라스를 개발하세요. 최소 주문량은 모델당 300개입니다."
+seoKeywords: "맞춤 아세테이트 선글라스 제조업체, 클래식 선글라스 OEM, 자체 브랜드 아세테이트 선글라스, 맞춤 선글라스 공장, ODM 안경 제조, Mazzucchelli 아세테이트 선글라스 제조업체"
+---
+
+## 특징
+
+- **클래식 프레임:** 바깥쪽 모서리가 살짝 올라간 풀림 디자인이 클래식한 실루엣을 만듭니다. 참고 이미지는 블랙, 토터스, 투명 브라운 프레임을 보여줍니다.
+- **아세테이트 선택:** Mazzucchelli, JIMEI, JINYU는 KAS-158용 고품질 아세테이트를 제공합니다. JIMEI와 JINYU는 Mazzucchelli와 비슷한 품질에 더 높은 가성비를 제공하며, 소재 품질을 중시한다면 JIMEI가 특히 좋은 선택입니다.
+- **3+2 힌지:** 서로 맞물린 3+2 구조가 공통 축으로 전면과 다리를 연결해 일상적인 개폐를 돕습니다. Kssmi의 표준 내구성 검사에는 <a href="#hinge-testing" class="feature-evidence-link">5,000회 힌지 테스트</a>가 포함됩니다.
+- **아세테이트 마감:** 아세테이트 프레임은 연마와 <a href="#hand-finishing" class="feature-evidence-link">수작업 마감</a>을 거쳐 표면과 가장자리를 매끄럽고 편안한 촉감으로 마감합니다. 출고 전 모든 주문의 외관, 조립, 힌지, 렌즈 및 마감을 전수 검사합니다. 검사 보고서를 제공할 수 있습니다.
+- **브랜드 맞춤 제작:** 인쇄, 레이저 각인, 색상 채움, 핫 스탬핑, 금속 또는 크리스털 로고로 KAS-158을 브랜드에 맞게 제작하세요. <a href="#logo-artwork" class="feature-evidence-link">로고 제작 옵션</a>을 확인하세요.
+- **렌즈 옵션:** KAS-158에는 당사의 <a href="#nylon-lenses" class="feature-evidence-link">프리미엄이자 가장 내구성이 높은 렌즈 소재</a>인 나일론 렌즈가 사용됩니다. 컬렉션의 포지셔닝과 예산에 맞춰 CR-39와 TAC도 선택할 수 있습니다.
+
+## 추천 고객
+
+- 프리미엄 아이웨어 브랜드
+- 독립 아이웨어 디자이너
+- 자체 브랜드 유통업체
+- 부티크 패션 브랜드
+- 안경 도매업체
+- 콘셉트 스토어 및 멀티 브랜드 매장
+
+## 개요
+
+KAS-158은 클래식한 형태에 살짝 올라간 디테일을 더한 일상용 선글라스입니다. 절제된 디자인은 다양한 개인 스타일에 쉽게 어울리며, 착용자에게 지나치게 대담하지 않으면서도 개성 있는 스타일을 제공합니다.
+
+아이웨어 브랜드에 KAS-158은 자체 브랜드 컬렉션에서 폭넓게 활용할 수 있는 모델입니다. 균형 잡힌 외관은 더 개성 있는 프레임과 조화를 이루며, 고객에게 한층 차분한 선택지를 제공합니다. 프레임 소재, 색상, 렌즈와 브랜드 표현 방식을 선택하여 컬렉션의 정체성과 가격 포지셔닝에 맞는 제품을 개발하세요.
+
+컬렉션의 방향을 Kssmi에 알려주세요. 초기 기획부터 샘플 제작과 생산까지 브랜드에 맞는 제품 개발을 도와드립니다.

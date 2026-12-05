@@ -1,0 +1,3 @@
+export const hingeEvidence = { id: 'hinge-testing', title: 'Hinge Durability Testing', url: 'https://video.gumlet.io/67dad81fde27d6cecd801d87/6a6b3f2488fd78cc8e315414/main.mp4', poster: '/media/product-evidence/hinge-testing.webp' };
+export const logoEvidence = { id: 'logo-artwork', title: 'Logo Artwork Solutions', url: 'https://video.gumlet.io/67dad81fde27d6cecd801d87/6a958efacd56c8a807c57105/main.mp4', poster: '/media/product-evidence/logo-artwork.webp' };
+export const lensEvidence = { id: 'nylon-lenses', title: 'Nylon Lens Demonstration', url: 'https://video.gumlet.io/67dad81fde27d6cecd801d87/6af7d330823e8abe4e8b131f/main.mp4', poster: '/media/product-evidence/nylon-lens.webp' };

@@ -11,6 +11,8 @@ import ProductHero from './S01_ProductHero.astro';
 import ProductVideo from './S02_ProductVideo.astro';
 import TechnicalSpecs from './S03_TechnicalSpecs.astro';
 import ProductHighlights from './S04_ProductHighlights.astro';
+import AcetateVideoShow from './components-product-acetate-video-show.astro';
+import FrameConstructionVideoShow from './components-product-Frame-construction-video-show.astro';
 import Certifications from './S05_Certifications.astro';
 import PartnerBenefits from './S06_PartnerBenefits.astro';
 import OrderProduction from './S07_OrderProduction.astro';
@@ -265,6 +267,14 @@ if (type === 'product' && product) {
 
 }
 
+// Acetate categories use the acetate process set; all other products use
+// the frame-construction reference set, in every supported language.
+const evidenceSeries = new Set([product.data.series, product.data.categories]
+  .filter((value): value is string => typeof value === 'string')
+  .flatMap((value) => value.split(',').map((part) => part.trim().toLowerCase())));
+const isAcetateEvidence = ['acetate-sunglasses', 'acetate-optical-frames', 'acetate-glasses'].some((category) => evidenceSeries.has(category));
+const evidenceKind = isAcetateEvidence ? 'acetate' : 'metal';
+
 ---
 
 
@@ -303,8 +313,10 @@ if (type === 'product' && product) {
 
     <TechnicalSpecs product={product} lang={lang} />
 
-    <ProductHighlights lang={lang}>
+    <ProductHighlights lang={lang} showEvidence={!!evidenceKind} showOverviewHeading={itemNo === "KAS-158"}>
       {ProductContent && <ProductContent slot="highlights" />}
+      {evidenceKind === 'acetate' && <AcetateVideoShow slot="evidence" lang={lang} />}
+      {evidenceKind === 'metal' && <FrameConstructionVideoShow slot="evidence" lang={lang} />}
     </ProductHighlights>
 
     <Certifications lang={lang} />

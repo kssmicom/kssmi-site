@@ -1,0 +1,8 @@
+---
+import EvidenceVideos from './EvidenceVideos.astro';
+interface Props { lang?: string; }
+const { lang = 'en' } = Astro.props;
+import { hingeEvidence, logoEvidence, lensEvidence } from './evidenceVideoData';
+const finishing = { id: 'hand-finishing', title: 'Acetate Hand Finishing', url: 'https://video.gumlet.io/67dad81fde27d6cecd801d87/6a6b4339731270e6e7982e56/main.mp4', poster: '/media/product-evidence/acetate-hand-finishing.webp' };
+---
+<EvidenceVideos lang={lang} videos={[hingeEvidence, finishing, logoEvidence, lensEvidence]} />

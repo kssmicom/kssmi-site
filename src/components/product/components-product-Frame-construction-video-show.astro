@@ -1,0 +1,8 @@
+---
+import EvidenceVideos from './EvidenceVideos.astro';
+interface Props { lang?: string; }
+const { lang = 'en' } = Astro.props;
+import { hingeEvidence, logoEvidence, lensEvidence } from './evidenceVideoData';
+const construction = { id: 'frame-construction', title: 'Metal Frame Construction', url: 'https://video.gumlet.io/67dad81fde27d6cecd801d87/6a6b3821731270e6e7968ece/main.mp4', poster: '/media/product-evidence/frame-construction.webp' };
+---
+<EvidenceVideos lang={lang} videos={[hingeEvidence, construction, logoEvidence, lensEvidence]} />

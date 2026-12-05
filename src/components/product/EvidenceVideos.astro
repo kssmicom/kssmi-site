@@ -1,0 +1,85 @@
+---
+import { evidenceVideoCopy } from './evidenceVideoCopy';
+interface Video { id: string; title: string; url: string; poster: string; }
+interface Props { videos: Video[]; lang?: string; }
+const { videos, lang = 'en' } = Astro.props;
+const [heading, description, play, errorText, open, hinge, acetate, metal, logo, nylon] = evidenceVideoCopy[lang] || evidenceVideoCopy.en;
+const titles: Record<string, string> = { 'hinge-testing': hinge, 'hand-finishing': acetate, 'frame-construction': metal, 'logo-artwork': logo, 'nylon-lenses': nylon };
+---
+
+<section dir={lang === 'ar' ? 'rtl' : 'ltr'} class="mt-8" aria-labelledby="evidence-videos-heading">
+  <h3 id="evidence-videos-heading" class="mb-2 text-base font-semibold text-[#18181B]">{heading}</h3>
+  <p class="mb-4 text-sm text-[#52525B]">{description}</p>
+  <div class="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
+    {videos.map((video) => (
+      <evidence-video id={video.id} data-url={video.url} class="block min-w-0 scroll-mt-28">
+        <div class="relative aspect-video overflow-hidden rounded-xl bg-[#272422]">
+          <video hidden class="h-full w-full bg-black object-contain" controls playsinline preload="none" aria-label={titles[video.id] || video.title}></video>
+          <button type="button" data-play class="absolute inset-0 flex h-full w-full items-center justify-center text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-white" aria-label={`${play}: ${titles[video.id] || video.title}`}>
+            <img src={video.poster} alt="" width="640" height="360" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
+            <span aria-hidden="true" class="relative flex h-12 w-12 items-center justify-center rounded-full bg-black/60 text-xl">▶</span>
+          </button>
+        </div>
+        <h4 class="mt-2 text-center text-sm font-semibold text-[#18181B]">{titles[video.id] || video.title}</h4>
+        <p data-error hidden class="mt-1 text-sm text-[#52525B]">{errorText} <a href={video.url} target="_blank" rel="noopener noreferrer" class="font-semibold underline">{open}</a></p>
+        <noscript><a href={video.url} target="_blank" rel="noopener noreferrer" class="text-sm font-semibold underline">{open}</a></noscript>
+      </evidence-video>
+    ))}
+  </div>
+</section>
+
+<style>
+  evidence-video [hidden] { display: none !important; }
+</style>
+
+<script>
+  // Astro swaps page content without re-running an already-loaded module.
+  // Delegation keeps controls working for both current and future page nodes.
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const button = target.closest<HTMLButtonElement>('evidence-video [data-play]');
+    const player = button?.closest<HTMLElement>('evidence-video');
+    const video = player?.querySelector('video');
+    const error = player?.querySelector<HTMLElement>('[data-error]');
+    const url = player?.dataset.url;
+    if (!button || !video || !error || !url) return;
+
+    error.hidden = true;
+    button.hidden = true;
+    video.hidden = false;
+    if (!video.getAttribute('src')) video.src = url;
+    if (video.error) video.load();
+    video.focus({ preventScroll: true });
+    void video.play().catch((reason: unknown) => {
+      if (reason instanceof DOMException && reason.name === 'AbortError') return;
+      video.hidden = true;
+      button.hidden = false;
+      error.hidden = false;
+    });
+  });
+
+  document.addEventListener('play', (event) => {
+    const video = event.target;
+    if (!(video instanceof HTMLVideoElement) || !video.closest('evidence-video')) return;
+    document.querySelectorAll<HTMLVideoElement>('evidence-video video').forEach((other) => {
+      if (other !== video) other.pause();
+    });
+  }, true);
+
+  document.addEventListener('error', (event) => {
+    const video = event.target;
+    if (!(video instanceof HTMLVideoElement)) return;
+    const player = video.closest<HTMLElement>('evidence-video');
+    const button = player?.querySelector<HTMLButtonElement>('[data-play]');
+    const error = player?.querySelector<HTMLElement>('[data-error]');
+    if (!button || !error) return;
+    video.hidden = true;
+    button.hidden = false;
+    error.hidden = false;
+  }, true);
+
+  document.addEventListener('astro:before-swap', () => {
+    document.querySelectorAll<HTMLVideoElement>('evidence-video video').forEach((video) => video.pause());
+  });
+</script>
