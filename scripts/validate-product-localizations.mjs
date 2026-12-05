@@ -21,6 +21,8 @@
  *   - Review advisories (non-blocking warnings for human QA):
  *       directory vs slug case drift, numeric/unit drift in size/moq/hinge,
  *       body length ratio outliers, heading count drift, bullet count drift.
+ *   - Finder's regular .DS_Store metadata files are ignored, without deleting
+ *     them or exempting other hidden entries, directories, or symlinks.
  *
  * Note: structural & completeness validation is bookkeeping only; a clean exit 0
  * does not substitute for native-speaker semantic or technical fact review.
@@ -364,6 +366,10 @@ function validateSkuFolder(skuDirName, skuDirPath, errors, advisories) {
       });
       continue;
     }
+
+    // Finder may recreate this metadata at any time; it is not product content.
+    // Keep this after the symlink check and require an exact regular-file match.
+    if (entry.name === '.DS_Store' && st.isFile()) continue;
 
     if (!st.isFile() || !entry.name.endsWith('.md')) {
       errors.push({
@@ -862,6 +868,9 @@ export function validateProductLocalizations({
       });
       continue;
     }
+
+    // Match the SKU-folder exception without hiding arbitrary loose files.
+    if (entry.name === '.DS_Store' && st.isFile()) continue;
 
     if (st.isDirectory()) {
       skuDirs.push({ name: entry.name, path: full });

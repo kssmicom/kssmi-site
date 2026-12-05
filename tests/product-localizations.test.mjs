@@ -255,6 +255,65 @@ test('valid single SKU and --all catalog pass with localized categories, Latin s
   assert.equal(report.summary.errorCount, 0);
 });
 
+test('Finder metadata files do not block single-SKU or full-catalog validation and are left untouched', () => {
+  const { productsDir } = createProductsRoot();
+  const slug = 'kto-finder';
+  seedSku(productsDir, slug);
+  const metadata = Buffer.from('Finder directory display metadata');
+  const paths = [path.join(productsDir, '.DS_Store'), path.join(productsDir, slug, '.DS_Store')];
+  for (const file of paths) fs.writeFileSync(file, metadata);
+
+  for (const args of [[slug], ['--all']]) {
+    const result = runValidator(productsDir, args);
+    assert.equal(result.status, 0, result.stderr + result.stdout);
+    assert.match(result.stdout, /17 file\(s\), 0 hard errors/);
+    for (const file of paths) assert.deepEqual(fs.readFileSync(file), metadata);
+  }
+
+  fs.unlinkSync(path.join(productsDir, slug, `${slug}.tg.md`));
+  const incomplete = runValidator(productsDir, ['--all']);
+  assert.equal(incomplete.status, 1);
+  assert.match(incomplete.stderr, /MISSING_LANGUAGE_FILE/);
+});
+
+test('Finder metadata exception does not hide other loose or hidden files', () => {
+  const { productsDir } = createProductsRoot();
+  seedSku(productsDir, 'kto-unexpected');
+  for (const name of ['stray.md', '.keep', '.DS_Store.bak']) {
+    writeFile(path.join(productsDir, name), 'not product content');
+    writeFile(path.join(productsDir, 'kto-unexpected', name), 'not product content');
+  }
+  const result = runValidator(productsDir, ['--all']);
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /UNEXPECTED_LOOSE_FILE/);
+  assert.match(result.stderr, /UNEXPECTED_FILE/);
+  for (const name of ['stray.md', '.keep', '.DS_Store.bak']) assert.ok(result.stderr.includes(name));
+});
+
+test('directories named .DS_Store are still validated rather than ignored', () => {
+  for (const location of ['root', 'sku']) {
+    const { productsDir } = createProductsRoot();
+    seedSku(productsDir, 'kto-directory');
+    fs.mkdirSync(path.join(productsDir, ...(location === 'sku' ? ['kto-directory'] : []), '.DS_Store'));
+    const result = runValidator(productsDir, ['--all']);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, location === 'root' ? /MISSING_ENGLISH_BASELINE/ : /UNEXPECTED_FILE/);
+  }
+});
+
+test('symlinks named .DS_Store remain disallowed', { skip: process.platform === 'win32' }, () => {
+  for (const location of ['root', 'sku']) {
+    const { base, productsDir } = createProductsRoot();
+    seedSku(productsDir, 'kto-symlink');
+    const target = path.join(base, 'metadata');
+    writeFile(target, 'not a regular directory entry');
+    fs.symlinkSync(target, path.join(productsDir, ...(location === 'sku' ? ['kto-symlink'] : []), '.DS_Store'));
+    const result = runValidator(productsDir, ['--all']);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /SYMLINK_DISALLOWED/);
+  }
+});
+
 test('missing language file, unknown language file, and missing English baseline fail with exit 1', () => {
   const fxMissingLang = createProductsRoot();
   seedSku(fxMissingLang.productsDir, 'kto-miss');
