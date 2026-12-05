@@ -1,4 +1,6 @@
 ---
+import { evidenceVideoCopy } from '../../product/evidenceVideoCopy';
+
 interface Props {
   src: string;
   poster?: string;
@@ -6,9 +8,20 @@ interface Props {
   duration?: string;
   tone?: 'light' | 'dark';
   dim?: boolean;
+  lang?: string;
 }
 
-const { src, poster, title, duration, tone = 'light', dim = false } = Astro.props;
+const {
+  src,
+  poster,
+  title,
+  duration,
+  tone = 'light',
+  dim = false,
+  lang = Astro.currentLocale || 'en',
+} = Astro.props;
+
+const [, , playLabel, errorText, openLabel] = evidenceVideoCopy[lang] || evidenceVideoCopy.en;
 ---
 
 <figure
@@ -16,6 +29,7 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
     'overflow-hidden rounded-2xl border',
     tone === 'dark' ? 'border-white/10 bg-white/5' : 'border-stone-200 bg-white',
   ]}
+  data-video-card
 >
   <div class="relative aspect-video bg-black" data-video-stage>
     <button
@@ -26,13 +40,13 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
       data-poster={poster}
       data-title={title}
       data-dim={dim ? '1' : undefined}
-      aria-label={`Play video: ${title}`}
+      aria-label={`${playLabel}: ${title}`}
     >
       {poster ? (
         <img
           src={poster}
           alt=""
-          class="h-full w-full object-contain"
+          class="h-full w-full object-cover"
           width="640"
           height="360"
           loading="lazy"
@@ -57,13 +71,37 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
       <span class:list={['shrink-0 text-[13px] font-medium tabular-nums', tone === 'dark' ? 'text-stone-300' : 'text-stone-600']}>{duration}</span>
     )}
   </figcaption>
+  <p
+    data-video-error
+    hidden
+    class:list={[
+      'px-3 pb-2.5 text-[13px] leading-snug sm:px-4 sm:pb-3',
+      tone === 'dark' ? 'text-stone-300' : 'text-stone-600',
+    ]}
+  >
+    {errorText}{' '}
+    <a href={src} target="_blank" rel="noopener noreferrer" class="font-semibold underline">
+      {openLabel}
+    </a>
+  </p>
+  <noscript>
+    <p class:list={['px-3 pb-2.5 text-[13px] sm:px-4 sm:pb-3', tone === 'dark' ? 'text-stone-300' : 'text-stone-600']}>
+      <a href={src} target="_blank" rel="noopener noreferrer" class="font-semibold underline">{openLabel}</a>
+    </p>
+  </noscript>
 </figure>
+
+<style>
+  [data-video-card] [hidden] {
+    display: none !important;
+  }
+</style>
 
 <script>
   if (!(window as any).__kssmiVideoFacadeReady) {
     (window as any).__kssmiVideoFacadeReady = true;
 
-    const pauseOthers = (current: HTMLVideoElement) => {
+    const pauseOthers = (current?: HTMLVideoElement) => {
       document.querySelectorAll('video').forEach((video) => {
         if (video !== current && !video.paused) video.pause();
       });
@@ -77,15 +115,22 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
       true,
     );
 
+    document.addEventListener('astro:before-swap', () => {
+      pauseOthers();
+    });
+
     document.addEventListener('click', (event) => {
       const button = (event.target as Element | null)?.closest('[data-video-play]') as HTMLButtonElement | null;
       if (!button) return;
 
+      const card = button.closest('[data-video-card]') as HTMLElement | null;
       const stage = button.closest('[data-video-stage]') as HTMLElement | null;
+      const errorEl = card?.querySelector('[data-video-error]') as HTMLElement | null;
       const src = button.dataset.src;
       if (!stage || !src) return;
 
-      document.querySelectorAll('video').forEach((video) => video.pause());
+      pauseOthers();
+      if (errorEl) errorEl.hidden = true;
 
       const video = document.createElement('video');
       video.src = src;
@@ -96,6 +141,15 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
       video.setAttribute('playsinline', '');
       video.setAttribute('aria-label', button.dataset.title || 'Video');
       video.className = 'h-full w-full object-contain';
+
+      const restoreCover = () => {
+        stage.replaceChildren(button);
+        button.hidden = false;
+        if (errorEl) errorEl.hidden = false;
+      };
+
+      video.addEventListener('error', restoreCover, { once: true });
+
       stage.replaceChildren(video);
       if (button.dataset.dim === '1') {
         const mask = document.createElement('span');
@@ -103,7 +157,12 @@ const { src, poster, title, duration, tone = 'light', dim = false } = Astro.prop
         mask.setAttribute('aria-hidden', 'true');
         stage.appendChild(mask);
       }
-      video.play().catch(() => {});
+
+      video.focus({ preventScroll: true });
+      void video.play().catch((reason: unknown) => {
+        if (reason instanceof DOMException && reason.name === 'AbortError') return;
+        restoreCover();
+      });
     });
   }
 </script>
