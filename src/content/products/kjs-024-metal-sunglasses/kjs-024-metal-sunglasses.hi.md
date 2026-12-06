@@ -12,7 +12,7 @@ moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"
 material: "Metal Sunglasses"
-series: "sunglasses, luxury-eyewear, metal-sunglasses"
+series: "sunglasses, metal-sunglasses, fashion-eyewear, fashion-metal-sunglasses"
 
 # ─────────────────────────────────────────────────────
 size: "52-18-145mm & कस्टमाइज़ेशन"

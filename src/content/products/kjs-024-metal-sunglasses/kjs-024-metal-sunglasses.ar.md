@@ -12,7 +12,7 @@ moq: "300 زوج/نموذج (100 زوج/لون)"
 # ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
 productType: "Sunglasses"
 material: "Metal Sunglasses"
-series: "sunglasses, luxury-eyewear, metal-sunglasses"
+series: "sunglasses, metal-sunglasses, fashion-eyewear, fashion-metal-sunglasses"
 
 # ─────────────────────────────────────────────────────
 size: "52-18-145mm & خدمة مخصصة"
