@@ -314,7 +314,7 @@ const evidenceKind = isAcetateEvidence ? 'acetate' : 'metal';
 
     <TechnicalSpecs product={product} lang={lang} />
 
-    <ProductHighlights lang={lang} showEvidence={!!evidenceKind} showOverviewHeading={itemNo === "KAS-158"}>
+    <ProductHighlights lang={lang} showEvidence={!!evidenceKind}>
       {ProductContent && <ProductContent slot="highlights" />}
       {evidenceKind === 'acetate' && <AcetateVideoShow slot="evidence" lang={lang} />}
       {evidenceKind === 'metal' && <FrameConstructionVideoShow slot="evidence" lang={lang} />}

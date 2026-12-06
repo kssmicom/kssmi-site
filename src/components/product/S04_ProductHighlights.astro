@@ -1,7 +1,7 @@
 ---
 import { getTranslations } from '../../translations';
-interface Props { lang?: string; showEvidence?: boolean; showOverviewHeading?: boolean; }
-const { lang = 'en', showEvidence = false, showOverviewHeading = false } = Astro.props;
+interface Props { lang?: string; showEvidence?: boolean; }
+const { lang = 'en', showEvidence = false } = Astro.props;
 const isRTL = lang === 'ar';
 const t = await getTranslations(lang);
 const pt = t.product || {};
@@ -25,7 +25,7 @@ const pt = t.product || {};
       </div>
 
       <!-- Content rendered via slot — CSS splits into feature cards, pill tags, and overview summary -->
-      <div class:list={["product-highlights-content mt-7", { "has-evidence-videos": showEvidence, "show-overview-heading": showOverviewHeading }]} id="highlights-content">
+      <div class:list={["product-highlights-content mt-7", { "has-evidence-videos": showEvidence }]} id="highlights-content">
         <slot name="highlights" />
         {showEvidence && <div class="evidence-videos-slot"><slot name="evidence" /></div>}
       </div>
@@ -47,36 +47,12 @@ const pt = t.product || {};
   .has-evidence-videos > .evidence-videos-slot { order: 2; }
   .has-evidence-videos > h2:nth-of-type(2) { order: 3; }
   .has-evidence-videos > ul:nth-of-type(2) { order: 4; }
-  .has-evidence-videos > h2:last-of-type { order: 5; }
+  .has-evidence-videos > h2:nth-of-type(3) { order: 5; }
   .has-evidence-videos > p { order: 6; }
 
-  /* Hide the trailing Overview heading from markdown */
-  .product-highlights-content > h2:last-of-type {
-    display: none;
-  }
-
-  .product-highlights-content.show-overview-heading > h2:last-of-type {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    margin: 2rem 0 0.875rem;
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: #272422;
-  }
-  .product-highlights-content.show-overview-heading > h2:last-of-type::before {
-    content: '';
-    width: 6px;
-    height: 6px;
-    transform: rotate(45deg);
-    background: #B45309;
-    flex-shrink: 0;
-  }
-  .product-highlights-content.show-overview-heading > p:first-of-type { margin-block-start: 0; }
-
-  /* Sub-section headings (Features & Perfect For) */
-  .product-highlights-content > h2:first-of-type,
-  .product-highlights-content > h2:nth-of-type(2) {
+  /* Every authored section heading is visible by default, including Overview.
+     Do not gate content visibility by SKU or by the number of authored sections. */
+  .product-highlights-content > h2 {
     display: flex;
     align-items: center;
     gap: 0.5rem;
@@ -88,12 +64,11 @@ const pt = t.product || {};
     text-align: start;
   }
 
-  .product-highlights-content > h2:nth-of-type(2) {
+  .product-highlights-content > h2 ~ h2 {
     margin-block-start: 2rem;
   }
 
-  .product-highlights-content > h2:first-of-type::before,
-  .product-highlights-content > h2:nth-of-type(2)::before {
+  .product-highlights-content > h2::before {
     content: '';
     width: 6px;
     height: 6px;
@@ -101,6 +76,8 @@ const pt = t.product || {};
     background: #B45309;
     flex-shrink: 0;
   }
+
+  .product-highlights-content > h2 + p:first-of-type { margin-block-start: 0; }
 
   /* 1. Technical Features — responsive 2-column porcelain cards */
   .product-highlights-content > ul:first-of-type {
