@@ -213,12 +213,10 @@ locales.forEach(lang => {
       lastmod: newestDateString([fileDate(srcPath), ...extraDates])
     };
   });
-  // FAQ articles & active filter pages:
+  // FAQ articles (topic/subtopic filter archives render with noindex and are excluded from sitemap):
   //   src/content/faq/<slug>/<slug>.{lang}.md → /faq/<slug>/ (with cover <image:image>)
-  //   active faqTopic / faqSubtopic filters   → /faq/<topic>/ and /faq/<topic>/<subtopic>/
   const faqContentDir = path.join(contentDir, 'faq');
   if (fs.existsSync(faqContentDir)) {
-    const activeFilters = new Map();
     for (const slug of fs.readdirSync(faqContentDir).sort()) {
       if (slug === 'index' || slug.startsWith('.')) continue;
       const enFile = path.join(faqContentDir, slug, `${slug}.en.md`);
@@ -250,20 +248,6 @@ locales.forEach(lang => {
         url: `${baseUrl}/faq/${slug}/`,
         lastmod: articleLastmod,
         ...(hasValidCover ? { cover: `${SITE_URL}${rawCover}`, title } : {}),
-      });
-
-      if (typeof enFm.faqTopic === 'string' && enFm.faqTopic) {
-        recordArchiveFilter(activeFilters, enFm.faqTopic, articleLastmod);
-        if (typeof enFm.faqSubtopic === 'string' && enFm.faqSubtopic) {
-          recordArchiveFilter(activeFilters, `${enFm.faqTopic}/${enFm.faqSubtopic}`, articleLastmod);
-        }
-      }
-    }
-    for (const [filterPath, filterMeta] of activeFilters) {
-      if (filterMeta.count < MIN_ARCHIVE_INDEX_COUNT) continue;
-      coreUrls.push({
-        url: `${baseUrl}/faq/${filterPath}/`,
-        lastmod: filterMeta.lastmod,
       });
     }
   }

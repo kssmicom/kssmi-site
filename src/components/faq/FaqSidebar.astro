@@ -64,6 +64,7 @@ const isAllActive = !activeTopic && !activeSubtopic;
               {topic.href ? (
                 <a
                   href={topic.href}
+                  rel="nofollow"
                   data-sidebar-active={isTopicExact ? 'true' : undefined}
                   class:list={[
                     'flex items-center justify-between gap-2 py-2 px-2 text-sm font-bold rounded-lg transition-colors',
@@ -93,6 +94,7 @@ const isAllActive = !activeTopic && !activeSubtopic;
                         {sub.href ? (
                           <a
                             href={sub.href}
+                            rel="nofollow"
                             data-sidebar-active={isSubActive ? 'true' : undefined}
                             class:list={[
                               'flex items-center justify-between gap-2 py-1.5 px-2 text-sm rounded-sm transition-colors leading-snug',

@@ -48,9 +48,7 @@ const hubUrl = faqPath(lang);
 const faqLabel = t.nav?.faq || 'FAQ';
 const viewDetailsLabel = t.product?.viewDetails || 'View Details';
 
-const MIN_ARCHIVE_INDEX_COUNT = 3;
 const isArchivePage = Boolean(activeTopicObj || activeSubtopicObj);
-const isThinArchive = isArchivePage && visibleArticles.length < MIN_ARCHIVE_INDEX_COUNT;
 
 const pageHeading = activeSubtopicObj
   ? activeSubtopicObj.title
@@ -81,7 +79,7 @@ if (activeSubtopicObj) {
 }
 ---
 
-<Layout title={pageTitle} lang={lang} description={pageDescription} type="website" noindex={isThinArchive} lcpImage={visibleArticles[0]?.cover}>
+<Layout title={pageTitle} lang={lang} description={pageDescription} type="website" noindex={isArchivePage} lcpImage={visibleArticles[0]?.cover}>
   <Header lang={lang} />
   <Breadcrumb items={breadcrumbItems} lang={lang} />
 
@@ -123,6 +121,7 @@ if (activeSubtopicObj) {
                 return (
                   <a
                     href={topic.href}
+                    rel="nofollow"
                     class:list={[
                       'flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-bold border transition-colors',
                       isActive
