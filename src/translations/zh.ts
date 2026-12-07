@@ -234,6 +234,9 @@ export default {
       titanium_glasses: "钛金属镜架",
       carbon_glasses: "碳纤维镜架",
       rimless_glasses: "无框镜架",
+      kids_eyewear: "儿童眼镜",
+      kids_sunglasses: "儿童太阳镜",
+      kids_optical_frames: "儿童光学镜架",
       // Series Tags
       fashion: "时尚眼镜",
       luxury: "豪华眼镜",

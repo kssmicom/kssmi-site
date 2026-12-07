@@ -241,6 +241,9 @@ export default {
       titanium_glasses: "Monturas de Titanio",
       carbon_glasses: "Monturas de Fibra de Carbono",
       rimless_glasses: "Monturas Sin Montura",
+      kids_eyewear: "Gafas para Niños",
+      kids_sunglasses: "Gafas de Sol para Niños",
+      kids_optical_frames: "Monturas Ópticas para Niños",
       // Series Tags
       fashion: "Gafas Moda",
       luxury: "Gafas de Lujo",

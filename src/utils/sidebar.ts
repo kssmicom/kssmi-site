@@ -38,6 +38,14 @@ export function buildPrimaryCategories(t: any, prefix: string, baseSegment: stri
         { label: t.sidebar.rimless_glasses, href: `/${prefix}${baseSegment}/rimless-optical-frames` },
       ],
     },
+    {
+      label: t.sidebar.kids_eyewear,
+      href: `/${prefix}${baseSegment}/kids-eyewear`,
+      items: [
+        { label: t.sidebar.kids_sunglasses, href: `/${prefix}${baseSegment}/kids-sunglasses` },
+        { label: t.sidebar.kids_optical_frames, href: `/${prefix}${baseSegment}/kids-optical-frames` },
+      ],
+    },
   ];
 }
 

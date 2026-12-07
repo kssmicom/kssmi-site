@@ -241,6 +241,9 @@ export default {
       titanium_glasses: "Titan-Brillen",
       carbon_glasses: "Kohlefaser-Brillen",
       rimless_glasses: "Randlose Brillen",
+      kids_eyewear: "Kinderbrillen",
+      kids_sunglasses: "Kindersonnenbrillen",
+      kids_optical_frames: "Optische Kinderbrillen",
       // Series Tags
       fashion: "Brillen Mode",
       luxury: "Brillen Luxus",

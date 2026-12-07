@@ -241,6 +241,9 @@ export default {
       titanium_glasses: "Titanyum Çerçeveler",
       carbon_glasses: "Karbon Elyaf Çerçeveler",
       rimless_glasses: "Çerçevesiz Çerçeveler",
+      kids_eyewear: "Çocuk Gözlükleri",
+      kids_sunglasses: "Çocuk Güneş Gözlükleri",
+      kids_optical_frames: "Çocuk Optik Çerçeveleri",
       // Series Tags
       fashion: "Moda Gözlükleri",
       luxury: "Lüks Gözlükleri",

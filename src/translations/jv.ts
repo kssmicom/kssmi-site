@@ -231,6 +231,9 @@ export default {
       titanium_glasses: "Pigura Titanium",
       carbon_glasses: "Pigura Serat Karbon",
       rimless_glasses: "Pigura Tanpa Rangka",
+      kids_eyewear: "Kacamata Bocah",
+      kids_sunglasses: "Kacamata Hitam Bocah",
+      kids_optical_frames: "Pigura Kacamata Bocah",
       // Series Tags
       fashion: "Kacamata Fesyen",
       luxury: "Kacamata Mewah",

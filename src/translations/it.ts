@@ -234,6 +234,9 @@ export default {
       titanium_glasses: "Montature Ottiche in Titanio",
       carbon_glasses: "Montature Ottiche in Fibra di Carbonio",
       rimless_glasses: "Montature Ottiche Senza Montatura",
+      kids_eyewear: "Occhiali per Bambini",
+      kids_sunglasses: "Occhiali da Sole per Bambini",
+      kids_optical_frames: "Montature Ottiche per Bambini",
       // Series Tags
       fashion: "Occhiali Moda",
       luxury: "Occhiali Lusso",

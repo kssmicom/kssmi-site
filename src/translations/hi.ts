@@ -234,6 +234,9 @@ export default {
       titanium_glasses: "टाइटेनियम फ्रेम",
       carbon_glasses: "कार्बन फाइबर फ्रेम",
       rimless_glasses: "रिमलेस फ्रेम",
+      kids_eyewear: "बच्चों के चश्मे",
+      kids_sunglasses: "बच्चों के धूप के चश्मे",
+      kids_optical_frames: "बच्चों के ऑप्टिकल फ्रेम",
       // Series Tags
       fashion: "फैशन चश्मा",
       luxury: "लक्ज़री चश्मा",

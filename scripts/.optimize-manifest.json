@@ -69786,5 +69786,775 @@
     "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
     "size": 4238,
     "date": "2026-12-07T00:10:59.227Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-1-400.webp": {
+    "sourceHash": "1cbe8b6a5bbec12414ca49b70595f43f898ebbe946502b9ff2ab5ce82bf0e233",
+    "outputHash": "14c4f841d7186c9e80b1ec567f976f256a4c806e8931272271947075040d4448",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3242,
+    "date": "2026-12-07T15:36:14.128Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-1-240w.webp": {
+    "sourceHash": "1cbe8b6a5bbec12414ca49b70595f43f898ebbe946502b9ff2ab5ce82bf0e233",
+    "outputHash": "11889ba35f2abe6d64d6d2c267eaa0bc5ab0ee403dbd137b3074ac101435b54f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1880,
+    "date": "2026-12-07T15:36:14.134Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-10-400.webp": {
+    "sourceHash": "6637ec8ec2956da88ac7852277a03523221c0b653ca833cf2e48280be2219681",
+    "outputHash": "fcda58f5860047c138070fc300206d8336d03ac92f6372bd73f2bc2fe89981ca",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2634,
+    "date": "2026-12-07T15:36:14.141Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-10-240w.webp": {
+    "sourceHash": "6637ec8ec2956da88ac7852277a03523221c0b653ca833cf2e48280be2219681",
+    "outputHash": "a8088b3f5612ffd244a3a4ef24d1690635f37610a4373edc49674bb9d25c4eb5",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1722,
+    "date": "2026-12-07T15:36:14.145Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-11-400.webp": {
+    "sourceHash": "93fca502d38f0598d036a0582fb8e501c9245c9d690f95f6dd6985cec9c7ffdb",
+    "outputHash": "a02ccd12b66338cab057a7decfcd29042734ba5f9c1c43b4e29288281ebb4bc0",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3982,
+    "date": "2026-12-07T15:36:14.152Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-11-240w.webp": {
+    "sourceHash": "93fca502d38f0598d036a0582fb8e501c9245c9d690f95f6dd6985cec9c7ffdb",
+    "outputHash": "b4b4bef8064b6bc54c491fc635e8d18bd3ff5db52d95d1d008d960b49f550973",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2532,
+    "date": "2026-12-07T15:36:14.156Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-12-400.webp": {
+    "sourceHash": "5d04803f99640dd7178af41d4a62b97fa594b7deb11e6c94efa72aa6cdd14fe6",
+    "outputHash": "cf739940674fc7b5040f6898ba36680ac92eba07632c10f9f4420dc24f007696",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3318,
+    "date": "2026-12-07T15:36:14.162Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-12-240w.webp": {
+    "sourceHash": "5d04803f99640dd7178af41d4a62b97fa594b7deb11e6c94efa72aa6cdd14fe6",
+    "outputHash": "a24f626e454b745a818633ba62e0427b4bb713cb0f434bf3841314ad2769046e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2070,
+    "date": "2026-12-07T15:36:14.167Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-13-400.webp": {
+    "sourceHash": "e29a39753419ca6580ef6ce792def19ae006101c1545fdfe4892c46b587cc0b9",
+    "outputHash": "94a8171dc650098e9a2d305e1f12ba535ed6914cbe9cbb0e7fae8d8aca5dd6f2",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4550,
+    "date": "2026-12-07T15:36:14.173Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-13-240w.webp": {
+    "sourceHash": "e29a39753419ca6580ef6ce792def19ae006101c1545fdfe4892c46b587cc0b9",
+    "outputHash": "0e2dc2b27deef876aa4ca8620f77c8dce54885d160baee84a9dcfe7de752248d",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2768,
+    "date": "2026-12-07T15:36:14.178Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-14-400.webp": {
+    "sourceHash": "c4156949a456daecc97940a36deb2fcc733844fa38d86f9187cfbd87c375ee8d",
+    "outputHash": "6616e8c2b9458a343c62a58fb1baa37cec01ef238357f98b59c9ad65883a584c",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5562,
+    "date": "2026-12-07T15:36:14.186Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-14-240w.webp": {
+    "sourceHash": "c4156949a456daecc97940a36deb2fcc733844fa38d86f9187cfbd87c375ee8d",
+    "outputHash": "8fc052b8f54daa1efb9e6729502b331904f8db3096d1150b7c8a7ac588e5c5a7",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3558,
+    "date": "2026-12-07T15:36:14.192Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-15-400.webp": {
+    "sourceHash": "aaed26e0131b92509220e3b95586e1e83ea5ea2c1309e3052a3f59fd46c355d2",
+    "outputHash": "0f71b2a99235d6aa66ba3b60b5f1f178b4cb8991c125cd9a5f9902a028d11f5b",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2852,
+    "date": "2026-12-07T15:36:14.197Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-15-240w.webp": {
+    "sourceHash": "aaed26e0131b92509220e3b95586e1e83ea5ea2c1309e3052a3f59fd46c355d2",
+    "outputHash": "62f534a1214cb6acbc2cc7985358ec141679e07478485611596d2fcdc7b239f3",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1772,
+    "date": "2026-12-07T15:36:14.202Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-2-400.webp": {
+    "sourceHash": "4c15bb7b33b7f56a44d3942c87b370660f55f6712ee42272c96c590f40d33aa9",
+    "outputHash": "df25f17ba1fa1306420b4a9a52292ca8db28ae09e4c4bab5314ddc3cd74db36a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2854,
+    "date": "2026-12-07T15:36:14.208Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-2-240w.webp": {
+    "sourceHash": "4c15bb7b33b7f56a44d3942c87b370660f55f6712ee42272c96c590f40d33aa9",
+    "outputHash": "b77ff6267961a653e8e382fbccdc65e881e9ff6ccc7449c47dc14b83aad5ea47",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1798,
+    "date": "2026-12-07T15:36:14.212Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-3-400.webp": {
+    "sourceHash": "c2089b9163a763ea608364ec115899210ea3593ea9d790ee9d6e594a0b6dfa09",
+    "outputHash": "b2d7231981d16670fadd3fd5a6e9ea6702d638fe151baa66f8f5f91126e370a0",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3790,
+    "date": "2026-12-07T15:36:14.219Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-3-240w.webp": {
+    "sourceHash": "c2089b9163a763ea608364ec115899210ea3593ea9d790ee9d6e594a0b6dfa09",
+    "outputHash": "c9675824b11c3a1022c2cfb09f665d56585b08878a04bfd2e7a3bdee3adbf870",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2374,
+    "date": "2026-12-07T15:36:14.224Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-4-400.webp": {
+    "sourceHash": "e62afd27433364d990759128ae088fc08b23bc34cf1171b927da7ff86edff1e3",
+    "outputHash": "b94386ca243ae1ee63f7fc555ac810a8bbce2f697ff72ea531b25a09ffb4f292",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4660,
+    "date": "2026-12-07T15:36:14.231Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-4-240w.webp": {
+    "sourceHash": "e62afd27433364d990759128ae088fc08b23bc34cf1171b927da7ff86edff1e3",
+    "outputHash": "f37927a2c7ee8379d0d7e603adccb730ee495089c1186a9e61c940c53e91d8ae",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2918,
+    "date": "2026-12-07T15:36:14.237Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-5-400.webp": {
+    "sourceHash": "c055921ede57feef537aef3fd007e0b840816a45eee54f943591787b023c31b7",
+    "outputHash": "c1567fe3d292f3e430f46534926ccafb0192b2f119a8162b57a7e432013d67a8",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2196,
+    "date": "2026-12-07T15:36:14.243Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-5-240w.webp": {
+    "sourceHash": "c055921ede57feef537aef3fd007e0b840816a45eee54f943591787b023c31b7",
+    "outputHash": "face284c429379d5e8e0588027653b80f2e0970cda79fc5efea855f718ea1c50",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1344,
+    "date": "2026-12-07T15:36:14.247Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-6-400.webp": {
+    "sourceHash": "114ef4876024fd9bb274b5f5e214318994daeaacb66a112dacda9504d3be67a3",
+    "outputHash": "d7f4d6a0453c382153d006ea00a6c5378caaa69b6b5844c63e34cf4b57826f61",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3936,
+    "date": "2026-12-07T15:36:14.253Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-6-240w.webp": {
+    "sourceHash": "114ef4876024fd9bb274b5f5e214318994daeaacb66a112dacda9504d3be67a3",
+    "outputHash": "6f144f9e2fc9aba343a47e0323cae4b19c6d68419fe4f6e1af4ea2d29506bed1",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2574,
+    "date": "2026-12-07T15:36:14.257Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-7-400.webp": {
+    "sourceHash": "4d7882d3e328d2ae9cd1d98343763e9c4f58df267b5618a2f6aac1efe8308f51",
+    "outputHash": "5a5a62a91b4a5f063319d9422eb8a3390f56ee9918d1466b575db20c428df382",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3352,
+    "date": "2026-12-07T15:36:14.263Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-7-240w.webp": {
+    "sourceHash": "4d7882d3e328d2ae9cd1d98343763e9c4f58df267b5618a2f6aac1efe8308f51",
+    "outputHash": "32aadb9590db822b1adbbce1e1fddc6d3d7225f9bfcb44a2327f424c7ecca0ac",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2194,
+    "date": "2026-12-07T15:36:14.267Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-8-400.webp": {
+    "sourceHash": "de8e260e5ac3bf45a67944a5828485a6bc427e9ff2419b79909fc24efc772d2f",
+    "outputHash": "e27cdd2a86831160b9035620bcfe51086e220f4191936095a0de73cdcc56014c",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4808,
+    "date": "2026-12-07T15:36:14.273Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-8-240w.webp": {
+    "sourceHash": "de8e260e5ac3bf45a67944a5828485a6bc427e9ff2419b79909fc24efc772d2f",
+    "outputHash": "d995c238837ec644e0ec160b5b3fdbc3b7ba5ee40d3deec652459961abaa1823",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3094,
+    "date": "2026-12-07T15:36:14.278Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-9-400.webp": {
+    "sourceHash": "84f5179e67bda57a87f5f14ac12a478ebce714e47c668d0c86fa878703a4670c",
+    "outputHash": "cc66a9822b3a5a5cf36250a06133bd9485efa6d20920a69f82052dd2178df902",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5732,
+    "date": "2026-12-07T15:36:14.285Z"
+  },
+  "media/products/kmo-266-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-266-9-240w.webp": {
+    "sourceHash": "84f5179e67bda57a87f5f14ac12a478ebce714e47c668d0c86fa878703a4670c",
+    "outputHash": "e096209180a8cfa75a3dc3063899ad461d3b8b74e070e8ea8fa09b6ece2068ba",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3622,
+    "date": "2026-12-07T15:36:14.291Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-1-400.webp": {
+    "sourceHash": "a746ad419856d9d98614d5bbcf640cf306e3c1bd629930a3b14588b53fbf29e4",
+    "outputHash": "ba5414d264c6c58e4c2967184b12fc5c1df4a34dde366db4cfee3ff230576f33",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3924,
+    "date": "2026-12-07T15:41:04.957Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-1-240w.webp": {
+    "sourceHash": "a746ad419856d9d98614d5bbcf640cf306e3c1bd629930a3b14588b53fbf29e4",
+    "outputHash": "b4d9eadecb7c72ad66869f0b5b517d2605eab9d77e8cb19da5277b88bd4aab83",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2530,
+    "date": "2026-12-07T15:41:04.963Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-10-400.webp": {
+    "sourceHash": "31c7bcfe058f51d814e8726e03567140fc5e4938e13beed8da11329dc67bd1f7",
+    "outputHash": "374cd43e676b7a204bef518402f774b8420606cfcfb48ed0ff58ef135f015a7a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3348,
+    "date": "2026-12-07T15:41:04.968Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-10-240w.webp": {
+    "sourceHash": "31c7bcfe058f51d814e8726e03567140fc5e4938e13beed8da11329dc67bd1f7",
+    "outputHash": "e7ba32a625acacaae25d666b57e46ae469a6086757008cf8644598494a1e44f6",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2096,
+    "date": "2026-12-07T15:41:04.973Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-2-400.webp": {
+    "sourceHash": "5dda597391a0dae05567bda71a7da493546fd6dafb75b8b75e7672381696dd9b",
+    "outputHash": "248cf734f7c86aec2a8bf473c741cd93ca244a9718b47ef440dd1cf1a5934e1b",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3308,
+    "date": "2026-12-07T15:41:04.979Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-2-240w.webp": {
+    "sourceHash": "5dda597391a0dae05567bda71a7da493546fd6dafb75b8b75e7672381696dd9b",
+    "outputHash": "f84310a3dfe99c26b624c92a168eadefdb4a1ff1ec45c3816ab9434d817f9950",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2110,
+    "date": "2026-12-07T15:41:04.983Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-3-400.webp": {
+    "sourceHash": "f5373405122c6523cee988f9fc315c1dcd7449c8d0163b930e8a0ec64e7d0d8f",
+    "outputHash": "dc813b88180b721945961fd3dc6a473a31416fa0729141c263040af038bce7ff",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4374,
+    "date": "2026-12-07T15:41:04.989Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-3-240w.webp": {
+    "sourceHash": "f5373405122c6523cee988f9fc315c1dcd7449c8d0163b930e8a0ec64e7d0d8f",
+    "outputHash": "f598b970f268c24dcd3dffd5545da90e14572fae064778102d8c18f9b11bba25",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2786,
+    "date": "2026-12-07T15:41:04.995Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-4-400.webp": {
+    "sourceHash": "cc8fe22936dcfd19f4f8a1ec7c28bdc90fcc8670e8fdf2ce2cf10ea719cb2f64",
+    "outputHash": "b5f9b3a90d07c546ff8578eab5c3ebbdbf6769a07303ff9be4a351ce1b10aee5",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4470,
+    "date": "2026-12-07T15:41:05.001Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-4-240w.webp": {
+    "sourceHash": "cc8fe22936dcfd19f4f8a1ec7c28bdc90fcc8670e8fdf2ce2cf10ea719cb2f64",
+    "outputHash": "4fe1b4d62d93a40342e5f5007e4bda042b8da6cfd5f85593219b4a559bc64940",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2848,
+    "date": "2026-12-07T15:41:05.006Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-5-400.webp": {
+    "sourceHash": "8b3a4f703be530ade9832fed8f82c261f66b2f1469a2957484dd0bbf1e783268",
+    "outputHash": "2043eae822aea6a9c987cb08d926d0c3e7b2054160c9369d501f5e26f6d18d04",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2916,
+    "date": "2026-12-07T15:41:05.012Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-5-240w.webp": {
+    "sourceHash": "8b3a4f703be530ade9832fed8f82c261f66b2f1469a2957484dd0bbf1e783268",
+    "outputHash": "7f36cb65467e3a575ef6c1a611d39b95c0584aa6728dfdd97120e8490203a49a",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1896,
+    "date": "2026-12-07T15:41:05.016Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-6-400.webp": {
+    "sourceHash": "c3c0e79f51136dae6116b183b7870988bc17172e97a347599b356d5f48439ead",
+    "outputHash": "959d6b08c3c6f9ce6bbd9733d2a341cf6606b94d22604a4708a015c1c055cdb2",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4868,
+    "date": "2026-12-07T15:41:05.022Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-6-240w.webp": {
+    "sourceHash": "c3c0e79f51136dae6116b183b7870988bc17172e97a347599b356d5f48439ead",
+    "outputHash": "0527f3fd428e7e173e703e7f8648aaa6d02f86512804d5148398462e7b5b1bf6",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3160,
+    "date": "2026-12-07T15:41:05.028Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-7-400.webp": {
+    "sourceHash": "c705f95107f33fa983cd67a6611079d0fe55ecf3a48ee6dfed1b58877b8c7c83",
+    "outputHash": "177e1385cc192d155c28e59fc460dec15e54e4285149e4f078628536a93bf4d1",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4076,
+    "date": "2026-12-07T15:41:05.034Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-7-240w.webp": {
+    "sourceHash": "c705f95107f33fa983cd67a6611079d0fe55ecf3a48ee6dfed1b58877b8c7c83",
+    "outputHash": "44d3a841c0be7a786e9509660e536c001feb36b5d4c686ae850d37b41f822a90",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2674,
+    "date": "2026-12-07T15:41:05.038Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-8-400.webp": {
+    "sourceHash": "f93f54cdd75805667655211221b6b6199d57d7a82448d113b81c9ed805e19bea",
+    "outputHash": "2327a3d2760db598496be384d95c2426b2751c1217da8a51cc62d75c2c1f4d57",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5756,
+    "date": "2026-12-07T15:41:05.045Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-8-240w.webp": {
+    "sourceHash": "f93f54cdd75805667655211221b6b6199d57d7a82448d113b81c9ed805e19bea",
+    "outputHash": "2ddac6caedcc6b1813c5e74e67950c3520472fb576935b018519fdedccb7bc9a",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3684,
+    "date": "2026-12-07T15:41:05.050Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-9-400.webp": {
+    "sourceHash": "b089ad84869243604d093baeea256bf6cf5cb083643f81a4036776351290deb7",
+    "outputHash": "1ee547d97f1184699cbb343559eaf6ef2231c1f29d2f57ddca2d87139eaff51c",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5634,
+    "date": "2026-12-07T15:41:05.057Z"
+  },
+  "media/products/kmo-267-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-267-9-240w.webp": {
+    "sourceHash": "b089ad84869243604d093baeea256bf6cf5cb083643f81a4036776351290deb7",
+    "outputHash": "9df4f2dc687a8801526f2532f879b6c0a9e02d5661f4c4c115fb9090aef8f6ee",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3682,
+    "date": "2026-12-07T15:41:05.062Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-1-400.webp": {
+    "sourceHash": "da98ef3f375859374e7ab722a95cdcfef50f1fc31277fedc9d375ea39c047ead",
+    "outputHash": "6244fb0ce5ff3d4b05af1d871d1053b21ce0ebde5b36faf75a048b7bb61cbacd",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2762,
+    "date": "2026-12-07T15:42:07.960Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-1-240w.webp": {
+    "sourceHash": "da98ef3f375859374e7ab722a95cdcfef50f1fc31277fedc9d375ea39c047ead",
+    "outputHash": "617ec0dcf152892058396e68fb8064603b09908142fe632b18b9d1dd1af611a3",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1720,
+    "date": "2026-12-07T15:42:07.965Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-2-400.webp": {
+    "sourceHash": "3fe30041279de8a853d9b18d5166c07fd651c154bb1359a38c8686d818f38b02",
+    "outputHash": "044514006a75a057e06569c621a1bb10a0e3622a967632b49a18d98eb6fe3cff",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3922,
+    "date": "2026-12-07T15:42:07.971Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-2-240w.webp": {
+    "sourceHash": "3fe30041279de8a853d9b18d5166c07fd651c154bb1359a38c8686d818f38b02",
+    "outputHash": "2e98feedfa5b43e79b2e4fbb008cf624da226ee1a74f2dd84f2b5bfb553087f0",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2326,
+    "date": "2026-12-07T15:42:07.976Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-3-400.webp": {
+    "sourceHash": "c8c29c5ca31247fd3523117649665599e290112a681ec1a111210b8f47d67df6",
+    "outputHash": "47de154c6128d62fe52de31ec3c0e1d7ade87fb9d8dbe44cc48f92e0ca27f107",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3200,
+    "date": "2026-12-07T15:42:07.981Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-3-240w.webp": {
+    "sourceHash": "c8c29c5ca31247fd3523117649665599e290112a681ec1a111210b8f47d67df6",
+    "outputHash": "793941995c5fcb0719976a807228e73c65612a0b55d8dcaa74eed496710bf61d",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2004,
+    "date": "2026-12-07T15:42:07.986Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-4-400.webp": {
+    "sourceHash": "accc6bb018c82c783f3dec2c085913b3d535193003669a699e1d617ca50344e4",
+    "outputHash": "acaae69ad0e24e3fb74653dd4007f0695d56ec8e5843cbf625396c9731d70902",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4620,
+    "date": "2026-12-07T15:42:07.992Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-4-240w.webp": {
+    "sourceHash": "accc6bb018c82c783f3dec2c085913b3d535193003669a699e1d617ca50344e4",
+    "outputHash": "d700196c81268739d9881f22e347e4a4e62ff040f1cf0b25705ee272e6f0a62c",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2742,
+    "date": "2026-12-07T15:42:07.997Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-5-400.webp": {
+    "sourceHash": "b94fd8cad8b91294314404162f4f063bf2201549816378c337c9ad73ed728d74",
+    "outputHash": "ed0cc3c7f4ac7817bd8bfe65cd4bebede463c4aee6db10a4157465d1baefa1e7",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5472,
+    "date": "2026-12-07T15:42:08.004Z"
+  },
+  "media/products/kmo-269-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-269-5-240w.webp": {
+    "sourceHash": "b94fd8cad8b91294314404162f4f063bf2201549816378c337c9ad73ed728d74",
+    "outputHash": "4f1f15f48da21dc63364a8ebb34531c7cf0fbab18eadcfc7770a961e19bd7634",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3424,
+    "date": "2026-12-07T15:42:08.009Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-1-400.webp": {
+    "sourceHash": "d68aadf52ca7edf61e507ad1e347fbfa83a235bc5b0b461c17a94c2a4d6c28c8",
+    "outputHash": "195c50a4f8a3ba6d90dd83bdf959d25c632ce25ff612d339d883b8124b4046df",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4178,
+    "date": "2026-12-07T15:42:12.274Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-1-240w.webp": {
+    "sourceHash": "d68aadf52ca7edf61e507ad1e347fbfa83a235bc5b0b461c17a94c2a4d6c28c8",
+    "outputHash": "db29cc4f09c2c1db661da09f401d8be8eef66235ab05a58586751a16a22cfadb",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2752,
+    "date": "2026-12-07T15:42:12.281Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-10-400.webp": {
+    "sourceHash": "cdc2036a0572829d898e69a3cdbbe6102d5c21c9458a9c30d62fa0363e8737c6",
+    "outputHash": "925d606549c21ae3be6d6220c12b2759b432632c1c23073b7c3f141d85f18077",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2358,
+    "date": "2026-12-07T15:42:12.287Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-10-240w.webp": {
+    "sourceHash": "cdc2036a0572829d898e69a3cdbbe6102d5c21c9458a9c30d62fa0363e8737c6",
+    "outputHash": "ed214130c2be14f63050e1b513b1a6d3621500daf15dd437299bed9da9fc017f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1584,
+    "date": "2026-12-07T15:42:12.291Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-2-400.webp": {
+    "sourceHash": "7e65e2ffb055fdf6a5fe7998685e94bdfcf6327c925037da5706645351f157bf",
+    "outputHash": "aa69e0503b08190df039e502d197dcf2c0e70b38021218578b3b9469cf409e6e",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3530,
+    "date": "2026-12-07T15:42:12.297Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-2-240w.webp": {
+    "sourceHash": "7e65e2ffb055fdf6a5fe7998685e94bdfcf6327c925037da5706645351f157bf",
+    "outputHash": "e1c92fdc758825e6537ba42fe1580754fae934356697c3e52b8fff927c201032",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2278,
+    "date": "2026-12-07T15:42:12.302Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-3-400.webp": {
+    "sourceHash": "e6a76fb92ccbb6d0f2bc3e81f25e5ae9fdbcf98a42dd72bf55ef94391429ce6a",
+    "outputHash": "5f55ec0bf6e7eff850c131902a615208172a44ff01bb59ba03eff20b57c699e3",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4824,
+    "date": "2026-12-07T15:42:12.309Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-3-240w.webp": {
+    "sourceHash": "e6a76fb92ccbb6d0f2bc3e81f25e5ae9fdbcf98a42dd72bf55ef94391429ce6a",
+    "outputHash": "20e15f47e2e765eaafa111f26249c642bdcc5f0cab6bf4748ed71a12ade0d17c",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3034,
+    "date": "2026-12-07T15:42:12.314Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-4-400.webp": {
+    "sourceHash": "d33b45821ac713d03e6a063f654a2bbdd0234e3526e0fa5feb0a4e3876e8ae5a",
+    "outputHash": "4b3139e9b68027c2ad8848776076f17810e29c748bdfae7357f76a4307629f63",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5054,
+    "date": "2026-12-07T15:42:12.321Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-4-240w.webp": {
+    "sourceHash": "d33b45821ac713d03e6a063f654a2bbdd0234e3526e0fa5feb0a4e3876e8ae5a",
+    "outputHash": "762a98d89afd76e68afa011d214e1d57f8be0f200aa1b2802ccea0dbd6ca519e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3224,
+    "date": "2026-12-07T15:42:12.326Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-5-400.webp": {
+    "sourceHash": "d2293871dbdcd6510f9cdac09608dfdc09a6821ee838ed23f4f6b8af1da29be1",
+    "outputHash": "e45b716e330d59d6c0757719c263c7df62a8305881618282ae25f33a3510eb26",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2614,
+    "date": "2026-12-07T15:42:12.333Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-5-240w.webp": {
+    "sourceHash": "d2293871dbdcd6510f9cdac09608dfdc09a6821ee838ed23f4f6b8af1da29be1",
+    "outputHash": "1e44bd36fd9e50193edc1b65058254854f64bdeec83d1a70207c8777ff81be22",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1696,
+    "date": "2026-12-07T15:42:12.337Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-6-400.webp": {
+    "sourceHash": "c1b6e9efe62199abec3ac9e6b7d6c90b4427c5ad5462ce43c7849152035cdba7",
+    "outputHash": "44067b2af67058cd139ad8ddb64f60f24d4b6238516a417f466e0f6591c037a4",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3984,
+    "date": "2026-12-07T15:42:12.344Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-6-240w.webp": {
+    "sourceHash": "c1b6e9efe62199abec3ac9e6b7d6c90b4427c5ad5462ce43c7849152035cdba7",
+    "outputHash": "d0c3a0337f39f6cc33d6c636a97003236311087851bd04ea69d1a5fc748d532f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2446,
+    "date": "2026-12-07T15:42:12.351Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-7-400.webp": {
+    "sourceHash": "0a0fcd80ccbd643dd4e72cd2518fc3291c076db4376bd6b601c98599a7cb12fd",
+    "outputHash": "9b5089b2fd6ac953d4c483d03c7cfc481461cbf214da9f3a8a339d8c7a43320a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2868,
+    "date": "2026-12-07T15:42:12.358Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-7-240w.webp": {
+    "sourceHash": "0a0fcd80ccbd643dd4e72cd2518fc3291c076db4376bd6b601c98599a7cb12fd",
+    "outputHash": "3c54b7cc20f4a4fae273fc9e4f244aad7da7d51e6aae5cefb8b467dd735e1b94",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1764,
+    "date": "2026-12-07T15:42:12.363Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-8-400.webp": {
+    "sourceHash": "0666965cf387079269cbf614dca942270cf9c1a17c7222ae18523e5c92b3cbe2",
+    "outputHash": "969d23f5255a1e4a3ffcdbc6b338949e9a82423e30e691b5237a0ff625ae195d",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3898,
+    "date": "2026-12-07T15:42:12.370Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-8-240w.webp": {
+    "sourceHash": "0666965cf387079269cbf614dca942270cf9c1a17c7222ae18523e5c92b3cbe2",
+    "outputHash": "78e85e43e3decbc6f1083a3fedd96892503b225cf511d49f39e1c5f59fe74cde",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2426,
+    "date": "2026-12-07T15:42:12.375Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-9-400.webp": {
+    "sourceHash": "475f513a68a6f52d9a063109d381a3c4a97a6e3ce8f74d6cd9d4f02667de54c3",
+    "outputHash": "7ea856f8d0649c9d1bcadb5fcbd8fa8d9afa95e016af8ce025486978210a7113",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4706,
+    "date": "2026-12-07T15:42:12.383Z"
+  },
+  "media/products/kmo-268-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-268-9-240w.webp": {
+    "sourceHash": "475f513a68a6f52d9a063109d381a3c4a97a6e3ce8f74d6cd9d4f02667de54c3",
+    "outputHash": "de25be4bf40fd0861f161a3d8fa5dac583726b22f34c3d8b929376c6221dab25",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2926,
+    "date": "2026-12-07T15:42:12.388Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-1-400.webp": {
+    "sourceHash": "cd6caee9f38b9ab02aa2457ea82f8532f999ff6de8b665738c46fefc6758036c",
+    "outputHash": "909a39a2362dbd05e45a3f37f5551444debfcf4ea5137a5ec861a2864a464463",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3816,
+    "date": "2026-12-07T15:43:15.564Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-1-240w.webp": {
+    "sourceHash": "cd6caee9f38b9ab02aa2457ea82f8532f999ff6de8b665738c46fefc6758036c",
+    "outputHash": "4aa941424bfc5973d852f48b3990562e158b8d4da5efd9fb125d661e1739b7fa",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2470,
+    "date": "2026-12-07T15:43:15.572Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-10-400.webp": {
+    "sourceHash": "50b49605a6bb813db9c909866ba0a5660a628e777071c654cc06770e4ec0c157",
+    "outputHash": "6f773582709bbca3874ad372e0fb27d69c7f2bd87ff9eb259744b6cfe335e660",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3114,
+    "date": "2026-12-07T15:43:15.580Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-10-240w.webp": {
+    "sourceHash": "50b49605a6bb813db9c909866ba0a5660a628e777071c654cc06770e4ec0c157",
+    "outputHash": "05b3aba5709e9d3c3e930568e3229e0215393dc81e292c54186063f761db38ad",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2018,
+    "date": "2026-12-07T15:43:15.584Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-11-400.webp": {
+    "sourceHash": "5f20b804eccbb23aa671a284a1043e254c431a885aa4e30d575293619e82d486",
+    "outputHash": "1aa9730a6746a295f7970532bc24a62610606c3da1154c2184fa04314618fba1",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4192,
+    "date": "2026-12-07T15:43:15.591Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-11-240w.webp": {
+    "sourceHash": "5f20b804eccbb23aa671a284a1043e254c431a885aa4e30d575293619e82d486",
+    "outputHash": "d0161363204accd87fa01f78607051431756fbbd2a11e64744c6fa7c8e96f220",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2614,
+    "date": "2026-12-07T15:43:15.597Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-12-400.webp": {
+    "sourceHash": "842570571d6dc0c94e97da8181720e6f98ecd2617e37ce2b25ab9e3146b2523b",
+    "outputHash": "3c06c28f5de1187755e940793272623e5bb5f0e8503eee5fd871e54e96d2edd0",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3142,
+    "date": "2026-12-07T15:43:15.603Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-12-240w.webp": {
+    "sourceHash": "842570571d6dc0c94e97da8181720e6f98ecd2617e37ce2b25ab9e3146b2523b",
+    "outputHash": "2084926799b623d55ed277b7695b5337362c5c61a6e0f842caccbba04eb638ef",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1974,
+    "date": "2026-12-07T15:43:15.608Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-13-400.webp": {
+    "sourceHash": "121e3fd645274ca443b2eed5ebb55eeff0abcd36d4a70e027e97f3000c850c71",
+    "outputHash": "65a9db18aada795aa4358b47f73808bfecf4d357c48ae7cf943e94c9302a49d7",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4390,
+    "date": "2026-12-07T15:43:15.615Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-13-240w.webp": {
+    "sourceHash": "121e3fd645274ca443b2eed5ebb55eeff0abcd36d4a70e027e97f3000c850c71",
+    "outputHash": "e8dd6d514324a3a64c49f0c02057df8a06e3608dbfacf35346a4dd5b5cd93caf",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2718,
+    "date": "2026-12-07T15:43:15.620Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-14-400.webp": {
+    "sourceHash": "facb8f1cf0cc35acfc444cafbe1635f08c6b4b39c418f75cc85a1440951bb487",
+    "outputHash": "15b349def8e19e5bc333fdab13bd6a219b67156fd8ba8f84fcc43a692c1eab9a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5056,
+    "date": "2026-12-07T15:43:15.627Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-14-240w.webp": {
+    "sourceHash": "facb8f1cf0cc35acfc444cafbe1635f08c6b4b39c418f75cc85a1440951bb487",
+    "outputHash": "4f75b179d896ce99694e9d14b6e3d83c317534302ddfae1abd988d503ad2fb66",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3196,
+    "date": "2026-12-07T15:43:15.633Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-15-400.webp": {
+    "sourceHash": "aa08ffdb7946d505031f58c5a11b914bca5fadbb6e7e84a890d01dab397eb314",
+    "outputHash": "d022d234b5956e68ba23b61ea5e62e7daee960a4ac694c514e46497fdb5d9fe6",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2656,
+    "date": "2026-12-07T15:43:15.639Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-15-240w.webp": {
+    "sourceHash": "aa08ffdb7946d505031f58c5a11b914bca5fadbb6e7e84a890d01dab397eb314",
+    "outputHash": "a960cfc014eca0731bb3e19bafe02d8939e2353a51ecc74a8e20cb3da50e9618",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1710,
+    "date": "2026-12-07T15:43:15.645Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-2-400.webp": {
+    "sourceHash": "37f016420725cec0657764299019400e2b25e2444aee6a4e35e17dc4451c8118",
+    "outputHash": "d803cd36a0399e6007e03f23c2b2d46e08de78777c90dce3046f41755c375e17",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3102,
+    "date": "2026-12-07T15:43:15.652Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-2-240w.webp": {
+    "sourceHash": "37f016420725cec0657764299019400e2b25e2444aee6a4e35e17dc4451c8118",
+    "outputHash": "e92127149184785ac024dced74e0bac3cfeca73c3829cb1d8a603665d4002aac",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1934,
+    "date": "2026-12-07T15:43:15.657Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-3-400.webp": {
+    "sourceHash": "e5ba9cc5e9675e692fc8d86bfd48ccb658295e8c9133ff6d86d2a2a977e23b79",
+    "outputHash": "343a5cb10d42fa6a086adbe193db1f927b1c88a2336a004435d1228a01ab366a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4112,
+    "date": "2026-12-07T15:43:15.664Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-3-240w.webp": {
+    "sourceHash": "e5ba9cc5e9675e692fc8d86bfd48ccb658295e8c9133ff6d86d2a2a977e23b79",
+    "outputHash": "981f2565d6e941c4f0f7ab21d4cbd40f8ade34314eaea828b31842e6e7d58b0a",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2606,
+    "date": "2026-12-07T15:43:15.670Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-4-400.webp": {
+    "sourceHash": "7d8b64a0d5a0c3bcb24d151677b97e5b1857bc33a7a319c48019c98f47b8c9c3",
+    "outputHash": "e1dab6073f9921503084f5409c4d5e8b599f6810704125039015243cc8ba989e",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4472,
+    "date": "2026-12-07T15:43:15.677Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-4-240w.webp": {
+    "sourceHash": "7d8b64a0d5a0c3bcb24d151677b97e5b1857bc33a7a319c48019c98f47b8c9c3",
+    "outputHash": "4b31ab0de1664e862bdd69e8d90fdcbca11a6866a109c2051385c5e63e384c96",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2952,
+    "date": "2026-12-07T15:43:15.683Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-5-400.webp": {
+    "sourceHash": "c84427553aff5f7da50ecf37966e27243ea51e46b240b8a0b8c95f6302a0b5c8",
+    "outputHash": "ce25c553d0438c603ca8a446291f28ae9ca9fc1c921f03cb0486e87296add1d0",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 2556,
+    "date": "2026-12-07T15:43:15.690Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-5-240w.webp": {
+    "sourceHash": "c84427553aff5f7da50ecf37966e27243ea51e46b240b8a0b8c95f6302a0b5c8",
+    "outputHash": "f07b8d056a7a7ef96b6d3cc3f5077f24f0e9277c8f0949ac2bacd28139199e4e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 1700,
+    "date": "2026-12-07T15:43:15.695Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-6-400.webp": {
+    "sourceHash": "b986203baebe6f95d261983aa528f5d23b5d6edbdc60d05b5f8f85ae001f9af5",
+    "outputHash": "71f8404c1891b4b25508d2e83e12332acfd185bd8a02e82847e2e01402d8db1a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4322,
+    "date": "2026-12-07T15:43:15.701Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-6-240w.webp": {
+    "sourceHash": "b986203baebe6f95d261983aa528f5d23b5d6edbdc60d05b5f8f85ae001f9af5",
+    "outputHash": "e680d612dbd51fd20cff34e671feea5bb9902b9edfd8ffebb4cab0dae185f70e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2904,
+    "date": "2026-12-07T15:43:15.706Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-7-400.webp": {
+    "sourceHash": "ce14644cca7fc9d9fd2eb9d6a9d4bff379eabf389870b8ec49b6c271f7979957",
+    "outputHash": "c973eb998ac75bd95b9f2b53938b1650c043fbce52abd3499b89b57f3d44ed79",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3650,
+    "date": "2026-12-07T15:43:15.712Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-7-240w.webp": {
+    "sourceHash": "ce14644cca7fc9d9fd2eb9d6a9d4bff379eabf389870b8ec49b6c271f7979957",
+    "outputHash": "ba3513eed7b3eaf6bafa49d46fc59c361b637208f5aa4d70b12d10932321f6ba",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2218,
+    "date": "2026-12-07T15:43:15.716Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-8-400.webp": {
+    "sourceHash": "3623ed138c19fdb0f6df015fc4a0b432b4cb4d91424fd368b6ed669d90ec8418",
+    "outputHash": "ee737929414aba6c37c8fa221b1001cbddaa9c8ca3fee73d882c4929ce6201c0",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4756,
+    "date": "2026-12-07T15:43:15.723Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-8-240w.webp": {
+    "sourceHash": "3623ed138c19fdb0f6df015fc4a0b432b4cb4d91424fd368b6ed669d90ec8418",
+    "outputHash": "a1a4a2ebbdb4eb72ab375d9084fc4811f00bee947484698eb7ad814d79caa05e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3070,
+    "date": "2026-12-07T15:43:15.728Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-9-400.webp": {
+    "sourceHash": "28a3c0c5148a94d8e12b1241fc5a58bb5583ec44115961fa90431e6080582909",
+    "outputHash": "d27388a7298fc54078e8840c02b0d3d922cd38c987883e12ceb2502fcb817dc8",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5128,
+    "date": "2026-12-07T15:43:15.735Z"
+  },
+  "media/products/kmo-270-kids-metal-optical-frames/oem-odm-customized-kids-metal-optical-frames-kmo-270-9-240w.webp": {
+    "sourceHash": "28a3c0c5148a94d8e12b1241fc5a58bb5583ec44115961fa90431e6080582909",
+    "outputHash": "f2b659581b854d53dbae9a4453ddfd30cf8ed211e80ffbd240e3f5449e935730",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3274,
+    "date": "2026-12-07T15:43:15.741Z"
   }
 }

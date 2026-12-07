@@ -195,13 +195,15 @@ else:
 # Use semantic order rather than alphabetical for variance check
 SEMANTIC_ORDER = [
     # Parent categories
-    'sunglasses', 'optical-frames',
+    'sunglasses', 'optical-frames', 'kids-eyewear',
     # Sunglasses material sub
     'acetate-sunglasses', 'metal-sunglasses', 'titanium-sunglasses',
     'carbon-fiber-sunglasses', 'rimless-sunglasses',
     # Optical material sub
     'acetate-optical-frames', 'metal-optical-frames', 'titanium-optical-frames',
     'carbon-fiber-optical-frames', 'rimless-optical-frames',
+    # Kids sub
+    'kids-sunglasses', 'kids-optical-frames',
     # Cross-type
     'fashion-eyewear', 'luxury-eyewear', 'carbon-fiber-eyewear', 'rimless-eyewear',
     # Fashion sub

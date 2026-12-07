@@ -241,6 +241,9 @@ export default {
       titanium_glasses: "Титановые Оправы",
       carbon_glasses: "Углеволоконные Оправы",
       rimless_glasses: "Безободковые Оправы",
+      kids_eyewear: "Детские Очки",
+      kids_sunglasses: "Детские Солнцезащитные Очки",
+      kids_optical_frames: "Детские Оправы",
       // Series Tags
       fashion: "Очки Мода",
       luxury: "Очки Роскошь",

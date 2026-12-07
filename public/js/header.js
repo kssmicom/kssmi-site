@@ -113,7 +113,7 @@
     const fragment = document.createDocumentFragment();
     const contentRoot = document.createElement('div');
     if (mode === 'desktop') {
-      contentRoot.className = 'grid grid-cols-6 gap-4 xl:gap-6';
+      contentRoot.className = 'grid grid-cols-4 xl:grid-cols-7 gap-4 xl:gap-4 2xl:gap-6';
     }
 
     headerMenuData.groups.forEach(group => {

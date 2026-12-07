@@ -231,6 +231,9 @@ export default {
       titanium_glasses: "Gọng Titan",
       carbon_glasses: "Gọng Sợi carbon",
       rimless_glasses: "Gọng Không vành",
+      kids_eyewear: "Kính Trẻ Em",
+      kids_sunglasses: "Kính Râm Trẻ Em",
+      kids_optical_frames: "Gọng Kính Trẻ Em",
       // Series Tags
       fashion: "Kính Thời trang",
       luxury: "Kính Xa xỉ",

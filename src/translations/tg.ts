@@ -234,6 +234,9 @@ export default {
       titanium_glasses: "Чаҳорчӯбаи Титаний",
       carbon_glasses: "Чаҳорчӯбаи Нахи Карбон",
       rimless_glasses: "Чаҳорчӯбаи Бечорчӯба",
+      kids_eyewear: "Айнакҳои Кӯдакона",
+      kids_sunglasses: "Айнакҳои Офтобии Кӯдакона",
+      kids_optical_frames: "Чаҳорчӯбаҳои Оптикии Кӯдакона",
       // Series Tags
       fashion: "Айнаки Муд",
       luxury: "Айнаки Лукс",

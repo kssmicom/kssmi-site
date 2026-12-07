@@ -234,6 +234,9 @@ export default {
       titanium_glasses: "إطارات من التيتانيوم",
       carbon_glasses: "إطارات من ألياف الكربون",
       rimless_glasses: "إطارات بدون إطار",
+      kids_eyewear: "نظارات الأطفال",
+      kids_sunglasses: "نظارات شمسية للأطفال",
+      kids_optical_frames: "إطارات طبية للأطفال",
       // Series Tags
       fashion: "موضة النظارات",
       luxury: "فاخر النظارات",

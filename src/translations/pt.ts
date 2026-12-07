@@ -241,6 +241,9 @@ export default {
       titanium_glasses: "Armações de Titânio",
       carbon_glasses: "Armações de Fibra de Carbono",
       rimless_glasses: "Armações Sem Aro",
+      kids_eyewear: "Óculos Infantis",
+      kids_sunglasses: "Óculos de Sol Infantis",
+      kids_optical_frames: "Armações Ópticas Infantis",
       // Series Tags
       fashion: "Óculos Moda",
       luxury: "Óculos de Luxo",

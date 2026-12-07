@@ -241,6 +241,9 @@ export default {
       titanium_glasses: "チタン 眼鏡",
       carbon_glasses: "炭素繊維 眼鏡",
       rimless_glasses: "縁なし 眼鏡",
+      kids_eyewear: "キッズアイウェア",
+      kids_sunglasses: "キッズサングラス",
+      kids_optical_frames: "キッズメガネフレーム",
       // Series Tags
       fashion: "ファッション眼鏡",
       luxury: "ラグジュアリー眼鏡",

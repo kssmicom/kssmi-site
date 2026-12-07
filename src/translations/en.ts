@@ -254,6 +254,9 @@ export default {
       titanium_glasses: "Titanium Optical Frames",
       carbon_glasses: "Carbon Fiber Optical Frames",
       rimless_glasses: "Rimless Optical Frames",
+      kids_eyewear: "Kids Eyewear",
+      kids_sunglasses: "Kids Sunglasses",
+      kids_optical_frames: "Kids Optical Frames",
       // Series Tags
       fashion: "Fashion Eyewear",
       luxury: "Luxury Eyewear",

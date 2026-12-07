@@ -234,6 +234,9 @@ export default {
       titanium_glasses: "Bingkai Titan",
       carbon_glasses: "Bingkai Karbon",
       rimless_glasses: "Bingkai Tanpa Rangka",
+      kids_eyewear: "Cermin Mata Kanak-Kanak",
+      kids_sunglasses: "Cermin Mata Hitam Kanak-Kanak",
+      kids_optical_frames: "Bingkai Optik Kanak-Kanak",
       // Series Tags
       fashion: "Cermin Mata Fesyen",
       luxury: "Cermin Mata Mewah",

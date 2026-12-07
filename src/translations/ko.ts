@@ -234,6 +234,9 @@ export default {
       titanium_glasses: "티타늄 안경테",
       carbon_glasses: "탄소섬유 안경테",
       rimless_glasses: "림레스 안경테",
+      kids_eyewear: "키즈 아이웨어",
+      kids_sunglasses: "키즈 선글라스",
+      kids_optical_frames: "키즈 안경테",
       // Series Tags
       fashion: "패션 안경",
       luxury: "럭셔리 안경",
