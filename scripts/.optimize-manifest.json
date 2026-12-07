@@ -69408,5 +69408,383 @@
     "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
     "size": 3800,
     "date": "2026-12-06T15:04:59.219Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-1-400.webp": {
+    "sourceHash": "d0954ace52b3b7fb051f3c30ccabbf0a67cd9cee63edbd94c33c180ec82e216d",
+    "outputHash": "e8ba2a559679568623de9e4ef66944cabab06b29ef455c43b3e9747e63a16747",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4654,
+    "date": "2026-12-06T23:27:39.916Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-1-240w.webp": {
+    "sourceHash": "d0954ace52b3b7fb051f3c30ccabbf0a67cd9cee63edbd94c33c180ec82e216d",
+    "outputHash": "e38be16ff2d0c36f80e40224d79fa7f0e5ff508bc155f1bb251d03999fd2debe",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3060,
+    "date": "2026-12-06T23:27:39.923Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-2-400.webp": {
+    "sourceHash": "a5485392c0ed9f74cd08916b4352a6fc796dd3e23bac668731eb0d03e38cd5cc",
+    "outputHash": "d4d67defead631b34854e58650908f3edcd82ac9279df4244e304fe2aad8958a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3750,
+    "date": "2026-12-06T23:27:39.928Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-2-240w.webp": {
+    "sourceHash": "a5485392c0ed9f74cd08916b4352a6fc796dd3e23bac668731eb0d03e38cd5cc",
+    "outputHash": "3d0ba3f5352556b0f8bf53edbf0a04b9f9907519013067d853367353a11eda6f",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2370,
+    "date": "2026-12-06T23:27:39.933Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-3-400.webp": {
+    "sourceHash": "7c45fa680e9478295319b7255a242b543eb447a7d71becbdd5092547cc6b8001",
+    "outputHash": "6518359b2d8529e3b31257b621577146e5b1b27733a51ebd95c443e873330ebb",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5328,
+    "date": "2026-12-06T23:27:39.939Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-3-240w.webp": {
+    "sourceHash": "7c45fa680e9478295319b7255a242b543eb447a7d71becbdd5092547cc6b8001",
+    "outputHash": "40c1a909cc55b84268123c4a262677d07118e523ffdd9d538e9a10255d7c8028",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3460,
+    "date": "2026-12-06T23:27:39.944Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-4-400.webp": {
+    "sourceHash": "4af96334fc3308d95561ec6bbbf0bffe8cc1ccdc8b308f77c5c21efb568b4542",
+    "outputHash": "fff8fa967c7f7fd022ecf8d56964cdec4a269138530b352e430a0319ddd7eae1",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4702,
+    "date": "2026-12-06T23:27:39.950Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-4-240w.webp": {
+    "sourceHash": "4af96334fc3308d95561ec6bbbf0bffe8cc1ccdc8b308f77c5c21efb568b4542",
+    "outputHash": "a8d2ffb2dc50dc888ff4ee728dada6230a61c79104917248f9d2c9c58cf83e71",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3036,
+    "date": "2026-12-06T23:27:39.954Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-5-400.webp": {
+    "sourceHash": "441423e755fb33155ece3c1b6b80df9f3ab7451f25d5c40ad7deefead70c21c6",
+    "outputHash": "062d17cbeed4441d6cfb5dc7763562762fa92199810cb40a6d7888894437ded8",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3964,
+    "date": "2026-12-06T23:27:39.960Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-5-240w.webp": {
+    "sourceHash": "441423e755fb33155ece3c1b6b80df9f3ab7451f25d5c40ad7deefead70c21c6",
+    "outputHash": "53ac11757b4c0b7abacb26048b68f3cd1b300d49ad13e87ec592e2ae5988e0e3",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2572,
+    "date": "2026-12-06T23:27:39.965Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-6-400.webp": {
+    "sourceHash": "a5615db74fc955c6098235137dad74bd0aa252f963d848cde1fc9241b83152cb",
+    "outputHash": "b77af17825461966447d30bc6f8a23bfc8eba4b7703daabf8cb103dc699ee370",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5482,
+    "date": "2026-12-06T23:27:39.971Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-6-240w.webp": {
+    "sourceHash": "a5615db74fc955c6098235137dad74bd0aa252f963d848cde1fc9241b83152cb",
+    "outputHash": "ebd3e0def09da239636589a70ad4dcfbeeb8415a2cb4e5361d4127c84e64e554",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3452,
+    "date": "2026-12-06T23:27:39.977Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-7-400.webp": {
+    "sourceHash": "79e0b6c383e2af61b402bcd36c0fbf9929b7ca6786e1f418d30139e362fc2683",
+    "outputHash": "97b08ce7b5007f72998eda62c513f0341c197b2fb977d7ee00446a41762c284d",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5722,
+    "date": "2026-12-06T23:27:39.985Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-7-240w.webp": {
+    "sourceHash": "79e0b6c383e2af61b402bcd36c0fbf9929b7ca6786e1f418d30139e362fc2683",
+    "outputHash": "d72662d525f725577c813611ed103c466cf815cdf65b766ba98529a3351c132d",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3660,
+    "date": "2026-12-06T23:27:39.990Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-8-400.webp": {
+    "sourceHash": "ce30afc0ec2765e4f7f8e8c6f9a4c9136ddf238fff2acb47fdd117188c2eae2d",
+    "outputHash": "0b53041deab0d5bf26dd1107a76f6349993cee75798ea3828a5624c75425612e",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4438,
+    "date": "2026-12-06T23:27:39.997Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-8-240w.webp": {
+    "sourceHash": "ce30afc0ec2765e4f7f8e8c6f9a4c9136ddf238fff2acb47fdd117188c2eae2d",
+    "outputHash": "e2178e8e62df507742e0a1c7b69918ed69feea6f827039e4d58e252743c19dfb",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2810,
+    "date": "2026-12-06T23:27:40.002Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-9-400.webp": {
+    "sourceHash": "7f8e71ec37a81e50a8485f6874f63281ac529e4ca86de6927a74404ed4bf8892",
+    "outputHash": "86212fbf4e60a147f7208ea1273bc4ad6b9990645e28b97486f5a9b535a00923",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 6282,
+    "date": "2026-12-06T23:27:40.008Z"
+  },
+  "media/products/kmo-262-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-262-9-240w.webp": {
+    "sourceHash": "7f8e71ec37a81e50a8485f6874f63281ac529e4ca86de6927a74404ed4bf8892",
+    "outputHash": "bcf119203a9091472caa267d126a9669197e3bb550db181ebd7abcdc702b1d3e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3958,
+    "date": "2026-12-06T23:27:40.014Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-1-400.webp": {
+    "sourceHash": "89c97a1c7301cdbc531a7da7ef016f81e3c749dbbe752fe6632d37fc28a4a598",
+    "outputHash": "011d3b5748d71e79bc109868c3b94b1919290f8f341afb1a28149ca7d55c752f",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4952,
+    "date": "2026-12-06T23:55:56.404Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-1-240w.webp": {
+    "sourceHash": "89c97a1c7301cdbc531a7da7ef016f81e3c749dbbe752fe6632d37fc28a4a598",
+    "outputHash": "313ee6de64151592af596b764a712354ce9781ff45bebb5836481846e74a4ff8",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3116,
+    "date": "2026-12-06T23:55:56.410Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-2-400.webp": {
+    "sourceHash": "c1945f13fa005354c7fb5c51f4550f9caf195e7473bf26925d0afa06914476bc",
+    "outputHash": "f2a68f6bab6989eb343215def4f6e0bc83dc44f92d3091c7fdd2b05d501a3d1a",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4146,
+    "date": "2026-12-06T23:55:56.416Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-2-240w.webp": {
+    "sourceHash": "c1945f13fa005354c7fb5c51f4550f9caf195e7473bf26925d0afa06914476bc",
+    "outputHash": "e7b6f00db96b670ba7da2006584c396498901b890fe303fa2f27188d51b829c9",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2682,
+    "date": "2026-12-06T23:55:56.421Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-3-400.webp": {
+    "sourceHash": "63a804e3bcf3980601eafdc87711f77891b2323fc05cfd9083f82bc7b835611d",
+    "outputHash": "129880ebf84ba02247dcd60c9141499e95e3bdbeddbdd392d934e53694245c2b",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 6700,
+    "date": "2026-12-06T23:55:56.428Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-3-240w.webp": {
+    "sourceHash": "63a804e3bcf3980601eafdc87711f77891b2323fc05cfd9083f82bc7b835611d",
+    "outputHash": "e13dd87c74b1b94b3f8a0d78753c76c62bad54c741183e7e000113569ceae793",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4158,
+    "date": "2026-12-06T23:55:56.435Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-4-400.webp": {
+    "sourceHash": "e12a08bfd035d38832d409603ec9f68b2461d9bbd24ce8ba24669c07e8b46881",
+    "outputHash": "ea40497bb8222defd2014fa8bc5c1807aaebfb395bafc37f30b2b529a44d230c",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5016,
+    "date": "2026-12-06T23:55:56.442Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-4-240w.webp": {
+    "sourceHash": "e12a08bfd035d38832d409603ec9f68b2461d9bbd24ce8ba24669c07e8b46881",
+    "outputHash": "4c95a6573c400291b4ecac4f2f7f7de03b7376f0ac75e3ebc381a023146ae064",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3094,
+    "date": "2026-12-06T23:55:56.448Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-5-400.webp": {
+    "sourceHash": "2198867e0093087fc38f692105d59b6b126eb48894cc6ed6f362106913fa9219",
+    "outputHash": "28961799cf392f7c1664f2095fc744f787b9d3306b9feea9673c14a721823c74",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4030,
+    "date": "2026-12-06T23:55:56.455Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-5-240w.webp": {
+    "sourceHash": "2198867e0093087fc38f692105d59b6b126eb48894cc6ed6f362106913fa9219",
+    "outputHash": "66dd022cbef597362f929d353accb18b353c1cd71f0292981e2e1f3cf9e7b162",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2522,
+    "date": "2026-12-06T23:55:56.463Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-6-400.webp": {
+    "sourceHash": "204b7dcf7a05e58c60a64f0a565dac39c4a65c47c20d4dbddb52e12942eb8f35",
+    "outputHash": "664e9f04f9c1edb3df0058f431efe04ad78e08a6e4cef25c15d081c9901e7fc7",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 6698,
+    "date": "2026-12-06T23:55:56.473Z"
+  },
+  "media/products/kmo-263-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-263-6-240w.webp": {
+    "sourceHash": "204b7dcf7a05e58c60a64f0a565dac39c4a65c47c20d4dbddb52e12942eb8f35",
+    "outputHash": "78d72234784a5192143179603c43a71bdd55b85fa74c7eb7616c3fee32ca9a74",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4062,
+    "date": "2026-12-06T23:55:56.481Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-1-400.webp": {
+    "sourceHash": "e114b8c1a492a9a955be0f984c170f63d7658c5ec158c3f994dedef5f1edd16c",
+    "outputHash": "4a1288156a26b82a7b5452b1df244c4b9c0490ac79d15f4331b3f47df747c242",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4636,
+    "date": "2026-12-07T00:04:42.235Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-1-240w.webp": {
+    "sourceHash": "e114b8c1a492a9a955be0f984c170f63d7658c5ec158c3f994dedef5f1edd16c",
+    "outputHash": "2465bfeb4572084992fbaec7015452b8557c4feafaaa50bc982bd3acb1464f48",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2880,
+    "date": "2026-12-07T00:04:42.241Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-2-400.webp": {
+    "sourceHash": "7aab9cd42d8d5d4c9918311e51dd198c8ace1906c95ae1c71000d14f506d6bab",
+    "outputHash": "39113c31ca23ce98be288b4ea524bc97becf0da35f024868978804ad802a7ef4",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 3680,
+    "date": "2026-12-07T00:04:42.247Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-2-240w.webp": {
+    "sourceHash": "7aab9cd42d8d5d4c9918311e51dd198c8ace1906c95ae1c71000d14f506d6bab",
+    "outputHash": "f6d6c618ea36cfdab643ba6aeaf62c94ec34adc16d5bd3590c9d2b3ebe460587",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2332,
+    "date": "2026-12-07T00:04:42.252Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-3-400.webp": {
+    "sourceHash": "a1ca0707e98a34cdbfa2b1ff3158264f77be341973556f54de3c9a6b75c46655",
+    "outputHash": "a2a076e2fc47be89ccc017fad97129bef109d0b93209e67becc19983df55806e",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5412,
+    "date": "2026-12-07T00:04:42.259Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-3-240w.webp": {
+    "sourceHash": "a1ca0707e98a34cdbfa2b1ff3158264f77be341973556f54de3c9a6b75c46655",
+    "outputHash": "5a8ac2e0c585cafeb839a9f3da4c21e104dd0e15ad34c0296e1b82848f71c6eb",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3250,
+    "date": "2026-12-07T00:04:42.264Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-4-400.webp": {
+    "sourceHash": "da72e3efbfe1318e214b56a4a6fd1fe29a6eaabbb9f0b948a132169ea79287ea",
+    "outputHash": "f5e82bb53af7d495a98170a74b06e147c2d0c236fb31c38071cd60f8acc69c7c",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5624,
+    "date": "2026-12-07T00:04:42.270Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-4-240w.webp": {
+    "sourceHash": "da72e3efbfe1318e214b56a4a6fd1fe29a6eaabbb9f0b948a132169ea79287ea",
+    "outputHash": "4e45ee4c7e286ff257ada8a584ba9cf8146ef555c58b7c0e083fd3db5d114c00",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3560,
+    "date": "2026-12-07T00:04:42.276Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-5-400.webp": {
+    "sourceHash": "e967924a84fb4fa296ba8e6214b20b9471f826db8ce83fc26bba67ac20f2f84b",
+    "outputHash": "75af455535953e2f5583a03417bbc7db71d28c9b0627569c100dcd996d40f7ef",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4612,
+    "date": "2026-12-07T00:04:42.282Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-5-240w.webp": {
+    "sourceHash": "e967924a84fb4fa296ba8e6214b20b9471f826db8ce83fc26bba67ac20f2f84b",
+    "outputHash": "e673c8f4aee4e4035ad370269d711775b2e6f8325a2581095f5949402d317d19",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2994,
+    "date": "2026-12-07T00:04:42.287Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-6-400.webp": {
+    "sourceHash": "70d7fa65ce93c63280966c0bc6f0781d87c484529757e19e7166a7a4638e6951",
+    "outputHash": "dc9ae88bde671ddee0f36316c929f9f39b383c807748bf0b2f88ad41e9851ff9",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 6614,
+    "date": "2026-12-07T00:04:42.294Z"
+  },
+  "media/products/kmo-264-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-264-6-240w.webp": {
+    "sourceHash": "70d7fa65ce93c63280966c0bc6f0781d87c484529757e19e7166a7a4638e6951",
+    "outputHash": "f666adcdb90eb6128b6578e706f2838cfd1783e2dcdfa897b017e44eb5334fc9",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4140,
+    "date": "2026-12-07T00:04:42.300Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-1-400.webp": {
+    "sourceHash": "44ebdfdb66435e2fb4848afc0689c145144a8a282600bb8d78eadc74b3a76ae7",
+    "outputHash": "9c0df97fef945e3601e232d6274ecb1c140c3a70b3c515db8f698a1a983ea7ca",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5286,
+    "date": "2026-12-07T00:10:59.164Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-1-240w.webp": {
+    "sourceHash": "44ebdfdb66435e2fb4848afc0689c145144a8a282600bb8d78eadc74b3a76ae7",
+    "outputHash": "6316d1320c665e52d67e08a79f1fa04789c08a47c41075fc70deaf1e5a00a0e6",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3392,
+    "date": "2026-12-07T00:10:59.169Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-2-400.webp": {
+    "sourceHash": "f17766441e04aa8b3b136cd0a26955125bfc9d6c54f6927602f7ba25a8c64bd4",
+    "outputHash": "1f5e306c3dbfd4c9b44f61343cbaa91511255f7a6197c3c8ae6c5c7ae60c18b1",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4074,
+    "date": "2026-12-07T00:10:59.175Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-2-240w.webp": {
+    "sourceHash": "f17766441e04aa8b3b136cd0a26955125bfc9d6c54f6927602f7ba25a8c64bd4",
+    "outputHash": "99beffa74cdc939fee8f95693ba7678751d6933cc3ac77aa9c9e1cbce1fddeae",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2560,
+    "date": "2026-12-07T00:10:59.180Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-3-400.webp": {
+    "sourceHash": "4514ff4a8fe0388f5f42a628adc3b63eea639229821a22a295e95c820cb38987",
+    "outputHash": "123fc0496d2860a8216c5b0349c156e318adf3f408f8efe6bae6781f500b784f",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 6270,
+    "date": "2026-12-07T00:10:59.186Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-3-240w.webp": {
+    "sourceHash": "4514ff4a8fe0388f5f42a628adc3b63eea639229821a22a295e95c820cb38987",
+    "outputHash": "4d3786e9e38268f9b6c4fc4d402e16f3354792b4e05788ea5e50969f5ed7fbdf",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3896,
+    "date": "2026-12-07T00:10:59.192Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-4-400.webp": {
+    "sourceHash": "b41196ef955e07d409c6aa008ae4afdf39655614f8614abcf21fc1c53612dfb3",
+    "outputHash": "9d3c9bf97eda0b0c3bcfc085c692969541a81d3cc0c18b32ba8675cefe418f56",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 5882,
+    "date": "2026-12-07T00:10:59.199Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-4-240w.webp": {
+    "sourceHash": "b41196ef955e07d409c6aa008ae4afdf39655614f8614abcf21fc1c53612dfb3",
+    "outputHash": "10f5b1007a159151bb5c5642b4c3f17dd9b2d6236a72858782d81b00b8ae95b0",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3734,
+    "date": "2026-12-07T00:10:59.204Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-5-400.webp": {
+    "sourceHash": "565e3138bf99002190781e0eeeffa891bffb12692e037579bffc0d7419529304",
+    "outputHash": "3f33056fbdfe74883dbc607780416e935a28a0d913ae819f7d970c0835674b13",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 4220,
+    "date": "2026-12-07T00:10:59.211Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-5-240w.webp": {
+    "sourceHash": "565e3138bf99002190781e0eeeffa891bffb12692e037579bffc0d7419529304",
+    "outputHash": "c7eb4f50210614a76b875983de1d0dc34bf01181f80723c74efdd76baaf16900",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2756,
+    "date": "2026-12-07T00:10:59.215Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-6-400.webp": {
+    "sourceHash": "92e7c1b6c924d12085840c4dfe0b31c42b143635272ccd1638ceec8198044981",
+    "outputHash": "da4ba17051c988799c892d5945c3e4ed0bef7827cc094f71844aea155b411faf",
+    "recipe": "kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 6924,
+    "date": "2026-12-07T00:10:59.222Z"
+  },
+  "media/products/kmo-265-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-265-6-240w.webp": {
+    "sourceHash": "92e7c1b6c924d12085840c4dfe0b31c42b143635272ccd1638ceec8198044981",
+    "outputHash": "efec0e4c3e963dbf77ac5cf935e181f431f355c15d2af69788093c36dcc68292",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4238,
+    "date": "2026-12-07T00:10:59.227Z"
   }
 }
