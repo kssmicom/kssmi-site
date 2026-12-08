@@ -8,7 +8,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { runPush, gitCommand, forbiddenPath, parseStatus } from '../scripts/push-main.mjs';
 import { projectRoot, temporaryRoot, ensureTemporaryRoot, createTask, archiveProjectCaches } from '../scripts/local-tools.mjs';
-import { readState, DEFAULT_ASTRO_PORT, DEFAULT_PHP_PORT, statePaths } from '../scripts/local-dev.mjs';
+import { readState, readGuardState, isPidAlive, DEFAULT_ASTRO_PORT, DEFAULT_PHP_PORT, statePaths } from '../scripts/local-dev.mjs';
 import { findPhp } from '../scripts/local-php.mjs';
 
 async function reservePort() {
@@ -649,5 +649,107 @@ test('--php-port propagates through state, readiness probe, --fresh and occupied
   } finally {
     call(['stop']);
     await foreignPhp.close();
+  }
+});
+
+test('dev-guard starts idempotently, heals 0-product cache loss, and stays stopped on explicit stop', { timeout: 90000 }, async () => {
+  const { root } = fixture();
+  const realRoot = fs.realpathSync(root);
+  write(realRoot, 'src/content/products/kmo-demo/kmo-demo.en.md', '---\ntitle: "Demo"\n---\n');
+  write(realRoot, 'src/cache-state.txt', 'healthy');
+  write(realRoot, 'node_modules/astro/package.json', '{"type":"module"}');
+  write(realRoot, 'node_modules/astro/dist/core/index.js', [
+    "import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http';",
+    "export async function dev(config) {",
+    "  // On cold restart after cache loss, simulate Astro rebuilding healthy product cache",
+    "  const stateFile = path.join(config.root, 'src/cache-state.txt');",
+    "  if (fs.existsSync(path.join(config.root, 'src/heal-on-restart.flag'))) fs.writeFileSync(stateFile, 'healthy');",
+    "  const server = http.createServer((req, res) => {",
+    "    const mode = fs.readFileSync(stateFile, 'utf8').trim();",
+    "    res.writeHead(200, { 'content-type': 'text/html' });",
+    "    if (mode === 'empty') res.end('<a><span>All Products</span><span>0</span></a>');",
+    "    else res.end('<a><span>All Products</span><span>1</span></a>');",
+    "  });",
+    "  await new Promise((resolve, reject) => { server.once('error', reject); server.listen(config.server.port, config.server.host, resolve); });",
+    "  return { address: server.address(), stop: () => new Promise(resolve => server.close(resolve)) };",
+    "}"
+  ].join('\n'));
+
+  const port = await reservePort();
+  const devScript = path.join(projectRoot, 'scripts/local-dev.mjs');
+  const guardScript = path.join(projectRoot, 'scripts/dev-guard.mjs');
+  const callDev = args => spawnSync(process.execPath, [devScript, ...args, '--source', realRoot], { encoding: 'utf8', windowsHide: true });
+
+  let guardChild = null;
+  try {
+    // 1. Start without default 10s guard, verify status + idempotent guard launch
+    const s1 = callDev(['start', '--port', String(port), '--no-browser']);
+    assert.equal(s1.status, 0, s1.stderr + s1.stdout);
+    const guard1 = readGuardState(realRoot);
+    assert.ok(guard1 && isPidAlive(guard1.pid), 'guard should be running after start');
+
+    const s2 = callDev(['start', '--port', String(port), '--no-browser']);
+    assert.equal(s2.status, 0, s2.stderr + s2.stdout);
+    const guard2 = readGuardState(realRoot);
+    assert.equal(guard2?.pid, guard1.pid, 'second start must not spawn a duplicate guard');
+
+    const statusOut = callDev(['status']);
+    assert.equal(statusOut.status, 0);
+    assert.match(statusOut.stdout, /Preview: running/);
+    assert.match(statusOut.stdout, /Guard: running/);
+
+    // Replace default 10s guard with a fast-interval (300ms) guard for deterministic testing
+    const stopRes = callDev(['stop']);
+    assert.equal(stopRes.status, 0, stopRes.stderr);
+    assert.equal(isPidAlive(guard1.pid), false, 'guard must exit on stop');
+
+    const s3 = callDev(['start', '--port', String(port), '--no-browser', '--no-guard']);
+    assert.equal(s3.status, 0, s3.stderr + s3.stdout);
+    const initialPid = readState(realRoot).pid;
+
+    const paths = statePaths(realRoot);
+    const logFd = fs.openSync(paths.guardLog, 'a');
+    guardChild = spawn(process.execPath, [guardScript, '--source', realRoot, '--port', String(port), '--interval-ms', '300'], {
+      detached: true,
+      windowsHide: true,
+      stdio: ['ignore', logFd, logFd]
+    });
+    guardChild.unref();
+    fs.closeSync(logFd);
+
+    for (let i = 0; i < 40; i++) {
+      const g = readGuardState(realRoot);
+      if (g && isPidAlive(g.pid)) break;
+      await new Promise(r => setTimeout(r, 100));
+    }
+    const fastGuard = readGuardState(realRoot);
+    assert.ok(fastGuard && isPidAlive(fastGuard.pid));
+
+    // 2. Inject 0-product cache loss and verify guard triggers cold restart
+    write(realRoot, 'src/heal-on-restart.flag', '1');
+    write(realRoot, 'src/cache-state.txt', 'empty');
+
+    let healedPid = initialPid;
+    for (let i = 0; i < 60; i++) {
+      const st = readState(realRoot);
+      if (st?.status === 'ready' && st.pid !== initialPid) {
+        healedPid = st.pid;
+        break;
+      }
+      await new Promise(r => setTimeout(r, 250));
+    }
+    assert.notEqual(healedPid, initialPid, 'guard should have cold-restarted dev server');
+    const healedHtml = await (await fetch(`http://127.0.0.1:${port}/product`)).text();
+    assert.match(healedHtml, />1<\/span>/);
+
+    // 3. Explicit stop must terminate guard and keep port closed
+    const stopAfterHeal = callDev(['stop']);
+    assert.equal(stopAfterHeal.status, 0, stopAfterHeal.stderr);
+    await new Promise(r => setTimeout(r, 800));
+    assert.equal(isPidAlive(fastGuard.pid), false, 'guard must stay stopped');
+    assert.equal(isPidAlive(healedPid), false, 'dev must stay stopped');
+    await assert.rejects(fetch(`http://127.0.0.1:${port}/product`));
+  } finally {
+    callDev(['stop']);
   }
 });
