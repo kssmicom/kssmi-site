@@ -10,15 +10,15 @@
 const CARD_SPEC = Object.freeze({
   key: 'card',
   suffix: '-400',
-  width: 400,
-  height: 300,
+  width: 600,
+  height: 600,
   quality: 85,
   fit: 'inside',
   withoutEnlargement: true,
   effort: 5,
   rotate: true,
   format: 'webp',
-  recipe: 'kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5',
+  recipe: 'kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5',
 });
 
 const THUMB_SPEC = Object.freeze({
@@ -75,8 +75,8 @@ export function assertFixedPolicy() {
   const { card, thumb } = VARIANT_SPECS;
   if (
     card.suffix !== '-400' ||
-    card.width !== 400 ||
-    card.height !== 300 ||
+    card.width !== 600 ||
+    card.height !== 600 ||
     card.quality !== 85 ||
     card.fit !== 'inside' ||
     card.withoutEnlargement !== true ||

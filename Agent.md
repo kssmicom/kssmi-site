@@ -234,8 +234,8 @@ gallery:
 **Product image derivatives:** policy is fixed and centralized in
 `src/config/image-variants.mjs` (frozen `VARIANT_SPECS`, EXIF-aware dimension
 math, and manifest provenance helpers). Every original under `products/` must
-have a same-basename `-400.webp` card variant (400×300 bounding box, WebP
-quality 85, `recipe: kssmi-v1:card:400x300:inside:noenlarge:rotate:webp:q85:e5`)
+have a same-basename `-400.webp` card variant (600×600 bounding box, WebP
+quality 85, `recipe: kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5`)
 and `-240w.webp` gallery thumbnail (240×240 bounding box, WebP quality 80,
 `recipe: kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5`).
 The optimizer uses EXIF `.rotate()`, `fit: 'inside'`, `withoutEnlargement: true`

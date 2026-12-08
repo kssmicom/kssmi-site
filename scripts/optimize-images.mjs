@@ -20,7 +20,7 @@
  *   - Derivatives and scripts/.optimize-manifest.json are written atomically.
  *
  * Variant settings (WebP, fit: 'inside', withoutEnlargement: true, effort: 5):
- *   - Card  (-400):  400x300, quality 85
+ *   - Card  (-400):  600x600, quality 85
  *   - Thumb (-240w): 240x240, quality 80
  *
  * Usage:

@@ -123,11 +123,11 @@ test('fixed policy config is frozen and EXIF / ±1px math behaves predictably', 
   assert.deepEqual(orientedDimensions(801, 601, 6), { width: 601, height: 801 });
 
   const portraitFromExif = expectedVariantDimensions(801, 601, VARIANT_SPECS.card, 6);
-  assert.deepEqual(portraitFromExif, { width: 225, height: 300 });
-  assert.equal(dimensionsMatchExpected(225, 300, portraitFromExif, VARIANT_SPECS.card).ok, true);
-  assert.equal(dimensionsMatchExpected(225, 299, portraitFromExif, VARIANT_SPECS.card).ok, true);
-  assert.equal(dimensionsMatchExpected(225, 298, portraitFromExif, VARIANT_SPECS.card).ok, false);
-  assert.equal(dimensionsMatchExpected(225, 301, portraitFromExif, VARIANT_SPECS.card).ok, false);
+  assert.deepEqual(portraitFromExif, { width: 450, height: 600 });
+  assert.equal(dimensionsMatchExpected(450, 600, portraitFromExif, VARIANT_SPECS.card).ok, true);
+  assert.equal(dimensionsMatchExpected(450, 599, portraitFromExif, VARIANT_SPECS.card).ok, true);
+  assert.equal(dimensionsMatchExpected(450, 598, portraitFromExif, VARIANT_SPECS.card).ok, false);
+  assert.equal(dimensionsMatchExpected(450, 601, portraitFromExif, VARIANT_SPECS.card).ok, false);
 });
 
 test('sidecar generation writes provenance hashes/recipes, preserves originals (SHA-256 unchanged), and respects folder rules', async () => {
@@ -165,7 +165,7 @@ test('sidecar generation writes provenance hashes/recipes, preserves originals (
     const cardMeta = await sharp(cardPath).metadata();
     const thumbMeta = await sharp(thumbPath).metadata();
     assert.equal(cardMeta.format, 'webp');
-    assert.ok(cardMeta.width <= 400 && cardMeta.height <= 300);
+    assert.ok(cardMeta.width <= 600 && cardMeta.height <= 600);
     assert.equal(thumbMeta.format, 'webp');
     assert.ok(thumbMeta.width <= 240 && thumbMeta.height <= 240);
   }
@@ -468,17 +468,17 @@ test('tampered derivative triggers OUTPUT_HASH_MISMATCH; fake WebP triggers WRON
   assert.equal(fakeVal.status, 1);
   assert.match(fakeVal.stderr, /WRONG_FORMAT/);
 
-  // 3. Pixel out-of-bounds (401x300) AND aspect ratio mismatch (400x300 when original is 800x400 -> expected 400x200) -> DIMENSION_MISMATCH
+  // 3. Pixel out-of-bounds (601x300) AND aspect ratio mismatch (600x400 when original is 800x400 -> expected 600x300) -> DIMENSION_MISMATCH
   const fx3 = createFixtureDirs();
   await createImage(path.join(fx3.mediaDir, 'products/sku-dim/wide.png'), { width: 800, height: 400, format: 'png' });
   assert.equal(runOptimizer(['--media-dir', fx3.mediaDir, '--manifest', fx3.manifestPath]).status, 0);
 
-  await createImage(path.join(fx3.mediaDir, 'products/sku-dim/wide-400.webp'), { width: 401, height: 200, format: 'webp' });
+  await createImage(path.join(fx3.mediaDir, 'products/sku-dim/wide-400.webp'), { width: 601, height: 300, format: 'webp' });
   const oobVal = runValidator(path.join(fx3.mediaDir, 'products'), ['--manifest', fx3.manifestPath, '--no-content-check']);
   assert.equal(oobVal.status, 1);
   assert.match(oobVal.stderr, /DIMENSION_MISMATCH/);
 
-  await createImage(path.join(fx3.mediaDir, 'products/sku-dim/wide-400.webp'), { width: 400, height: 300, format: 'webp' });
+  await createImage(path.join(fx3.mediaDir, 'products/sku-dim/wide-400.webp'), { width: 600, height: 400, format: 'webp' });
   const ratioVal = runValidator(path.join(fx3.mediaDir, 'products'), ['--manifest', fx3.manifestPath, '--no-content-check']);
   assert.equal(ratioVal.status, 1);
   assert.match(ratioVal.stderr, /DIMENSION_MISMATCH/);
@@ -494,7 +494,7 @@ test('EXIF orientation 6 and odd dimensions 801x601 optimize accurately and pass
   const rotatedJpg = path.join(mediaDir, 'products/sku-exif/rotated.jpg');
   const oddPng = path.join(mediaDir, 'products/sku-exif/odd.png');
 
-  // 801x601 JPEG with EXIF orientation 6 rotates to effective 601x801 portrait -> card 225x300, thumb 180x240
+  // 801x601 JPEG with EXIF orientation 6 rotates to effective 601x801 portrait -> card 450x600, thumb 180x240
   await createImage(rotatedJpg, { width: 801, height: 601, format: 'jpeg', orientation: 6 });
   await createImage(oddPng, { width: 801, height: 601, format: 'png' });
 
@@ -504,7 +504,7 @@ test('EXIF orientation 6 and odd dimensions 801x601 optimize accurately and pass
   const rotCardMeta = await sharp(path.join(mediaDir, 'products/sku-exif/rotated-400.webp')).metadata();
   const rotThumbMeta = await sharp(path.join(mediaDir, 'products/sku-exif/rotated-240w.webp')).metadata();
   assert.equal(rotCardMeta.orientation, undefined);
-  assert.ok(rotCardMeta.width <= 226 && rotCardMeta.width >= 224 && rotCardMeta.height === 300);
+  assert.ok(rotCardMeta.width <= 451 && rotCardMeta.width >= 449 && rotCardMeta.height === 600);
   assert.ok(rotThumbMeta.width <= 181 && rotThumbMeta.width >= 179 && rotThumbMeta.height === 240);
 
   const val = runValidator(path.join(mediaDir, 'products'), ['--manifest', manifestPath, '--no-content-check']);
