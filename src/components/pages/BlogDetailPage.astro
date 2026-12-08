@@ -218,6 +218,7 @@ const faqSchema = faqItems.length > 0
                 return (
                   <a
                     href={node.href}
+                    rel={node.count < MIN_BLOG_ARCHIVE_INDEX_COUNT ? 'nofollow' : undefined}
                     class:list={[
                       'flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-bold border transition-colors',
                       active
