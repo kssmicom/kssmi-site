@@ -491,7 +491,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
             id="name"
             name="name"
             required
-            autocomplete="name organization"
+            autocomplete="name"
             class="w-full px-4 py-3 bg-white text-stone-900 border border-stone-300 rounded-lg
                    focus:outline-hidden focus:border-[#8B7355]
                    transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none
@@ -609,7 +609,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
             required
             class="w-full px-4 py-3 bg-white text-stone-900 border border-stone-300 rounded-lg
                    focus:outline-hidden focus:border-[#8B7355]
-                   transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none resize-y
+                   transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none resize-none md:resize-y
                    placeholder:text-stone-500/85"
             placeholder={ph.details}
           ></textarea>

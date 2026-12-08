@@ -292,6 +292,22 @@ const websiteSchema = {
   <!-- View Transitions for SPA-like speed -->
   <ClientRouter />
 
+  <!-- Speculative prerendering on hover/pointerdown for near-instant internal navigation -->
+  <script type="speculationrules" set:html={JSON.stringify({
+    prerender: [{
+      where: {
+        and: [
+          { href_matches: '/*' },
+          { not: { href_matches: '/api/*' } },
+          { not: { href_matches: '/inquiry-form/*' } },
+          { not: { href_matches: '/*.php' } },
+          { not: { selector_matches: '[download], [data-astro-reload], [target=_blank]' } },
+        ],
+      },
+      eagerness: 'moderate',
+    }],
+  })} />
+
   <!-- Shared Turnstile API loader: must precede VisitorTracker and form widgets. -->
   <TurnstileApiLoader />
 
@@ -303,6 +319,10 @@ const websiteSchema = {
       var ENDPOINT = anonEndpoint;
       var lastFired = '';
       function fire() {
+        if (document.prerendering) {
+          document.addEventListener('prerenderingchange', fire, { once: true });
+          return;
+        }
         var path = window.location.pathname;
         if (!path || path === lastFired) return;
         lastFired = path;
