@@ -71018,5 +71018,285 @@
     "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
     "size": 16376,
     "date": "2026-12-08T12:52:37.490Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-1-400.webp": {
+    "sourceHash": "3c75de4ad78e4c45a7d4771d726cf9aaaeed94b455499d8503e6583f1a38f617",
+    "outputHash": "da2d37dce27b21a11535c7a0182843ddfa7c0e4b4df8115e3aca84497fc68ff1",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 15058,
+    "date": "2026-12-08T15:25:56.853Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-1-240w.webp": {
+    "sourceHash": "3c75de4ad78e4c45a7d4771d726cf9aaaeed94b455499d8503e6583f1a38f617",
+    "outputHash": "0c7145db5a72270d7c389018eb2f348d4b02f24dfa210d538f2c89d6c8c983bb",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3712,
+    "date": "2026-12-08T15:25:56.859Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-10-400.webp": {
+    "sourceHash": "90212ca1c9140c33c83e33c912c9dff7fc41fc5ec6f515ac80e2c1f4492df1f7",
+    "outputHash": "4b64d83342f1c773965a7015d613baa15d4a9cebaa22a241f909af56541d6ff4",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 11528,
+    "date": "2026-12-08T15:25:56.873Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-10-240w.webp": {
+    "sourceHash": "90212ca1c9140c33c83e33c912c9dff7fc41fc5ec6f515ac80e2c1f4492df1f7",
+    "outputHash": "d12c656fe6fe5da3f1793018cc85cd8d72f9f52d362fc5da31f4a5d5821a99cd",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2734,
+    "date": "2026-12-08T15:25:56.878Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-11-400.webp": {
+    "sourceHash": "b5f989fd3eeb731802175eb4c21351f83470f658f6b3775e780965d103355ac4",
+    "outputHash": "ce0b9bf654325f953dfe3b49326b4729fb6b5cb99b159d18f844ea4618c08e2f",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 17432,
+    "date": "2026-12-08T15:25:56.893Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-11-240w.webp": {
+    "sourceHash": "b5f989fd3eeb731802175eb4c21351f83470f658f6b3775e780965d103355ac4",
+    "outputHash": "38a320aea31e162daaa658174e1aa7356fb0d9a46772cd730cc3d13304422e19",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4452,
+    "date": "2026-12-08T15:25:56.898Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-12-400.webp": {
+    "sourceHash": "374139472114b438de70bef2ee3c60c3ad4f65fa84a887228dc4c81051ec6bdc",
+    "outputHash": "1a4c46a3b4a64e1bbf3e47270458a407da25cbd44cdb100d80b6bcf6468c853a",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 10842,
+    "date": "2026-12-08T15:25:56.912Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-12-240w.webp": {
+    "sourceHash": "374139472114b438de70bef2ee3c60c3ad4f65fa84a887228dc4c81051ec6bdc",
+    "outputHash": "8b8facbd83dddb77256ffd2c8b510199655dc386a1198a08ab4804d41c8abee3",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2800,
+    "date": "2026-12-08T15:25:56.917Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-13-400.webp": {
+    "sourceHash": "45b63b2724cfbb2af7e2d68f99e241ce9092712f0a7d8253f10993c271a7d11a",
+    "outputHash": "e3e8c310d82f3fef66bc9106af28331d88e92db012f8b0f53b7b8569e13189b6",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 14404,
+    "date": "2026-12-08T15:25:56.931Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-13-240w.webp": {
+    "sourceHash": "45b63b2724cfbb2af7e2d68f99e241ce9092712f0a7d8253f10993c271a7d11a",
+    "outputHash": "f868dc07bd90ad80936cf9ab0edf583078840102fe74139da8d77c4353d40cd3",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3602,
+    "date": "2026-12-08T15:25:56.939Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-14-400.webp": {
+    "sourceHash": "d029cd22b9b6bd20db7ca2bac9425cbc59719228026c91294aace4829800076f",
+    "outputHash": "810ff2f971c3f07b4448ce5502c8627f0bf1fa7ffac7eb08e90b99d0d2d34619",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 12058,
+    "date": "2026-12-08T15:25:56.953Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-14-240w.webp": {
+    "sourceHash": "d029cd22b9b6bd20db7ca2bac9425cbc59719228026c91294aace4829800076f",
+    "outputHash": "e6d7091d49a2522f5d19eea321df064cb18245c5e978aafe7d920c8f43536e2e",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2972,
+    "date": "2026-12-08T15:25:56.959Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-15-400.webp": {
+    "sourceHash": "af82d26ba860fd91125eb58dbd30514b129a8c81c0982e6a7c6b46586012b632",
+    "outputHash": "cf139686a1aa4018bbb1da92c79a8242c502d09592ea1d037239e047468f65c2",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 18064,
+    "date": "2026-12-08T15:25:56.975Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-15-240w.webp": {
+    "sourceHash": "af82d26ba860fd91125eb58dbd30514b129a8c81c0982e6a7c6b46586012b632",
+    "outputHash": "76cf950cec507fc97592a820abfdd801b66bf9b756a0c8e8d143decd7c194478",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4652,
+    "date": "2026-12-08T15:25:56.981Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-16-400.webp": {
+    "sourceHash": "03991296a113edbda57c9660434714cff3b959bfb0e999b1124731fbf6dd2550",
+    "outputHash": "bfe61fa2ed57f24b5f486142df482836c6a06eb469b43254b0af4df54829ac26",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 11704,
+    "date": "2026-12-08T15:25:56.995Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-16-240w.webp": {
+    "sourceHash": "03991296a113edbda57c9660434714cff3b959bfb0e999b1124731fbf6dd2550",
+    "outputHash": "85c0ec296bc4f182900ca7cb4a9c61d15da34631c7ac05200f369c89f2ec3862",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3214,
+    "date": "2026-12-08T15:25:56.999Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-17-400.webp": {
+    "sourceHash": "a923e49fc15763e314370f9ec9a340a6a1afcf21f29043a1d0731e692d272842",
+    "outputHash": "0b92a221b855d6f95314fcbff1d258c4b0dcaa386cec64e0737703852183dfc8",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 13846,
+    "date": "2026-12-08T15:25:57.013Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-17-240w.webp": {
+    "sourceHash": "a923e49fc15763e314370f9ec9a340a6a1afcf21f29043a1d0731e692d272842",
+    "outputHash": "26b7bc9d9203f21c9d252b10124ac24edcc5ae1fbdb47c7d5bdb41bd52bc40a7",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3398,
+    "date": "2026-12-08T15:25:57.018Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-18-400.webp": {
+    "sourceHash": "a74d3b2e5776b87fef7a20353b4dad65dd67b19d6a13363950ab551692258d4a",
+    "outputHash": "abaedca4a654b0d0b65eaa32653a4df7598d364a3c64ef57fc019bed7d821eab",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 11926,
+    "date": "2026-12-08T15:25:57.032Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-18-240w.webp": {
+    "sourceHash": "a74d3b2e5776b87fef7a20353b4dad65dd67b19d6a13363950ab551692258d4a",
+    "outputHash": "b7ddcc3ab4e268346070017e3bdc831a13fa78f1691b9f0fe014817192e9c61a",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2794,
+    "date": "2026-12-08T15:25:57.037Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-19-400.webp": {
+    "sourceHash": "879e2881a6895444420a19859e723beabb834d67dfab3cc20ef3a1cbaa9bd4ba",
+    "outputHash": "4fb56bf90232a3781cc1bae5d3e286a143fb125161106d35b74d8703a90aa91b",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 19030,
+    "date": "2026-12-08T15:25:57.053Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-19-240w.webp": {
+    "sourceHash": "879e2881a6895444420a19859e723beabb834d67dfab3cc20ef3a1cbaa9bd4ba",
+    "outputHash": "4a79e12b4c6395d4504a1afc5900799074bbff45844c17988de600485ee09982",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4860,
+    "date": "2026-12-08T15:25:57.059Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-2-400.webp": {
+    "sourceHash": "3bfbca45c0e7d690fdd66186dd7c20776f64e013405c67bacb557d023bfebc76",
+    "outputHash": "5463b94c15bedeae3ab80b4eef41915c97cfba8b248d91ecd22357d42afac732",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 12190,
+    "date": "2026-12-08T15:25:57.073Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-2-240w.webp": {
+    "sourceHash": "3bfbca45c0e7d690fdd66186dd7c20776f64e013405c67bacb557d023bfebc76",
+    "outputHash": "915a421bbc323082239af49c391e3f7012fba1c0d4f1f0c2387eb8d7ca8635a7",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3000,
+    "date": "2026-12-08T15:25:57.078Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-20-400.webp": {
+    "sourceHash": "5975903206669ff3d7b772a132bcca660a5851402471aa8c3d47e083eb1012f0",
+    "outputHash": "a0385604ae47b185941633be68fcf50e1e8745946d6298c46ecbc98716e67d48",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 12310,
+    "date": "2026-12-08T15:25:57.091Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-20-240w.webp": {
+    "sourceHash": "5975903206669ff3d7b772a132bcca660a5851402471aa8c3d47e083eb1012f0",
+    "outputHash": "6fb457676900ed96e93b6ab392dc1962abc62af8f470bda83133a17382728fda",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2900,
+    "date": "2026-12-08T15:25:57.097Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-3-400.webp": {
+    "sourceHash": "cd656b6281fc0fe7ef7327515685c8c774fa2b7bd5c21d7d2161cf79b8970093",
+    "outputHash": "84e6f22196254f0cfcce2b66fbe18e99a9156ef60889ccd577875bb83a2a659e",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 19266,
+    "date": "2026-12-08T15:25:57.114Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-3-240w.webp": {
+    "sourceHash": "cd656b6281fc0fe7ef7327515685c8c774fa2b7bd5c21d7d2161cf79b8970093",
+    "outputHash": "de378c0c6b212cae4c9361e29d697aaba76673fbdce59fdf508e4bf34bd76bd4",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4916,
+    "date": "2026-12-08T15:25:57.119Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-4-400.webp": {
+    "sourceHash": "5661906339d3692165a4b59e48db97cf8a35cd002dbd5d03603d6f8c891b3ef3",
+    "outputHash": "557fce52f7b643e5a32470a26f041b29131b4fc4ce4c75a354742fbf3fac72ec",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 11070,
+    "date": "2026-12-08T15:25:57.133Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-4-240w.webp": {
+    "sourceHash": "5661906339d3692165a4b59e48db97cf8a35cd002dbd5d03603d6f8c891b3ef3",
+    "outputHash": "d5ed66b418e1abe40c22b69b3f6bc78f2cbc40d81999594c9af0af9f2d25b202",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3064,
+    "date": "2026-12-08T15:25:57.137Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-5-400.webp": {
+    "sourceHash": "e7fadc11eb81562f2478dc86f77cc639a834b07fab52bb890b49cf72e8c2c040",
+    "outputHash": "0e034a60e5b3252a84b0089f171ed96cf3082483ce5f65fe1c1da4b39795c558",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 11534,
+    "date": "2026-12-08T15:25:57.151Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-5-240w.webp": {
+    "sourceHash": "e7fadc11eb81562f2478dc86f77cc639a834b07fab52bb890b49cf72e8c2c040",
+    "outputHash": "1fdcaa81eaa379f9fb25babf9ad68f5abf9a7cc477ae697be81856afcf89c41d",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2986,
+    "date": "2026-12-08T15:25:57.156Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-6-400.webp": {
+    "sourceHash": "4ccb45d310eaf2bf8d8c6bab517a8f81b6de22f2fb2c813017f0e3f662c0e136",
+    "outputHash": "ff44ebf276d3dd08a7c96631449b011d80f30ac227ea528c240509e638d58ecd",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 10254,
+    "date": "2026-12-08T15:25:57.169Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-6-240w.webp": {
+    "sourceHash": "4ccb45d310eaf2bf8d8c6bab517a8f81b6de22f2fb2c813017f0e3f662c0e136",
+    "outputHash": "1efc10a659c18cebfa12d4b80e7381ffdbac2f9412c5de54d649965a5a72cc23",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2514,
+    "date": "2026-12-08T15:25:57.173Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-7-400.webp": {
+    "sourceHash": "8ed76c68a56a433826f77eb744fc6cccfc6b32ee380557feb2dea7e498fea26c",
+    "outputHash": "407deb114c0d87383d182c94a5458ce982aa4f6d22ead4bb22b8c8691a572e9a",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 15470,
+    "date": "2026-12-08T15:25:57.188Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-7-240w.webp": {
+    "sourceHash": "8ed76c68a56a433826f77eb744fc6cccfc6b32ee380557feb2dea7e498fea26c",
+    "outputHash": "0edcb1f043a79b2d06f4da806b58c07676bb682d5326375258d84a2b32327c2c",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 4178,
+    "date": "2026-12-08T15:25:57.193Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-8-400.webp": {
+    "sourceHash": "e5c826609ed02fbf16d0fbb9ce9685002194fe4d4e03af5f7f669a7a900d09a6",
+    "outputHash": "feb2c282fd5feeefbcd64636ed790dfa4290cef04418e57f7717ec95404acbe8",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 11046,
+    "date": "2026-12-08T15:25:57.207Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-8-240w.webp": {
+    "sourceHash": "e5c826609ed02fbf16d0fbb9ce9685002194fe4d4e03af5f7f669a7a900d09a6",
+    "outputHash": "b068afb357f80bc902ab4e648f1d76aee79d02c7be74f26464c057197a933451",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 2866,
+    "date": "2026-12-08T15:25:57.211Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-9-400.webp": {
+    "sourceHash": "17868354cb45eba97c914bc48e8821a768a7f148c46441fb82baca7aa44c0b0d",
+    "outputHash": "cb6f5cd13277cf9c1d1da1de1b0c85d14f31baa6b91dcc962935099dfedee053",
+    "recipe": "kssmi-v2:card:600x600:inside:noenlarge:rotate:webp:q85:e5",
+    "size": 13538,
+    "date": "2026-12-08T15:25:57.225Z"
+  },
+  "media/products/kao-518-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-518-9-240w.webp": {
+    "sourceHash": "17868354cb45eba97c914bc48e8821a768a7f148c46441fb82baca7aa44c0b0d",
+    "outputHash": "e621472ada9c10872d60d6240efd38f57f5a206929f6a2430a9d511f14a60cd2",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3330,
+    "date": "2026-12-08T15:25:57.230Z"
   }
 }
