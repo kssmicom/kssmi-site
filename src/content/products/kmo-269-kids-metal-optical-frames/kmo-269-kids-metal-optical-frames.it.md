@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produttore Montature Ottiche Bambini in Metallo | KMO-269"
-seoDescription: "Montature ottiche per bambini esagonali flat-top in metallo 49-17-130mm con finitura bicolore a placcatura ionica; produzione OEM/ODM da 300 paia/modello."
+seoTitle: "Fabbrica OEM Montature da Vista Ragazzi Esagonali Metallo | KMO-269"
+seoDescription: "Montature esagonali in metallo a ponte piatto 49-17-130mm per ragazzi e preadolescenti, pronte per colorazioni a placcatura ionica su misura e ordini OEM/ODM da 300 paia/modello."
 seoKeywords: "montature ottiche bambini personalizzate, produttore montature metallo bambini, occhiali da vista bambini OEM ODM, fabbrica occhiali bambini private label, montature esagonali bambini, occhiali metallo placcatura ionica bambini, fornitore montature giovani"
 ---
 

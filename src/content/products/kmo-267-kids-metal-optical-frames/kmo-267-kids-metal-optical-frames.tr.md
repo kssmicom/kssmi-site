@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Özel Çocuk Metal Optik Çerçeve Üreticisi | KMO-267"
-seoDescription: "48-18-130mm genç ölçülerde kontrast iyon kaplamalı geometrik metal optik çerçeve; 300 çift/modelden başlayan özel marka OEM/ODM üretimi."
+seoTitle: "Genç Geometrik Metal Gözlük Çerçevesi OEM Fabrikası | KMO-267"
+seoDescription: "Genç ve küçük yüzler için 48-18-130mm fasetli geometrik metal gözlük çerçeveleri; Kssmi 300 çift/modelden başlayan özel marka OEM/ODM üretimi sunar."
 seoKeywords: "özel çocuk optik çerçeveler, çocuk metal gözlük çerçevesi üreticisi, genç optik çerçeveler OEM ODM, özel marka çocuk gözlük fabrikası, iyon kaplama metal çocuk gözlüğü, geometrik çocuk gözlük çerçevesi, moda metal optik çerçeveler"
 ---
 

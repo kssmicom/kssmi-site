@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Hersteller Kinder-Metall-Brillenfassungen nach Maß | KMO-270"
-seoDescription: "Rund-ovale Kinder-Metallbrillenfassung in 46-17-130mm mit zweifarbiger Ionenplattierung; Private-Label-OEM/ODM-Fertigung ab 300 Paar/Modell."
+seoTitle: "Hersteller Rund-Ovaler Kinder-Metall-Brillenfassungen | KMO-270"
+seoDescription: "Schlanke rund-ovale Metallfassungen im Maßstab 46-17-130mm für optische Kinderlinien, mit individueller zweifarbiger Ionenplattierung und OEM/ODM-Fertigung ab 300 Paar/Modell."
 seoKeywords: "kinder brillenfassungen nach maß, hersteller kinder metallbrillen, kinder optische fassungen OEM ODM, private label kinderbrillen fabrik, ionenplattierte metall kinderbrillen, runde kinderbrillen fassungen, lieferant jugend brille"
 ---
 

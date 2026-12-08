@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Armação Óptica Infantil de Metal | KMO-270"
-seoDescription: "Armação óptica infantil redondo-oval em metal 46-17-130mm com banho iônico bicolor; produção OEM/ODM de marca própria a partir de 300 pares/modelo."
+seoTitle: "Fabricante Armações Ópticas Infantis Redondo-Ovais de Metal | KMO-270"
+seoDescription: "Armações metálicas redondo-ovais esguias em 46-17-130mm para linhas ópticas infantis, com banho iônico bicolor sob medida e fabricação OEM/ODM a partir de 300 pares/modelo."
 seoKeywords: "armação óptica infantil personalizada, fabricante óculos metal infantil, armações óticas infantis OEM ODM, fábrica óculos marca própria infantil, óculos metal banho iônico crianças, armação redonda infantil, fornecedor armações jovens"
 ---
 

@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Monturas Ópticas Infantiles de Metal | KMO-269"
-seoDescription: "Monturas ópticas infantiles hexagonales flat-top de metal 49-17-130mm con acabado bitono de galvanoplastia iónica; producción OEM/ODM desde 300 pares/modelo."
+seoTitle: "Fábrica OEM de Gafas Juveniles Hexagonales de Metal | KMO-269"
+seoDescription: "Monturas metálicas hexagonales de barra superior plana en 49-17-130mm para niños mayores y preadolescentes, preparadas para acabados iónicos a medida y pedidos OEM/ODM desde 300 pares/modelo."
 seoKeywords: "monturas ópticas infantiles personalizadas, fabricante gafas metal niños, monturas ópticas niños OEM ODM, fábrica gafas infantiles marca propia, monturas hexagonales niños, gafas metal galvanoplastia iónica niños, proveedor monturas juveniles"
 ---
 

@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produsen Frame Optik Logam Bocah Kustom | KMO-268"
-seoDescription: "Frame optik logam poligonal bocah ukuran 46-17-130mm kanthi pelapisan ion rong werna; produksi label pribadi OEM/ODM wiwit 300 pasang/model."
+seoTitle: "Pabrik Bingkai Optik Logam Poligonal Anak | KMO-268"
+seoDescription: "Bingkai optik logam poligonal ukuran anak 46-17-130mm, nggabungake pinggiran tipis lan pelapisan ion rong werna kanggo produksi OEM/ODM label pribadi wiwit 300 pasang/model."
 seoKeywords: "frame optik bocah kustom, produsen frame kacamata logam bocah, frame optik poligonal bocah, pabrik kacamata OEM ODM bocah, frame optik label pribadi bocah, kacamata bocah logam pelapisan ion, frame optik logam fashion"
 ---
 

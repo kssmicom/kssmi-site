@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Pengilang Bingkai Optik Logam Kanak-Kanak | KMO-267"
-seoDescription: "Bingkai optik logam geometri remaja bersaiz 48-18-130mm dengan kemasan penyaduran ion kontras; pengeluaran OEM/ODM jenama sendiri dari 300 pasang/model."
+seoTitle: "Kilang OEM Bingkai Cermin Mata Logam Geometri Remaja | KMO-267"
+seoDescription: "Bingkai cermin mata logam geometri berfaset 48-18-130mm untuk remaja dan wajah kecil; Kssmi menyokong pengeluaran OEM/ODM label peribadi daripada 300 pasang/model."
 seoKeywords: "bingkai optik kanak-kanak tersuai, pengilang bingkai cermin mata logam kanak-kanak, bingkai optik remaja OEM ODM, kilang cermin mata kanak-kanak jenama sendiri, cermin mata kanak-kanak penyaduran ion, bingkai geometri kanak-kanak, bingkai optik logam fesyen"
 ---
 

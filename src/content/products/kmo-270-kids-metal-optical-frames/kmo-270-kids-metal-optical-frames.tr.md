@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Özel Çocuk Metal Optik Çerçeve Üreticisi | KMO-270"
-seoDescription: "İki tonlu iyon kaplamalı 46-17-130mm çocuk yuvarlak-oval metal optik çerçeve; 300 çift/modelden başlayan özel marka OEM/ODM üretim."
+seoTitle: "Çocuk Yuvarlak-Oval Metal Optik Çerçeve Üreticisi | KMO-270"
+seoDescription: "Çocuk optik serileri için 46-17-130mm oranlarında ince yuvarlak-oval metal çerçeveler; özel iki tonlu iyon kaplama ve 300 çift/modelden başlayan OEM/ODM üretimi."
 seoKeywords: "özel çocuk optik çerçeveler, çocuk metal gözlük çerçevesi üreticisi, çocuk optik çerçeve OEM ODM, özel marka çocuk gözlük fabrikası, iyon kaplamalı metal çocuk gözlüğü, yuvarlak çocuk optik çerçeve, genç optik çerçeve tedarikçisi"
 ---
 

@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Özel Çocuk Metal Optik Çerçeve Üreticisi | KMO-269"
-seoDescription: "49-17-130mm ölçülerinde iyon kaplamalı çift tonlu düz üst altıgen çocuk metal optik çerçeveler; 300 çift/modelden başlayan özel marka OEM/ODM üretimi."
+seoTitle: "Genç Altıgen Metal Gözlük Çerçevesi OEM Fabrikası | KMO-269"
+seoDescription: "Büyük çocuklar ve ön ergenler için 49-17-130mm düz üst hatlı altıgen metal çerçeveler; özel iyon kaplama yüzeyler ve 300 çift/modelden başlayan OEM/ODM siparişleri için üretilmiştir."
 seoKeywords: "özel çocuk optik çerçeveler, çocuk metal gözlük çerçevesi üreticisi, çocuk optik çerçeve OEM ODM, özel marka çocuk gözlük fabrikası, altıgen çocuk gözlük çerçevesi, iyon kaplama metal çocuk gözlüğü, genç optik çerçeve tedarikçisi"
 ---
 

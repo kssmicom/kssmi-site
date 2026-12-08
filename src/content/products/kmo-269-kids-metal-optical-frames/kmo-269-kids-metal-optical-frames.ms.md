@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Pengilang Bingkai Optik Logam Kanak-Kanak Tersuai | KMO-269"
-seoDescription: "Bingkai optik logam heksagon atas-rata kanak-kanak bersaiz 49-17-130mm dengan kemasan saduran ion dua tona; pengeluaran OEM/ODM label peribadi daripada 300 pasang/model."
+seoTitle: "Kilang OEM Bingkai Cermin Mata Logam Heksagon Remaja | KMO-269"
+seoDescription: "Bingkai logam heksagon bertepi atas rata bersaiz 49-17-130mm untuk kanak-kanak lebih besar dan praremaja, dibina untuk kemasan saduran ion tersuai dan tempahan OEM/ODM daripada 300 pasang/model."
 seoKeywords: "bingkai optik kanak-kanak tersuai, pengilang bingkai cermin mata logam kanak-kanak, bingkai optik kanak-kanak OEM ODM, kilang cermin mata kanak-kanak label peribadi, bingkai heksagon kanak-kanak, cermin mata logam saduran ion kanak-kanak, pembekal bingkai optik remaja"
 ---
 

@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Armações Ópticas Infantis de Metal | KMO-269"
-seoDescription: "Armações ópticas infantis hexagonais flat-top em metal 49-17-130mm com acabamento bitom por galvanoplastia iônica; produção OEM/ODM desde 300 pares/modelo."
+seoTitle: "Fábrica OEM de Óculos Juvenis Hexagonais de Metal | KMO-269"
+seoDescription: "Armações metálicas hexagonais de topo reto em 49-17-130mm para pré-adolescentes e jovens, preparadas para acabamentos iônicos sob medida e pedidos OEM/ODM a partir de 300 pares/modelo."
 seoKeywords: "armações ópticas infantis personalizadas, fabricante óculos metal infantil, armações ópticas infantis OEM ODM, fábrica óculos infantis marca própria, armações hexagonais infantis, óculos metal galvanoplastia iônica infantil, fornecedor armações juvenis"
 ---
 

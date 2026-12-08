@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante de Monturas Ópticas Infantiles de Metal | KMO-270"
-seoDescription: "Monturas ópticas infantiles redondo-ovaladas en metal 46-17-130mm con acabado bicolor iónico; fabricación OEM/ODM de marca privada desde 300 pares/modelo."
+seoTitle: "Fabricante de Monturas Ópticas Infantiles Redondo-Ovaladas de Metal | KMO-270"
+seoDescription: "Esbeltas monturas metálicas redondo-ovaladas en 46-17-130mm para líneas ópticas infantiles, con baño iónico bicolor a medida y fabricación OEM/ODM desde 300 pares/modelo."
 seoKeywords: "monturas ópticas infantiles personalizadas, fabricante gafas metal niños, monturas ópticas niños OEM ODM, fábrica gafas marca privada infantil, gafas metal baño iónico niños, monturas redondas infantiles, proveedor monturas juveniles"
 ---
 

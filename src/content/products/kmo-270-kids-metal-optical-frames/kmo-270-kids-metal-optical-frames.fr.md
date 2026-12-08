@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricant Montures Optiques Enfant en Métal Sur Mesure | KMO-270"
-seoDescription: "Montures optiques enfant rondes-ovales en métal 46-17-130mm à placage ionique bicolore ; fabrication OEM/ODM en marque propre dès 300 paires/modèle."
+seoTitle: "Fabricant Montures Optiques Enfant Rondes-Ovales Métal | KMO-270"
+seoDescription: "Fines montures métalliques rondes-ovales proportionnées en 46-17-130mm pour gammes optiques enfant, avec placage ionique bicolore sur mesure et fabrication OEM/ODM dès 300 paires/modèle."
 seoKeywords: "montures optiques enfant sur mesure, fabricant lunettes métal enfant, montures optiques enfants OEM ODM, usine lunettes marque propre enfant, lunettes métal placage ionique enfant, montures rondes enfant, fournisseur montures jeunes"
 ---
 

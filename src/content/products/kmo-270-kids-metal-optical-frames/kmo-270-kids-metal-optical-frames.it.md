@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produttore Montature da Vista Bambini Metallo su Misura | KMO-270"
-seoDescription: "Montature da vista per bambini tondo-ovali in metallo 46-17-130mm con finitura bicolore a placcatura ionica; produzione OEM/ODM private label da 300 paia/modello."
+seoTitle: "Produttore Montature da Vista Bambini Tondo-Ovali Metallo | KMO-270"
+seoDescription: "Sottili montature tondo-ovali in metallo proporzionate in 46-17-130mm per linee ottiche bambini, con placcatura ionica bicolore su misura e produzione OEM/ODM da 300 paia/modello."
 seoKeywords: "montature da vista bambini su misura, produttore occhiali metallo bambini, montature ottiche bambini OEM ODM, fabbrica occhiali private label bambini, occhiali metallo placcatura ionica, montature tonde bambini, fornitore montature giovani"
 ---
 

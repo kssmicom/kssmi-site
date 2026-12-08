@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Hersteller Maßgefertigter Kinder-Metallbrillen | KMO-268"
-seoDescription: "Polygonale Kinder-Metall-Brillenfassung in 46-17-130mm mit zweifarbiger Ionenplattierung; OEM/ODM-Eigenmarkenfertigung ab 300 Paar/Modell."
+seoTitle: "Fabrik für Polygonale Kinder-Metall-Brillenfassungen | KMO-268"
+seoDescription: "Polygonale Metall-Brillenfassungen in 46-17-130mm Kindergröße mit schmalen Rändern und zweifarbiger Ionenplattierung für Private-Label-OEM/ODM-Serien ab 300 Paar/Modell."
 seoKeywords: "kinder brillenfassungen nach maß, hersteller kinder metallbrillen, polygonale kinder brille, oem odm kinderbrillen fabrik, eigenmarke kinder korrektionsfassungen, ionenplattierte kinder metallbrille, fashion metall brille"
 ---
 

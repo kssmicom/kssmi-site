@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Nhà Sản Xuất Gọng Kính Kim Loại Trẻ Em | KMO-269"
-seoDescription: "Gọng kính quang học kim loại trẻ em hình lục giác đỉnh phẳng kích thước 49-17-130mm mạ ion hai tông màu; sản xuất OEM/ODM nhãn hiệu riêng từ 300 cặp/mẫu."
+seoTitle: "Xưởng OEM Gọng Kính Kim Loại Lục Giác Thanh Thiếu Niên | KMO-269"
+seoDescription: "Gọng kính kim loại lục giác viền trên phẳng kích thước 49-17-130mm cho trẻ lớn và thiếu niên, sẵn sàng cho lớp mạ ion tùy chỉnh và đơn hàng OEM/ODM từ 300 cặp/mẫu."
 seoKeywords: "gọng kính trẻ em tùy chỉnh, nhà sản xuất gọng kính kim loại trẻ em, gọng kính cận trẻ em OEM ODM, xưởng kính trẻ em nhãn hiệu riêng, gọng kính lục giác trẻ em, kính kim loại trẻ em mạ ion, nhà cung cấp gọng kính thiếu niên"
 ---
 

@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produttore Montature Ottiche Metallo Bambini | KMO-266"
-seoDescription: "Montature ottiche geometriche in metallo per bambini 47-17-130mm con finiture bicolore a placcatura ionica; produzione OEM/ODM da 300 paia/modello."
+seoTitle: "Fabbrica Montature da Vista Bambini Geometriche Metallo | KMO-266"
+seoDescription: "Montature geometriche arrotondate in metallo 47-17-130mm per linee ottiche bambini, con finiture a placcatura ionica su misura e produzione OEM/ODM da 300 paia/modello."
 seoKeywords: "montature ottiche bambini personalizzate, produttore occhiali metallo bambini, montature vista bambini OEM ODM, fabbrica occhiali bambini private label, occhiali bambini placcatura ionica, montature geometriche bambini, fornitore occhiali junior"
 ---
 

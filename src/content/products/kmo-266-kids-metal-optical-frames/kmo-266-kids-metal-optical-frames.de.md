@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Hersteller Metall-Kinderbrillenfassungen | KMO-266"
-seoDescription: "Geometrische Metall-Kinderbrillenfassung in 47-17-130mm mit zweifarbiger Ionenplattierung; Private-Label-OEM/ODM-Fertigung ab 300 Paar/Modell."
+seoTitle: "Fabrik für Geometrische Kinder-Metallbrillen nach Maß | KMO-266"
+seoDescription: "Weich gerundete geometrische Metallfassungen in 47-17-130mm für Kinderkollektionen, mit individueller Ionenplattierung und OEM/ODM-Fertigung ab 300 Paar/Modell."
 seoKeywords: "maßgefertigte Kinderbrillenfassungen, Metall-Kinderbrillen Hersteller, Kinder-Korrektionsbrillen OEM ODM, Private-Label Kinderbrillenfabrik, ionenplattierte Kinderbrillen, geometrische Kinderbrillenfassung, Jugendbrillen Lieferant"
 ---
 

@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Pengilang Bingkai Optik Logam Kanak-Kanak Tersuai | KMO-270"
-seoDescription: "Bingkai optik logam kanak-kanak bulat-bujur 46-17-130mm dengan kemasan saduran ion dua tona; pembuatan OEM/ODM label peribadi daripada 300 pasang/model."
+seoTitle: "Pengilang Bingkai Optik Logam Bulat-Bujur Kanak-Kanak | KMO-270"
+seoDescription: "Bingkai logam bulat-bujur ramping berskala 46-17-130mm untuk rangkaian optik kanak-kanak, dengan penyaduran ion dua tona tersuai dan pembuatan OEM/ODM daripada 300 pasang/model."
 seoKeywords: "bingkai optik kanak-kanak tersuai, pengilang bingkai cermin mata logam kanak-kanak, bingkai optik kanak-kanak OEM ODM, kilang cermin mata label peribadi kanak-kanak, cermin mata logam saduran ion kanak-kanak, bingkai cermin mata bulat kanak-kanak, pembekal bingkai optik remaja"
 ---
 

@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produsen Frame Optik Logam Anak Kustom | KMO-269"
-seoDescription: "Frame optik logam segi enem ndhuwur rata kanggo anak ukuran 49-17-130mm kanthi lapisan ion rong werna; produksi OEM/ODM label pribadi wiwit 300 pasang/model."
+seoTitle: "Pabrik OEM Bingkai Kacamata Logam Heksagonal Remaja | KMO-269"
+seoDescription: "Bingkai logam heksagonal ndhuwur rata ukuran 49-17-130mm kanggo anak luwih gedhe lan praremaja, digawe kanggo rampungan pelapisan ion kustom lan pesenan OEM/ODM wiwit 300 pasang/model."
 seoKeywords: "frame optik anak kustom, produsen kacamata logam anak, frame optik anak OEM ODM, pabrik kacamata anak label pribadi, frame segi enem anak, kacamata logam lapisan ion anak, supplier frame optik remaja"
 ---
 

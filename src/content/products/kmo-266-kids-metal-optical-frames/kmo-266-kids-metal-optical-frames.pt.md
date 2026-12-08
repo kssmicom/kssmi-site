@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Armações Ópticas Metal Infantis | KMO-266"
-seoDescription: "Armações ópticas geométricas de metal infantil em 47-17-130mm com acabamento bicolor por galvanoplastia iônica; produção OEM/ODM desde 300 pares/modelo."
+seoTitle: "Fábrica de Óculos Infantis Geométricos de Metal Sob Medida | KMO-266"
+seoDescription: "Armações metálicas geométricas suavemente arredondadas em 47-17-130mm para linhas infantis, com banho iônico sob medida e produção OEM/ODM a partir de 300 pares/modelo."
 seoKeywords: "armações ópticas infantis personalizadas, fabricante óculos metal infantil, armações de grau infantis OEM ODM, fábrica óculos infantis marca própria, óculos metal galvanoplastia iônica infantil, armações geométricas infantis, fornecedor óculos juvenil"
 ---
 

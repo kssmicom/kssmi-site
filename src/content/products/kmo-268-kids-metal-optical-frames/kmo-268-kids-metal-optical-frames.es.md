@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Monturas Ópticas Infantiles Metal Personalizadas | KMO-268"
-seoDescription: "Monturas ópticas infantiles poligonales 46-17-130mm con galvanoplastia iónica bicolor; fabricación OEM/ODM de marca propia desde 300 pares/modelo."
+seoTitle: "Fábrica de Monturas Ópticas Infantiles Poligonales de Metal | KMO-268"
+seoDescription: "Monturas ópticas poligonales de metal en 46-17-130mm para niños, combinando aros delgados y baño iónico bicolor para proyectos OEM/ODM de marca privada desde 300 pares/modelo."
 seoKeywords: "monturas ópticas infantiles personalizadas, fabricante gafas metal niños, monturas poligonales infantiles, fábrica gafas OEM ODM niños, gafas ópticas marca privada niños, monturas metal galvanoplastia iónica, monturas ópticas fashion de metal"
 ---
 

@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Monturas Ópticas Metal Niños | KMO-267"
-seoDescription: "Monturas ópticas geométricas juveniles de metal 48-18-130mm con acabados iónicos en contraste; producción OEM/ODM de marca privada desde 300 pares/modelo."
+seoTitle: "Fábrica OEM de Gafas Juveniles Geométricas de Metal | KMO-267"
+seoDescription: "Gafas metálicas geométricas facetadas en 48-18-130mm para jóvenes y rostros pequeños; Kssmi ofrece producción OEM/ODM de marca privada desde 300 pares/modelo."
 seoKeywords: "monturas ópticas niños personalizadas, fabricante gafas metal niños, monturas ópticas juveniles OEM ODM, fábrica gafas niños marca privada, gafas metal galvanoplastia iónica, monturas geométricas niños, monturas ópticas moda metal"
 ---
 

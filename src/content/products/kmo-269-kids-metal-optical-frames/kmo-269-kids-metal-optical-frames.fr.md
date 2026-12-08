@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricant Montures Optiques Enfant en Métal | KMO-269"
-seoDescription: "Montures optiques enfant hexagonales flat-top en métal 49-17-130mm avec finition bicolore par placage ionique ; production OEM/ODM dès 300 paires/modèle."
+seoTitle: "Usine OEM Montures Optiques Jeunes Hexagonales Métal | KMO-269"
+seoDescription: "Montures métalliques hexagonales à barre supérieure plate en 49-17-130mm pour grands enfants et préadolescents, conçues pour placages ioniques sur mesure et commandes OEM/ODM dès 300 paires/modèle."
 seoKeywords: "montures optiques enfant sur mesure, fabricant lunettes métal enfant, montures optiques enfant OEM ODM, usine lunettes enfant marque privée, montures hexagonales enfant, lunettes métal placage ionique enfant, fournisseur montures jeunes"
 ---
 

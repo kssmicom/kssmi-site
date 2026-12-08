@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produttore Montature Ottiche Bambini Metallo Personalizzate | KMO-268"
-seoDescription: "Montature ottiche poligonali per bambini 46-17-130mm con placcatura ionica bicolore; produzione OEM/ODM private label da 300 paia/modello."
+seoTitle: "Fabbrica Montature Ottiche Bambini Poligonali Metallo | KMO-268"
+seoDescription: "Montature ottiche poligonali in metallo 46-17-130mm per bambini, con cerchi sottili e placcatura ionica bicolore per produzioni OEM/ODM private label da 300 paia/modello."
 seoKeywords: "montature ottiche bambini personalizzate, produttore montature metallo bambini, occhiali da vista poligonali bambini, fabbrica occhiali OEM ODM bambini, montature ottiche private label bambini, occhiali metallo placcatura ionica, montature ottiche fashion in metallo"
 ---
 

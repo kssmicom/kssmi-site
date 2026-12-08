@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Custom Kids Metal Optical Frames Manufacturer | KMO-270"
-seoDescription: "Kids round-oval metal optical frames in 46-17-130mm proportions with ion-plated two-tone finishes; private-label OEM/ODM manufacturing from 300 pairs/model."
+seoTitle: "Kids Round-Oval Metal Optical Frames Manufacturer | KMO-270"
+seoDescription: "Slender round-oval metal frames scaled at 46-17-130mm for kids' optical lines, with custom two-tone ion plating and OEM/ODM manufacturing from 300 pairs/model."
 seoKeywords: "custom kids optical frames, kids metal eyeglass frames manufacturer, children optical frames OEM ODM, private label kids eyewear factory, ion-plated metal kids glasses, round kids spectacle frames, youth optical frames supplier"
 ---
 

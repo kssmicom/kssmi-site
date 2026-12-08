@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricant Montures Optiques Métal Enfants | KMO-266"
-seoDescription: "Montures optiques géométriques en métal pour enfants 47-17-130mm à finitions bicolores par placage ionique ; production OEM/ODM dès 300 paires/modèle."
+seoTitle: "Usine Montures Optiques Enfant Géométriques Métal Sur Mesure | KMO-266"
+seoDescription: "Montures métalliques géométriques adoucies en 47-17-130mm pour gammes enfant, avec finitions par placage ionique sur mesure et production OEM/ODM dès 300 paires/modèle."
 seoKeywords: "montures optiques enfants personnalisées, fabricant lunettes métal enfants, montures vue enfants OEM ODM, usine lunettes enfants marque privée, lunettes métal placage ionique enfants, montures géométriques enfants, fournisseur optique junior"
 ---
 

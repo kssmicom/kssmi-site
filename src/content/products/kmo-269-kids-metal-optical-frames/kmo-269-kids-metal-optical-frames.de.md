@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Hersteller Kinder-Metall-Brillenfassungen | KMO-269"
-seoDescription: "Sechseckige Flat-Top Kinder-Metall-Brillenfassungen in 49-17-130mm mit zweifarbiger Ionenplattierung; Private-Label-OEM/ODM-Fertigung ab 300 Paar/Modell."
+seoTitle: "OEM-Fabrik für Sechseckige Jugend-Metallbrillen | KMO-269"
+seoDescription: "Sechseckige Metallfassungen mit gerader Oberlinie in 49-17-130mm für ältere Kinder und Tweens, ausgelegt auf individuelle Ionenplattierungen und OEM/ODM-Aufträge ab 300 Paar/Modell."
 seoKeywords: "kinder brillenfassungen nach maß, hersteller kinder metallbrillen, kinderbrillen OEM ODM, eigenmarke kinderbrillen fabrik, sechseckige kinder brillenfassung, ionenplattierte kinder metallbrillen, jugend brille lieferant"
 ---
 

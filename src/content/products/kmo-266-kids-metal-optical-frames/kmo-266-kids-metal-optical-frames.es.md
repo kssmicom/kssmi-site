@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Monturas Ópticas Metal Niños | KMO-266"
-seoDescription: "Monturas ópticas geométricas de metal para niños en 47-17-130mm con acabados bicolores por galvanoplastia iónica; producción OEM/ODM desde 300 pares/modelo."
+seoTitle: "Fábrica de Gafas Infantiles Geométricas de Metal a Medida | KMO-266"
+seoDescription: "Monturas metálicas geométricas suavemente redondeadas en 47-17-130mm para líneas infantiles, con acabados iónicos a medida y producción OEM/ODM desde 300 pares/modelo."
 seoKeywords: "monturas ópticas niños personalizadas, fabricante gafas metal niños, monturas graduadas infantiles OEM ODM, fábrica gafas niños marca propia, gafas metal galvanoplastia iónica niños, monturas geométricas infantiles, proveedor gafas juveniles"
 ---
 

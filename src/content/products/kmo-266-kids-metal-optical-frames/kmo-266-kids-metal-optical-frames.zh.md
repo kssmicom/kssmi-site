@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "定制儿童金属光学眼镜架制造工厂 | KMO-266"
-seoDescription: "儿童几何金属光学镜架，47-17-130mm 比例搭配离子电镀双色表面处理；支持自有品牌 OEM/ODM 生产，300 付/款起订。"
+seoTitle: "定制儿童几何金属眼镜架工厂 | KMO-266"
+seoDescription: "专为儿童眼镜系列打造的 47-17-130mm 柔和圆润几何金属镜架，支持离子电镀定制表面处理及 300 付/款起的 OEM/ODM 生产。"
 seoKeywords: "定制儿童光学镜架, 儿童金属眼镜架制造商, 儿童光学眼镜 OEM ODM, 自有品牌儿童眼镜工厂, 离子电镀儿童金属眼镜, 几何款儿童光学镜框, 青少年光学镜架供应商"
 ---
 

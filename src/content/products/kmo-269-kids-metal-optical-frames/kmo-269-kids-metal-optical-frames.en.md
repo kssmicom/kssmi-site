@@ -36,8 +36,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Custom Kids Metal Optical Frames Manufacturer | KMO-269"
-seoDescription: "Kids flat-top hexagonal metal optical frames in 49-17-130mm sizing with ion-plated two-tone finishes; private-label OEM/ODM production from 300 pairs/model."
+seoTitle: "Youth Hexagonal Metal Spectacle Frames OEM Factory | KMO-269"
+seoDescription: "Flat-top hexagonal metal frames in 49-17-130mm sizing for older kids and tweens, built for custom ion-plated finishes and OEM/ODM orders from 300 pairs/model."
 seoKeywords: "custom kids optical frames, kids metal eyeglass frames manufacturer, children optical frames OEM ODM, private label kids eyewear factory, hexagonal kids spectacle frames, ion-plated metal kids glasses, youth optical frames supplier"
 ---
 

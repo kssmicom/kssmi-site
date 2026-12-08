@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricant Montures Optiques Enfant Métal Personnalisées | KMO-268"
-seoDescription: "Montures optiques enfant polygonales 46-17-130mm à placage ionique bicolore ; fabrication OEM/ODM marque propre dès 300 paires/modèle."
+seoTitle: "Usine Montures Optiques Enfant Polygonales Métal | KMO-268"
+seoDescription: "Montures optiques polygonales en métal 46-17-130mm taille enfant, associant cerclage fin et placage ionique bicolore pour vos séries OEM/ODM en marque propre dès 300 paires/modèle."
 seoKeywords: "montures optiques enfant personnalisées, fabricant lunettes métal enfant, montures polygonales enfant, usine lunettes OEM ODM enfant, montures optiques marque propre enfant, lunettes métal placage ionique, montures optiques mode en métal"
 ---
 

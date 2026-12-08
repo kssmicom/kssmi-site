@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Nhà Sản Xuất Gọng Kính Kim Loại Trẻ Em | KMO-266"
-seoDescription: "Gọng kính kim loại hình học cho trẻ em kích thước 47-17-130mm hoàn thiện mạ ion hai tông màu; sản xuất OEM/ODM nhãn hiệu riêng từ 300 cặp/mẫu."
+seoTitle: "Xưởng Gọng Kính Kim Loại Hình Học Trẻ Em Tùy Chỉnh | KMO-266"
+seoDescription: "Gọng kính kim loại dáng hình học bo tròn mềm mại tỷ lệ 47-17-130mm cho dòng kính trẻ em, hoàn thiện mạ ion tùy chỉnh và sản xuất OEM/ODM từ 300 cặp/mẫu."
 seoKeywords: "gọng kính trẻ em tùy chỉnh, nhà sản xuất gọng kính kim loại trẻ em, gọng kính cận trẻ em OEM ODM, xưởng kính trẻ em nhãn riêng, kính kim loại mạ ion trẻ em, gọng kính hình học trẻ em, nhà cung cấp kính thiếu niên"
 ---
 

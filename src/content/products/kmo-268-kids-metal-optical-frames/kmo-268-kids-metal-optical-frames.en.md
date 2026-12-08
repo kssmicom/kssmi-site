@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Custom Kids Metal Optical Frames Manufacturer | KMO-268"
-seoDescription: "Polygonal kids metal optical frames in 46-17-130mm proportions with ion-plated two-tone finishes; OEM/ODM private-label manufacturing from 300 pairs/model."
+seoTitle: "Children's Polygonal Metal Optical Frames Factory | KMO-268"
+seoDescription: "Polygonal metal optical frames in 46-17-130mm kids' sizing, pairing slim rims with two-tone ion plating for private-label OEM/ODM runs from 300 pairs/model."
 seoKeywords: "custom kids optical frames, kids metal eyeglass frames manufacturer, polygonal kids spectacle frames, OEM ODM children eyewear factory, private label kids optical frames, ion-plated metal kids glasses, fashion metal optical frames"
 ---
 

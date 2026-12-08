@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Armações Ópticas Metal Infantil | KMO-267"
-seoDescription: "Armações ópticas geométricas juvenis em metal 48-18-130mm com acabamentos iônicos em contraste; produção OEM/ODM marca própria a partir de 300 pares/modelo."
+seoTitle: "Fábrica OEM de Óculos Juvenis Geométricos de Metal | KMO-267"
+seoDescription: "Armações de óculos metálicas geométricas facetadas em 48-18-130mm para jovens e rostos pequenos; a Kssmi oferece produção OEM/ODM de marca própria a partir de 300 pares/modelo."
 seoKeywords: "armações ópticas infantis personalizadas, fabricante óculos metal infantil, armações ópticas juvenis OEM ODM, fábrica óculos infantil marca própria, óculos metal galvanoplastia iônica, armações geométricas infantis, armações ópticas moda metal"
 ---
 

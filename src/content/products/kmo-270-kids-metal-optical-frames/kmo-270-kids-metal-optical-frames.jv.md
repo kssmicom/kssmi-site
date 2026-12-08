@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produsen Bingkai Optik Logam Anak Kustom | KMO-270"
-seoDescription: "Bingkai optik logam anak bunder-oval 46-17-130mm kanthi pelapisan ion rong werna; produksi OEM/ODM label pribadi wiwit 300 pasang/model."
+seoTitle: "Produsen Bingkai Optik Logam Bunder-Oval Anak | KMO-270"
+seoDescription: "Bingkai logam bunder-oval ramping ukuran 46-17-130mm kanggo lini optik anak, kanthi pelapisan ion rong werna kustom lan manufaktur OEM/ODM wiwit 300 pasang/model."
 seoKeywords: "bingkai optik anak kustom, produsen bingkai kacamata logam anak, bingkai optik anak OEM ODM, pabrik kacamata label pribadi anak, kacamata logam pelapisan ion anak, bingkai kacamata bunder anak, supplier bingkai optik remaja"
 ---
 

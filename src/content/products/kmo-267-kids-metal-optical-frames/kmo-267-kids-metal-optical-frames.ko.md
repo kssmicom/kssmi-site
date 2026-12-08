@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "맞춤형 키즈 메탈 안경테 제조사 | KMO-267"
-seoDescription: "48-18-130mm 비율과 대비 이온 도금 마감을 적용한 주니어 지오메트릭 메탈 안경테; 모델당 최소 300개부터 프라이빗 라벨 OEM/ODM 생산."
+seoTitle: "주니어 기하학 메탈 안경테 OEM 공장 | KMO-267"
+seoDescription: "청소년 및 작은 얼굴형을 위한 48-18-130mm 패싯 기하학 메탈 안경테; Kssmi는 모델당 300개부터 프라이빗 라벨 OEM/ODM 생산을 지원합니다."
 seoKeywords: "맞춤형 키즈 안경테, 아동용 메탈 안경테 제조사, 주니어 안경테 OEM ODM, 프라이빗 라벨 키즈 아이웨어 공장, 이온 도금 메탈 아동 안경, 지오메트릭 키즈 안경테, 패션 메탈 안경테"
 ---
 

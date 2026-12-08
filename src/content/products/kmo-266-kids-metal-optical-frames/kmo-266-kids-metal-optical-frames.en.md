@@ -46,8 +46,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Custom Kids Metal Optical Frames Manufacturer | KMO-266"
-seoDescription: "Kids geometric metal optical frames in 47-17-130mm proportions with ion-plated dual-tone finishes; private-label OEM/ODM production from 300 pairs/model."
+seoTitle: "Custom Kids Geometric Metal Eyeglass Frames Factory | KMO-266"
+seoDescription: "Softly rounded geometric metal frames scaled at 47-17-130mm for children's eyewear lines, with custom ion-plated finishes and OEM/ODM runs from 300 pairs/model."
 seoKeywords: "custom kids optical frames, kids metal eyeglass frames manufacturer, children optical frames OEM ODM, private label kids eyewear factory, ion-plated metal kids glasses, geometric kids spectacle frames, youth optical frames supplier"
 ---
 

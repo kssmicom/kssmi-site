@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Pengeluar Bingkai Optik Logam Kanak-Kanak Tersuai | KMO-268"
-seoDescription: "Bingkai optik logam poligon kanak-kanak bersaiz 46-17-130mm dengan kemasan saduran ion dwitona; pembuatan label peribadi OEM/ODM bermula 300 pasang/model."
+seoTitle: "Kilang Bingkai Optik Logam Poligon Kanak-Kanak | KMO-268"
+seoDescription: "Bingkai optik logam poligon bersaiz kanak-kanak 46-17-130mm, menggabungkan rim nipis dengan penyaduran ion dua tona untuk tempahan OEM/ODM label peribadi daripada 300 pasang/model."
 seoKeywords: "bingkai optik kanak-kanak tersuai, pengeluar bingkai cermin mata logam kanak-kanak, bingkai optik poligon kanak-kanak, kilang cermin mata OEM ODM kanak-kanak, bingkai optik label peribadi kanak-kanak, cermin mata kanak-kanak saduran ion, bingkai optik logam fesyen"
 ---
 

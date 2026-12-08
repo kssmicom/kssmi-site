@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Özel Çocuk Metal Optik Çerçeve Üreticisi | KMO-268"
-seoDescription: "46-17-130mm çocuk ölçülerinde iyon kaplamalı iki renkli çokgen metal optik çerçeve; 300 çift/model'den başlayan OEM/ODM özel marka üretimi."
+seoTitle: "Çocuk Çokgen Metal Optik Çerçeve Fabrikası | KMO-268"
+seoDescription: "46-17-130mm çocuk ölçüsünde çokgen metal optik çerçeveler; ince çerçeve halkalarını iki tonlu iyon kaplamayla birleştirerek 300 çift/modelden başlayan özel marka OEM/ODM üretim sunar."
 seoKeywords: "özel çocuk optik çerçeveler, çocuk metal gözlük çerçevesi üreticisi, çokgen çocuk optik çerçeve, OEM ODM çocuk gözlük fabrikası, özel marka çocuk optik çerçeve, iyon kaplama metal çocuk gözlüğü, moda metal optik çerçeveler"
 ---
 

@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Fabricante Armações Ópticas Infantis Metal Personalizadas | KMO-268"
-seoDescription: "Armações ópticas infantis poligonais 46-17-130mm com galvanoplastia iônica bicolor; produção OEM/ODM de marca própria a partir de 300 pares/modelo."
+seoTitle: "Fábrica de Armações Ópticas Infantis Poligonais de Metal | KMO-268"
+seoDescription: "Armações ópticas poligonais em metal 46-17-130mm tamanho infantil, unindo aros finos e banho iônico bicolor para projetos OEM/ODM de marca própria a partir de 300 pares/modelo."
 seoKeywords: "armações ópticas infantis personalizadas, fabricante óculos metal infantil, armações poligonais infantis, fábrica óculos OEM ODM infantil, armações ópticas marca própria infantil, óculos metal galvanoplastia iônica, armações ópticas fashion em metal"
 ---
 

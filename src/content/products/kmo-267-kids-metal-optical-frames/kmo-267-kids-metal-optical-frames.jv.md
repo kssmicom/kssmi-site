@@ -41,8 +41,8 @@ customizable: true
 featured: true
 
 # ── SEO & GEO METADATA ───────────────────────────────
-seoTitle: "Produsen Pigura Kacamata Logam Bocah | KMO-267"
-seoDescription: "Pigura optik logam geometris remaja ukuran 48-18-130mm kanthi finishing pelapisan ion kontras; produksi OEM/ODM merek pribadi wiwit 300 pasang/model."
+seoTitle: "Pabrik OEM Bingkai Kacamata Logam Geometris Remaja | KMO-267"
+seoDescription: "Bingkai kacamata logam geometris faset 48-18-130mm kanggo remaja lan rai cilik; Kssmi ndhukung produksi OEM/ODM label pribadi wiwit 300 pasang/model."
 seoKeywords: "pigura kacamata bocah khusus, produsen pigura kacamata logam bocah, pigura optik remaja OEM ODM, pabrik kacamata bocah merek pribadi, kacamata bocah logam pelapisan ion, pigura geometris bocah, pigura optik logam fashion"
 ---
 
