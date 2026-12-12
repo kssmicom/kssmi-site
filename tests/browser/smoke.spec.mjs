@@ -402,3 +402,24 @@ test('contact: load each avatar and script once, keep inquiry and contact action
   await expect(faq).toHaveJSProperty('open', true);
   await expectCleanPage(page, testInfo);
 });
+
+test('quote: reuse script preloads and preserve selected specifications', async ({ page }, testInfo) => {
+  const requests = [];
+  page.on('request', request => requests.push(request.url()));
+  await page.goto('/quote/?sku=ks-test&specs=KS-LN-001,KS-LN-002');
+  const hints = await page.locator('link[data-initial-only][as="script"]').evaluateAll(nodes => nodes.map(n => n.href));
+  expect(new Set(hints).size).toBe(5);
+  for (const hint of hints) expect(requests.filter(url => url === hint), hint).toHaveLength(1);
+  expect(requests.some(url => url.includes('vjt-tracker'))).toBe(false);
+  const form = page.locator('#inquiry-form');
+  await expect(form).toHaveAttribute('data-submit-bound', '1');
+  await expect(form.locator('[name="product_sku"]')).toHaveValue('KS-TEST');
+  await expect(form.locator('#selected-specs-count')).toHaveText('2');
+  await page.locator('#cookie-btn-reject').click();
+  await form.locator('[data-quote-spec-remove="KS-LN-001"]').click();
+  expect(new URL(page.url()).searchParams.get('specs')).toBe('KS-LN-002');
+  await form.locator('#selected-specs-clear').click();
+  await expect(form.locator('#selected-specs-panel')).toBeHidden();
+  expect(new URL(page.url()).searchParams.has('specs')).toBe(false);
+  await expectCleanPage(page, testInfo);
+});
