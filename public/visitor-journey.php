@@ -47,7 +47,7 @@ $_GET = kssmi_admin_normalize_request($_GET, [
     'tp' => 16,
     'prod_date_from' => 16,
     'prod_date_to' => 16,
-    'sl_search' => 256,
+    'sl_search' => 4096,
     'sl_tracking' => 16,
     'sl_page' => 8,
 ]);

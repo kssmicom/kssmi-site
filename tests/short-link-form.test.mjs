@@ -69,6 +69,7 @@ test('both pages use the shared form and Track, neighbors and Back retain list s
     assert.ok(template.includes("readfile(__DIR__ . '/js/short-link-form.js')"));
     assert.ok(template.includes('short_link_empty_history('));
   }
+  assert.match(page, /'sl_search'\s*=>\s*4096\b/, 'dashboard must retain full destination URLs');
   const links = [...page.matchAll(/href="(\?tab=short-links[^"]+)"/g)].map(m => m[1]);
   const tracking = links.filter(link => link.includes('sl_tracking='));
   assert.equal(tracking.length, 2);
