@@ -1,0 +1,9 @@
+---
+import { runtimeAssetUrl } from '../config/runtimeAssets.mjs';
+
+// Only use on pages that always render the inquiry form and contact bootstrap.
+const scripts = ['form-turnstile', 'inquiry-form', 'vjt-capability-proof', 'vjt-contact-core', 'vjt-loader'];
+---
+{!import.meta.env.DEV && scripts.map(name => (
+  <link rel="preload" as="script" data-initial-only href={runtimeAssetUrl(name)} fetchpriority="low" />
+))}

@@ -24,11 +24,18 @@ import S08_IP from '../../components/collection/about/S08_IP.astro';
 import S09_Fit from '../../components/collection/about/S09_Fit.astro';
 import S10_Team from '../../components/collection/about/S10_Team.astro';
 import S11_FAQ from '../../components/collection/about/S11_FAQ.astro';
+import InquiryRuntimePreloads from '../InquiryRuntimePreloads.astro';
 import InquiryFormLazy from '../../components/InquiryFormLazy.astro';
 
 const { lang = 'en' } = Astro.props as { lang?: string };
 const isRTL = lang === 'ar';
 const isEnglish = lang === 'en';
+
+// Load the shared hero and proof-strip content once. Preload the exact rendered image.
+const heroEntry =
+  (await getEntry('collection', `about-us/001-hero/s01_hero.${lang}`)) ??
+  (await getEntry('collection', 'about-us/001-hero/s01_hero.en'));
+const hero = heroEntry?.data?.s01_hero;
 
 let seoTitle = 'About Us | Kssmi Eyewear';
 let seoDescription = "Learn about Kssmi Eyewear's history and manufacturing capability.";
@@ -59,14 +66,16 @@ if (isEnglish) {
   description={seoDescription}
   keywords={seoKeywords}
   image={ogImage}
+  lcpImage={hero?.image}
   lang={lang}
   noindex={false}
 >
   <Header lang={lang} />
 
   <main id="main-content" tabindex="-1" dir={isRTL ? 'rtl' : 'ltr'}>
-    <S01_Hero lang={lang} />
-    <S01b_ProofStrip lang={lang} />
+    <S01_Hero lang={lang} hero={hero} />
+    <InquiryRuntimePreloads />
+    <S01b_ProofStrip lang={lang} hero={hero} />
     <S02_Position lang={lang} />
     <S03_Materials lang={lang} />
     <S04_Engineering lang={lang} />

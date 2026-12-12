@@ -344,3 +344,30 @@ for (const [prefix, next, remove, size] of [
     await expectCleanPage(page, testInfo);
   });
 }
+
+test('about: preload the actual hero once, preserve video fallback, FAQ and inquiry', async ({ page }, testInfo) => {
+  const requests = [];
+  page.on('request', request => requests.push(request.url()));
+  await page.goto('/about-us/');
+  const hero = page.locator('#about-hero img');
+  await hero.evaluate(image => image.decode());
+  const src = await hero.getAttribute('src');
+  await expect(page.locator('link[rel="preload"][as="image"]')).toHaveAttribute('href', src);
+  expect(requests.filter(url => url === new URL(src, ORIGIN).href)).toHaveLength(1);
+  const hints = await page.locator('link[data-initial-only]').evaluateAll(links => links.map(link => link.href));
+  expect(hints.length).toBeGreaterThan(0);
+  for (const hint of hints) expect(requests.filter(url => url === hint), hint).toHaveLength(1);
+  expect(requests.some(url => url.includes('vjt-tracker') || url.includes('video.gumlet.io'))).toBe(false);
+  await page.locator('#cookie-btn-reject').click();
+  const card = page.locator('[data-video-card]').first();
+  await expect(card.locator('[data-video-error]')).toBeHidden();
+  // Third-party media is blocked by this suite. A failed play must restore the cover.
+  await card.locator('[data-video-play]').click();
+  await expect(card.locator('[data-video-error]')).toBeVisible();
+  await expect(card.locator('[data-video-play]')).toBeVisible();
+  const faq = page.locator('#faq details').first();
+  await faq.locator('summary').click();
+  await expect(faq).toHaveJSProperty('open', false);
+  await expect(page.locator('#about-inquiry #inquiry-form')).toHaveCount(1);
+  await expectCleanPage(page, testInfo);
+});

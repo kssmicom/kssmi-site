@@ -163,12 +163,12 @@ const websiteSchema = {
   <link rel="apple-touch-icon" href="/media/global/kssmi-logo.png" />
   <link rel="manifest" href="/manifest.json" />
 
-  <!-- Single owner of the consent record (write protocol, VJT consent cycles,
-       withdrawal cleanup, settings button). Must run before VisitorTracker. -->
+  {/* Single owner of the consent record (write protocol, VJT consent cycles,
+       withdrawal cleanup, settings button). Must run before VisitorTracker. */}
   <ConsentController />
 
-  <!-- Google Tag Manager (loads on user interaction — never blocks critical path) -->
-  <!-- Google Consent Mode v2 — default: denied (no ads yet). When Google Ads enabled, update via cookie banner. -->
+  {/* Google Tag Manager (loads on user interaction — never blocks critical path) */}
+  {/* Google Consent Mode v2 — default: denied (no ads yet). When Google Ads enabled, update via cookie banner. */}
   <script is:inline>
     // Google Consent Mode v2 — single source of truth (must run before GTM).
     window.dataLayer = window.dataLayer || [];
@@ -244,16 +244,16 @@ const websiteSchema = {
     setTimeout(loadGTM, 8000);
   </script>
   <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
-  <!-- End Google Tag Manager -->
+  {/* End Google Tag Manager */}
   <meta name="color-scheme" content="light" />
   <title>{title}</title>
   <meta name="description" content={description} />
   {keywords && <meta name="keywords" content={keywords} />}
 
-  <!-- Noindex for thank-you pages -->
+  {/* Noindex for thank-you pages */}
 	{noindex && <meta name="robots" content="noindex, nofollow" />}
 
-  <!-- Open Graph -->
+  {/* Open Graph */}
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:image" content={image.startsWith('http') ? image : `https://kssmi.com${image}`} />
@@ -264,20 +264,20 @@ const websiteSchema = {
 	<meta property="og:locale" content={localeMap[lang] || "en_US"} />
   <meta property="og:site_name" content={brandName} />
 
-  <!-- Twitter Cards -->
+  {/* Twitter Cards */}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={image.startsWith('http') ? image : `https://kssmi.com${image}`} />
 
-  <!-- Canonical URL -->
+  {/* Canonical URL */}
   {canonical ? (
     <link rel="canonical" href={canonical} />
   ) : (
     <link rel="canonical" href={selfCanonical} />
   )}
 
-  <!-- Hreflang Tags for Multilingual SEO -->
+  {/* Hreflang Tags for Multilingual SEO */}
   {shouldRenderHreflang && (hreflangLangs ?? languages).map((l) => (
     <link
       rel="alternate"
@@ -287,10 +287,10 @@ const websiteSchema = {
   ))}
   {shouldRenderHreflang && <link rel="alternate" hreflang="x-default" href={absoluteUrl(localizedPath('en'))} />}
 
-  <!-- View Transitions for SPA-like speed -->
+  {/* View Transitions for SPA-like speed */}
   <ClientRouter />
 
-  <!-- Speculative prerendering on hover/pointerdown for near-instant internal navigation -->
+  {/* Speculative prerendering on hover/pointerdown for near-instant internal navigation */}
   <script type="speculationrules" set:html={JSON.stringify({
     prerender: [{
       where: {
@@ -306,12 +306,12 @@ const websiteSchema = {
     }],
   })} />
 
-  <!-- Shared Turnstile API loader: must precede VisitorTracker and form widgets. -->
+  {/* Shared Turnstile API loader: must precede VisitorTracker and form widgets. */}
   <TurnstileApiLoader />
 
-  <!-- Anonymous page-view counter (anonymous aggregate, consent-independent).
+  {/* Anonymous page-view counter (anonymous aggregate, consent-independent).
        Sends only the root-relative path; never reads/writes localStorage or cookies,
-       never sends identifiers. Aggregated server-side per Beijing day. -->
+       never sends identifiers. Aggregated server-side per Beijing day. */}
   <script is:inline define:vars={{ anonEndpoint }}>
     (function () {
       var ENDPOINT = anonEndpoint;
@@ -341,17 +341,17 @@ const websiteSchema = {
     })();
   </script>
 
-  <!-- Preconnect to font origins to save DNS+TLS on critical path -->
+  {/* Preconnect to font origins to save DNS+TLS on critical path */}
   <link rel="dns-prefetch" href="https://www.google-analytics.com" />
   {cloudflareAnalyticsToken && <link rel="dns-prefetch" href="https://static.cloudflareinsights.com" />}
 
-  <!-- Keep the first and settled frames on the same local system-font metrics.
-       Late web-font injection caused mobile text reflow and avoidable third-party requests. -->
+  {/* Keep the first and settled frames on the same local system-font metrics.
+       Late web-font injection caused mobile text reflow and avoidable third-party requests. */}
 
-  <!-- Organization Schema for Google Graph -->
+  {/* Organization Schema for Google Graph */}
   <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
 
-  <!-- Cloudflare Web Analytics is opt-in and never runs on local preview hosts. -->
+  {/* Cloudflare Web Analytics is opt-in and never runs on local preview hosts. */}
   {cloudflareAnalyticsToken && (
     <script is:inline define:vars={{ cloudflareAnalyticsToken }}>
       (function(){
@@ -366,7 +366,7 @@ const websiteSchema = {
     </script>
   )}
 
-  <!-- Clean tracking query parameters from URL (GA4 _gl, UTM, GCLID, FBCLID, etc.) -->
+  {/* Clean tracking query parameters from URL (GA4 _gl, UTM, GCLID, FBCLID, etc.) */}
   <script is:inline>
     (function() {
       var dirty = false;
@@ -406,11 +406,11 @@ const websiteSchema = {
   class={`${isRTL ? 'font-arabic' : 'font-sans'} antialiased relative min-h-screen`}
   data-cookie-banner-url={cookieBannerScriptUrl}
 >
-  <!-- Google Tag Manager (noscript) -->
+  {/* Google Tag Manager (noscript) */}
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TSW9LBMG"
   height="0" width="0" class="hidden invisible"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-  <!-- Page Transition Loader -->
+  {/* End Google Tag Manager (noscript) */}
+  {/* Page Transition Loader */}
   <div id="page-loader" class="fixed top-0 left-0 w-full h-[3px] bg-[#8B7355] z-[99999] origin-left scale-x-0 transition-transform duration-300 pointer-events-none"></div>
   <script is:inline>
     (() => {
@@ -487,7 +487,7 @@ const websiteSchema = {
     };
     })();
   </script>
-  <!-- Accessibility: Skip to Content Link -->
+  {/* Accessibility: Skip to Content Link */}
   <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 z-[9999] bg-[#5D4E37] text-white px-4 py-2 font-bold rounded-md shadow-lg outline-hidden focus:ring-4 focus:ring-[#8B7355]/50">
     {t.nav?.skipToContent || 'Skip to content'}
   </a>
@@ -528,7 +528,7 @@ const websiteSchema = {
   </div>
   <VisitorTracker />
 
-  <!-- Cookie Banner — deferred: 18KB fetched only when consent not yet given -->
+  {/* Cookie Banner — deferred: 18KB fetched only when consent not yet given */}
   <script>
     type StoredConsent = {
       ads?: boolean;

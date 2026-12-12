@@ -1,13 +1,7 @@
 ---
-import { getEntry } from 'astro:content';
 
-const { lang = 'en' } = Astro.props as { lang?: string };
+const { lang = 'en', hero: d } = Astro.props;
 const prefix = lang === 'en' ? '' : `/${lang}`;
-
-const entry =
-  (await getEntry('collection', `about-us/001-hero/s01_hero.${lang}`)) ??
-  (await getEntry('collection', 'about-us/001-hero/s01_hero.en'));
-const d = entry?.data?.s01_hero as any;
 
 if (!d) return;
 

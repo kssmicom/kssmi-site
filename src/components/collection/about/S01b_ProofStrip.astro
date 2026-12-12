@@ -1,13 +1,7 @@
 ---
-import { getEntry } from 'astro:content';
 import VideoPlayer from './VideoPlayer.astro';
 
-const { lang = 'en' } = Astro.props as { lang?: string };
-
-const entry =
-  (await getEntry('collection', `about-us/001-hero/s01_hero.${lang}`)) ??
-  (await getEntry('collection', 'about-us/001-hero/s01_hero.en'));
-const d = entry?.data?.s01_hero as any;
+const { lang = 'en', hero: d } = Astro.props;
 
 if (!d) return;
 
