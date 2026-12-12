@@ -423,3 +423,34 @@ test('quote: reuse script preloads and preserve selected specifications', async 
   expect(new URL(page.url()).searchParams.has('specs')).toBe(false);
   await expectCleanPage(page, testInfo);
 });
+
+test('customization: reuse previews, zoom and transfer a selection to quote', async ({ page }, testInfo) => {
+  const requests = [];
+  page.on('request', request => requests.push(request.url()));
+  await page.goto('/customization/');
+  const images = page.locator('[data-custom-zoom-link] img');
+  for (const index of [0, 1]) {
+    const image = images.nth(index);
+    await expect(image).toHaveAttribute('loading', 'eager');
+    const src = await image.evaluate(async img => { await img.decode(); return img.currentSrc; });
+    expect(requests.filter(url => url === src)).toHaveLength(1);
+  }
+  await expect(images.nth(2)).toHaveAttribute('loading', 'lazy');
+  const hints = await page.locator('link[data-initial-only][as="script"]').evaluateAll(nodes => nodes.map(n => n.href));
+  expect(hints).toHaveLength(3);
+  for (const hint of hints) expect(requests.filter(url => url === hint), hint).toHaveLength(1);
+  expect(requests.some(url => /vjt-tracker|inquiry-form|form-turnstile/.test(url))).toBe(false);
+
+  await page.locator('#cookie-btn-reject').click();
+  const toggle = page.locator('[data-spec-toggle]').nth(1);
+  const code = await toggle.getAttribute('data-spec-code');
+  await images.nth(1).click();
+  await expect(page.locator('[data-lb-code]')).toHaveText(code);
+  await page.locator('[data-lb-img]').evaluate(img => img.decode());
+  await page.locator('[data-lb-close]').click();
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-pressed', 'true');
+  await page.locator('[data-spec-quote-link]').click();
+  await expect(page.locator('[data-quote-spec-remove]')).toHaveAttribute('data-quote-spec-remove', code);
+  await expectCleanPage(page, testInfo);
+});
