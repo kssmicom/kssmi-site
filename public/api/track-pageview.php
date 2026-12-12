@@ -128,7 +128,6 @@ vjt_data_init();
 
 $browser = vjt_detect_browser($ua);
 $device  = vjt_detect_device($ua);
-$geo     = vjt_resolve_geo($ip);
 $now     = date('Y-m-d H:i:s');
 
 try {
@@ -140,6 +139,7 @@ try {
         echo json_encode(['success' => false, 'error' => 'Event capability already used']);
         exit;
     }
+    $geo = vjt_resolve_geo($ip);
     // Upsert visitor
     vjt_upsert_visitor([
         'visitor_id'        => $visitorId,
@@ -213,6 +213,7 @@ try {
     }
 
     $db->commit();
+    vjt_geo_after_commit();
     echo json_encode(['success' => true]);
 
 } catch (Throwable $e) {

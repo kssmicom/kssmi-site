@@ -230,6 +230,7 @@ try {
     ]);
 
     $db->commit();
+    vjt_geo_after_commit();
     echo json_encode(['success' => true, 'result' => $writeResult]);
 
 } catch (Throwable $e) {

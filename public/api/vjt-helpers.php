@@ -441,7 +441,23 @@ function vjt_add_column_if_missing($table, $definition) {
 function vjt_run_schema_migrations() {
     $db = vjt_db();
     $current = (int)vjt_meta_get('schema_version', 0);
-    if ($current >= 7) return;
+    if ($current >= 8) return;
+    if ($current < 7) vjt_migrate_through_v7();
+    $db->beginTransaction();
+    try {
+        vjt_add_column_if_missing('geo_queue', 'attempts INTEGER NOT NULL DEFAULT 0');
+        vjt_add_column_if_missing('geo_queue', 'next_attempt_at INTEGER NOT NULL DEFAULT 0');
+        $db->exec('CREATE INDEX IF NOT EXISTS idx_geo_due ON geo_queue(next_attempt_at, queued_at)');
+        vjt_meta_set('schema_version', 8);
+        $db->commit();
+    } catch (Throwable $e) {
+        if ($db->inTransaction()) $db->rollBack();
+        throw $e;
+    }
+}
+
+function vjt_migrate_through_v7() {
+    $db = vjt_db();
 
     try {
         $db->beginTransaction();
@@ -848,8 +864,8 @@ function vjt_auto_cleanup() {
         // Anonymous aggregate table: Beijing calendar-day cutoff, same retention.
         $anonCutoff = gmdate('Y-m-d', $now + 8 * 3600 - ($retentionDays * 86400));
         $db->prepare("DELETE FROM anon_views WHERE day < ?")->execute([$anonCutoff]);
-        // Drop stale geo-queue entries (anything older than 2 days is unlikely to matter)
-        $db->prepare("DELETE FROM geo_queue WHERE queued_at < ?")->execute([gmdate('Y-m-d H:i:s', $now - 2 * 86400)]);
+        // A late dashboard visit must not discard pending work within retention.
+        $db->prepare("DELETE FROM geo_queue WHERE queued_at < ?")->execute([$cutoff]);
         $db->prepare('DELETE FROM used_event_capabilities WHERE expires_at < ?')->execute([$now]);
         vjt_meta_set('last_cleanup', $now);
         // Reclaim space periodically (cheap on a bounded DB). Best-effort:
@@ -1636,7 +1652,7 @@ function vjt_get_contact_events_list($filters) {
 /**
  * On the ingest path this NEVER makes an external HTTP call.
  * It returns cached geo if present, otherwise queues the IP for later
- * batch resolution (vjt_process_geo_queue, run from the dashboard) and
+ * local resolution after a committed event or on dashboard access and
  * returns empty geo immediately.
  */
 function vjt_resolve_geo($ip) {
@@ -1656,9 +1672,9 @@ function vjt_resolve_geo($ip) {
         $stmt = $db->prepare("SELECT country, city, region, calling_code FROM geo_cache WHERE ip = ?");
         $stmt->execute([$ip]);
         $row = $stmt->fetch();
-        if ($row) {
+        if ($row && vjt_geo_country_valid($row['country'] ?? '')) {
             return [
-                'country' => $row['country'] ?? '',
+                'country' => $row['country'],
                 'city' => $row['city'] ?? '',
                 'region' => $row['region'] ?? '',
                 'calling_code' => $row['calling_code'] ?? '',
@@ -1674,136 +1690,93 @@ function vjt_resolve_geo($ip) {
     return ['country' => '', 'city' => '', 'region' => '', 'calling_code' => ''];
 }
 
-/**
- * Resolve queued IPs in batch (ip-api.com /batch, up to 100 per call).
- * Called from the dashboard, off the visitor ingest path. Backfills the
- * country/city of sessions, visitors and submissions that used the IP.
- */
-function vjt_process_geo_queue($limit = 100) {
-    $settings = vjt_get_settings();
-    if (($settings['enable_geo'] ?? '1') !== '1') return 0;
+function vjt_geo_country_valid($country) {
+    return is_string($country) && preg_match('/^[A-Z]{2}$/D', $country) === 1 && $country !== 'XX';
+}
 
-    $db = vjt_db();
+// Keep analytics success independent of enrichment. No outbound calls, no
+// processing inside the ingestion transaction, and only a small batch per hit.
+function vjt_geo_after_commit() {
     try {
-        $stmt = $db->prepare("SELECT ip FROM geo_queue ORDER BY queued_at ASC LIMIT ?");
-        $stmt->bindValue(1, (int)$limit, PDO::PARAM_INT);
-        $stmt->execute();
-        $ips = array_column($stmt->fetchAll(), 'ip');
-    } catch (Exception $e) {
-        return 0;
+        vjt_process_geo_queue(2);
+    } catch (Throwable $e) {
+        error_log('VJT background geo processing deferred');
     }
-    if (empty($ips)) return 0;
+}
 
+function vjt_process_geo_queue($limit = 100, ?callable $lookup = null) {
+    if ((vjt_get_settings()['enable_geo'] ?? '1') !== '1') return 0;
+    $db = vjt_db();
+    if ($db->inTransaction()) return 0;
+    $lookup ??= 'vjt_mmdb_lookup';
+    $nowTs = time();
+    $stmt = $db->prepare("SELECT ip, attempts, queued_at FROM geo_queue
+        WHERE next_attempt_at <= ? ORDER BY next_attempt_at, queued_at, ip LIMIT ?");
+    $stmt->bindValue(1, $nowTs, PDO::PARAM_INT);
+    $stmt->bindValue(2, max(0, min(100, (int)$limit)), PDO::PARAM_INT);
+    $stmt->execute();
+    $rows = $stmt->fetchAll();
     $resolved = 0;
-    // Switched from ip-api.com /batch to ipapi.co per-IP HTTPS lookups because:
-    //   1. ip-api.com requires the paid Pro plan for HTTPS (free tier is HTTP-only)
-    //   2. ipapi.co's free tier supports HTTPS /json/{ip} single-IP lookups
-    //   3. We already cache results in geo_cache, so repeat IPs don't re-query
-    // Per-IP cost: 1 local MaxMind mmdb read, ~1ms each. No rate limits,
-    // no external API, no network egress. Reads only — safe to share one
-    // reader instance across the whole process via static.
-    //
-    // Pre-P2-2-P3-2-hotfix this called http://ip-api.com/batch.
-    // P2-2 changed to https://ipapi.co/... (then got RateLimited).
-    // Now: local mmdb file, no rate limits, ~1ms lookup.
-    foreach ($ips as $ip) {
-        // Reuse the same reader across all IPs in this run.
-        $record = vjt_mmdb_lookup($ip);
-        if (!is_array($record)) continue; // skip on error, leave in queue for retry
-
-        $now = gmdate('Y-m-d H:i:s');
-        // MaxMind GeoLite2 City response fields:
-        //   $record['country']['iso_code']         — "US" (ISO-2)
-        //   $record['country']['calling_code']     — "1" (no "+", just digits)
-        //   $record['subdivisions'][0]['iso_code']  — "CA" (state, ISO-2)
-        //   $record['city']['names']['en']          — "Mountain View"
-        $ip_returned = $ip;
-        $country = isset($record['country']['iso_code']) ? strtoupper($record['country']['iso_code']) : '';
-        $city    = isset($record['city']['names']['en']) ? $record['city']['names']['en'] : '';
-        $region  = isset($record['subdivisions'][0]['iso_code']) ? $record['subdivisions'][0]['iso_code'] : '';
-        $calling = isset($record['country']['calling_code']) ? (string)$record['country']['calling_code'] : '';
-
-        // P3-4: ip-api.com fallback to fill city gaps in GeoLite2 (mostly IPv6).
-        // Free tier: 45 req/min, supports HTTPS, no API key. Only called when
-        // mmdb returns no city — not for every IP.
-        if ($city === '') {
-            $fallback = vjt_ipapi_fallback_city($ip);
-            if ($fallback['city'] !== '')   $city   = $fallback['city'];
-            if ($fallback['region'] !== '') $region = $fallback['region'];
+    foreach ($rows as $row) {
+        $ip = $row['ip'];
+        try {
+            $record = $lookup($ip);
+        } catch (Throwable $e) {
+            $record = null;
         }
-
+        $country = strtoupper((string)($record['country']['iso_code'] ?? ''));
         try {
             $db->beginTransaction();
-            // Cache (even empty results, to avoid re-querying dead IPs for a day)
+            // Compare-and-swap: only one consumer may finish or defer this attempt.
+            $key = [$ip, $row['queued_at'], $row['attempts']];
+            $match = ' WHERE ip = ? AND queued_at = ? AND attempts = ?';
+            if (!vjt_geo_country_valid($country)) {
+                // 5 min, 10 min, ... up to one day. Never cache a missing country.
+                $delay = min(86400, 300 * (1 << min(9, (int)$row['attempts'])));
+                $db->prepare('UPDATE geo_queue SET attempts=attempts+1, next_attempt_at=?' . $match)
+                    ->execute(array_merge([$nowTs + $delay], $key));
+                $db->commit();
+                continue;
+            }
+            $claim = $db->prepare('DELETE FROM geo_queue' . $match);
+            $claim->execute($key);
+            if (!$claim->rowCount()) {
+                $db->rollBack();
+                continue;
+            }
+            $now = gmdate('Y-m-d H:i:s');
+            $city = (string)($record['city']['names']['en'] ?? '');
+            $region = (string)($record['subdivisions'][0]['iso_code'] ?? '');
+            $calling = (string)($record['country']['calling_code'] ?? '');
             $c = $db->prepare("INSERT INTO geo_cache (ip, country, city, region, calling_code, cached_at)
                 VALUES (:ip,:country,:city,:region,:calling_code,:cached_at)
                 ON CONFLICT(ip) DO UPDATE SET country=excluded.country, city=excluded.city,
                     region=excluded.region, calling_code=excluded.calling_code, cached_at=excluded.cached_at");
             $c->execute([
-                ':ip' => $ip_returned, ':country' => $country, ':city' => $city,
+                ':ip' => $ip, ':country' => $country, ':city' => $city,
                 ':region' => $region, ':calling_code' => $calling, ':cached_at' => $now,
             ]);
 
-            if ($country !== '') {
-                // Backfill rows that have this IP but no country yet
-                $u1 = $db->prepare("UPDATE sessions SET country=:country, city=:city, region=:region, calling_code=:calling
-                    WHERE ip = :ip AND (country IS NULL OR country = '')");
-                $u1->execute([':country'=>$country, ':city'=>$city, ':region'=>$region, ':calling'=>$calling, ':ip'=>$ip_returned]);
+            // Backfill rows that have this IP but no country yet
+            $u1 = $db->prepare("UPDATE sessions SET country=:country, city=:city, region=:region, calling_code=:calling
+                WHERE ip = :ip AND COALESCE(upper(trim(country)), '') IN ('', 'UNKNOWN')");
+            $u1->execute([':country'=>$country, ':city'=>$city, ':region'=>$region, ':calling'=>$calling, ':ip'=>$ip]);
 
-                $u2 = $db->prepare("UPDATE visitors SET country=:country, city=:city
-                    WHERE first_ip = :ip AND (country IS NULL OR country = '')");
-                $u2->execute([':country'=>$country, ':city'=>$city, ':ip'=>$ip_returned]);
+            $u2 = $db->prepare("UPDATE visitors SET country=:country, city=:city
+                WHERE first_ip = :ip AND COALESCE(upper(trim(country)), '') IN ('', 'UNKNOWN')");
+            $u2->execute([':country'=>$country, ':city'=>$city, ':ip'=>$ip]);
 
-                $u3 = $db->prepare("UPDATE submissions SET country=:country, city=:city, region=:region, calling_code=:calling
-                    WHERE ip = :ip AND (country IS NULL OR country = '')");
-                $u3->execute([':country'=>$country, ':city'=>$city, ':region'=>$region, ':calling'=>$calling, ':ip'=>$ip_returned]);
-            }
-
-            $db->prepare("DELETE FROM geo_queue WHERE ip = ?")->execute([$ip_returned]);
+            $u3 = $db->prepare("UPDATE submissions SET country=:country, city=:city, region=:region, calling_code=:calling
+                WHERE ip = :ip AND COALESCE(upper(trim(country)), '') IN ('', 'UNKNOWN')");
+            $u3->execute([':country'=>$country, ':city'=>$city, ':region'=>$region, ':calling'=>$calling, ':ip'=>$ip]);
             $db->commit();
             $resolved++;
-        } catch (Exception $e) {
+        } catch (Throwable $e) {
             if ($db->inTransaction()) $db->rollBack();
-            error_log('VJT geo backfill error: ' . $e->getMessage());
+            error_log('VJT geo backfill deferred');
         }
     }
     return $resolved;
-}
-
-// ── Utility ─────────────────────────────────────────────────────────────────
-
-/**
- * P3-4: ip-api.com fallback for missing city data in MaxMind GeoLite2.
- * GeoLite2 (free) has sparse city data for IPv6; ip-api.com fills the gap.
- *
- * Free tier: 45 req/min, HTTPS supported, no API key required.
- * Called only when mmdb returns no city — not for every IP.
- *
- * @param  string $ip   Valid public IP (IPv4 or IPv6)
- * @return array        ['city' => '', 'region' => '']
- */
-function vjt_ipapi_fallback_city($ip) {
-    $result = ['city' => '', 'region' => ''];
-    if ($ip === '' || filter_var($ip, FILTER_VALIDATE_IP) === false) return $result;
-
-    $url = 'https://ip-api.com/json/' . rawurlencode($ip) . '?fields=status,city,region';
-    $ctx = stream_context_create([
-        'http' => [
-            'method' => 'GET',
-            'timeout' => 3,
-            'header' => "Accept: application/json\r\n",
-        ],
-    ]);
-
-    $body = @file_get_contents($url, false, $ctx);
-    if ($body === false) return $result; // timeout / network error → skip
-
-    $data = json_decode($body, true);
-    if (!is_array($data) || ($data['status'] ?? '') !== 'success') return $result;
-
-    $result['city']   = (string)($data['city'] ?? '');
-    $result['region'] = (string)($data['region'] ?? '');
-    return $result;
 }
 
 /**
@@ -2576,13 +2549,14 @@ function vjt_get_visitors_list($filters) {
     $filtered = [];
     while ($v = $stmt->fetch()) {
         $vid = $v['visitor_id'];
-        if ($countryExact !== '' && strtoupper($v['country'] ?? '') !== $countryExact) continue;
+        $cc = strtoupper(trim((string)($v['country'] ?? '')));
+        if ($cc === '') $cc = 'UNKNOWN';
+        if ($countryExact !== '' && $cc !== $countryExact) continue;
         if ($productVisitorSet !== null && !isset($productVisitorSet[$vid])) continue;
         if ($search) {
             $matchIp = stripos($v['first_ip'] ?? '', $search) !== false;
             $matchBrowser = stripos($v['browser'] ?? '', $search) !== false;
             $matchVid = stripos($vid, $search) !== false;
-            $cc = strtoupper($v['country'] ?? '');
             $matchCountry =
                    stripos(vjt_country_name($cc), $search) !== false      // full name: United States
                 || stripos(vjt_country_alpha3($cc), $search) !== false     // alpha-3: USA / SGP
@@ -3349,7 +3323,7 @@ function vjt_get_countries() {
     $countries = [];
     $validCountryLeadLink = vjt_contact_link_exists_sql('c');
 
-    $countryRowsStmt = $db->prepare("SELECT CASE WHEN country IS NULL OR country = '' THEN 'UNKNOWN' ELSE upper(country) END cc,
+    $countryRowsStmt = $db->prepare("SELECT COALESCE(NULLIF(upper(trim(country)), ''), 'UNKNOWN') cc,
         COUNT(*) c FROM visitors GROUP BY cc");
     $countryRowsStmt->execute();
     $rows = $countryRowsStmt->fetchAll();
@@ -3360,7 +3334,7 @@ function vjt_get_countries() {
 
     // visitor → country map (stream rows to keep peak memory low)
     $visitorCountry = [];
-    $vcStmt = $db->prepare("SELECT visitor_id, country FROM visitors");
+    $vcStmt = $db->prepare("SELECT visitor_id, COALESCE(NULLIF(upper(trim(country)), ''), 'UNKNOWN') country FROM visitors");
     $vcStmt->execute();
     while ($v = $vcStmt->fetch()) {
         $visitorCountry[$v['visitor_id']] = !empty($v['country']) ? strtoupper($v['country']) : 'UNKNOWN';

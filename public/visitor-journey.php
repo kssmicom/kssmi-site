@@ -205,8 +205,7 @@ if ($isAuthenticated && $tab === 'short-links') {
 }
 $shortLinkMapVisible = $shortLinkTracking !== null && !empty($shortLinkTracking['locations']);
 
-// Resolve any pending geo lookups off the visitor ingest path (admin-only).
-// Backfills country/city for IPs collected since the last dashboard view.
+// Drain additional due lookups when an administrator opens the dashboard.
 if ($isAuthenticated && function_exists('vjt_process_geo_queue')) {
     vjt_process_geo_queue(100);
 }
@@ -1762,7 +1761,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                                     <td style="font-size:12px;"><?php echo htmlspecialchars(vjt_format_for_admin($v['first_seen_at'])); ?></td>
                                                     <td style="font-size:12px;"><?php echo htmlspecialchars(vjt_format_for_admin($v['last_seen_at'])); ?></td>
                                                     <td style="font-size:12px;"><?php echo $v['session_time'] > 0 ? fmtDuration($v['session_time']) : '-'; ?></td>
-                                                    <td><?php echo $v['country'] ? htmlspecialchars(getCountryName($v['country'])) : '-'; ?></td>
+                                                    <td><?php echo $v['country'] ? htmlspecialchars(getCountryName($v['country'])) : 'Unknown'; ?></td>
                                                     <td><?php echo htmlspecialchars(ucfirst($v['device_type'] ?: '-')); ?></td>
                                                     <td><?php echo htmlspecialchars($v['browser'] ?: '-'); ?></td>
                                                     <td style="text-align:center;"><?php echo $v['sessions']; ?></td>
