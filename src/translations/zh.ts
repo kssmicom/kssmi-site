@@ -14,6 +14,16 @@ export default {
       continueShopping: "继续浏览产品",
       backHome: "返回首页",
     },
+    inquiryFeedback: {
+      pagination: "搜索结果分页",
+      remove: "移除",
+      details_limit: "项目说明不能超过 10,000 个字符。",
+      attachment_too_many: "最多可上传 20 个文件。",
+      attachment_extension: "请上传支持的 PDF、图片、CAD 或设计文件。",
+      attachment_file_too_large: "单个文件不能超过 5 MB。",
+      attachment_total_too_large: "附件总大小不能超过 8 MB。",
+      attachment_error: "上传失败，请重试或通过邮件发送。",
+    },
     nav: {
       home: "首页",
       products: "产品",

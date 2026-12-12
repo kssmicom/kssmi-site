@@ -14,6 +14,16 @@ export default {
       continueShopping: "Teruskan Melayari Produk",
       backHome: "Kembali ke Laman Utama",
     },
+    inquiryFeedback: {
+      pagination: "Halaman hasil carian",
+      remove: "Buang",
+      details_limit: "Maksimum 10,000 aksara.",
+      attachment_too_many: "Lampirkan sehingga 20 fail.",
+      attachment_extension: "Pilih PDF, imej, fail CAD atau reka bentuk yang disokong.",
+      attachment_file_too_large: "Maksimum 5 MB setiap fail.",
+      attachment_total_too_large: "Jumlah maksimum 8 MB.",
+      attachment_error: "Muat naik gagal. Cuba lagi atau hantar melalui e-mel.",
+    },
     nav: {
       home: "Laman Utama",
       products: "Produk",

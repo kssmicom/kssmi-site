@@ -14,6 +14,16 @@ export default {
       continueShopping: "Мурури маҳсулотро идома диҳед",
       backHome: "Бозгашт ба Саҳифаи Асосӣ",
     },
+    inquiryFeedback: {
+      pagination: "Саҳифаҳои натиҷаҳои ҷустуҷӯ",
+      remove: "Нест кардан",
+      details_limit: "На бештар аз 10 000 аломат.",
+      attachment_too_many: "То 20 файл замима кунед.",
+      attachment_extension: "PDF, тасвир, файли CAD ё тарҳи дастгиришавандаро интихоб кунед.",
+      attachment_file_too_large: "Ҳаҷми ҳар файл то 5 МБ аст.",
+      attachment_total_too_large: "Ҳаҷми умумӣ то 8 МБ аст.",
+      attachment_error: "Боргузорӣ нашуд. Аз нав кӯшиш кунед ё бо почтаи электронӣ фиристед.",
+    },
     nav: {
       home: "Асосӣ",
       products: "Маҳсулот",

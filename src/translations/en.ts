@@ -14,6 +14,16 @@ export default {
       continueShopping: "Continue Browsing Products",
       backHome: "Back to Home",
     },
+    inquiryFeedback: {
+      pagination: "Search result pages",
+      remove: "Remove",
+      details_limit: "Maximum 10,000 characters.",
+      attachment_too_many: "Attach up to 20 files.",
+      attachment_extension: "Select a supported PDF, image, CAD or design file.",
+      attachment_file_too_large: "Maximum 5 MB per file.",
+      attachment_total_too_large: "Maximum 8 MB in total.",
+      attachment_error: "Upload failed. Retry or email the file.",
+    },
     nav: {
       home: "Home",
       products: "Products",

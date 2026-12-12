@@ -14,6 +14,16 @@ export default {
       continueShopping: "Baleni Katon Produk Kami",
       backHome: "Balik Kanggo Halaman Utama",
     },
+    inquiryFeedback: {
+      pagination: "Kaca asil panelusuran",
+      remove: "Busak",
+      details_limit: "Maksimal 10.000 karakter.",
+      attachment_too_many: "Lampirna paling akeh 20 berkas.",
+      attachment_extension: "Pilih PDF, gambar, berkas CAD utawa desain sing didhukung.",
+      attachment_file_too_large: "Saben berkas maksimal 5 MB.",
+      attachment_total_too_large: "Gunggung lampiran maksimal 8 MB.",
+      attachment_error: "Gagal ngunggah. Coba maneh utawa kirim liwat email.",
+    },
     nav: {
       home: "Omah",
       products: "Produk",

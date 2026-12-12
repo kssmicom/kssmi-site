@@ -14,6 +14,16 @@ export default {
       continueShopping: "Continuar Navegando Produtos",
       backHome: "Voltar ao Início",
     },
+    inquiryFeedback: {
+      pagination: "Páginas de resultados",
+      remove: "Remover",
+      details_limit: "Máximo de 10.000 caracteres.",
+      attachment_too_many: "Anexe no máximo 20 arquivos.",
+      attachment_extension: "Escolha um PDF, imagem ou arquivo CAD ou de design compatível.",
+      attachment_file_too_large: "Máximo de 5 MB por arquivo.",
+      attachment_total_too_large: "Máximo de 8 MB no total.",
+      attachment_error: "Falha no envio. Tente novamente ou envie o arquivo por e-mail.",
+    },
     nav: {
       home: "Início",
       products: "Produtos",

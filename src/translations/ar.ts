@@ -14,6 +14,16 @@ export default {
       continueShopping: "تصفح المنتجات",
       backHome: "العودة للرئيسية",
     },
+    inquiryFeedback: {
+      pagination: "صفحات نتائج البحث",
+      remove: "إزالة",
+      details_limit: "الحد الأقصى 10000 حرف.",
+      attachment_too_many: "يمكن إرفاق 20 ملفًا كحد أقصى.",
+      attachment_extension: "اختر ملف PDF أو صورة أو ملف CAD أو تصميم بتنسيق مدعوم.",
+      attachment_file_too_large: "الحد الأقصى لكل ملف 5 MB.",
+      attachment_total_too_large: "الحد الأقصى لجميع المرفقات 8 MB.",
+      attachment_error: "تعذر الرفع. حاول مجددًا أو أرسل الملف بالبريد الإلكتروني.",
+    },
     nav: {
       home: "الرئيسية",
       products: "المنتجات",

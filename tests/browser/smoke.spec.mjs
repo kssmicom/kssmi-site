@@ -282,3 +282,65 @@ for (const language of ['en', 'zh', 'ar']) {
     await expectCleanPage(page, testInfo);
   });
 }
+
+test('search: section titles lead to assembled pages', async ({ page }, testInfo) => {
+  for (const [prefix, query, target] of [
+    ['/zh', '获取定制眼镜报价', '/zh/quote'],
+    ['', 'Privacy overview and controller', '/terms-privacy'],
+    ['/zh', '可米', '/zh/'],
+  ]) {
+    await page.goto(prefix + '/search/?q=' + encodeURIComponent(query));
+    const card = page.locator(`a.src-card[href="${target}"]`);
+    await expect(card).toBeVisible();
+    await card.evaluate(link => link.click());
+    await page.waitForURL(url => url.pathname.replace(/\/$/, '') === target.replace(/\/$/, ''));
+    await expect(page.locator('h1')).toBeVisible();
+  }
+  await expectCleanPage(page, testInfo);
+});
+
+for (const [prefix, next, remove, size] of [
+  ['/zh', '下一页', '移除', '单个文件'],
+  ['/ar', 'التالي', 'إزالة', 'لكل ملف'],
+  ['', 'Next', 'Remove', 'per file'],
+]) {
+  test(`search: localized pagination ${prefix || 'en'}`, async ({ page }, testInfo) => {
+    await page.goto(prefix + '/search/?q=KAO');
+    const nav = page.locator('#pagination-container');
+    await expect(nav.getByRole('button', { name: next, exact: true })).toBeVisible();
+    await nav.locator('[data-page="2"]').first().evaluate(btn => btn.click());
+    await expect(nav.locator('[aria-current="page"]:visible')).toHaveText('2');
+    await expect(nav.locator('[aria-current="undefined"]')).toHaveCount(0);
+    await page.setViewportSize({ width: 390, height: 844 });
+    await expect(nav.locator('[aria-current="page"]:visible')).toHaveText('2');
+    await expect(nav.getByRole('button', { name: next, exact: true })).toBeVisible();
+    await expectCleanPage(page, testInfo);
+  });
+
+  test(`quote: length and attachment feedback ${prefix || 'en'}`, async ({ page }, testInfo) => {
+    let requests = 0;
+    await page.route('**/send-mail.php', route => { requests++; return route.abort(); });
+    await page.goto(prefix + '/quote/');
+    await expect(page.locator('#inquiry-form')).toHaveAttribute('data-submit-bound', '1');
+    const details = page.locator('#details');
+    for (const n of [9999, 10000, 10001]) {
+      const draft = '框'.repeat(n - 2) + '\n🕶';
+      await details.fill(draft);
+      await expect(page.locator('#details-count')).toHaveText(n + ' / 10000');
+      expect(await details.evaluate(el => el.validity.valid)).toBe(n <= 10000);
+      await expect(details).toHaveValue(draft);
+    }
+    await details.fill('Weight <20g, 500 pairs');
+    await page.locator('#attachments').setInputFiles({
+      name: 'sample.pdf', mimeType: 'application/pdf', buffer: Buffer.alloc(5 * 1024 * 1024 + 1),
+    });
+    await expect(page.locator('#attachment-list button')).toHaveText(remove);
+    await page.evaluate(() => {
+      window.turnstileToken = 'local-test';
+      document.getElementById('inquiry-form').dispatchEvent(new Event('submit', { cancelable: true }));
+    });
+    await expect(page.locator('#error-message')).toContainText(size);
+    expect(requests).toBe(0);
+    await expectCleanPage(page, testInfo);
+  });
+}

@@ -14,6 +14,16 @@ export default {
       continueShopping: "उत्पाद ब्राउज़ करना जारी रखें",
       backHome: "मुख पृष्ठ पर वापस जाएं",
     },
+    inquiryFeedback: {
+      pagination: "खोज परिणाम पृष्ठ",
+      remove: "हटाएँ",
+      details_limit: "अधिकतम 10,000 वर्ण दर्ज करें।",
+      attachment_too_many: "अधिकतम 20 फ़ाइलें जोड़ें।",
+      attachment_extension: "समर्थित PDF, चित्र, CAD या डिज़ाइन फ़ाइल चुनें।",
+      attachment_file_too_large: "हर फ़ाइल अधिकतम 5 MB की हो सकती है।",
+      attachment_total_too_large: "कुल आकार 8 MB से अधिक नहीं होना चाहिए।",
+      attachment_error: "अपलोड विफल रहा। फिर कोशिश करें या फ़ाइल ईमेल करें।",
+    },
     nav: {
       home: "मुख पृष्ठ",
       products: "उत्पाद",

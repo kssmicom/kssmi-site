@@ -857,7 +857,7 @@ function buildHtmlEmail($data, $ip, $country, $inquiryId) {
     $phoneWhatsapp = kssmi_html_escape($data['phone_whatsapp'] ?? '');
     $productName = kssmi_html_escape($data['product_name'] ?? '');
     $productSku = kssmi_html_escape($data['product_sku'] ?? '');
-    $details = kssmi_html_escape($data['details'] ?? '');
+    $details = htmlspecialchars($data['details'] ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
     $sourceHtml = kssmi_html_escape($source);
     $formSource = kssmi_html_escape($data['source'] ?? '');
     $language = kssmi_html_escape($data['language'] ?? '');
@@ -991,11 +991,15 @@ This email was automatically generated from the KSSMI Eyewear contact form.
 // Note: client_ip and client_country are NO LONGER accepted from the client.
 // They were spoofable and have been removed for security (P1-4 of security-004).
 // The server always uses HTTP_CF_CONNECTING_IP via getRealIP() instead.
+// Keep project specifications as plain text through delivery, logging and resend.
+// Browser forms transmit CRLF. Count each normalized newline as one code point.
+$detailsInput = $_POST['details'] ?? '';
+$projectDetails = is_string($detailsInput) ? str_replace(["\r\n", "\r"], "\n", $detailsInput) : '';
 $formData = [
     'name' => sanitize($_POST['name'] ?? '', 160),
     'email' => sanitize($_POST['email'] ?? '', 254),
     'phone_whatsapp' => sanitize($_POST['phone_whatsapp'] ?? '', 160),
-    'details' => sanitize($_POST['details'] ?? '', 10000),
+    'details' => $projectDetails,
     'source' => sanitize($_POST['source'] ?? 'unknown', 128),
     'product_url' => sanitizeLocalPath($_POST['product_url'] ?? ''),
     'product_name' => sanitize($_POST['product_name'] ?? 'N/A', 256),
@@ -1109,6 +1113,14 @@ if (!$config['debug_mode']) {
     error_log("KSSMI Form: Debug mode enabled - Turnstile verification skipped");
 }
 
+// Bound the input before any record or attachment is processed, even without mbstring.
+if (strlen($projectDetails) > 40000 || preg_match('/\A.{0,10000}\z/us', $projectDetails) !== 1) {
+    http_response_code(422);
+    echo json_encode(['success' => false, 'code' => 'details_limit',
+        'errors' => ['Project details must be valid UTF-8 and at most 10000 characters.']]);
+    exit;
+}
+
 // Sender blocklist (managed in Email Logs). Checked after Turnstile so bot
 // traffic cannot fill the hit record, and before attachments are processed.
 // A blocked sender gets the normal success answer, so there is no signal to
@@ -1130,7 +1142,7 @@ if (filter_var($formData['email'], FILTER_VALIDATE_EMAIL) !== false) {
             'ip' => $blockedIP,
             'country' => getCountryFromIP($blockedIP),
             'page' => $plain($formData['product_url']),
-            'details' => $plain($formData['details']),
+            'details' => $formData['details'],
             // Count only; blocked uploads are never stored.
             'attachments' => count(array_filter($uploads, static fn($file) => ($file['error'] ?? null) !== UPLOAD_ERR_NO_FILE)),
         ]);
@@ -1151,7 +1163,7 @@ if (filter_var($formData['email'], FILTER_VALIDATE_EMAIL) !== false) {
 $attachmentResult = kssmi_inquiry_validate_attachments($_FILES['attachments'] ?? null);
 if (!$attachmentResult['ok']) {
     http_response_code(in_array(($attachmentResult['reason'] ?? ''), ['zip_unavailable', 'fileinfo_unavailable'], true) ? 503 : 422);
-    echo json_encode(['success' => false, 'errors' => [$attachmentResult['message']]]);
+    echo json_encode(['success' => false, 'code' => 'attachment_' . $attachmentResult['reason'], 'errors' => [$attachmentResult['message']]]);
     exit;
 }
 $attachments = $attachmentResult['files'];
@@ -1167,7 +1179,7 @@ if (empty($formData['email']) || !filter_var($formData['email'], FILTER_VALIDATE
     $errors[] = 'Valid email is required';
 }
 
-if (empty($formData['details'])) {
+if (trim($formData['details']) === '') {
     $errors[] = 'Project details are required';
 }
 

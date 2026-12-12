@@ -228,7 +228,10 @@ const searchKeywords = {
 <Layout title={`${(searchResultsText as any)[lang]} | ${lang === 'zh' ? '可米' : 'Kssmi'}`} lang={lang} noindex={true}>
   <Header lang={lang} />
 
-  <div id="search-page" data-lang={lang} data-view-details={JSON.stringify(viewDetailsText)} dir={isRTL ? 'rtl' : 'ltr'}>
+  <div id="search-page" data-lang={lang} data-paging={JSON.stringify({
+    previous: t.product.previousPage, next: t.product.nextPage,
+    jump: t.product.goToPage, go: t.product.goToButton, label: t.inquiryFeedback.pagination,
+  })} data-view-details={JSON.stringify(viewDetailsText)} dir={isRTL ? 'rtl' : 'ltr'}>
   <main id="main-content" tabindex="-1">
   <section class="w-full min-h-screen bg-stone-100 pt-8 pb-24">
     <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
@@ -281,7 +284,7 @@ const searchKeywords = {
             >
 
             <!-- Clear Button (X icon) -->
-            <button type="button" id="search-clear" class="hidden px-2 text-stone-400 hover:text-stone-600 active:text-stone-600 focus-visible:text-stone-600 focus-within:text-stone-600 transition-colors" aria-label="Clear search">
+            <button type="button" id="search-clear" class="hidden px-2 text-stone-400 hover:text-stone-600 active:text-stone-600 focus-visible:text-stone-600 focus-within:text-stone-600 transition-colors" aria-label={t.nav.ariaClearSearch}>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
             </button>
 
@@ -629,7 +632,9 @@ const searchKeywords = {
   document.addEventListener('astro:page-load', () => {
   // Get translation text and lang from data attributes
   const searchPage = document.getElementById('search-page');
-  const lang = searchPage?.dataset.lang || 'en';
+  if (!searchPage) return;
+  const lang = searchPage.dataset.lang || 'en';
+  const paging = JSON.parse(searchPage.dataset.paging || '{}');
   const viewDetailsText = JSON.parse(
     searchPage?.dataset.viewDetails || '{}'
   ) as Record<string, string>;
@@ -765,8 +770,9 @@ const searchKeywords = {
     return items.filter(item => {
       const itemNo = (item.itemNo || '').toLowerCase().replace(/\s+/g, '');
       const slug   = (item.slug   || '').toLowerCase().replace(/-/g, '');
-      const title  = (item.title  || '').toLowerCase();
-      return itemNo.includes(lower) || slug.includes(lower) || title.includes(lower);
+      const title = (item.title || '').toLowerCase().replace(/\s+/g, '');
+      const section = item.type === 'page' && (item.keywords || '').toLowerCase().replace(/\s+/g, '').includes(lower);
+      return section || itemNo.includes(lower) || slug.includes(lower) || title.includes(lower);
     });
   }
 
@@ -936,33 +942,34 @@ const searchKeywords = {
     const btnActiveClass = 'search-pagination-btn active';
     const navBtnClass = 'search-pagination-nav-btn';
 
-    let html = '<nav class="flex justify-center items-center gap-2" aria-label="Pagination">';
+    const currentAttr = (page: number) => page === currentPage ? ' aria-current="page"' : '';
+    let html = `<nav class="flex justify-center items-center gap-2" aria-label="${paging.label}">`;
 
     // Previous Button
     if (currentPage > 1) {
-      html += `<button data-page="${currentPage - 1}" class="${navBtnClass}" aria-label="Previous">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-        <span class="hidden sm:inline">Previous</span>
+      html += `<button data-page="${currentPage - 1}" class="${navBtnClass}" aria-label="${paging.previous}">
+        <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        <span class="hidden sm:inline">${paging.previous}</span>
       </button>`;
     } else {
       html += `<span class="${navBtnClass} src-nav-disabled">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-        <span class="hidden sm:inline">Previous</span>
+        <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        <span class="hidden sm:inline">${paging.previous}</span>
       </span>`;
     }
 
     // Desktop Page Numbers
     html += '<div class="hidden sm:flex items-center gap-1">';
-    html += `<button data-page="1" class="${currentPage === 1 ? btnActiveClass : btnClass}" aria-current="${currentPage === 1 ? 'page' : undefined}">1</button>`;
+    html += `<button data-page="1" class="${currentPage === 1 ? btnActiveClass : btnClass}"${currentAttr(1)}>1</button>`;
     if (currentPage > 3) html += '<span class="px-2 text-gray-500">...</span>';
     for (let i = 2; i < totalPages; i++) {
       if (Math.abs(i - currentPage) <= 1) {
-        html += `<button data-page="${i}" class="${i === currentPage ? btnActiveClass : btnClass}">${i}</button>`;
+        html += `<button data-page="${i}" class="${i === currentPage ? btnActiveClass : btnClass}"${currentAttr(i)}>${i}</button>`;
       }
     }
     if (currentPage < totalPages - 2) html += '<span class="px-2 text-gray-500">...</span>';
     if (totalPages > 1) {
-      html += `<button data-page="${totalPages}" class="${currentPage === totalPages ? btnActiveClass : btnClass}" aria-current="${currentPage === totalPages ? 'page' : undefined}">${totalPages}</button>`;
+      html += `<button data-page="${totalPages}" class="${currentPage === totalPages ? btnActiveClass : btnClass}"${currentAttr(totalPages)}>${totalPages}</button>`;
     }
     html += '</div>';
 
@@ -984,23 +991,23 @@ const searchKeywords = {
       <div class="flex items-center gap-1">
         <span class="hidden sm:inline text-gray-400 text-sm">|</span>
         <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="${String(totalPages).length}"
-          placeholder="#" class="search-goto-input" aria-label="Go to page"
+          placeholder="#" class="search-goto-input" aria-label="${paging.jump}"
           data-last-page="${totalPages}">
-        <button type="button" class="search-goto-btn" aria-label="Go">
+        <button type="button" class="search-goto-btn" aria-label="${paging.go}">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
         </button>
       </div>`;
 
     // Next Button
     if (currentPage < totalPages) {
-      html += `<button data-page="${currentPage + 1}" class="${navBtnClass}" aria-label="Next">
-        <span class="hidden sm:inline">Next</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      html += `<button data-page="${currentPage + 1}" class="${navBtnClass}" aria-label="${paging.next}">
+        <span class="hidden sm:inline">${paging.next}</span>
+        <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
       </button>`;
     } else {
       html += `<span class="${navBtnClass} src-nav-disabled">
-        <span class="hidden sm:inline">Next</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        <span class="hidden sm:inline">${paging.next}</span>
+        <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
       </span>`;
     }
 

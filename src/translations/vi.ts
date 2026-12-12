@@ -14,6 +14,16 @@ export default {
       continueShopping: "Tiếp tục xem sản phẩm",
       backHome: "Về trang chủ",
     },
+    inquiryFeedback: {
+      pagination: "Trang kết quả tìm kiếm",
+      remove: "Xóa",
+      details_limit: "Tối đa 10.000 ký tự.",
+      attachment_too_many: "Đính kèm tối đa 20 tệp.",
+      attachment_extension: "Chọn tệp PDF, hình ảnh, CAD hoặc thiết kế được hỗ trợ.",
+      attachment_file_too_large: "Mỗi tệp tối đa 5 MB.",
+      attachment_total_too_large: "Tổng dung lượng không quá 8 MB.",
+      attachment_error: "Tải lên thất bại. Hãy thử lại hoặc gửi qua email.",
+    },
     nav: {
       home: "Trang chủ",
       products: "Sản phẩm",

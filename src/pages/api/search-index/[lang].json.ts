@@ -65,31 +65,21 @@ export const GET: APIRoute = async ({ params }) => {
     }
 
     // ─── 3. COLLECTION PAGES ─────────────────────────────────────────────────────
-    try {
-        const allCollection = await getCollection('collection');
-        allCollection
-            .filter((page) =>
-                (page.data.lang || 'en') === lang &&
-                // Skip meta/top/bottom split files — only index assembled pages
-                !['meta', 'top', 'bottom'].includes(page.data.fileType || '') &&
-                // Must have a slug to produce a valid URL
-                (page.data.slug || page.data.title)
-            )
-            .forEach((page) => {
-                const slug = page.data.slug || page.id;
-                // Skip pages already covered by staticPages with correct URLs
-                if (slug === 'home') return;
-                results.push({
-                    type: 'page',
-                    title: page.data.title || '',
-                    description: page.data.seoDescription || '',
-                    keywords: '',
-                    url: `${basePath}/${slug}`, // Clean flat URLs
-                    image: page.data.image || '',
-                });
-            });
-    } catch (_) {
-        // Collection collection may be empty; ignore
+    // Only assembled routes are destinations. Section IDs are content paths.
+    const pages = await getCollection('collection', ({ data }) => data.lang === lang);
+    for (const route of ['home', 'about-us', 'contact', 'quote', 'terms-privacy']) {
+        const entries = pages.filter(page => page.id.startsWith(route + '/'));
+        const main = entries.find(page => page.data.slug === route)
+            ?? entries.find(page => page.id === `${route}/${route}.${lang}`);
+        if (!main?.data.title) throw new Error(`Missing search metadata: ${route} (${lang})`);
+        results.push({
+            type: 'page',
+            title: route === 'home' ? t.nav.home : main.data.title,
+            description: main.data.seoDescription || '',
+            keywords: entries.map(page => page.data.title).filter(Boolean).join(' '),
+            url: route === 'home' ? `${basePath}/` : `${basePath}/${route}`,
+            image: main.data.image || '',
+        });
     }
 
     // ─── 4. STATIC SITE PAGES ────────────────────────────────────────────────────

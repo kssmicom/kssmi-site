@@ -14,6 +14,16 @@ export default {
       continueShopping: "Продолжить Просмотр Продуктов",
       backHome: "Вернуться на Главную",
     },
+    inquiryFeedback: {
+      pagination: "Страницы результатов поиска",
+      remove: "Удалить",
+      details_limit: "Не более 10 000 символов.",
+      attachment_too_many: "Прикрепите не более 20 файлов.",
+      attachment_extension: "Выберите PDF, изображение, файл CAD или макет поддерживаемого формата.",
+      attachment_file_too_large: "Не более 5 МБ на файл.",
+      attachment_total_too_large: "Суммарно не более 8 МБ.",
+      attachment_error: "Ошибка загрузки. Повторите попытку или отправьте файл по почте.",
+    },
     nav: {
       home: "Главная",
       products: "Продукты",

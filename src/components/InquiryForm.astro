@@ -436,6 +436,7 @@ const fm = formMessages[lang] || formMessages.en;
 // handler reads its own language from the DOM.
 const clientMessages = {
   ...fm,
+  ...t.inquiryFeedback,
   submitRequest: pt.submitRequest || 'Get My Project Review',
   turnstileError: turnstileErrorMsg,
 };
@@ -606,6 +607,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
             id="details"
             name="details"
             rows="9"
+            aria-describedby="details-help details-count"
             required
             class="w-full px-4 py-3 bg-white text-stone-900 border border-stone-300 rounded-lg
                    focus:outline-hidden focus:border-[#8B7355]
@@ -613,7 +615,8 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
                    placeholder:text-stone-500/85"
             placeholder={ph.details}
           ></textarea>
-          <p class="mt-2 text-center sm:text-start text-sm leading-relaxed text-stone-600">
+          <p id="details-count" dir="ltr" class="text-end text-sm text-stone-600 tabular-nums">0 / 10000</p>
+          <p id="details-help" class="mt-2 text-center sm:text-start text-sm leading-relaxed text-stone-600">
             {ph.detailsHelper}
           </p>
         </div>

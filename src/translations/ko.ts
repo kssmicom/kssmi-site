@@ -14,6 +14,16 @@ export default {
       continueShopping: "제품 계속 탐색하기",
       backHome: "홈으로 돌아가기",
     },
+    inquiryFeedback: {
+      pagination: "검색 결과 페이지",
+      remove: "삭제",
+      details_limit: "10,000자 이내로 입력하세요.",
+      attachment_too_many: "파일은 최대 20개까지 첨부할 수 있습니다.",
+      attachment_extension: "지원되는 PDF, 이미지, CAD 또는 디자인 파일을 선택하세요.",
+      attachment_file_too_large: "파일당 최대 5 MB입니다.",
+      attachment_total_too_large: "첨부 파일은 총 8 MB 이하여야 합니다.",
+      attachment_error: "업로드에 실패했습니다. 다시 시도하거나 이메일로 보내 주세요.",
+    },
     nav: {
       home: "홈",
       products: "제품",

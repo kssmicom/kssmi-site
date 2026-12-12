@@ -98,19 +98,19 @@
     ].forEach((name) => formData.delete(name));
   }
 
-  function validateAttachments(form) {
+  function validateAttachments(form, fm) {
     const input = form.querySelector('input[name="attachments[]"]');
     const files = input && input.files ? Array.from(input.files) : [];
-    if (files.length > 20) return 'Please attach no more than 20 files.';
+    if (files.length > 20) return fm.attachment_too_many;
     const allowedExtensions = new Set(['pdf', 'jpg', 'jpeg', 'png', 'webp', 'docx', 'xlsx', 'dwg', 'dxf', 'stp', 'step', 'igs', 'iges', 'stl', 'ai', 'eps', 'psd', 'cdr', '3dm', 'sldprt', 'sldasm', 'ipt', 'iam', 'x_t']);
     let totalBytes = 0;
     for (const file of files) {
       const extension = (file.name.split('.').pop() || '').toLowerCase();
-      if (!allowedExtensions.has(extension)) return 'Use a supported PDF, image, CAD, or design file.';
-      if (file.size > 5 * 1024 * 1024) return 'Each attachment must be 5 MB or smaller.';
+      if (!allowedExtensions.has(extension)) return fm.attachment_extension;
+      if (file.size > 5 * 1024 * 1024) return fm.attachment_file_too_large;
       totalBytes += file.size;
     }
-    if (totalBytes > 8 * 1024 * 1024) return 'Attachments must total 8 MB or less.';
+    if (totalBytes > 8 * 1024 * 1024) return fm.attachment_total_too_large;
     return '';
   }
 
@@ -129,6 +129,21 @@
     if (!newForm || newForm.dataset.submitBound === '1') return;
     newForm.dataset.submitBound = '1';
     const fm = getMessages(newForm);
+
+    const details = newForm.querySelector('textarea[name="details"]');
+    const count = newForm.querySelector('#details-count');
+    function checkDetails() {
+      if (!details) return true;
+      // Match PHP code points, including astral characters and normalized newlines.
+      const length = Array.from(details.value).length;
+      if (count) count.textContent = length + ' / 10000';
+      details.setCustomValidity(length > 10000 ? fm.details_limit : '');
+      return length <= 10000;
+    }
+    if (details) {
+      details.addEventListener('input', checkDetails);
+      checkDetails();
+    }
 
     const attachmentInput = newForm.querySelector('input[name="attachments[]"]');
     const attachmentList = document.getElementById('attachment-list');
@@ -155,7 +170,7 @@
         const remove = document.createElement('button');
         remove.type = 'button';
         remove.className = 'shrink-0 text-[#5D4E37] underline hover:text-[#4A3D2E] active:text-[#4A3D2E] focus-visible:text-[#4A3D2E] focus-within:text-[#4A3D2E] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[#8B7355]';
-        remove.textContent = 'Remove';
+        remove.textContent = fm.remove;
         remove.addEventListener('click', () => {
           selectedAttachments.splice(index, 1);
           syncAttachments();
@@ -197,6 +212,11 @@
       hideError();
       hideTurnstileError();
 
+      if (!checkDetails()) {
+        details.reportValidity();
+        return;
+      }
+
       // Check Turnstile (skip in dev) - use global token
       const token = window.turnstileToken;
       if (!isDev && !token) {
@@ -204,7 +224,7 @@
         return;
       }
 
-      const attachmentError = validateAttachments(newForm);
+      const attachmentError = validateAttachments(newForm, fm);
       if (attachmentError) {
         showError(attachmentError);
         return;
@@ -258,9 +278,10 @@
         const result = await response.json();
 
         if (!response.ok) {
-          const errorMsg = result.errors
-            ? result.errors.join('. ')
-            : (result.message || fm.errorDefault);
+          const code = result.code || '';
+          const localized = code === 'details_limit' ? fm.details_limit
+            : code.startsWith('attachment_') ? (fm[code] || fm.attachment_error) : '';
+          const errorMsg = localized || (result.errors ? result.errors.join('. ') : result.message || fm.errorDefault);
           showError(errorMsg);
           if (window.turnstile && window.turnstileWidgetId !== undefined) {
             window.turnstile.reset(window.turnstileWidgetId);

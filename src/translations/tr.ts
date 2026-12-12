@@ -14,6 +14,16 @@ export default {
       continueShopping: "Ürünleri Göz Atmaya Devam Et",
       backHome: "Ana Sayfaya Dön",
     },
+    inquiryFeedback: {
+      pagination: "Arama sonucu sayfaları",
+      remove: "Kaldır",
+      details_limit: "En fazla 10.000 karakter.",
+      attachment_too_many: "En fazla 20 dosya ekleyin.",
+      attachment_extension: "Desteklenen bir PDF, resim, CAD veya tasarım dosyası seçin.",
+      attachment_file_too_large: "Dosya başına en fazla 5 MB.",
+      attachment_total_too_large: "Toplam boyut en fazla 8 MB.",
+      attachment_error: "Yükleme başarısız. Tekrar deneyin veya e-postayla gönderin.",
+    },
     nav: {
       home: "Anasayfa",
       products: "Ürünler",

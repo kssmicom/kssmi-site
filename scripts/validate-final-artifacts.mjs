@@ -18,6 +18,22 @@ let childSitemapCount = 0;
 
 function fail(msg) { errors.push(msg); }
 
+// Search cards must resolve in the final build, including localized pages.
+for (const lang of KEEP) {
+  const prefix = lang === 'en' ? '' : '/' + lang;
+  const rows = JSON.parse(fs.readFileSync(path.join(dist, 'api/search-index', lang + '.json'), 'utf8'));
+  const seen = new Set();
+  for (const { url } of rows) {
+    const route = url.replace(/\/$/, '');
+    if (!url.startsWith(prefix + '/') || seen.has(route) ||
+        !fs.existsSync(path.join(dist, route, 'index.html'))) fail(`Invalid or duplicate search target (${lang}): ${url}`);
+    seen.add(route);
+  }
+  for (const route of ['', '/quote', '/terms-privacy', '/contact', '/about-us', '/product']) {
+    if (!seen.has(prefix + route)) fail(`Missing search target: ${prefix}${route}/`);
+  }
+}
+
 // 1) sitemap.xml 必须是合法 XML（栈式配对）
 const smPath = path.join(dist, 'sitemap.xml');
 if (!fs.existsSync(smPath)) {

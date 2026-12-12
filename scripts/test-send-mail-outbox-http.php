@@ -173,17 +173,24 @@ PHP);
     sm_assert(sm_post($port, '198.51.100.31', $staleNotice)['status'] === 422, 'Stale notice must be rejected.');
 
     // 1. A normal inquiry with an attachment: accepted, both messages sent.
-    $first = sm_post($port, '198.51.100.1', sm_inquiry('jack@kssmi.com', 'Acceptance test one'), [['attachments[]', 'drawing.pdf', 'application/pdf', $pdf]]);
+    $tooLong = sm_post($port, '198.51.100.101', sm_inquiry('buyer@example.com', str_repeat('框', 10000) . 'X'));
+    sm_assert($tooLong['status'] === 422 && $tooLong['json']['code'] === 'details_limit' && !sm_mail($tree), 'Reject oversized requests before dispatch.');
+    $spec = "Weight <20g, width >130mm, 500 pairs\n交期 & &amp; <b>March</b> 🕶";
+    $spec .= str_repeat('框', 10000 - mb_strlen($spec, 'UTF-8'));
+    $first = sm_post($port, '198.51.100.1', sm_inquiry('jack@kssmi.com', str_replace("\n", "\r\n", $spec)), [['attachments[]', 'drawing.pdf', 'application/pdf', $pdf]]);
     sm_assert($first['status'] === 200 && ($first['json']['success'] ?? false) === true && ($first['json']['redirect'] ?? '') === '/thank-you/', 'The inquiry must be accepted: HTTP ' . $first['status'] . ' ' . $first['body']);
     $mail = sm_mail($tree);
     sm_assert(count($mail) === 2, 'Two messages must be sent for one inquiry; got ' . count($mail));
     [$sales, $reply] = $mail;
+    sm_assert(str_contains($sales['alt'], $spec) && str_contains($sales['body'], htmlspecialchars($spec, ENT_QUOTES, 'UTF-8')), 'Preserve specifications in text and encode once in HTML.');
     sm_assert($sales['to'][0][0] === 'sales@kssmi.com' && $sales['reply_to'] === ['jack@kssmi.com'] && $sales['html'] === true && ($sales['files']['drawing.pdf'] ?? 0) === strlen($pdf), 'The sales notification must carry the inquiry and its attachment.');
     sm_assert(str_contains($sales['subject'], 'Test Verify - Kssmi Eyewear - '), 'The sales subject must be unchanged.');
     sm_assert($reply['to'][0][0] === 'jack@kssmi.com' && $reply['cc'] === ['sales@kssmi.com'] && str_starts_with($reply['body'], "Hello Test Verify,\n") && in_array('Auto-Submitted', $reply['headers'], true), 'The auto-reply must greet the submitter and copy sales.');
     sm_assert(glob("{$tree}/email_data/outbox/[0-9]*") === [], 'A delivered job must leave the outbox.');
     $logs = json_decode((string)file_get_contents("{$tree}/email_data/email-logs.json"), true);
     sm_assert(($logs[0]['status'] ?? '') === 'success' && ($logs[0]['form_data']['email'] ?? '') === 'jack@kssmi.com' && ($logs[0]['user_agent'] ?? '') === 'kssmi-send-mail-test', 'Email Logs must record the delivered inquiry with its user agent.');
+
+    sm_assert($logs[0]['form_data']['details'] === $spec, 'Resend must have the original plain text.');
 
     // 2. The same mailbox again with a different inquiry: replied again.
     $second = sm_post($port, '198.51.100.2', sm_inquiry('jack@kssmi.com', 'Acceptance test two'));

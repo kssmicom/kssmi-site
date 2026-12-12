@@ -14,6 +14,16 @@ export default {
       continueShopping: "商品一覧に戻る",
       backHome: "ホームに戻る",
     },
+    inquiryFeedback: {
+      pagination: "検索結果のページ",
+      remove: "削除",
+      details_limit: "10,000文字以内で入力してください。",
+      attachment_too_many: "添付できるファイルは20件までです。",
+      attachment_extension: "対応するPDF、画像、CAD、デザインファイルを選択してください。",
+      attachment_file_too_large: "1ファイルあたり5 MB以内にしてください。",
+      attachment_total_too_large: "合計8 MB以内にしてください。",
+      attachment_error: "アップロードに失敗しました。再試行するかメールでお送りください。",
+    },
     nav: {
       home: "ホーム",
       products: "製品",
