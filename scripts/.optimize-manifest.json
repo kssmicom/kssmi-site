@@ -74546,5 +74546,33 @@
     "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
     "size": 3944,
     "date": "2026-12-09T15:55:45.839Z"
+  },
+  "media/collection/about/010-team/010-team-cassie-qi-240w.webp": {
+    "sourceHash": "d6d5d78de1f22e9f986cc131cff719d560828116373a5502bc5693c0b8dd1827",
+    "outputHash": "9f6ee7569d08e2ae53d7a023465bdc44b4cd8b8c6a4d8c1d4e471fe7ca224528",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3772,
+    "date": "2026-12-12T10:44:12.171Z"
+  },
+  "media/collection/about/010-team/010-team-david-du-240w.webp": {
+    "sourceHash": "acc59c387e321f097d18e7ea190f1ce046ea0d669089057d60e5af3326dbb539",
+    "outputHash": "028158c4e6a47b8c565a7a427d673baf1bf7b3f3d2f7c0b83b73a1dcb9b54991",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 5678,
+    "date": "2026-12-12T10:44:12.177Z"
+  },
+  "media/collection/about/010-team/010-team-jack-gou-240w.webp": {
+    "sourceHash": "394bc78a87a2e867707e161cf552c9a581ea4f24689a658c900a10c7f5759cf4",
+    "outputHash": "6e048f83ecc1b118c693d6c5336c8501678d0aefccaea589630ce40321050e96",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 3184,
+    "date": "2026-12-12T10:44:12.181Z"
+  },
+  "media/collection/about/010-team/010-team-sophia-liu-240w.webp": {
+    "sourceHash": "3d3fe11a5b1b02446bcf6a5ed5f9e09730b05059bef582a1d39db228e035b521",
+    "outputHash": "cc6739a34d821c6fcf6763372cacf7c731bbbabccba1176d2d40f2b9d2a9f95b",
+    "recipe": "kssmi-v1:thumb:240x240:inside:noenlarge:rotate:webp:q80:e5",
+    "size": 7728,
+    "date": "2026-12-12T10:44:12.186Z"
   }
 }

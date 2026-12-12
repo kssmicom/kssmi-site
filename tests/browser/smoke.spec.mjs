@@ -371,3 +371,34 @@ test('about: preload the actual hero once, preserve video fallback, FAQ and inqu
   await expect(page.locator('#about-inquiry #inquiry-form')).toHaveCount(1);
   await expectCleanPage(page, testInfo);
 });
+
+test('contact: load each avatar and script once, keep inquiry and contact actions', async ({ page }, testInfo) => {
+  const requests = [];
+  page.on('request', request => requests.push(request.url()));
+  await page.goto('/contact/');
+  const hero = page.locator('#contact-hero');
+  await expect(hero.locator('img[fetchpriority="high"]')).toHaveCount(1);
+  const avatars = hero.locator('img[width="36"]');
+  await expect(avatars).toHaveCount(4);
+  await avatars.first().scrollIntoViewIfNeeded();
+  const images = await avatars.evaluateAll(nodes => Promise.all(nodes.map(async image => {
+    await image.decode();
+    return image.currentSrc;
+  })));
+  expect(requests.filter(url => url.includes('/010-team/')).sort()).toEqual(images.sort());
+  for (const url of images) expect(url).toMatch(/-240w\.webp$/);
+  const preloads = await page.locator('link[data-initial-only]').evaluateAll(nodes => nodes.map(node => node.href));
+  expect(preloads.length).toBeGreaterThan(0);
+  for (const url of preloads) expect(requests.filter(request => request === url), url).toHaveLength(1);
+  expect(requests.some(url => url.includes('vjt-tracker'))).toBe(false);
+  await expect(hero.locator('a[href^="tel:"]')).toBeVisible();
+  await expect(hero.locator('a[href^="mailto:"]')).toBeVisible();
+  await expect(hero.locator('[data-vjt-contact="whatsapp"]').first()).toBeVisible();
+  await page.locator('#cookie-btn-reject').click();
+  await hero.locator('a[href="#contact-inquiry"]').click();
+  await expect(page.locator('#contact-inquiry #inquiry-form')).toBeVisible();
+  const faq = page.locator('#contact-faq details').first();
+  await faq.locator('summary').click();
+  await expect(faq).toHaveJSProperty('open', true);
+  await expectCleanPage(page, testInfo);
+});

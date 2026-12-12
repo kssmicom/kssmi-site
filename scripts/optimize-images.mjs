@@ -6,6 +6,7 @@
  * or deleting original image files.
  *
  * IMAGE STRATEGY:
+ *   - collection/about/010-team/: same variants as products for Contact avatars
  *   - products/:                    original (read-only) + -400.webp (card) + -240w.webp (thumbnail)
  *   - collection/, blogs/, feature/: original (read-only) + -400.webp (card)
  *   - certifications/, icon/, global/, customization/, others: untouched (no variants)

@@ -1,4 +1,5 @@
 ---
+import { thumbSrc } from '../../../utils/image';
 import { getEntry } from 'astro:content';
 
 const { lang = 'en' } = Astro.props as { lang?: string };
@@ -12,7 +13,12 @@ const teamEntry =
   (await getEntry('collection', `about-us/010-team/s10_team.${lang}`)) ??
   (await getEntry('collection', 'about-us/010-team/s10_team.en'));
 const teamData = teamEntry?.data?.s10_team as any;
-const teamMembers: Array<{ name?: string; image?: string }> = (teamData?.members || []).filter((m: any) => Boolean(m?.image));
+const teamMembers = (teamData?.members || [])
+  .filter((member: { image?: string }) => Boolean(member.image))
+  .map(({ image }: { image: string }) => {
+    const thumb = thumbSrc(image);
+    return { image, thumb, srcset: thumb === image ? undefined : `${thumb} 240w, ${image} 600w` };
+  });
 const teamHeading: string = teamData?.heading || 'The team behind your order.';
 
 const phoneHref = d.phoneHref ? `tel:${d.phoneHref}` : '#';
@@ -111,7 +117,9 @@ const emailDisplay = d.email ? String(d.email).replace('@', '#') : '';
             <span class="flex items-center" aria-hidden="true">
               {teamMembers.map((member) => (
                 <img
-                  src={member.image}
+                  src={member.thumb}
+                  srcset={member.srcset}
+                  sizes={member.srcset ? '36px' : undefined}
                   alt=""
                   width="36"
                   height="36"

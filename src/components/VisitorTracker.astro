@@ -73,9 +73,9 @@ const turnstileSiteKey = import.meta.env.PUBLIC_VJT_TURNSTILE_SITE_KEY;
   </script>
 )}
 
-<!-- The capability issuer verifies this proof server-side. It is intentionally
+{/* The capability issuer verifies this proof server-side. It is intentionally
      separate from the inquiry-form widget so analytics/contact capabilities
-     can be minted only after a fresh, single-use Turnstile response. -->
+     can be minted only after a fresh, single-use Turnstile response. */}
 {!isDev && (
   <script is:inline src={capabilityProofUrl} data-sitekey={turnstileSiteKey || ''}></script>
 )}
@@ -87,8 +87,8 @@ const turnstileSiteKey = import.meta.env.PUBLIC_VJT_TURNSTILE_SITE_KEY;
   </script>
 )}
 
-<!-- Contact measurement requires current analytics consent. Native navigation
-     continues without statistics or contact capabilities when it is denied. -->
+{/* Contact measurement requires current analytics consent. Native navigation
+     continues without statistics or contact capabilities when it is denied. */}
 <script
   is:inline
   src={contactCoreUrl}
@@ -97,10 +97,10 @@ const turnstileSiteKey = import.meta.env.PUBLIC_VJT_TURNSTILE_SITE_KEY;
   data-dev={isDev ? 'true' : 'false'}
 ></script>
 
-<!-- Tracker remains analytics-consent gated, but starts immediately once allowed
+{/* Tracker remains analytics-consent gated, but starts immediately once allowed
      so a visitor cannot click WhatsApp/Email before its listener is bound.
      The bootstrap is a classic external script (public/js/vjt-loader.js) at the
-     same position the inline copy had; it reads these data-* values itself. -->
+     same position the inline copy had; it reads these data-* values itself. */}
 <script
   is:inline
   src={vjtLoaderUrl}

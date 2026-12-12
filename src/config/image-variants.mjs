@@ -113,6 +113,8 @@ export function isVariantFolder(relFromMedia) {
 export function variantsForRelativePath(relFromMedia) {
   if (!relFromMedia) return [];
   const normalized = String(relFromMedia).replace(/\\/g, '/').replace(/^\/+/, '');
+  // Contact uses the About team portraits as 36px avatars.
+  if (normalized.startsWith('collection/about/010-team/')) return [CARD_SPEC, THUMB_SPEC];
   const topFolder = normalized.split('/')[0].toLowerCase();
   const keys = Object.hasOwn(VARIANT_FOLDER_RULES, topFolder)
     ? VARIANT_FOLDER_RULES[topFolder]

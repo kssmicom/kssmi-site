@@ -457,9 +457,9 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
       </p>
     </div>
 
-    <!-- Form Container -->
+    {/* Form Container */}
     <div class="bg-white rounded-2xl shadow-[0_18px_48px_-28px_rgba(41,37,36,0.22)] p-5 sm:p-8 lg:p-10 border border-stone-200/85 max-w-5xl mx-auto">
-      <!-- Error Message (hidden by default) -->
+      {/* Error Message (hidden by default) */}
       <div id="form-error" class="hidden text-center py-6 px-4 bg-red-50 rounded-lg mb-6">
         <div class="flex items-center justify-center gap-2 text-red-600">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -469,9 +469,9 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
         </div>
       </div>
 
-      <!-- Form -->
+      {/* Form */}
       <form id="inquiry-form" method="post" action="/send-mail.php" data-astro-reload enctype="multipart/form-data" data-i18n={JSON.stringify(clientMessages)} class="space-y-6">
-        <!-- Hidden Fields for Context -->
+        {/* Hidden Fields for Context */}
         <input type="hidden" name="source" value={source} />
         <input type="hidden" name="product_url" value={productUrl} />
         <input type="hidden" name="language" value={lang} />
@@ -479,7 +479,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
         <input type="hidden" name="product_name" value={productName} />
         <input type="hidden" name="product_sku" value={productSku} />
 
-        <!-- Name / Organization Field -->
+        {/* Name / Organization Field */}
         <div>
           <label
             for="name"
@@ -501,7 +501,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           />
         </div>
 
-        <!-- Optional reference files. Server-side validation is authoritative. -->
+        {/* Optional reference files. Server-side validation is authoritative. */}
         <div>
           <div id="attachment-dropzone" class="rounded-lg border border-dashed border-stone-300 bg-stone-50/50 p-3 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355]">
             <div class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3">
@@ -526,7 +526,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           <ul id="attachment-list" class="hidden mt-2 space-y-1 text-sm text-stone-700" aria-live="polite"></ul>
         </div>
 
-        <!-- Optional Phone / WhatsApp Field -->
+        {/* Optional Phone / WhatsApp Field */}
         <div>
           <label
             for="phone-whatsapp"
@@ -547,7 +547,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           />
         </div>
 
-        <!-- Email Field -->
+        {/* Email Field */}
         <div>
           <label
             for="email"
@@ -569,7 +569,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           />
         </div>
 
-        <!-- Selected Customization Components (revealed only when valid ?specs= are present on /quote/) -->
+        {/* Selected Customization Components (revealed only when valid ?specs= are present on /quote/) */}
         <div
           id="selected-specs-panel"
           data-label-remove-title={cl.ui.removeCodeTitle}
@@ -595,7 +595,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           </p>
         </div>
 
-        <!-- Project Details Field -->
+        {/* Project Details Field */}
         <div>
           <label
             for="details"
@@ -631,10 +631,10 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           </div>
         </div>
 
-        <!-- Cloudflare Turnstile Widget (only in production) -->
+        {/* Cloudflare Turnstile Widget (only in production) */}
         <FormTurnstile lang={lang} />
 
-        <!-- Turnstile Error Message (hidden by default) - shown right below Turnstile -->
+        {/* Turnstile Error Message (hidden by default) - shown right below Turnstile */}
         <div id="turnstile-error" class="hidden text-center py-3 px-4 bg-red-50 rounded-lg">
           <div class="flex items-center justify-center gap-2 text-red-600">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -644,14 +644,14 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           </div>
         </div>
 
-        <!-- Development Notice -->
+        {/* Development Notice */}
         {isDev && (
           <div class="text-center text-[13px] text-amber-800 bg-amber-50 py-2 px-4 rounded-lg">
             Development Mode: Turnstile disabled for localhost testing
           </div>
         )}
 
-        <!-- Submit Button -->
+        {/* Submit Button */}
         <div class="pt-4">
           <button
             type="submit"
@@ -674,7 +674,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           </button>
         </div>
 
-        <!-- Security Notice -->
+        {/* Security Notice */}
         <div class="pt-4 text-center">
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-2 max-w-sm lg:max-w-none mx-auto text-[13px] text-stone-600">
             {trustItems.map((item) => (
@@ -688,7 +688,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
       </form>
     </div>
 
-    <!-- Alternative Contact Methods -->
+    {/* Alternative Contact Methods */}
     <div class="mt-10 text-center">
       <p class="text-stone-600 text-sm mb-4">{pt.contactDirectly || 'Or contact us directly:'}</p>
       <div class="flex flex-wrap justify-center gap-x-10 gap-y-4">
@@ -701,7 +701,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           </svg>
           <span class="text-sm">+86-135-1053-2553</span>
         </a>
-        <!-- Email -->
+        {/* Email */}
         <a
           href="mailto:sales@kssmi.com"
           data-vjt-contact="mailto"
@@ -731,7 +731,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
   </div>
 </section>
 
-<!-- Turnstile is mounted by FormTurnstile. This script must stay identical in
+{/* Turnstile is mounted by FormTurnstile. This script must stay identical in
      every language (no per-language define:vars): ClientRouter runs it once per
-     document, and its single astro:page-load listener binds each new form. -->
+     document, and its single astro:page-load listener binds each new form. */}
 <script is:inline src={inquiryFormScriptUrl} data-dev={isDev ? 'true' : 'false'}></script>

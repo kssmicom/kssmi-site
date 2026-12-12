@@ -17,6 +17,7 @@ import ContactBrief from '../../components/collection/contact/ContactBrief.astro
 import ContactVisit from '../../components/collection/contact/ContactVisit.astro';
 import ContactProcess from '../../components/collection/contact/ContactProcess.astro';
 import ContactFAQ from '../../components/collection/contact/ContactFAQ.astro';
+import InquiryRuntimePreloads from '../InquiryRuntimePreloads.astro';
 import InquiryFormLazy from '../../components/InquiryFormLazy.astro';
 
 const { lang = 'en' } = Astro.props as { lang?: string };
@@ -44,6 +45,7 @@ const ogImage = data?.ogImage || undefined;
 
   <main id="main-content" tabindex="-1" dir={isRTL ? 'rtl' : 'ltr'}>
     <ContactHero lang={lang} />
+    <InquiryRuntimePreloads />
     <ContactBrief lang={lang} />
 
     <div id="contact-inquiry" class="scroll-mt-24">
