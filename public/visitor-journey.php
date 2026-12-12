@@ -442,15 +442,9 @@ if ($isAuthenticated && $tab === 'gsc' && !empty($gscDiagnostics['ready'])) {
 }
 
 if ($isAuthenticated && $tab === 'overview') {
-    if ($trendPeriod === 'months') {
-        $since = vjt_utc_since_seconds(365 * 86400);
-    } elseif ($trendPeriod === 'years') {
-        $since = vjt_utc_since_seconds(5 * 365 * 86400);
-    } else {
-        $since = vjt_utc_since_seconds(30 * 86400);
-    }
-    $overview = vjt_get_overview($since);
-    $aiReferrals = vjt_get_ai_referrals($since);
+    if (!in_array($trendPeriod, ['days', 'months', 'years'], true)) $trendPeriod = 'days';
+    $overview = vjt_get_overview(null, $trendPeriod);
+    $aiReferrals = $overview['aiReferrals'];
 }
 
 // ── Consent-independent Core events ──────────────────────────────────────────
@@ -831,7 +825,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
         .bar-chart-dual { min-width: 720px; }
         .bar-pair { width: 100%; height: 112px; display: flex; justify-content: center; align-items: flex-end; gap: 2px; }
         .bar-series { flex: 1; max-width: 18px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
-        .bar-series .bar { max-width: 18px; }
+        .bar-series .bar { max-width: 18px; min-height: 0; }
         .bar-series .bar-value { font-size: 8px; white-space: nowrap; }
         .bar-core { background: #B8A58A; }
         .bar-core:is(:hover, :active, :focus-visible, :focus-within) { background: #8B7355; }
@@ -1095,6 +1089,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     <?php endif; ?>
                 <?php elseif ($tab === 'overview' && $overview): ?>
                     <!-- Overview -->
+                    <p><?php echo htmlspecialchars($overview['periodLabel']); ?> · Includes sessions active during this period. Visitors are counted once per period and once per source they used.</p>
                     <div class="stats">
                         <div class="stat-card">
                             <h3>Visitors</h3>
@@ -1114,10 +1109,12 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                         <div class="stat-card">
                             <h3>Verified Inquiry Rate</h3>
                             <div class="value"><?php echo htmlspecialchars((string)$overview['conversionRate']); ?>%</div>
+                            <small>Linked inquirers ÷ active visitors</small>
                         </div>
                         <div class="stat-card">
                             <h3>Avg Active Time</h3>
-                            <div class="value"><?php echo fmtDuration((int)$overview['avgDuration']); ?></div>
+                            <div class="value"><?php echo $overview['avgDuration'] === null ? '—' : fmtDuration((int)$overview['avgDuration']); ?></div>
+                            <small>Per measured page view</small>
                         </div>
                     </div>
 
@@ -1125,25 +1122,18 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     <?php
                     $trendData = $overview['trend'] ?? [];
                     $coreTrendData = $overview['coreTrend'] ?? [];
-                    if ($trendPeriod === 'months') {
-                        $trendData = $overview['trendMonthly'] ?? [];
-                        $coreTrendData = $overview['coreTrendMonthly'] ?? [];
-                    } elseif ($trendPeriod === 'years') {
-                        $trendData = $overview['trendYearly'] ?? [];
-                        $coreTrendData = $overview['coreTrendYearly'] ?? [];
-                    }
                     ?>
                     <?php if (!empty($trendData)): ?>
                     <div class="panel">
                         <div class="panel-header">
                             <div>
                                 <div>SMTP-Verified Canonical Inquiry Trend</div>
-                                <div style="font-size:11px;font-weight:400;color:#888;margin-top:2px;">C = confirmed inquiry rows; L = Journey-attributed visitors</div>
+                                <div style="font-size:11px;font-weight:400;color:#888;margin-top:2px;">C = confirmed inquiries · L = unique linked inquirers per interval. A returning visitor may appear in multiple intervals.</div>
                             </div>
                             <div style="display:flex;gap:4px;">
                                 <a href="?tab=overview&trend=days" class="trend-tab <?php echo $trendPeriod === 'days' ? 'trend-tab-active' : ''; ?>">30 Days</a>
                                 <a href="?tab=overview&trend=months" class="trend-tab <?php echo $trendPeriod === 'months' ? 'trend-tab-active' : ''; ?>">12 Months</a>
-                                <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">Years</a>
+                                <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">5 Years</a>
                             </div>
                         </div>
                         <div class="panel-body">
@@ -1167,11 +1157,11 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                         <div class="bar-pair">
                                             <div class="bar-series">
                                                 <div class="bar-value">L<?php echo number_format($leadCnt); ?></div>
-                                                <div class="bar" style="height:<?php echo max(2, $leadH); ?>px;" title="<?php echo htmlspecialchars($key); ?>: <?php echo number_format($leadCnt); ?> Journey-attributed visitors with an SMTP-verified inquiry"></div>
+                                                <div class="bar" style="height:<?php echo ($leadCnt ? max(2, $leadH) : 0); ?>px;" title="<?php echo htmlspecialchars($key); ?>: <?php echo number_format($leadCnt); ?> Journey-attributed visitors with an SMTP-verified inquiry"></div>
                                             </div>
                                             <div class="bar-series">
                                                 <div class="bar-value">C<?php echo number_format($coreCnt); ?></div>
-                                                <div class="bar bar-core" style="height:<?php echo max(2, $coreH); ?>px;" title="<?php echo htmlspecialchars($key); ?>: <?php echo number_format($coreCnt); ?> SMTP-verified canonical inquiries"></div>
+                                                <div class="bar bar-core" style="height:<?php echo ($coreCnt ? max(2, $coreH) : 0); ?>px;" title="<?php echo htmlspecialchars($key); ?>: <?php echo number_format($coreCnt); ?> SMTP-verified canonical inquiries"></div>
                                             </div>
                                         </div>
                                         <div class="bar-label"><?php echo htmlspecialchars($label); ?></div>
@@ -1190,7 +1180,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                 <div style="display:flex;gap:4px;">
                                     <a href="?tab=overview&trend=days" class="trend-tab <?php echo $trendPeriod === 'days' ? 'trend-tab-active' : ''; ?>">30 Days</a>
                                     <a href="?tab=overview&trend=months" class="trend-tab <?php echo $trendPeriod === 'months' ? 'trend-tab-active' : ''; ?>">12 Months</a>
-                                    <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">Years</a>
+                                    <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">5 Years</a>
                                 </div>
                             </div>
                             <div class="panel-body" style="padding:0;">
@@ -1225,7 +1215,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                     <div style="display:flex;gap:4px;">
                                         <a href="?tab=overview&trend=days" class="trend-tab <?php echo $trendPeriod === 'days' ? 'trend-tab-active' : ''; ?>">30 Days</a>
                                         <a href="?tab=overview&trend=months" class="trend-tab <?php echo $trendPeriod === 'months' ? 'trend-tab-active' : ''; ?>">12 Months</a>
-                                        <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">Years</a>
+                                        <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">5 Years</a>
                                     </div>
                                 </div>
                                 <div class="panel-body" style="padding:0;">
@@ -1254,7 +1244,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                     <div style="display:flex;gap:4px;">
                                         <a href="?tab=overview&trend=days" class="trend-tab <?php echo $trendPeriod === 'days' ? 'trend-tab-active' : ''; ?>">30 Days</a>
                                         <a href="?tab=overview&trend=months" class="trend-tab <?php echo $trendPeriod === 'months' ? 'trend-tab-active' : ''; ?>">12 Months</a>
-                                        <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">Years</a>
+                                        <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">5 Years</a>
                                     </div>
                                 </div>
                                 <div class="panel-body" style="padding:0;">

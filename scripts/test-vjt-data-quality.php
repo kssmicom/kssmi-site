@@ -44,6 +44,79 @@ try {
     vjt_data_init();
     $db = vjt_db();
 
+    // Exercise the dashboard against the real schema, without affecting later fixtures.
+    $now = new DateTimeImmutable('2026-03-31T10:30:00+08:00');
+    $empty = vjt_get_overview(null, 'days', $now);
+    kssmi_quality_assert($empty['conversionRate'] == 0 && $empty['avgDuration'] === null, 'empty overview');
+    $db->beginTransaction();
+    $db->exec("INSERT INTO visitors(visitor_id, device_type, last_seen_at) VALUES
+        ('a','desktop','2026-03-01 15:59:59'), ('b','mobile','2026-03-31 02:00:00'),
+        ('c','tablet','2026-03-20 00:00:00'), ('old','desktop','2025-03-01 00:00:00')");
+    $db->exec("INSERT INTO sessions(session_id,visitor_id,started_at,last_seen_at,referrer,utm_medium,landing_url) VALUES
+        ('aa','a','2026-03-01 15:59:59','2026-03-01 15:59:59','','','/'),
+        ('bb','b','2026-03-10 00:00:00','2026-03-10 00:00:00','https://chatgpt.com/','','/quote/'),
+        ('bb2','b','2026-03-15 00:00:00','2026-03-15 00:00:00','https://chatgpt.com/','','/quote/'),
+        ('cc','c','2026-03-01 15:55:00','2026-03-01 16:00:00','https://chatgpt.com/','cpc','/'),
+        ('old','old','2025-03-01 00:00:00','2025-03-01 00:00:00','','','/')");
+    $db->exec("INSERT INTO pageviews(session_id,visitor_id,visited_at,duration_seconds,active_duration_seconds) VALUES
+        ('bb','b','2026-03-10 00:00:00',100,0), ('bb','b','2026-03-10 00:01:40',20,10),
+        ('bb','b','2026-03-10 00:02:00',0,0)");
+    $add = $db->prepare("INSERT INTO contact_events(event_id,channel,event_type,occurred_at,status,
+        vjt_visitor_id,vjt_session_id,retention_class,server_verified)
+        VALUES (?, 'inquiry','submission_success',?,'success',?,?,'customer_inquiry',1)");
+    $add->execute(['before','2026-03-01 15:59:59','a','aa']);
+    $add->execute(['start','2026-03-01 16:00:00','a','aa']);
+    $add->execute(['first','2026-03-10 15:59:59','b','bb']);
+    $add->execute(['repeat','2026-03-10 16:00:00','b','bb']);
+    $add->execute(['repeat2','2026-03-10 16:01:00','b','bb']);
+    $add->execute(['unlinked','2026-03-31 02:30:00','','']);
+    $add->execute(['future','2026-03-31 02:30:01','','']);
+    $day = vjt_get_overview(null, 'days', $now);
+    kssmi_quality_assert(count($day['trend']) === 30 && array_key_first($day['trend']) === '2026-03-02', '30 Beijing dates');
+    kssmi_quality_assert($day['totalCore'] === 5 && array_sum($day['coreTrend']) === 5, 'inclusive endpoints, future excluded');
+    kssmi_quality_assert($day['trend']['2026-03-10'] === 1 && $day['trend']['2026-03-11'] === 1
+        && $day['coreTrend']['2026-03-11'] === 2 && $day['totalLeads'] === 2, 'daily and period deduplication');
+    kssmi_quality_assert($day['totalVisitors'] === 3 && $day['totalSessions'] === 4
+        && $day['conversionRate'] === 66.7 && array_sum($day['deviceCounts']) === 3, 'same visitor cohort');
+    kssmi_quality_assert($day['avgDuration'] == 5, 'measured zero is not elapsed time');
+    kssmi_quality_assert($day['sourceCounts']['ads'] === 1 && $day['sourceCounts']['ai'] === 2
+        && $day['sourceLeadCounts']['direct'] === 1 && $day['sourceCounts']['direct'] === 1
+        && $day['topReferrerStats']['Direct']['leads'] === 1, 'cross-boundary source and paid precedence');
+    $ai = $day['aiReferrals'][0];
+    kssmi_quality_assert($ai['platform'] === 'chatgpt' && $ai['sessions'] === 2 && $ai['visitors'] === 1
+        && $ai['leads'] === 1 && $ai['pages'] === 1 && $ai['conversion_rate'] == 100, 'AI platform deduplication');
+
+    // Exact former 200% case: two inquirers, only one session started in range.
+    $db->exec('SAVEPOINT boundary_rate');
+    $db->exec("DELETE FROM sessions WHERE session_id IN ('cc','bb2')");
+    $db->exec("DELETE FROM visitors WHERE visitor_id='c'");
+    $boundary = vjt_get_overview(null, 'days', $now);
+    kssmi_quality_assert($boundary['totalVisitors'] === 2 && $boundary['totalSessions'] === 2
+        && $boundary['totalLeads'] === 2 && $boundary['conversionRate'] == 100, 'cross-period converters are active visitors');
+    $db->exec('ROLLBACK TO boundary_rate');
+    $db->exec('RELEASE boundary_rate');
+
+    $add->execute(['month_before','2025-03-31 15:59:59','','']);
+    $add->execute(['month_start','2025-03-31 16:00:00','','']);
+    $add->execute(['dec','2025-12-31 15:59:59','','']);
+    $add->execute(['jan','2025-12-31 16:00:00','','']);
+    $month = vjt_get_overview(null, 'months', $now);
+    kssmi_quality_assert(count($month['trend']) === 12 && array_key_first($month['trend']) === '2025-04'
+        && isset($month['trend']['2026-02']) && $month['coreTrend']['2025-04'] === 1
+        && $month['totalCore'] === 9 && array_sum($month['coreTrend']) === 9, 'month-end calendar window');
+    $add->execute(['year_before','2021-12-31 15:59:59','','']);
+    $add->execute(['year_start','2021-12-31 16:00:00','','']);
+    $year = vjt_get_overview(null, 'years', $now);
+    kssmi_quality_assert(array_keys($year['trend']) === range(2022, 2026) && $year['coreTrend'][2022] === 1
+        && $year['coreTrend'][2025] === 3 && $year['coreTrend'][2026] === 7
+        && array_sum($year['coreTrend']) === $year['totalCore'], 'five calendar years including the current year');
+    $ids = $db->query("SELECT id FROM contact_events WHERE vjt_visitor_id='b'")->fetchAll(PDO::FETCH_COLUMN);
+    vjt_delete_contact_events($ids);
+    $after = vjt_get_overview(null, 'days', $now);
+    kssmi_quality_assert($after['totalLeads'] === 1 && $after['totalCore'] === 2 && $after['conversionRate'] === 33.3
+        && $after['aiReferrals'][0]['leads'] === 0, 'manual deletion updates Overview and AI');
+    $db->rollBack();
+
     // ── Time normalization ──
     kssmi_quality_assert(vjt_to_beijing('2026-07-30T02:15:00.000Z') === '2026-07-30 02:15:00', 'ISO ingest stores UTC');
     kssmi_quality_assert(vjt_format_for_admin('2026-07-30 02:15:00') === '2026-07-30 10:15:00', 'admin display uses Beijing time');

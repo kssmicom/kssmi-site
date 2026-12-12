@@ -2173,239 +2173,156 @@ function vjt_save_settings($data) {
 
 // ── Dashboard: Overview Stats ───────────────────────────────────────────────
 
-function vjt_get_overview($since) {
-    $db = vjt_db();
-    $validContactLink = vjt_contact_link_exists_sql('c');
-
-    $totalVisitorsStmt = $db->prepare("SELECT COUNT(*) c FROM visitors WHERE last_seen_at >= ?");
-    $totalVisitorsStmt->execute([$since]);
-    $totalVisitors = (int)$totalVisitorsStmt->fetch()['c'];
-    $totalSessionsStmt = $db->prepare("SELECT COUNT(*) c FROM sessions WHERE started_at >= ?");
-    $totalSessionsStmt->execute([$since]);
-    $totalSessions = (int)$totalSessionsStmt->fetch()['c'];
-
-    // Canonical Leads are SMTP-confirmed Inquiry successes. Public click
-    // signals remain in contact_events for audit/telemetry, never in this view.
-    $leadStmt = $db->prepare("SELECT
-            COUNT(DISTINCT CASE WHEN $validContactLink
-                THEN c.vjt_visitor_id END) total,
-            COUNT(DISTINCT CASE WHEN $validContactLink
-                THEN c.vjt_visitor_id END) success
-        FROM canonical_contact_events c WHERE c.occurred_at >= ?");
-    $leadStmt->execute([$since]);
-    $leadRow = $leadStmt->fetch();
-    $totalLeads = (int)($leadRow['total'] ?? 0);
-    $successLeads = (int)($leadRow['success'] ?? 0);
-
-    // C follows the same selected Overview period as Visitors, Sessions and L.
-    // It counts valid Core events; L remains the attributed unique-visitor count.
-    $totalCoreStmt = $db->prepare("SELECT COUNT(*) c FROM canonical_contact_events
-        WHERE occurred_at >= ?");
-    $totalCoreStmt->execute([$since]);
-    $totalCore = (int)$totalCoreStmt->fetch()['c'];
-
-    $durStmt = $db->prepare("SELECT AVG(CASE WHEN active_duration_seconds > 0 THEN active_duration_seconds ELSE duration_seconds END) a FROM pageviews
-        WHERE visited_at >= ? AND duration_seconds > 0");
-    $durStmt->execute([$since]);
-    $durRow = $durStmt->fetch();
-    $avgDuration = $durRow && $durRow['a'] !== null ? round($durRow['a']) : 0;
-    $conversionRate = $totalSessions > 0 ? round(($totalLeads / $totalSessions) * 100, 1) : 0;
-
-    // Journey-attributed unique Lead trend (30 days)
-    $trend = [];
-    for ($i = 29; $i >= 0; $i--) { $trend[date('Y-m-d', strtotime("-{$i} days"))] = 0; }
-    $trendStmt = $db->prepare("SELECT substr(datetime(occurred_at, '+8 hours'),1,10) d,
-            COUNT(DISTINCT c.vjt_visitor_id) c FROM canonical_contact_events c
-        WHERE c.occurred_at >= ? AND $validContactLink
-        GROUP BY d");
-    $trendStmt->execute([vjt_admin_date_to_utc(date('Y-m-d', strtotime('-29 days')))]);
-    $rows = $trendStmt->fetchAll();
-    foreach ($rows as $r) { if (isset($trend[$r['d']])) $trend[$r['d']] = (int)$r['c']; }
-
-    $coreTrend = array_fill_keys(array_keys($trend), 0);
-    $coreTrendStmt = $db->prepare("SELECT substr(datetime(occurred_at, '+8 hours'),1,10) d,
-            COUNT(*) c FROM canonical_contact_events
-        WHERE occurred_at >= ?
-        GROUP BY d");
-    $coreTrendStmt->execute([vjt_admin_date_to_utc(date('Y-m-d', strtotime('-29 days')))]);
-    foreach ($coreTrendStmt->fetchAll() as $r) {
-        if (isset($coreTrend[$r['d']])) $coreTrend[$r['d']] = (int)$r['c'];
+// Calendar keys are Beijing time. SQL timestamps are UTC, inclusive through
+// the same captured second for every card, chart and source breakdown.
+function vjt_overview_window(string $period, DateTimeImmutable $now): array {
+    $local = $now->setTimezone(new DateTimeZone('Asia/Shanghai'));
+    $day = $local->setTime(0, 0);
+    [$start, $count, $unit, $format] = match ($period) {
+        'months' => [$day->modify('first day of this month')->modify('-11 months'), 12, 'month', 'Y-m'],
+        'years' => [$day->setDate((int)$day->format('Y') - 4, 1, 1), 5, 'year', 'Y'],
+        default => [$day->modify('-29 days'), 30, 'day', 'Y-m-d'],
+    };
+    $keys = [];
+    for ($i = 0; $i < $count; $i++) {
+        $keys[$start->modify("+$i $unit")->format($format)] = 0;
     }
-
-    // Journey-attributed unique Lead trend (12 months)
-    $trendMonthly = [];
-    for ($i = 11; $i >= 0; $i--) { $trendMonthly[date('Y-m', strtotime("-{$i} months"))] = 0; }
-    $monthlyStmt = $db->prepare("SELECT substr(datetime(occurred_at, '+8 hours'),1,7) m,
-            COUNT(DISTINCT c.vjt_visitor_id) c FROM canonical_contact_events c
-        WHERE $validContactLink
-        GROUP BY m");
-    $monthlyStmt->execute();
-    $rows = $monthlyStmt->fetchAll();
-    foreach ($rows as $r) { if (isset($trendMonthly[$r['m']])) $trendMonthly[$r['m']] = (int)$r['c']; }
-
-    $coreTrendMonthly = array_fill_keys(array_keys($trendMonthly), 0);
-    $coreMonthlyStmt = $db->prepare("SELECT substr(datetime(occurred_at, '+8 hours'),1,7) m,
-            COUNT(*) c FROM canonical_contact_events GROUP BY m");
-    $coreMonthlyStmt->execute();
-    foreach ($coreMonthlyStmt->fetchAll() as $r) {
-        if (isset($coreTrendMonthly[$r['m']])) $coreTrendMonthly[$r['m']] = (int)$r['c'];
-    }
-
-    // Journey-attributed unique Lead trend (years)
-    $trendYearly = [];
-    $minYear = (int)date('Y');
-    $yearlyStmt = $db->prepare("SELECT substr(datetime(occurred_at, '+8 hours'),1,4) y,
-            COUNT(DISTINCT c.vjt_visitor_id) c FROM canonical_contact_events c
-        WHERE $validContactLink
-        GROUP BY y");
-    $yearlyStmt->execute();
-    $rows = $yearlyStmt->fetchAll();
-    $yearCounts = [];
-    foreach ($rows as $r) {
-        $y = (int)$r['y'];
-        if ($y > 0) { $yearCounts[(string)$r['y']] = (int)$r['c']; if ($y < $minYear) $minYear = $y; }
-    }
-
-    $coreYearlyStmt = $db->prepare("SELECT substr(datetime(occurred_at, '+8 hours'),1,4) y,
-            COUNT(*) c FROM canonical_contact_events GROUP BY y");
-    $coreYearlyStmt->execute();
-    $coreYearCounts = [];
-    foreach ($coreYearlyStmt->fetchAll() as $r) {
-        $y = (int)$r['y'];
-        if ($y > 0) { $coreYearCounts[(string)$r['y']] = (int)$r['c']; if ($y < $minYear) $minYear = $y; }
-    }
-
-    $coreTrendYearly = [];
-    for ($y = $minYear; $y <= (int)date('Y'); $y++) {
-        $trendYearly[(string)$y] = $yearCounts[(string)$y] ?? 0;
-        $coreTrendYearly[(string)$y] = $coreYearCounts[(string)$y] ?? 0;
-    }
-
-    // Top sources: explicit UTM attribution wins; otherwise use a normalized
-    // referrer host. Keep sessions, visitors, and leads as separate measures.
-    $refStats = [];
-    $refStmt = $db->prepare("SELECT referrer, utm_source, utm_medium, visitor_id FROM sessions WHERE started_at >= ?");
-    $refStmt->execute([$since]);
-    $refVisitors = [];
-    while ($r = $refStmt->fetch()) {
-        $label = vjt_source_label($r);
-        if (!isset($refStats[$label])) $refStats[$label] = ['sessions' => 0, 'visitors' => 0, 'leads' => 0];
-        $refStats[$label]['sessions']++;
-        $refVisitors[$label][$r['visitor_id']] = true;
-    }
-    foreach ($refVisitors as $label => $set) $refStats[$label]['visitors'] = count($set);
-
-    $refLeadStmt = $db->prepare("SELECT c.vjt_visitor_id AS visitor_id, sess.referrer, sess.utm_source, sess.utm_medium
-        FROM canonical_contact_events c JOIN sessions sess
-          ON sess.session_id = c.vjt_session_id AND sess.visitor_id = c.vjt_visitor_id
-        JOIN visitors linked_visitor ON linked_visitor.visitor_id = sess.visitor_id
-        WHERE c.occurred_at >= ? AND c.vjt_visitor_id <> ''");
-    $refLeadStmt->execute([$since]);
-    $refLeads = [];
-    while ($r = $refLeadStmt->fetch()) {
-        $label = vjt_source_label($r);
-        $refLeads[$label][$r['visitor_id']] = true;
-    }
-    foreach ($refLeads as $label => $set) {
-        if (!isset($refStats[$label])) $refStats[$label] = ['sessions' => 0, 'visitors' => 0, 'leads' => 0];
-        $refStats[$label]['leads'] = count($set);
-    }
-    uasort($refStats, function ($a, $b) { return $b['sessions'] <=> $a['sessions']; });
-    $topReferrerStats = array_slice($refStats, 0, 8, true);
-
-    // Device breakdown
-    $deviceCounts = ['desktop' => 0, 'mobile' => 0, 'tablet' => 0, 'Unknown' => 0];
-    $devStmt = $db->prepare("SELECT device_type, COUNT(*) c FROM visitors
-        WHERE last_seen_at >= ? GROUP BY device_type");
-    $devStmt->execute([$since]);
-    $rows = $devStmt->fetchAll();
-    foreach ($rows as $r) {
-        $d = $r['device_type'] ?: 'Unknown';
-        $deviceCounts[$d] = ($deviceCounts[$d] ?? 0) + (int)$r['c'];
-    }
-
-    // Source breakdown. The same session can contribute to Sessions only once,
-    // while visitor and lead sets prevent those measures from being inflated.
-    $sourceCounts = ['direct' => 0, 'internal' => 0, 'search' => 0, 'social' => 0, 'ads' => 0, 'ai' => 0, 'other' => 0];
-    $sourceVisitorSets = [];
-    $utmStmt = $db->prepare("SELECT referrer, utm_source, utm_medium, visitor_id FROM sessions WHERE started_at >= ?");
-    $utmStmt->execute([$since]);
-    while ($s = $utmStmt->fetch()) {
-        $src = vjt_classify_source($s);
-        $sourceCounts[$src] = ($sourceCounts[$src] ?? 0) + 1;
-        $sourceVisitorSets[$src][$s['visitor_id']] = true;
-    }
-    $sourceVisitorCounts = [];
-    foreach ($sourceVisitorSets as $src => $set) $sourceVisitorCounts[$src] = count($set);
-
-    $sourceLeadSets = [];
-    $sourceLeadStmt = $db->prepare("SELECT c.vjt_visitor_id AS visitor_id, sess.referrer, sess.utm_source, sess.utm_medium
-        FROM canonical_contact_events c JOIN sessions sess
-          ON sess.session_id = c.vjt_session_id AND sess.visitor_id = c.vjt_visitor_id
-        JOIN visitors linked_visitor ON linked_visitor.visitor_id = sess.visitor_id
-        WHERE c.occurred_at >= ? AND c.vjt_visitor_id <> ''");
-    $sourceLeadStmt->execute([$since]);
-    while ($s = $sourceLeadStmt->fetch()) {
-        $src = vjt_classify_source($s);
-        $sourceLeadSets[$src][$s['visitor_id']] = true;
-    }
-    $sourceLeadCounts = [];
-    foreach ($sourceLeadSets as $src => $set) $sourceLeadCounts[$src] = count($set);
-
+    $utc = new DateTimeZone('UTC');
     return [
-        'totalVisitors'      => $totalVisitors,
-        'totalSessions'      => $totalSessions,
-        'totalLeads'         => $totalLeads,
-        'successLeads'       => $successLeads,
-        // Compatibility aliases for any external dashboard consumers that still
-        // read the pre-Contact-Core response names.
-        'totalSubmissions'   => $totalLeads,
-        'successSubmissions' => $successLeads,
-        'totalCore'          => $totalCore,
-        'avgDuration'        => $avgDuration,
-        'conversionRate'     => $conversionRate,
-        'trend'              => $trend,
-        'coreTrend'          => $coreTrend,
-        'trendMonthly'       => $trendMonthly,
-        'coreTrendMonthly'   => $coreTrendMonthly,
-        'trendYearly'        => $trendYearly,
-        'coreTrendYearly'    => $coreTrendYearly,
-        'topReferrers'       => array_column($topReferrerStats, 'sessions'),
-        'topReferrerStats'   => $topReferrerStats,
-        'deviceCounts'       => $deviceCounts,
-        'sourceCounts'       => $sourceCounts,
-        'sourceVisitorCounts'=> $sourceVisitorCounts,
-        'sourceLeadCounts'   => $sourceLeadCounts,
+        'from' => $start->setTimezone($utc)->format('Y-m-d H:i:s'),
+        'through' => $local->setTimezone($utc)->format('Y-m-d H:i:s'),
+        'label' => $start->format('Y-m-d') . ' – ' . $local->format('Y-m-d') . ' (UTC+8)',
+        'keys' => $keys, 'width' => strlen($start->format($format)),
     ];
 }
 
-function vjt_get_ai_referrals($since) {
+function vjt_get_overview($since = null, $period = 'days', ?DateTimeImmutable $now = null) {
+    $window = vjt_overview_window($period, $now ?? new DateTimeImmutable());
+    // Keep the explicit UTC cutoff available to existing non-dashboard callers.
+    if ($since !== null) $window['from'] = $since;
     $db = vjt_db();
-    $stmt = $db->prepare("SELECT s.session_id, s.visitor_id, s.source_slug, s.source_host, s.landing_url
-        FROM sessions s JOIN visitors v ON v.visitor_id=s.visitor_id
-        WHERE s.started_at >= ? AND s.source_type = 'ai'");
-    $stmt->execute([$since]);
-    $rows = [];
-    $leadStmt = $db->prepare("SELECT 1 FROM canonical_contact_events
-        WHERE vjt_session_id = ? AND vjt_visitor_id = ?
-        LIMIT 1");
-    foreach ($stmt->fetchAll() as $session) {
-        $platform = $session['source_slug'] ?: 'other-ai';
-        if (!isset($rows[$platform])) $rows[$platform] = ['platform'=>$platform, 'sessions'=>0, 'visitors'=>[], 'leads'=>[], 'pages'=>[]];
-        $rows[$platform]['sessions']++;
-        $rows[$platform]['visitors'][$session['visitor_id']] = true;
-        if ($session['landing_url']) $rows[$platform]['pages'][$session['landing_url']] = true;
-        $leadStmt->execute([$session['session_id'], $session['visitor_id']]);
-        if ($leadStmt->fetch()) $rows[$platform]['leads'][$session['visitor_id']] = true;
+    $ownTransaction = !$db->inTransaction();
+    if ($ownTransaction) $db->beginTransaction();
+    try {
+        $result = vjt_overview_snapshot($db, $window);
+        if ($ownTransaction) $db->commit();
+        return $result;
+    } catch (Throwable $error) {
+        if ($ownTransaction && $db->inTransaction()) $db->rollBack();
+        throw $error;
     }
-    $out = [];
-    foreach ($rows as $row) {
-        $visitors = count($row['visitors']);
-        $leads = count($row['leads']);
-        $out[] = ['platform'=>$row['platform'], 'sessions'=>$row['sessions'], 'visitors'=>$visitors, 'leads'=>$leads, 'pages'=>count($row['pages']), 'conversion_rate'=>$visitors ? round($leads / $visitors * 100, 1) : 0];
+}
+
+function vjt_overview_snapshot(PDO $db, array $window): array {
+    $range = [':start' => $window['from'], ':end' => $window['through']];
+    $trend = $coreTrend = $window['keys'];
+    $valid = vjt_contact_link_exists_sql('c');
+    $width = (int)$window['width'];
+    $events = $db->prepare("SELECT substr(datetime(c.occurred_at, '+8 hours'),1,$width) bucket,
+        COUNT(*) confirmed, COUNT(DISTINCT CASE WHEN $valid THEN c.vjt_visitor_id END) linked
+        FROM canonical_contact_events c WHERE c.occurred_at BETWEEN :start AND :end GROUP BY bucket");
+    $events->execute($range);
+    $totalCore = 0;
+    while ($row = $events->fetch()) {
+        $totalCore += (int)$row['confirmed'];
+        if (isset($trend[$row['bucket']])) {
+            $trend[$row['bucket']] = (int)$row['linked'];
+            $coreTrend[$row['bucket']] = (int)$row['confirmed'];
+        }
     }
-    usort($out, function($a, $b) { return $b['visitors'] <=> $a['visitors']; });
-    return $out;
+
+    // Zero active seconds is meaningful. Exclude pages with no timing sample.
+    $duration = $db->prepare("SELECT AVG(active_duration_seconds) FROM pageviews
+        WHERE visited_at BETWEEN :start AND :end
+        AND (duration_seconds > 0 OR active_duration_seconds > 0 OR heartbeat_count > 0)");
+    $duration->execute($range);
+    $average = $duration->fetchColumn();
+
+    // One row per active session, including sessions spanning the boundary.
+    // A linked inquiry is itself evidence of activity. Group before joining so
+    // duplicate successes never multiply sessions. Keep visitor-only activity.
+    $sessions = $db->prepare("WITH converted AS (
+        SELECT DISTINCT vjt_session_id, vjt_visitor_id FROM canonical_contact_events
+        WHERE occurred_at BETWEEN :start AND :end AND vjt_visitor_id <> ''
+    ), active AS (
+        SELECT s.session_id, s.visitor_id, s.referrer, s.utm_source, s.utm_medium, s.landing_url,
+               c.vjt_session_id IS NOT NULL AS converted
+        FROM sessions s LEFT JOIN converted c
+          ON c.vjt_session_id=s.session_id AND c.vjt_visitor_id=s.visitor_id
+        WHERE s.started_at BETWEEN :start AND :end OR s.last_seen_at BETWEEN :start AND :end
+           OR c.vjt_session_id IS NOT NULL
+    )
+    SELECT v.visitor_id AS visitor, v.device_type, a.* FROM visitors v
+    LEFT JOIN active a ON a.visitor_id=v.visitor_id
+    WHERE v.last_seen_at BETWEEN :start AND :end OR a.session_id IS NOT NULL
+    ORDER BY v.visitor_id");
+    $sessions->execute($range);
+    $totalVisitors = $totalSessions = $totalLeads = 0;
+    $deviceCounts = ['desktop'=>0, 'mobile'=>0, 'tablet'=>0, 'Unknown'=>0];
+    $sourceCounts = array_fill_keys(['direct','internal','search','social','ads','ai','other'], 0);
+    $sourceVisitorCounts = $sourceLeadCounts = $sourceCounts;
+    $refs = $platforms = [];
+    $previous = null;
+    while ($s = $sessions->fetch()) {
+        // Ordered by visitor, so de-duplication only needs the current visitor.
+        if ($previous !== $s['visitor']) {
+            $previous = $s['visitor'];
+            $seen = $converted = [];
+            $totalVisitors++;
+            $device = $s['device_type'] ?: 'Unknown';
+            $deviceCounts[$device] = ($deviceCounts[$device] ?? 0) + 1;
+        }
+        if ($s['session_id'] === null) continue;
+        $totalSessions++;
+        $meta = vjt_source_metadata($s);
+        $src = $meta['source_type'];
+        $label = vjt_source_label($s);
+        $lead = (bool)$s['converted'];
+        $refs[$label] ??= ['sessions'=>0, 'visitors'=>0, 'leads'=>0];
+        $refs[$label]['sessions']++;
+        $sourceCounts[$src]++;
+        if (!isset($seen['ref'][$label])) $refs[$label]['visitors']++;
+        if (!isset($seen['src'][$src])) $sourceVisitorCounts[$src]++;
+        $seen['ref'][$label] = $seen['src'][$src] = true;
+        if ($lead) {
+            if (!$converted) $totalLeads++;
+            if (!isset($converted['ref'][$label])) $refs[$label]['leads']++;
+            if (!isset($converted['src'][$src])) $sourceLeadCounts[$src]++;
+            $converted['ref'][$label] = $converted['src'][$src] = true;
+        }
+        if ($src === 'ai') {
+            $platform = $meta['source_slug'] ?: 'other-ai';
+            $platforms[$platform] ??= ['platform'=>$platform, 'sessions'=>0, 'visitors'=>0, 'leads'=>0, 'pages'=>[]];
+            $platforms[$platform]['sessions']++;
+            if (!isset($seen['ai'][$platform])) $platforms[$platform]['visitors']++;
+            $seen['ai'][$platform] = true;
+            if ($lead && !isset($converted['ai'][$platform])) {
+                $platforms[$platform]['leads']++;
+                $converted['ai'][$platform] = true;
+            }
+            if ($s['landing_url']) $platforms[$platform]['pages'][$s['landing_url']] = true;
+        }
+    }
+    uasort($refs, fn($a,$b) => $b['sessions'] <=> $a['sessions']);
+    $topReferrerStats = array_slice($refs, 0, 8, true);
+    $aiReferrals = [];
+    foreach ($platforms as $row) {
+        $row['pages'] = count($row['pages']);
+        $row['conversion_rate'] = round(100 * $row['leads'] / $row['visitors'], 1);
+        $aiReferrals[] = $row;
+    }
+    usort($aiReferrals, fn($a,$b) => $b['visitors'] <=> $a['visitors']);
+    return [
+        'periodLabel'=>$window['label'], 'totalVisitors'=>$totalVisitors, 'totalSessions'=>$totalSessions,
+        'totalLeads'=>$totalLeads, 'successLeads'=>$totalLeads, 'totalCore'=>$totalCore,
+        'totalSubmissions'=>$totalLeads, 'successSubmissions'=>$totalLeads,
+        'avgDuration'=>$average === null ? null : round($average),
+        'conversionRate'=>$totalVisitors ? round(100 * $totalLeads / $totalVisitors, 1) : 0,
+        'trend'=>$trend, 'coreTrend'=>$coreTrend, 'aiReferrals'=>$aiReferrals,
+        'topReferrers'=>array_column($topReferrerStats, 'sessions'), 'topReferrerStats'=>$topReferrerStats,
+        'deviceCounts'=>$deviceCounts, 'sourceCounts'=>$sourceCounts,
+        'sourceVisitorCounts'=>$sourceVisitorCounts, 'sourceLeadCounts'=>$sourceLeadCounts,
+    ];
 }
 
 // ── Dashboard: Canonical Leads List ──────────────────────────────────────────
