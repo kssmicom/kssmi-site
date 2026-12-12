@@ -241,13 +241,13 @@ if ($isAuthenticated && isset($_POST['save_settings'])) {
 }
 
 // Core rows are independent business events and use their own IDs.
-if ($isAuthenticated && isset($_POST['delete_contact_ids']) && kssmi_admin_csrf_valid($_POST['csrf_token'] ?? null)) {
-    $ids = array_filter(array_map('intval', explode(',', (string)$_POST['delete_contact_ids'])));
-    if ($ids) {
-        $placeholders = implode(',', array_fill(0, count($ids), '?'));
-        $stmt = vjt_db()->prepare("DELETE FROM contact_events WHERE id IN ($placeholders)");
-        $stmt->execute(array_values($ids));
-        $message = count($ids) . ' Core event(s) deleted.';
+if ($isAuthenticated && isset($_POST['delete_contact_ids'])) {
+    if (!kssmi_admin_csrf_valid($_POST['csrf_token'] ?? null)) {
+        $message = 'Security check failed. Please try again.';
+        $messageClass = 'error';
+    } else {
+        $deleted = vjt_delete_contact_events(explode(',', $_POST['delete_contact_ids']));
+        $message = $deleted . ' Core event(s) deleted.';
     }
 }
 
@@ -386,6 +386,11 @@ if ($isAuthenticated && isset($_GET['export_csv'])) {
     ]);
     exit;
 }
+$contactDatesValid = vjt_contact_dates_valid($_GET);
+if ($isAuthenticated && isset($_GET['export_contacts_csv']) && !$contactDatesValid) {
+    http_response_code(400);
+    exit('Enter valid dates with the start on or before the end.');
+}
 if ($isAuthenticated && isset($_GET['export_contacts_csv'])) {
     session_write_close();
     vjt_export_contact_events_csv_start([
@@ -457,7 +462,7 @@ $contactStatus = $_GET['status'] ?? '';
 $contactDateFrom = $_GET['date_from'] ?? '';
 $contactDateTo = $_GET['date_to'] ?? '';
 $contactTotal = 0;
-if ($isAuthenticated && $tab === 'contacts') {
+if ($isAuthenticated && $tab === 'contacts' && $contactDatesValid) {
     $result = vjt_get_contact_events_list([
         'channel' => $contactChannel,
         'status' => $contactStatus,
@@ -468,6 +473,7 @@ if ($isAuthenticated && $tab === 'contacts') {
     ]);
     $contactEvents = $result['items'];
     $contactTotal = $result['total'];
+    $contactPage = $result['page'];
 }
 
 // ── Canonical Contact Core Leads list ────────────────────────────────────────
@@ -1293,7 +1299,9 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                         <div class="panel-header">
                             <span>Raw Contact/Core Event Stream (<?php echo number_format($contactTotal); ?>)</span>
                             <div>
+                                <?php if ($contactDatesValid): ?>
                                 <a href="?tab=contacts&amp;export_contacts_csv=1<?php echo $contactChannel ? '&amp;channel=' . urlencode($contactChannel) : ''; ?><?php echo $contactStatus ? '&amp;status=' . urlencode($contactStatus) : ''; ?><?php echo $contactDateFrom ? '&amp;date_from=' . urlencode($contactDateFrom) : ''; ?><?php echo $contactDateTo ? '&amp;date_to=' . urlencode($contactDateTo) : ''; ?>" class="btn btn-success btn-small">Export CSV (<?php echo number_format($contactTotal); ?> rows)</a>
+                                <?php endif; ?>
                             </div>
                         </div>
                         <div class="panel-body">
@@ -1326,7 +1334,9 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                 </form>
                             </details>
 
-                            <?php if (empty($contactEvents)): ?>
+                            <?php if (!$contactDatesValid): ?>
+                                <p class="error" role="alert">Enter valid dates with the start on or before the end.</p>
+                            <?php elseif (empty($contactEvents)): ?>
                                 <div class="empty"><div class="empty-icon">☎</div><p>No raw Contact/Core events found</p></div>
                             <?php else: ?>
                                 <div class="table-wrapper table-wide">

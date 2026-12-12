@@ -119,18 +119,7 @@ if ($referer !== '') {
     }
 }
 
-$knownLanguages = ['it','es','fr','de','pt','ru','ja','tr','ar','ko','zh','hi','vi','jv','ms','tg'];
-$segments = array_values(array_filter(explode('/', trim($pagePath, '/')), 'strlen'));
-$siteLanguage = 'EN';
-if (!empty($segments[0]) && in_array(strtolower($segments[0]), $knownLanguages, true)) {
-    $siteLanguage = strtoupper($segments[0]);
-}
-
-$productSku = '';
-$productIndex = (!empty($segments[0]) && in_array(strtolower($segments[0]), $knownLanguages, true)) ? 1 : 0;
-if (($segments[$productIndex] ?? '') === 'product' && !empty($segments[$productIndex + 1])) {
-    $productSku = vjt_contact_token($segments[$productIndex + 1], 80);
-}
+[$siteLanguage, $productSku] = vjt_contact_page_context($pagePath);
 
 $placement = is_scalar($data['placement'] ?? null)
     ? vjt_contact_token((string)$data['placement'], 64) : '';

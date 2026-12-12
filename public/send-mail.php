@@ -298,11 +298,7 @@ function recordInquiryOutcome($config, $data, $status, $visitorIP, $visitorCount
     $productSku = vjt_contact_token($data['product_sku'] ?? '', 80);
     if ($productSku === '') {
         $productPath = vjt_contact_page_path($data['product_url'] ?? '');
-        $segments = array_values(array_filter(explode('/', trim($productPath, '/')), 'strlen'));
-        $productIndex = array_search('product', $segments, true);
-        if ($productIndex !== false && !empty($segments[$productIndex + 1])) {
-            $productSku = vjt_contact_token($segments[$productIndex + 1], 80);
-        }
+        [, $productSku] = vjt_contact_page_context($productPath);
     }
 
     // The business outcome is authoritative and consent-independent. It is

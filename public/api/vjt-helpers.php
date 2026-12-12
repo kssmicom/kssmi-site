@@ -1592,7 +1592,45 @@ function vjt_insert_contact_event($data, $serverVerified) {
     return ['result' => $stmt->rowCount() > 0 ? 'stored' : 'duplicate', 'event_id' => $eventId];
 }
 
-function vjt_get_contact_events_list($filters) {
+// Product category slugs and pagination segments are not item numbers.
+function vjt_contact_sku($slug) {
+    return preg_match('/^(k[a-z]{2}-[0-9]{3}[a-z]?)(?:-[a-z0-9-]+)?$/iD', (string)$slug, $m)
+        ? strtoupper($m[1]) : '';
+}
+
+function vjt_contact_page_context($path) {
+    $segments = explode('/', trim(vjt_contact_page_path($path), '/'));
+    $language = $path === '' ? '' : 'EN';
+    if (in_array(strtolower($segments[0]), ['it','es','fr','de','pt','ru','ja','tr','ar','ko','zh','hi','vi','jv','ms','tg'], true)) {
+        $language = strtoupper(array_shift($segments));
+    }
+    $sku = count($segments) === 2 && $segments[0] === 'product' ? vjt_contact_sku($segments[1]) : '';
+    return [$language, $sku];
+}
+
+function vjt_contact_dates_valid($filters) {
+    $from = $filters['date_from'] ?? '';
+    $to = $filters['date_to'] ?? '';
+    foreach ([$from, $to] as $date) {
+        if ($date === '') continue;
+        if (!preg_match('/^(\d{4})-(\d{2})-(\d{2})$/D', $date, $m)
+            || !checkdate((int)$m[2], (int)$m[3], (int)$m[1])) return false;
+    }
+    return $from === '' || $to === '' || $from <= $to;
+}
+
+function vjt_delete_contact_events(array $ids): int {
+    $ids = array_values(array_unique(array_filter(array_map('intval', $ids), fn($id) => $id > 0)));
+    if (!$ids) return 0;
+    $placeholders = implode(',', array_fill(0, count($ids), '?'));
+    // Leads are derived from these rows. Keep the existing linked deletion.
+    $stmt = vjt_db()->prepare("DELETE FROM contact_events WHERE id IN ($placeholders)");
+    $stmt->execute($ids);
+    return $stmt->rowCount();
+}
+
+function vjt_contact_where($filters) {
+    if (!vjt_contact_dates_valid($filters)) throw new InvalidArgumentException('Invalid contact date range.');
     $where = [];
     $params = [];
     $channel = strtolower(trim((string)($filters['channel'] ?? '')));
@@ -1615,36 +1653,47 @@ function vjt_get_contact_events_list($filters) {
     }
 
     $sqlWhere = $where ? ' WHERE ' . implode(' AND ', $where) : '';
-    $db = vjt_db();
-    $total = null;
-    if (empty($filters['skip_count'])) {
-        $countStmt = $db->prepare('SELECT COUNT(*) AS c FROM contact_events ce' . $sqlWhere);
-        $countStmt->execute($params);
-        $total = (int)($countStmt->fetch()['c'] ?? 0);
-    }
+    return [$sqlWhere, $params];
+}
 
-    $page = max(1, (int)($filters['page'] ?? 1));
-    $perPage = min(10000, max(1, (int)($filters['per_page'] ?? 100)));
-    $offset = ($page - 1) * $perPage;
+function vjt_contact_rows($sqlWhere, $params, $limit = null, $offset = 0) {
+    $db = vjt_db();
     $validLinkExpr = vjt_contact_link_exists_sql('ce');
     $stmt = $db->prepare("SELECT ce.*,
             CASE WHEN $validLinkExpr THEN 1 ELSE 0 END journey_linked
-        FROM contact_events ce" . $sqlWhere . ' ORDER BY ce.occurred_at DESC, ce.id DESC LIMIT ? OFFSET ?');
+        FROM contact_events ce" . $sqlWhere . ' ORDER BY ce.occurred_at DESC, ce.id DESC' . ($limit === null ? '' : ' LIMIT ? OFFSET ?'));
     $index = 1;
     foreach ($params as $value) $stmt->bindValue($index++, $value, PDO::PARAM_STR);
-    $stmt->bindValue($index++, $perPage, PDO::PARAM_INT);
-    $stmt->bindValue($index, $offset, PDO::PARAM_INT);
+    if ($limit !== null) {
+        $stmt->bindValue($index++, $limit, PDO::PARAM_INT);
+        $stmt->bindValue($index, $offset, PDO::PARAM_INT);
+    }
     $stmt->execute();
-    $items = $stmt->fetchAll();
-    foreach ($items as &$item) {
+    while ($item = $stmt->fetch()) {
+        // Normalize legacy URL slugs for display/export without rewriting history.
+        $sku = vjt_contact_sku($item['product_sku']);
+        if ($sku !== '' || $item['channel'] !== 'inquiry') $item['product_sku'] = $sku;
+        if (!$item['page_path'] && $item['channel'] !== 'inquiry' && $item['site_language'] === 'EN') {
+            $item['site_language'] = '';
+        }
         if (empty($item['journey_linked'])) {
             $item['vjt_visitor_id'] = '';
             $item['vjt_session_id'] = '';
             $item['journey_step'] = 0;
         }
+        yield $item;
     }
-    unset($item);
-    return ['items' => $items, 'total' => $total];
+}
+
+function vjt_get_contact_events_list($filters) {
+    [$where, $params] = vjt_contact_where($filters);
+    $count = vjt_db()->prepare('SELECT COUNT(*) FROM contact_events ce' . $where);
+    $count->execute($params);
+    $total = (int)$count->fetchColumn();
+    $perPage = min(10000, max(1, (int)($filters['per_page'] ?? 100)));
+    $page = min(max(1, (int)($filters['page'] ?? 1)), max(1, (int)ceil($total / $perPage)));
+    $items = iterator_to_array(vjt_contact_rows($where, $params, $perPage, ($page - 1) * $perPage));
+    return ['items' => $items, 'total' => $total, 'page' => $page];
 }
 
 // ── Geo (item 6: non-blocking) ───────────────────────────────────────────────
@@ -3481,40 +3530,29 @@ function vjt_export_contact_events_csv_start($filters) {
     $output = fopen('php://output', 'w');
     fputcsv($output, ['Time', 'Channel', 'Event Type', 'Status', 'Verification', 'Page Path', 'Placement', 'Product', 'Language', 'Attribution', 'Visitor ID', 'Session ID', 'Journey Step', 'Retention Class', 'Event ID']);
 
-    $page = 1;
-    $batchSize = 1000;
-    do {
-        $result = vjt_get_contact_events_list(array_merge($filters, [
-            'page' => $page,
-            'per_page' => $batchSize,
-            'skip_count' => true,
+    // One SQLite read snapshot prevents inserts/deletes from shifting later rows.
+    [$where, $params] = vjt_contact_where($filters);
+    foreach (vjt_contact_rows($where, $params) as $event) {
+        fputcsv($output, vjt_csv_safe_row([
+            vjt_format_for_admin($event['occurred_at'] ?? ''),
+            $event['channel'] ?? '',
+            $event['event_type'] ?? '',
+            $event['status'] ?? '',
+            !empty($event['server_verified'])
+                ? (($event['status'] ?? '') === 'success' ? 'SMTP success' : 'Server outcome')
+                : 'Unverified telemetry',
+            $event['page_path'] ?? '',
+            $event['placement'] ?? '',
+            $event['product_sku'] ?? '',
+            $event['site_language'] ?? '',
+            !empty($event['vjt_visitor_id']) ? 'Consented journey linked' : 'Unattributed / no analytics linkage',
+            $event['vjt_visitor_id'] ?? '',
+            $event['vjt_session_id'] ?? '',
+            (int)($event['journey_step'] ?? 0) ?: '',
+            $event['retention_class'] ?? '',
+            $event['event_id'] ?? '',
         ]));
-        $items = $result['items'];
-        foreach ($items as $event) {
-            fputcsv($output, vjt_csv_safe_row([
-                vjt_format_for_admin($event['occurred_at'] ?? ''),
-                $event['channel'] ?? '',
-                $event['event_type'] ?? '',
-                $event['status'] ?? '',
-                !empty($event['server_verified'])
-                    ? (($event['status'] ?? '') === 'success' ? 'SMTP success' : 'Server outcome')
-                    : 'Unverified telemetry',
-                $event['page_path'] ?? '',
-                $event['placement'] ?? '',
-                $event['product_sku'] ?? '',
-                $event['site_language'] ?? '',
-                !empty($event['vjt_visitor_id']) ? 'Consented journey linked' : 'Unattributed / no analytics linkage',
-                $event['vjt_visitor_id'] ?? '',
-                $event['vjt_session_id'] ?? '',
-                (int)($event['journey_step'] ?? 0) ?: '',
-                $event['retention_class'] ?? '',
-                $event['event_id'] ?? '',
-            ]));
-        }
-        fflush($output);
-        $page++;
-    } while (count($items) === $batchSize);
-
+    }
     fclose($output);
     exit;
 }

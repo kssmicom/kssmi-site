@@ -306,6 +306,48 @@ try {
     kssmi_contact_assert($linkedLead['display_status'] === 'success', 'verified Inquiry determines canonical Lead status');
     kssmi_contact_assert(count($unlinkedLeadKeys) === 1, 'only unlinked verified Inquiry remains a standalone Lead');
 
+    // Linkage is intentional: remove the chosen success, never its Journey.
+    $eventId = (int)$db->query("SELECT id FROM canonical_contact_events WHERE vjt_visitor_id <> ''")->fetchColumn();
+    $visitorsBefore = (int)$db->query('SELECT COUNT(*) FROM visitors')->fetchColumn();
+    kssmi_contact_assert(vjt_delete_contact_events([$eventId, $eventId]) === 1, 'count actual deleted rows');
+    kssmi_contact_assert(vjt_delete_contact_events([$eventId]) === 0, 'repeated deletes count zero');
+    kssmi_contact_assert(vjt_get_leads_list(['status'=>'contact'])['total'] === 1, 'deleted success no longer contributes to Leads');
+    kssmi_contact_assert((int)$db->query('SELECT COUNT(*) FROM visitors')->fetchColumn() === $visitorsBefore, 'Journey preserved');
+    $last = vjt_get_contact_events_list(['page'=>2, 'per_page'=>3]);
+    kssmi_contact_assert($last['page'] === 1 && count($last['items']) === 3, 'clamp after deleting last page');
+
+    kssmi_contact_assert(vjt_contact_page_context('') === ['', ''], 'no guessed language');
+    kssmi_contact_assert(vjt_contact_page_context('/') === ['EN', ''], 'English home');
+    kssmi_contact_assert(vjt_contact_page_context('/zh/product/acetate-sunglasses/') === ['ZH', ''], 'category is not an SKU');
+    kssmi_contact_assert(vjt_contact_page_context('/product/acetate-sunglasses/2/') === ['EN', ''], 'pagination is not an SKU');
+    kssmi_contact_assert(vjt_contact_page_context('/ar/product/kas-107S-acetate-sunglasses/') === ['AR', 'KAS-107S'], 'preserve SKU suffix');
+    kssmi_contact_assert(!vjt_contact_dates_valid(['date_from'=>'2026-02-29']), 'invalid calendar day');
+    kssmi_contact_assert(!vjt_contact_dates_valid(['date_from'=>'2026-04-02','date_to'=>'2026-04-01']), 'reject reversed interval');
+    [, $bounds] = vjt_contact_where(['date_from'=>'2024-02-29','date_to'=>'2024-02-29']);
+    kssmi_contact_assert($bounds === ['2024-02-28 16:00:00','2024-02-29 15:59:59'], 'inclusive Beijing day');
+
+    // Concurrent writes must not shift the export across its former batch boundary.
+    $db->beginTransaction();
+    $insert = $db->prepare("INSERT INTO contact_events
+        (event_id, channel, event_type, occurred_at, status, retention_class)
+        VALUES (?, 'mailto', 'open_intent', '2024-02-29 00:00:00', 'intent', 'intent_short')");
+    for ($i = 0; $i < 1001; $i++) $insert->execute(['test_export_' . $i]);
+    $db->commit();
+    [$where, $params] = vjt_contact_where(['channel'=>'mailto','date_from'=>'2024-02-29','date_to'=>'2024-02-29']);
+    $writer = new PDO('sqlite:' . VJT_DB_PATH);
+    $seen = [];
+    foreach (vjt_contact_rows($where, $params) as $row) {
+        if (!$seen) {
+            $writer->exec("DELETE FROM contact_events WHERE event_id='test_export_0'");
+            $writer->exec("INSERT INTO contact_events (event_id, channel, event_type, occurred_at, status, retention_class)
+                VALUES ('test_late', 'mailto', 'open_intent', '2024-02-29 01:00:00', 'intent', 'intent_short')");
+        }
+        $seen[] = $row['event_id'];
+    }
+    kssmi_contact_assert(count(array_unique($seen)) === 1001 && end($seen) === 'test_export_0'
+        && !in_array('test_late', $seen, true), 'single consistent export');
+    unset($writer);
+
     fwrite(STDOUT, "Contact Core runtime tests passed.\n");
 } finally {
     kssmi_contact_remove_tree($testDirectory);
