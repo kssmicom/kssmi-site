@@ -34,13 +34,14 @@ const homeCardFiles = [
 
 for (const file of homeCardFiles) {
   const source = read(file);
-  assert(source.includes('m.points?.map('), `${file} must render each feature as an independently interactive item.`);
-  assert(!source.includes("m.points?.join(' · ')"), `${file} must not collapse the three feature items into one summary.`);
-  assert(
-    source.includes('mat-point') || source.includes('con-point'),
-    `${file} must retain the per-item point hook used by the badge and text hover effects.`,
-  );
   assert(source.includes('contain-below-fold--lg'), `${file} must defer below-the-fold layout and paint work.`);
+  const grid = source.match(/<(MaterialCards|ConstructionCells) materials=\{materials\} prefix=\{prefix\}/);
+  assert(grid, `${file} must pass the localized items and URL prefix to the card renderer.`);
+  if (!grid) continue;
+  const cards = read(`src/components/collection/home/${grid[1]}.astro`);
+  assert(cards.includes('m.points?.map(') && !cards.includes("m.points?.join(' · ')"),
+    `${file} must render each feature as an independently interactive item.`);
+  assert(/<li class="(?:mat|con)-point(?: |")/.test(cards), `${file} must retain the interactive point hooks.`);
 }
 
 const astroConfig = read('astro.config.mjs');

@@ -1,4 +1,5 @@
 ---
+import { runtimeAssetUrl } from '../../../config/runtimeAssets.mjs';
 import { getEntry } from 'astro:content';
 
 const { lang = 'en' } = Astro.props as { lang?: string };
@@ -179,6 +180,12 @@ const secondaryHref = toHref(secondaryCtaUrl);
     </div>
   </div>
 </section>
+
+{/* Let the browser fetch the existing classic scripts together after discovering
+    the hero. Execution stays at each script's original position and order. */}
+{!import.meta.env.DEV && ['form-turnstile', 'inquiry-form', 'vjt-capability-proof', 'vjt-contact-core', 'vjt-loader'].map(name => (
+  <link rel="preload" as="script" data-initial-only href={runtimeAssetUrl(name)} fetchpriority="low" />
+))}
 
 <style is:global>
   .hero-fade {

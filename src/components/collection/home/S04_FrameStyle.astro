@@ -1,12 +1,9 @@
 ---
 import { getEntry } from 'astro:content';
-import { getTranslations, type Translations } from '../../../translations';
-import { cardSrc } from '../../../utils/image';
-import { resolveHomeCardHref } from '../../../utils/homeCardLinks';
+import ConstructionCells from './ConstructionCells.astro';
 
 const { lang = 'en' } = Astro.props as { lang?: string };
 const isRTL = lang === 'ar';
-const t = await getTranslations(lang);
 const prefix = lang === 'en' ? '' : `/${lang}`;
 const entry = await getEntry('collection', `home/s04-frame-style.${lang}`);
 const eyebrow = entry?.data?.eyebrow || 'Frame Style';
@@ -37,102 +34,8 @@ const materials = entry?.data?.materials || [];
     <!-- Frame Style grid - unified single block, 3 cols -->
     <div class="max-w-[1100px] mx-auto bg-gray-100/60 backdrop-blur-xs rounded-2xl overflow-hidden border border-white/40 shadow-xs">
       <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-[1px]">
-        {materials.map((m: any, i: number) => (
-          <div
-            class:list={["con-cell group relative bg-white/90 backdrop-blur-md cursor-pointer transition-all duration-500 ease-out motion-safe:animate-[conCellIn_0.6s_cubic-bezier(0.22,1,0.36,1)_both] flex flex-col", `kx-stagger-7-${i}`]}
-          >
-            <!-- Image -->
-            <a href={resolveHomeCardHref(prefix, m.slug)} class="relative aspect-[4/3] overflow-hidden bg-gray-200 block">
-              <img
-                src={cardSrc(m.image)}
-                alt={m.name}
-                width="400"
-                height="300"
-                loading="lazy"
-                decoding="async"
-                class="w-full h-full object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-110 motion-safe:group-active:scale-110 motion-safe:group-focus-visible:scale-110 motion-safe:group-focus-within:scale-110 motion-safe:group-hover:brightness-105 motion-safe:group-active:brightness-105 motion-safe:group-focus-visible:brightness-105 motion-safe:group-focus-within:brightness-105"
-              />
-            </a>
-
-            <!-- Content (title + subtitle + bullet list) -->
-            <div class="p-5 md:p-6 bg-white/70 backdrop-blur-md flex-1 flex flex-col">
-              <a href={resolveHomeCardHref(prefix, m.slug)} class="block text-center">
-                <h3 class="con-title relative text-sm md:text-base font-bold text-stone-800 group-hover:text-amber-700 group-active:text-amber-700 group-focus-visible:text-amber-700 group-focus-within:text-amber-700 transition-colors duration-300 mb-1.5 inline-block pb-2">
-                  {m.name}
-                  <span class="con-underline absolute bottom-0 left-1/2 w-0 h-[1px] bg-stone-700 transition-all duration-500 group-hover:w-[70%] group-active:w-[70%] group-focus-visible:w-[70%] group-focus-within:w-[70%] group-hover:-translate-x-1/2 group-active:-translate-x-1/2 group-focus-visible:-translate-x-1/2 group-focus-within:-translate-x-1/2"></span>
-                </h3>
-              </a>
-
-              <p class="text-xs md:text-sm text-stone-600 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] leading-relaxed mb-5 text-center transition-colors duration-300 cursor-pointer">
-                {m.subtitle}
-              </p>
-
-              <ul class="space-y-2.5 flex-1">
-                {m.points?.map((point: string) => (
-                  <li class="con-point group/item flex items-start gap-2 text-xs md:text-sm text-stone-600 transition-all duration-300 cursor-default">
-                    <span class="con-circle mt-0.5 w-3 h-3 rounded-full bg-gray-200/80 flex items-center justify-center mr-1 shrink-0 transition-all duration-300 group-hover/item:bg-amber-700 group-active/item:bg-amber-700 group-focus-visible/item:bg-amber-700 group-focus-within/item:bg-amber-700 group-hover/item:scale-105 group-active/item:scale-105 group-focus-visible/item:scale-105 group-focus-within/item:scale-105">
-                      <svg class="w-[7px] h-[7px] text-stone-500 group-hover/item:text-white group-active/item:text-white group-focus-visible/item:text-white group-focus-within/item:text-white transition-all duration-300 group-hover/item:scale-105 group-active/item:scale-105 group-focus-visible/item:scale-105 group-focus-within/item:scale-105" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
-                      </svg>
-                    </span>
-                    <span class="con-text leading-snug transition-colors duration-300 group-hover/item:text-amber-700 group-active/item:text-amber-700 group-focus-visible/item:text-amber-700 group-focus-within/item:text-amber-700 group-hover/item:font-medium group-active/item:font-medium group-focus-visible/item:font-medium group-focus-within/item:font-medium">{point}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <!-- Bottom accent line - grows on hover -->
-            <div class="absolute bottom-0 left-0 right-0 h-[1px] bg-linear-to-r from-transparent via-gray-300 to-transparent group-hover:via-stone-700 group-active:via-stone-700 group-focus-visible:via-stone-700 group-focus-within:via-stone-700 transition-all duration-500"></div>
-          </div>
-        ))}
+        <ConstructionCells materials={materials} prefix={prefix} />
       </div>
     </div>
   </div>
 </section>
-
-<style is:global>
-  @keyframes conCellIn {
-    from { opacity: 0; transform: translateY(24px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  .con-cell {
-    will-change: transform, box-shadow;
-  }
-
-  .con-cell:is(:hover, :active, :focus-visible, :focus-within) {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.12);
-    z-index: 10;
-  }
-
-  .con-point:is(:hover, :active, :focus-visible, :focus-within) .con-circle {
-    background-color: #B45309;
-    transform: scale(1.08) rotate(3deg);
-    box-shadow: 0 0 0 1px rgba(180, 83, 9, 0.14);
-  }
-
-  .con-point:is(:hover, :active, :focus-visible, :focus-within) .con-circle svg {
-    color: #fff;
-    transform: scale(1.1);
-  }
-
-  .con-point:is(:hover, :active, :focus-visible, :focus-within) .con-text {
-    color: #B45309;
-    font-weight: 500;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .con-cell {
-      animation: none;
-      opacity: 1;
-    }
-    .con-cell:is(:hover, :active, :focus-visible, :focus-within) {
-      transform: none;
-    }
-    .con-point:is(:hover, :active, :focus-visible, :focus-within) .con-circle,
-    .con-point:is(:hover, :active, :focus-visible, :focus-within) .con-circle svg {
-      transform: none;
-    }
-  }
-</style>

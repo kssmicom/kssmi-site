@@ -44,8 +44,13 @@ export default defineConfig({
       // <script type="module">, and after a ClientRouter navigation that ends
       // with an inline module it appends a data: module to wait for it, which
       // the strict static CSP (script-src without data:) blocks (R-31).
-      // Returning undefined keeps Vite's default for every other asset type.
-      assetsInlineLimit: (filePath) => (filePath.endsWith('.js') ? false : undefined),
+      assetsInlineLimit: (filePath, content) => {
+        if (filePath.endsWith('.js')) return false;
+        // Keep the small home card styles in the HTML without inlining shared site CSS.
+        if (filePath.endsWith('.css') && content.length <= 8192 &&
+            content.includes('.con-point') && content.includes('.mat-point')) return true;
+        return undefined;
+      },
     },
     plugins: [
       tailwindcss(),

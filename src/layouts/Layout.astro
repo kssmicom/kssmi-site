@@ -155,6 +155,10 @@ const websiteSchema = {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#FCFAF8" />
+  {lcpImage && (
+    <link rel="preload" as="image" href={lcpImage} type={lcpImage.endsWith('.webp') ? 'image/webp' : undefined} fetchpriority="high" />
+  )}
+
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/media/global/kssmi-logo.png" />
   <link rel="manifest" href="/manifest.json" />
@@ -282,12 +286,6 @@ const websiteSchema = {
     />
   ))}
   {shouldRenderHreflang && <link rel="alternate" hreflang="x-default" href={absoluteUrl(localizedPath('en'))} />}
-
-  <!-- Preload LCP image: tells browser to fetch it immediately, before HTML is fully parsed -->
-  <!-- This is the single most impactful fix for Largest Contentful Paint on image-heavy pages -->
-  {lcpImage && (
-    <link rel="preload" as="image" href={lcpImage} type={lcpImage.endsWith('.webp') ? 'image/webp' : undefined} fetchpriority="high" />
-  )}
 
   <!-- View Transitions for SPA-like speed -->
   <ClientRouter />
@@ -431,6 +429,11 @@ const websiteSchema = {
       resetTimer = 0;
     }
 
+    // ClientRouter reuses the document's scripts. Re-inserting their preload
+    // links on a return visit would request already executed assets again.
+    document.addEventListener('astro:before-swap', ({ newDocument }) => {
+      newDocument.querySelectorAll('link[data-initial-only]').forEach(link => link.remove());
+    }, { signal: controller.signal });
     document.addEventListener('astro:before-preparation', () => {
       clearResetTimer();
       const loader = document.getElementById('page-loader');

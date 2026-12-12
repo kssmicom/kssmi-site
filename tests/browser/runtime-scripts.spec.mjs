@@ -75,6 +75,22 @@ async function navigateWithin(page, href) {
 test('runtime scripts: external, consent-gated tracker, one run across navigations', async ({ page }, testInfo) => {
   await page.goto('/');
 
+  // The homepage must reuse each early download, including on cold loads.
+  await expect(page.locator('link[rel="stylesheet"]')).toHaveCount(1);
+  const preloads = await page.locator('link[rel="preload"][as="script"]').evaluateAll(
+    links => links.map(link => ({
+      url: link.href,
+      used: [...document.scripts].some(script => script.src === link.href),
+    })),
+  );
+  expect(preloads.length).toBeGreaterThan(0);
+  expect(new Set(preloads.map(item => item.url)).size).toBe(preloads.length);
+  for (const { url, used } of preloads) {
+    expect(used, url).toBe(true);
+    const name = new URL(url).pathname.split('/').pop().split('.')[0];
+    expect(countOf(testInfo, name), url).toBe(1);
+  }
+
   // The moved scripts are no longer inline, and each one has started.
   const inlineGuards = await page.evaluate(() => [...document.scripts]
     .filter((script) => !script.src)
