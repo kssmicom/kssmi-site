@@ -144,7 +144,7 @@ function slh_mail_to(string $tree, string $email): array {
 $server = null;
 try {
     // A release-like tree: <tree>/public is the webroot, <tree>/private the modules.
-    foreach (['short-links.php', 'short-links/index.php', 'api/short-links-reset.php', 'api/short-links-tool.php', 'api/vjt-helpers.php'] as $file) {
+    foreach (['js/short-link-form.js', 'short-links.php', 'short-links/index.php', 'api/short-links-reset.php', 'api/short-links-tool.php', 'api/vjt-helpers.php'] as $file) {
         slh_write("{$tree}/public/{$file}", (string)file_get_contents("{$repo}/public/{$file}"));
     }
     foreach (glob("{$repo}/private/*.php") ?: [] as $file) {
@@ -259,6 +259,7 @@ PHP);
     $aliceBrowser = new SlhBrowser($port, '203.0.113.11');
     $signedIn = $aliceBrowser->login($alice, $alicePassword);
     slh_assert(slh_signed_in($signedIn, $alice), 'The correct password must sign in.');
+    slh_assert(str_contains($signedIn['body'], 'function setupShortLinkForms()'), 'Shared link form missing from authenticated page.');
     $deviceLine = slh_set_cookie_line($signedIn, SLH_DEVICE_COOKIE);
     slh_assert($deviceLine !== null && preg_match('/^' . preg_quote(SLH_DEVICE_COOKIE, '/') . '=v1\.[0-9]{10,11}\.[a-f0-9]{32}\.[a-f0-9]{64};/', $deviceLine) === 1, 'Sign-in must issue a signed device cookie.');
     foreach (['/;\s*path=\/short-links(;|$)/i', '/;\s*secure(;|$)/i', '/;\s*httponly(;|$)/i', '/;\s*samesite=strict(;|$)/i', '/;\s*expires=/i'] as $attribute) {

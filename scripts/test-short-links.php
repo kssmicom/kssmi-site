@@ -109,6 +109,63 @@ try {
     foreach (['http://video.gumlet.io/a', 'https://user:pass@video.gumlet.io/a', 'javascript:alert(1)'] as $invalid) {
         try { short_link_normalize_url($invalid); throw new RuntimeException('Invalid URL accepted: ' . $invalid); } catch (InvalidArgumentException $expected) {}
     }
+    // Simulate a company and a colleague using the same destination.
+    $url = 'https://video.gumlet.io/' . str_repeat('a', 500) . '?q=20%25_a';
+    $destId = (int)short_link_destination_create($url, 'staff')['destination']['id'];
+    $staff = short_link_create_distribution($destId, ['label'=>'campaign'], 'staff');
+    sl_assert(short_link_destination_create($url, 'company')['distribution_count'] === 0, 'Company counted staff links.');
+    $ids = [];
+    foreach (range(1, 3) as $i) {
+        $ids[] = (int)short_link_create_distribution($destId, ['label'=>'campaign'], 'company')['id'];
+    }
+    sl_assert(short_link_count($url, 'company') === 3 && count(short_link_list($url, 100, 0, 'company')) === 3, 'Long URL not searchable.');
+    sl_assert(short_link_count('20_25', 'company') === 0, 'Search wildcard matched literal URL.');
+    $neighbors = short_link_tracking_neighbors($ids[1], $url, 'company');
+    sl_assert((int)$neighbors['previous']['id'] === $ids[2] && (int)$neighbors['next']['id'] === $ids[0], 'Scoped search navigation failed.');
+    sl_assert(short_link_tracking_neighbors($ids[0], $url, 'company')['next'] === null, 'Neighbor crossed accounts.');
+    sl_assert(short_link_tracking((int)$staff['id'], 250, 'company') === null, 'Staff link in company view.');
+    try {
+        short_link_set_status((int)$staff['id'], 'archived', 'company');
+        throw new RuntimeException('Company changed staff link.');
+    } catch (InvalidArgumentException $expected) {}
+    short_link_set_status((int)$staff['id'], 'archived', 'chief', true);
+    sl_assert(short_link_get((int)$staff['id'])['status'] === 'archived', 'Tool admin lost management rights.');
+
+    $tries = 0;
+    $lookup = static function () use (&$tries) {
+        if (++$tries === 1) throw new RuntimeException('Temporary local failure');
+        return ['country'=>['iso_code'=>'PT']];
+    };
+    sl_assert(short_link_open_country('GB', '8.8.8.8', $lookup) === 'GB' && !$tries, 'Ignored trusted country.');
+    sl_assert(short_link_open_country('XX', '8.8.8.8', $lookup) === 'PT' && $tries === 2, 'Missing fallback retry.');
+    sl_assert(short_link_open_country(null, '8.8.8.8', fn()=>null) === '', 'Invented missing country.');
+    sl_assert(short_link_country_point('PT') && short_link_country_point('CH') && !short_link_country_point('XX'), 'Country map fallback failed.');
+
+    $id = $ids[1];
+    short_link_record_open($id, '', true, 'US');
+    sl_assert(short_link_tracking($id)['summary']['last_opened'] === null, 'Bot created a human timestamp.');
+    short_link_record_open($id, '', false, 'XX');
+    sl_assert(!short_link_tracking($id)['locations'], 'XX counted as a country.');
+    $db = short_link_db();
+    $db->exec("UPDATE short_link_events SET country='XX', opened_at='2001-01-01T01:02:03Z' WHERE short_link_id=$id AND event_kind='server_count'");
+    short_link_record_open($ids[0], '', false, 'PT');
+    $previousTime = short_link_tracking($ids[0])['summary']['last_opened'];
+    $db->exec("DELETE FROM short_link_events WHERE short_link_id=" . $ids[0]);
+    // Recreate the previous schema and migrate twice, including a legacy XX.
+    $db->exec('ALTER TABLE short_link_event_counts DROP COLUMN last_human_open');
+    $db->exec('UPDATE short_link_schema SET version=3');
+    short_link_migrate($db);
+    short_link_migrate($db);
+    short_link_record_open($id, '', true, 'GB');
+    sl_assert(short_link_tracking($ids[0])['summary']['last_opened'] === $previousTime, 'Reliable legacy timestamp lost.');
+    $tracked = short_link_tracking($id);
+    sl_assert($tracked['summary']['last_opened'] === '2001-01-01 01:02:03' && !$tracked['locations'] && !$tracked['events'][0]['country'], 'Legacy timestamp or country incorrect.');
+    sl_assert(short_link_list($url, 100, 0, 'company')[1]['last_opened'] === $tracked['summary']['last_opened'], 'List and detail differ.');
+    short_link_prune_expired($db, time(), true);
+    $tracked = short_link_tracking($id);
+    sl_assert(!$tracked['events'] && (int)$tracked['summary']['opens'] === 1 && (int)$tracked['summary']['bots'] === 2, 'Lifetime totals lost.');
+    sl_assert(short_link_empty_history(1) !== short_link_empty_history(0), 'Pruned history mislabelled.');
+    sl_assert(short_link_find_active($tracked['link']['code'])['target_url'] === $url, 'Redirect changed.');
     echo "Short-link tests: PASS\n";
 } finally {
     foreach (glob($temp . '/*') ?: [] as $path) @unlink($path);

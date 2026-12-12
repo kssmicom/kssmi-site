@@ -114,7 +114,7 @@ $shortLinkTotal = 0;
 $shortLinkPage = max(1, (int)kssmi_scalar_text($_GET['sl_page'] ?? '1', 10));
 $shortLinkPerPage = 100;
 $shortLinkPages = 1;
-$shortLinkSearch = kssmi_scalar_text($_GET['sl_search'] ?? '', 256);
+$shortLinkSearch = kssmi_scalar_text($_GET['sl_search'] ?? '', 4096);
 $shortLinkTracking = null;
 $shortLinkTrackingNeighbors = ['previous' => null, 'next' => null];
 $shortLinkCapacity = null;
@@ -154,26 +154,12 @@ if ($isAuthenticated) {
 }
 
 function sl_tool_map_locations(array $locations): array {
-    static $points = [
-        'AR' => [-34, -64], 'AU' => [-25, 134], 'BR' => [-10, -55],
-        'CA' => [56, -106], 'CL' => [-33, -71], 'CN' => [35, 103],
-        'DE' => [51, 10], 'EG' => [27, 30], 'ES' => [40, -4],
-        'FR' => [46, 2], 'GB' => [55, -3], 'ID' => [-2, 118],
-        'IN' => [21, 79], 'IT' => [42, 12], 'JP' => [36, 138],
-        'KE' => [1, 38], 'KR' => [36, 128], 'MX' => [23, -102],
-        'MY' => [4, 102], 'NG' => [9, 8], 'NL' => [52, 5],
-        'NO' => [62, 10], 'NZ' => [-41, 174], 'PH' => [13, 122],
-        'PL' => [52, 20], 'RU' => [61, 105], 'SA' => [24, 45],
-        'SE' => [62, 15], 'SG' => [1, 104], 'TH' => [15, 101],
-        'TR' => [39, 35], 'US' => [39, -98], 'VN' => [16, 108],
-        'ZA' => [-30, 25], 'AE' => [24, 54],
-    ];
     $mapped = [];
     foreach ($locations as $location) {
         $country = strtoupper((string)($location['country'] ?? ''));
-        if (!isset($points[$country])) continue;
-        $location['lat'] = $points[$country][0];
-        $location['lng'] = $points[$country][1];
+        $point = short_link_country_point($country);
+        if (!$point) continue;
+        [$location['lat'], $location['lng']] = $point;
         $mapped[] = $location;
     }
     return $mapped;
@@ -455,7 +441,7 @@ function sl_tool_query(array $overrides = []): string {
                                 </tr>
                                 <?php endforeach; ?>
                                 <?php if (!$shortLinkTracking['events']): ?>
-                                <tr><td colspan="5" style="text-align:center;color:#888;">No opens recorded yet.</td></tr>
+                                <tr><td colspan="5" style="text-align:center;color:#888;"><?php echo short_link_empty_history((int)$shortLinkTracking['summary']['opens']); ?></td></tr>
                                 <?php endif; ?>
                             </tbody>
                         </table>
@@ -467,7 +453,7 @@ function sl_tool_query(array $overrides = []): string {
                 <div class="panel-header short-links-toolbar">
                     <form method="get" class="filters short-links-search">
                         <span class="short-links-search-input">
-                            <input type="search" name="sl_search" maxlength="256" value="<?php echo htmlspecialchars($shortLinkSearch); ?>" placeholder="Code, URL, label, campaign, recipient" aria-label="Search distribution links">
+                            <input type="search" name="sl_search" maxlength="4096" value="<?php echo htmlspecialchars($shortLinkSearch); ?>" placeholder="Code, URL, label, campaign, recipient" aria-label="Search distribution links">
                             <?php if ($shortLinkSearch !== ''): ?>
                             <button class="short-links-search-clear" type="button" title="Clear search" aria-label="Clear search" onclick="window.location.href='/short-links'">&times;</button>
                             <?php endif; ?>
@@ -760,53 +746,8 @@ function sl_tool_query(array $overrides = []): string {
         });
       });
     })();
-    (function setupShortLinkForms() {
-      var destinationForm = document.getElementById('shortDestinationForm');
-      var distributionForm = document.getElementById('shortDistributionForm');
-      if (!destinationForm || !distributionForm) return;
-      destinationForm.addEventListener('submit', function(event) {
-        event.preventDefault();
-        shortDestinationMessage('Checking destination...');
-        shortApi({ action: 'destination', target_url: document.getElementById('shortTarget').value })
-          .then(function(response) {
-            var destination = response.body.destination;
-            if (!destination) throw new Error('No destination returned.');
-            var count = Number(response.body.distribution_count || 0);
-            if (response.status === 409 && count > 0) {
-              shortDestinationMessage(
-                'This destination is already registered with ' + count + ' existing link' + (count === 1 ? '' : 's') +
-                ' (possibly from other accounts). You can still create your own link below.'
-              );
-            } else if (response.status === 409) {
-              shortDestinationMessage(
-                'This destination is registered, but has no distribution link yet. Create one below.'
-              );
-            } else {
-              shortDestinationMessage('Destination registered. Create its first distribution link below.');
-            }
-            document.getElementById('shortDestinationId').value = destination.id;
-            distributionForm.hidden = false;
-            distributionForm.style.display = 'flex';
-          })
-          .catch(function(error) { shortDestinationMessage(error.message, true); });
-      });
-      distributionForm.addEventListener('submit', function(event) {
-        event.preventDefault();
-        shortApi({
-          action: 'distribution',
-          destination_id: document.getElementById('shortDestinationId').value,
-          label: document.getElementById('shortLabel').value,
-          campaign: document.getElementById('shortCampaign').value,
-          recipient_ref: document.getElementById('shortRecipient').value
-        }).then(function(response) {
-          var shortUrl = 'https://kssmi.com/' + response.body.link.code;
-          shortDestinationMessage('Created ' + shortUrl);
-          shortCopy(shortUrl);
-          setTimeout(function() { location.reload(); }, 500);
-        }).catch(function(error) { shortDestinationMessage(error.message, true); });
-      });
-    })();
-    </script>
+<?php readfile(__DIR__ . '/js/short-link-form.js'); ?>
+</script>
     <?php if ($isAuthenticated && $shortLinkMapVisible): ?>
     <script src="/vendor/short-link-map/leaflet.js"></script>
     <script src="/vendor/short-link-map/topojson-client.min.js"></script>

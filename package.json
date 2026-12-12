@@ -73,7 +73,7 @@
     "test:reset-race": "php scripts/test-reset-token-race.php",
     "test:admin-session": "php scripts/test-admin-session.php",
     "test:credential-persistence": "php scripts/test-credential-persistence.php",
-    "test:short-links": "php scripts/test-short-links.php",
+    "test:short-links": "php scripts/test-short-links.php && node --test tests/short-link-form.test.mjs",
     "test:short-links-session": "php scripts/test-short-links-session.php",
     "test:short-links-auth": "php scripts/test-short-links-auth.php",
     "test:short-links-http": "php scripts/test-short-links-http.php",

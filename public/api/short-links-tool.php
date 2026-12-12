@@ -169,7 +169,7 @@ try {
         if (!is_string($input['target_url'] ?? null)) {
             throw new InvalidArgumentException('Target URL is invalid.');
         }
-        $result = short_link_destination_create($input['target_url'], $admin);
+        $result = short_link_destination_create($input['target_url'], $admin, $isToolAdmin);
         if (!$result['created']) http_response_code(409);
         echo json_encode($result, JSON_THROW_ON_ERROR);
         exit;
@@ -183,7 +183,7 @@ try {
         if (!is_string($input['status'] ?? null)) {
             throw new InvalidArgumentException('Invalid status.');
         }
-        short_link_set_status(short_link_api_id($input['id'] ?? null), $input['status'], $admin);
+        short_link_set_status(short_link_api_id($input['id'] ?? null), $input['status'], $admin, $isToolAdmin);
         echo '{"ok":true}';
         exit;
     }
@@ -194,7 +194,7 @@ try {
         short_link_permanently_delete(
             short_link_api_id($input['id'] ?? null),
             $input['confirmation'],
-            $admin
+            $admin, $isToolAdmin
         );
         echo '{"ok":true}';
         exit;

@@ -88,6 +88,25 @@ function short_link_migrate(PDO $db): void {
     }
     $db->exec('CREATE INDEX IF NOT EXISTS idx_short_links_status_created ON short_links(status, created_at DESC)');
     $db->exec('CREATE INDEX IF NOT EXISTS idx_short_link_events_link_opened ON short_link_events(short_link_id, opened_at DESC)');
+    if ($schemaVersion < 4) {
+        short_link_begin_immediate($db);
+        try {
+            if ((int)$db->query('SELECT version FROM short_link_schema')->fetchColumn() < 4) {
+                // Keep legacy timestamps for rollback. Without bots even a pruned last open is reliable.
+                short_link_add_event_count_column($db, 'last_human_open', 'TEXT');
+                $db->exec("UPDATE short_link_event_counts SET last_human_open = CASE
+                    WHEN total_bots = 0 AND total_opens > 0 AND last_opened IS NOT NULL THEN last_opened
+                    ELSE (
+                    SELECT MAX(datetime(opened_at)) FROM short_link_events e
+                    WHERE e.short_link_id = short_link_event_counts.short_link_id AND event_kind = 'server_count') END");
+                $db->exec('UPDATE short_link_schema SET version = 4');
+            }
+            short_link_commit($db);
+        } catch (Throwable $error) {
+            short_link_rollback($db);
+            throw $error;
+        }
+    }
 }
 
 function short_link_add_event_count_column(PDO $db, string $name, string $definition): void {
@@ -184,7 +203,7 @@ function short_link_normalize_url(string $input): array {
     return ['target_url' => $normalized, 'normalized_url' => $normalized];
 }
 
-function short_link_destination_create(string $url, string $admin): array {
+function short_link_destination_create(string $url, string $admin, bool $manageAll = false): array {
     $normalized = short_link_normalize_url($url);
     $db = short_link_db();
     short_link_begin_immediate($db);
@@ -200,7 +219,7 @@ function short_link_destination_create(string $url, string $admin): array {
             $stmt = $db->prepare('SELECT * FROM short_link_destinations WHERE normalized_url = ?');
             $stmt->execute([$normalized['normalized_url']]);
             $destination = $stmt->fetch() ?: null;
-            return ['created' => false, 'destination' => $destination, 'distribution_count' => $destination ? short_link_destination_distribution_count((int)$destination['id']) : 0];
+            return ['created' => false, 'destination' => $destination, 'distribution_count' => $destination ? short_link_destination_distribution_count((int)$destination['id'], $manageAll ? null : $admin) : 0];
         }
         throw $error;
     }
@@ -210,9 +229,10 @@ function short_link_destination_get(int $id): ?array {
     $stmt = short_link_db()->prepare('SELECT * FROM short_link_destinations WHERE id = ?'); $stmt->execute([$id]);
     return $stmt->fetch() ?: null;
 }
-function short_link_destination_distribution_count(int $destinationId): int {
-    $stmt = short_link_db()->prepare("SELECT COUNT(*) FROM short_links WHERE destination_id = ? AND status != 'deleted'");
-    $stmt->execute([$destinationId]);
+function short_link_destination_distribution_count(int $destinationId, ?string $admin): int {
+    $stmt = short_link_db()->prepare("SELECT COUNT(*) FROM short_links WHERE destination_id = ? AND status != 'deleted'" .
+        ($admin === null ? '' : ' AND created_by = ?'));
+    $stmt->execute($admin === null ? [$destinationId] : [$destinationId, $admin]);
     return (int)$stmt->fetchColumn();
 }
 
@@ -276,9 +296,40 @@ function short_link_prune_events(PDO $db, ?int $id, int $limit): int {
     }
     return $delete->rowCount();
 }
+// Never persist an IP for retries. Retry one transient local miss in this request.
+function short_link_open_country(?string $edge, string $ip, callable $lookup): string {
+    if ($edge !== null && $edge !== 'XX' && preg_match('/^[A-Z]{2}$/D', $edge)) return $edge;
+    if (!filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE)) return '';
+    for ($attempt = 0; $attempt < 2; $attempt++) {
+        try {
+            $record = $lookup($ip);
+            $code = strtoupper((string)($record['country']['iso_code'] ?? ''));
+            if ($code !== 'XX' && preg_match('/^[A-Z]{2}$/D', $code)) return $code;
+        } catch (Throwable $error) {
+            // A failed local lookup must never prevent counting the open.
+        }
+    }
+    return '';
+}
+
+function short_link_country_point(string $country): ?array {
+    static $points = ['CN'=>[35,103],'US'=>[39,-98],'CA'=>[56,-106],'MX'=>[23,-102],'BR'=>[-10,-55],'AR'=>[-34,-64],'CL'=>[-33,-71],'GB'=>[55,-3],'FR'=>[46,2],'DE'=>[51,10],'ES'=>[40,-4],'IT'=>[42,12],'NL'=>[52,5],'SE'=>[62,15],'NO'=>[62,10],'PL'=>[52,20],'RU'=>[61,105],'TR'=>[39,35],'SA'=>[24,45],'AE'=>[24,54],'IN'=>[21,79],'JP'=>[36,138],'KR'=>[36,128],'ID'=>[-2,118],'TH'=>[15,101],'VN'=>[16,108],'MY'=>[4,102],'SG'=>[1,104],'PH'=>[13,122],'AU'=>[-25,134],'NZ'=>[-41,174],'ZA'=>[-30,25],'EG'=>[27,30],'NG'=>[9,8],'KE'=>[1,38]];
+    $code = strtoupper($country);
+    if (isset($points[$code])) return $points[$code];
+    if (!preg_match('/^[A-Z]{2}$/D', $code)) return null;
+    // A representative IANA location, never the visitor's actual coordinates.
+    $zones = DateTimeZone::listIdentifiers(DateTimeZone::PER_COUNTRY, $code);
+    $location = $zones ? (new DateTimeZone($zones[0]))->getLocation() : false;
+    return $location ? [$location['latitude'], $location['longitude']] : null;
+}
+
+function short_link_empty_history(int $opens): string {
+    return $opens > 0 ? 'Older open details are no longer retained. Lifetime opens are shown above.' : 'No opens recorded yet.';
+}
+
 function short_link_record_open(int $id, string $recipient, bool $bot, string $country = ''): bool {
     $country = strtoupper(trim($country));
-    if (preg_match('/^[A-Z]{2}$/D', $country) !== 1) $country = '';
+    if ($country === 'XX' || preg_match('/^[A-Z]{2}$/D', $country) !== 1) $country = '';
     $perLinkLimit = short_link_event_limit('KSSMI_SHORTLINK_EVENTS_PER_LINK', 100000, 250000);
     $globalLimit = short_link_event_limit('KSSMI_SHORTLINK_EVENTS_TOTAL', 500000, 1000000);
     $db = short_link_db(); short_link_begin_immediate($db);
@@ -293,13 +344,14 @@ function short_link_record_open(int $id, string $recipient, bool $bot, string $c
         $openedAt = short_link_now();
         $db->prepare('INSERT INTO short_link_events(short_link_id,opened_at,event_kind,recipient_ref_snapshot,country) VALUES(?,?,?,?,?)')
             ->execute([$id, $openedAt, $bot ? 'bot' : 'server_count', $recipient, $country]);
-        $db->prepare("INSERT INTO short_link_event_counts(short_link_id,event_count,total_opens,total_bots,last_opened)
-            VALUES(?,1,?,?,?) ON CONFLICT(short_link_id) DO UPDATE SET
+        $db->prepare("INSERT INTO short_link_event_counts(short_link_id,event_count,total_opens,total_bots,last_opened,last_human_open)
+            VALUES(?,1,?,?,?,?) ON CONFLICT(short_link_id) DO UPDATE SET
                 event_count = event_count + 1,
                 total_opens = total_opens + excluded.total_opens,
                 total_bots = total_bots + excluded.total_bots,
-                last_opened = excluded.last_opened")
-            ->execute([$id, $bot ? 0 : 1, $bot ? 1 : 0, $openedAt]);
+                last_opened = excluded.last_opened,
+                last_human_open = COALESCE(excluded.last_human_open, short_link_event_counts.last_human_open)")
+            ->execute([$id, $bot ? 0 : 1, $bot ? 1 : 0, $openedAt, $bot ? null : $openedAt]);
         short_link_commit($db); return true;
     } catch (Throwable $error) { short_link_rollback($db); throw $error; }
 }
@@ -317,20 +369,20 @@ function short_link_event_capacity(?int $id = null): array {
         'link_limit'=>$perLinkLimit, 'pruned_events'=>$id === null ? null : (int)($row['pruned_events'] ?? 0)];
 }
 function short_link_is_bot(string $ua): bool { return $ua !== '' && preg_match('/bot|spider|crawler|preview|facebookexternalhit|slackbot|whatsapp/i', $ua) === 1; }
-function short_link_set_status(int $id, string $status, string $admin): void {
+function short_link_set_status(int $id, string $status, string $admin, bool $manageAll = false): void {
     if (!in_array($status, ['active','archived','deleted'], true)) throw new InvalidArgumentException('Invalid status.');
     $db = short_link_db(); short_link_begin_immediate($db);
     try {
-        $row = short_link_get($id); if (!$row) throw new InvalidArgumentException('Short link was not found.');
+        $row = short_link_get($id); if (!$row || (!$manageAll && !hash_equals($row['created_by'], $admin))) throw new InvalidArgumentException('Short link was not found.');
         if ($status === 'deleted') { $db->prepare('INSERT OR IGNORE INTO short_link_code_tombstones(code,retired_at) VALUES(?,?)')->execute([$row['code'], short_link_now()]); }
         $db->prepare('UPDATE short_links SET status=?, deleted_at=?, deleted_by=? WHERE id=?')->execute([$status, $status === 'deleted' ? short_link_now() : null, $status === 'deleted' ? $admin : null, $id]);
         short_link_commit($db);
     } catch (Throwable $error) { short_link_rollback($db); throw $error; }
 }
-function short_link_permanently_delete(int $id, string $confirmation, string $admin): void {
+function short_link_permanently_delete(int $id, string $confirmation, string $admin, bool $manageAll = false): void {
     $db = short_link_db(); short_link_begin_immediate($db);
     try {
-        $row = short_link_get($id); if (!$row) throw new InvalidArgumentException('Short link was not found.');
+        $row = short_link_get($id); if (!$row || (!$manageAll && !hash_equals($row['created_by'], $admin))) throw new InvalidArgumentException('Short link was not found.');
         if (!hash_equals('DELETE ' . $row['code'], $confirmation)) throw new InvalidArgumentException('Type DELETE followed by the short code to confirm permanent deletion.');
         // Retain only the code tombstone. The link row and all per-open events
         // are physically removed, while an old email can never acquire a new
@@ -342,40 +394,47 @@ function short_link_permanently_delete(int $id, string $confirmation, string $ad
         short_link_commit($db);
     } catch (Throwable $error) { short_link_rollback($db); throw $error; }
 }
-function short_link_count(string $search = '', ?string $createdBy = null): int {
-    $search = short_link_text($search, 256);
-    $sql = "SELECT COUNT(*) FROM short_links l JOIN short_link_destinations d ON d.id=l.destination_id WHERE l.status != 'deleted'";
+function short_link_filter(string $search, ?string $createdBy): array {
+    $search = short_link_text($search, 4096);
+    $where = " WHERE l.status != 'deleted'";
     $params = [];
-    if ($createdBy !== null) { $sql .= ' AND l.created_by = ?'; $params[] = $createdBy; }
-    if ($search !== '') { $sql .= ' AND (l.code LIKE ? OR d.target_url LIKE ? OR l.label LIKE ? OR l.campaign LIKE ? OR l.recipient_ref LIKE ?)'; $like='%'.$search.'%'; array_push($params,$like,$like,$like,$like,$like); }
+    if ($createdBy !== null) {
+        $where .= ' AND l.created_by = ?';
+        $params[] = $createdBy;
+    }
+    if ($search !== '') {
+        $like = '%' . strtr($search, ['!' => '!!', '%' => '!%', '_' => '!_']) . '%';
+        $where .= " AND (l.code LIKE ? ESCAPE '!' OR d.target_url LIKE ? ESCAPE '!'
+            OR l.label LIKE ? ESCAPE '!' OR l.campaign LIKE ? ESCAPE '!' OR l.recipient_ref LIKE ? ESCAPE '!')";
+        array_push($params, $like, $like, $like, $like, $like);
+    }
+    return [$where, $params];
+}
+
+function short_link_count(string $search = '', ?string $createdBy = null): int {
+    [$where, $params] = short_link_filter($search, $createdBy);
+    $sql = 'SELECT COUNT(*) FROM short_links l JOIN short_link_destinations d ON d.id=l.destination_id' . $where;
     $stmt = short_link_db()->prepare($sql); $stmt->execute($params);
     return (int)$stmt->fetchColumn();
 }
 function short_link_list(string $search = '', int $limit = 100, int $offset = 0, ?string $createdBy = null): array {
-    $search = short_link_text($search, 256); $limit = max(1, min(250, $limit)); $offset = max(0, $offset);
-    $sql = "SELECT l.*,d.target_url, COALESCE(c.total_opens,0) AS opens, COALESCE(c.total_bots,0) AS bots, c.last_opened FROM short_links l JOIN short_link_destinations d ON d.id=l.destination_id LEFT JOIN short_link_event_counts c ON c.short_link_id=l.id";
+    $limit = max(1, min(250, $limit)); $offset = max(0, $offset);
+    $sql = "SELECT l.*,d.target_url, COALESCE(c.total_opens,0) AS opens, COALESCE(c.total_bots,0) AS bots, c.last_human_open AS last_opened FROM short_links l JOIN short_link_destinations d ON d.id=l.destination_id LEFT JOIN short_link_event_counts c ON c.short_link_id=l.id";
     // Hide any legacy soft-deleted rows; all new user-facing deletions use the
     // permanent-delete operation above and remove their rows altogether.
-    $sql .= " WHERE l.status != 'deleted'";
-    $params = []; if ($createdBy !== null) { $sql .= ' AND l.created_by = ?'; $params[] = $createdBy; } if ($search !== '') { $sql .= ' AND (l.code LIKE ? OR d.target_url LIKE ? OR l.label LIKE ? OR l.campaign LIKE ? OR l.recipient_ref LIKE ?)'; $like='%'.$search.'%'; array_push($params,$like,$like,$like,$like,$like); }
+    [$where, $params] = short_link_filter($search, $createdBy);
+    $sql .= $where;
     $sql .= ' ORDER BY l.created_at DESC, l.id DESC LIMIT ' . $limit . ' OFFSET ' . $offset; $stmt=short_link_db()->prepare($sql); $stmt->execute($params); return $stmt->fetchAll();
 }
 function short_link_tracking_neighbors(int $id, string $search = '', ?string $createdBy = null): array {
-    $search = short_link_text($search, 256);
     $currentSql = 'SELECT id,created_at FROM short_links WHERE id = ? AND status != \'deleted\'' . ($createdBy !== null ? ' AND created_by = ?' : '');
     $current = short_link_db()->prepare($currentSql);
     $current->execute($createdBy === null ? [$id] : [$id, $createdBy]);
     $row = $current->fetch();
     if (!$row) return ['previous' => null, 'next' => null];
 
-    $where = " FROM short_links l JOIN short_link_destinations d ON d.id = l.destination_id WHERE l.status != 'deleted'";
-    $params = [];
-    if ($createdBy !== null) { $where .= ' AND l.created_by = ?'; $params[] = $createdBy; }
-    if ($search !== '') {
-        $where .= ' AND (l.code LIKE ? OR d.target_url LIKE ? OR l.label LIKE ? OR l.campaign LIKE ? OR l.recipient_ref LIKE ?)';
-        $like = '%' . $search . '%';
-        $params = [$like, $like, $like, $like, $like];
-    }
+    [$filter, $params] = short_link_filter($search, $createdBy);
+    $where = ' FROM short_links l JOIN short_link_destinations d ON d.id = l.destination_id' . $filter;
     $select = 'SELECT l.id,l.code';
     $newer = short_link_db()->prepare($select . $where . ' AND (l.created_at > ? OR (l.created_at = ? AND l.id > ?)) ORDER BY l.created_at ASC, l.id ASC LIMIT 1');
     $newer->execute(array_merge($params, [$row['created_at'], $row['created_at'], $row['id']]));
@@ -388,12 +447,12 @@ function short_link_tracking(int $id, int $limit = 250, ?string $createdBy = nul
     if (!$link) return null;
     if ($createdBy !== null && !hash_equals((string)$link['created_by'], $createdBy)) return null;
     $limit = max(1, min(500, $limit));
-    $summary = short_link_db()->prepare("SELECT COALESCE(total_opens,0) AS opens, COALESCE(total_bots,0) AS bots, last_opened FROM short_link_event_counts WHERE short_link_id = ?");
+    $summary = short_link_db()->prepare("SELECT COALESCE(total_opens,0) AS opens, COALESCE(total_bots,0) AS bots, last_human_open AS last_opened FROM short_link_event_counts WHERE short_link_id = ?");
     $summary->execute([$id]);
     // The event list contains confirmed opens only. Bot checks remain in the
     // summary, while a recipient reference (when one was assigned) gets its
     // own open total without treating anonymous visitors as identifiable.
-    $events = short_link_db()->prepare("SELECT e.opened_at,e.recipient_ref_snapshot,e.country,
+    $events = short_link_db()->prepare("SELECT e.opened_at,e.recipient_ref_snapshot,NULLIF(e.country,'XX') AS country,
         CASE WHEN e.recipient_ref_snapshot != '' THEN (
             SELECT COUNT(*) FROM short_link_events counted
             WHERE counted.short_link_id = e.short_link_id
@@ -404,7 +463,7 @@ function short_link_tracking(int $id, int $limit = 250, ?string $createdBy = nul
         WHERE e.short_link_id = ? AND e.event_kind = 'server_count'
         ORDER BY e.opened_at DESC, e.id DESC LIMIT " . $limit);
     $events->execute([$id]);
-    $locations = short_link_db()->prepare("SELECT country, COUNT(*) AS opens, MAX(opened_at) AS last_opened FROM short_link_events WHERE short_link_id = ? AND event_kind = 'server_count' AND country != '' GROUP BY country ORDER BY opens DESC, country ASC");
+    $locations = short_link_db()->prepare("SELECT country, COUNT(*) AS opens, MAX(opened_at) AS last_opened FROM short_link_events WHERE short_link_id = ? AND event_kind = 'server_count' AND country NOT IN ('','XX') GROUP BY country ORDER BY opens DESC, country ASC");
     $locations->execute([$id]);
     return ['link' => $link, 'summary' => $summary->fetch() ?: ['opens' => 0, 'bots' => 0, 'last_opened' => null], 'events' => $events->fetchAll(), 'locations' => $locations->fetchAll()];
 }
