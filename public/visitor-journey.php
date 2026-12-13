@@ -183,7 +183,6 @@ $shortLinkPages = 1;
 $shortLinkSearch = kssmi_scalar_text($_GET['sl_search'] ?? '', 4096);
 $shortLinkTracking = null;
 $shortLinkTrackingNeighbors = ['previous' => null, 'next' => null];
-$shortLinkCapacity = null;
 if ($isAuthenticated && $tab === 'short-links') {
     require_once dirname(__DIR__) . '/private/short-link-store.php';
     try {
@@ -199,7 +198,6 @@ if ($isAuthenticated && $tab === 'short-links') {
             $shortLinkPage = min($shortLinkPage, $shortLinkPages);
             $shortLinkRows = short_link_list($shortLinkSearch, $shortLinkPerPage, ($shortLinkPage - 1) * $shortLinkPerPage, ADMIN_EMAIL);
         }
-        $shortLinkCapacity = short_link_event_capacity($shortLinkTracking ? (int)$shortLinkTracking['link']['id'] : null);
     }
     catch (InvalidArgumentException $e) { $message = 'Enter a valid search of up to 4096 bytes.'; $messageClass = 'error'; }
     catch (Throwable $e) { $message = 'Short-link storage is unavailable.'; $messageClass = 'error'; error_log('KSSMI short-link dashboard failure'); }
@@ -1068,7 +1066,6 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
 
                 <?php if ($tab === 'short-links'): ?>
                     <div class="panel"><div class="panel-header">Short Links</div><div class="panel-body">
-                        <?php if ($shortLinkCapacity && (($shortLinkCapacity['pruned_events'] ?? 0) > 0 || ($shortLinkCapacity['global_total'] ?? 0) > ($shortLinkCapacity['global_count'] ?? 0))): ?><p class="success">Older event details are automatically pruned to protect storage. Lifetime opens remain accurate; recent event history is retained.</p><?php endif; ?>
                         <form id="shortDestinationForm" data-existing="search" style="display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;"><div style="flex:1;min-width:280px;"><input id="shortTarget" type="url" required maxlength="4096" aria-label="Destination URL" placeholder="https://video.gumlet.io/..." style="width:100%;padding:8px;border:1px solid #ddd;border-radius:4px;"></div><button class="btn btn-primary" type="submit">Find or register destination</button></form>
                         <div id="shortDestinationResult" style="margin-top:12px;"></div>
                         <form id="shortDistributionForm" hidden style="margin-top:14px;padding-top:14px;border-top:1px solid #eee;display:none;gap:8px;flex-wrap:wrap;align-items:center;"><input id="shortDestinationId" type="hidden"><div><label>Label</label><input id="shortLabel" maxlength="256" style="padding:8px;border:1px solid #ddd;border-radius:4px;"></div><div><label>Campaign</label><input id="shortCampaign" maxlength="256" style="padding:8px;border:1px solid #ddd;border-radius:4px;"></div><div><label>Recipient</label><input id="shortRecipient" maxlength="256" style="padding:8px;border:1px solid #ddd;border-radius:4px;"></div><button class="btn btn-primary" type="submit">Create</button></form>
@@ -1089,7 +1086,6 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     <?php endif; ?>
                 <?php elseif ($tab === 'overview' && $overview): ?>
                     <!-- Overview -->
-                    <p><?php echo htmlspecialchars($overview['periodLabel']); ?> · Includes sessions active during this period. Visitors are counted once per period and once per source they used.</p>
                     <div class="stats">
                         <div class="stat-card">
                             <h3>Visitors</h3>
@@ -1287,7 +1283,6 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                 <?php elseif ($tab === 'contacts'): ?>
                     <div class="panel">
                         <div class="panel-header">
-                            <span>Raw Contact/Core Event Stream (<?php echo number_format($contactTotal); ?>)</span>
                             <div>
                                 <?php if ($contactDatesValid): ?>
                                 <a href="?tab=contacts&amp;export_contacts_csv=1<?php echo $contactChannel ? '&amp;channel=' . urlencode($contactChannel) : ''; ?><?php echo $contactStatus ? '&amp;status=' . urlencode($contactStatus) : ''; ?><?php echo $contactDateFrom ? '&amp;date_from=' . urlencode($contactDateFrom) : ''; ?><?php echo $contactDateTo ? '&amp;date_to=' . urlencode($contactDateTo) : ''; ?>" class="btn btn-success btn-small">Export CSV (<?php echo number_format($contactTotal); ?> rows)</a>
@@ -1295,9 +1290,6 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                             </div>
                         </div>
                         <div class="panel-body">
-                            <div style="margin-bottom:12px;color:#666;font-size:12px;line-height:1.5;">
-                                This is the raw audit and telemetry stream. Public WhatsApp/mailto intents are unverified signals and never count as canonical Leads. Only an Inquiry success marked <strong>SMTP success</strong> is canonical; verified server errors remain visible here but are excluded from Leads.
-                            </div>
                             <details class="filter-disclosure" open>
                                 <summary>Filters <span class="filter-summary-hint"></span></summary>
                                 <form class="filters" method="GET">
@@ -1392,18 +1384,13 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     </div>
 
                 <?php elseif ($tab === 'submissions'): ?>
-                    <!-- Canonical SMTP-Verified Inquiry Leads -->
                     <div class="panel">
                         <div class="panel-header">
-                            SMTP-Verified Inquiry Leads (canonical rows: <?php echo number_format($leadTotal); ?>)
                             <div>
                                 <a href="?tab=submissions&export_csv=1&status=<?php echo urlencode($leadStatus); ?><?php echo $leadChannel ? '&channel=' . urlencode($leadChannel) : ''; ?><?php echo $leadDateFrom ? '&date_from=' . urlencode($leadDateFrom) : ''; ?><?php echo $leadDateTo ? '&date_to=' . urlencode($leadDateTo) : ''; ?>" class="btn btn-success btn-small">Export CSV (<?php echo number_format($leadTotal); ?> rows)</a>
                             </div>
                         </div>
                         <div class="panel-body">
-                            <div style="margin-bottom:12px;color:#666;font-size:12px;line-height:1.5;">
-                                Only <strong>server_verified=1</strong> Inquiry <strong>submission_success</strong> rows accepted by SMTP appear here. Raw contact intents remain in Core and never become canonical Leads. Journey linkage is optional attribution; an unlinked SMTP-verified Inquiry is still canonical because the server-side mail result is the business proof.
-                            </div>
                             <details class="filter-disclosure" open>
                                 <summary>Filters <span class="filter-summary-hint"></span></summary>
                             <form class="filters" method="GET">
@@ -2128,7 +2115,6 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     <!-- Google Search Console aggregate query report -->
                     <div class="panel">
                         <div class="panel-header">
-                            <span>Google Search Console Keywords</span>
                             <div>
                                 <a href="?tab=gsc&amp;days=<?php echo $gscDays; ?>&amp;export_gsc_csv=1" class="btn btn-success btn-small">Export All CSV</a>
                             </div>

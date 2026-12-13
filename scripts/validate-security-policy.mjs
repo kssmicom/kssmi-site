@@ -41,7 +41,7 @@ assert.match(adminSmoke, /invalid-CSRF logout/, 'Smoke must reject logout with i
 assert.match(adminSmoke, /email-logs\.php\?logout=1/, 'Smoke must prove GET logout is inert.');
 assert.match(adminSmoke, /server-side admin session remained authenticated after logout/, 'Smoke must prove logout invalidates the server session.');
 assert.match(adminSmoke, /Accepted Inquiries/, 'Smoke must verify the Email Logs storage health marker.');
-assert.match(adminSmoke, /Core Event Stream/, 'Smoke must verify the VJT Core data health marker.');
+assert.match(adminSmoke, /export_contacts_csv=1/, 'Smoke must verify the VJT Core data health marker.');
 
 for (const scenario of [
   'wrong admin password must fail the smoke',
@@ -143,7 +143,7 @@ assert.match(shortLinkStore, /KSSMI_SHORTLINK_EVENTS_TOTAL/, 'Short-link storage
 assert.match(shortLinkStore, /short_link_prune_events/, 'Short-link storage must automatically prune old detail events.');
 assert.match(shortLinkStore, /total_opens = total_opens \+ excluded\.total_opens/, 'Short-link lifetime opens must survive detail pruning.');
 assert.match(shortLinkStore, /short_link_begin_immediate\(\$db\)/, 'Short-link prune and insert decisions must be transactional.');
-assert.match(shortLinkDashboard, /Older event details are automatically pruned/, 'The short-link dashboard must disclose automatic detail cleanup.');
+assert.doesNotMatch(shortLinkDashboard, /Includes sessions active during|Raw Contact\/Core Event Stream|SMTP-Verified Inquiry Leads|Older event details are automatically pruned|Google Search Console Keywords/);
 assert.match(shortLinkTest, /sl_record_concurrently/, 'Short-link tests must exercise concurrent automatic cleanup.');
 
 // KS-03: anonymous short-links sign-in and reset requests must not reveal

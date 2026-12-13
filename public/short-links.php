@@ -117,7 +117,6 @@ $shortLinkPages = 1;
 $shortLinkSearch = kssmi_scalar_text($_GET['sl_search'] ?? '', 4096);
 $shortLinkTracking = null;
 $shortLinkTrackingNeighbors = ['previous' => null, 'next' => null];
-$shortLinkCapacity = null;
 if ($isAuthenticated) {
     try {
         $trackingId = filter_var(
@@ -145,9 +144,6 @@ if ($isAuthenticated) {
                 $shortLinkOwner
             );
         }
-        $shortLinkCapacity = short_link_event_capacity(
-            $shortLinkTracking ? (int)$shortLinkTracking['link']['id'] : null
-        );
     } catch (Throwable $shortLinkError) {
         error_log('KSSMI short-links tool data failure: ' . $shortLinkError->getMessage());
     }
@@ -333,11 +329,6 @@ function sl_tool_query(array $overrides = []): string {
             <div class="panel">
                 <div class="panel-header">Short Links</div>
                 <div class="panel-body">
-                    <?php if ($shortLinkCapacity && (($shortLinkCapacity['pruned_events'] ?? 0) > 0 || ($shortLinkCapacity['global_total'] ?? 0) > ($shortLinkCapacity['global_count'] ?? 0))): ?>
-                    <p class="success">
-                        Older event details are automatically pruned to protect storage. Lifetime opens remain accurate; recent event history is retained.
-                    </p>
-                    <?php endif; ?>
                     <form id="shortDestinationForm" style="display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;">
                         <div style="flex:1;min-width:280px;">
                             <label class="sr-only" for="shortTarget">Destination URL</label>
