@@ -84,10 +84,19 @@ $legacyCategories = [
 $legacyLang = '';
 $legacyRest = $requestPath;
 if (preg_match('#^/([a-z]{2})(/.*)$#D', $requestPath, $legacyMatch) === 1
-    && in_array($legacyMatch[1], $langs, true)) {
-    $legacyLang = $legacyMatch[1];
+    && ($legacyMatch[1] === 'en' || in_array($legacyMatch[1], $langs, true))) {
+    $legacyLang = $legacyMatch[1] === 'en' ? '' : $legacyMatch[1];
     $legacyRest = $legacyMatch[2];
 }
+// Retired duplicate product pages: exact old path => surviving product path.
+// Each pair shipped one photo set for a single frame; the later page was the
+// duplicate and has been removed, so its URL keeps working through a 301 and
+// the ranking signals consolidate on the surviving product.
+$retiredProducts = [
+    '/product/kts-211-titanium-sunglasses/' => '/product/krs-211-rimless-sunglasses/',
+    '/product/kmo-232-metal-optical-frames/' => '/product/kmo-227-metal-optical-frames/',
+    '/product/kmo-233-metal-optical-frames/' => '/product/kmo-228-metal-optical-frames/',
+];
 $legacyTarget = null;
 if (preg_match('#^/eyewear/([a-z0-9-]+)/?$#D', $legacyRest, $legacyMatch) === 1
     && in_array($legacyMatch[1], $legacyCategories, true)) {
@@ -97,6 +106,9 @@ if (preg_match('#^/eyewear/([a-z0-9-]+)/?$#D', $legacyRest, $legacyMatch) === 1
     $legacyTarget = ($legacyLang === '' ? '' : '/' . $legacyLang) . '/product/' . $legacyMatch[1] . '/';
 } elseif (preg_match('#^/privacy/?$#D', $legacyRest) === 1) {
     $legacyTarget = ($legacyLang === '' ? '' : '/' . $legacyLang) . '/terms-privacy/';
+} elseif (isset($retiredProducts[rtrim($legacyRest, '/') . '/'])) {
+    $legacyTarget = ($legacyLang === '' ? '' : '/' . $legacyLang)
+        . $retiredProducts[rtrim($legacyRest, '/') . '/'];
 }
 if ($legacyTarget !== null) {
     header('Location: ' . $legacyTarget, true, 301);

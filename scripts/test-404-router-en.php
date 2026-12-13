@@ -112,6 +112,13 @@ try {
         ['/en/en/sitemap.xml', 301, '/en/sitemap.xml'],
         ['/faq/', 200, ''],
         ['/zh/missing/', 404, ''],
+        // Removed duplicate product pages keep their old URL via 301.
+        ['/product/kts-211-titanium-sunglasses/', 301, '/product/krs-211-rimless-sunglasses/'],
+        ['/en/product/kts-211-titanium-sunglasses/', 301, '/product/krs-211-rimless-sunglasses/'],
+        ['/zh/product/kts-211-titanium-sunglasses/', 301, '/zh/product/krs-211-rimless-sunglasses/'],
+        ['/product/kmo-232-metal-optical-frames/', 301, '/product/kmo-227-metal-optical-frames/'],
+        ['/product/kmo-233-metal-optical-frames', 301, '/product/kmo-228-metal-optical-frames/'],
+        ['/ja/product/kmo-233-metal-optical-frames/', 301, '/ja/product/kmo-228-metal-optical-frames/'],
         // Non-canonical targets must never redirect (no protocol-relative //faq/).
         ['/en//faq/', 404, ''],
         ['/en//faq', 404, ''],
