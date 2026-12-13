@@ -11,7 +11,7 @@ materials:
       - 'Verbessert die Farbtiefe des Materials und verhindert Schmutzablagerungen.'
       - 'Ideal für klassische Acetatfassungen und luxuriöse Metallkollektionen.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Matt / Sandgestrahlt'
     subtitle: 'Eine nicht reflektierende, mattierte Oberfläche, die durch physikalische Veränderung mit abrasiven Partikeln entsteht.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Verbirgt Fingerabdrücke und kleinere Kratzer, bietet einen griffigen Halt.'
       - 'Ideal für Metallfassungen im Industriedesign, moderne TR-90- oder Acetat-Sportmodelle.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Gebürstet'
     subtitle: 'Eine strukturierte Oberfläche mit feinen, unidirektionalen Linien, die in eine metallische Oberfläche gekratzt wurden.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Verleiht eine raue mechanische Textur und kaschiert leichte alltägliche Abnutzung.'
       - 'Ideal für maskuline Metallfassungen, architektonische Titandesigns.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Diamantschliff'
     subtitle: 'Eine präzise CNC-Bearbeitungstechnik, die mehrdimensionale, lichtreflektierende Facetten in die Fassung fräst.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Schafft einen starken strukturellen Kontrast ohne zusätzliches Gewicht.'
       - 'Ideal für dickwandige Acetatfassungen, hochwertige Titanmodelle mit dickem Rand.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Rändelung / Münzrand'
     subtitle: 'Ein physikalischer Prägeprozess, der durchgehende Rillenmuster in Metallränder oder -komponenten drückt.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Verleiht taktilen Halt und aufwendige mechanische Details.'
       - 'Ideal für Vintage-inspirierte Drahtfassungen, hochwertige Details an Bügeln und Endstücken von Sonnenbrillen.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'IP-Beschichtung / PVD'
     subtitle: 'Ein Vakuumbeschichtungsverfahren, das eine dauerhafte, hauchdünne Metallschicht auf die Fassung aufbringt.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Bietet extreme Kratzfestigkeit und hypoallergenen Schutz.'
       - 'Ideal für mittel- bis hochwertige optische und Sonnenbrillenfassungen aus Titan und Edelstahl.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Lackierung'
     subtitle: 'Eine flüssige Beschichtung, die auf die Fassung gesprüht und gehärtet wird, um eine feste, nichtmetallische Farbschicht zu erzeugen.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Ermöglicht exakte Pantone-Farbanpassung und zweifarbige Maskierung.'
       - 'Ideal für modische Metallfassungen, farbenfrohe Kinderbrillen.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Emaille / Epoxidharz'
     subtitle: 'Ein farbiges Harz, das in Metallhohlräume injiziert und ausgehärtet wird, um eine harte, keramikähnliche Einlage zu bilden.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Fügt lebendige, lokalisierte Farbtiefe hinzu, ohne die gesamte Fassung zu lackieren.'
       - 'Ideal für hochwertige Damen-Metallfassungen, detailreiche Retro-Sonnenbrillenränder.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Gummiert'
     subtitle: 'Eine Soft-Touch-Polyurethanbeschichtung, die auf starre Fassungen oder Bügel aufgetragen wird.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Bietet einen hautähnlichen, rutschfesten Griff und ist schweißbeständig.'
       - 'Ideal für Sportsonnenbrillen, TR-90-Sportfassungen.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Eloxieren'
     subtitle: 'Ein elektrochemischer Prozess, der die natürliche Oxidschicht von Aluminium oder Titan verdickt, um strukturelle Farbe zu erzeugen.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Färbt das Metall, ohne Gewicht hinzuzufügen oder abzublättern, hoch korrosionsbeständig.'
       - 'Ideal für Aluminium-Magnesium-Sportfassungen, leichte Beta-Titan-Brillen.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Antik-Finish'
     subtitle: 'Ein mehrstufiger Veredelungsprozess mit Beschichtung und selektivem Bürsten, um gealtertes Metall zu simulieren.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Schafft eine authentische Vintage-Ästhetik, während das Metall gegen tatsächliche Korrosion versiegelt wird.'
       - 'Ideal für historische Optikkollektionen, klassische Aviator- oder Panto-Neuauflagen.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Chemisches Ätzen'
     subtitle: 'Ein säurebasierter subtraktiver Prozess, der präzise, hochdichte Muster direkt in die Metalloberfläche ätzt.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Reproduziert komplexe Texturen über große Flächen effizienter als mechanische Gravur.'
       - 'Ideal für Vintage-inspirierte Metallstege und Bügeldetails, hochwertige dekorative Ränder.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

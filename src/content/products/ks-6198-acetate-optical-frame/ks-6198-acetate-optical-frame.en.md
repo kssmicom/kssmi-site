@@ -1,0 +1,64 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Acetate Optical Frame"
+slug: "ks-6198-acetate-optical-frame"
+itemNo: "KS-6198"
+date: "2026-05-10"
+colors: "Black, Honey"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetate & Customization"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model (100 Pair/Color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "56-17-145mm & Customization"
+frameMaterial: "Premium Acetate Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Retro, Stylish, Classic, Trendy, Fashion, Luxury, Unisex"
+nosePads: "Acetate Integrated Nose Pads"
+hinge: "3+2 Barrel Structure Hinges & Customization (5 Barrels & Spring Hinges)"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM Customization"
+acetateFeature: "Lightweight & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6198-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6198-1.webp"
+gallery:
+  - "/media/products/ks-6198-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6198-2.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Bold Rectangular Acetate Frames Manufacturer | KS-6198"
+seoDescription: "Bold rectangular Mazzucchelli acetate optical frames in black and honey. Develop the thick-rim proportions and honey colourway for OEM/ODM; 300 pairs/model."
+seoKeywords: "bold rectangular acetate optical frames, Mazzucchelli acetate eyeglass frames, custom acetate frames manufacturer, private label optical frames OEM, black and honey acetate frames, acetate eyewear factory, thick-rim frame development"
+---
+
+## Technical Features
+
+- **Premium Material:** Crafted from premium Mazzucchelli, JIMEI, JINYU acetate, offering an ultra-lightweight yet exceptionally durable structure with vibrant, deep-toned color aesthetics.
+- **Engineered Hardware:** Robust 3+2 barrel structure hinges providing stable, smooth temple movement, with spring hinge and 5-barrel options available.
+- **Tenacious Optics:** High-durability nylon lenses offering exceptional optical clarity and impact resistance with full bespoke coating and customization services.
+- **Integrated Comfort:** Seamlessly integrated acetate nose pads combined with a tailored 56-17-145mm geometry to deliver a balanced, pressure-free fit.
+- **Bespoke Branding:** Extensive logo personalization options, including precision printing, laser etching (with color fills), hot stamping, metal embellishments, embossing, crystal accents, and up-stickers.
+- **Scalable Production:** Full OEM and ODM manufacturing support with a low minimum order quantity of 300 pieces per model (100 pieces per color), tailored for Premium Eyewear Brands and Private Label Distributors.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Boutique Fashion Labels
+- Department Store Groups
+- Eyewear Wholesalers
+
+## Overview
+
+For boutique labels and high-end retail collections, the KS-6198 unisex optical frame utilizes premium Mazzucchelli, JIMEI, JINYU acetate in deep black and honey tones to deliver immediate visual luxury.
+
+Engineered to a precise 56-17-145mm geometry, the frame incorporates integrated nose pads and robust 3+2 barrel hinges for exceptional durability and balanced, slip-free wear.
+
+We offer extensive OEM/ODM customization—ranging from custom color-filled laser logos to bespoke nylon lenses—with a low 300-piece production minimum to help private label distributors scale their premium offerings.

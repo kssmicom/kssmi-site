@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Monturas Ópticas de Titanio Personalizadas"
+slug: "ks-6105-titanium-optical-frames"
+itemNo: "KS-6105"
+date: "2026-04-06"
+colors: "Dorado & Plateado & Tortuga Plateado & Tortuga Dorado"
+materials: "Titanio Premium"
+serviceMode: "Fabricación por Cuenta de Terceros & Diseño y Fabricación ( Personalización )"
+moq: "300 pares/modelo"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-16-148mm & Personalización"
+frameMaterial: "Marco y Varillas de Titanio Premium"
+lensMaterial: "Lentes AC & Lentes de Nylon Tenaz & Personalización"
+designStyle: "Elegante, Moderno, Casual, Lujo, Unisex"
+nosePads: "Almohadillas Nasales de una Sola Pieza"
+hinge: "Bisagras de Estructura de 3 Barriles & Personalización"
+logo: "Impresión Tampográfica, Grabado Láser, Grabado Láser con Esmalte, Estampado en Caliente, Logotipo Metálico, Logo en Relieve, Decoración de Cristal, Adhesivo 3D"
+service: "Fabricación OEM / ODM – Personalización"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-1.webp"
+gallery:
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-2.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-3.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-4.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-5.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-6.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-7.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-8.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-9.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-10.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-11.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-12.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-13.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-14.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-15.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fábrica OEM de monturas de titanio cuadradas de esquinas redondeadas a medida | KS-6105"
+seoDescription: "Monturas ópticas de titanio de forma cuadrada suave, con aro y patilla finos, listas para el desarrollo de marca privada de este modelo; mínimo 300 pares/modelo."
+seoKeywords: "fabricante de monturas ópticas de titanio, monturas de titanio cuadradas a medida, monturas ópticas de titanio de marca privada, monturas oftálmicas de titanio OEM, fábrica de monturas ópticas de titanio, gafas oftálmicas cuadradas de titanio, fabricante de gafas de titanio a medida"
+---
+
+## Características
+- **Titanio de Grado Aeroespacial:** Construcción de titanio de alta resistencia que ofrece una sensación ultra ligera y una durabilidad superior para colecciones de gafas de primera calidad.
+- **Ingeniería de Precisión:** Bisagras profesionales de 3 barriles que proporcionan una suavidad operativa excepcional e integridad estructural a largo plazo.
+- **Opciones de Lentes Avanzadas:** Compatible con lentes AC de alta claridad o lentes de nylon tenaz, soportando diversos requisitos de rendimiento óptico.
+- **Confort Mejorado:** Almohadillas nasales integradas de una sola pieza diseñadas para un ajuste seguro y sin presión para un uso diario prolongato.
+- **Personalización Profesional:** Amplias aplicaciones de logotipos, incluyendo grabado láser y relieve metálico, para asegurar un posicionamiento de marca premium.
+- **Fabricación Escalable:** Capacidades completas de producción OEM y ODM con un MOQ de 300 piezas optimizado para marcas de gafas de lujo y diseñadores independientes.
+
+## Perfecto Para
+- Marcas de Gafas Premium
+- Diseñadores Independientes de Gafas
+- Distribuidores de Marca Propia
+- Casas de Moda de Lujo
+- Mayoristas de Gafas
+- Etiquetas de Moda Boutique
+
+## Resumen
+
+Diseñado para el usuario más exigente, el modelo KS-6105 utiliza titanio de primera calidad para lograr un equilibrio perfecto entre la durabilidad de alta resistencia y una sensación de ligereza extrema. Esta elección de material garantiza un acabado sofisticado que resiste los rigores del uso diario mientras se mantiene sin esfuerzo cómodo.
+
+La precisión técnica es evidente en la estructura de la bisagra de 3 barriles y las almohadillas nasales integradas, que trabajan juntas para proporcionar un ajuste seguro y una fiabilidad mecánica a largo plazo en diversas formas de cara.
+
+Con el respaldo de una cantidad mínima de pedido de solo 300 piezas, nuestra fábrica ofrece un alcance completo de ODM, desde tratamientos láser de logotipos personalizados hasta acabados de materiales a medida, equipando a los diseñadores independientes para lanzar líneas ópticas de alta gama con facilidad.

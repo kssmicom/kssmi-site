@@ -1,0 +1,64 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Carbon Fiber Sunglasses"
+slug: "ks-6296-carbon-fiber-sunglasses"
+itemNo: "KS-6296"
+date: "2026-04-05"
+colors: "Original Carbon Fiber Color (Matte Black, Glossy Black, Colored Weave, Forged Carbon)"
+materials: "Premium Carbon Fiber"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "200 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & Customization"
+frameMaterial: "Premium Carbon Fiber Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Classic, Fashion, Stylish, Trendy, Luxury, Unisex"
+nosePads: "Silicone Nose Pads"
+hinge: "2+1 Barrel Structure Hinges & Customization"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+carbonFiberFeature: "Lightweight & High Strength-to-Weight Ratio & Flexibility & Durability & Hypoallergenic & Unique Texture"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6296-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6296-1.webp"
+gallery:
+  - "/media/products/ks-6296-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6296-2.webp"
+  - "/media/products/ks-6296-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6296-3.webp"
+  - "/media/products/ks-6296-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6296-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Flat-Top Round Carbon Fiber Sunglasses OEM Factory | KS-6296"
+seoDescription: "Round carbon fiber sunglasses with a flat upper frame line; adapt the matte black, colored weave or forged carbon finish for OEM runs, minimum 200 pairs/model."
+seoKeywords: "custom flat-top round carbon fiber sunglasses, round carbon fiber sunglasses manufacturer, carbon fiber sunglasses OEM/ODM factory, private label carbon fiber sunglasses, OEM/ODM carbon fiber sunglasses supplier, carbon fiber eyewear development, flat brow bar sunglasses manufacturer"
+---
+
+## Technical Features
+- **Aerospace-Grade Material:** Premium carbon fiber frame and temples offering an ultra-lightweight feel with an extreme strength-to-weight ratio.
+- **Precision Manufacturing:** High-precision components ensuring exact tolerances and a unique, flawless carbon fiber weave texture.
+- **Durable Hardware:** Stable 2+1 barrel structure hinges engineered for long-term operational smoothness.
+- **Premium Optics:** Tenacious nylon lenses with extensive custom tinting and coating options available.
+- **Comfort & Safety:** Hypoallergenic silicone nose pads designed for all-day comfort and a secure fit.
+- **Scalable Production:** Full OEM & ODM customization capabilities with a low minimum order quantity of 200 pieces for global export.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- Sports & Automotive Lifestyle Labels
+- Department Store Groups
+
+## Overview
+Aerospace-grade carbon fiber defines the KS-6296, offering a high-performance frame that combines structural rigidity with an exceptionally lightweight feel. The distinctive weave texture provides a sophisticated aesthetic that resonates with luxury fashion houses and premium lifestyle labels.
+
+Precision-engineered components, including a durable 2+1 barrel hinge system and hypoallergenic silicone nose pads, ensure long-term stability and all-day wearer comfort.
+
+With full OEM/ODM support and a 200-piece minimum order quantity, we provide the manufacturing scale and bespoke customization options required for brands to develop unique, private-label eyewear collections.

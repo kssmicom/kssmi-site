@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Armação Óptica de Acetato Personalizada"
+slug: "ks-6236-acetate-optical-frame"
+itemNo: "KS-6236"
+date: "2026-05-10"
+colors: "Oliva & Preto & Listrado & Havana"
+materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalização"
+serviceMode: "Fabricação OEM / ODM – Personalização"
+moq: "300 pares/modelo (100 pares/cor)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-145mm & Personalização"
+frameMaterial: "Armação e Hastes em Acetato Premium"
+lensMaterial: "Lente de Nylon Tenaz & Personalização"
+designStyle: "Clássico, Moderno, Moda, Elegante, Luxo, Unissex"
+nosePads: "Ponteiras Nasicas Integradas"
+hinge: "Dobradiças de Estrutura de Rebite de 4+3 Barris & Personalização (5 Barris & Dobradiças de Mola)"
+logo: "Impressão Tampográfica, Gravação a Laser, Gravação a Laser com Esmalte, Estampagem a Quente, Logotipo Metálico, Logotipo em Relevo, Decoração di Cristal, Adesivo 3D"
+service: "Fabricação OEM / ODM – Personalização"
+acetateFeature: "Leve & Durável & Vibrante"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-1.webp"
+gallery:
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-2.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-3.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-4.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-5.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-6.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-7.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-8.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-9.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-10.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-11.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-12.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-13.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-14.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-15.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricante OEM de armações cat-eye de acetato Mazzucchelli | KS-6236"
+seoDescription: "Armações ópticas cat-eye compactas em acetato Mazzucchelli oliva com linha superior fina. Adapte cores e dimensões para sua linha de marca própria; 300 pares/modelo."
+seoKeywords: "fabricante de armações cat-eye de acetato, fabricante de óculos sob medida, armações de acetato Mazzucchelli, armações ópticas de acetato oliva, óculos de acetato de marca própria, armações ópticas OEM ODM, óculos cat-eye compactos"
+---
+
+## Características
+
+- **Seleção de Materiais Premium:** Construção em acetato Mazzucchelli, JIMEI, JINYU de alta qualidade, proporcionando um acabamento leve, durável e vibrante para uma estética refinada.
+- **Hardware Reforçado:** Dobradiças robustas de estrutura de rebite de 4+3 barris projetadas para excepcional suavidade operacional e estabilidade a longo prazo.
+- **Ergonomia Integrada:** Ponteiras nasicas integradas de precisão projetadas para oferecer um ajuste seguro e sem pressão para conforto durante todo o dia.
+- **Ótica Versátil:** Lentes de nylon de alta tenacidade com amplas opções de personalização para matizes especializados e revestimentos avançados.
+- **Dimensões Refinadas:** Tamanho padrão de 51-18-145mm com personalização total disponível para garantir um ajuste otimizado para diversos mercados globais.
+- **Produção Escalonável:** Recursos abrangentes de OEM e ODM com um baixo MOQ de 300 peças, sob medida para marcas de óculos premium e etiquetas de moda boutique.
+
+## Perfeito Para
+- Marcas de Óculos Premium
+- Designers de Óculos Independentes
+- Distribuidores de Marca Própria
+- Etiquetas de Moda Boutique
+- Casas de Moda de Luxo
+- Lojas Ópticas Premium
+
+## Visão Geral
+
+Combinando a profundidade vibrante do acetato Mazzucchelli, JIMEI, JINYU, esta armação óptica oferece um equilíbrio sofisticado de durabilidade e luxo leve. A rica paleta — do verde oliva profundo ao clássico Havana — reflete uma linguagem de design adaptada à estética moderna da alta moda.
+
+Projetado para longevidade, o sistema de dobradiça de rebite de 4+3 barris garante um desempenho mecânico perfeito, complementado por ponteiras nasicas integradas para conforto de uso sustentado.
+
+Com personalização completa OEM/ODM em hardware e acabamentos com um MOQ de 300 peças, o KS-6236 fornece uma plataforma versátil para etiquetas boutique e casas de moda de luxo expandirem suas coleções sob medida.

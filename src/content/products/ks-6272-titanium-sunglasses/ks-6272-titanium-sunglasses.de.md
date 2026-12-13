@@ -1,0 +1,73 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Maßgeschneiderte Luxus-Titan-Sonnenbrille"
+slug: "ks-6272-titanium-sunglasses"
+itemNo: "KS-6272"
+date: "2026-05-20"
+colors: "Grün-Gold & Ecru-Gold & Blau-Silber & Braun-Gunmetal & Rauch-Gold"
+materials: "Premium-Titan"
+serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Titanium Sunglasses"
+series: "sunglasses, luxury-eyewear, titanium-sunglasses, luxury-titanium-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-18-145mm & Individualisierung"
+frameMaterial: "Rahmen und Bügel aus Premium-Titan"
+lensMaterial: "Zähe Nylon-Linsen & (Polarisiert, Hi-Con, Revo, Anti-Blaulicht, Photochrom)"
+designStyle: "Einzigartig, Luxus, Markant, Elegant, Trendig, Mode, Stilvoll, Unisex"
+nosePads: "Einteilige Titan-Nasenpads"
+hinge: "Scharniere mit 3+2 Barrel-Struktur & Individualisierung (5 Barrels & Federscharniere)"
+electroplating: "Ionenplattierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-1.webp"
+gallery:
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-2.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-3.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-4.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-5.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-6.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-7.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-8.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-9.webp"
+  - "/media/products/ks-6272-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6272-10.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "ODM-Hersteller quadratischer Navigator-Sonnenbrillen aus Titan | KS-6272"
+seoDescription: "Eckige Titan-Navigator-Sonnenbrille mit Doppelsteg und Nylonlinsen, im ODM- oder Private-Label-Verfahren ab 300 Paar/Modell entwickelt."
+seoKeywords: "Hersteller von Sonnenbrillen aus Titan, quadratische Navigator-Sonnenbrillen, Sonnenbrillen aus Titan mit Doppelsteg, Fabrik für Navigator-Sonnenbrillen nach Maß, Titan-Sonnenbrillen als Private Label, Lieferant von Sonnenbrillen mit Nylonlinsen, Hersteller von Brillen für OEM/ODM"
+---
+
+## Eigenschaften
+
+- **Titan in Luft- und Raumfahrtqualität:** Rahmen und Bügel aus Premium-Titan bieten eine ultraleichte Architektur mit außergewöhnlicher Haltbarkeit und einem luxuriösen Finish.
+- **Premium-Optik:** Zähe Nylon-Linsen mit umfangreichen funktionalen Upgrades, einschließlich polarisierter, kontrastreicher und photochromer Optionen, um unterschiedlichen optischen Anforderungen gerecht zu werden.
+- **Langlebige Beschläge:** Robuste Scharniere mit 3+2 Barrel-Struktur für dauerhafte Geschmeidigkeit bei der Bedienung, mit konfigurierbaren Upgrades für 5 Barrels und Federscharniere.
+- **Raffinierter Komfort:** Nahtlose einteilige Titan-Nasenpads für eine integrierte Ästhetik und überlegenen hypoallergenen Tragekomfort.
+- **Fortschrittliches Finish:** Präzisions-Ionenplattierung, die eine überlegene Korrosionsbeständigkeit und ein äußerst raffiniertes Außenprofil gewährleistet.
+- **Skalierbare Produktion:** Umfassende OEM- und ODM-Anpassungsmöglichkeiten, maßgeschneidert für Premium Brillenmarken und Luxusmodehäuser, unterstützt durch eine zugängliche Mindestbestellmenge von 300 Stück.
+
+## Perfekt Für
+
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Luxusmodehäuser
+- Boutique-Modemmarken
+- Duty-Free- und Reisehandel
+
+## Übersicht
+
+Der aus Titan in Luft- und Raumfahrtqualität gefertigte KS-6272 setzt einen mutigen Standard für Luxusbrillen. Sein ultraleichter Rahmen wird mit Hochleistungs-Nylon-Linsen gepaart — erhältlich mit polarisierten oder photochromen Upgrades —, um ein kompromissloses visuelles Erlebnis zu bieten.
+
+Die Präzisions-Ionenplattierung sorgt für ein raffiniertes Finish, während die robusten 3+2 Barrel-Scharniere und die integrierten einteiligen Nasenpads dauerhafte Geschmeidigkeit bei der Bedienung und überragenden Tragekomfort bieten.
+
+Mit umfassenden OEM- und ODM-Fähigkeiten, die durch eine Mindestbestellmenge von 300 Stück unterstützt werden, ermöglicht dieses Modell unabhängigen Designern und Premium-Modehäusern, maßgeschneiderte, hochwertige Designs mühelos auf den Markt zu bringen.

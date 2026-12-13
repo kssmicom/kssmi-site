@@ -5,13 +5,13 @@
 // renders a noindex placeholder; with items it renders the real listing.
 import ProductListingPage from '../../../components/pages/ProductListingPage.astro';
 import SectionPlaceholder from '../../../components/pages/SectionPlaceholder.astro';
-import { getCollection } from 'astro:content';
+import { getFeatureEntries } from '../../../utils/featureEntries';
 import { getTranslations, LANGUAGES } from '../../../translations';
 import { cardSrc } from '../../../utils/image';
 import { PAGE_SIZE, sortEyewearItems } from '../../../utils/listingSort.js';
 
 export async function getStaticPaths() {
-  const all = await getCollection('feature');
+  const all = await getFeatureEntries();
   const sorted = sortEyewearItems(all);
   const paths = [];
   for (const lang of LANGUAGES.filter((l) => l !== 'en')) {

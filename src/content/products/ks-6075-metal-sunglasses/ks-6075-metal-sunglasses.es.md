@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Gafas de Sol de Metal Personalizadas"
+slug: "ks-6075-metal-sunglasses"
+itemNo: "KS-6075"
+date: "2026-04-06"
+colors: "Plata Mate & Oro Rosa & Oro Flash & Oro Claro"
+materials: "Metal Premium"
+serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM) ( Personalización )"
+moq: "300 pares/modelo"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "63-13-145mm & Personalización"
+frameMaterial: "Montura y Varillas de Metal Premium"
+lensMaterial: "Lente de Nylon Tenaz & Personalización"
+designStyle: "Exquisito, Moda, Elegante, Moderno, Lujo, Mujer"
+centerBeam: "Diseño de Doble Puente"
+nosePads: "Almohadillas Nasales de Silicona"
+hinge: "Bisagras de Estructura de Barril 2+1 & Personalización"
+electroplating: "Chapado Iónico"
+logo: "Impresión Tampográfica, Grabado Láser, Grabado Láser con Esmalte, Estampado en Caliente, Logotipo Metálico, Logo en Relieve, Decoración de Cristal, Adhesivo 3D"
+service: "Fabricación OEM / ODM – Personalización"
+acetateFeature: "Ligero & Duradero & Vibrante"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp"
+gallery:
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-2.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-3.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-4.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-5.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-6.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-7.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-8.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-9.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-10.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-11.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-12.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-13.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-14.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-15.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricante de OEM gafas de sol oversize mariposa de metal | KS-6075"
+seoDescription: "Frentes oversize mariposa bajo un doble puente; adapta la anchura del aro y el color de las lentes a las proporciones de tu marca. Mínimo 300 pares/modelo."
+seoKeywords: "gafas de sol oversize mariposa de metal, fabricante de gafas de sol oversize personalizadas, Fábrica de gafas de sol mariposa OEM, gafas de sol oversize marca propia, gafas de sol mariposa con doble puente, producción OEM ODM de gafas de sol oversize, proveedor de gafas de sol mariposa de lujo"
+---
+## Características Técnicas
+- **Montura de Metal Premium:** Construcción de metal de alta calidad que proporciona una base sofisticada y duradera para colecciones de gafas de lujo.
+- **Diseño de Doble Puente:** Arquitectura moderna de doble puente que ofrece una mayor integridad estructural y una estética audaz y vanguardista.
+- **Hardware Duradero:** Bisagras estables de estructura de barril 2+1 diseñadas para una suavidad operativa y fiabilidad a largo plazo.
+- **Óptica Superior:** Lentes de nylon tenaz que ofrecen una claridad excepcional y resistencia a los impactos con amplias opciones de personalización.
+- **Comodidad Mejorada:** Almohadillas nasales de silicona suaves e hipoalergénicas que aseguran un ajuste seguro y sin presión para el uso durante todo el día.
+- **Producción Escalable:** Capacidades completas de personalización OEM y ODM con una cantidad mínima de pedido baja de 300 unidades, adaptada para marcas de gafas premium y etiquetas de moda boutique.
+
+## Perfecto Para
+- Marcas de Gafas Premium
+- Diseñadores Independientes de Gafas
+- Distribuidores de Marca Propia
+- Cadenas Ópticas de Alta Gama
+- Casas de Moda de Lujo
+- Etiquetas de Moda Boutique
+
+## Resumen
+
+El KS-6075 define la elegancia moderna a través de su arquitectura de metal de alta calidad y su diseño de doble puente a la vanguardia de las tendencias. Esta silueta sofisticada equilibra la integridad estructural con una estética audace y de lujo adaptada al mercado de gafas de mujer premium.
+
+Equipado con bisagras de estructura de 2+1 barriles diseñadas con precisión y almohadillas nasales de silicona hipoalergénicas, el armazón proporciona confiabilidad operativa a largo plazo y un ajuste ergonómico sin presión.
+
+Con soporte para una amplia personalización OEM y ODM y una cantidad mínima de pedido de solo 300 unidades, Kssmi empodera a las marcas de moda boutique y a los diseñadores independientes para lanzar colecciones de gafas a medida con total precisión de fabricación.
+

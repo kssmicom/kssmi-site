@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Montura Óptica de Fibra de Carbono Personalizada"
+slug: "ks-6115-carbon-fiber-optical-frame"
+itemNo: "KS-6115"
+date: "2026-04-05"
+colors: "Madera Dorada & Fibra de Carbono Verde con Grano de Sarga & Fibra de Carbono de Grano Liso Gunmetal Mate & Fibra de Carbono de Grano Liso Efecto Madera Plata Mate"
+materials: "Fibra de Carbono Premium y Titanio"
+serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM) ( Personalización )"
+moq: "200 pares/modelo"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-22-145mm & Personalización"
+frameMaterial: "Montura de Fibra de Carbono Premium y Varillas de Titanio"
+lensMaterial: "Lentes de Nylon Tenaz & Personalización"
+designStyle: "Clásico, Moda, Elegante, Moderno, Lujo, Unisex"
+nosePads: "Almohadillas Nasales de Goma"
+hinge: "Bisagras con Estructura de Barril 2+1 & Personalización"
+logo: "Impresión, Láser, Grabado Láser con Esmalte, Estampado en Caliente, Logotipo Metálico, Logo en Relieve, Decoración de Cristal, Adhesivo 3D"
+service: "Fabricación OEM / ODM – Personalización"
+carbonFiberFeature: "Ligereza & Alta Relación Resistencia-Peso & Flexibilidad & Durabilidad & Hipoalergénico & Textura Única"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-1.webp"
+gallery:
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-2.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-3.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-4.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-5.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-6.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-7.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-8.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-9.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-10.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-11.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-12.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-13.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-14.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-15.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricante de OEM monturas cuadradas redondeadas de carbono a medida | KS-6115"
+seoDescription: "Monturas ópticas cuadradas redondeadas de carbono con varillas de titanio. Desde 200 pares/modelo, acabados sarga, liso o madera para marca privada OEM/ODM."
+seoKeywords: "monturas ópticas de fibra de carbono, monturas cuadradas redondeadas de carbono, gafas de carbono personalizadas, monturas ópticas marca privada OEM, fabricante de monturas de carbono, proveedor de monturas ODM, monturas ópticas con varillas de titanio"
+---
+
+## Características
+- **Material de Grado Aeroespacial:** Montura de fibra de carbono premium combinada con varillas de titanio, que ofrece una sensación de ligereza extrema con una relación resistencia-peso superior.
+- **Hardware Duradero:** Bisagras estables con estructura de barril 2+1 diseñadas para una suavidad operativa a largo plazo y estabilidad de la montura.
+- **Óptica Premium:** Lentes de nylon tenaz que proporcionan una resistencia superior a los impactos con amplias opciones de personalización para los mercados globales.
+- **Comodidad para Todo el Día:** Almohadillas nasales ergonómicas de goma diseñadas para un ajuste seguro e hipoalergénico durante un uso diario prolongado.
+- **Texturas Exclusivas:** Tejidos únicos de fibra de carbono en patrones de veta de madera y sarga, que ofrecen una estética de lujo de alta gama para marcas exigentes.
+- **Flexibilidad de Fabricación:** Servicios profesionales de OEM y ODM con un bajo MOQ de 200 unidades, apoyando una distribución global escalable.
+
+## Perfecto Para
+- Marcas de Gafas Premium
+- Diseñadores Independientes de Gafas
+- Distribuidores de Marca Propia
+- Etiquetas Deportivas y de Estilo de Vida Automotriz
+- Casas de Moda de Lujo
+- Cadenas Ópticas de Alta Gama
+
+## Resumen
+
+El modelo KS-6115 representa una sofisticada fusión de fibra de carbono de grado aeroespacial y titanio refinado, ofreciendo una solución óptica ultra ligera con una estética de lujo distintiva. Las exclusivas texturas de veta de madera y sarga proporcionan una identidad visual de primera calidad que resuena con las boutiques de alta gama y las marcas de estilo de vida.
+
+Diseñadas para una suavidad operativa a largo plazo, las bisagras con estructura de barril 2+1 y las almohadillas nasales de goma hipoalergénicas aseguran una estabilidad excepcional y una comodidad total para el usuario durante todo el día.
+
+Al soportar una personalización integral de OEM y ODM a partir de un mínimo de 200 unidades, Kssmi permite a los diseñadores independientes y a los distribuidores de marcas privadas desarrollar líneas de gafas a medida con componentes diseñados con precisión.

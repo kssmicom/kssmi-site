@@ -1,0 +1,68 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムカーボンファイバーサングラス"
+slug: "ks-6215-carbon-fiber-sunglasses"
+itemNo: "KS-6215"
+date: "2026-04-05"
+colors: "オリジナルカーボンファイバーカラー（マットブラック、グロスブラック、カラー織り、フォージドカーボン）"
+materials: "プレミアムカーボンファイバー"
+serviceMode: "OEM製造 & ODM設計製造 ( カスタマイズ対応 )"
+moq: "200 本/モデル"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムカーボンファイバーフレーム＆テンプル"
+lensMaterial: "高靭性ナイロンレンズ＆カスタマイズ対応"
+designStyle: "クラシック、ファッション、スタイリッシュ、トレンド、ラグジュアリー、ユニセックス"
+nosePads: "シリコンノーズパッド"
+hinge: "2+1 バレル構造ヒンジ＆カスタマイズ対応"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+carbonFiberFeature: "軽量 & 高強度重量比 & 柔軟性 & 耐久性 & 低刺激性 & 独特の質感"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6215-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6215-1.webp"
+gallery:
+  - "/media/products/ks-6215-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6215-2.webp"
+  - "/media/products/ks-6215-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6215-3.webp"
+  - "/media/products/ks-6215-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6215-4.webp"
+  - "/media/products/ks-6215-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6215-5.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM カスタムダブルブリッジ丸型カーボンサングラス｜KS-6215 工場 | KS-6215"
+seoDescription: "ダブルブリッジを備えた丸型カーボンファイバーサングラス。織り目仕上げとフィット感をODM案件向けに開発し、200本/モデルから生産します。"
+seoKeywords: "カスタムダブルブリッジカーボンサングラス, 丸型ダブルブリッジカーボンサングラス, カーボンサングラスメーカー, プライベートブランドカーボンサングラス, カーボンサングラスOEM/ODM開発, ダブルブリッジサングラスOEM工場, カスタムカーボンアイウェアサプライヤー"
+---
+
+## 特徴
+
+- **航空宇宙グレード素材：** 極めて高い強度対重量比と超軽量な質感を実現したプレミアムカーボンファイバー製のフレームとテンプル。
+- **精密製造：** CNC加工コンポーネントにより、正確な許容誤差と、独特で完璧なカーボンファイバー織りテクスチャを保証。
+- **高耐久ハードウェア：** 長期間にわたってスムーズな動作を維持するよう設計された、安定した2+1バレル構造ヒンジ。
+- **プレミアム光学：** 幅広いカスタムカラーリングやコーティングオプションが利用可能な、靭性の高いナイロンレンズ。
+- **快適なフィット感：** 長時間の使用でも快適で安定したフィット感を提供する、低刺激性のシリコンノーズパッド。
+- **スケーラブルな生産：** 最小注文数200個からの、グローバル輸出に対応した包括的なOEMおよびODMカスタマイズ機能。
+
+## 最適
+
+- プレミアムアイウェアブランド
+- independently眼鏡デザイナー
+- プライベートブランド卸売業者
+- スポーツ＆カーエクステリアブランド
+- 免税店・旅行小売
+- ブティックファッションブランド
+
+## 概要
+
+軽量なパフォーマンスと洗練されたユニセックスな美学を融合させたKS-6215は、航空宇宙グレードのカーボンファイバーから細心の注意を払って作られ、最大限の構造的完全性を実現しています。
+
+各フレームにはCNC加工による精密さと2+1バレルヒンジが採用されており、完璧な仕上げと持続的な動作信頼性を保証します。
+
+最小注文数200個からの完全なOEMおよびODMカスタマイズを提供することで、このモデルはプレミアムブランドや独立系デザイナーが高級アイウェアのポートフォリオを拡大することを強力に支援します。

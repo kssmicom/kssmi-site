@@ -24,7 +24,7 @@ const isRTL = lang === 'ar';
 // Get translation file for UI text
 import { getTranslations } from '../translations';
 import { runtimeAssetUrl } from '../config/runtimeAssets.mjs';
-import { getCollection } from 'astro:content';
+import { getFeatureEntries } from '../utils/featureEntries';
 const t = await getTranslations(lang);
 const headerScriptUrl = import.meta.env.DEV ? '/js/header.js' : runtimeAssetUrl('header');
 
@@ -40,11 +40,9 @@ const contactUrl = lang === 'en' ? '/contact' : `/${lang}/contact`;
 // renders when this language actually has content — header.js builds the
 // expanded panel from the shared category list on hover, and with an empty
 // collection those category targets would all be 404s.
-const hasLangItems = async (collectionName: 'feature') => {
-  const entries = await getCollection(collectionName);
-  return entries.some((entry) => (entry.data?.lang ?? 'en') === lang);
-};
-const eyewearHasItems = await hasLangItems('feature');
+const eyewearHasItems = (await getFeatureEntries()).some(
+  (entry) => (entry.data?.lang ?? 'en') === lang
+);
 
 // Get the page path WITHOUT language prefix for language switcher
 const urlPath = Astro.url.pathname;

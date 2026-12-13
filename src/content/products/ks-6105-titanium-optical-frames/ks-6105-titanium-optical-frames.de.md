@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Individuelle Titan-Brillenfassungen"
+slug: "ks-6105-titanium-optical-frames"
+itemNo: "KS-6105"
+date: "2026-04-06"
+colors: "Golden & Silbern & Schildpatt Silbern & Schildpatt Golden"
+materials: "Premium-Titan"
+serviceMode: "Auftragsfertigung & Design und Fertigung ( Individualisierung )"
+moq: "300 Paar/Modell"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-16-148mm & Individualisierung"
+frameMaterial: "Premium-Titanrahmen und -bügel"
+lensMaterial: "AC-Gläser & Widerstandsfähige Nylongläser & Individualisierung"
+designStyle: "Stilvoll, Trendy, Lässig, Luxus, Unisex"
+nosePads: "Einteilige Nasenpads"
+hinge: "Scharniere mit 3-Zylinder-Struktur & Individualisierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-1.webp"
+gallery:
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-2.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-3.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-4.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-5.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-6.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-7.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-8.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-9.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-10.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-11.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-12.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-13.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-14.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-15.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM-Fabrik für abgerundet-quadratische Titan-Brillenfassungen nach Maß | KS-6105"
+seoDescription: "Eckige Titan-Brillenfassungen mit schmalem Rahmen und Bügel, bereit für die Private-Label-Entwicklung dieses Modells; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller von Titan-Brillenfassungen, eckige Titan-Brillenfassungen nach Maß, Titan-Brillenfassungen Private Label, Titan-Brillenfassungen OEM, Titan-Brillenfassungen Fabrik, eckige Titanbrillen, Titan-Brillen nach Maß vom Hersteller"
+---
+
+## Eigenschaften
+- **Luft- und Raumfahrt-Titan:** Hochfeste Titankonstruktion für ein ultraleichtes Tragegefühl und überlegene Haltbarkeit für Premium-Brillenkollektionen.
+- **Präzisionstechnik:** Professionelle 3-Zylinder-Scharniere für außergewöhnliche Laufruhe und langfristige strukturelle Integrität.
+- **Fortschrittliche Gläseroptionen:** Kompatibel mit hochklaren AC-Gläsern oder widerstandsfähigen Nylongläsern für vielfältige optische Anforderungen.
+- **Erhöhter Komfort:** Integrierte einteilige Nasenpads für einen sicheren, druckfreien Sitz bei längerem täglichen Tragen.
+- **Professionelle Individualisierung:** Vielfältige Logo-Applikationen, einschließlich Lasergravur und Metallprägung, für eine erstklassige Markenpositionierung.
+- **Skalierbare Fertigung:** Vollständige OEM- und ODM-Produktionskapazitäten mit einer MOQ von 300 Stück, optimiert für Premium-Brillenmarken und unabhängige Brillendesigner.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Luxusmodehäuser
+- Augenoptik-Großhändler
+- Boutique-Modemmarken
+
+## Übersicht
+
+Entwickelt für den anspruchsvollen Träger, nutzt das Modell KS-6105 Premium-Titan, um ein perfektes Gleichgewicht zwischen hochfester Haltbarkeit und einem ultraleichten Tragegefühl zu erreichen. Diese Materialwahl sorgt für ein raffiniertes Finish, das den Anforderungen des täglichen Gebrauchs standhält und dabei mühelos komfortabel bleibt.
+
+Die technische Präzision zeigt sich in der 3-Zylinder-Scharnierstruktur und den integrierten Nasenpads, die zusammen für einen sicheren Sitz und langfristige mechanische Zuverlässigkeit bei verschiedenen Gesichtsformen sorgen.
+
+Mit einer niedrigen Mindestbestellmenge von nur 300 Stück bietet unsere Fabrik einen vollständigen ODM-Umfang von individuellen Logo-Laserbehandlungen bis hin zu maßgeschneiderten Materialoberflächen und ermöglicht es unabhängigen Designern, problemlos hochwertige optische Linien auf den Markt zu bringen.

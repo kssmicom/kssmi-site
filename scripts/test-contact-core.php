@@ -320,7 +320,7 @@ try {
     kssmi_contact_assert(vjt_contact_page_context('/') === ['EN', ''], 'English home');
     kssmi_contact_assert(vjt_contact_page_context('/zh/product/acetate-sunglasses/') === ['ZH', ''], 'category is not an SKU');
     kssmi_contact_assert(vjt_contact_page_context('/product/acetate-sunglasses/2/') === ['EN', ''], 'pagination is not an SKU');
-    kssmi_contact_assert(vjt_contact_page_context('/ar/product/kas-107S-acetate-sunglasses/') === ['AR', 'KAS-107S'], 'preserve SKU suffix');
+    kssmi_contact_assert(vjt_contact_page_context('/ar/product/kas-107S-acetate-sunglasses/') === ['AR', 'KS-6123'], 'map 107S separately from 107');
     kssmi_contact_assert(!vjt_contact_dates_valid(['date_from'=>'2026-02-29']), 'invalid calendar day');
     kssmi_contact_assert(!vjt_contact_dates_valid(['date_from'=>'2026-04-02','date_to'=>'2026-04-01']), 'reject reversed interval');
     [, $bounds] = vjt_contact_where(['date_from'=>'2024-02-29','date_to'=>'2024-02-29']);

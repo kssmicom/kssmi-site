@@ -1,0 +1,74 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Metal Sunglasses"
+slug: "ks-6161-metal-sunglasses"
+itemNo: "KS-6161"
+date: "2026-05-02"
+colors: "Glossy Black with Green, Glossy Gunmetal with Gradient Grey, Glossy Gold with Gradient Brown"
+materials: "Premium Metal"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model (100 Pair/Color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "54-20-140mm & Customization"
+frameMaterial: "Premium Metal Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Fashion, Classic, Stylish, Trendy, Luxury, Unisex"
+nosePads: "Clear Silicone Nose Pads"
+hinge: "2+1 Barrel Structure Hinges & Customization"
+electroplating: "Ion Plating"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-1.webp"
+gallery:
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-2.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-3.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-4.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-5.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-6.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-7.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-8.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-9.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-10.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-11.webp"
+  - "/media/products/ks-6161-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6161-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Private Label Round Metal Sunglasses OEM Factory | KS-6161"
+seoDescription: "Round metal sunglasses in slim ion-plated rims with nylon lenses. Private label production lets you set the color and lens for each order. 300 pairs/model."
+seoKeywords: "sunglasses manufacturer, custom metal sunglasses, private label sunglasses manufacturer, custom sunglasses manufacturer, round metal sunglasses factory, private label eyewear manufacturer, OEM/ODM eyewear manufacturing"
+---
+
+## Technical Features
+
+- **Aerospace-Grade Metal:** Premium metal frame construction offering exceptional structural integrity and a sophisticated, high-end aesthetic.
+- **Precision Hardware:** Engineered 2+1 barrel structure hinges designed for consistent, smooth operation and long-term durability.
+- **Advanced Lens Technology:** High-tenacity nylon lenses providing superior impact resistance and versatile customization for varying light conditions.
+- **Durable Ion Plating:** Precision electroplating process ensuring a resilient, scratch-resistant finish with enhanced color retention.
+- **Anatomical Comfort:** Soft silicone nose pads offering an adjustable, hypoallergenic fit for extended wear in diverse environments.
+- **Scalable Customization:** Comprehensive OEM & ODM services with a low MOQ of 300 units, optimized for Premium Eyewear Brands and Independent Eyewear Designers.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- Duty-Free & Travel Retail
+- High-End Optical Chains
+
+## Overview
+
+Combining aerospace-grade metal with high-tenacity nylon lenses, this design achieves a sophisticated balance between structural resilience and contemporary fashion. The ion-plated surfaces provide a scratch-resistant finish that preserves the premium aesthetic through intensive daily wear.
+
+Engineered hardware, featuring 2+1 barrel hinges and adjustable silicone nose pads, ensures consistent mechanical performance and an ergonomic fit.
+
+Supporting full bespoke customization with a low 300-unit minimum order quantity, the KS-6161 offers a scalable platform for independent designers and private label distributors to launch high-performance metal eyewear collections.

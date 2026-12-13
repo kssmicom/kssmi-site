@@ -11,7 +11,7 @@ materials:
       - 'Kesan visual yang kuat'
       - 'Sesuai untuk bingkai asetat yang tebal'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: 'Lutsinar / Kristal'
     subtitle: 'Warna yang jelas atau sedikit berwarna dengan transmisi cahaya yang tinggi.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Mendedahkan perkakasan dalaman'
       - 'Sesuai untuk reka bentuk bingkai minimalis'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: 'Susu / Opal'
     subtitle: 'Warna separa lutsinar dengan kesan lembut seperti awan.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Penampilan pastel yang lembut'
       - 'Sesuai untuk gaya feminin dan belia'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: 'Neon / Pendarfluor'
     subtitle: 'Warna ultra-terang dengan ketepuan tinggi.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Bertenaga dan moden'
       - 'Sesuai untuk sukan dan koleksi belia'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: 'Cengkerang Kura-kura / Havana'
     subtitle: 'Campuran klasik warna coklat, hitam, dan ambar yang berbintik-bintik.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Hangat dan abadi'
       - 'Sesuai untuk gaya klasik dan vintaj'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: 'Berjalur / Bergaris'
     subtitle: 'Corak warna linear dengan jalur yang kelihatan melalui bahan.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Berstruktur dan grafik'
       - 'Sesuai untuk gaya perniagaan dan seni bina'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: 'Tanduk / Kayu / Marmar'
     subtitle: 'Tekstur berinspirasikan alam semula jadi yang meniru tanduk, kayu, atau batu.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Premium dan buatan tangan'
       - 'Sesuai untuk bingkai mewah dan berinspirasikan eko'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: 'Kilauan / Kilat'
     subtitle: 'Kemasan dengan serpihan pemantul atau kerajang yang tertanam dalam bahan.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Hiasan dan berani'
       - 'Sesuai untuk bingkai fesyen yang menonjol'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: 'Kecerunan / Pudar'
     subtitle: 'Peralihan warna yang lancar dari gelap ke terang.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Perasaan visual yang lebih ringan'
       - 'Sesuai untuk pemakaian harian dan bingkai besar'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: 'Dua Warna / Dwi-warna'
     subtitle: 'Pembahagian yang jelas antara dua warna yang berbeza.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Berani dan grafik'
       - 'Sesuai untuk gaya retro dan pakaian jalanan'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: 'Berlapis'
     subtitle: 'Proses asetat berlapis yang mengikat pelbagai warna bersama.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Kawalan warna jenama yang kuat'
       - 'Sesuai untuk bingkai OEM premium'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: 'Blok Warna'
     subtitle: 'Bingkai yang diperbuat daripada bahagian berwarna yang berasingan.'
     points:
@@ -99,7 +99,7 @@ materials:
       - 'Campuran warna yang fleksibel'
       - 'Sesuai untuk barisan belia dan modular'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: 'Berkilat vs. Matte'
     subtitle: 'Rawatan permukaan yang mengubah pantulan dan sentuhan.'
     points:
@@ -107,7 +107,7 @@ materials:
       - 'Berkilat bersinar, matte memberi cengkaman'
       - 'Sesuai untuk gaya mewah atau aktif'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: 'Penyaduran Standard'
     subtitle: 'Salutan logam yang disadur elektrik pada bingkai logam.'
     points:
@@ -115,7 +115,7 @@ materials:
       - 'Membantu menahan kakisan'
       - 'Sesuai untuk aviator dan bingkai logam'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Kemasan Antik'
     subtitle: 'Kemasan logam lama yang mencipta rupa vintaj.'
     points:
@@ -123,7 +123,7 @@ materials:
       - 'Perasaan berinspirasikan sejarah'
       - 'Sesuai untuk gaya logam vintaj'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: 'Enamel / Resin'
     subtitle: 'Resin berwarna yang diisi dalam alur pada bahagian logam.'
     points:
@@ -131,5 +131,5 @@ materials:
       - 'Rata dan tepat'
       - 'Sesuai untuk bingkai logam gabungan terperinci'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

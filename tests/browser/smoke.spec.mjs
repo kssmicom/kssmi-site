@@ -232,7 +232,7 @@ test('ClientRouter: quote, home and product navigations raise no CSP violations'
 
 test('RTL: Arabic product page does not scroll sideways at 375px', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
-  await page.goto('/ar/product/krs-210-rimless-sunglasses/');
+  await page.goto('/ar/product/ks-6139-rimless-sunglasses/');
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
   expect(widths.scroll).toBeLessThanOrEqual(widths.client);

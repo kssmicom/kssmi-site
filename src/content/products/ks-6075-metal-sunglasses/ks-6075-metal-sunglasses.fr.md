@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Lunettes de Soleil en Métal Personnalisées"
+slug: "ks-6075-metal-sunglasses"
+itemNo: "KS-6075"
+date: "2026-04-06"
+colors: "Argent Mat & Or Rose & Or Flash & Or Clair"
+materials: "Métal Premium"
+serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
+moq: "300 paires/modèle"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "63-13-145mm & Personnalisation"
+frameMaterial: "Monture et Branches en Métal Premium"
+lensMaterial: "Verres en Nylon Tenace & Personnalisation"
+designStyle: "Exquis, Mode, Élégant, Tendance, Luxe, Femme"
+centerBeam: "Design à Double Pont"
+nosePads: "Plaquettes de Nez en Silicone"
+hinge: "Charnières à Structure en Barillet 2+1 & Personnalisation"
+electroplating: "Placage Ionique"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+acetateFeature: "Léger & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp"
+gallery:
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-2.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-3.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-4.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-5.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-6.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-7.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-8.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-9.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-10.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-11.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-12.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-13.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-14.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-15.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricant de OEM lunettes de soleil oversize papillon en métal | KS-6075"
+seoDescription: "Faces oversize papillon sous un double pont ; adaptez la largeur du cerclage et la teinte des verres aux proportions de votre marque. Minimum 300 paires/modèle."
+seoKeywords: "lunettes de soleil oversize papillon en métal, fabricant de lunettes de soleil oversize sur mesure, Usine de lunettes de soleil papillon OEM, lunettes de soleil oversize marque privée, lunettes de soleil papillon double pont, production OEM ODM de lunettes de soleil oversize, fournisseur de lunettes de soleil papillon de luxe"
+---
+## Caractéristiques Techniques
+- **Monture en Métal Premium :** Construction en métal de haute qualité offrant une base sophistiquée et durable pour les collections de lunettes de luxe.
+- **Design à Double Pont :** Architecture moderne à double pont offrant une intégrité structurelle renforcée et une esthétique audacieuse et tendance.
+- **Matériel Durable :** Charnières stables à structure en barillet 2+1 conçues pour une fluidité opérationnelle et une fiabilité à long terme.
+- **Optique Supérieure :** Verres en nylon tenace offrant une clarté exceptionnelle et une résistance aux chocs avec de larges options de personnalisation.
+- **Confort Amélioré :** Plaquettes de nez en silicone souple et hypoallergénique assurant un maintien sûr et sans pression pour un port tout au long de la journée.
+- **Production Évolutive :** Capacités complètes de personnalisation OEM et ODM avec une faible quantité minimale de commande de 300 pièces, adaptées aux marques de lunettes haut de gamme et aux labels de mode boutique.
+
+## Parfait Pour
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Distributeurs de Marque de Distributeur
+- Chaînes Optiques Haut de Gamme
+- Maisons de Mode de Luxe
+- Marques de Mode Boutique
+
+## Aperçu
+
+Le KS-6075 définit l'élégance moderne grâce à son architecture en métal de haute qualité et son design à double pont avant-gardiste. Cette silhouette sophistiquée équilibre l'intégrité structurelle avec une esthétique audacieuse et luxueuse adaptée au marché de la lunetterie féminine haut de gamme.
+
+Équipée de charnières à structure 2+1 barillets conçues avec précision et de plaquettes de nez en silicone hypoallergénique, la montature assure une fiabilité opérationnelle à long terme et un ajustement ergonomique sans pression.
+
+Soutenant une personnalisation OEM et ODM étendue avec une quantité minimale de commande de seulement 300 pièces, Kssmi permet aux marques de mode boutique et aux designers indépendants de lancer des collections de lunettes sur mesure avec une précision de fabrication totale.
+

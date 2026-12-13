@@ -11,7 +11,7 @@ materials:
       - 'Jembatan bolongan kunci lan aksen paku'
       - 'Cocog kanggo koleksi sing ora lekang wektu'
     slug: 'classic-vintage'
-    image: '/media/products/kjs-012-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-012-1.webp'
+    image: '/media/products/ks-6108-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6108-1.webp'
 
   - name: 'Minimalis / Modern'
     subtitle: 'Arah gaya sing resik difokusake ing kesederhanaan lan entheng.'
@@ -20,7 +20,7 @@ materials:
       - 'Engsel tanpa sekrup lan pigura sing tipis banget'
       - 'Cocog kanggo panggunaan saben dina sing sithik profil'
     slug: 'minimalist-modern'
-    image: '/media/products/kao-501-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-501-1.webp'
+    image: '/media/products/ks-6222-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6222-1.webp'
 
   - name: 'Bisnis / Profesional'
     subtitle: 'Arah gaya sing apik dibangun kanggo panggunaan sing resik lan stabil.'
@@ -29,7 +29,7 @@ materials:
       - 'Pilihan setengah pigura utawa tanpa pigura'
       - 'Cocog kanggo panggunaan kantor lan profesional saben dina'
     slug: 'business-professional'
-    image: '/media/products/kto-006-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-006-1.webp'
+    image: '/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-1.webp'
 
   - name: 'Fashion / Avant-Garde'
     subtitle: 'Arah gaya sing kandel difokusake ing pengaruh visual lan ekspresi tren.'
@@ -38,7 +38,7 @@ materials:
       - 'Blokir warna lan potongan ora teratur'
       - 'Cocog kanggo koleksi sing dipimpin fashion'
     slug: 'fashion-avant-garde'
-    image: '/media/products/kso-011-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-011-1.webp'
+    image: '/media/products/ks-6264-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6264-1.webp'
 
   - name: 'Olahraga / Kinerja'
     subtitle: 'Arah gaya sing fungsional dirancang kanggo gerakan lan perlindungan.'
@@ -47,7 +47,7 @@ materials:
       - 'Fitur tahan kejut lan anti slip'
       - 'Cocog kanggo panggunaan aktif lan ing njaba ruangan'
     slug: 'sport-performance'
-    image: '/media/products/kss-044-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-044-1.webp'
+    image: '/media/products/ks-6138-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6138-1.webp'
 
   - name: 'Gedhe / Glamour'
     subtitle: 'Arah gaya pernyataan kanthi jangkoan rai sing kuwat.'
@@ -56,5 +56,5 @@ materials:
       - 'Penyelesaian polish dhuwur lan aksen hiasan'
       - 'Cocog kanggo tampilan fashion sing ekspresif'
     slug: 'oversized-glamour'
-    image: '/media/products/kjs-019-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-019-1.webp'
+    image: '/media/products/ks-6088-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6088-1.webp'
 ---

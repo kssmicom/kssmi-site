@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Individuelle Acetat-Sonnenbrillen"
+slug: "ks-6245-acetate-sunglasses"
+itemNo: "KS-6245"
+date: "2026-05-06"
+colors: "Grau & Glänzendes Havanna & Mattes Havanna & Klar & Schwarz"
+materials: "Premium-Mazzucchelli, JIMEI, JINYU-Acetat & Individualisierung"
+serviceMode: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "51-23-145mm & Individualisierung"
+frameMaterial: "Premium-Acetat-Rahmen und -Bügel"
+lensMaterial: "Widerstandsfähiges Nylon-Glas & Individualisierung"
+designStyle: "Kühn, Herausragend, Modisch, Stilvoll, Beliebt, Trendy, Unisex"
+nosePads: "Integrierte Nasenpads"
+hinge: "3+2 Barrel-Scharniere & Individualisierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+acetateFeature: "Leicht & Langlebig & Lebendig"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-1.webp"
+gallery:
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-2.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-3.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-4.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-5.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-6.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-7.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-8.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-9.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-10.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-11.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-12.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-13.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-14.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-15.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM/ODM-Hersteller dicker Acetat-Sonnenbrillen | KS-6245"
+seoDescription: "Handpolierte Sonnenbrillen aus Mazzucchelli- oder JIMEI-Acetat; wir entwickeln matte oder glänzende Oberflächen für Ihre Marke. 300 Paar/Modell."
+seoKeywords: "Mazzucchelli Acetat Sonnenbrillen, Hersteller von Acetat-Sonnenbrillen mit dickem Rahmen, handpolierte Acetat-Sonnenbrillen OEM, Fabrik für Acetat-Sonnenbrillen nach Maß, Private-Label-Hersteller von Acetat-Sonnenbrillen, Entwicklung matter Acetat-Sonnenbrillen, ODM-Fertigung von Acetat-Brillen"
+---
+
+## Eigenschaften
+
+- **Premium-Material:** Handpolierte Rahmen aus den weltbekannten Acetaten Mazzucchelli, JIMEI, JINYU, die eine außergewöhnliche Haltbarkeit und eine lebendige Farbtiefe bieten.
+- **Langlebige Hardware:** Präzisionsgefertigte 3+2 Barrel-Scharniere sorgen für strukturelle Stabilität und reibungslose, langfristige Leistung.
+- **Hochleistungsoptik:** Schlagfeste Nylon-Gläser bieten überlegene Klarheit und Haltbarkeit für High-End-Modebrillenstandards.
+- **Ergonomisches Design:** Integrierte Nasenpads und eine präzise ausbalancierte Rahmengeometrie (51-23-145 mm), entwickelt für ganztägigen Komfort und eine universelle Passform.
+- **Leichte Stärke:** Hochdichte Acetat-Konstruktion, die eine kühne Ästhetik mit einem leichten Tragegefühl für den mühelosen täglichen Gebrauch verbindet.
+- **Skalierbare Produktion:** Umfassende OEM- und ODM-Anpassungsdienste mit einer Mindestbestellmenge von 300 Stück, zugeschnitten auf Luxusmodehäuser und unabhängige Brillendesigner.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Boutique-Modemmarken
+- Konzept- und Multi-Brand-Stores
+- Luxusmodehäuser
+
+## Übersicht
+
+Die KS-6245 ist aus hochwertigem Mazzucchelli, JIMEI, JINYU-Acetat gefertigt und verbindet ein kühnes Unisex-Design mit lebendiger Farbtiefe. Dieser handpolierte Rahmen dient als vielseitige Basis für Marken, die Wert auf hochdichte Materialien und zeitgenössische Modeästhetik legen.
+
+Die Integration von 3+2 Barrel-Scharnieren und schlagfesten Nylon-Gläsern bietet die strukturelle Integrität und optische Leistung, die von Luxusmarktstandards gefordert werden.
+
+Durch die Unterstützung einer vollständigen OEM- und ODM-Anpassung ab 300 Stück ermöglichen wir es unabhängigen Designern und Premium-Labels, maßgeschneiderte, produktionsreife Brillen an ihre globale Klientel zu liefern.

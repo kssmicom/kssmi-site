@@ -11,7 +11,7 @@ materials:
       - 'يعزز عمق لون المادة ويقاوم تراكم الأوساخ.'
       - 'مثالي لإطارات الأسيتات الكلاسيكية والمجموعات المعدنية الفاخرة.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'غير لامع / مسفوع بالرمل'
     subtitle: 'تشطيب غير عاكس ومصنفر يتم إنشاؤه عن طريق تغيير السطح ميكانيكياً باستخدام جزيئات كاشطة.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'يخفي بصمات الأصابع والخدوش الطفيفة، ويوفر قبضة ملموسة.'
       - 'مثالي للإطارات المعدنية ذات التصميم الصناعي والموديلات الرياضية الحديثة من TR-90 أو الأسيتات.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'مموج / مسحوب'
     subtitle: 'تشطيب ذو ملمس يتميز بخطوط دقيقة أحادية الاتجاه مكشوطة في السطح المعدني.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'يضيف ملمساً ميكانيكياً خاماً ويخفي التآكل اليومي البسيط.'
       - 'مثالي للإطارات المعدنية ذات الطابع الرجولي والتصميمات المعمارية المصنوعة من التيتانيوم.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'قطع ماسي'
     subtitle: 'تقنية تصنيع دقيقة باستخدام الحاسب الآلي تنحت أوجه متعددة الأبعاد عاكسة للضوء في الإطار.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'يخلق تبايناً هيكلياً حاداً دون زيادة الوزن.'
       - 'مثالي لإطارات الأسيتات السميكة والموديلات المصنوعة من التيتانيوم ذات الحافة السميكة.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'تخريش / حافة مسننة'
     subtitle: 'عملية ختم ميكانيكية تطبع أنماط حزوز مستمرة على الحواف المعدنية أو المكونات.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'يضيف قبضة ملموسة وتفاصيل ميكانيكية معقدة.'
       - 'مثالي للإطارات السلكية الكلاسيكية والتفاصيل الفاخرة لأذرع النظارات الشمسية والنهايات.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'طلاء IP / PVD'
     subtitle: 'عملية طلاء بالتفريغ تربط طبقة معدنية متينة ورقيقة للغاية بالإطار.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'يوفر مقاومة قصوى للخدش وحماية من الحساسية.'
       - 'مثالي للإطارات البصرية والشمسية المتوسطة إلى الراقية المصنوعة من التيتانيوم والفولاذ المقاوم للصدأ.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'طلاء ملون'
     subtitle: 'طلاء سائل يُرش على الإطار ويُعالج لإنشاء طبقة ألوان صلبة غير معدنية.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'يسمح بمطابقة ألوان Pantone الدقيقة والتغطية ثنائية اللون.'
       - 'مثالي للإطارات المعدنية العصرية والنظارات الملونة للأطفال.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'مينا / إيبوكسي'
     subtitle: 'راتنج ملون يُحقن في التجاويف المعدنية ويُعالج لتشكيل حشوة صلبة تشبه السيراميك.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'يضيف عمقاً لونياً حيوياً وموضعياً دون طلاء الإطار بالكامل.'
       - 'مثالي للإطارات المعدنية النسائية الفاخرة والحواف المفصلة للنظارات الشمسية الكلاسيكية.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'مطاطي'
     subtitle: 'طلاء بولي يوريثين ناعم الملمس يُطبق على الإطارات أو الأذرع الصلبة.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'يوفر قبضة مقاومة للانزلاق تشبه الجلد ويقاوم العرق.'
       - 'مثالي للنظارات الشمسية الرياضية والإطارات الرياضية المصنوعة من TR-90.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'أنودة'
     subtitle: 'عملية كهروكيميائية تزيد من سمك طبقة الأكسيد الطبيعية للألمنيوم أو التيتانيوم لإنتاج لون بنيوي.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'يلون المعدن دون زيادة وزنه أو تقشره، ومقاوم للغاية للتآكل.'
       - 'مثالي للإطارات الرياضية المصنوعة من سبائك الألمنيوم والمغنيسيوم والنظارات خفيفة الوزن من التيتانيوم بيتا.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'تشطيب عتيق'
     subtitle: 'عملية تشطيب متعددة الخطوات تتضمن الطلاء والتنظيف الانتقائي لمحاكاة المعدن القديم.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'يخلق جمالية كلاسيكية أصيلة مع إغلاق المعدن ضد التآكل الفعلي.'
       - 'مثالي للمجموعات البصرية التراثية وإصدارات الطيارين أو البانتو الكلاسيكية.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'نقش كيميائي'
     subtitle: 'عملية إزالة تعتمد على الحمض تقوم بإذابة أنماط دقيقة وعالية الكثافة مباشرة في السطح المعدني.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'يعيد إنتاج نسيج معقد على مساحات كبيرة بكفاءة أكبر من النقش الميكانيكي.'
       - 'مثالي لجسور المعدن ذات الطابع الكلاسيكي وتفاصيل الأذرع والحواف المزخرفة الفاخرة.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

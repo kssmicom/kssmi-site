@@ -36,7 +36,7 @@ jobs:
       - name: Run Lighthouse
         run: |
           mkdir -p lighthouse-reports
-          for page in home:/ category:/product/acetate-optical-frames/ product:/product/kao-001-acetate-optical-frame/; do
+          for page in home:/ category:/product/acetate-optical-frames/ product:/product/ks-6134-acetate-optical-frame/; do
             name="${page%%:*}"
             path="${page#*:}"
             for preset in mobile desktop; do

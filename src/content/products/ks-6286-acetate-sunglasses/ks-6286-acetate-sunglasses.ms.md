@@ -1,0 +1,75 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Cermin Mata Hitam Asetat Tersuai"
+slug: "ks-6286-acetate-sunglasses"
+itemNo: "KS-6286"
+date: "2026-05-09"
+colors: "Hitam & Syampanya & Kuning"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
+serviceMode: "Pembuatan OEM / ODM – Penyesuaian"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "50-22-145mm & Penyesuaian"
+frameMaterial: "Bingkai dan Tangkai Asetat Premium"
+lensMaterial: "Lensa Nilon Tahan Lasak & Penyesuaian"
+designStyle: "Berani, Mewah, Unik, Fesyen, Bergaya, Unisex"
+nosePads: "Alas Hidung Bersepadu"
+hinge: "Engsel Struktur 3+2 & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+acetateFeature: "Ringan & Tahan Lama & Bertenaga"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-1.webp"
+gallery:
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-2.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-3.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-4.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-5.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-6.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-7.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-8.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-9.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-10.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-11.webp"
+  - "/media/products/ks-6286-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6286-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pengilang OEM cermin mata hitam asetat rata atas tersuai | KS-6286"
+seoDescription: "Cermin mata hitam asetat segi empat rata atas dengan rim atas lurus dan tebal. Bangunkan hadapan yang menonjol daripada asetat pilihan anda dan tetapkan tona kanta; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam tersuai, cermin mata hitam asetat rata atas OEM ODM, kilang cermin mata hitam asetat label peribadi, pengilang cermin mata hitam asetat Mazzucchelli, pembekal cermin mata hitam segi empat rata atas, cermin mata hitam asetat garis kening lurus OEM, kilang cermin mata hitam asetat tersuai"
+---
+
+## Ciri-ciri Teknikal
+
+- **Bahan Premium:** Dibina daripada asetat Mazzucchelli, JIMEI, JINYU berkualiti tinggi untuk memberikan struktur yang ringan dan tahan lama dengan daya tarikan visual yang bertenaga.
+- **Perkakasan Tahan Lama:** Direka dengan engsel struktur 3+2 yang kukuh yang memastikan kelancaran operasi jangka panjang dan kestabilan struktur.
+- **Optik Ketepatan:** Dilengkapi dengan lensa nilon yang tahan lasak yang menawarkan kejelasan yang unggul dan pilihan penyesuaian yang meluas untuk koleksi premium.
+- **Keselesaan Lancar:** Alas hidung bersepadu direka untuk memberikan kesesuaian yang selamat dan ergonomik untuk pemakaian yang berpanjangan sepanjang hari.
+- **Reka Bentuk Universal:** Siluet unisex mewah dan berani yang direka untuk menarik pelbagai demografi moden dan meningkatkan portfolio mewah.
+- **Pengeluaran Boleh Dikalakan:** Keupayaan penyesuaian OEM dan ODM yang komprehensif dengan kuantiti pesanan minimum 300 keping yang boleh diakses, disesuaikan untuk Rumah Fesyen Mewah dan Pereka Cermin Mata Bebas.
+
+## Sesuai Untuk
+
+- Merek Kacamata Premium
+- Pereka Kacamata Bebas
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Runcit Bebas Cukai & Perjalanan
+- Kedai Konsep & Berbilang Jenama
+
+## Gambaran Keseluruhan
+
+Dicipta untuk pasaran mewah yang menuntut kehadiran estetik dan integriti struktur, KS-6286 menggunakan asetat Mazzucchelli, JIMEI, JINYU peringkat teratas untuk mencapai binaan yang bertenaga dan ringan.
+
+Direka dengan engsel struktur 3+2 yang kukuh dan alas hidung bersepadu, bingkai unisex yang berani ini menjamin kelancaran operasi jangka panjang yang luar biasa serta kesesuaian ergonomik yang selamat.
+
+Melalui sokongan OEM dan ODM yang komprehensif dengan kuantiti pesanan minimum 300 keping yang boleh diakses, model serba boleh ini menyediakan rumah fesyen premium dan pereka bebas platform yang ideal untuk mengembangkan koleksi cermin mata tersuai.

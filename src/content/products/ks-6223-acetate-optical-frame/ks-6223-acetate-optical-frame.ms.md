@@ -1,0 +1,71 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Bingkai Optik Asetat Tersuai"
+slug: "ks-6223-acetate-optical-frame"
+itemNo: "KS-6223"
+date: "2026-05-10"
+colors: "Kuning Floral dengan Ungu, Teal Floral dengan Merah Jambu"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
+serviceMode: "Pembuatan OEM / ODM – Penyesuaian"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-140mm & Penyesuaian"
+frameMaterial: "Bingkai dan Temple Asetat Premium"
+lensMaterial: "Lensa Nylon Tebal & Penyesuaian"
+designStyle: "Berani, Unik, Klasik, Bergaya, Trendi, Mewah, Unisex"
+nosePads: "Alas Hidung Bersepadu"
+hinge: "Engsel Struktur Rivet Tong 2+1 & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+acetateFeature: "Ringan & Tahan Lama & Ceria"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-1.webp"
+gallery:
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-2.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-3.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-4.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-5.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-6.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-7.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pengeluar Bingkai Cat-Eye Asetat Mazzucchelli | KS-6223"
+seoDescription: "Bingkai optik cat-eye dengan sudut luar terangkat dan hadapan asetat bercorak. Kembangkan gabungan warna dan dimensi bingkai untuk label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar bingkai cat-eye asetat, pengeluar cermin mata tersuai, bingkai optik cat-eye terangkat, cermin mata asetat jenama sendiri, bingkai asetat Mazzucchelli, bingkai optik OEM ODM, bingkai asetat bercorak"
+---
+
+## Ciri-ciri Utama
+
+- **Bahan Premium:** Dibina daripada asetat Mazzucchelli, JIMEI, JINYU bertaraf dunia, memberikan kedalaman warna yang ceria dan ketahanan jangka panjang yang luar biasa.
+- **Kejuruteraan Canggih:** Memaparkan engsel struktur rivet tong 2+1 yang stabil yang direka untuk kelancaran operasi yang konsisten dan integriti struktur.
+- **Optik Berprestasi Tinggi:** Dilengkapi dengan lensa nylon tebal yang menawarkan kejelasan unggul dan rintangan hentaman dengan pilihan penyesuaian penuh.
+- **Keselesaan Ergonomik:** Direka dengan alas hidung bersepadu untuk memastikan kesesuaian yang selamat dan hipoalergenik untuk pelbagai profil wajah semasa pemakaian berpanjangan.
+- **Penyesuaian Serba Boleh:** Teknik aplikasi logo yang meluas termasuk laser, logam dan setem panas membolehkan penjajaran jenama yang tepat.
+- **Pengeluaran Boleh Skala:** Perkhidmatan OEM dan ODM yang komprehensif dengan MOQ rendah sebanyak 300 unit yang dioptimumkan untuk Jenama Kacamata Premium dan Pereka Kacamata Bebas.
+
+## Sesuai Untuk
+
+- Merek Kacamata Premium
+- Pereka Kacamata Bebas
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Kedai Konsep & Berbilang Jenama
+- Rantai Optik Bergengsi
+
+## Gambaran Keseluruhan
+
+Asetat Mazzucchelli, JIMEI, JINYU bergabung dalam bingkai ini untuk memberikan kedalaman warna yang ceria dan jangka hayat struktur yang dituntut oleh jenama mewah. Siluet unisex yang berani merapatkan reka bentuk klasik dengan estetika moden yang memfokuskan trend.
+
+Engsel struktur rivet tong 2+1 dan alas hidung bersepadu memastikan kelancaran operasi yang konsisten dan kesesuaian yang selamat dan selesa semasa pemakaian berpanjangan.
+
+Menawarkan penyesuaian OEM dan ODM yang komprehensif daripada aplikasi logo tersuai hingga pengeluaran rendah sebanyak 300 unit, model ini membolehkan pereka bebas dan rumah fesyen melancarkan koleksi optik mewah dengan ketepatan dan skala.

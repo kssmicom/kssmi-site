@@ -11,7 +11,7 @@ materials:
       - 'Fonctionne bien en métal ou en acétate'
       - 'Commun dans les designs d''inspiration rétro'
     slug: 'round-eyewear'
-    image: '/media/products/kso-010-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-010-13.webp'
+    image: '/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-13.webp'
 
   - name: 'Lunettes Ovales'
     subtitle: 'Une forme arrondie légèrement plus large que haute.'
@@ -20,7 +20,7 @@ materials:
       - 'Met en valeur de nombreuses formes de visage'
       - 'Souvent utilisé dans les mini montures en métal ou en acétate'
     slug: 'oval-eyewear'
-    image: '/media/products/kas-501-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-501-13.webp'
+    image: '/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-13.webp'
 
   - name: 'Lunettes Carrées'
     subtitle: 'Une forme équilibrée avec un fort contour géométrique.'
@@ -29,7 +29,7 @@ materials:
       - 'Disponible avec des coins nets ou doux'
       - 'Idéal pour les styles modernes et classiques'
     slug: 'square-eyewear'
-    image: '/media/products/kjs-004-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-004-1.webp'
+    image: '/media/products/ks-6153-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6153-1.webp'
 
   - name: 'Lunettes Rectangulaires'
     subtitle: 'Une forme large et plate avec un profil plus profilé.'
@@ -38,7 +38,7 @@ materials:
       - 'Souvent utilisé dans les designs en titane'
       - 'Convient pour un port quotidien épuré'
     slug: 'rectangle-eyewear'
-    image: '/media/products/kas-131-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-131-9.webp'
+    image: '/media/products/ks-6054-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6054-9.webp'
 
   - name: 'Lunettes Hexagonales'
     subtitle: 'Une forme géométrique à six côtés avec une touche moderne.'
@@ -47,7 +47,7 @@ materials:
       - 'Des lignes fortes avec un caractère visuel'
       - 'Fonctionne bien en acétate ou en métal'
     slug: 'hexagonal-eyewear'
-    image: '/media/products/kas-125-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-125-1.webp'
+    image: '/media/products/ks-6174-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6174-1.webp'
 
   - name: 'Lunettes Octogonales'
     subtitle: 'Une forme géométrique à huit côtés avec une touche moderne et raffinée.'
@@ -65,7 +65,7 @@ materials:
       - 'Fort attrait rétro'
       - 'Commun dans les montures optiques et de mode'
     slug: 'panto-eyewear'
-    image: '/media/products/kas-310-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-310-5.webp'
+    image: '/media/products/ks-6011-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6011-5.webp'
 
   - name: 'Lunettes en D'
     subtitle: 'Une forme avec un dessus plat et un bord inférieur arrondi.'
@@ -74,7 +74,7 @@ materials:
       - 'Fonctionne bien dans les montures en acétate plus épaisses'
       - 'Populaire dans les collections rétro et modernes'
     slug: 'd-frame-eyewear'
-    image: '/media/products/kas-309-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-309-1.webp'
+    image: '/media/products/ks-6258-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6258-1.webp'
 
   - name: 'Lunettes Aviateur'
     subtitle: 'Une forme en goutte d''eau avec un double pont.'
@@ -83,7 +83,7 @@ materials:
       - 'Offre une large couverture de verres'
       - 'Convient aux lunettes de soleil et aux styles optiques'
     slug: 'aviator-eyewear'
-    image: '/media/products/kas-344-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-344-1.webp'
+    image: '/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-1.webp'
 
   - name: 'Lunettes Trapèze'
     subtitle: 'Une forme avec un dessus plus large et un bas plus étroit.'
@@ -92,7 +92,7 @@ materials:
       - 'Fort et facile à porter'
       - 'Commun dans les lunettes de soleil en acétate'
     slug: 'wayfarer-eyewear'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-9.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-9.webp'
 
   - name: 'Lunettes Œil de Chat'
     subtitle: 'Une forme avec les coins extérieurs relevés.'
@@ -101,7 +101,7 @@ materials:
       - 'Ajoute un élan visuel au visage'
       - 'Populaire dans les collections avant-gardistes'
     slug: 'cat-eye-eyewear'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-1.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-1.webp'
 
   - name: 'Lunettes Papillon'
     subtitle: 'Une forme surdimensionnée qui s''élargit vers l''extérieur à partir du pont.'
@@ -110,7 +110,7 @@ materials:
       - 'Offre une forte couverture du visage'
       - 'Commun dans les lunettes de soleil pour femmes'
     slug: 'butterfly-eyewear'
-    image: '/media/products/kjs-001-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-001-1.webp'
+    image: '/media/products/ks-6124-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6124-1.webp'
 
   - name: 'Lunettes Browline'
     subtitle: 'Une forme en matériau mixte avec un bord supérieur plus fort.'
@@ -119,7 +119,7 @@ materials:
       - 'Combine différents matériaux'
       - 'Souvent utilisé dans les collections optiques'
     slug: 'browline-eyewear'
-    image: '/media/products/kjs-018-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-018-3.webp'
+    image: '/media/products/ks-6066-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6066-3.webp'
 
   - name: 'Lunettes Enveloppantes'
     subtitle: 'Une forme incurvée qui suit le contour du visage.'
@@ -128,5 +128,5 @@ materials:
       - 'Meilleure couverture latérale'
       - 'Commun dans les lunettes de performance'
     slug: 'wrap-around-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 ---

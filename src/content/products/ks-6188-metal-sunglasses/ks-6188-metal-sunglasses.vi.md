@@ -1,0 +1,81 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát kim loại tùy chỉnh"
+slug: "ks-6188-metal-sunglasses"
+itemNo: "KS-6188"
+date: "2026-04-06"
+colors: "Bạc-Xanh lá & Bạc-Tím & Bạc-Xanh dương & Vàng-Nâu & Vàng-Xám"
+materials: "Kim loại cao cấp"
+serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính bằng kim loại cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Thời trang, Phong cách, Xu hướng, Xa xỉ, Unisex"
+nosePads: "Đệm mũi Silicone"
+hinge: "Bản lề cấu trúc thùng 2+1 & Tùy chỉnh theo yêu cầu"
+electroplating: "Mạ Ion"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-1.webp"
+gallery:
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-2.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-3.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-4.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-6.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-7.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-8.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-9.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-10.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-11.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-12.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-13.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-14.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-15.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-16.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-17.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-18.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-19.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát kim loại vuông bo góc theo yêu cầu | KS-6188"
+seoDescription: "Kính mát kim loại vuông bo góc với cầu kim loại xoắn và tròng kính nylon; mặt trước và lớp mạ ion có thể điều chỉnh theo thương hiệu của bạn. 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát, nhà sản xuất kính mát tùy chỉnh, nhà sản xuất kính mát nhãn hiệu riêng, kính mát kim loại tùy chỉnh, nhà máy kính mát vuông bo góc, sản xuất kính mắt OEM/ODM, nhà sản xuất kính mắt tùy chỉnh"
+---
+
+## Đặc điểm
+- **Kim loại cấp độ hàng không:** Cấu trúc gọng và càng kính bằng kim loại công nghiệp cao cấp mang lại sự siêu bền bỉ nhưng trọng lượng nhẹ cho các bộ sưu tập bán lẻ cao cấp.
+- **Phụ kiện tinh xảo:** Bản lề tích hợp cấu trúc thùng 2+1 được thiết kế cho mục đích sử dụng thường xuyên và độ mượt mà khi vận hành lâu dài.
+- **Quang học hiệu suất cao:** Tròng kính Nylon bền bỉ mang lại khả năng chống va đập tuyệt vời và độ rõ nét quang học, hoàn toàn có thể thích ứng với các yêu cầu riêng biệt của thương hiệu.
+- **Sự thoải mái vượt trội:** Đệm mũi Silicone không gây dị ứng được thiết kế để mang lại sự thoải mái và ổn định suốt cả ngày, giảm thiểu áp lực lên sống mũi.
+- **Tiêu chuẩn quy cách toàn cầu:** Kích thước 52-17-145mm tiêu准 được tối ưu hóa cho sự phù hợp unisex phổ quát, đáp ứng sở thích đa dạng của quốc tế.
+- **Tùy chỉnh linh hoạt:** Quy trình sản xuất OEM & ODM linh hoạt với mức MOQ thấp 300 chiếc được thiết kế cho các **thương hiệu kính mắt cao cấp** và **nhà phân phối thương hiệu riêng**.
+
+## Phù hợp cho
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhà thời trang xa xỉ
+- Chuỗi quang học cao cấp
+- Nhãn thời trang boutique
+
+## Tổng quan
+
+Sự kiên cố công nghiệp kết hợp với vẻ sang trọng đương đại trong mẫu KS-6188, nổi bật với cấu trúc kim loại cao cấp đạt tiêu chuẩn hàng không. Gọng kính siêu bền này cân bằng giữa tính toàn vẹn cấu trúc và trọng lượng nhẹ, trở thành nền tảng cho các bộ sưu tập kính mắt cao cấp.
+
+Sự xuất sắc về kỹ thuật được tích hợp vào từng chi tiết, từ bản lề cấu trúc thùng 2+1 tần số cao đến đệm mũi silicone không gây dị ứng. Những thành phần này, kết hợp với tròng kính nylon chống va đập, mang lại sự vừa vặn nhất quán và sự thoải mái vượt trội cho nhiều nhóm khách hàng quốc tế khác nhau.
+
+Bằng cách duy trì số lượng đặt hàng tối thiểu thấp chỉ 300 chiếc, chúng tôi cung cấp sự linh hoạt hoàn toàn trong tùy chỉnh ODM và OEM để biến thiết kế đa năng này thành một tài sản thương hiệu đặc trưng. Quy mô sản xuất của chúng tôi hỗ trợ các nhãn hiệu cao cấp và các nhà thiết kế độc lập trong việc cung cấp chất lượng tùy chỉnh ở quy mô thương mại.

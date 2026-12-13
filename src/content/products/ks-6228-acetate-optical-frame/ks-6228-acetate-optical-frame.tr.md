@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Asetat Optik Çerçeve"
+slug: "ks-6228-acetate-optical-frame"
+itemNo: "KS-6228"
+date: "2026-05-10"
+colors: "Siyah & Havana & Kırmızı & Yarı Saydam Gri & Kahverengi Çizgili & Neon Yeşil"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
+serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) ( Özelleştirme )"
+moq: "300 çift/model (100 çift/renk)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "50-21-145mm & Özelleştirme"
+frameMaterial: "Premium Asetat Çerçeve ve Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Benzersiz, Klasik, Retro, Şık, Trend, Moda, Lüks, Unisex"
+nosePads: "Entegre Burun Tamponları"
+hinge: "4+3 Barrel Perçin Yapılı Menteşeler & Özelleştirme (5 Barrel & Yaylı Menteşeler)"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+acetateFeature: "Hafif & Dayanıklı & Canlı"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-1.webp"
+gallery:
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-2.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-3.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-4.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-5.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-6.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-7.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-8.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-9.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-10.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-11.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-12.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-13.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-14.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-15.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-16.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-17.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-18.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-19.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Mazzucchelli Yuvarlak Asetat Optik Çerçeve OEM Fabrikası | KS-6228"
+seoDescription: "İnce yuvarlak asetat optik çerçeveler; Mazzucchelli, JIMEI veya JINYU asetatı ile renk paletini ve ölçüleri OEM/ODM kapsamında yeniden çalışın, 300 çift/model."
+seoKeywords: "Mazzucchelli asetat optik çerçeveler, yuvarlak asetat çerçeve üreticisi, özel yuvarlak asetat gözlük çerçeveleri, özel etiket yuvarlak optik çerçeveler, ince asetat gözlük OEM fabrikası, yuvarlak asetat çerçeve tedarikçisi, özel asetat renk paleti"
+---
+
+## Özellikler
+
+- **Premium Malzemeler:** Olağanüstü yapısal bütünlük ve canlı, yüksek parlaklıkta bir estetik sunan yüksek kaliteli Mazzucchelli, JIMEI, JINYU asetat yapısı.
+- **Mühendislik Harikası Donanım:** Uzun süreli operasyonel stabilite ve pürüzsüzlük için hassasiyetle hazırlanmış sağlam 4+3 barrel perçinli menteşe mimarisi.
+- **Optik Mükemmellik:** Çeşitli lens işlemleri için çok yönlü özelleştirme ile üstün darbe direnci ve netlik sağlayan dayanıklı naylon lensler.
+- **Ergonomik Konfor:** Gün boyu kullanım sırasında güvenli ve rahat bir oturuş için sorunsuz bir şekilde entegre edilmiş burun tamponları ve optimize edilmiş çerçeve ağırlığı.
+- **Çok Yönlü Özelleştirme:** Benzersiz marka farklılaşmasına ve pazara özgü stil oluşturmaya olanak tanıyan geniş logo teknikleri ve renk paletleri yelpazesi.
+- **Ölçeklenebilir Üretim:** Bağımsız Gözlük Tasarımcıları ve Butik Moda Markaları için uyarlanmış 300 parçalık stratejik bir MOQ ile tam OEM ve ODM üretim yetenekleri.
+
+## İçin Mükemmel
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Butik Moda Markaları
+- Lüks Moda Evleri
+- Concept ve Çoklu Marka Mağazaları
+
+## Genel Bakış
+
+Miras estetiği ile modern dayanıklılık arasında bir denge kuran KS-6228, yüksek parlaklıkta ve yapısal olarak üstün bir yüzey sunmak için Mazzucchelli, JIMEI, JINYU asetatın premium bir karışımını kullanır.
+
+Hassas mühendislikle üretilmiş 4+3 barrel perçinli menteşeler kesintisiz operasyonel stabilite sağlarken, entegre burun tamponları gün boyu konfor için optimize edilmiş ergonomik bir oturuş sunar.
+
+Çok yönlü 300 parçalık minimum sipariş miktarı ve kapsamlı OEM/ODM desteği ile bu model, bağımsız gözlük tasarımcılarını ve lüks moda evlerini ısmarlama, pazara hazır koleksiyonları hayata geçirmeleri için güçlendirir.

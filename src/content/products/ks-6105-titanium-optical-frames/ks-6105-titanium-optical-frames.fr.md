@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Montures Optiques en Titane Personnalisées"
+slug: "ks-6105-titanium-optical-frames"
+itemNo: "KS-6105"
+date: "2026-04-06"
+colors: "Doré & Argenté & Écaille Argenté & Écaille Doré"
+materials: "Titane Premium"
+serviceMode: "Fabrication sous Contrat & Conception et Fabrication ( Personnalisation )"
+moq: "300 paires/modèle"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-16-148mm & Personnalisation"
+frameMaterial: "Monture et Branches en Titane Premium"
+lensMaterial: "Verres AC & Verres en Nylon Tenace & Personnalisation"
+designStyle: "Élégant, Tendance, Décontracté, Luxe, Unisexe"
+nosePads: "Plaquettes de Nez Monobloc"
+hinge: "Charnières à Structure à 3 Barillets & Personnalisation"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-1.webp"
+gallery:
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-2.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-3.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-4.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-5.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-6.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-7.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-8.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-9.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-10.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-11.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-12.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-13.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-14.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-15.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Usine OEM de montures en titane carrées aux angles arrondis sur mesure | KS-6105"
+seoDescription: "Montures optiques carrées en titane, avec cercle et branche fins, prêtes pour un développement en marque privée de ce modèle ; minimum 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en titane, montures en titane carrées sur mesure, montures optiques en titane marque privée, montures de vue en titane OEM, usine de montures optiques en titane, lunettes de vue carrées en titane, fabricant de lunettes en titane sur mesure"
+---
+
+## Caractéristiques
+- **Titane de Qualité Aérospatiale :** Construction en titane haute résistance offrant une sensation ultra-légère et une durabilité supérieure pour les collections de lunettes haut de gamme.
+- **Ingénierie de Précision :** Charnières professionnelles à 3 barillets offrant une fluidité opérationnelle exceptionnelle et une intégrité structurelle à long terme.
+- **Options de Verres Avancées :** Compatible avec des verres AC haute clarté ou des verres en nylon tenace, répondant à diverses exigences de performance optique.
+- **Confort Accru :** Plaquettes de nez monobloc intégrées conçues pour un ajustement sûr et sans pression pour un port quotidien prolongé.
+- **Personnalisation Professionnelle :** Nombreuses applications de logos, y compris la gravure laser et le relief métallique, pour garantir un positionnement de marque premium.
+- **Fabrication Évolutive :** Capacités de production OEM et ODM complètes avec un MOQ de 300 pièces optimisé pour les marques de lunettes de luxe et les designers indépendants.
+
+## Parfait Pour
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Distributeurs de Marque de Distributeur
+- Maisons de Mode de Luxe
+- Grossistes de Lunettes
+- Marques de Mode Boutique
+
+## Aperçu
+
+Conçu pour le porteur exigeant, le modèle KS-6105 utilise un titane de qualité supérieure pour atteindre un équilibre parfait entre durabilité haute résistance et sensation d'ultra-légèreté. Ce choix de matériau garantit une finition sophistiquée qui résiste aux rigueurs d'une utilisation quotidienne tout en restant confortablement légère.
+
+La précision technique est manifeste dans la structure des charnières à 3 barillets et les plaquettes de nez intégrées, qui travaillent de concert pour offrir un ajustement sûr et une fiabilité mécanique à long terme sur diverses formes de visage.
+
+Soutenue par une quantité minimale de commande de seulement 300 pièces, notre usine propose un service ODM complet, des traitements laser de logo personnalisés aux finitions de matériaux sur mesure, permettant aux designers indépendants de lancer des gammes optiques haut de gamme en toute simplicité.

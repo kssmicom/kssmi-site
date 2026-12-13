@@ -11,7 +11,7 @@ materials:
       - '厚いレンズの端を隠すのに効果的'
       - 'ほとんどのフレーム素材に対応'
     slug: 'full-rim-eyewear'
-    image: '/media/products/kas-010-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-010-1.webp'
+    image: '/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp'
 
   - name: 'ハーフリム'
     subtitle: 'レンズの下部を開放した軽量構造。'
@@ -20,7 +20,7 @@ materials:
       - 'クリアな下方視野の確保'
       - 'ナイロン糸や同様の固定システムを使用'
     slug: 'half-rim-eyewear'
-    image: '/media/products/kjs-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-020-1.webp'
+    image: '/media/products/ks-6202-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6202-1.webp'
 
   - name: 'リムレス'
     subtitle: 'レンズをフレームパーツに直接取り付けるミニマルな構造。'
@@ -29,7 +29,7 @@ materials:
       - '高強度のレンズと正確な穴あけ加工が必要'
       - '目立ちにくい洗練されたデザインに最適'
     slug: 'rimless-eyewear'
-    image: '/media/products/krs-205-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-205-1.webp'
+    image: '/media/products/ks-6273-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6273-1.webp'
 
   - name: 'クリップオン'
     subtitle: '光学フレームにサングラスクリップを取り付け可能な多機能構造。'
@@ -38,7 +38,7 @@ materials:
       - 'マグネット式または噛み合わせ式のクリップ装着'
       - '一本で二役をこなす実用的なアイウェア'
     slug: 'clip-on-eyewear'
-    image: '/media/products/kts-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-020-1.webp'
+    image: '/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp'
 
   - name: '折りたたみ'
     subtitle: '収納や旅行に便利な、折りたためるコンパクトな構造。'
@@ -47,7 +47,7 @@ materials:
       - 'ポケットに収まるコンパクトな収納サイズ'
       - '精密な開閉制御が必要'
     slug: 'folding-eyewear'
-    image: '/media/products/kts-207-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-207-1.webp'
+    image: '/media/products/ks-6057-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6057-1.webp'
 
   - name: 'フリップアップ'
     subtitle: '前部のレンズを跳ね上げることができる二層構造。'
@@ -56,5 +56,5 @@ materials:
       - '上部配置のヒンジメカニズム'
       - 'レトロな雰囲気を持つ機能的なスタイル'
     slug: 'flip-up-eyewear'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-1.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-1.webp'
 ---

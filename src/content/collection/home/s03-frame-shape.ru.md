@@ -11,7 +11,7 @@ materials:
       - 'Хорошо смотрятся в металле или ацетате'
       - 'Часто встречаются в ретро-дизайнах'
     slug: 'round-eyewear'
-    image: '/media/products/kso-010-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-010-13.webp'
+    image: '/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-13.webp'
 
   - name: 'Овальные Очки'
     subtitle: 'Округлая форма оправы, которая немного шире своей высоты.'
@@ -20,7 +20,7 @@ materials:
       - 'Подходят для многих форм лица'
       - 'Часто используются в миниатюрных металлических или ацетатных оправах'
     slug: 'oval-eyewear'
-    image: '/media/products/kas-501-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-501-13.webp'
+    image: '/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-13.webp'
 
   - name: 'Квадратные Очки'
     subtitle: 'Сбалансированная форма оправы с сильным геометрическим контуром.'
@@ -29,7 +29,7 @@ materials:
       - 'Доступны с острыми или закругленными углами'
       - 'Хорошо подходят для современных и классических стилей'
     slug: 'square-eyewear'
-    image: '/media/products/kjs-004-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-004-1.webp'
+    image: '/media/products/ks-6153-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6153-1.webp'
 
   - name: 'Прямоугольные Очки'
     subtitle: 'Широкая, плоская форма оправы с более обтекаемым профилем.'
@@ -38,7 +38,7 @@ materials:
       - 'Часто используются в титановых дизайнах'
       - 'Подходят для аккуратного повседневного ношения'
     slug: 'rectangle-eyewear'
-    image: '/media/products/kas-131-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-131-9.webp'
+    image: '/media/products/ks-6054-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6054-9.webp'
 
   - name: 'Шестиугольные Очки'
     subtitle: 'Шестиугольная геометрическая форма оправы с современным оттенком.'
@@ -47,7 +47,7 @@ materials:
       - 'Четкие линии с визуальным характером'
       - 'Хорошо смотрятся в ацетате или металле'
     slug: 'hexagonal-eyewear'
-    image: '/media/products/kas-125-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-125-1.webp'
+    image: '/media/products/ks-6174-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6174-1.webp'
 
   - name: 'Восьмиугольные Очки'
     subtitle: 'Восьмиугольная геометрическая форма оправы с изысканным современным ощущением.'
@@ -65,7 +65,7 @@ materials:
       - 'Сильная ретро-привлекательность'
       - 'Часто встречаются в оптических и модных оправах'
     slug: 'panto-eyewear'
-    image: '/media/products/kas-310-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-310-5.webp'
+    image: '/media/products/ks-6011-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6011-5.webp'
 
   - name: 'D-образные Очки'
     subtitle: 'Форма оправы с плоским верхом и закругленным нижним краем.'
@@ -74,7 +74,7 @@ materials:
       - 'Хорошо смотрятся в более толстых ацетатных оправах'
       - 'Популярны в ретро и современных коллекциях'
     slug: 'd-frame-eyewear'
-    image: '/media/products/kas-309-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-309-1.webp'
+    image: '/media/products/ks-6258-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6258-1.webp'
 
   - name: 'Очки Авиаторы'
     subtitle: 'Оправа каплевидной формы с двойным мостом.'
@@ -83,7 +83,7 @@ materials:
       - 'Обеспечивают широкое покрытие линз'
       - 'Подходят для солнцезащитных и оптических стилей'
     slug: 'aviator-eyewear'
-    image: '/media/products/kas-344-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-344-1.webp'
+    image: '/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-1.webp'
 
   - name: 'Трапециевидные Очки'
     subtitle: 'Форма оправы с более широким верхом и более узким низом.'
@@ -92,7 +92,7 @@ materials:
       - 'Прочные и удобные в носке'
       - 'Часто встречаются в ацетатных солнцезащитных очках'
     slug: 'wayfarer-eyewear'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-9.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-9.webp'
 
   - name: 'Очки Кошачий Глаз'
     subtitle: 'Форма оправы с приподнятыми внешними углами.'
@@ -101,7 +101,7 @@ materials:
       - 'Визуально приподнимают лицо'
       - 'Популярны в ультрамодных коллекциях'
     slug: 'cat-eye-eyewear'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-1.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-1.webp'
 
   - name: 'Очки Бабочки'
     subtitle: 'Форма оправы оверсайз, которая расширяется наружу от моста.'
@@ -110,7 +110,7 @@ materials:
       - 'Обеспечивают надежное покрытие лица'
       - 'Часто встречаются в женских солнцезащитных очках'
     slug: 'butterfly-eyewear'
-    image: '/media/products/kjs-001-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-001-1.webp'
+    image: '/media/products/ks-6124-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6124-1.webp'
 
   - name: 'Очки Броулайнеры'
     subtitle: 'Форма оправы из смешанных материалов с более массивным верхним ободком.'
@@ -119,7 +119,7 @@ materials:
       - 'Сочетают различные материалы'
       - 'Часто используются в оптических коллекциях'
     slug: 'browline-eyewear'
-    image: '/media/products/kjs-018-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-018-3.webp'
+    image: '/media/products/ks-6066-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6066-3.webp'
 
   - name: 'Облегающие Очки'
     subtitle: 'Изогнутая форма оправы, которая повторяет контуры лица.'
@@ -128,5 +128,5 @@ materials:
       - 'Лучшее боковое покрытие'
       - 'Часто встречаются в функциональных очках'
     slug: 'wrap-around-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 ---

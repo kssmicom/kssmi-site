@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Individuelle Acetat-Sonnenbrillen"
+slug: "ks-6004-acetate-sunglasses"
+itemNo: "KS-6004"
+date: "2026-05-12"
+colors: "Schwarz & Streifen & Havanna & Olive"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetat & Individualisierung"
+serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-145mm & Individualisierung"
+frameMaterial: "Premium Acetat Rahmen und Bügel"
+lensMaterial: "Widerstandsfähige Nylon-Gläser & Individualisierung"
+designStyle: "Klassisch, Retro, Modisch, Stilvoll, Unisex"
+nosePads: "Integrierte Nasenpads"
+hinge: "4+3 Barrel Struktur Scharniere & Individualisierung (5 Barrels & Federscharniere)"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+acetateFeature: "Leicht & Langlebig & Lebendig"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-1.webp"
+gallery:
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-2.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-3.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-4.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-5.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-6.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-7.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-8.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-9.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-10.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-11.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-12.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-13.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-14.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-15.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM-Fabrik für Cat-Eye-Acetat-Sonnenbrillen für Eigenmarken | KS-6004"
+seoDescription: "Cat-Eye-Acetat-Sonnenbrillen mit geschwungenen Außenecken aus Mazzucchelli-Acetat. Retro-Silhouette und Glastönung für Eigenmarken entwickeln; 300 Paar/Modell."
+seoKeywords: "Hersteller von Cat-Eye-Acetat-Sonnenbrillen nach Maß, Cat-Eye-Acetat-Sonnenbrillen OEM ODM, Cat-Eye-Acetat-Sonnenbrillen für Eigenmarken, Fabrik für Mazzucchelli-Acetat-Sonnenbrillen, Lieferant von Cat-Eye-Acetat-Sonnenbrillen, Cat-Eye-Sonnenbrillen mit Nylongläsern OEM, Hersteller von Acetat-Sonnenbrillen nach Maß"
+---
+
+## Eigenschaften
+
+- **Premium-Materialauswahl:** Hochwertige Konstruktion aus Mazzucchelli, JIMEI, JINYU-Acetat, die ein geringes Gewicht bei außergewöhnlicher Langlebigkeit und lebendiger Farbtiefe bietet.
+- **Robuste Hardware:** Präzisionsgefertigte 4+3 Barrel Struktur Scharniere sorgen für langfristige Leichtgängigkeit und eine konsistente Ausrichtung des Rahmens.
+- **Hochleistungsoptik:** Widerstandsfähige Nylon-Gläser bieten überlegene Stoßfestigkeit und optische Klarheit mit vielseitigen Individualisierungs- und Beschichtungsoptionen.
+- **Ergonomischer Komfort:** Integrierte Nasenpads und ein raffiniertes Unisex-Stegdesign sorgen für einen sicheren, hypoallergenen Sitz bei längerem täglichen Tragen.
+- **Maßgeschneidertes Branding:** Umfangreiche Individualisierungsmöglichkeiten wie Lasergravur, Metall-Logo-Einsätze und Heißprägung für eine präzise Markenausrichtung.
+- **Skalierbare Fertigung:** Umfassende OEM- und ODM-Dienstleistungen mit einer flexiblen Mindestbestellmenge von 300 Stück, optimiert für Luxusmodehäuser und unabhängige Brillendesigner.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Boutique-Modemmarken
+- Konzept- und Multi-Brand-Stores
+- Duty-Free- und Reisehandel
+
+## Übersicht
+
+Hochwertiges Mazzucchelli, JIMEI, JINYU-Acetat definieren die strukturelle Eleganz der KS-6004 und sorgen für ein leichtes Tragegefühl und tiefe Farbsättigung. Dieses klassische Unisex-Design verbindet Retro-Ästhetik mit modernen Modeansprüchen.
+
+Ausgestattet mit einem präzisen 4+3 Barrel Scharniersystem und integrierten Nasenpads behält der Rahmen seine Ausrichtung und seinen Komfort im täglichen Gebrauch bei.
+
+Kssmi bietet umfassende OEM/ODM-Dienstleistungen und umfassende Unterstützung bei der Individualisierung ab einer Mindestmenge von 300 Stück an, sodass Luxusmarken ihre einzigartigen Brillenportfolios effizient skalieren können.

@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムカーボンファイバー光学フレーム"
+slug: "ks-6058-carbon-fiber-optical-frame"
+itemNo: "KS-6058"
+date: "2026-04-05"
+colors: "カーボンファイバー & セイロンエボニー & ホワイトオーク & サペリ"
+materials: "プレミアムカーボンファイバーとチタン"
+serviceMode: "受託製造 (OEM) & 設計製造 (ODM) ( カスタマイズ対応 )"
+moq: "200 本/モデル"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "49-21-150mm & カスタマイズ対応"
+frameMaterial: "プレミアムカーボンファイバーフレームとチタンテンプル"
+lensMaterial: "高強度ナイロンレンズ & カスタマイズ対応"
+designStyle: "ユニーク, ファッション, スタイリッシュ, トレンディ, ラグジュアリー, ユニセックス"
+nosePads: "メタルノーズパッド"
+hinge: "2+1 バレル構造ヒンジ & カスタマイズ対応"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+carbonFiberFeature: "軽量 & 極めて高い強度対重量比 & 柔軟性 & 耐久性 & 低刺激性 & 独自の質感"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-1.webp"
+gallery:
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-2.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-3.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-4.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-5.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-6.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-7.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-8.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-9.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-10.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-11.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-12.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-13.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-14.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-15.webp"
+  - "/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "カスタム丸型カーボンファイバー光学フレームメーカー | KS-6058"
+seoDescription: "細いリムにチタンテンプルを組み合わせた丸型カーボンファイバー光学フレーム。ODM開発でオリジナルの柄とフレームのフィット感を設定できます。200本/モデルから。"
+seoKeywords: "カスタム 丸型カーボンファイバー光学フレーム, 丸型カーボンファイバーメガネフレームメーカー, 細リムカーボンファイバーフレーム工場, 丸型光学フレームプライベートブランド, チタンテンプルアイウェアOEM, カーボンファイバー光学フレームサプライヤー, カーボンファイバーアイウェアODM開発"
+---
+
+## 特徴
+- **航空宇宙グレードの素材：** プレミアムカーボンファイバーとチタンの構造により、極めて高い強度対重量比を備えつつ、超軽量なかけ心地を実現。
+- **天然木のアクセント：** セイロンエボニーとホワイトオークの絶妙なディテールで補完された、高品質なカーボンファイバーテクスチャーによるハンドメイド仕上げ。
+- **耐久性に優れたハードウェア：** 長期的な動作の滑らかさと構造的な完全性を維持するよう設計された、安定した2+1バレル構造ヒンジ。
+- **プレミアム光学レンズ：** 優れた透明度を提供する高強度のナイロンレンズ。豊富なカスタムティントおよびコーティングオプションが利用可能です。
+- **人間工学に基づいた快適性：** 専門的なメタルノーズパッドと精密にバランスの取れたフレーム構造により、安定した快適なフィット感を保証。
+- **スケーラブルな生産：** 最小注文数量200個という小ロットから対応可能な、グローバル輸出向けの包括的なOEMおよびODMカスタマイズ機能。
+
+## 最適
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- 高級眼鏡チェーン
+- スポーツ＆カーエクステリアブランド
+
+## 概要
+
+ハイエンドのラグジュアリーセグメント向けに設計されたKS-6058は、航空宇宙グレードのカーボンファイバーと、セイロンエボニーやホワイトオークなどの手作りのウッドアクセントを融合させています。この洗練されたハイブリッド構造は、洗練されたチタン製テンプルと相まって、超軽量でありながら構造的に優れたフレームを実現しています。
+
+精密に設計された2+1バレル構造のヒンジは、長期的な機械的安定性と、洗練された確実なフィット感を保証します。
+
+200個からの柔軟な最小注文数量で包括的なOEMおよびODM開発をサポートするこのモデルは、独立したデザイナーやプレミアムブランドがハイテク素材の革新をオーダーメイドのコレクションに統合することを可能にします。

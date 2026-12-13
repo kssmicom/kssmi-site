@@ -11,7 +11,7 @@ materials:
       - 'Forte impatto visivo'
       - 'Ideale per montature in acetato audaci'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: 'Trasparente / Cristallo'
     subtitle: 'Un colore traslucido chiaro o leggermente colorato con un''elevata trasmissione della luce.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Rivela l''hardware interno'
       - 'Ideale per design minimalisti'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: 'Lattiginoso / Opale'
     subtitle: 'Un colore semi-traslucido con un morbido effetto nuvolato.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Morbido aspetto pastello'
       - 'Ideale per stili femminili e giovanili'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: 'Neon / Fluorescente'
     subtitle: 'Un colore ultra-luminoso ad alta saturazione.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Energico e moderno'
       - 'Ideale per collezioni sportive e giovanili'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: 'Tartarugato / Avana'
     subtitle: 'Un classico mix screziato di toni marroni, neri e ambra.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Caldo e senza tempo'
       - 'Ideale per stili classici e vintage'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: 'Striato / A righe'
     subtitle: 'Un motivo di colore lineare con strisce visibili che attraversano il materiale.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Strutturato e grafico'
       - 'Ideale per stili business e architettonici'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: 'Corno / Legno / Marmo'
     subtitle: 'Una texture ispirata alla natura che imita il corno, il legno o la pietra.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Premium e artigianale'
       - 'Ideale per montature di lusso ed eco-ispirate'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: 'Glitter / Scintillante'
     subtitle: 'Una finitura con scaglie riflettenti o pellicola incorporate nel materiale.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Decorativo e audace'
       - 'Ideale per montature alla moda audaci'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: 'Sfumato / Gradiente'
     subtitle: 'Una transizione cromatica fluida da scuro a chiaro.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Sensazione visiva più leggera'
       - 'Ideale per occhiali da tutti i giorni e oversize'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: 'Bicolore'
     subtitle: 'Una chiara divisione tra due colori contrastanti.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Audace e grafico'
       - 'Ideale per stili retrò e streetwear'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: 'Laminato'
     subtitle: 'Un processo in acetato stratificato che unisce diversi colori insieme.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Forte controllo del colore del marchio'
       - 'Ideale per montature OEM premium'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: 'Color-block'
     subtitle: 'Una montatura realizzata con parti colorate separate.'
     points:
@@ -99,7 +99,7 @@ materials:
       - 'Flessibile combinazione di colori'
       - 'Ideale per linee giovani e modulari'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: 'Lucido vs. Opaco'
     subtitle: 'Un trattamento superficiale che cambia il riflesso e il tocco.'
     points:
@@ -107,7 +107,7 @@ materials:
       - 'Il lucido brilla, l''opaco fa attrito'
       - 'Ideale per stili di lusso o sportivi'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: 'Placcatura Standard'
     subtitle: 'Un rivestimento metallico galvanico su montature in metallo.'
     points:
@@ -115,7 +115,7 @@ materials:
       - 'Aiuta a resistere alla corrosione'
       - 'Ideale per modelli a goccia e in metallo'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Finiture Anticate'
     subtitle: 'Una finitura metallica invecchiata che crea un aspetto vintage.'
     points:
@@ -123,7 +123,7 @@ materials:
       - 'Sensazione di ispirazione storica'
       - 'Ideale per stili in metallo vintage'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: 'Smalto / Resina'
     subtitle: 'Resina colorata riempita in scanalature su parti metalliche.'
     points:
@@ -131,5 +131,5 @@ materials:
       - 'A filo e preciso'
       - 'Ideale per montature in metallo combinate e dettagliate'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

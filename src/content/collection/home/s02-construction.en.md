@@ -11,7 +11,7 @@ materials:
       - Helps conceal thicker lens edges
       - Works with most frame materials
     slug: 'full-rim-eyewear'
-    image: '/media/products/kas-010-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-010-1.webp'
+    image: '/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp'
 
   - name: 'Half-rim Eyewear'
     subtitle: 'A lightweight construction that leaves the lower lens edge open.'
@@ -20,7 +20,7 @@ materials:
       - Clearer lower field of vision
       - Uses nylon cord or similar suspension systems
     slug: 'half-rim-eyewear'
-    image: '/media/products/kjs-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-020-1.webp'
+    image: '/media/products/ks-6202-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6202-1.webp'
 
   - name: 'Rimless Eyewear'
     subtitle: 'A minimalist construction where lenses are mounted directly to the frame hardware.'
@@ -29,7 +29,7 @@ materials:
       - Requires strong lenses and precise drilling
       - Suitable for clean, discreet designs
     slug: 'rimless-eyewear'
-    image: '/media/products/krs-205-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-205-1.webp'
+    image: '/media/products/ks-6273-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6273-1.webp'
 
   - name: 'Clip-on Eyewear'
     subtitle: 'A versatile construction that allows a sun clip to attach to optical frames.'
@@ -38,7 +38,7 @@ materials:
       - Magnetic or aligned clip attachment
       - Practical for dual-use eyewear
     slug: 'clip-on-eyewear'
-    image: '/media/products/kts-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-020-1.webp'
+    image: '/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp'
 
   - name: 'Folding Eyewear'
     subtitle: 'A compact construction that folds down for easy storage and travel.'
@@ -47,7 +47,7 @@ materials:
       - Pocket-friendly storage size
       - Requires precise closure control
     slug: 'folding-eyewear'
-    image: '/media/products/kts-207-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-207-1.webp'
+    image: '/media/products/ks-6057-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6057-1.webp'
 
   - name: 'Flip-up Eyewear'
     subtitle: 'A dual-layer construction with a front lens section that flips upward.'
@@ -56,5 +56,5 @@ materials:
       - Top-mounted hinge mechanism
       - Retro-inspired functional style
     slug: 'flip-up-eyewear'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-1.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-1.webp'
 ---

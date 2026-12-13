@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát Axetat tùy chỉnh"
+slug: "ks-6013-acetate-sunglasses"
+itemNo: "KS-6013"
+date: "2026-05-12"
+colors: "Đen & Đồi mồi & Xám & Nâu & Ô liu"
+materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "46-23-145mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính Axetat cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Độc đáo, Cổ điển, Retro, Thời trang, Phong cách, Unisex"
+nosePads: "Đệm mũi liền khối"
+hinge: "Bản lề cấu trúc 4+3 chấu & Tùy chỉnh theo yêu cầu (Tùy chọn 5 chấu & bản lề lò xo)"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Khắc, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền & Màu sắc rực rỡ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-1.webp"
+gallery:
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-2.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-3.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-4.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-5.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-6.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-7.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-8.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-9.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-10.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-11.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-12.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-13.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-14.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-15.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-16.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-17.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-18.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-19.webp"
+  - "/media/products/ks-6013-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6013-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát axetat vuông hình học theo yêu cầu | KS-6013"
+seoDescription: "Kính mát axetat Mazzucchelli vuông hình học nhỏ gọn với viền trên phẳng. Điều chỉnh độ vừa gọng và màu tròng cho sản xuất OEM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat hình học theo yêu cầu, kính mát axetat nhỏ gọn OEM ODM, kính mát axetat nhãn hiệu riêng, xưởng kính mát axetat Mazzucchelli, nhà cung cấp kính mát vuông viền trên phẳng, kính mát axetat vuông gọn OEM, nhà sản xuất kính mát axetat theo yêu cầu"
+---
+
+## Đặc điểm
+
+- **Chất liệu cao cấp:** Cấu tạo từ axetat Mazzucchelli, JIMEI, JINYU chất lượng cao, mang lại lớp hoàn thiện nhẹ, bền và rực rỡ cho tính thẩm mỹ sang trọng.
+- **Phụ kiện bền bỉ:** Bản lề cấu trúc 4+3 chấu chắc chắn được thiết kế để vận hành trơn tru liên tục, với các tùy chọn nâng cấp lên 5 chấu và bản lề lò xo.
+- **Quang học vượt trội:** Tròng kính nylon chống va đập mang lại độ rõ nét đặc biệt, với khả năng tùy chỉnh rộng rãi cho các màu sắc cụ thể và lớp phủ kỹ thuật.
+- **Thoải mái tích hợp:** Đệm mũi liền khối được đúc chính xác được thiết kế để đảm bảo sự vừa vặn an toàn, cân bằng và vẻ ngoài cao cấp không tì vết.
+- **Kích thước linh hoạt:** Kiểu dáng hình học 46-23-145mm tiêu chuẩn hỗ trợ tùy chỉnh kích thước đầy đủ để phù hợp với các tiêu chuẩn của từng thương hiệu.
+- **Sản xuất linh hoạt:** Khả năng OEM & ODM toàn diện với MOQ 300 cái linh hoạt, được thiết kế riêng cho các Nhà thời trang xa xỉ và Nhà thiết kế kính mắt độc lập.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhà thời trang xa xỉ
+- Nhãn thời trang boutique
+- Cửa hàng khái niệm & đa nhãn
+
+## Tổng quan
+
+Axetat Mazzucchelli, JIMEI, JINYU tạo nên đẳng cấp cho KS-6013, kết hợp màu sắc đa tầng phong phú với gọng kính hình học vượt thời gian được thiết kế cho cả độ bền và tính linh hoạt thẩm mỹ. Lựa chọn chất liệu này đảm bảo lớp hoàn thiện rực rỡ và luôn giữ được độ bóng qua nhiều năm sử dụng.
+
+Bản lề 4+3 chấu được chế tạo chính xác và đệm mũi liền khối mang lại sự chắc chắn về cấu trúc và sự thoải mái cân bằng theo yêu cầu của thị trường kính mắt cao cấp.
+
+Hỗ trợ tùy chỉnh OEM/ODM toàn diện với MOQ 300 cái, mẫu kính này cho phép các nhãn hiệu độc lập và thương hiệu sang trọng hiện thực hóa tầm nhìn của họ thông qua các phụ kiện và lớp hoàn thiện chất liệu chuyên biệt.

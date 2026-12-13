@@ -11,7 +11,7 @@ materials:
       - '메탈 또는 아세테이트 소재에 잘 어울림'
       - '레트로풍 디자인에서 흔히 볼 수 있음'
     slug: 'round-eyewear'
-    image: '/media/products/kso-010-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-010-13.webp'
+    image: '/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-13.webp'
 
   - name: '오벌 안경'
     subtitle: '높이보다 너비가 약간 더 넓은 둥근 프레임 형태입니다。'
@@ -20,7 +20,7 @@ materials:
       - '많은 얼굴형을 돋보이게 함'
       - '미니 메탈 또는 아세테이트 프레임에 자주 사용됨'
     slug: 'oval-eyewear'
-    image: '/media/products/kas-501-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-501-13.webp'
+    image: '/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-13.webp'
 
   - name: '스퀘어 안경'
     subtitle: '강한 기하학적 윤곽을 가진 균형 잡힌 프레임 형태입니다。'
@@ -29,7 +29,7 @@ materials:
       - '날카롭거나 부드러운 모서리 제공 가능'
       - '모던하고 클래식한 스타일에 적합'
     slug: 'square-eyewear'
-    image: '/media/products/kjs-004-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-004-1.webp'
+    image: '/media/products/ks-6153-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6153-1.webp'
 
   - name: '렉탱글 안경'
     subtitle: '더욱 유선형의 프로필을 가진 넓고 납작한 프레임 형태입니다。'
@@ -38,7 +38,7 @@ materials:
       - '티타늄 디자인에 자주 사용됨'
       - '깔끔한 일상 착용에 적합'
     slug: 'rectangle-eyewear'
-    image: '/media/products/kas-131-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-131-9.webp'
+    image: '/media/products/ks-6054-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6054-9.webp'
 
   - name: '헥사곤 안경'
     subtitle: '모던한 엣지가 있는 육각형 기하학적 프레임 형태입니다。'
@@ -47,7 +47,7 @@ materials:
       - '시각적 특징이 있는 강한 선'
       - '아세테이트 또는 메탈에 잘 어울림'
     slug: 'hexagonal-eyewear'
-    image: '/media/products/kas-125-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-125-1.webp'
+    image: '/media/products/ks-6174-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6174-1.webp'
 
   - name: '옥타곤 안경'
     subtitle: '세련되고 모던한 느낌의 팔각형 기하학적 프레임 형태입니다。'
@@ -65,7 +65,7 @@ materials:
       - '강렬한 레트로 매력'
       - '광학 및 패션 프레임에서 흔히 볼 수 있음'
     slug: 'panto-eyewear'
-    image: '/media/products/kas-310-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-310-5.webp'
+    image: '/media/products/ks-6011-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6011-5.webp'
 
   - name: 'D프레임 안경'
     subtitle: '평평한 상단과 둥근 하단 가장자리를 가진 프레임 형태입니다。'
@@ -74,7 +74,7 @@ materials:
       - '두꺼운 아세테이트 프레임에 잘 어울림'
       - '레트로 및 모던 컬렉션에서 인기'
     slug: 'd-frame-eyewear'
-    image: '/media/products/kas-309-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-309-1.webp'
+    image: '/media/products/ks-6258-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6258-1.webp'
 
   - name: '에비에이터 안경'
     subtitle: '더블 브릿지가 있는 티어드롭 모양의 프레임입니다。'
@@ -83,7 +83,7 @@ materials:
       - '넓은 렌즈 커버리지 제공'
       - '선글라스 및 광학 스타일에 적합'
     slug: 'aviator-eyewear'
-    image: '/media/products/kas-344-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-344-1.webp'
+    image: '/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-1.webp'
 
   - name: '웰링턴 안경'
     subtitle: '상단이 더 넓고 하단이 좁은 프레임 형태입니다。'
@@ -92,7 +92,7 @@ materials:
       - '튼튼하고 착용하기 쉬움'
       - '아세테이트 선글라스에서 흔히 볼 수 있음'
     slug: 'wayfarer-eyewear'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-9.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-9.webp'
 
   - name: '캣아이 안경'
     subtitle: '바깥쪽 모서리가 올라간 프레임 형태입니다。'
@@ -101,7 +101,7 @@ materials:
       - '얼굴에 시각적 리프트 효과 추가'
       - '트렌디한 패션 컬렉션에서 인기'
     slug: 'cat-eye-eyewear'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-1.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-1.webp'
 
   - name: '버터플라이 안경'
     subtitle: '브릿지에서 바깥쪽으로 넓어지는 오버사이즈 프레임 형태입니다。'
@@ -110,7 +110,7 @@ materials:
       - '강력한 얼굴 커버리지 제공'
       - '여성용 선글라스에서 흔히 볼 수 있음'
     slug: 'butterfly-eyewear'
-    image: '/media/products/kjs-001-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-001-1.webp'
+    image: '/media/products/ks-6124-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6124-1.webp'
 
   - name: '하프림 안경'
     subtitle: '더 강한 상단 림을 가진 혼합 소재 프레임 형태입니다。'
@@ -119,7 +119,7 @@ materials:
       - '다양한 소재 결합'
       - '광학 컬렉션에 자주 사용됨'
     slug: 'browline-eyewear'
-    image: '/media/products/kjs-018-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-018-3.webp'
+    image: '/media/products/ks-6066-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6066-3.webp'
 
   - name: '랩어라운드 안경'
     subtitle: '얼굴의 윤곽을 따르는 곡선형 프레임 형태입니다。'
@@ -128,5 +128,5 @@ materials:
       - '더 나은 측면 커버리지'
       - '퍼포먼스 안경에서 흔히 볼 수 있음'
     slug: 'wrap-around-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 ---

@@ -92,11 +92,20 @@ if (preg_match('#^/([a-z]{2})(/.*)$#D', $requestPath, $legacyMatch) === 1
 // Each pair shipped one photo set for a single frame; the later page was the
 // duplicate and has been removed, so its URL keeps working through a 301 and
 // the ranking signals consolidate on the surviving product.
-$retiredProducts = [
-    '/product/kts-211-titanium-sunglasses/' => '/product/krs-211-rimless-sunglasses/',
-    '/product/kmo-232-metal-optical-frames/' => '/product/kmo-227-metal-optical-frames/',
-    '/product/kmo-233-metal-optical-frames/' => '/product/kmo-228-metal-optical-frames/',
-];
+$retiredProducts = require __DIR__ . '/api/product-aliases.php';
+// Reuse the exact product map for original images, derivatives and posters.
+if (preg_match('#^/media/products/((k[a-z]{2}-[0-9]{3}s?)-[a-z0-9-]+)/([a-z0-9-]+\.webp)$#D', $requestPath, $mediaMatch)) {
+    $targetProduct = $retiredProducts['/product/' . $mediaMatch[1] . '/'] ?? '';
+    if (preg_match('#^/product/((ks-[0-9]+)-[a-z0-9-]+)/$#D', $targetProduct, $newMedia)) {
+        $name = str_replace($mediaMatch[2], $newMedia[2], $mediaMatch[3], $replacements);
+        $targetImage = '/media/products/' . $newMedia[1] . '/' . $name;
+        if ($replacements === 1 && is_file(__DIR__ . $targetImage)) {
+            $query = (string)(parse_url($uri, PHP_URL_QUERY) ?? '');
+            header('Location: ' . $targetImage . ($query !== '' ? '?' . $query : ''), true, 301);
+            exit;
+        }
+    }
+}
 $legacyTarget = null;
 if (preg_match('#^/eyewear/([a-z0-9-]+)/?$#D', $legacyRest, $legacyMatch) === 1
     && in_array($legacyMatch[1], $legacyCategories, true)) {
@@ -111,7 +120,8 @@ if (preg_match('#^/eyewear/([a-z0-9-]+)/?$#D', $legacyRest, $legacyMatch) === 1
         . $retiredProducts[rtrim($legacyRest, '/') . '/'];
 }
 if ($legacyTarget !== null) {
-    header('Location: ' . $legacyTarget, true, 301);
+    $query = (string)(parse_url($uri, PHP_URL_QUERY) ?? '');
+    header('Location: ' . $legacyTarget . ($query !== '' ? '?' . $query : ''), true, 301);
     header('Cache-Control: public, max-age=3600');
     exit;
 }

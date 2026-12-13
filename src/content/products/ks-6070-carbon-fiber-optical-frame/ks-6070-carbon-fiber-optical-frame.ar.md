@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "إطار بصري مخصص من ألياف الكربون"
+slug: "ks-6070-carbon-fiber-optical-frame"
+itemNo: "KS-6070"
+date: "2026-04-05"
+colors: "خشب ذهبي وألياف كربون خضراء منسوجة مضلعة وألياف كربون رمادية داكنة مطفية منسوجة سادة وألياف كربون فضية مطفية خشبية منسوجة سادة"
+materials: "ألياف كربون فاخرة وتيتانيوم"
+serviceMode: "تصنيع بالتفويض & تصميم وتصنيع ( خدمة مخصصة )"
+moq: "200 زوج/نموذج"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "49-21-140 مم & خدمة مخصصة"
+frameMaterial: "إطار من ألياف الكربون الفاخرة وذراع من التيتانيوم"
+lensMaterial: "عدسة نايلون متينة & خدمة مخصصة"
+designStyle: "كلاسيكي، موضة، أنيق، عصري، فاخر، للجنسين"
+nosePads: "وسائد أنف مطاطية"
+hinge: "مفصلات بهيكل برميلي 2+1 & خدمة مخصصة"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+carbonFiberFeature: "خفة الوزن & نسبة قوة إلى وزن عالية & مرونة & متانة & لا يسبب الحساسية & ملمس فريد"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-1.webp"
+gallery:
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-2.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-3.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-4.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-5.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-6.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-7.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-8.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-9.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-10.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-11.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-12.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-13.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-14.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-15.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-16.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-17.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-18.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-19.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع إطارات نظارات طبية دائرية رفيعة من الكربون OEM | KS-6070"
+seoDescription: "إطارات نظارات طبية دائرية رفيعة من ألياف الكربون مع أذرع من التيتانيوم. يتيح تعديل الحافة والتشطيب بنظام ODM التصنيع بعلامة خاصة؛ الحد الأدنى 200 زوج/نموذج."
+seoKeywords: "إطارات دائرية رفيعة من ألياف الكربون, مصنع إطارات طبية من ألياف الكربون, إطارات رفيعة مخصصة, إطارات طبية بعلامة خاصة, تطوير ODM لنظارات الكربون, مصنع OEM لإطارات النظارات, إطارات كربون بأذرع تيتانيوم"
+---
+
+## الميزات
+
+- **مواد من درجة الطيران:** واجهة من ألياف الكربون عالية القوة وأذرع من التيتانيوم الفاخر توفر إحساساً بخفة الوزن الفائقة مع نسبة قوة إلى وزن استثنائية.
+- **جماليات فريدة:** مكونات من ألياف الكربون المعالجة بآلات CNC تتميز بنسيج متميز ومتانة استثنائية على المدى الطويل.
+- **قطع صلبة متينة:** مفصلات ثابتة بهيكل برميلي 2+1 مصممة لسلاسة تشغيل ثابتة طوال دورة حياة المنتج.
+- **بصريات فاخرة:** عدسات نايلون متينة مع خيارات تلوين وطلاء مخصصة واسعة متاحة للحلول البصرية الراقية.
+- **راحة طوال اليوم:** وسائد أنف مطاطية مضادة للحساسية مصممة لملاءمة آمنة ومريحة وارتداء يومي خفيف الوزن بشكل لا يصدق.
+- **إنتاج قابل للتوسع:** قدرات تخصيص كاملة كـ OEM و ODM مع حد أدنى منخفض للطلب يبلغ 200 قطعة للتصدير العالمي بنظام B2B.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- بيوت أزياء فاخرة
+- علامات رياضية وأسلوب حياة السيارات
+- سلاسل بصرية راقية
+
+## نظرة عامة
+
+من خلال الجمع بين ألياف الكربون المستخدمة في صناعة الطيران والتيتانيوم الفاخر، يوفر طراز KS-6070 توازناً متطوراً بين القوة عالية الأداء والجماليات الرفيعة. يعد هذا الطراز قمة في هندسة المواد، وهو مصمم لعلامات النظارات التجارية التي تعطي الأولوية للتفوق التقني والفخامة خفيفة الوزن.
+
+تضمن دقة التصنيع باستخدام الحاسب الآلي (CNC) ونظام المفصلات البرميلية المستقر 2+1 جودة تصنيع متسقة وسلاسة في التشغيل على المدى الطويل.
+
+بفضل نطاق ODM الكامل والحد الأدنى المنخفض للطلب البالغ 200 قطعة، يُمكّن هذا الإطار المصممين المستقلين ودور الأزياء الفاخرة من تطوير مجموعات مخصصة لعلاماتهم التجارية الخاصة.

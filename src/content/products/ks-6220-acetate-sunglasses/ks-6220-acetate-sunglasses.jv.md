@@ -1,0 +1,68 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kacamata Hitam Asetat Mewah Kustom"
+slug: "ks-6220-acetate-sunglasses"
+itemNo: "KS-6220"
+date: "2026-05-10"
+colors: "Bulus karo Ijo, Ireng karo Ireng-Kuning, Bulus Ireng karo Ijo, Ireng"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, luxury-eyewear, luxury-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "47-22-140mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nylon Kuat & Kustomisasi"
+designStyle: "Mewah, Gaya, Trendi, Unisex"
+nosePads: "Bantalan Irung Integrasi"
+hinge: "Engsel Struktur 2+1 Barrel & Kustomisasi (5 Barrel & Engsel Pegas kasedhiya)"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Werna Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6220-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6220-1.webp"
+gallery:
+  - "/media/products/ks-6220-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6220-2.webp"
+  - "/media/products/ks-6220-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6220-3.webp"
+  - "/media/products/ks-6220-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6220-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen Kacamata Hitam Bunder Asetat Label Pribadi | KS-6220"
+seoDescription: "Kacamata hitam bunder motif bulus saka asetat Mazzucchelli kanggo lini label pribadi: pesen ngarep bunder nganggo warna asetat lan warna lensa sampeyan. 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat Mazzucchelli, kacamata hitam bunder asetat OEM, pabrik kacamata hitam bunder label pribadi, supplier kacamata hitam motif bulus asetat, kacamata hitam bunder asetat pesenan ODM, pangembangan kacamata hitam bunder OEM, produksi kacamata hitam bunder"
+---
+
+
+## Fitur
+
+- **Bahan Premium :** Konstruksi asetat Mazzucchelli, JIMEI, JINYU kelas dhuwur sing nyedyakake finish sing entheng, awet, lan werna sing padhang kanggo estetika mewah.
+- **Integritas Struktural :** Frame lan gagang asetat premium yang digawe kanthi presisi njamin bentuk sing awet lan ketahanan jangka panjang.
+- **Hardware Awet :** Engsel struktur 2+1 barrel sing stabil dirancang kanggo kelancaran operasional sing konsisten, kanthi upgrade 5-barrel lan engsel pegas sing kasedhiya.
+- **Optik Unggul :** Lensa nylon sing kuat nyedyakake kejelasan sing apik lan resistensi dampak kanthi pilihan pewarnaan kustom sing akeh.
+- **Desain Ergonomis :** Bantalan irung integrasi dirancang kanggo pas sing rapi lan kenyamanan sing luwih apik nalika digunakake suwe.
+- **Produksi Skalabel :** Kapasitas kustomisasi OEM lan ODM lengkap kanthi MOQ 300 pcs sing murah sing dirancang kanggo Rumah Mode Mewah lan Pendesain Kacamata Independen.
+
+## Cocok kanggo
+
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Group Store Departemen
+- Ritel Bebas Bea & Perjalanan
+
+## Ringkesan
+
+Nggunakake asetat Mazzucchelli, JIMEI, JINYU kelas dhuwur, model iki nyedyakake finish sing padhang lan entheng sing dirancang kanggo pasar premium.
+
+Engsel 2+1 barrel sing dirancang kanthi presisi lan bantalan irung integrasi nyedyakake gabungan stabilitas struktural lan kenyamanan sedina muput sing rapi.
+
+Ndhukung kustomisasi OEM lan ODM lengkap ing MOQ 300 pcs, Kssmi ngidini rumah mode mewah lan desainer butik kanggo miwiti koleksi khusus kanthi standar produksi kelas donya.

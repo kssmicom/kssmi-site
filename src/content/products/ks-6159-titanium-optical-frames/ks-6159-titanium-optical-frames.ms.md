@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Bingkai Optik Titanium Tersuai"
+slug: "ks-6159-titanium-optical-frames"
+itemNo: "KS-6159"
+date: "2026-05-02"
+colors: "Emas Merah & Emas Jingga & Perak Merah & Perak Putih"
+materials: "Titanium Premium"
+serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "55-19-140mm & Penyesuaian"
+frameMaterial: "Bingkai Titanium Premium"
+lensMaterial: "Lensa AC & Lensa Nylon Teguh & Penyesuaian"
+designStyle: "Bergaya, Trendi, Kasual, Klasik, Mewah, Unisex"
+nosePads: "Alas Hidung Bersepadu"
+hinge: "Engsel Struktur Tong 4+3 & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-1.webp"
+gallery:
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-2.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-3.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-4.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-5.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-6.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-7.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-8.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-9.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-10.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-11.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-12.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-13.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-14.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-15.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pengeluar Bingkai Optik Bulat Titanium Tersuai OEM | KS-6159"
+seoDescription: "Bingkai optik bulat titanium dengan hadapan nipis; perhalusi profil hadapan, keselesaan dan warna untuk pengeluaran jenama sendiri; minimum 300 pasang/model."
+seoKeywords: "bingkai optik bulat titanium, pengeluar bingkai optik titanium tersuai, bingkai optik titanium jenama sendiri, pembekal bingkai titanium nipis, pembangunan bingkai optik OEM ODM, pengeluar cermin mata tersuai, kilang bingkai optik sepenuhnya titanium"
+---
+
+## Ciri-ciri Utama
+- **Bahan Gred Aeroangkasa:** Bingkai titanium premium menawarkan rasa ultra-ringan dengan nisbah kekuatan-ke-berat yang melampau untuk ketahanan jangka panjang.
+- **Perkakasan Unggul:** Engsel struktur tong 4+3 profesional direka untuk kelancaran operasi yang konsisten dan kestabilan bingkai maksimum.
+- **Optik Termaju:** Pilihan lensa AC dan nylon teguh berprestasi tinggi dengan keupayaan pewarnaan dan salutan tersuai yang meluas tersedia.
+- **Keselesaan Ergonomik:** Alas hidung bersepadu direka untuk kesesuaian yang selamat, hipoalergenik dan keselesaan pemakaian sepanjang hari.
+- **Kejuruteraan Ketepatan:** Pembinaan toleransi tinggi memastikan penjajaran tepat dan kemasan mewah yang memenuhi piawaian peruncit optik mewah.
+- **Pengeluaran Boleh Skala:** Keupayaan penyesuaian OEM & ODM penuh dengan kuantiti pesanan minimum rendah sebanyak 300 unit yang disesuaikan untuk Jenama Cermin Mata Premium dan Rumah Fesyen Mewah.
+
+## Sesuai Untuk
+- Merek Kacamata Premium
+- Pereka Kacamata Bebas
+- Pengedar Label Peribadi
+- Rantai Optik Bergengsi
+- Rumah Fesyen Mewah
+- Jenama Gaya Hidup Sukan & Automotif
+
+## Gambaran Keseluruhan
+
+Dihasilkan dengan ketepatan daripada titanium premium, bingkai unisex ini memberikan nisbah kekuatan-ke-berat yang luar biasa yang mentakrifkan pemakaian optik mewah berprestasi tinggi. Komposisi gred aeroangkasanya memastikan integriti struktur yang berkekalan sambil mengekalkan rasa ringan seperti bulu untuk pemakainya.
+
+Senibina ini mempunyai alas hidung bersepadu dan sistem engsel tong 4+3, direka untuk kelancaran mekanikal dan keselesaan berterusan merentasi pelbagai bentuk muka.
+
+Menyokong penyesuaian OEM dan ODM yang meluas dengan kuantiti pesanan minimum rendah sebanyak 300 unit, model ini membolehkan rumah fesyen mewah dan pereka cermin mata butik untuk mengintegrasikan kemasan tersuai ke dalam koleksi utama mereka.

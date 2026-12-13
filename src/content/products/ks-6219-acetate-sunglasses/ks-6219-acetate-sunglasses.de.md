@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Individuelle Acetat-Sonnenbrille"
+slug: "ks-6219-acetate-sunglasses"
+itemNo: "KS-6219"
+date: "2026-05-07"
+colors: "Schwarz & Transparent & Schildpatt & Olive"
+materials: "Premium-Mazzucchelli, JIMEI, JINYU-Acetat & Individualisierung"
+serviceMode: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-23-150mm & Individualisierung"
+frameMaterial: "Premium-Acetat-Rahmen und -Bügel"
+lensMaterial: "Widerstandsfähige Nylon-Gläser & Individualisierung"
+designStyle: "Kühn, Vintage, Mode, Stilvoll, Trendy, Unisex"
+nosePads: "Integrierte Nasenpads"
+hinge: "3+2 Barrel-Struktur-Scharniere & Individualisierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+acetateFeature: "Leicht & Langlebig & Lebendig"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-1.webp"
+gallery:
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-2.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-3.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-4.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-5.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-6.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-7.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-8.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-9.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-10.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-11.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-12.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-13.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-14.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-15.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-16.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-17.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-18.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-19.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM/ODM-Fabrik für runde Acetat-Sonnenbrillen nach Maß | KS-6219"
+seoDescription: "Runde Sonnenbrillen aus Mazzucchelli-Acetat mit dickem Rahmen und ausgestellten Außenecken; individuelle Nylon-Glaseinfärbung für Private Label, 300 Paar/Modell."
+seoKeywords: "Mazzucchelli-Acetat Sonnenbrillen Hersteller, runde Acetat-Sonnenbrillen OEM, runde Acetat Sonnenbrillen Private Label, Sonnenbrillen mit Nylongläsern in individuell abgestimmter Tönung, OEM Sonnenbrillen Fabrik, Acetat Brillen mit dickem Rahmen Lieferant, individuelle Acetat Sonnenbrillen Hersteller"
+---
+
+## Eigenschaften
+
+- **Premium-Material:** Hergestellt aus weltklasse Mazzucchelli, JIMEI, JINYU-Acetat, das außergewöhnliche Haltbarkeit und eine tiefe, lebendige Farbtiefe bietet.
+- **Robuste Hardware:** Ausgestattet mit 3+2 Barrel-Scharnieren, die für langfristige Laufruhe und strukturelle Stabilität präzisionsgefertigt sind.
+- **Hochschlagfeste Optik:** Verfügt über widerstandsfähige Nylon-Gläser, die überlegene Klarheit und Schlagfestigkeit bieten, mit umfangreichen Optionen für kundenspezifische Beschichtungen.
+- **Nahtloser Komfort:** Entworfen mit integrierten Nasenpads, die eine schlanke, minimalistische Ästhetik bieten und gleichzeitig einen stabilen und bequemen Sitz gewährleisten.
+- **Vielseitige Passform:** Fachmännisch ausbalancierte Proportionen von 49-23-150 mm und ein kühner Unisex-Designstil, der für verschiedene globale Märkte geeignet ist.
+- **Skalierbare Produktion:** Umfassende OEM- und ODM-Dienstleistungen mit einem niedrigen MOQ von 300 Stück, zugeschnitten auf Luxusmodehäuser und unabhängige Brillendesigner.
+
+## Perfekt Für
+
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Luxusmodehäuser
+- Boutique-Modemmarken
+- Konzept- und Multi-Brand-Stores
+
+## Überblick
+
+Die aus weltklasse Mazzucchelli, JIMEI, JINYU-Acetat gefertigte KS-6219 verkörpert eine kühne, Vintage-inspirierte Ästhetik, die mit zeitgenössischen Modetrends harmoniert. Die tiefe, lebendige Farbtiefe des Materials und die hochtransparenten Oberflächen bieten eine anspruchsvolle Grundlage für Premium-Brillenkollektionen.
+
+Integrierte Nasenpads und präzisionsgefertigte 3+2 Barrel-Scharniere sorgen für eine nahtlose Passform und dauerhafte strukturelle Stabilität, wobei eine robuste Leistung mit einer leichten Unisex-Silhouette in Einklang gebracht wird.
+
+Dieses Modell ist über umfassende OEM- und ODM-Dienstleistungen mit einem flexiblen MOQ von 300 Stück erhältlich und bietet umfangreichen Raum für maßgeschneidertes Branding und kundenspezifische Glasbeschichtungen, was es Luxusmodehäusern und Boutique-Labels ermöglicht, ihre Eigenmarkenangebote zu skalieren.

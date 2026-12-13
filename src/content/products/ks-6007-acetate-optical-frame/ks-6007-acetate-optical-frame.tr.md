@@ -1,0 +1,71 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Asetat Optik Çerçeve"
+slug: "ks-6007-acetate-optical-frame"
+itemNo: "KS-6007"
+date: "2026-05-10"
+colors: "Siyah, Mavi"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
+serviceMode: "OEM / ODM Üretim – Özelleştirme"
+moq: "300 çift/model (her renk için 100 çift)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "53-18-145mm & Özelleştirme"
+frameMaterial: "Premium Asetat Çerçeve ve Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Retro, Klasik, Moda, Şık, Trend, Lüks, Unisex"
+nosePads: "Entegre Burun Tamponları"
+hinge: "3+2 Namlu Perçin Yapısı Menteşeler & Özelleştirme (5 Namlu & Yaylı Menteşe)"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+acetateFeature: "Hafif, Dayanıklı & Canlı"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-1.webp"
+gallery:
+  - "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-2.webp"
+  - "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-3.webp"
+  - "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-4.webp"
+  - "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-5.webp"
+  - "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-6.webp"
+  - "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-7.webp"
+  - "/media/products/ks-6007-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6007-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Dikdörtgen asetat optik çerçeve OEM üreticisi | KS-6007"
+seoDescription: "Düz üst çizgili dikdörtgen Mazzucchelli asetat optik çerçeveler. Siyah ve mavi renk seçeneklerini ve çerçeve genişliğini OEM/ODM kapsamında uyarlayın; 300 çift/model."
+seoKeywords: "dikdörtgen asetat optik çerçeveler, Mazzucchelli asetat çerçeve tedarikçisi, özel üretim dikdörtgen çerçeve üreticisi, özel etiket asetat çerçeve ODM, siyah ve mavi asetat çerçeveler, asetat optik çerçeve fabrikası, dikdörtgen çerçeve geliştirme"
+---
+
+## Özellikler
+
+- **Premium Malzeme:** Hafif ve olağanüstü dayanıklı bir yapı sunan, canlı ve uzun ömürlü renk derinliğine sahip birinci sınıf Mazzucchelli, JIMEI, JINYU asetattan titizlikle üretilmiştir.
+- **Gelişmiş Donanım:** Özel yaylı menteşe seçenekleriyle dengeli ve pürüzsüz sap hareketi sağlayan yüksek güvenilirlikli 3+2 namlu perçin menteşe yapısı.
+- **Dayanıklı Optikler:** Tamamen isteğe göre uyarlanabilir kaplama seçenekleriyle mükemmel netlik ve darbe direnci sağlayan yüksek dayanıklılığa sahip naylon lensler.
+- **Entegre Konfor:** Dengeli ve kaymayan bir uyum sunmak için özel 53-18-145mm geometrisiyle birleştirilmiş kusursuz bir şekilde entegre edilmiş burun tamponları.
+- **Özel Markalama:** Hassas lazer markalama, sıcak baskı ve metal logo detayları da dahil olmak üzere geniş kapsamlı özel etiket kişiselleştirme seçenekleri.
+- **Ölçeklenebilir Üretim:** Esnek OEM ve ODM üretim desteği ile model başına 300 adetlik düşük minimum sipariş miktarı (MOQ) ile Premium Gözlük Markaları ve Bağımsız Gözlük Tasarımcıları için özel olarak uyarlanmıştır.
+
+## İçin Mükemmel
+
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Lüks Moda Evleri
+- Butik Moda Markaları
+- Concept ve Çoklu Marka Mağazaları
+
+## Genel Bakış
+
+Zengin malzeme derinliğiyle öne çıkan KS-6007, el yapımı Mazzucchelli, JIMEI, JINYU asetatı, premium ürün portföyleri için tasarlanmış klasik uniseks bir silüetle bir araya getiriyor.
+
+Bu model, pürüzsüz yapısal hizalamayı ve kalıcı konforu bir arada sunan sağlam 3+2 namlu perçin menteşeleri ve şekillendirilmiş entegre burun tamponlarını bünyesinde barındırır.
+
+İsteğe özel üretim seçenekleri, lüks markaların sadece 300 adetlik düşük bir minimum sipariş gereksinimiyle marka logolarını, lensleri ve menteşe yapılarını özelleştirmelerine olanak tanır.

@@ -11,7 +11,7 @@ materials:
       - '有助于隐藏较厚的镜片边缘'
       - '适用于大多数镜架材质'
     slug: 'full-rim-eyewear'
-    image: '/media/products/kas-010-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-010-1.webp'
+    image: '/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp'
 
   - name: '半框'
     subtitle: '一种底部镜片边缘开放的轻量化结构。'
@@ -20,7 +20,7 @@ materials:
       - '视野下半部分更清晰'
       - '采用尼龙丝或类似悬挂系统'
     slug: 'half-rim-eyewear'
-    image: '/media/products/kjs-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-020-1.webp'
+    image: '/media/products/ks-6202-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6202-1.webp'
 
   - name: '无框'
     subtitle: '一种极简结构，镜片直接安装在镜架五金件上。'
@@ -29,7 +29,7 @@ materials:
       - '需要高强度镜片及精密打孔'
       - '适合干净、低调的设计'
     slug: 'rimless-eyewear'
-    image: '/media/products/krs-205-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-205-1.webp'
+    image: '/media/products/ks-6273-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6273-1.webp'
 
   - name: '磁吸/套镜'
     subtitle: '一种允许太阳镜夹片吸附在光学镜架上的多功能结构。'
@@ -38,7 +38,7 @@ materials:
       - '磁吸或对齐卡扣设计'
       - '适用于两用眼镜的实用选择'
     slug: 'clip-on-eyewear'
-    image: '/media/products/kts-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-020-1.webp'
+    image: '/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp'
 
   - name: '折叠'
     subtitle: '一种可折叠以便于收纳和旅行的紧凑型结构。'
@@ -47,7 +47,7 @@ materials:
       - '适合口袋携带的收纳尺寸'
       - '需要极其精准的闭合控制'
     slug: 'folding-eyewear'
-    image: '/media/products/kts-207-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-207-1.webp'
+    image: '/media/products/ks-6057-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6057-1.webp'
 
   - name: '上翻'
     subtitle: '一种双层结构，前部镜片可向上翻转。'
@@ -56,5 +56,5 @@ materials:
       - '顶部铰链机械设计'
       - '复古风格与功能性的结合'
     slug: 'flip-up-eyewear'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-1.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-1.webp'
 ---

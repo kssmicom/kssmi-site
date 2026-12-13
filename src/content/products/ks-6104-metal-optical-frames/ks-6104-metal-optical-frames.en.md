@@ -1,0 +1,71 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Metal Optical Frame"
+slug: "ks-6104-metal-optical-frames"
+itemNo: "KS-6104"
+date: "2026-05-01"
+colors: "Black with Glossy Gold, Tortoise with Glossy Gold"
+materials: "Premium Acetate and Metal"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-19-140mm & Customization"
+frameMaterial: "Premium Acetate Frame and Metal Temple"
+lensMaterial: "AC, TAC, Tenacious Nylon Lens & Customization"
+designStyle: "Unique, Classic, Trendy, Fashion, Stylish, Luxury, Unisex"
+nosePads: "Clear Silicone Integrated Nose Pads"
+hinge: "2+1 Barrel Composite Structure Hinges & Customization"
+electroplating: "Ion Plating"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-1.webp"
+gallery:
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-2.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-3.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-4.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-5.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-6.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-7.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Round Acetate & Metal Optical Frames Manufacturer | KS-6104"
+seoDescription: "Round acetate front with slim gold-tone metal temples and an ion-plated finish. Develop the colour range and sizing around this frame; 300 pairs/model."
+seoKeywords: "round acetate metal optical frames, custom acetate frames manufacturer, private label optical frames, OEM ODM optical frames, acetate front metal temple frames, custom eyewear manufacturer, ion plated optical frames factory"
+---
+
+## Technical Features
+
+- **Hybrid Frame Construction:** Premium acetate front paired with refined metal temples, combining the warm aesthetic versatility of acetate with the structural precision of metal for a distinctive, fashion-forward silhouette.
+- **Surface Excellence:** Ion plating applied to all metal components, delivering a uniform, corrosion-resistant finish that retains its luster through extended daily wear.
+- **Durable Hardware:** Stable 2+1 barrel composite structure hinges engineered for long-term operational smoothness and consistent frame alignment throughout the product lifecycle.
+- **Premium Optics:** A choice of AC, TAC, or Tenacious Nylon lenses with full customization options, enabling optical clarity and impact resistance suited to a wide range of retail and prescription applications.
+- **All-Day Comfort:** Clear silicone integrated nose pads providing a secure, hypoallergenic fit that accommodates diverse facial profiles for extended wear sessions.
+- **Scalable Production:** Full OEM & ODM customization capabilities — including eight logo application methods — with a minimum order quantity of 300 pieces per model, tailored for Premium Eyewear Brands and Boutique Fashion Labels.
+
+## Perfect For
+
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- High-End Optical Chains
+- Department Store Groups
+
+## Overview
+
+Acetate warmth and metal precision rarely coexist in a single frame — the KS-6104 makes that combination its core identity. A premium acetate front carries the visual character and color depth, while refined metal temples deliver the structural discipline that high-volume production demands.
+
+Ion-plated metal components and 2+1 barrel composite hinges ensure surface consistency and mechanical reliability that hold up across extended daily use, with clear silicone nose pads completing the fit for a broad range of facial profiles.
+
+From private-label collections to luxury fashion house debuts, this model supports full OEM and ODM customization — spanning materials, colorways, and eight logo application methods — with a 300-piece minimum per model.

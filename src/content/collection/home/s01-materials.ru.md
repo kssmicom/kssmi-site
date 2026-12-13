@@ -11,7 +11,7 @@ materials:
       - 'Богатые многослойные цвета и полированная отделка'
       - 'Легко придавать смелые силуэты'
     slug: 'acetate-eyewear'
-    image: '/media/products/kas-007-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-007-1.webp'
+    image: '/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-1.webp'
 
   - name: 'Титановые Очки'
     subtitle: 'Легкий премиальный металлический материал, обладающий прочностью, коррозионной стойкостью и комфортом.'
@@ -20,7 +20,7 @@ materials:
       - 'Очень легкие, прочные и гипоаллергенные'
       - 'Идеально для минималистичных премиальных дизайнов'
     slug: 'titanium-eyewear'
-    image: '/media/products/kts-212-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-212-1.webp'
+    image: '/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-1.webp'
 
   - name: 'Очки из Бета-титана'
     subtitle: 'Гибкий премиальный металл с отличным восстановлением формы и тонкими профилями.'
@@ -29,7 +29,7 @@ materials:
       - 'Отличное восстановление после изгиба'
       - 'Хорошо подходит для тонких дизайнов без винтов'
     slug: 'beta-titanium-eyewear'
-    image: '/media/products/kjs-005-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-005-1.webp'
+    image: '/media/products/ks-6076-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6076-1.webp'
 
   - name: 'Очки из Монеля / Нейзильбера'
     subtitle: 'Классический металлический материал со стабильной формовкой и простой сборкой.'
@@ -38,7 +38,7 @@ materials:
       - 'Легко формовать и регулировать'
       - 'Хорошо подходит для винтажных дизайнов'
     slug: 'monel-nickel-silver-eyewear'
-    image: '/media/products/kjs-024-metal-sunglasses/oem-odm-customized-metal-sunglasses-kjs-024-1.webp'
+    image: '/media/products/ks-6170-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6170-1.webp'
 
   - name: 'Очки из Углеволокна'
     subtitle: 'Высокопроизводительный материал с прочной и легкой структурой.'
@@ -47,7 +47,7 @@ materials:
       - 'Очень легкие с высокой прочностью'
       - 'Характерная плетеная текстура и современная привлекательность'
     slug: 'carbon-fiber-eyewear'
-    image: '/media/products/kss-033-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-033-1.webp'
+    image: '/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-1.webp'
 
   - name: 'Нейлоновые Очки'
     subtitle: 'Прочный высокопроизводительный материал, устойчивый к погодным условиям.'
@@ -56,7 +56,7 @@ materials:
       - 'Структуры, устойчивые к трещинам и нагрузкам'
       - 'Хорошо подходит для дизайнов спортивной одежды'
     slug: 'nylon-eyewear'
-    image: '/media/products/kas-311-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-311-1.webp'
+    image: '/media/products/ks-6183-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6183-1.webp'
 
   - name: 'Очки TR-90'
     subtitle: 'Сверхлегкий материал с памятью формы, обеспечивающий гибкость и комфорт на весь день.'
@@ -65,7 +65,7 @@ materials:
       - 'Гибкие с восстановлением формы'
       - 'Удобны для длительного ношения'
     slug: 'tr90-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 
   - name: 'Очки из Поликарбоната (PC)'
     subtitle: 'Ударопрочный материал, разработанный для долговечности и массового производства.'
@@ -74,7 +74,7 @@ materials:
       - 'Небьющиеся и долговечные'
       - 'Подходит для массовых программ'
     slug: 'polycarbonate-pc-eyewear'
-    image: '/media/products/kas-142-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-142-1.webp'
+    image: '/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-1.webp'
 
   - name: 'Очки из Нержавеющей Стали'
     subtitle: 'Долговечный металл с тонкими профилями и надежной износостойкостью.'
@@ -83,7 +83,7 @@ materials:
       - 'Прочные и подходящие для тонких форм'
       - 'Подходит для чистых современных дизайнов'
     slug: 'stainless-steel-eyewear'
-    image: '/media/products/kms-227-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-227-1.webp'
+    image: '/media/products/ks-6093-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6093-1.webp'
 
   - name: 'Очки из Металла с Памятью'
     subtitle: 'Металл с восстановлением формы, разработанный для гибкого повседневного ношения.'
@@ -92,7 +92,7 @@ materials:
       - 'Помогает уменьшить повреждения от повседневного использования'
       - 'Добавляет функциональную ценность коллекциям'
     slug: 'memory-metal-eyewear'
-    image: '/media/products/kms-136-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-136-1.webp'
+    image: '/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp'
 
   - name: 'Алюминиевые Очки'
     subtitle: 'Легкий металл с жесткой структурой и смелой отделкой поверхности.'
@@ -101,7 +101,7 @@ materials:
       - 'Легкие, жесткие и легко поддаются отделке'
       - 'Хорошо сочетаются с анодированными цветами'
     slug: 'aluminum-eyewear'
-    image: '/media/products/kms-229-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-229-1.webp'
+    image: '/media/products/ks-6277-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6277-1.webp'
 
   - name: 'Очки из Био-Ацетата'
     subtitle: 'Материал на растительной основе, который выглядит и ощущается как ацетат.'
@@ -110,7 +110,7 @@ materials:
       - 'Биоразлагаемые и на растительной основе'
       - 'Хорошо подходит для коллекций, ориентированных на ESG'
     slug: 'bio-acetate-eyewear'
-    image: '/media/products/kas-020-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-020-4.webp'
+    image: '/media/products/ks-6200-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6200-4.webp'
 
   - name: 'Очки из Дерева / Бамбука'
     subtitle: 'Натуральный материал с текстурой волокон и отличительным внешним видом.'
@@ -128,7 +128,7 @@ materials:
       - 'Натуральная и ручная отделка'
       - 'Очень характерный премиальный материал'
     slug: 'buffalo-horn-eyewear'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
 
   - name: 'Очки Инжекционного CP'
     subtitle: 'Экономичный литой материал для эффективного модного производства.'
@@ -137,7 +137,7 @@ materials:
       - 'Глянцевая поверхность и эффективное производство'
       - 'Хорошо подходит для коммерческих объемных программ'
     slug: 'injection-cp-eyewear'
-    image: '/media/products/kas-301-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-301-5.webp'
+    image: '/media/products/ks-6026-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6026-5.webp'
 
   - name: 'Очки Ultem (PEI)'
     subtitle: 'Смола высокой стабильности с термостойкостью и сильным сохранением формы.'

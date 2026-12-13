@@ -1,0 +1,73 @@
+---
+# ─────────────────────────────────────────────────────
+title: "إطار نظارات طبية معدني مخصص"
+slug: "ks-6001-metal-optical-frames"
+itemNo: "KS-6001"
+date: "2026-04-06"
+colors: "كربون-أبنوس و بلوط-أبيض و سابيلي و أبنوس"
+materials: "معدن فاخر"
+serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
+moq: "300 زوج/نموذج"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "46-22-145mm & خدمة مخصصة"
+frameMaterial: "إطار وهيكل معدني فاخر"
+lensMaterial: "عدسات نايلون متينة & خدمة مخصصة"
+designStyle: "فريد، عصري، أنيق، مواكب للموضة، فاخر، للجنسين"
+nosePads: "وسائد أنف معدنية"
+hinge: "مفصلات زنبركية & خدمة مخصصة"
+electroplating: "طلاء أيوني"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-1.webp"
+gallery:
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-2.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-3.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-4.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-5.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-6.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-7.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-8.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-9.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-10.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-11.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع إطارات نظارات طبية دائرية مخصصة | KS-6001"
+seoDescription: "إطارات نظارات طبية دائرية بأذرع معدنية رفيعة، تُصنع لعلامتكم الخاصة مع تعديل المقاس والملاءمة؛ الحد الأدنى 300 زوج/موديل."
+seoKeywords: "مصنع إطارات نظارات طبية دائرية, إطارات نظارات دائرية مخصصة OEM, إطارات بعلامة تجارية خاصة, مصنع إطارات نظارات طبية, مورد إطارات نظارات دائرية, تطوير إطارات نظارات ODM, مصنع إطارات مخصصة"
+---
+
+## الميزات
+- **مادة فاخرة:** إطار وهيكل من المعدن عالي الجودة يوفر جمالية راقية مع سلامة هيكلية طويلة الأمد.
+- **أجزاء مرنة:** مفصلات بهيكل زنبركي مدمجة مصممة لملاءمة دقيقة وسلاسة تشغيل دائمة.
+- **بصريات متقدمة:** عدسات نايلون متينة توفر وضوحًا فائقًا ومقاومة للصدمات مع دعم كامل للتخصيص.
+- **تصميم مريح:** وسائد أنف معدنية مدمجة مصممة لتحديد موقع مستقر وتعزيز راحة مرتديها.
+- **ملاءمة مخصصة:** أبعاد قياسية 46-22-145 ملم مع تخصيص أبعاد كامل لتلبية متطلبات العلامة التجارية المحددة.
+- **إنتاج قابل للتوسع:** قدرات OEM وODM كاملة مع حد أدنى مرن للطلب يبلغ 300 قطعة مصمم خصيصًا لعلامات النظارات الفاخرة ومصممي النظارات المستقلين.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- بيوت أزياء فاخرة
+- سلاسل بصرية راقية
+- علامات الأزياء الراقية
+
+## نظرة عامة
+
+تحدد المرونة الهيكلية المتوازنة والجمالية الراقية طراز KS-6001، وهو موديل صُنع بدقة من المعدن الفاخر للعلامات التجارية العالمية المتميزة.
+
+يشتمل كل إطار على مفصلات زنبركية مصممة بدقة ووسائد أنف معدنية مدمجة، مما يضمن سلاسة تشغيل دائمة وملاءمة مستقرة ومريحة.
+
+من خلال تقديم نطاق تصنيع OEM/ODM كاملاً بحد أدنى منخفض يبلغ 300 قطعة، تتيح هذه السلسلة المتنوعة لبيوت الأزياء الفاخرة والعلامات التجارية المستقلة توسيع مجموعات النظارات المخصصة باستقلالية كاملة في التصميم.

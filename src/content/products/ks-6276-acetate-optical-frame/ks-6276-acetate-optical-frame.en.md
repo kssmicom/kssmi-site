@@ -1,0 +1,74 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Acetate Optical Frame"
+slug: "ks-6276-acetate-optical-frame"
+itemNo: "KS-6276"
+date: "2026-05-10"
+colors: "Solid Olive, Solid Pink, Tortoise"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetate & Customization"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model (100 Pair/Color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "55-17-145mm & Customization"
+frameMaterial: "Premium Acetate Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Retro, Stylish, Classic, Trendy, Fashion, Luxury, Unisex"
+nosePads: "Acetate Integrated Nose Pads"
+hinge: "3+2 Barrel Structure Hinges & Customization (5 Barrels & Spring Hinges)"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM Customization"
+acetateFeature: "Lightweight & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-1.webp"
+gallery:
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-2.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-3.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-4.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-5.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-6.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-7.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-8.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-9.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-10.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-11.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Mazzucchelli Cat-Eye Acetate Frames OEM Manufacturer | KS-6276"
+seoDescription: "Wide cat-eye Mazzucchelli acetate optical frames with a lifted brow. Adapt the upswept silhouette and colourway for private label; 300 pairs/model."
+seoKeywords: "cat-eye acetate optical frames, Mazzucchelli acetate eyewear manufacturer, custom cat-eye frames manufacturer, private label acetate eyewear ODM, olive and tortoise acetate frames, cat-eye eyewear factory, cat-eye frame development"
+---
+
+## Technical Features
+
+- **Premium Material:** Crafted from premium Mazzucchelli, JIMEI, JINYU acetate, offering an ultra-lightweight yet exceptionally durable structure with vibrant, deep-toned color aesthetics.
+- **Engineered Hardware:** High-reliability 3+2 barrel structure hinges providing stable, smooth temple movement with options for spring and 5-barrel hinges.
+- **Tenacious Optics:** High-durability nylon lenses offering exceptional optical clarity and impact resistance with full bespoke coating and customization services.
+- **Integrated Comfort:** Seamlessly integrated acetate nose pads combined with a tailored 55-17-145mm geometry to deliver a balanced, slip-free fit.
+- **Bespoke Branding:** Extensive logo personalization options, including precision laser etching, hot stamping, embossing, and custom metal inserts.
+- **Scalable Production:** Full OEM and ODM manufacturing support with a low minimum order quantity of 300 pieces per model, tailored for Premium Eyewear Brands and Independent Eyewear Designers.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Boutique Fashion Labels
+- High-End Optical Chains
+- Duty-Free & Travel Retail
+
+## Overview
+
+By pairing Mazzucchelli, JIMEI, JINYU acetate, the KS-6276 frame achieves an elegant depth of color combined with lasting physical resilience. Its retro-classic unisex shape, presented in rich olive, soft pink, and classic tortoise, adds a premium anchor to any high-end eyewear line.
+
+Precision manufacturing ensures the 55-17-145mm geometry works in harmony with integrated acetate nose pads and a 3+2 barrel hinge to deliver smooth movement and a balanced, pressure-free fit.
+
+Kssmi fully supports independent designers and boutique labels through versatile OEM/ODM customization, offering tailored branding methods and custom lens configurations starting at a 300-piece minimum order.

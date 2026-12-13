@@ -1,0 +1,67 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制碳纤维太阳镜"
+slug: "ks-6003-carbon-fiber-sunglasses"
+itemNo: "KS-6003"
+date: "2026-04-05"
+colors: "碳纤维原色（哑光黑、亮光黑、彩色织纹、锻造碳）"
+materials: "优质碳纤维"
+serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
+moq: "200 副/款"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+frameMaterial: "优质航空级碳纤维"
+lensMaterial: "耐用尼龙镜片 & 定制服务"
+size: "49-19-145mm & 定制服务"
+designStyle: "经典, 科技感, 奢华, 中性"
+nosePads: "防过敏硅胶鼻托"
+hinge: "2+1 桶形结构铰链 & 定制服务"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+carbonFiberFeature: "超轻量, 高强度重量比, 精密 CNC 加工, 经久耐用"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6003-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6003-1.webp"
+gallery:
+  - "/media/products/ks-6003-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6003-2.webp"
+  - "/media/products/ks-6003-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6003-3.webp"
+  - "/media/products/ks-6003-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6003-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "自有品牌 平顶碳纤维太阳镜 工厂 | KS-6003"
+seoDescription: "平顶碳纤维太阳镜，粗上框搭配尼龙镜片；可为自有品牌开发碳纤维纹理与镜片色，最小起订量 200 付/款。"
+seoKeywords: "平顶碳纤维太阳镜, 定制平顶太阳镜制造商, 碳纤维眉框太阳镜工厂, 尼龙镜片太阳镜 ODM, 自有品牌平顶太阳镜, 碳纤维眼镜开发 OEM/ODM, 粗上框碳纤维太阳镜"
+---
+
+## 特点
+
+- **航空级材料：** 优质航空级碳纤维镜框和镜脚，提供超轻手感和极高的强度重量比。
+- **精密制造：** 高精度 CNC 加工组件，确保精确的公差和独特、完美的碳纤维织纹质感。
+- **耐用硬件：** 稳定的 2+1 桶形结构铰链，专为长期运行的顺滑性和可靠性而设计。
+- **优质光学：** 耐用尼龙镜片提供卓越的清晰度，并提供广泛的定制染色和涂层选项。
+- **舒适与安全：** 防过敏硅胶鼻托，专为全天舒适佩戴和稳固贴合而设计。
+- **可扩展生产：** 全面的 OEM & ODM 定制能力，起订量仅为 200 付，面向全球出口。
+
+## 适用对象
+
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 运动与汽车 lifestyle 品牌
+- 奢侈时装品牌
+- 百货集团
+
+## 产品概览
+
+KS-6003 采用航空级碳纤维打造，将技术韧性与精致的奢华美学融为一体。其高强度重量比确保了超轻的佩戴体验，同时不损害高性能眼镜所需的结构完整性。
+
+精密 CNC 加工为整个镜框带来了完美的公差，辅以 2+1 桶形铰链系统，保持了顺滑的运作可靠性。防过敏硅胶鼻托提供稳固、舒适的贴合感，专为全天佩戴而量身定制。
+
+我们为此型号提供全面的 OEM 和 ODM 支持，使精品时尚品牌和独立设计师能够定制从镜片色调到激光蚀刻品牌标识的一切。低至 200 付的起订量提供了高效扩展高端系列所需的制造灵活性。

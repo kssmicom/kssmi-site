@@ -11,7 +11,7 @@ materials:
       - 'Malzemenin renk derinliğini artırır ve kir birikimine direnç gösterir.'
       - 'Klasik asetat çerçeveler, lüks metal koleksiyonları için mükemmeldir.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Mat / Kumlanmış'
     subtitle: 'Yüzeyin aşındırıcı partiküllerle fiziksel olarak değiştirilmesiyle oluşturulan, yansıtıcı olmayan, buzlu yüzey.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Parmak izlerini ve küçük çizikleri gizler, dokunsal bir tutuş sağlar.'
       - 'Endüstriyel tasarım metal çerçeveler, modern TR-90 veya asetat spor modelleri için mükemmeldir.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Fırçalanmış'
     subtitle: 'Metalik bir yüzeye kazınmış ince, tek yönlü çizgilere sahip dokulu bir yüzey işlemi.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Ham mekanik doku ekler ve günlük küçük aşınmaları gizler.'
       - 'Maskülen metal çerçeveler, titanyum mimari tasarımlar için mükemmeldir.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Elmas Kesim'
     subtitle: 'Çerçeveye çok boyutlu, ışığı yansıtan fasetler oyan hassas bir CNC işleme tekniği.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Ağırlık eklemeden keskin bir yapısal kontrast yaratır.'
       - 'Kalın profilli asetat çerçeveler, kalın kenarlı birinci sınıf titanyum modeller için mükemmeldir.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Tırtıllı / Para Kenarı'
     subtitle: 'Sürekli oluklu desenleri metal kenarlara veya bileşenlere basan fiziksel bir damgalama işlemi.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Dokunsal tutuş ve karmaşık mekanik detaylar ekler.'
       - 'Vintage esintili tel çerçeveler, birinci sınıf güneş gözlüğü sapı ve uç detayları için mükemmeldir.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'IP Kaplama / PVD'
     subtitle: 'Çerçeveye dayanıklı, ultra ince metalik bir tabaka bağlayan vakumlu bir kaplama işlemi.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Çizilmeye karşı olağanüstü direnç ve hipoalerjenik koruma sağlar.'
       - 'Orta ila üst düzey titanyum ve paslanmaz çelik optik ve güneş gözlüğü çerçeveleri için mükemmeldir.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Renkli Boyama'
     subtitle: 'Çerçeveye püskürtülen ve katı, metalik olmayan bir renk tabakası oluşturmak için kürlenen sıvı bir kaplama.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Kesin Pantone renk eşleşmesi ve çift tonlu maskeleme sağlar.'
       - 'Moda metal çerçeveler, renkli çocuk gözlükleri için mükemmeldir.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Mine / Epoksi'
     subtitle: 'Metalik boşluklara enjekte edilen ve sert, seramik benzeri bir dolgu oluşturmak üzere kürlenen renkli bir reçine.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Tüm çerçeveyi boyamadan canlı, bölgesel renk derinliği katar.'
       - 'Birinci sınıf kadın metal çerçeveleri, detaylı retro güneş gözlüğü kenarları için mükemmeldir.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Kauçuk Kaplama'
     subtitle: 'Sert çerçevelere veya saplara uygulanan yumuşak dokunuşlu bir poliüretan kaplama.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Cilt benzeri, kaymaz bir tutuş sağlar ve tere karşı dayanıklıdır.'
       - 'Spor güneş gözlükleri, TR-90 spor çerçeveleri için mükemmeldir.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Eloksal'
     subtitle: 'Yapısal bir renk üretmek için alüminyum veya titanyumun doğal oksit tabakasını kalınlaştıran elektrokimyasal bir işlem.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Metali ağırlık eklemeden veya soymadan renklendirir, korozyona karşı son derece dayanıklıdır.'
       - 'Alüminyum-magnezyum spor çerçeveler, hafif beta-titanyum gözlükler için mükemmeldir.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Antik Kaplama'
     subtitle: 'Yıllanmış metali simüle etmek için kaplama ve seçici fırçalama içeren çok adımlı bir bitirme işlemi.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Metali gerçek korozyona karşı mühürlerken otantik bir vintage estetiği yaratır.'
       - 'Miras optik koleksiyonları, klasik havacı veya panto reprodüksiyonları için mükemmeldir.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Kimyasal Aşındırma'
     subtitle: 'Hassas, yüksek yoğunluklu desenleri doğrudan metal yüzeye çözen asit bazlı bir eksiltici işlem.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Karmaşık dokuları büyük alanlarda mekanik gravürden daha verimli bir şekilde yeniden üretir.'
       - 'Vintage esintili metal köprü ve sap detayları, birinci sınıf dekoratif kenarlar için mükemmeldir.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

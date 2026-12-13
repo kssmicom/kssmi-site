@@ -1,0 +1,74 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Asetat Optik Çerçeve"
+slug: "ks-6291-acetate-optical-frame"
+itemNo: "KS-6291"
+date: "2026-05-10"
+colors: "Siyah, Kırmızı, Yeşil"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
+serviceMode: "OEM / ODM Üretim – Özelleştirme"
+moq: "300 çift/model (100 çift/renk)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "55-17-145mm & Özelleştirme"
+frameMaterial: "Premium Asetat Çerçeve ve Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Cesur, Benzersiz, Klasik, Şık, Trend, Lüks, Unisex"
+nosePads: "Entegre Burun Tamponları"
+hinge: "3+2 Varil Perçin Yapılı Menteşeler & Özelleştirme"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+acetateFeature: "Hafif, Dayanıklı ve Canlı"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-1.webp"
+gallery:
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-2.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-3.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-4.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-5.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-6.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-7.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-8.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-9.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-10.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-11.webp"
+  - "/media/products/ks-6291-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6291-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Özel Kalın Kenarlı Asetat Gözlük Çerçevesi Üreticisi | KS-6291"
+seoDescription: "Yarı saydam Mazzucchelli asetattan kalın kenarlı dikdörtgen optik çerçeveler. Belirgin ön çerçeve oranlarını özel marka OEM üretimi için uyarlayın; 300 çift/model."
+seoKeywords: "kalın kenarlı asetat optik çerçeveler, siparişe özel gözlük üreticisi, OEM ODM optik çerçeveler, özel markalı asetat gözlükler, Mazzucchelli asetat çerçeveler, kalın dikdörtgen gözlük çerçeveleri, özel asetat çerçeve üreticisi"
+---
+
+## Özellikler
+
+- **Premium Asetat Yapı:** Lüks bir estetik için hafif, canlı ve el yapımı bir kaplama sağlayan yüksek dereceli Mazzucchelli, JIMEI, JINYU asetat.
+- **Mühendislik Harikası Donanım:** Sürekli çalışma pürüzsüzlüğü ve artırılmış çerçeve ömrü için tasarlanmış hassas 3+2 varil perçin yapılı menteşeler.
+- **Üstün Optik:** Olağanüstü netlik ve dayanıklılık sunan, kapsamlı özel renklendirme ve kaplama yeteneklerine sahip dayanıklı naylon lensler.
+- **Kusursuz Ergonomi:** Cesur, unisex tasarımı tamamlayan, dengeli ve rahat bir uyum için tasarlanmış entegre burun tamponları.
+- **Yüksek Çözünürlüklü Markalama:** Lazer markalamadan metal kabartmaya kadar çok teknikli logo uygulamaları, sofistike ve hassas bir marka yürütümü sağlar.
+- **Ölçeklenebilir Üretim:** Lüks Moda Evleri ve Butik Moda Markaları için optimize edilmiş, 300 adetlik profesyonel MOQ ile tam OEM ve ODM özelleştirme iş akışları.
+
+## İçin Mükemmel
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Lüks Moda Evleri
+- Butik Moda Markaları
+- Yüksek Segment Optik Zincirleri
+
+## Genel Bakış
+
+Bu cesur, unisex çerçeve, lüks moda evlerinin zorlu standartlarını karşılayan derin ve canlı bir yüzey elde etmek için el yapımı Mazzucchelli, JIMEI, JINYU asetat kullanır.
+
+Hassas bir şekilde monte edilmiş 3+2 varil perçin menteşe yapısı ile tasarlanan KS-6291, günlük kullanım için uzun süreli mekanik güvenilirlik ve yapısal stabilite sağlar.
+
+Kssmi, bu modelde ısmarlama markalama ve renk seçenekleri de dahil olmak üzere tam OEM ve ODM özelleştirmesi sağlar; butik markaları ve küresel distribütörleri desteklemek için profesyonel 300 parçalık minimum sipariş miktarı ile çalışır.

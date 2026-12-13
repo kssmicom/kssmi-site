@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Bingkai Optik Gentian Karbon Tersuai"
+slug: "ks-6070-carbon-fiber-optical-frame"
+itemNo: "KS-6070"
+date: "2026-04-05"
+colors: "Kayu Keemasan & Gentian Karbon Hijau Twill & Gentian Karbon Gunmetal Mat Kosong & Gentian Karbon Perak Mat Kayu Kosong"
+materials: "Gentian Karbon Premium dan Titanium"
+serviceMode: "OEM & ODM ( Penyesuaian )"
+moq: "200 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "49-21-140mm & Penyesuaian"
+frameMaterial: "Bingkai gentian karbon premium dan batang titanium"
+lensMaterial: "Lensa nilon tahan lasak & Penyesuaian"
+designStyle: "Klasik, Fesyen, Bergaya, Trendi, Mewah, Unisex"
+nosePads: "Alas hidung getah"
+hinge: "Engsel struktur tong 2+1 & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+carbonFiberFeature: "Ringan & Nisbah kekuatan-ke-berat yang tinggi & Fleksibiliti & Ketahanan & Hipolergenik & Tekstur unik"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-1.webp"
+gallery:
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-2.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-3.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-4.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-5.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-6.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-7.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-8.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-9.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-10.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-11.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-12.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-13.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-14.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-15.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-16.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-17.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-18.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-19.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Kilang Bingkai Optik Bulat Nipis Gentian Karbon OEM | KS-6070"
+seoDescription: "Bingkai optik bulat nipis daripada gentian karbon dengan tangkai titanium. Penyesuaian ODM bingkai dan kemasan menyokong pengeluaran label peribadi; minimum 200 pasang/model."
+seoKeywords: "bingkai bulat nipis gentian karbon, pengeluar bingkai optik gentian karbon, bingkai nipis tersuai, bingkai optik label peribadi, pembangunan cermin mata gentian karbon ODM, kilang bingkai cermin mata OEM, bingkai gentian karbon tangkai titanium"
+---
+
+## Ciri-ciri Utama
+
+- **Bahan Gred Aeroangkasa:** Depan gentian karbon berkekuatan tinggi dan batang titanium premium menawarkan rasa ultra-ringan dengan nisbah kekuatan-ke-berat yang melampau.
+- **Estetika Unik:** Komponen gentian karbon yang dimesin menggunakan CNC menampilkan tekstur tenunan yang tersendiri dan ketahanan jangka panjang yang luar biasa.
+- **Perkakasan Tahan Lama:** Engsel struktur tong 2+1 yang stabil direka untuk kelancaran operasi yang konsisten sepanjang kitaran hayat produk.
+- **Optik Premium:** Lensa nilon tahan lasak dengan pilihan pewarnaan dan salutan tersuai yang luas tersedia untuk penyelesaian optik mewah.
+- **Keselesaan Sepanjang Hari:** Alas hidung getah hipolergenik direka untuk padanan yang selamat, selesa dan pemakaian harian tanpa beban.
+- **Pengeluaran Boleh Skala:** Keupayaan penyesuaian OEM & ODM penuh dengan kuantiti pesanan minimum yang rendah iaitu 200 unit untuk eksport B2B global.
+
+## Sesuai Untuk
+- Merek Kacamata Premium
+- Pereka Kacamata Berkesan
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Jenama Gaya Hidup Sukan & Automotif
+- Rantai Optik Bergengsi
+
+## Gambaran Keseluruhan
+
+Menggabungkan gentian karbon gred aeroangkasa dengan titanium premium, KS-6070 menawarkan keseimbangan sofistikated antara kekuatan berprestasi tinggi dan estetika yang halus. Model ini berdiri sebagai kemuncak kejuruteraan bahan, direka untuk jenama cermin mata yang mengutamakan keunggulan teknikal dan kemewahan ringan.
+
+Ketepatan mesin CNC dan sistem engsel tong 2+1 yang stabil memastikan kualiti pembuatan yang konsisten dan kelancaran operasi jangka panjang.
+
+Dengan skop ODM penuh dan kuantiti pesanan minimum 200 unit yang rendah, bingkai ini memperkasakan pereka bebas dan rumah fesyen mewah untuk membangunkan koleksi label peribadi yang ditempah khas.

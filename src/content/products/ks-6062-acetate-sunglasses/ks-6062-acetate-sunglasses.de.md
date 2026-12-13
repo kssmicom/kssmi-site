@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Individuelle Acetat-Sonnenbrillen"
+slug: "ks-6062-acetate-sunglasses"
+itemNo: "KS-6062"
+date: "2026-05-09"
+colors: "Schwarz & Schildpatt & Blass-Rosagrau & Matt-Rosa"
+materials: "Premium-Mazzucchelli, JIMEI, JINYU-Acetat & Individualisierung"
+serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "54-19-140mm & Individualisierung"
+frameMaterial: "Premium-Acetat-Rahmen und -Bügel"
+lensMaterial: "Widerstandsfähige Nylon-Gläser & Individualisierung"
+designStyle: "Einzigartig, Stilvoll, Trendy, Luxus, Unisex"
+nosePads: "Integrierte Nasenpads"
+hinge: "3+2 Barrel-Scharnierstruktur & Individualisierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+acetateFeature: "Leicht & Langlebig & Lebendig"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-1.webp"
+gallery:
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-2.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-3.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-4.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-5.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-6.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-7.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-8.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-9.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-10.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-11.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-12.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-13.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-14.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-15.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Hersteller schlanker ovaler Sonnenbrillen nach Maß | KS-6062"
+seoDescription: "Schlanke ovale Sonnenbrillen mit Materialmix-Front und Bügeln aus Mazzucchelli-Acetat. Nylon-Gläser nach Vorgabe für Eigenmarken-Aufträge auswählen; 300 Paar/Modell."
+seoKeywords: "Hersteller ovaler Sonnenbrillen, individuelle schlanke Sonnenbrillen OEM, Fabrik für Sonnenbrillen mit Bügeln aus Mazzucchelli-Acetat, ovale Eigenmarken-Sonnenbrillen, Lieferant von Sonnenbrillen, OEM-Hersteller von Sonnenbrillen, individuelle ovale Sonnenbrillen"
+---
+
+## Eigenschaften
+- **Premium-Material:** Hochwertige Mazzucchelli, JIMEI, JINYU-Acetat-Konstruktion, die einen lebendigen, leichten und langlebigen Rahmen für Luxus-Modemarken bietet.
+- **Robuste Hardware:** Professionelle 3+2-Fassscharniere, die für gleichbleibende Leichtgängigkeit und langfristige Haltbarkeit entwickelt wurden.
+- **Überlegene Optik:** Hochleistungsfähige, widerstandsfähige Nylon-Gläser mit umfangreichen individuellen Tönungs- und Beschichtungsmöglichkeiten für Premium-Brillendesigner.
+- **Ergonomisches Design:** Nahtlos integrierte Nasenpads, die einen sicheren und bequemen Sitz für langes tägliches Tragen bei allen Gesichtsformen bieten.
+- **Raffiniertes Handwerk:** Präzise gefertigte Rahmenmaße von 54-19-140 mm, die eine anspruchsvolle Unisex-Ästhetik mit einem hochwertigen, handpolierten Finish gewährleisten.
+- **Skalierbare Produktion:** Umfassende OEM- und ODM-Anpassungsmöglichkeiten mit einer geringen Mindestbestellmenge von 300 Stück, maßgeschneidert für Boutique-Modelabels und unabhängige Brillendesigner.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Boutique-Modemmarken
+- Luxusmodehäuser
+- Konzept- und Multi-Brand-Stores
+
+## Übersicht
+Die aus echtem Mazzucchelli, JIMEI, JINYU-Acetat präzisionsgefertigte KS-6062-Serie betont lebendige Farbtiefe und hochwertige Haltbarkeit für den Luxusmarkt.
+
+Die Integration von 3+2-Fassscharnieren und ergonomischen Nasenpads sorgt für ein nahtloses Gleichgewicht zwischen mechanischer Zuverlässigkeit und täglichem Tragekomfort.
+
+Kssmi unterstützt umfassende maßgeschneiderte Individualisierung und Eigenmarken-Branding ab 300 Stück und bietet unabhängigen Designern einen skalierbaren Weg zur Premium-Brillenproduktion.

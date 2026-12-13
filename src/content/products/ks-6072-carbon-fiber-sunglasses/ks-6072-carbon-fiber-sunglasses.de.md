@@ -1,0 +1,68 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Maßgeschneiderte Kohlefaser-Sonnenbrille"
+slug: "ks-6072-carbon-fiber-sunglasses"
+itemNo: "KS-6072"
+date: "2026-04-05"
+colors: "Original Kohlefaser-Farbe (Mattschwarz, Glänzendes Schwarz, Farbiges Gewebe, Geschmiedetes Carbon)"
+materials: "Premium-Kohlefaser"
+serviceMode: "OEM & ODM ( Individualisierung )"
+moq: "200 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & Individualisierung"
+frameMaterial: "Premium-Kohlefaser-Rahmen und -Bügel"
+lensMaterial: "Robuste Nylon-Gläser & Individualisierung"
+designStyle: "Klassisch, Modisch, Stilvoll, Trendy, Luxus, Unisex"
+nosePads: "Nasenpads aus Silikon"
+hinge: "2+1 Tonnenstruktur-Scharniere & Individualisierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+carbonFiberFeature: "Leichtgewicht & Hohes Festigkeits-Gewichts-Verhältnis & Flexibilität & Haltbarkeit & Hypoallergen & Einzigartige Textur"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-1.webp"
+gallery:
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-2.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-3.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-4.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-5.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-6.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM-Hersteller runder Sonnenbrillen aus Carbonfaser nach Maß | KS-6072"
+seoDescription: "Runde Sonnenbrillen aus Carbonfaser mit feinem Gewebe und Nylon-Gläsern; Forged-Carbon- oder matte Finishes in ODM-Produktion bringen. Bestellungen ab 200 Paar/Modell."
+seoKeywords: "runde Sonnenbrillen aus Carbonfaser, Hersteller individueller runder Sonnenbrillen, Sonnenbrillen aus feinem Carbongewebe, Sonnenbrillen aus Schmiedecarbon OEM, runde Sonnenbrillen als Private Label, Entwicklung von Carbonfaser-Sonnenbrillen OEM ODM, Lieferant leichter Sonnenbrillen aus Carbonfaser"
+---
+
+## Eigenschaften
+
+- **Material in Luft- und Raumfahrtqualität:** Rahmen und Bügel aus Premium-Kohlefaser bieten ein ultraleichtes Tragegefühl bei extrem hohem Festigkeits-Gewichts-Verhältnis.
+- **Langlebige Hardware:** Stabile 2+1-Tonnen-Scharniere, entwickelt für langfristige Leichtgängigkeit und Zuverlässigkeit.
+- **Premium-Optik:** Robuste Nylon-Gläser mit überlegener Schlagfestigkeit und umfangreichen Individualisierungsmöglichkeiten für Tönungen und Beschichtungen.
+- **Komfort & Sicherheit:** Hypoallergene Silikon-Nasenpads für einen sicheren und bequemen Sitz den ganzen Tag über.
+- **Einzigartige Textur:** Markante Kohlefaser-Webmuster in matten, glänzenden oder geschmiedeten Oberflächen für eine hochwertige Luxusästhetik.
+- **Skalierbare Individualisierung:** Umfassende OEM- und ODM-Dienstleistungen, einschließlich verschiedener Logo-Applikationstechniken und einer niedrigen Mindestbestellmenge von 200 Stück.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Boutique-Modemmarken
+- Luxusmodehäuser
+- Sport- und Auto-Lifestyle-Marken
+- Kaufhausgruppen
+
+## Übersicht
+
+Gefertigt aus Kohlefaser in Luft- und Raumfahrtqualität verleiht die KS-6072 modernen Brillenkollektionen eine anspruchsvolle, hochfeste Ästhetik. Ihre markanten Webmuster und die ultraleichte Architektur sorgen für ein erstklassiges haptisches Erlebnis, das den Standards des Luxusmarktes entspricht.
+
+Präzise 2+1-Tonnen-Scharniere und schlagfeste Nylongläser garantieren strukturelle Langlebigkeit und optische Klarheit für den Hochleistungsbereich.
+
+Wir bieten volle ODM- und OEM-Unterstützung – von maßgeschneiderten geschmiedeten Texturen bis hin zu vielfältigen Logo-Applikationen – mit einer Mindestbestellmenge von 200 Stück, um Premiummarken beim Ausbau ihrer exklusiven Brillenportfolios zu unterstützen.

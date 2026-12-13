@@ -1,0 +1,73 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Maßgeschneiderte Metall-Brillenfassung"
+slug: "ks-6001-metal-optical-frames"
+itemNo: "KS-6001"
+date: "2026-04-06"
+colors: "Carbon-Ebony & White-Oak & Sapele & Ebony"
+materials: "Premium-Metall"
+serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
+moq: "300 Paar/Modell"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "46-22-145mm & Individualisierung"
+frameMaterial: "Premium-Metallrahmen und -bügel"
+lensMaterial: "Widerstandsfähige Nylon-Gläser & Individualisierung"
+designStyle: "Einzigartig, Modisch, Stilvoll, Trendy, Luxus, Unisex"
+nosePads: "Metall-Nasenpads"
+hinge: "Federscharniere & Individualisierung"
+electroplating: "Ionenplattierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-1.webp"
+gallery:
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-2.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-3.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-4.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-5.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-6.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-7.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-8.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-9.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-10.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-11.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Hersteller individueller runder Brillenfassungen | KS-6001"
+seoDescription: "Runde Brillenfassungen mit schlanken Metallbügeln, unter Ihrer Eigenmarke mit Anpassung von Größe und Passform gefertigt; Mindestmenge 300 Paar/Modell."
+seoKeywords: "Hersteller runder optischer fassungen, runde optische Fassungen individuell OEM, Brillenfassungen Eigenmarke, optische fassungen Fabrik, runde Brillenfassungen Lieferant, ODM-Entwicklung optischer Fassungen, individuelle fassungen Hersteller"
+---
+
+## Eigenschaften
+- **Premium-Material:** Hochwertiger Metallrahmen und -bügel, die eine anspruchsvolle Ästhetik mit langfristiger struktureller Integrität bieten.
+- **Flexible Hardware:** Integrierte Federscharniere, die für eine präzise Passform und dauerhafte Laufruhe entwickelt wurden.
+- **Fortschrittliche Optik:** Widerstandsfähige Nylon-Gläser mit überlegener Klarheit und Stoßfestigkeit bei voller Unterstützung der Individualisierung.
+- **Ergonomisches Design:** Integrierte Metall-Nasenpads für eine stabile Positionierung und verbesserten Tragekomfort.
+- **Maßgeschneiderte Passform:** Standardmaße 46-22-145 mm mit vollständiger dimensionaler Anpassung an spezifische Markenanforderungen.
+- **Skalierbare Produktion:** Volle OEM- und ODM-Kapazitäten mit einem flexiblen MOQ von 300 Stück, optimiert für Premium-Brillenmarken und unabhängige Brillendesigner.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Luxusmodehäuser
+- Hochwertige Optikketten
+- Boutique-Modemmarken
+
+## Übersicht
+
+Ausgewogene strukturelle Belastbarkeit und anspruchsvolle Ästhetik definieren das Modell KS-6001, das sorgfältig aus Premium-Metall für anspruchsvolle globale Marken gefertigt wurde.
+
+Jeder Rahmen verfügt über präzisionsgefertigte Federscharniere und integrierte Metall-Nasenpads, die eine dauerhafte Laufruhe sowie eine stabile, ergonomische Passform gewährleisten.
+
+Mit einem umfassenden OEM/ODM-Fertigungsumfang und einer niedrigen Mindestbestellmenge von 300 Stück ermöglicht diese vielseitige Serie Luxusmodehäusern und unabhängigen Labels, maßgeschneiderte Brillenkollektionen mit vollständiger Designautonomie zu skalieren.

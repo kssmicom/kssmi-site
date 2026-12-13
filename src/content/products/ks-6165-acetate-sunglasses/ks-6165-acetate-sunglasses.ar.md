@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "نظارات شمسية أسيتات فاخرة مخصصة"
+slug: "ks-6165-acetate-sunglasses"
+itemNo: "KS-6165"
+date: "2026-05-10"
+colors: "رمادي غامق & أزرق سماوي & برتقالي غروب الشمس & أرجواني خيالي"
+materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر & خدمة مخصصة"
+serviceMode: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+moq: "300 زوج/نموذج (100 زوج/لون)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, luxury-eyewear, luxury-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-18-145mm & خدمة مخصصة"
+frameMaterial: "إطار وأذرع أسيتات فاخرة"
+lensMaterial: "عدسات نايلون متينة & خدمة مخصصة"
+designStyle: "فريد، فاخر، أنيق، عصري، للجنسين"
+nosePads: "وسائد أنف مدمجة"
+hinge: "مفصلات زنبركية & خدمة مخصصة"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+acetateFeature: "خفيف الوزن & متين & حيوي"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-1.webp"
+gallery:
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-2.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-3.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-4.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-5.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-6.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-7.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-8.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-9.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-10.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-11.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-12.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-13.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-14.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-15.webp"
+  - "/media/products/ks-6165-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6165-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع OEM لنظارات شمسية بدون إطار من أسيتات Mazzucchelli | KS-6165"
+seoDescription: "نظارات شمسية بدون إطار مع ذراعين من أسيتات Mazzucchelli، مطوّرة لخطوط العلامات التجارية الخاصة: اختر صفيحة الأسيتات ولون العدسات. 300 زوج/نموذج."
+seoKeywords: "مصنّع نظارات شمسية من أسيتات Mazzucchelli, نظارات شمسية بدون إطار بذراعين من أسيتات OEM, مصنع نظارات شمسية بدون إطار بعلامة تجارية خاصة, مورّد نظارات شمسية بدون إطار حسب الطلب, تطوير نظارات شمسية بدون إطار OEM, نظارات شمسية بدون إطار من أسيتات ODM, تصنيع نظارات شمسية بدون إطار"
+---
+
+## الميزات
+
+- **مواد فاخرة:** هيكل من أسيتات Mazzucchelli, JIMEI, JINYU عالي الجودة يوفر إحساسًا بالفخامة مع عمق ألوان حيوي وطويل الأمد.
+- **تقنية عدسات متطورة:** عدسات نايلون متينة توفر مقاومة فائقة للصدمات ووضوحًا مع خيارات طلاء مخصصة واسعة.
+- **سلاسة تشغيلية:** مفصلات زنبركية مدمجة مصممة لملاءمة مرنة ومريحة ومتانة طويلة الأمد للأجهزة.
+- **تصميم مريح:** وسائد أنف مدمجة بسلاسة مصممة للراحة طوال اليوم وجمالية أنيقة وبسيطة.
+- **branding شامل:** طرق تطبيق شعار متنوعة بما في ذلك الحفر بالليزر والختم الحراري لهوية علامة تجارية احترافية.
+- **إنتاج قابل للتوسع:** تخصيص كامل للـ OEM و ODM مع 300 قطعة MOQ مرنة مصممة لبيوت الأزياء الفاخرة ومصممي النظارات المستقلين.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- بيوت أزياء فاخرة
+- علامات الأزياء الراقية
+- متاجر المفهوم والعلامات التجارية المتعددة
+
+## نظرة عامة
+
+يحدد أسيتات Mazzucchelli, JIMEI, JINYU عالي الجودة طراز KS-6165، مما يوفر مظهرًا خفيف الوزن وعمق ألوان حيوي يجسد جمالية عصرية فاخرة. توفر هذه المواد المتانة والإحساس الفاخر الأساسي لمجموعات للجنسين التي تركز على الموضة.
+
+يضمن تضمين المفصلات الزنبركية المصممة بدقة ووسائد الأنف المدمجة ملاءمة مريحة ومريحة تحافظ على الراحة عبر أشكال الوجه المتنوعة.
+
+من خلال تقديم تخصيص كامل للـ OEM و ODM بدءًا من 300 قطعة، يتيح هذا الطراز للعلامات التجارية المستقلة وبيوت الأزياء الفاخرة توسيع رؤيتهم من خلال قدرات التصنيع المتقدمة لشركة Kssmi.

@@ -1,0 +1,81 @@
+---
+# ─────────────────────────────────────────────────────
+title: "إطار بصري مخصص من الأسيتات"
+slug: "ks-6051-acetate-optical-frame"
+itemNo: "KS-6051"
+date: "2026-05-10"
+colors: "كريمي & هافانا & أسود & أبيض"
+materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر & خدمة مخصصة"
+serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
+moq: "300 زوج/نموذج (100 زوج/لون)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, luxury-eyewear, acetate-optical-frames, luxury-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-19-140mm & خدمة مخصصة"
+frameMaterial: "إطار وأذرع من الأسيتات الفاخر"
+lensMaterial: "عدسة نايلون متينة & خدمة مخصصة"
+designStyle: "انسيابي، فريد، ريترو، أنيق، عصري، موضة، كلاسيكي، فاخر، للجنسين"
+nosePads: "وسائد أنف مدمجة"
+hinge: "مفصلات بهيكل برشام 4+3 & خدمة مخصصة (5 حلقات ومفصلات زنبركية)"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+acetateFeature: "خفيف الوزن & متين & حيوي"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-1.webp"
+gallery:
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-2.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-3.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-4.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-5.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-6.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-7.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-8.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-9.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-10.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-11.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-12.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-13.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-14.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-15.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-16.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-17.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-18.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-19.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع إطارات نظارات بيضاوية نحيفة من الأسيتات بعلامة خاصة OEM | KS-6051"
+seoDescription: "إطارات نظارات طبية بيضاوية نحيفة من أسيتات Mazzucchelli بخطوط مصقولة يدوياً وهيكل خفيف. كيّفوا الألوان والملاءمة ضمن ODM، 300 زوج/نموذج."
+seoKeywords: "مصنع نظارات مخصصة, إطارات نظارات طبية OEM ODM, إطارات نظارات طبية بعلامة تجارية خاصة, إطارات نظارات طبية من أسيتات Mazzucchelli, إطارات أسيتات بيضاوية نحيفة, مصنع إطارات أسيتات مصقولة يدوياً, إطارات أسيتات مخصصة OEM"
+---
+## الميزات
+
+- **مواد فاخرة:** مصنوعة يدويًا من أسيتات Mazzucchelli, JIMEI, JINYU النخبة، مما يوفر إحساسًا بخفة الوزن مقترنًا بمتانة طويلة الأمد وعمق ألوان حيوي.
+- **أجزاء معدنية دقيقة:** تتميز بنظام مفصلات برشام قوي 4+3 مصمم لاستقرار هيكلي فائق وتشغيل سلس وموثوق بمرور الوقت.
+- **بصريات متفوقة:** مجهزة بعدسات نايلون عالية المتانة توفر وضوحًا استثنائيًا وقابلة للتخصيص بالكامل بصبغات وطلاءات واقية متنوعة.
+- **راحة سلسة:** توفر وسائد الأنف المدمجة ملاءمة آمنة ومضادة للحساسية، مما يضمن الراحة طوال اليوم دون المساس بجمالية الإطار الانسيابية.
+- **لمسة نهائية حرفية:** مصقولة يدويًا بدقة لتحقيق بريق فاخر، مما يعكس الحرفية العالية المتوقعة في أسواق الأزياء الفاخرة.
+- **تخصيص B2B:** قدرات تخصيص OEM و ODM كاملة بحد أدنى منخفض للطلب يبلغ 300 قطعة، مُحسّنة خصيصًا لمصممي النظارات المستقلين وعلامات الأزياء الراقية.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- بيوت أزياء فاخرة
+- علامات الأزياء الراقية
+- مجموعات المتاجر الكبرى
+
+## نظرة عامة
+
+يتميز KS-6051 بعمقه الحرفي، حيث يستخدم أسيتات Mazzucchelli, JIMEI, JINYU النخبة لتحقيق توازن بين الراحة وخفة الوزن وحيوية الألوان الدائمة.
+
+توفر بنية المفصلات البرشامية القوية 4+3 أساسًا للسلامة الهيكلية، تكتمل بخطوط مصقولة يدويًا تلبي المعايير الصارمة للأزياء الفاخرة.
+
+من خلال دعم OEM و ODM الشامل والحد الأدنى المرن للطلب البالغ 300 قطعة، تمكن Kssmi علامات النظارات الفاخرة من توسيع التصميمات المخصصة بجودة هندسية دقيقة.

@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Gafas de Sol de Titanio Personalizadas"
+slug: "ks-6144-titanium-sunglasses"
+itemNo: "KS-6144"
+date: "2026-04-07"
+colors: "Elegant Black & Rose gold & Gradient Blue & Dark green silver"
+materials: "Titanio Premium"
+serviceMode: "Fabricación por Cuenta de Terceros (OEM) & Diseño y Fabricación (ODM) ( Personalización )"
+moq: "300 pares/modelo"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Titanium Sunglasses"
+series: "sunglasses, titanium-sunglasses, luxury-eyewear, luxury-titanium-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145mm & Personalización"
+frameMaterial: "Marco y Varillas de Titanio Premium"
+lensMaterial: "Lente de Nylon Tenaz & Personalización"
+designStyle: "Único, Moda, Elegante, Tendencia, Lujo, Unisex"
+nosePads: "Almohadillas Nasales de una Sola Pieza"
+hinge: "Bisagras con Estructura de Barril 2+1 & Personalización"
+logo: "Impresión Tampográfica, Grabado Láser, Grabado Láser con Esmalte, Estampado en Caliente, Logotipo Metálico, Logo en Relieve, Decoración de Cristal, Adhesivo 3D"
+service: "Fabricación OEM / ODM – Personalización"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-1.webp"
+gallery:
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-2.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-3.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-4.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-5.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-6.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-7.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-8.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-9.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-10.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-11.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-12.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-13.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-14.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-15.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricante de Gafas de Sol Cuadradas de Esquinas Redondeadas en Titanio a medida | KS-6144"
+seoDescription: "Gafas de sol cuadradas de titanio con aro y patilla ligeros y finos, llevadas a cabo con desarrollo ODM y selección de lentes de nylon; 300 pares/modelo."
+seoKeywords: "fabricante de gafas de sol de titanio, gafas de sol cuadradas de titanio a medida, gafas de sol de titanio de marca privada, fábrica OEM de gafas de sol de titanio, producción ODM de gafas de titanio, gafas de sol cuadradas de titanio personalizadas, fabricante de gafas de titanio"
+---
+
+## Características
+
+- **Material de Grado Aeroespacial:** Marco y varillas de titanio premium que ofrecen una sensación ultra ligera con alta resistencia a la corrosión y una durabilidad excepcional.
+- **Herrajes Duraderos:** Bisagras estables con estructura de barril 2+1 diseñadas para una suavidad operativa a largo plazo y una apertura/cierre fiable.
+- **Óptica Premium:** Lentes de nylon tenaz que proporcionan una resistencia al impacto y claridad superiores, con amplia personalización para tintes y recubrimientos.
+- **Confort Ergonómico:** Almohadillas nasales integradas de una sola pieza diseñadas para un ajuste seguro y cómodo sin necesidad de ajustes periódicos.
+- **Ventaja de Personalización:** Métodos integrales de aplicación de logotipos, incluyendo láser, estampado en caliente y adhesivos metálicos 3D, para elevar la identidad de la marca.
+- **Producción Escalable:** Capacidades completas de personalización OEM y ODM con un bajo MOQ de 300 piezas diseñado para marcas de gafas de alta gama y distribuidores de marca propia.
+
+## Perfecto Para
+
+- Marcas de Gafas Premium
+- Diseñadores Independientes de Gafas
+- Distribuidores de Marca Propia
+- Casas de Moda de Lujo
+- Etiquetas Deportivas y de Estilo de Vida Automotriz
+- Etiquetas de Moda Boutique
+
+## Resumen
+
+El titanio de grado aeroespacial define al KS-6144, ofreciendo una arquitectura ultra ligera que equilibra una alta resistencia a la corrosión con una estética de lujo sofisticada.
+
+Las lentes de nylon tenaz y el sistema de bisagras de barril 2+1 proporcionan la base técnica para una claridad óptica superior y una durabilidad mecánica a largo plazo.
+
+Con una personalización OEM/ODM integral y un bajo MOQ de 300 unidades, Kssmi dota a las casas de lujo y a los diseñadores independientes de la capacidad de lanzar gafas de titanio a medida con precisión de fabricación.

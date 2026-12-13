@@ -1,0 +1,87 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制醋酸纤维太阳镜"
+slug: "ks-6187-acetate-sunglasses"
+itemNo: "KS-6187"
+date: "2026-05-12"
+colors: "荧光绿 & 棕色条纹 & 半透明灰 & 红色 & 哈瓦那色 & 黑色"
+materials: "优质 马祖凯利、集美、金余板材 & 定制服务"
+serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
+moq: "300 副/款（每色100副）"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "53-19-145mm & 定制服务"
+frameMaterial: "优质板材镜框与镜腿"
+lensMaterial: "高韧性尼龙镜片 & 定制服务"
+designStyle: "时尚, 潮流, 独特, 型格, 经典, 中性"
+nosePads: "一体式鼻托"
+hinge: "4+3 铰链结构 & 定制服务 (5齿铰链 & 弹簧铰链)"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+acetateFeature: "轻质 & 耐用 & 色彩鲜艳"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-1.webp"
+gallery:
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-2.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-3.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-4.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-5.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-6.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-7.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-8.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-9.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-10.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-11.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-12.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-13.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-14.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-15.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-16.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-17.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-18.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-19.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-20.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-21.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-22.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-23.webp"
+  - "/media/products/ks-6187-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6187-24.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "定制圆形Panto板材太阳镜制造商 | KS-6187"
+seoDescription: "采用Mazzucchelli（马祖凯利）板材的圆形Panto太阳镜，配双梁造型。按OEM/ODM与自有品牌生产需求指定尼龙镜片；300付/款起订。"
+seoKeywords: "圆形Panto板材太阳镜, 板材太阳镜定制制造商, 马祖凯利板材太阳镜工厂, 圆框太阳镜OEM ODM, 板材太阳镜自有品牌, 定制Panto太阳镜供应商, 板材眼镜OEM制造"
+---
+
+## 特点
+
+- **优质材料：** 采用高品质 马祖凯利、集美、金余板材镜框与镜腿，色彩鲜艳、轻质且经久耐用。
+- **稳固配件：** 专业 4+3 铰链结构，确保卓越的稳定性和长期的开启顺滑度。
+- **高级光学：** 高性能韧性尼龙镜片，提供出色的清晰度和抗冲击性，并支持广泛的定制选项。
+- **人体工程学设计：** 一体式鼻托设计，确保佩戴稳固舒适，增强中性风格。
+- **专属定制：** 尺寸、铰链和材料具有全面的灵活性，可实现精确的品牌特定定制。
+- **可扩展生产：** 提供完整的 OEM 和 ODM 服务，300 件的低起订量专为奢侈时装品牌和独立眼镜设计师优化。
+
+## 适用对象
+
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 奢侈时装品牌
+- 精品时尚品牌
+- 概念店与多品牌店
+
+## 概览
+
+鲜艳的质感与稳固的结构在 KS-6187 中完美融合，该款型以其优质的 马祖凯利、集美、金余板材构造而著称。这些镜框呈现出轻质而耐用的美感，既捕捉了现代时尚潮流，又为不同的品牌系列保持了永恒的吸引力。
+
+4+3 铰链结构确保了长期的稳定性和顺滑的开启性能，辅以一体式鼻托，带来卓越的舒适体验。
+
+凭借灵活的 300 件最低订购量以及在尺寸和配件方面的广泛定制选项，KS-6187 为寻求卓越定制眼镜的奢侈时装品牌和独立设计师提供了可扩展的制造解决方案。

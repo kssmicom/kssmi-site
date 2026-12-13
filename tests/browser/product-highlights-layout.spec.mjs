@@ -48,17 +48,17 @@ for (const width of [390, 768, 1440]) {
 // enables a heading for only one SKU or drops localized Markdown content.
 const locales = ['en', 'zh', 'it', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'tr', 'ar', 'hi', 'ko', 'ms', 'vi', 'jv', 'tg'];
 for (const lang of locales) {
-  test(`KAS-514 ${lang}: every authored heading is visible on mobile and desktop`, async ({ page }, testInfo) => {
+  test(`KS-6086 ${lang}: every authored heading is visible on mobile and desktop`, async ({ page }, testInfo) => {
     await page.route('**/*', route => {
       const url = new URL(route.request().url());
       return ['127.0.0.1', 'localhost'].includes(url.hostname) ? route.continue() : route.abort();
     });
-    const markdown = readFileSync(new URL(`../../src/content/products/kas-514-acetate-sunglasses/kas-514-acetate-sunglasses.${lang}.md`, import.meta.url), 'utf8');
+    const markdown = readFileSync(new URL(`../../src/content/products/ks-6086-acetate-sunglasses/ks-6086-acetate-sunglasses.${lang}.md`, import.meta.url), 'utf8');
     const expectedHeadings = [...markdown.matchAll(/^## (.+)$/gm)].map(match => match[1]);
     expect(expectedHeadings).toHaveLength(3);
     for (const width of [390, 1440]) {
       await page.setViewportSize({ width, height: 1000 });
-      const response = await page.goto(`${lang === 'en' ? '' : `/${lang}`}/product/kas-514-acetate-sunglasses/`);
+      const response = await page.goto(`${lang === 'en' ? '' : `/${lang}`}/product/ks-6086-acetate-sunglasses/`);
       expect(response.status()).toBe(200);
       const content = page.locator('#highlights-content');
       const headings = content.locator(':scope > h2');

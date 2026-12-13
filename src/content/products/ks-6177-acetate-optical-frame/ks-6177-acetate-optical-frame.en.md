@@ -1,0 +1,74 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Acetate Optical Frame"
+slug: "ks-6177-acetate-optical-frame"
+itemNo: "KS-6177"
+date: "2026-05-10"
+colors: "Black, Tortoise, Teal with Havana"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetate & Customization"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model (100 Pair/Color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "47-20-148mm & Customization"
+frameMaterial: "Premium Acetate Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Retro, Stylish, Unique, Classic, Trendy, Fashion, Luxury, Unisex"
+nosePads: "Integrated Nose Pads"
+hinge: "3+2 Barrel Rivet Structure Hinges & Customization (5 Barrels & Spring Hinges)"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM Customization"
+acetateFeature: "Lightweight & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-1.webp"
+gallery:
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-2.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-3.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-4.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-5.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-6.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-7.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-8.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-9.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-10.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-11.webp"
+  - "/media/products/ks-6177-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6177-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Round Acetate Optical Frames Manufacturer | KS-6177"
+seoDescription: "Small round Mazzucchelli acetate optical frames with a teal front and Havana temples. Adapt the two-tone contrast for private label production; 300 pairs/model."
+seoKeywords: "round acetate optical frames, Mazzucchelli acetate eyeglass frames, custom acetate frames manufacturer, private label round frames OEM, teal and havana acetate frames, acetate eyewear factory, acetate frame colour development"
+---
+
+## Technical Features
+
+- **Premium Material:** Crafted from premium Mazzucchelli, JIMEI, JINYU acetate, offering a lightweight yet exceptionally durable structure with vibrant, long-lasting color depth.
+- **Engineered Hardware:** High-reliability 3+2 barrel rivet hinges providing stable, smooth temple movement with custom spring hinge options.
+- **Tenacious Optics:** High-durability nylon lenses providing excellent clarity and impact resistance with full bespoke coating options.
+- **Integrated Comfort:** Seamlessly integrated nose pads combined with a tailored 47-20-148mm geometry to deliver a balanced, slip-free fit.
+- **Bespoke Branding:** Extensive private label personalization options, including precision laser etching, hot stamping, and metal logo inserts.
+- **Scalable Production:** Flexible OEM and ODM manufacturing support with a low minimum order quantity of 300 pieces per model, tailored for Premium Eyewear Brands and Independent Eyewear Designers.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- Department Store Groups
+- Concept & Multi-Brand Stores
+
+## Overview
+
+For eyewear brands prioritizing deep color vibrancy and structural durability, this retro-inspired optical frame is sculpted from premium Mazzucchelli, JIMEI, JINYU acetate.
+
+Engineered for reliable long-term wear, it integrates a robust 3+2 barrel rivet hinge system and seamless nose pads to ensure a balanced, slip-free fit.
+
+With a low minimum order quantity of 300 pieces, Kssmi provides extensive private label customization—from bespoke temple hot stamping to custom colorways—empowering independent designers and luxury fashion houses to curate exclusive premium collections.

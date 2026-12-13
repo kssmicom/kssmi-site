@@ -11,7 +11,7 @@ materials:
       - 'कीहोल ब्रिज और रिवेट एक्सेंट'
       - 'कालातीत संग्रहों के लिए उपयुक्त'
     slug: 'classic-vintage'
-    image: '/media/products/kjs-012-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-012-1.webp'
+    image: '/media/products/ks-6108-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6108-1.webp'
 
   - name: 'मिनिमलिस्ट / मॉडर्न'
     subtitle: 'सादगी और हल्केपन पर केंद्रित एक साफ शैली दिशा।'
@@ -20,7 +20,7 @@ materials:
       - 'स्क्रूलेस हिंज और अल्ट्रा-थिन रिम्स'
       - 'लो-प्रोफाइल रोज़मर्रा के पहनने के लिए उपयुक्त'
     slug: 'minimalist-modern'
-    image: '/media/products/kao-501-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-501-1.webp'
+    image: '/media/products/ks-6222-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6222-1.webp'
 
   - name: 'बिजनेस / प्रोफेशनल'
     subtitle: 'साफ और स्थिर पहनने के लिए निर्मित एक परिष्कृत शैली दिशा।'
@@ -29,7 +29,7 @@ materials:
       - 'हाफ-रिम या रिमलेस विकल्प'
       - 'कार्यालय और दैनिक पेशेवर उपयोग के लिए उपयुक्त'
     slug: 'business-professional'
-    image: '/media/products/kto-006-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-006-1.webp'
+    image: '/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-1.webp'
 
   - name: 'फैशन / अवंत-गार्डे'
     subtitle: 'दृश्य प्रभाव और प्रवृत्ति अभिव्यक्ति पर केंद्रित एक साहसिक शैली दिशा।'
@@ -38,7 +38,7 @@ materials:
       - 'कलर ब्लॉकिंग और अनियमित कट'
       - 'फैशन-नेतृत्व वाले संग्रहों के लिए उपयुक्त'
     slug: 'fashion-avant-garde'
-    image: '/media/products/kso-011-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-011-1.webp'
+    image: '/media/products/ks-6264-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6264-1.webp'
 
   - name: 'स्पोर्ट / परफॉरमेंस'
     subtitle: 'गति और सुरक्षा के लिए डिज़ाइन की गई एक कार्यात्मक शैली दिशा।'
@@ -47,7 +47,7 @@ materials:
       - 'प्रभाव-प्रतिरोधी और एंटी-स्लिप सुविधाएँ'
       - 'सक्रिय और बाहरी उपयोग के लिए उपयुक्त'
     slug: 'sport-performance'
-    image: '/media/products/kss-044-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-044-1.webp'
+    image: '/media/products/ks-6138-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6138-1.webp'
 
   - name: 'ओवरसाइज़्ड / ग्लैमर'
     subtitle: 'मजबूत चेहरे की कवरेज के साथ एक स्टेटमेंट स्टाइल दिशा।'
@@ -56,5 +56,5 @@ materials:
       - 'हाई-पॉलिश फिनिश और सजावटी लहजे'
       - 'अभिव्यंजक फैशन लुक के लिए उपयुक्त'
     slug: 'oversized-glamour'
-    image: '/media/products/kjs-019-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-019-1.webp'
+    image: '/media/products/ks-6088-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6088-1.webp'
 ---

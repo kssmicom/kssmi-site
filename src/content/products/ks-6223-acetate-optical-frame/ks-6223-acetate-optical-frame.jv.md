@@ -1,0 +1,71 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Frame Optik Asetat Kustom"
+slug: "ks-6223-acetate-optical-frame"
+itemNo: "KS-6223"
+date: "2026-05-10"
+colors: "Kuning Floral karo Ungu, Teal Floral karo Jambon"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-140mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nylon Kuat & Kustomisasi"
+designStyle: "Kendel, Unik, Klasik, Gaya, Tren, Mewah, Unisex"
+nosePads: "Bantalan Irung Integrasi"
+hinge: "Engsel Struktur Rivet Tong 2+1 & Kustomisasi"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Warnane Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-1.webp"
+gallery:
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-2.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-3.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-4.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-5.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-6.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-7.webp"
+  - "/media/products/ks-6223-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6223-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen Frame Kacamata Cat-Eye Asetat Mazzucchelli | KS-6223"
+seoDescription: "Bingkai optik cat-eye kanthi pojok njaba munggah lan ngarep asetat motif. Kembangake kombinasi warna lan ukuran bingkai kanggo label pribadi; 300 pasang/model."
+seoKeywords: "produsen frame kacamata cat-eye asetat, produsen kacamata pesenan, frame optik cat-eye munggah, kacamata asetat merek dhewe, frame asetat Mazzucchelli, frame optik OEM ODM, bingkai asetat motif"
+---
+
+## Fitur
+
+- **Bahan Premium:** Digawe saka asetat Mazzucchelli, JIMEI, JINYU kelas donya, menehi jero warna sing padhang lan daya tahan jangka panjang sing luar biasa.
+- **Teknik Canggih:** Nampilake engsel struktur rivet tong 2+1 sing stabil sing dirancang kanggo kelancaran operasional sing konsisten lan integritas struktural.
+- **Optik Performa Dhuwur:** Dilengkapi lensa nylon kuat sing menehi kajelasan unggul lan tahan benturan kanti pilihan kustomisasi lengkap.
+- **Kenyamanan Ergonomis:** Dirancang nganggo bantalan irung integrasi kanggo njamin pas sing aman lan hipoalergenik kanggo macem-macem profil wajah nalika digunakake suwe.
+- **Kustomisasi Serba Guna:** Teknik aplikasi logo sing jembar kalebu laser, logam, lan cap panas ngidini penyelarasan merek sing tepat.
+- **Produksi Bisa Diukur:** Layanan OEM lan ODM lengkap kanthi MOQ rendah 300 unit sing dioptimalake kanggo Merek Kacamata Premium lan Pendesain Kacamata Independen.
+
+## Cocok kanggo
+
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Toko Konsep & Multi-Merek
+- Chain Optik High-End
+
+## Gambaran Umum
+
+Asetat Mazzucchelli, JIMEI, JINYU gabung ing frame iki kanggo menehi jero warna sing padhang lan umur struktural sing dijaluk dening merek mewah. Siluet unisex sing kendel nggabungake desain klasik kanthi estetika modern sing fokus ing tren.
+
+Engsel struktur rivet tong 2+1 lan bantalan irung integrasi njamin kelancaran operasional sing konsisten lan pas sing aman lan nyaman nalika digunakake suwe.
+
+Nawakake kustomisasi OEM lan ODM lengkap saka aplikasi logo kustom nganti produksi rendah 300 unit, model iki ngidini desainer independen lan rumah mode kanggo ngluncurake koleksi optik kelas dhuwur kanthi presisi lan skala.

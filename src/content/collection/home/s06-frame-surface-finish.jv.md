@@ -11,7 +11,7 @@ materials:
       - 'Nambahake jero warna bahan lan tahan tumpukan rereget.'
       - 'Cocog kanggo pigura asetat klasik, koleksi logam mewah.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Matte / Sandblasted'
     subtitle: 'Finishing buram sing ora mantulake cahya sing digawe kanthi ngowahi lumah kanthi fisik nganggo partikel abrasif.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Ndidhelikake sidik jari lan goresan cilik, nyedhiyakake genggeman taktil.'
       - 'Cocog kanggo pigura logam desain industri, model olahraga TR-90 utawa asetat modern.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Sikatan'
     subtitle: 'Finishing bertekstur sing nampilake garis tipis lan siji arah sing digores ing lumah logam.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Nambahake tekstur mekanik mentah lan nutupi nyandhang saben dina sing cilik.'
       - 'Cocog kanggo pigura logam maskulin, desain arsitektur titanium.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Potongan Berlian'
     subtitle: 'Teknik pemesinan CNC presisi sing ngukir segi multi-dimensi sing nangkep cahya ing pigura.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Nggawe kontras struktural sing cetha tanpa nambah bobot.'
       - 'Cocog kanggo pigura asetat profil kandel, model titanium berbingkai kandel premium.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Knurling / Pinggiran Koin'
     subtitle: 'Proses cap fisik sing nekanake pola alur sing terus-terusan menyang pinggiran logam utawa komponen.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Nambahake genggeman taktil lan rincian mekanik sing rumit.'
       - 'Cocog kanggo pigura kawat inspirasi antik, rincian ujung lan kuil kacamata ireng premium.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Plating IP / PVD'
     subtitle: 'Proses lapisan vakum sing ngikat lapisan logam tipis lan awet ing pigura.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Nyedhiyakake ketahanan goresan sing ekstrem lan perlindungan hypoallergenic.'
       - 'Cocog kanggo pigura optik lan kacamata ireng titanium lan baja tahan karat tingkat menengah nganti dhuwur.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Lukisan Warna'
     subtitle: 'Lapisan cair sing disemprotake ing pigura lan diobati kanggo nggawe lapisan warna non-logam sing padat.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Mbisakake pencocokan warna Pantone sing pas lan masking nada ganda.'
       - 'Cocog kanggo pigura logam fesyen, kacamata bocah-bocah sing warni.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Enamel / Epoksi'
     subtitle: 'Resin warna sing disuntikake ing rongga logam lan diobati kanggo mbentuk hiasan kaya keramik sing atos.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Nambahake jero warna sing cerah lan lokal tanpa ngecet kabeh pigura.'
       - 'Cocog kanggo pigura logam wanita premium, pinggiran kacamata ireng retro sing rinci.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Karet'
     subtitle: 'Lapisan poliuretan tutul lembut sing diterapake ing pigura utawa kuil sing kaku.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Nawakake genggeman anti-selip kaya kulit lan tahan kringet.'
       - 'Cocog kanggo kacamata ireng olahraga, pigura olahraga TR-90.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Anodisasi'
     subtitle: 'Proses elektrokimia sing ngandelake lapisan oksida alami aluminium utawa titanium kanggo ngasilake warna struktural.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Menehi warna logam tanpa nambah bobot utawa ngelupas, tahan karat banget.'
       - 'Cocog kanggo pigura olahraga aluminium-magnesium, kacamata beta-titanium ringan.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Finishing Antik'
     subtitle: 'Proses finishing pirang-pirang langkah sing kalebu plating lan penyikatan selektif kanggo nirokake logam lawas.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Nggawe estetika antik sing asli nalika nyegel logam saka karat sing nyata.'
       - 'Cocog kanggo koleksi optik warisan, reproduksi penerbang utawa panto klasik.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Etsa Kimia'
     subtitle: 'Proses subtraktif adhedhasar asam sing nglarutake pola kapadhetan dhuwur sing presisi langsung ing lumah logam.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Nggawe tekstur rumit ing wilayah sing wiyar luwih efisien tinimbang ukiran mekanik.'
       - 'Cocog kanggo jembatan logam inspirasi antik lan rincian kuil, pinggiran hiasan premium.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

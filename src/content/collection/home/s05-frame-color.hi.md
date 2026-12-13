@@ -11,7 +11,7 @@ materials:
       - 'मजबूत दृश्य प्रभाव'
       - 'बोल्ड एसीटेट फ्रेम के लिए उपयुक्त'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: 'पारदर्शी / क्रिस्टल'
     subtitle: 'उच्च प्रकाश संचरण के साथ एक स्पष्ट या हल्के रंग का पारभासी रंग।'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'आंतरिक हार्डवेयर को प्रदर्शित करता है'
       - 'न्यूनतम फ्रेम डिजाइन के लिए आदर्श'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: 'दूधिया / ओपल'
     subtitle: 'एक नरम, बादल जैसे प्रभाव के साथ एक अर्ध-पारभासी रंग।'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'नरम पेस्टल लुक'
       - 'महिलाओं और युवा शैलियों के लिए उपयुक्त'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: 'नियॉन / फ्लोरोसेंट'
     subtitle: 'उच्च संतृप्ति वाला एक अल्ट्रा-ब्राइट रंग।'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'ऊर्जावान और आधुनिक'
       - 'खेल और युवा संग्रह के लिए उपयुक्त'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: 'टॉरटॉइस / हवाना'
     subtitle: 'भूरे, काले और एम्बर टोन का एक क्लासिक चित्तीदार मिश्रण।'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'गर्म और कालातीत'
       - 'क्लासिक और विंटेज शैलियों के लिए आदर्श'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: 'धारीदार'
     subtitle: 'सामग्री के माध्यम से चलने वाली दृश्यमान धारियों वाला एक रैखिक रंग पैटर्न।'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'संरचित और ग्राफिक'
       - 'व्यावसायिक और वास्तुशिल्प शैलियों के लिए उपयुक्त'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: 'सींग / लकड़ी / संगमरमर'
     subtitle: 'सींग, लकड़ी या पत्थर की नकल करने वाली प्रकृति-प्रेरित बनावट।'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'प्रीमियम और हस्तनिर्मित'
       - 'लक्जरी और पर्यावरण-प्रेरित फ्रेम के लिए उपयुक्त'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: 'ग्लिटर / चमक'
     subtitle: 'सामग्री में एम्बेडेड परावर्तक गुच्छे या पन्नी के साथ एक फिनिश।'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'सजावटी और बोल्ड'
       - 'आकर्षक फैशन फ्रेम के लिए उपयुक्त'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: 'ढाल / फेड'
     subtitle: 'अंधेरे से प्रकाश की ओर एक सुचारू रंग संक्रमण।'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'हल्का दृश्य अनुभव'
       - 'दैनिक पहनने और बड़े आकार के फ्रेम के लिए उपयुक्त'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: 'दो-रंग / द्वि-रंग'
     subtitle: 'दो विपरीत रंगों के बीच एक स्पष्ट विभाजन।'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'बोल्ड और ग्राफिक'
       - 'रेट्रो और स्ट्रीटवियर शैलियों के लिए उपयुक्त'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: 'लेमिनेटेड'
     subtitle: 'विभिन्न रंगों को एक साथ जोड़ने वाली एक स्तरित एसीटेट प्रक्रिया।'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'मजबूत ब्रांड रंग नियंत्रण'
       - 'प्रीमियम OEM फ्रेम के लिए आदर्श'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: 'कलर ब्लॉक'
     subtitle: 'अलग-अलग रंग के हिस्सों से बना एक फ्रेम।'
     points:
@@ -99,7 +99,7 @@ materials:
       - 'लचीला रंग मिश्रण'
       - 'युवा और मॉड्यूलर रेंज के लिए उपयुक्त'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: 'ग्लॉसी बनाम मैट'
     subtitle: 'एक सतह उपचार जो प्रतिबिंब और स्पर्श को बदलता है।'
     points:
@@ -107,7 +107,7 @@ materials:
       - 'ग्लॉसी चमकता है, मैट पकड़ प्रदान करता है'
       - 'लक्जरी या सक्रिय शैलियों के लिए उपयुक्त'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: 'मानक प्लेटिंग'
     subtitle: 'धातु के फ्रेम पर एक इलेक्ट्रोप्लेटेड धातु कोटिंग।'
     points:
@@ -115,7 +115,7 @@ materials:
       - 'क्षरण का विरोध करने में मदद करता है'
       - 'एविएटर और धातु फ्रेम के लिए आदर्श'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'एंटीक फिनिश'
     subtitle: 'एक वृद्ध धातु फिनिश जो एक विंटेज लुक बनाता है।'
     points:
@@ -123,7 +123,7 @@ materials:
       - 'इतिहास से प्रेरित अहसास'
       - 'विंटेज धातु शैलियों के लिए उपयुक्त'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: 'तामचीनी / राल'
     subtitle: 'धातु के हिस्सों पर खांचे में भरा रंगीन राल।'
     points:
@@ -131,5 +131,5 @@ materials:
       - 'फ्लश और सटीक'
       - 'विस्तृत संयोजन धातु फ्रेम के लिए उपयुक्त'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Frame Optik Asetat Kustom"
+slug: "ks-6218-acetate-optical-frame"
+itemNo: "KS-6218"
+date: "2026-05-10"
+colors: "Ireng & Ijo Neon & Spark & Havana & Bulus Abrit"
+materials: "Asetat Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "53-19-145mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nilon Kuat & Kustomisasi"
+designStyle: "Unik, Klasik, Retro, Gaya, Trendi, Fesyen, Mewah, Unisex"
+nosePads: "Bantalan Irung Integrasi"
+hinge: "Engsel Struktur Rivet Barrel 4+3 & Kustomisasi (5 Barrel & Engsel Pegas)"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-1.webp"
+gallery:
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-2.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-3.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-4.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-5.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-6.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-7.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-8.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-9.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-10.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-11.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-12.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-13.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-14.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-15.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-16.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-17.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-18.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-19.webp"
+  - "/media/products/ks-6218-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6218-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen Label Pribadi Frame Optik Asetat Rangka Kandel | KS-6218"
+seoDescription: "Frame optik kotak kandel saka asetat Mazzucchelli kanthi alis cetha. Ngembangake kombinasi warna Havana lan neon sarta ukuran kanggo OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, frame kacamata asetat kotak kandel, produsen frame asetat kustom, frame asetat label pribadi ODM, pabrik kacamata asetat OEM, pemasok frame asetat Havana, pangembangan frame asetat kandel"
+---
+
+## Fitur
+
+- **Bahan Kelas Aerospace:** Asetat Mazzucchelli, JIMEI, JINYU premium ing ngarep lan gagang nyedhiyakake rasa entheng kanti daya tahan sing unggul lan jerone warna sing padhang.
+- **Hardware Kuat:** Engsel struktur rivet barrel 4+3 sing dirancang kanti presisi njamin kelancaran operasional jangka panjang lan stabilitas struktur.
+- **Desain Ergonomis:** Bantalan irung sing terintegrasi kanti mulus digawe kanggo kenyamanan sedina muput lan pas sing aman lan ora lunyu ing macem-macem profil rai.
+- **Optik Kinerja Dhuwur:** Lensa nilon sing kuwat kanti pilihan kustomisasi sing jembar kanggo warna lan lapisan supaya selaras kanti estetika merek tartamtu.
+- **Branding Khusus:** Macem-macem aplikasi logo kalebu laser karang lengo, cap panas, lan timbulan logam kanggo diferensiasi merek kelas dhuwur.
+- **Manufaktur sing Bisa Diukur:** Kapasitas kustomisasi OEM & ODM lengkap kanti MOQ 300 pcs sing sithik sing dirancang kanggo Rumah Mode Mewah lan Pendesain Kacamata Independen.
+
+## Cocok kanggo
+
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Label Busuk Fashion
+- Group Store Departemen
+
+## Ringkesan
+
+Asetat Mazzucchelli, JIMEI, JINYU sing padhang menehi karakter khas kanggo KS-6218, nyedhiyakake profil entheng sing tetep awet banget.
+
+Engsel rivet barrel 4+3 sing dirancang kanti presisi lan bantalan irung sing terintegrasi nyedhiyakake integritas struktur lan kenyamanan ergonomis sing dikarepake saka koleksi optik premium.
+
+Liwat kustomisasi OEM/ODM sing komprehensif lan MOQ 300 pcs sing gampang diakses, Kssmi menehi kekuwatan marang desainer independen lan rumah mode mewah kanggo ngembangake baris kacamata eksklusif kanti cepet lan akurat.

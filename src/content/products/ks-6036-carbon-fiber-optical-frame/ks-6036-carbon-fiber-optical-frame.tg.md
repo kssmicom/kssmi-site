@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Чорчӯбаи оптикии нахи карбони фармоишӣ"
+slug: "ks-6036-carbon-fiber-optical-frame"
+itemNo: "KS-6036"
+date: "2026-04-05"
+colors: "Чӯби Тиллоӣ & Нахи Карбони Сабзи Твилл & Нахи Карбони Оддии Ган Мати & Чӯби Нахи Карбони Оддии Нуқрагини Матӣ"
+materials: "Нахи Карбони Олӣ ва Титан"
+serviceMode: "Истеҳсоли шартномавӣ (OEM) & Тарроҳӣ ва истеҳсол (ODM) ( Фармоишсозӣ )"
+moq: "200 ҷуфт/модел"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-21-145mm & Фармоишсозӣ"
+frameMaterial: "Чорчӯбаи Нахи Карбони Олӣ ва Дастаки Титанӣ"
+lensMaterial: "Линзаи Нейлони Мустаҳкам & Фармоишсозӣ"
+designStyle: "Классикӣ, Мода, Пурҷило, Замонӣ, Боҳашамат, Юнисекс"
+nosePads: "Носгирҳои Резинӣ"
+hinge: "Халқаҳои Сохтори Баррелии 2+1 & Фармоишсозӣ"
+logo: "Чоп, Лазер, Лазер бо равған, Мӯҳри гарм, Нишони металлӣ, Барҷастасозӣ, Кристалл, Стикери 3D"
+service: "Истеҳсоли фармоишӣ / Тарроҳӣ ва Истеҳсол – Фармоишсозӣ"
+carbonFiberFeature: "Сабукӣ & Таносуби баланди қувва ба вазн & Чандирӣ & Пойдорӣ & Гипоаллергенӣ & Текстураи беназир"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-1.webp"
+gallery:
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-2.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-3.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-4.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-5.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-6.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-7.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-8.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-9.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-10.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-11.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-12.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-13.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-14.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-15.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Чорчӯбаҳои Оптикии Мудаввар аз Нахи Карбон OEM Истеҳсолкунанда | KS-6036"
+seoDescription: "Чорчӯбаҳои оптикии мудаввар аз нахи карбон бо дастаҳои титанӣ. Андоза ва рӯйпӯшро барои рушди тамғаи хусусӣ мутобиқ кунед; истеҳсоли OEM/ODM аз 200 ҷуфт/модел оғоз мешавад."
+seoKeywords: "чорчӯбаҳои оптикӣ аз нахи карбон, чорчӯбаҳои мудаввар аз нахи карбон, чорчӯбаҳои оптикии мудаввар ба фармоиш, чорчӯбаҳои нахи карбон бо тамғаи хусусӣ, истеҳсолкунандаи айнакҳои нахи карбон OEM, корхонаи чорчӯбаҳои оптикии ODM, таъминкунандаи айнакҳои карбону титан"
+---
+
+## Хусусиятҳо
+- **Маводи дараҷаи аэрокосмикӣ:** Чорчӯбаи нахи карбони олӣ ва дастакҳои титанӣ, ки эҳсоси сабукии фавқулоддаро бо таносуби ниҳоии қувва ба вазн пешниҳод мекунанд.
+- **Таҷҳизоти пойдор:** Халқаҳои сохтори баррелии устувори 2+1, ки барои ҳамвории дарозмуддати корӣ ва устувории чорчӯба тарҳрезӣ шудаанд.
+- **Оптикаи олӣ:** Линзаҳои нейлонии мустаҳкам, ки муқовимати баланди зарбаро бо имконоти васеи фармоишсозӣ барои мизоҷони ҷаҳонии B2B таъмин мекунаند.
+- **Раҳати тамоми рӯз:** Носгирҳои резинии эргономикӣ, ки барои мувофиқати бехатар ва гипоаллергенӣ ҳангоми истифодаи тӯлонии ҳаррӯза тарҳрезӣ шудаанд.
+- **Текстураҳои истисноӣ:** Ороишҳои беназири нахи карбон, аз ҷумла нақшҳои чӯб ва твилл, ки эстетикаи боҳашамати сатҳи баландро таъмин мекунанд.
+- **Истеҳсоли миқёсшаванда:** Имкониятҳои касбии фармоишсозии OEM ва ODM бо MOQ-и пасти 200 адад барои паҳнкунии ҷаҳонӣ.
+
+## Беҳтарин барои
+- Брендҳои айнаки Premium
+- Тарроҳони мустақили айнак
+- Брендҳои модаи бутик
+- Занҷираҳои оптикии баланд
+- Тақсимкунакҳои аломати хусусӣ
+- Хонаҳои модаи бой
+
+## Баррасӣ
+
+KS-6036 бо омехтаи баландсифати нахи карбони олӣ ва титани сабук тарҳрезӣ шудааст, ки профили мураккаби сохториро бо таносуби истисноии қувва ба вазн пешниҳод мекунад. Текстураҳои беназири чӯб ва твилл дар чорчӯба ба брендҳое, ки бахши айнакҳои боҳашаматро ҳадаф қарор медиҳанд, бартарии визуалии равшан медиҳанд.
+
+Системаи халқаҳои баррелии 2+1, ки бо дақиқ сохта шудааст, устувории доимии механикиро таъмин мекунад, дар ҳоле ки носгирҳои резинии эргономикӣ дар давоми тамоми рӯз роҳати гипоаллергениро фароҳам меоранд.
+
+Бо пешниҳоди доираи пурраи фармоишсозии ODM ва OEM бо миқдори ҳадди ақали фармоиши 200 адад, ин модел ба тарроҳони мустақил ва фурӯшандагони сатҳи баланд имкон медиҳад, ки коллексияҳои боҳашамати фармоиширо бо дақиқии истеҳсолӣ васеъ кунанд.
+

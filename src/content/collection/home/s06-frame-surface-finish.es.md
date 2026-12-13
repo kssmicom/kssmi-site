@@ -11,7 +11,7 @@ materials:
       - 'Realza la profundidad del color del material y resiste la acumulación de suciedad.'
       - 'Ideal para monturas clásicas de acetato, colecciones de lujo de metal.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Mate / Arenado'
     subtitle: 'Un acabado opaco y no reflectante creado alterando físicamente la superficie con partículas abrasivas.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Oculta huellas dactilares y arañazos menores, proporcionando un agarre táctil.'
       - 'Ideal para monturas de metal de diseño industrial, modelos deportivos modernos de TR-90 o acetato.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Cepillado'
     subtitle: 'Un acabado texturizado que presenta líneas finas y unidireccionales raspadas en una superficie metálica.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Añade una textura mecánica cruda y enmascara el desgaste diario menor.'
       - 'Ideal para monturas de metal masculinas, diseños arquitectónicos de titanio.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Corte de Diamante'
     subtitle: 'Una técnica de mecanizado CNC de precisión que esculpe facetas multidimensionales y reflectantes en la montura.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Crea un fuerte contraste estructural sin añadir peso.'
       - 'Ideal para monturas de acetato de perfil grueso, modelos premium de titanio de borde grueso.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Moleteado / Borde de Moneda'
     subtitle: 'Un proceso de estampado físico que presiona patrones de ranuras continuas en bordes o componentes metálicos.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Añade agarre táctil y detalles mecánicos intrincados.'
       - 'Ideal para monturas de alambre de inspiración vintage, detalles premium en varillas y terminales de gafas de sol.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Chapado IP / PVD'
     subtitle: 'Un proceso de recubrimiento al vacío que adhiere una capa metálica duradera y ultrafina a la montura.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Proporciona una extrema resistencia a los arañazos y protección hipoalergénica.'
       - 'Ideal para monturas ópticas y de sol de gama media-alta de titanio y acero inoxidable.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Pintura'
     subtitle: 'Un recubrimiento líquido pulverizado sobre la montura y curado para crear una capa de color sólido no metálico.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Permite la coincidencia exacta de color Pantone y el enmascaramiento de doble tono.'
       - 'Ideal para monturas de metal de moda, gafas coloridas para niños.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Esmalte / Resina Epoxi'
     subtitle: 'Una resina coloreada inyectada en cavidades metálicas y curada para formar una incrustación dura similar a la cerámica.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Añade profundidad de color vibrante y localizada sin necesidad de pintar toda la montura.'
       - 'Ideal para monturas premium de metal para mujer, bordes detallados de gafas de sol retro.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Engomado'
     subtitle: 'Un recubrimiento de poliuretano suave al tacto aplicado a monturas o varillas rígidas.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Ofrece un agarre antideslizante similar al de la piel y resiste el sudor.'
       - 'Ideal para gafas de sol deportivas, monturas de ropa activa TR-90.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Anodizado'
     subtitle: 'Un proceso electroquímico que engrosa la capa de óxido natural del aluminio o titanio para producir un color estructural.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Colorea el metal sin añadir peso ni pelarse, altamente resistente a la corrosión.'
       - 'Ideal para monturas deportivas de aluminio-magnesio, gafas ligeras de beta-titanio.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Acabado Antiguo'
     subtitle: 'Un proceso de acabado de múltiples pasos que implica chapado y cepillado selectivo para simular metal envejecido.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Crea una estética vintage auténtica mientras sella el metal contra la corrosión real.'
       - 'Ideal para colecciones ópticas históricas, reediciones clásicas de aviador o panto.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Grabado Químico'
     subtitle: 'Un proceso sustractivo a base de ácido que disuelve patrones precisos de alta densidad directamente en la superficie metálica.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Reproduce texturas complejas en áreas grandes de manera más eficiente que el grabado mecánico.'
       - 'Ideal para puentes de metal de inspiración vintage y detalles de varillas, bordes decorativos premium.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

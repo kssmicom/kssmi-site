@@ -11,7 +11,7 @@ materials:
       - 'جسر على شكل ثقب المفتاح ومفصلات برشام'
       - 'مناسب للمجموعات الخالدة'
     slug: 'classic-vintage'
-    image: '/media/products/kjs-012-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-012-1.webp'
+    image: '/media/products/ks-6108-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6108-1.webp'
 
   - name: 'بسيط / حديث'
     subtitle: 'اتجاه نمط نظيف يركز على البساطة والخفة.'
@@ -20,7 +20,7 @@ materials:
       - 'مفصلات بدون براغي وحواف رفيعة للغاية'
       - 'مناسب للارتداء اليومي البسيط'
     slug: 'minimalist-modern'
-    image: '/media/products/kao-501-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-501-1.webp'
+    image: '/media/products/ks-6222-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6222-1.webp'
 
   - name: 'عملي / احترافي'
     subtitle: 'اتجاه نمط راقٍ مصمم للارتداء النظيف والمستقر.'
@@ -29,7 +29,7 @@ materials:
       - 'خيارات نصف إطار أو بدون إطار'
       - 'مناسب للاستخدام المكتبي والمهني اليومي'
     slug: 'business-professional'
-    image: '/media/products/kto-006-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-006-1.webp'
+    image: '/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-1.webp'
 
   - name: 'عصري / طليعي'
     subtitle: 'اتجاه نمط جريء يركز على التأثير البصري والتعبير عن الموضة.'
@@ -38,7 +38,7 @@ materials:
       - 'تداخل الألوان وقصات غير منتظمة'
       - 'مناسب للمجموعات التي تقودها الموضة'
     slug: 'fashion-avant-garde'
-    image: '/media/products/kso-011-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-011-1.webp'
+    image: '/media/products/ks-6264-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6264-1.webp'
 
   - name: 'رياضي / أداء'
     subtitle: 'اتجاه نمط وظيفي مصمم للحركة والحماية.'
@@ -47,7 +47,7 @@ materials:
       - 'ميزات مقاومة للصدمات ومانعة للانزلاق'
       - 'مناسب للاستخدام النشط والخارجي'
     slug: 'sport-performance'
-    image: '/media/products/kss-044-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-044-1.webp'
+    image: '/media/products/ks-6138-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6138-1.webp'
 
   - name: 'كبير الحجم / جذاب'
     subtitle: 'اتجاه نمط بارز يوفر تغطية قوية للوجه.'
@@ -56,5 +56,5 @@ materials:
       - 'تشطيبات عالية اللمعان ولمسات زخرفية'
       - 'مناسب للإطلالات العصرية المعبرة'
     slug: 'oversized-glamour'
-    image: '/media/products/kjs-019-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-019-1.webp'
+    image: '/media/products/ks-6088-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6088-1.webp'
 ---

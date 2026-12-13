@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Индивидуальные Титановые Оправы для Очков"
+slug: "ks-6247-titanium-optical-frames"
+itemNo: "KS-6247"
+date: "2026-04-06"
+colors: "Черный & Зеленый & Розовый & Черепаховый"
+materials: "Премиум Титан"
+serviceMode: "Контрактное Производство & Проектирование и Производство ( Индивидуальный заказ )"
+moq: "300 пар/модель"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-16-148mm & Индивидуальный заказ"
+frameMaterial: "Оправа и Заушники из Премиум Титана"
+lensMaterial: "Линзы AC & Линзы из Прочного Нейлона & Индивидуальный заказ"
+designStyle: "Элегантный, Трендовый, Повседневный, Роскошный, Унисекс"
+nosePads: "Цельные Носоупоры"
+hinge: "Петли с 3-цилиндровой Структурой & Индивидуальный заказ"
+logo: "Тампопечать, Лазерная Гравировка, Лазерная Гравировка с Цветной Эмалью, Горячее Тиснение, Металлический Логотип, Тиснение Логотипа, Декор Кристаллами, Объемная Наклейка"
+service: "Контрактное производство / Производство по ODM – Индивидуальный заказ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-1.webp"
+gallery:
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-2.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-3.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-4.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-5.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-6.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-7.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-8.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-9.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-10.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-11.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-12.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-13.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-14.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-15.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Фабрика круглых титановых оправ под частной маркой | KS-6247"
+seoDescription: "Круглые титановые оправы с заушниками с узором и черепаховыми наконечниками; узор заушников и посадку адаптируем под OEM-производство, от 300 пар/модель."
+seoKeywords: "титановые оправы для очков на заказ, производитель круглых титановых оптических оправ, фабрика титановых оправ с узором на заушниках, круглые оптические оправы под частной маркой, поставщик титановых очков OEM/ODM, титановые оправы в черепаховом цвете на заказ, партнёр по производству титановых оправ"
+---
+
+## Особенности
+
+- **Премиум Материал:** Легкая и гипоаллергенная оправа и заушники из премиум титана, разработанные для экстремальной долговечности и долговременной коррозионной стойкости.
+- **Надежная Фурнитура:** Высокоточные петли с 3-цилиндровой структурой, обеспечивающие стабильную и неизменную плавность хода для продления срока службы изделия.
+- **Оптимизированный Комфорт:** Встроенные цельные носоупоры, разработанные для надежной, удобной посадки и минималистичного дизайна.
+- **Профессиональная Оптика:** Высококачественные линзы из AC и прочного нейлона, обеспечивающие превосходную четкость с широкими возможностями индивидуального покрытия.
+- **Универсальные Размеры:** Стандартные размеры 54-16-148 мм с полной поддержкой индивидуального заказа для удовлетворения специфических требований бренда и потребностей пациентов.
+- **Масштабируемое Производство:** Комплексные услуги OEM и ODM с низким MOQ в 300 штук, адаптированные для премиальных брендов очков и независимых дизайнеров очков.
+
+## Идеально Для
+
+- Премиальные бренды очков
+- Независимые дизайнеры очков
+- Дистрибьюторы частных марок
+- Дома моды люкс
+- Спортивные и автомобильные бренды
+- Премиальные оптические сети
+
+## Обзор
+
+Изготовленная с высокой точностью из премиального титана, оправа KS-6247 представляет собой сочетание легкости, долговечности и высококлассной оптической эстетики. Ее гипоаллергенная конструкция обеспечивает длительный комфорт, сохраняя при этом изысканный профессиональный профиль для рынка предметов роскоши.
+
+Встроенные цельные носоупоры и стабильные 3-цилиндровые петли спроектированы для обеспечения неизменных характеристик в условиях розничной торговли с большими объемами продаж.
+
+Благодаря поддержке полного индивидуального заказа линз и брендинга при низком минимальном заказе (MOQ) в 300 штук, эта модель представляет собой масштабируемое производственное решение для бутиковых модных брендов и премиальных оптических сетей.

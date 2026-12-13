@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制醋酸纤维太阳镜"
+slug: "ks-6219-acetate-sunglasses"
+itemNo: "KS-6219"
+date: "2026-05-07"
+colors: "黑色 & 透明 & 玳瑁色 & 橄榄绿"
+materials: "优质马祖凯利、集美、金余板材 & 定制服务"
+serviceMode: "代工生产 / 设计制造 定制服务"
+moq: "300 副/款 (每色100副)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-23-150mm & 定制服务"
+frameMaterial: "优质板材镜框与镜腿"
+lensMaterial: "强韧尼龙镜片 & 定制服务"
+designStyle: "大胆, 复古, 时尚, 有型, 潮流, 中性"
+nosePads: "一体化鼻托"
+hinge: "3+2 筒状结构铰链 & 定制服务"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+acetateFeature: "轻质 & 耐用 & 色彩鲜艳"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-1.webp"
+gallery:
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-2.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-3.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-4.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-5.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-6.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-7.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-8.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-9.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-10.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-11.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-12.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-13.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-14.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-15.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-16.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-17.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-18.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-19.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "定制圆形板材太阳镜OEM/ODM工厂 | KS-6219"
+seoDescription: "圆形板材太阳镜，厚边与外角上翘设计，采用马祖凯利（Mazzucchelli）板材；支持自有品牌尼龙镜片染色，300付/款。"
+seoKeywords: "马祖凯利板材太阳镜制造商, 圆形板材太阳镜OEM, 圆形板材太阳镜自有品牌, 定制染色尼龙镜片太阳镜, 太阳镜OEM工厂, 厚边板材眼镜供应商, 定制板材太阳镜制造商"
+---
+
+## 特点
+
+- **优质材料：** 采用世界一流的马祖凯利、集美、金余板材制成，具有卓越的耐用性和深邃、鲜艳的色彩深度。
+- **坚固五金：** 配备 3+2 筒状铰链，经过精密工程设计，确保长期运行平稳和结构稳定。
+- **高冲击光学：** 采用强韧尼龙镜片，提供卓越的清晰度和抗冲击性，并提供广泛的定制涂层选项。
+- **无缝舒适：** 采用一体化鼻托设计，提供简洁、简约的美感，同时确保稳固舒适的佩戴感。
+- **多功能尺寸：** 专业平衡的 49-23-150mm 比例和大方的中性设计风格，适用于全球多元化市场。
+- **可扩展生产：** 全面的 OEM 和 ODM 服务，起订量仅为 300 件，专为奢侈时装屋和独立眼镜设计师量身定制。
+
+## 适用对象
+
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 奢侈时装品牌
+- 精品时尚品牌
+- 概念店与多品牌店
+
+## 概览
+
+KS-6219 采用世界一流的马祖凯利、集美、金余板材打造，体现了大胆、复古的设计美学，与当代时尚潮流共鸣。该材料深邃、鲜艳的色彩深度和高透明度的饰面为高端眼镜系列提供了精致的基础。
+
+一体化鼻托和精密设计的 3+2 筒状铰链确保了无缝的贴合感和持久的结构稳定性，在坚固的性能与轻盈的中性轮廓之间取得了平衡。
+
+通过全面的 OEM 和 ODM 服务提供，起订量灵活（300 件），该型号为定制品牌和定制镜片涂层提供了广阔的空间，助力奢侈时装品牌和精品标签扩展其私有品牌产品线。

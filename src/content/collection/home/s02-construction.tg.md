@@ -11,7 +11,7 @@ materials:
       - 'Кӯмак мекунад кунҷҳои ғафси линзаро пинҳон кунад'
       - 'Бо аксари маводҳои чорчӯба кор мекунад'
     slug: 'full-rim-eyewear'
-    image: '/media/products/kas-010-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-010-1.webp'
+    image: '/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp'
 
   - name: 'Чорчӯбаи ним'
     subtitle: 'Сохтори сабук, ки канори поёни линзаро кушода мемонад.'
@@ -20,7 +20,7 @@ materials:
       - 'Майдони диди поёнии равшантар'
       - 'Ресмони нейлонӣ ё системаҳои шабеҳи таваққуфро истифода мебарад'
     slug: 'half-rim-eyewear'
-    image: '/media/products/kjs-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-020-1.webp'
+    image: '/media/products/ks-6202-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6202-1.webp'
 
   - name: 'Бечорчӯба'
     subtitle: 'Сохтори минималистӣ, ки дар он линзаҳо мустақиман ба қисмҳои чорчӯба насб карда мешаванд.'
@@ -29,7 +29,7 @@ materials:
       - 'Линзаҳои мустаҳкам ва пармакунии дақиқро талаб мекунад'
       - 'Барои тарҳҳои тоза ва оқилона мувофиқ аст'
     slug: 'rimless-eyewear'
-    image: '/media/products/krs-205-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-205-1.webp'
+    image: '/media/products/ks-6273-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6273-1.webp'
 
   - name: 'Клип-он'
     subtitle: 'Сохтори бисёрмақсада, ки имкон медиҳад клипи офтобӣ ба чорчӯбаҳои оптикӣ пайваст карда шавад.'
@@ -38,7 +38,7 @@ materials:
       - 'Пайвастшавии клипи магнитӣ ё ҳамоҳангшуда'
       - 'Барои айнакҳои таъиноти дугона амалӣ аст'
     slug: 'clip-on-eyewear'
-    image: '/media/products/kts-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-020-1.webp'
+    image: '/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp'
 
   - name: 'Тобхобандашаванда'
     subtitle: 'Сохтори паймон, ки барои нигоҳдорӣ ва сафар ба осонӣ қат мешавад.'
@@ -47,7 +47,7 @@ materials:
       - 'Андозаи нигоҳдории қулай барои ҷайб'
       - 'Назорати дақиқи пӯшидашавиро талаб мекунад'
     slug: 'folding-eyewear'
-    image: '/media/products/kts-207-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-207-1.webp'
+    image: '/media/products/ks-6057-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6057-1.webp'
 
   - name: 'Бардоранда'
     subtitle: 'Сохтори дуқабата бо қисми линзаи пешӣ, ки ба боло бардошта мешавад.'
@@ -56,5 +56,5 @@ materials:
       - 'Механизми болгаи дар боло насбшуда'
       - 'Услуби функсионалии аз ретро илҳомёфта'
     slug: 'flip-up-eyewear'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-1.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-1.webp'
 ---

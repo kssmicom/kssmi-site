@@ -1,0 +1,66 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Metal Optik Çerçeve"
+slug: "ks-6077-metal-optical-frames"
+itemNo: "KS-6077"
+date: "2026-05-01"
+colors: "Parlak Altın ile Mor"
+materials: "Premium Metal"
+serviceMode: "OEM / ODM Üretim ( Özelleştirme )"
+moq: "300 çift/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-140mm & Özelleştirme"
+frameMaterial: "Premium Asetat Çerçeve ve Metal Sap"
+lensMaterial: "AC, TAC, PC, Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Benzersiz, Moda, Şık, Klasik, Trend, Lüks, Unisex"
+nosePads: "Şeffaf Silikon Entegre Burun Tamponları"
+hinge: "2+1 Varil Kompozit Yapı Menteşeler & Özelleştirme"
+electroplating: "İyon Kaplama"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6077-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6077-1.webp"
+gallery:
+  - "/media/products/ks-6077-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6077-2.webp"
+  - "/media/products/ks-6077-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6077-3.webp"
+  - "/media/products/ks-6077-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6077-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Özel Etiket Geometrik Metal Çerçeve Üreticisi | KS-6077"
+seoDescription: "Parlak altın üst bara ve asetat detaylara sahip mor geometrik metal çerçeveler. 300 çift/model esasına göre ODM ile renk ve kaplama geliştirin."
+seoKeywords: "geometrik metal optik çerçeveler, özel asetat metal hibrit çerçeveler, özel etiket geometrik gözlük üreticisi, OEM ODM metal optik çerçeveler, altın üst barlı metal gözlükler, özel metal gözlük tedarikçisi, mor metal optik çerçeve fabrikası"
+---
+
+## Özellikler
+
+- **Birinci Sınıf Hibrit Yapı:** Sofistike, hafif ve dayanıklı bir estetik için yüksek kaliteli asetat çerçeve ön kısmı ile şık metal sapların birleşimi.
+- **Kararlı Donanım:** Uzun süreli operasyonel pürüzsüzlük ve yapısal güvenilirlik için tasarlanmış hassas 2+1 varil kompozit menteşeler.
+- **Dayanıklı Yüzey Kaplaması:** Gelişmiş iyon kaplama (Ion Plating), korozyona ve günlük aşınmaya dayanıklı, uzun ömürlü, hipoalerjenik bir kaplama sağlar.
+- **Özelleştirilebilir Optikler:** Profesyonel düzeyde renklendirme ve kaplama seçenekleriyle Dayanıklı Naylon ve TAC dahil esnek lens uyumluluğu.
+- **Optimize Edilmiş Konfor:** Uzun süreli günlük kullanım için güvenli, basınçsız bir uyum sağlamak üzere tasarlanmış entegre şeffaf silikon burun tamponları.
+- **Ölçeklenebilir Üretim:** Bağımsız Gözlük Tasarımcıları ve Özel Marka Dağıtımcıları için özel olarak tasarlanmış 300 parçalık MOQ ile tam OEM ve ODM özelleştirme yetenekleri.
+
+## İçin Mükemmel
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Lüks Moda Evleri
+- Yüksek Segment Optik Zincirleri
+- Butik Moda Markaları
+
+## Genel Bakış
+
+Yüksek kaliteli bir asetat ön kısmı rafine metal saplarla birleştiren bu hibrit çerçeve, hafif konfor ve kalıcı gücün sofistike bir dengesini sunar. Gelişmiş Ion Plating işlemi, çerçevenin birinci sınıf estetiğini zaman içinde koruyan dayanıklı, hipoalerjenik bir kaplama sağlar.
+
+Yapısal bütünlük, uzun vadede sorunsuz mekanik performans sağlayan hassas işlenmiş 2+1 varil kompozit menteşelerle güçlendirilmiştir.
+
+Tam OEM ve ODM özelleştirme yetenekleri ve modernize edilmiş 300 parçalık MOQ ile KS-6077, butik markaların ve üst düzey optik zincirlerin ısmarlama, moda öncüsü tasarımları profesyonel portföylerine entegre etmelerine olanak tanır.

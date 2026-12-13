@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
-const product = '/product/kao-001-acetate-optical-frame/';
-const otherProduct = '/product/kao-003-acetate-optical-frame/';
+const product = '/product/ks-6134-acetate-optical-frame/';
+const otherProduct = '/product/ks-6160-acetate-optical-frame/';
 const mediaUrl = 'https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b02394588e66b398e4/main.mp4';
 
 test('product video waits for activation and offers a retry after a media failure', async ({ page }) => {
@@ -19,7 +19,7 @@ test('product video waits for activation and offers a retry after a media failur
   const play = section.locator('[data-video-play]');
   await expect(page.locator('product-video-player')).toHaveAttribute('data-initialized', 'true');
   await expect(page.locator('main #product-video product-video-player')).toHaveCount(1);
-  await expect(section.locator('img')).toHaveAttribute('src', /kao-001-video-poster\.webp$/);
+  await expect(section.locator('img')).toHaveAttribute('src', /ks-6134-video-poster\.webp$/);
   await expect(page.locator('[data-gallery-index][data-full$="-poster.webp"]')).toHaveCount(0);
   await expect(video).not.toHaveAttribute('src');
   await expect(video).toHaveAttribute('preload', 'none');

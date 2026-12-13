@@ -1,0 +1,87 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Frame Optik Asetat Kustom"
+slug: "ks-6227-acetate-optical-frame"
+itemNo: "KS-6227"
+date: "2026-05-10"
+colors: "Ireng & Abu-abu Transparan & Havana & Shampanye & Bening & Oliver"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-20-145mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nilon Kuat & Kustomisasi"
+designStyle: "Unik, Kendel, Klasik, Retro, Gaya, Trendi, Fesyen, Mewah, Unisex"
+nosePads: "Bantalan Irung Integrasi"
+hinge: "Engsel Struktur Rivet 4+3 Barrel & Kustomisasi (5 Barrels & Engsel Pegas)"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Semangat"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-1.webp"
+gallery:
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-2.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-3.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-4.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-5.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-6.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-7.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-8.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-9.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-10.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-11.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-12.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-13.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-14.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-15.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-16.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-17.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-18.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-19.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-20.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-21.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-22.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-23.webp"
+  - "/media/products/ks-6227-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6227-24.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pabrik frame asetat kothak bunder label pribadi | KS-6227"
+seoDescription: "Frame optik asetat kothak bunder saka asetat Mazzucchelli, JIMEI utawa JINYU; ngembangake warna lan ukuran kanggo label pribadi utawa OEM/ODM, 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, produsen frame asetat kothak bunder, frame kacamata asetat label pribadi, frame optik asetat Havana OEM, ukuran frame asetat kustom, pabrik kacamata asetat ODM, pemasok frame asetat"
+---
+
+## Fitur
+
+- **Bahan Kinerja Dhuwur:** Konstruksi asetat premium Mazzucchelli, JIMEI, JINYU sing nawarake estetika semangat kanthi entheng lan awet sing luar biasa.
+- **Hardware Presisi:** Engsel struktur rivet 4+3 barrel stabilitas dhuwur sing dirancang kanggo integritas struktural sing unggul lan kelancaran operasional jangka panjang.
+- **Optik Canggih:** Lensa nilon kuwat sing nampilake pilihan kustomisasi komprehensif kanggo warna khusus lan lapisan pelindung.
+- **Kenyamanan Ergonomis:** Bantalan irung integrasi sing lancar dirancang kanthi teliti kanggo nyedhiyakake pas sing aman lan nyaman kanggo panggunaan saben dina sing suwe.
+- **Estetika Serbaguna:** Gabungan unik desain wani inspirasi retro lan gaya modern sing dadi tren, dipoles nganggo tangan kanggo asil pungkasan mewah premium.
+- **Produksi Bisa Skala:** Kapasitas kustomisasi OEM lan ODM lengkap kanthi jumlah pesenan minimal 300 unit sing dicocokake kanggo Rumah Mode Mewah lan Pendesain Kacamata Independen.
+
+## Cocok kanggo
+
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Label Busuk Fashion
+- Toko Konsep & Multi-Merek
+
+## Ringkesan
+
+Campuran canggih asetat Mazzucchelli, JIMEI, JINYU nemtokake KS-6227, nawarake sasis sing semangat nanging entheng kanggo merek kacamata sing fokus ing estetika inspirasi warisan.
+
+Arsitektur engsel rivet 4+3 barrel nyedhiyakake dhasar mekanik sing kuwat, dipasangake karo bantalan irung integrasi sing lancar kanggo kenyamanan ergonomis sing terus-menerus.
+
+Kanthi ndhukung spesifikasi OEM lan ODM pesanan ing tingkat minimal mung 300 unit, model iki ngidini desainer independen lan rumah mode mewah nambah koleksi dhuwur kanthi otonomi desain lengkap.

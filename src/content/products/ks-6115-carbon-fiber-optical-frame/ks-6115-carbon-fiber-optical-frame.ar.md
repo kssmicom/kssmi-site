@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "إطار بصري مخصص من ألياف الكربون"
+slug: "ks-6115-carbon-fiber-optical-frame"
+itemNo: "KS-6115"
+date: "2026-04-05"
+colors: "خشب ذهبي & ألياف كربون خضراء بنسيج مبرد & ألياف كربون بنسيج سادة رمادي داكن مطفي & ألياف كربون بنسيج سادة وتأثير خشبي فضي مطفي"
+materials: "ألياف كربون فاخرة وتيتانيوم"
+serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
+moq: "200 زوج/نموذج"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-22-145mm & خدمة مخصصة"
+frameMaterial: "إطار من ألياف الكربون الفاخرة وأذرع من التيتانيوم"
+lensMaterial: "عدسات نايلون متينة & خدمة مخصصة"
+designStyle: "كلاسيكي، عصري، أنيق، مواكب للموضة، فاخر، للجنسين"
+nosePads: "وسائد أنف مطاطية"
+hinge: "مفصلات بهيكل برميلي 2+1 & خدمة مخصصة"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+carbonFiberFeature: "خفة الوزن & نسبة قوة إلى وزن عالية & مرونة & متانة & لا يسبب الحساسية & ملمس فريد"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-1.webp"
+gallery:
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-2.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-3.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-4.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-5.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-6.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-7.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-8.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-9.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-10.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-11.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-12.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-13.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-14.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-15.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنّع OEM إطارات مربعة بحواف مستديرة من الكربون مخصص | KS-6115"
+seoDescription: "إطارات نظارات طبية مربعة بحواف مستديرة من ألياف الكربون مع أذرع من التيتانيوم. عند 200 زوج/نموذج، اختر تشطيبات تويل أو سادة أو بمظهر خشبي لإنتاج العلامة الخاصة OEM/ODM."
+seoKeywords: "إطارات نظارات طبية من ألياف الكربون, إطارات مربعة بحواف مستديرة من الكربون, نظارات كربون مخصصة, إطارات طبية بعلامة خاصة OEM, مصنع إطارات كربون, مورد إطارات ODM, إطارات طبية بأذرع تيتانيوم"
+---
+
+## الميزات
+- **مادة من فئة الطيران:** إطار من ألياف الكربون الفاخرة مقترن بأذرع من التيتانيوم، مما يوفر إحساساً بخفة الوزن الفائقة مع نسبة قوة إلى وزن استثنائية.
+- **أجزاء متينة:** مفصلات ثابتة بهيكل برميلي 2+1 مصممة لضمان سلاسة التشغيل على المدى الطويل واستقرار الإطار.
+- **بصريات فاخرة:** عدسات نايلون متينة توفر مقاومة فائقة للصدمات مع خيارات تخصيص واسعة للأسواق العالمية.
+- **راحة طوال اليوم:** وسائد أنف مطاطية مريحة مصممة لتوفير ملاءمة آمنة ولا تسبب الحساسية للارتداء اليومي الطويل.
+- **أنسجة حصرية:** أنسجة فريدة من ألياف الكربون بأنماط خشبية ومبردية، مما يوفر جمالية فاخرة وراقية للعلامات التجارية المتميزة.
+- **مرونة التصنيع:** خدمات احترافية OEM وODM بحد أدنى للطلب منخفض يبلغ 200 قطعة، مما يدعم التوزيع العالمي القابل للتوسع.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- علامات رياضية وأسلوب حياة السيارات
+- بيوت أزياء فاخرة
+- سلاسل بصرية راقية
+
+## نظرة عامة
+
+يمثل طراز KS-6115 اندماجاً متطوراً بين ألياف الكربون من فئة الطيران والتيتانيوم المكرر، مما يوفر حلاً بصرياً فائق الخفة مع جمالية فاخرة متميزة. توفر الأنسجة الخشبية والمبردية الفريدة هوية بصرية فاخرة تلقى صدى لدى البوتيكات الراقية وعلامات أسلوب الحياة.
+
+صُممت المفصلات ذات الهيكل البرميلي 2+1 ووسائد الأنف المطاطية المضادة للحساسية لضمان سلاسة التشغيل على المدى الطويل، مما يضمن ثباتاً استثنائياً وراحة طوال اليوم لمرتديها.
+
+من خلال دعم التخصيص الشامل لـ OEM وODM بدءاً من حد أدنى للطلب يبلغ 200 قطعة، تمكّن Kssmi المصممين المستقلين وموزعي العلامات التجارية الخاصة من بناء مجموعات نظارات مخصصة بمكونات هندسية دقيقة.

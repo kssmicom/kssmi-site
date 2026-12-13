@@ -11,7 +11,7 @@ materials:
       - 'Werna lapisan sing sugih lan finish polesan'
       - 'Gampang dibentuk dadi siluet sing wani'
     slug: 'acetate-eyewear'
-    image: '/media/products/kas-007-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-007-1.webp'
+    image: '/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-1.webp'
 
   - name: 'Kacamata Titanium'
     subtitle: 'Bahan logam entheng premium kanthi kekuwatan, tahan korosi, lan kenyamanan.'
@@ -20,7 +20,7 @@ materials:
       - 'Apik banget entheng, kuwat, lan hypoallergenic'
       - 'Cocog kanggo desain minimalis premium'
     slug: 'titanium-eyewear'
-    image: '/media/products/kts-212-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-212-1.webp'
+    image: '/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-1.webp'
 
   - name: 'Kacamata Beta Titanium'
     subtitle: 'Logam fleksibel premium kanthi pemulihan bentuk sing apik lan profil tipis.'
@@ -29,7 +29,7 @@ materials:
       - 'Pemulihan pengerutan sing apik banget'
       - 'Apik kanggo desain langsing lan tanpa sekrup'
     slug: 'beta-titanium-eyewear'
-    image: '/media/products/kjs-005-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-005-1.webp'
+    image: '/media/products/ks-6076-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6076-1.webp'
 
   - name: 'Kacamata Monel / Perak Nikel'
     subtitle: 'Bahan logam klasik kanthi bentuk stabil lan perakitan sing gampang.'
@@ -38,7 +38,7 @@ materials:
       - 'Gampang digawe lan disesuaikan'
       - 'Apik kanggo desain sing diilhami vintage'
     slug: 'monel-nickel-silver-eyewear'
-    image: '/media/products/kjs-024-metal-sunglasses/oem-odm-customized-metal-sunglasses-kjs-024-1.webp'
+    image: '/media/products/ks-6170-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6170-1.webp'
 
   - name: 'Kacamata Serat Karbon'
     subtitle: 'Bahan kinerja dhuwur kanthi struktur kuwat lan entheng.'
@@ -47,7 +47,7 @@ materials:
       - 'Entheng banget kanthi kekuwatan dhuwur'
       - 'Tekstur tenunan sing khas lan daya tarik modern'
     slug: 'carbon-fiber-eyewear'
-    image: '/media/products/kss-033-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-033-1.webp'
+    image: '/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-1.webp'
 
   - name: 'Kacamata Nilon'
     subtitle: 'Bahan kinerja sing tangguh kanthi ketahanan lan ketahanan cuaca.'
@@ -56,7 +56,7 @@ materials:
       - 'Struktur tahan retak lan stres'
       - 'Apik kanggo desain busana aktif'
     slug: 'nylon-eyewear'
-    image: '/media/products/kas-311-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-311-1.webp'
+    image: '/media/products/ks-6183-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6183-1.webp'
 
   - name: 'Kacamata TR-90'
     subtitle: 'Bahan memori sing entheng banget kanthi keluwesan lan kenyamanan sedina muput.'
@@ -65,7 +65,7 @@ materials:
       - 'Fleksibel kanthi pemulihan wujud'
       - 'Nyaman kanggo nyandhang sing suwe'
     slug: 'tr90-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 
   - name: 'Kacamata Polikarbonat (PC)'
     subtitle: 'Bahan sing impact dhuwur dirancang kanggo ketahanan lan produksi massal.'
@@ -74,7 +74,7 @@ materials:
       - 'Tahan pecah lan awet'
       - 'Cocog kanggo program jumlah akeh'
     slug: 'polycarbonate-pc-eyewear'
-    image: '/media/products/kas-142-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-142-1.webp'
+    image: '/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-1.webp'
 
   - name: 'Kacamata Baja Tahan Karat'
     subtitle: 'Logam awet kanthi profil tipis lan tahan suwe.'
@@ -83,7 +83,7 @@ materials:
       - 'Kuat lan cocog kanggo wujud ramping'
       - 'Cocog kanggo desain modern sing resik'
     slug: 'stainless-steel-eyewear'
-    image: '/media/products/kms-227-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-227-1.webp'
+    image: '/media/products/ks-6093-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6093-1.webp'
 
   - name: 'Kacamata Logam Memori'
     subtitle: 'Logam sing bali menyang wujud asline, dirancang kanggo nyandhang sedina-dina kanthi fleksibel.'
@@ -92,7 +92,7 @@ materials:
       - 'Bantu ngurangi karusakan saka panggunaan sedina-dina'
       - 'Nambah nilai fungsi menyang koleksi'
     slug: 'memory-metal-eyewear'
-    image: '/media/products/kms-136-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-136-1.webp'
+    image: '/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp'
 
   - name: 'Kacamata Aluminium'
     subtitle: 'Logam entheng kanthi struktur kaku lan finish permukaan sing wani.'
@@ -101,7 +101,7 @@ materials:
       - 'Entheng, kaku, lan gampang rampung'
       - 'Kerja kanthi apik nganggo werna anodized'
     slug: 'aluminum-eyewear'
-    image: '/media/products/kms-229-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-229-1.webp'
+    image: '/media/products/ks-6277-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6277-1.webp'
 
   - name: 'Kacamata Bio-Asetat'
     subtitle: 'Bahan adhedhasar tanduran kanthi tampilan lan rasane asetat.'
@@ -110,7 +110,7 @@ materials:
       - 'Biodegradable lan adhedhasar tanduran'
       - 'Apik kanggo koleksi sing fokus ing ESG'
     slug: 'bio-acetate-eyewear'
-    image: '/media/products/kas-020-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-020-4.webp'
+    image: '/media/products/ks-6200-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6200-4.webp'
 
   - name: 'Kacamata Kayu / Pring'
     subtitle: 'Bahan alami kanthi tekstur gandum lan penampilan sing khas.'
@@ -128,7 +128,7 @@ materials:
       - 'Rampung alami lan gawenan tangan'
       - 'Bahan premium sing khas banget'
     slug: 'buffalo-horn-eyewear'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
 
   - name: 'Kacamata Injeksi CP'
     subtitle: 'Bahan cetakan sing hemat biaya kanggo produksi fashion sing efisien.'
@@ -137,7 +137,7 @@ materials:
       - 'Rampung nggilap lan produksi efisien'
       - 'Apik kanggo program volume komersial'
     slug: 'injection-cp-eyewear'
-    image: '/media/products/kas-301-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-301-5.webp'
+    image: '/media/products/ks-6026-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6026-5.webp'
 
   - name: 'Kacamata Ultem (PEI)'
     subtitle: 'Resin kanthi stabilitas dhuwur, tahan panas, lan retensi wujud sing kuwat.'

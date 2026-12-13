@@ -11,7 +11,7 @@ materials:
       - 'Rehausse la profondeur de la couleur du matériau et résiste à l''accumulation de saleté.'
       - 'Idéal pour les montures classiques en acétate, les collections luxueuses en métal.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Mat / Sablé'
     subtitle: 'Une finition mate et non réfléchissante créée en altérant physiquement la surface avec des particules abrasives.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Masque les empreintes digitales et les rayures mineures, offrant une prise en main tactile.'
       - 'Idéal pour les montures en métal au design industriel, les modèles sportifs modernes en TR-90 ou acétate.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Brossé'
     subtitle: 'Une finition texturée présentant de fines lignes unidirectionnelles grattées sur une surface métallique.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Ajoute une texture mécanique brute et masque l''usure quotidienne mineure.'
       - 'Idéal pour les montures masculines en métal, les designs architecturaux en titane.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Taille Diamant'
     subtitle: 'Une technique d''usinage CNC de précision qui sculpte des facettes multidimensionnelles et réfléchissantes dans la monture.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Crée un fort contraste structurel sans ajouter de poids.'
       - 'Idéal pour les montures en acétate à profil épais, les modèles haut de gamme en titane à bords larges.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Moletage / Bordure à Motif'
     subtitle: 'Un processus d''estampage physique qui imprime des motifs à rainures continues sur les cerclages ou les composants métalliques.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Ajoute une adhérence tactile et des détails mécaniques complexes.'
       - 'Idéal pour les montures en fil métallique d''inspiration vintage, les détails haut de gamme sur les branches et les tenons des lunettes de soleil.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Placage IP / PVD'
     subtitle: 'Un processus de revêtement sous vide qui lie une couche métallique durable et ultra-fine à la monture.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Offre une résistance extrême aux rayures et une protection hypoallergénique.'
       - 'Idéal pour les montures optiques et solaires moyen à haut de gamme en titane et en acier inoxydable.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Peinture'
     subtitle: 'Un revêtement liquide pulvérisé sur la monture et durci pour créer une couche de couleur unie non métallique.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Permet la correspondance exacte des couleurs Pantone et le masquage bicolore.'
       - 'Idéal pour les montures métalliques de mode, les lunettes colorées pour enfants.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Émail / Résine Époxy'
     subtitle: 'Une résine colorée injectée dans des cavités métalliques et durcie pour former une incrustation dure semblable à de la céramique.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Ajoute une profondeur de couleur vibrante et localisée sans peindre entièrement la monture.'
       - 'Idéal pour les montures féminines haut de gamme en métal, les cerclages détaillés de lunettes de soleil rétro.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Gommé'
     subtitle: 'Un revêtement en polyuréthane doux au toucher appliqué sur des montures ou des branches rigides.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Offre une adhérence antidérapante semblable à la peau et résiste à la transpiration.'
       - 'Idéal pour les lunettes de soleil de sport, les montures de sport en TR-90.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Anodisation'
     subtitle: 'Un processus électrochimique qui épaissit la couche d''oxyde naturelle de l''aluminium ou du titane pour produire une couleur structurelle.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Colore le métal sans ajouter de poids ni s''écailler, très résistant à la corrosion.'
       - 'Idéal pour les montures de sport en aluminium-magnésium, les lunettes légères en bêta-titane.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Finition Antique'
     subtitle: 'Un processus de finition en plusieurs étapes impliquant un placage et un brossage sélectif pour simuler un métal vieilli.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Crée une esthétique vintage authentique tout en scellant le métal contre la corrosion réelle.'
       - 'Idéal pour les collections optiques patrimoniales, les rééditions de classiques aviateurs ou pantos.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Gravure Chimique'
     subtitle: 'Un processus soustractif à base d''acide qui dissout des motifs précis à haute densité directement dans la surface métallique.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Reproduit des textures complexes sur de grandes surfaces plus efficacement que la gravure mécanique.'
       - 'Idéal pour les ponts métalliques d''inspiration vintage et les détails de branches, les cerclages décoratifs haut de gamme.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

@@ -11,7 +11,7 @@ materials:
       - 'Чуқурии ранги маводро беҳтар мекунад ва ба ҷамъшавии лой муқовимат мекунад.'
       - 'Барои чорчӯбаҳои классикии атсетатӣ, маҷмӯаҳои металлии боҳашамат беҳтарин аст.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Мат / Регпошӣ'
     subtitle: 'Ороиши ноаён ва матие, ки бо роҳи тағир додани ҷисмонии сатҳ бо зарраҳои абразивӣ сохта шудааст.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Изҳои ангушт ва харошиданҳои хурдро пинҳон мекунад, чанголи тактилиро таъмин мекунад.'
       - 'Барои чорчӯбаҳои металлии тарроҳии саноатӣ, моделҳои варзишии муосири TR-90 ё атсетатӣ беҳтарин аст.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Чӯткакашӣ'
     subtitle: 'Ороиши матнӣ, ки хатҳои нозуки яктарафаро дар сатҳи металлӣ харошида нишон медиҳад.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Матни механикии хомро илова мекунад ва фарсудашавии ночизи ҳаррӯзаро ниқоб мекунад.'
       - 'Барои чорчӯбаҳои металлии мардона, тарҳҳои меъмории титанӣ беҳтарин аст.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Бурриши алмосӣ'
     subtitle: 'Техникаи дақиқи коркарди CNC, ки чеҳраҳои гуногунҷанбаи нурафшонро ба чорчӯба ҳайкалтаррошӣ мекунад.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Контрасти шадиди сохториро бе илова кардани вазн эҷод мекунад.'
       - 'Барои чорчӯбаҳои атсетатии профили ғафс, моделҳои премиумии титании ҳошияи ғафс беҳтарин аст.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Нохундор / Канори танга'
     subtitle: 'Раванди мӯҳрзании ҷисмонӣ, ки намунаҳои пайвастаи чуқуриро ба ҳошияҳои металлӣ ё ҷузъҳо пахш мекунад.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Чанголи тактилӣ ва ҷузъиёти мураккаби механикиро илова мекунад.'
       - 'Барои чорчӯбаҳои симии илҳомбахши винтажӣ, ҷузъиёти премиумии маъбади айнаки офтобӣ ва порчаи ниҳоӣ беҳтарин аст.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Пӯшиши IP / PVD'
     subtitle: 'Раванди пӯшиши вакуумӣ, ки қабати металлии ултра борик ва устуворро ба чорчӯба пайваст мекунад.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Муқовимати шадид ба харошидан ва муҳофизати гипоаллергениро таъмин мекунад.'
       - 'Барои чорчӯбаҳои оптикӣ ва айнаки офтобии титан ва пӯлоди зангногир аз миёна то баланд беҳтарин аст.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Рангкунии ранг'
     subtitle: 'Пӯшиши моеъ, ки ба чорчӯба пошида мешавад ва барои эҷоди қабати ранги сахти ғайриметаллӣ муолиҷа мешавад.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Мутобиқати дақиқи ранги Pantone ва ниқоби ду-тонгро фароҳам меорад.'
       - 'Барои чорчӯбаҳои металлии муд, айнакҳои рангоранги кӯдакона беҳтарин аст.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Сирдор / Эпоксид'
     subtitle: 'Қатрони ранга, ки ба холигии металлӣ сӯзандору карда мешавад ва барои ташкил кардани инлей сахти ба сафол монанд муолиҷа мешавад.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Чуқурии ранги зинда ва маҳаллиро бидуни ранг кардани тамоми чорчӯба илова мекунад.'
       - 'Барои чорчӯбаҳои металлии занонаи премиум, ҳошияҳои муфассали айнаки офтобии ретро беҳтарин аст.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Резинӣ'
     subtitle: 'Пӯшиши полиуретании нарм, ки ба чорчӯбаҳо ё маъбадҳои сахт татбиқ карда мешавад.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Чанголи зидди лағжишро ба монанди пӯст пешниҳод мекунад ва ба арақ тобовар аст.'
       - 'Барои айнаки офтобии варзишӣ, чорчӯбаҳои либоси варзишии TR-90 беҳтарин аст.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Анодизатсия'
     subtitle: 'Раванди электрохимиявӣ, ки қабати оксиди табиии алюминий ё титанро ғафс мекунад, то ранги сохториро тавлид кунад.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Металлро бидуни илова кардани вазн ё пӯст ранг мекунад, ба зангзанӣ хеле тобовар аст.'
       - 'Барои чорчӯбаҳои варзишии алюминий-магний, айнакҳои сабуки бета-титан беҳтарин аст.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Ороиши антиқа'
     subtitle: 'Раванди ороиши бисёрқадам, ки пӯшиш ва чӯткакашии интихобиро барои тақлид кардани металли кӯҳна дар бар мегирад.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Эстетикаи винтажии аслиро ҳангоми мӯҳр задани металл бар зидди зангзании воқеӣ эҷод мекунад.'
       - 'Барои коллексияҳои оптикии меросӣ, репродуксияҳои классикии авиатор ё панто беҳтарин аст.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Наққошии химиявӣ'
     subtitle: 'Раванди тарҳкунандаи ба кислота асосёфта, ки намунаҳои дақиқи зичии баландро мустақиман дар сатҳи металл ҳал мекунад.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Текстураҳои мураккабро дар минтақаҳои калон нисбат ба кандакории механикӣ самараноктар дубора тавлид мекунад.'
       - 'Барои пули металлии илҳомбахши винтажӣ ва ҷузъиёти маъбад, ҳошияҳои ороишии премиум беҳтарин аст.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

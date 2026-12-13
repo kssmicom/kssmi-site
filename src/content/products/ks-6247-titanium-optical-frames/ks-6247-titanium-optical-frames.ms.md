@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Bingkai Optik Titanium Tersuai"
+slug: "ks-6247-titanium-optical-frames"
+itemNo: "KS-6247"
+date: "2026-04-06"
+colors: "Hitam & Hijau & Pink & Kura-kura"
+materials: "Titanium Premium"
+serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
+moq: "300 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-16-148mm & Penyesuaian"
+frameMaterial: "Bingkai dan Temple Titanium Premium"
+lensMaterial: "Lensa AC & Lensa Nylon Tenacious & Penyesuaian"
+designStyle: "Bergaya, Trendi, Kasual, Mewah, Unisex"
+nosePads: "Alas Hidung Satu Bahagian"
+hinge: "Engsel Struktur 3 Tong & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-1.webp"
+gallery:
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-2.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-3.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-4.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-5.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-6.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-7.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-8.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-9.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-10.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-11.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-12.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-13.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-14.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-15.webp"
+  - "/media/products/ks-6247-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6247-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Kilang Bingkai Optik Bulat Titanium Label Peribadi | KS-6247"
+seoDescription: "Bingkai bulat titanium dengan tangkai bercorak dan hujung warna tortoiseshell; corak tangkai dan padanan boleh disesuaikan untuk pengeluaran OEM, dari 300 pasang/model."
+seoKeywords: "bingkai cermin mata titanium tersuai, pengilang bingkai optik bulat titanium, kilang bingkai titanium bertangkai bercorak, bingkai optik bulat label peribadi, pembekal cermin mata titanium OEM/ODM, bingkai titanium warna tortoiseshell tersuai, rakan pembuatan bingkai titanium"
+---
+
+## Ciri-ciri Utama
+
+- **Bahan Premium:** Bingkai dan temple titanium premium yang ringan dan hipoalergenik, direka untuk ketahanan melampau dan rintangan kakisan jangka panjang.
+- **Perkakasan Tahan Lama:** Engsel struktur 3 tong yang direka dengan ketepatan memberikan kelancaran operasi yang stabil dan konsisten untuk jangka hayat produk yang lebih lama.
+- **Keselesaan Optimum:** Alas hidung satu bahagian bersepadu yang direka untuk muat yang selamat, selesa dan estetika minimalis.
+- **Optik Profesional:** Lensa AC berkualiti tinggi dan lensa nilon tenacious menawarkan kejelasan unggul dengan pilihan salutan tersuai yang meluas tersedia.
+- **Saiz Serba Boleh:** Dimensi standard 54-16-148mm dengan sokongan penyesuaian penuh untuk memenuhi keperluan jenama tertentu dan keperluan pesakit.
+- **Pengeluaran Boleh Skala:** Perkhidmatan OEM & ODM yang komprehensif dengan MOQ rendah 300 unit yang disesuaikan untuk Jenama Kacamata Premium dan Pereka Kacamata Bebas.
+
+## Sesuai Untuk
+
+- Merek Kacamata Premium
+- Pereka Kacamata Berkesan
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Jenama Gaya Hidup Sukan & Automotif
+- Rantai Optik Bergengsi
+
+## Gambaran Keseluruhan
+
+Dihasilkan dengan ketepatan daripada titanium premium, bingkai KS-6247 mewakili titik pertemuan antara ketahanan ringan dan estetika optik mewah. Pembinaan hipoalergeniknya memastikan keselesaan jangka panjang sambil mengekalkan profil profesional yang halus untuk pasaran mewah.
+
+Alas hidung satu bahagian yang bersepadu dan engsel 3 tong yang stabil direka untuk prestasi yang konsisten merentasi persekitaran runcit volum tinggi.
+
+Menyokong penyesuaian tempahan penuh untuk lensa dan penjenamaan dengan MOQ rendah 300 unit, model ini menyediakan penyelesaian pengeluaran yang boleh skala untuk label fesyen butik dan rangkaian optik premium.

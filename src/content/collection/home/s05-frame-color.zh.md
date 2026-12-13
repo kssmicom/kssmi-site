@@ -11,7 +11,7 @@ materials:
       - '强烈的视觉冲击力'
       - '适合夸张大胆的板材镜架'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: '透色/水晶色'
     subtitle: '具有高透光率的透明或略带色彩的半透明材料。'
     points:
@@ -19,7 +19,7 @@ materials:
       - '直接暴露出内部五金配件'
       - '适合现代极简框型设计'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: '奶色/蛋白色'
     subtitle: '产生柔和云雾效果的半透明基底材料。'
     points:
@@ -27,7 +27,7 @@ materials:
       - '柔和的低饱和粉彩色调'
       - '适合女款与年轻时尚系列'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: '荧光色'
     subtitle: '极度明亮且高饱和度的色彩。'
     points:
@@ -35,7 +35,7 @@ materials:
       - '充满活力与现代感'
       - '适合运动性能与户外胶囊系列'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: '玳瑁色/哈瓦那'
     subtitle: '混合了棕色、黑色和琥珀色调的经典斑驳色彩。'
     points:
@@ -43,7 +43,7 @@ materials:
       - '温暖且永不过时'
       - '适合经典与复古风格镜架'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: '条纹色'
     subtitle: '贯穿材料结构的线性色彩图案。'
     points:
@@ -51,7 +51,7 @@ materials:
       - '结构化与几何图形感'
       - '适合现代商务与建筑风格'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: '仿生纹理'
     subtitle: '模仿牛角、木材或石材等自然形态的纹理。'
     points:
@@ -59,7 +59,7 @@ materials:
       - '高级且充满精工质感'
       - '适合高端奢华与环保主题镜架'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: '闪粉/金葱'
     subtitle: '材料内部嵌有反光碎片或金属箔的饰面。'
     points:
@@ -67,7 +67,7 @@ materials:
       - '华丽且极具装饰性'
       - '适合吸睛的时尚夸张镜架'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: '渐变色'
     subtitle: '从深到浅的平滑色彩过渡。'
     points:
@@ -75,7 +75,7 @@ materials:
       - '带来更轻盈的视觉感受'
       - '适合日常佩戴与大框型镜架'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: '双拼色'
     subtitle: '两种对比色之间清晰的水平或垂直分割。'
     points:
@@ -83,7 +83,7 @@ materials:
       - '醒目且具有图形化美感'
       - '适合复古与街头服饰风格'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: '层压/夹片色'
     subtitle: '通过热压将不同颜色层叠合的板材工艺。'
     points:
@@ -91,7 +91,7 @@ materials:
       - '精确的品牌专属色控制'
       - '适合高级定制代工生产批次'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: '部件撞色'
     subtitle: '由不同颜色的独立部件组装而成的镜架。'
     points:
@@ -99,7 +99,7 @@ materials:
       - '灵活的色彩混合搭配'
       - '适合年轻派与模块化系列'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: '亮光 vs. 哑光'
     subtitle: '改变光线反射与触感的表面处理工艺。'
     points:
@@ -107,7 +107,7 @@ materials:
       - '亮光抗污防汗；哑光提供摩擦力'
       - '适合经典奢华或男款运动镜架'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: '常规电镀色'
     subtitle: '应用于金属镜架的工业电镀金属涂层。'
     points:
@@ -115,7 +115,7 @@ materials:
       - '封闭底层金属防腐蚀'
       - '适合飞行员款与金属镜架'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: '做旧复古色'
     subtitle: '在金属上进行做旧处理以营造年代感的外观。'
     points:
@@ -123,7 +123,7 @@ materials:
       - '纯正的历史传承复古感'
       - '适合复古金属框型'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: '珐琅/滴胶'
     subtitle: '填充在金属部件凹槽内的彩色树脂。'
     points:
@@ -131,5 +131,5 @@ materials:
       - '与金属表面齐平且精致'
       - '适合高端混合材质与复杂金属框'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

@@ -12,6 +12,7 @@ import { getProductLang } from '../../utils/language';
 import Pagination from '../../components/Pagination.astro';
 import SidebarQuoteCard from '../../components/SidebarQuoteCard.astro';
 import { buildPrimaryCategories, buildSidebarTags } from '../../utils/sidebar';
+import { getFeatureEntries } from '../../utils/featureEntries';
 import { getCollection, getEntry } from 'astro:content';
 import { cardSrc } from '../../utils/image';
 import { buildCollectionPageSchema } from '../../utils/collectionSchema';
@@ -71,7 +72,8 @@ const sidebar = (t as any).sidebar || {};
 const isRTL = lang === 'ar';
 
 const collectionName = baseSegment === 'blog' ? 'blog' : baseSegment === 'eyewear' ? 'feature' : 'products';
-const _allProducts = allProducts.length > 0 ? allProducts : await getCollection(collectionName);
+const _allProducts = allProducts.length > 0 ? allProducts
+  : collectionName === 'feature' ? await getFeatureEntries() : await getCollection(collectionName);
 const langProducts = langProds && langProds.length > 0 ? langProds : _allProducts.filter((p: any) => getProductLang(p) === lang);
 
 function getCategoryCount(href: string): number {

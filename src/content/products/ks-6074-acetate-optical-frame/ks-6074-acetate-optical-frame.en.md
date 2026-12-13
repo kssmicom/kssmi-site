@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Acetate Optical Frame"
+slug: "ks-6074-acetate-optical-frame"
+itemNo: "KS-6074"
+date: "2026-05-10"
+colors: "Pink & Havana & Clear & Black"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetate & Customization"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model (100 Pair/Color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "53-19-145mm & Customization"
+frameMaterial: "Premium Acetate Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Unique, Classic, Retro, Stylish, Trendy, Fashion, Luxury, Unisex"
+nosePads: "Integrated Nose Pads"
+hinge: "4+3 Barrel Rivet Structure Hinges & Customization (5 Barrels & Spring Hinges)"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM Customization"
+acetateFeature: "Lightweight & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-1.webp"
+gallery:
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-2.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-3.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-4.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-5.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-6.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-7.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-8.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-9.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-10.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-11.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-12.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-13.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-14.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-15.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Panto Acetate Optical Frames Manufacturer | KS-6074"
+seoDescription: "Round panto acetate optical frames in Mazzucchelli, JIMEI or JINYU acetate; adapt the colourways and sizing for private label manufacturing at 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, panto acetate frames manufacturer, custom panto eyeglass frames OEM, private label acetate optical frames, China panto acetate frames factory, custom acetate frame sizing, acetate eyewear ODM supplier"
+---
+
+## Technical Features
+
+- **Premium Material:** High-grade Mazzucchelli, JIMEI, JINYU acetate construction providing a lightweight feel with vibrant, long-lasting color depth.
+- **Durable Hardware:** Robust 4+3 barrel rivet hinges engineered for exceptional stability and long-term operational smoothness.
+- **Precision Optics:** Tenacious nylon lenses with comprehensive customization options for various tints and coatings.
+- **Enhanced Comfort:** Ergonomically designed integrated nose pads ensuring a secure, pressure-free fit for all-day wear.
+- **Versatile Aesthetics:** Classic yet trendy unisex design with a standard 53-19-145mm sizing, fully adaptable to specific brand requirements.
+- **Scalable Production:** Full OEM and ODM customization services including multiple logo techniques for Luxury Fashion Houses and Independent Eyewear Designers.
+
+## Perfect For
+
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- Boutique Fashion Labels
+- Concept & Multi-Brand Stores
+
+## Overview
+
+Mazzucchelli, JIMEI, JINYU acetate form the vibrant core of the KS-6074, offering a lightweight frame with deep color intensity and enduring resilience. This design bridges classic retro styling with modern trendy aesthetics, providing a versatile foundation for contemporary collections.
+
+The 4+3 barrel rivet hinge structure ensures long-term stability and fluid movement, while integrated nose pads provide a secure, pressure-free fit for diverse facial profiles.
+
+With a flexible 300-piece minimum order quantity and extensive OEM/ODM support, this frame allows luxury fashion houses and boutique labels to execute bespoke branding through precision laser engraving and custom hardware configurations.

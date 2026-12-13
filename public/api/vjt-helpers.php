@@ -441,14 +441,15 @@ function vjt_add_column_if_missing($table, $definition) {
 function vjt_run_schema_migrations() {
     $db = vjt_db();
     $current = (int)vjt_meta_get('schema_version', 0);
-    if ($current >= 8) return;
+    if ($current >= 9) return;
     if ($current < 7) vjt_migrate_through_v7();
     $db->beginTransaction();
     try {
         vjt_add_column_if_missing('geo_queue', 'attempts INTEGER NOT NULL DEFAULT 0');
         vjt_add_column_if_missing('geo_queue', 'next_attempt_at INTEGER NOT NULL DEFAULT 0');
         $db->exec('CREATE INDEX IF NOT EXISTS idx_geo_due ON geo_queue(next_attempt_at, queued_at)');
-        vjt_meta_set('schema_version', 8);
+        vjt_add_column_if_missing('pageviews', "product_cards TEXT NOT NULL DEFAULT '{}'");
+        vjt_meta_set('schema_version', 9);
         $db->commit();
     } catch (Throwable $e) {
         if ($db->inTransaction()) $db->rollBack();
@@ -1593,9 +1594,37 @@ function vjt_insert_contact_event($data, $serverVerified) {
 }
 
 // Product category slugs and pagination segments are not item numbers.
+function vjt_merge_product_cards(PDO $db, string $visitor, string $session, string $url, int $step, array $cards): void {
+    if (!preg_match('~^/(?:[a-z]{2}/)?product(?:/[a-z0-9-]+)?(?:/[0-9]+)?/?$~D',vjt_contact_page_path($url))) return;
+    $select=$db->prepare('SELECT id,product_cards FROM pageviews WHERE visitor_id=? AND session_id=? AND url=? AND step_order=? ORDER BY id DESC LIMIT 1');
+    $select->execute([$visitor,$session,$url,$step]);
+    $row=$select->fetch(PDO::FETCH_ASSOC);
+    if (!$row) return;
+    $merged=json_decode($row['product_cards'],true) ?: [];
+    foreach(array_slice($cards,0,12,true) as $sku=>$signal) {
+        if (!preg_match('/^KS-[0-9]{4,8}$/D',(string)$sku) || !in_array($signal,[1,2],true)) continue;
+        if (isset($merged[$sku]) || count($merged)<12) $merged[$sku]=max($merged[$sku]??0,$signal);
+    }
+    if ($merged && json_encode($merged)!==$row['product_cards']) {
+        $db->prepare('UPDATE pageviews SET product_cards=? WHERE id=?')->execute([json_encode($merged),$row['id']]);
+    }
+}
+
 function vjt_contact_sku($slug) {
-    return preg_match('/^(k[a-z]{2}-[0-9]{3}[a-z]?)(?:-[a-z0-9-]+)?$/iD', (string)$slug, $m)
-        ? strtoupper($m[1]) : '';
+    if (!preg_match('/^(ks-[0-9]{4,}|k[a-z]{2}-[0-9]{3}[a-z]?)(?:-[a-z0-9-]+)?$/iD', (string)$slug, $m)) return '';
+    $sku = strtoupper($m[1]);
+    if (str_starts_with($sku, 'KS-')) return $sku;
+    static $aliases = null;
+    if ($aliases === null) {
+        $aliases = [];
+        foreach (require __DIR__ . '/product-aliases.php' as $old => $new) {
+            if (preg_match('~^/product/(k[a-z]{2}-[0-9]{3}[a-z]?)-~', $old, $from)
+                && preg_match('~^/product/(ks-[0-9]+)-~', $new, $to)) {
+                $aliases[strtoupper($from[1])] = strtoupper($to[1]);
+            }
+        }
+    }
+    return $aliases[$sku] ?? $sku;
 }
 
 function vjt_contact_page_context($path) {
@@ -3316,8 +3345,8 @@ function vjt_get_countries() {
 // ── Dashboard: Products ─────────────────────────────────────────────────────
 
 // Product activity dates filter pageviews, independently of the visitor's first visit.
-function vjt_product_conditions(string $dateFrom, string $dateTo): array {
-    $where = ["url LIKE '%/product/%'"];
+function vjt_product_conditions(string $dateFrom, string $dateTo, bool $cards=false): array {
+    $where = [$cards ? "product_cards <> '{}'" : "url LIKE '%/product/%'"];
     $params = [];
     if (!vjt_contact_dates_valid(['date_from'=>$dateFrom, 'date_to'=>$dateTo])) {
         $where[] = '0';
@@ -3358,11 +3387,28 @@ function vjt_get_products($dateFrom = '', $dateTo = '') {
         $products[$sku]['url_counts'][$cleanUrl] = ($products[$sku]['url_counts'][$cleanUrl] ?? 0) + 1;
     }
 
+    // Listing views can be /product without a trailing slash. Use the
+    // same date boundaries, and count a card once per distinct visitor.
+    [$cardWhere,$cardParams] = vjt_product_conditions($dateFrom,$dateTo,true);
+    $cards = vjt_db()->prepare("SELECT j.key sku, COUNT(DISTINCT visitor_id) impressions,
+        COUNT(DISTINCT CASE WHEN j.value=2 THEN visitor_id END) clicks
+        FROM pageviews p, json_each(p.product_cards) j
+        WHERE $cardWhere AND visitor_id<>'' GROUP BY j.key");
+    $cards->execute($cardParams);
+    while ($row=$cards->fetch()) {
+        $sku=$row['sku'];
+        if (!isset($products[$sku])) {
+            $products[$sku]=['sku'=>$sku,'views'=>0,'visitors'=>0,'visitor_set'=>[],'url_counts'=>[]];
+        }
+        $products[$sku]['impressions']=(int)$row['impressions'];
+        $products[$sku]['clicks']=(int)$row['clicks'];
+    }
     uasort($products, function ($a, $b) { return $b['views'] - $a['views']; });
 
     return array_map(function ($p) {
         arsort($p['url_counts']);
-        $p['url'] = count($p['url_counts']) > 0 ? array_key_first($p['url_counts']) : ('/product/' . strtolower($p['sku']) . '/');
+        $p['url'] = count($p['url_counts']) > 0 ? array_key_first($p['url_counts']) : '';
+        $p += ['impressions'=>0,'clicks'=>0];
         unset($p['visitor_set'], $p['url_counts']);
         return $p;
     }, array_values($products));

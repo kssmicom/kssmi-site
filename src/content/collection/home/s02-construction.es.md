@@ -11,7 +11,7 @@ materials:
       - 'Ayuda a ocultar los bordes más gruesos de las lentes'
       - 'Compatible con la mayoría de los materiales de monturas'
     slug: 'full-rim-eyewear'
-    image: '/media/products/kas-010-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-010-1.webp'
+    image: '/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp'
 
   - name: 'Semi-Montura'
     subtitle: 'Una construcción ligera que deja abierto el borde inferior de la lente.'
@@ -20,7 +20,7 @@ materials:
       - 'Campo de visión inferior más claro'
       - 'Utiliza cordón de nailon o sistemas de suspensión similares'
     slug: 'half-rim-eyewear'
-    image: '/media/products/kjs-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-020-1.webp'
+    image: '/media/products/ks-6202-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6202-1.webp'
 
   - name: 'Sin Montura'
     subtitle: 'Una construcción minimalista en la que las lentes se montan directamente en las piezas de la montura.'
@@ -29,7 +29,7 @@ materials:
       - 'Requieren lentes resistentes y perforación precisa'
       - 'Adecuadas para diseños limpios y discretos'
     slug: 'rimless-eyewear'
-    image: '/media/products/krs-205-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-205-1.webp'
+    image: '/media/products/ks-6273-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6273-1.webp'
 
   - name: 'Clip-On'
     subtitle: 'Una construcción versátil que permite fijar un clip de sol a las monturas ópticas.'
@@ -38,7 +38,7 @@ materials:
       - 'Fijación de clip magnética o alineada'
       - 'Práctico para gafas de doble uso'
     slug: 'clip-on-eyewear'
-    image: '/media/products/kts-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-020-1.webp'
+    image: '/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp'
 
   - name: 'Plegable'
     subtitle: 'Una construcción compacta que se pliega para facilitar su almacenamiento y viaje.'
@@ -47,7 +47,7 @@ materials:
       - 'Tamaño de almacenamiento ideal para el bolsillo'
       - 'Requiere un control de cierre preciso'
     slug: 'folding-eyewear'
-    image: '/media/products/kts-207-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-207-1.webp'
+    image: '/media/products/ks-6057-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6057-1.webp'
 
   - name: 'Abatible'
     subtitle: 'Una construcción de doble capa con una sección de lente frontal que se levanta hacia arriba.'
@@ -56,5 +56,5 @@ materials:
       - 'Mecanismo de bisagra de montaje superior'
       - 'Estilo funcional de inspiración retro'
     slug: 'flip-up-eyewear'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-1.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-1.webp'
 ---

@@ -1,0 +1,70 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Monture Optique en Métal Personnalisée"
+slug: "ks-6120-metal-optical-frames"
+itemNo: "KS-6120"
+date: "2026-05-01"
+colors: "Noir Semi-mat & Gris Fusil Semi-mat"
+materials: "Métal Premium"
+serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) (Personnalisation)"
+moq: "300 paires/modèle (100 paires/couleur)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "51-19-140mm & Personnalisation"
+frameMaterial: "Monture et Branches en Métal Premium"
+lensMaterial: "Verres en Nylon Tenace & Personnalisation"
+designStyle: "Classique, Branché, Mode, Élégant, Tendance, Luxe, Unisexe"
+nosePads: "Plaquettes de Nez Intégrées en Silicone Transparent"
+hinge: "Charnières à Structure Composite 2+1 & Personnalisation"
+electroplating: "Électroplacage Ionique"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp"
+gallery:
+  - "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-2.webp"
+  - "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-3.webp"
+  - "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-4.webp"
+  - "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-5.webp"
+  - "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-6.webp"
+  - "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-7.webp"
+  - "/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricant de montures browline en métal sur mesure | KS-6120"
+seoDescription: "Montures optiques browline en métal, barre supérieure marquée et finition ion-plaquée satinée. Adaptez finition et dimensions pour OEM ; dès 300 paires/modèle."
+seoKeywords: "montures optiques browline en métal, fabricant de montures browline sur mesure, montures optiques en marque propre, montures optiques OEM ODM, fournisseur de montures métal satinées, fabricant de lunettes sur mesure, usine de montures optiques en métal"
+---
+
+## Caractéristiques
+
+- **Construction de Haute Qualité :** Monture et branches en métal premium offrant un profil sophistiqué avec une excellente performance de rapport résistance-poids.
+- **Quincaillerie de Précision :** Charnières stables à structure composite 2+1 conçues pour une fluidité opérationnelle à long terme et une stabilité structurelle.
+- **Finition Supérieure :** L'électroplacage ionique avancé assure une application de couleur profonde et uniforme avec une résistance exceptionnelle à l'usure environnementale et à la corrosion.
+- **Design Ergonomique :** Plaquettes de nez intégrées en silicone transparent offrant un ajustement sûr et sans pression pour un confort de port tout au long de la journée.
+- **Optique Technique :** Verres en nylon tenace de haute clarté avec de vastes options de personnalisation pour répondre aux normes esthétiques et de performance spécifiques de la marque.
+- **Personnalisation Professionnelle :** Services OEM et ODM polyvalents incluant diverses applications de logo et un MOQ évolutif de 300 pièces adapté aux maisons de mode de luxe et aux créateurs de lunettes indépendants.
+
+## Parfait Pour
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Distributeurs de Marque de Distributeur
+- Maisons de Mode de Luxe
+- Chaînes Optiques Haut de Gamme
+- Marques de Mode Boutique
+
+## Aperçu
+
+Le KS-6120 intègre une architecture métallique premium avec une finition ionique semi-mate raffinée, offrant une silhouette sophistiquée pour les portefeuilles optiques haut de gamme.
+
+La fiabilité technique est obtenue grâce à des charnières à structure composite 2+1 et des plaquettes de nez en silicone transparent qui offrent un confort constant et une fluidité opérationnelle.
+
+L'étendue de la personnalisation et une faible quantité minimale de commande de 300 pièces permettent aux designers indépendants de réaliser des visions de marque uniques grâce aux capacités de fabrication spécialisées OEM et ODM de Kssmi.

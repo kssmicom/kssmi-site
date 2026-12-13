@@ -1,0 +1,74 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Metal Optical Frame"
+slug: "ks-6001-metal-optical-frames"
+itemNo: "KS-6001"
+date: "2026-04-06"
+colors: "Carbon-Ebony & White-Oak & Sapele & Ebony"
+materials: "Premium Metal"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "46-22-145mm & Customization"
+frameMaterial: "Premium Metal Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Unique, Fashion, Stylish, Trendy, Luxury, Unisex"
+nosePads: "Metal Nose Pads"
+hinge: "Spring Structure Hinges & Customization"
+electroplating: "Ion Plating"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-1.webp"
+gallery:
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-2.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-3.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-4.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-5.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-6.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-7.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-8.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-9.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-10.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-11.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Round Optical Frames Manufacturer | KS-6001"
+seoDescription: "Round optical frames with slim metal temples, manufactured under your private label with size and fit adaptation; MOQ 300 pairs/model."
+seoKeywords: "round optical frames manufacturer, custom round optical frames OEM, private label eyeglass frames, optical frames factory, round eyeglass frames supplier, ODM optical frames development, custom frames manufacturer"
+---
+
+## Technical Features
+- **Premium Material:** High-grade metal frame and temples providing a sophisticated aesthetic with long-term structural integrity.
+- **Flexible Hardware:** Integrated spring structure hinges engineered for a precision fit and lasting operational smoothness.
+- **Advanced Optics:** Tenacious nylon lenses offering superior clarity and impact resistance with full customization support.
+- **Ergonomic Design:** Integrated metal nose pads designed for stable positioning and enhanced wearer comfort.
+- **Tailored Fit:** Standard 46-22-145mm dimensions with full dimensional customization to meet specific brand requirements.
+- **Scalable Production:** Full OEM & ODM capabilities with a flexible 300-piece MOQ optimized for Premium Eyewear Brands and Independent Eyewear Designers.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- High-End Optical Chains
+- Boutique Fashion Labels
+
+## Overview
+
+Balanced structural resilience and sophisticated aesthetics define the KS-6001, a model meticulously crafted from premium metal for discerning global brands.
+
+Each frame incorporates precision-engineered spring hinges and integrated metal nose pads, ensuring lasting operational smoothness and a stable, ergonomic fit.
+
+Offering full OEM/ODM manufacturing scope with a low 300-piece minimum, this versatile series enables luxury fashion houses and independent labels to scale bespoke eyewear collections with complete design autonomy.
+

@@ -11,7 +11,7 @@ materials:
       - '키홀 브릿지와 리벳 악센트'
       - '유행을 타지 않는 컬렉션에 적합'
     slug: 'classic-vintage'
-    image: '/media/products/kjs-012-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-012-1.webp'
+    image: '/media/products/ks-6108-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6108-1.webp'
 
   - name: '미니멀리스트 / 모던'
     subtitle: '단순성과 가벼움에 중점을 둔 깔끔한 스타일입니다.'
@@ -20,7 +20,7 @@ materials:
       - '나사 없는 힌지와 초박형 림'
       - '튀지 않는 일상 착용에 적합'
     slug: 'minimalist-modern'
-    image: '/media/products/kao-501-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-501-1.webp'
+    image: '/media/products/ks-6222-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6222-1.webp'
 
   - name: '비즈니스 / 프로페셔널'
     subtitle: '깔끔하고 안정적인 착용을 위해 제작된 세련된 스타일입니다.'
@@ -29,7 +29,7 @@ materials:
       - '반무테 또는 무테 옵션'
       - '사무실 및 일상적인 전문적인 용도에 적합'
     slug: 'business-professional'
-    image: '/media/products/kto-006-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-006-1.webp'
+    image: '/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-1.webp'
 
   - name: '패션 / 아방가르드'
     subtitle: '시각적 영향력과 트렌드 표현에 중점을 둔 대담한 스타일입니다.'
@@ -38,7 +38,7 @@ materials:
       - '컬러 블로킹 및 불규칙한 컷'
       - '패션을 선도하는 컬렉션에 적합'
     slug: 'fashion-avant-garde'
-    image: '/media/products/kso-011-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-011-1.webp'
+    image: '/media/products/ks-6264-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6264-1.webp'
 
   - name: '스포츠 / 퍼포먼스'
     subtitle: '움직임과 보호를 위해 설계된 기능적인 스타일입니다.'
@@ -47,7 +47,7 @@ materials:
       - '내충격성 및 미끄럼 방지 기능'
       - '활동적인 야외 활동에 적합'
     slug: 'sport-performance'
-    image: '/media/products/kss-044-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-044-1.webp'
+    image: '/media/products/ks-6138-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6138-1.webp'
 
   - name: '오버사이즈 / 글래머'
     subtitle: '얼굴을 넓게 덮는 강렬한 스타일입니다.'
@@ -56,5 +56,5 @@ materials:
       - '고광택 마감 처리 및 장식적인 악센트'
       - '표현력 있는 패션 룩에 적합'
     slug: 'oversized-glamour'
-    image: '/media/products/kjs-019-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-019-1.webp'
+    image: '/media/products/ks-6088-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6088-1.webp'
 ---

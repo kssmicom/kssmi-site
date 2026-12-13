@@ -1,0 +1,66 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Titanium Optical Frames"
+slug: "ks-6017-titanium-optical-frames"
+itemNo: "KS-6017"
+date: "2026-04-06"
+colors: "Red & Green & Black"
+materials: "Premium Acetate and Titanium"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+# ─────────────────────────────────────────────────────
+size: "52-18-145mm & Customization"
+frameMaterial: "Premium Acetate Frames and Titanium Temple"
+lensMaterial: "AC Lens & Nylon & Customization"
+designStyle: "Luxury, Retro, Unisex"
+nosePads: "One-piece Nose Pads"
+hinge: "3 Barrel Hinges"
+electroplating: "ION Plating"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-1.webp"
+gallery:
+  - "/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-2.webp"
+  - "/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-3.webp"
+  - "/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-4.webp"
+  - "/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-5.webp"
+  - "/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-6.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Private Label Retro Round Acetate Titanium Frames OEM Factory | KS-6017"
+seoDescription: "Retro round optical frames with an acetate front, keyhole bridge and titanium temples; adapt the front depth and colorway under your label from 300 pairs/model."
+seoKeywords: "retro round acetate titanium frames, custom retro optical frames manufacturer, private label round acetate eyewear, OEM ODM optical frame development, titanium temple spectacle frames supplier, custom eyewear manufacturer, keyhole bridge optical frames factory"
+---
+
+## Technical Features
+- **Aerospace-Grade Materials:** High-grade titanium temples paired with premium acetate fronts for a lightweight, durable, and sophisticated aesthetic.
+- **Premium Finish:** Advanced vacuum ion plating ensures a deep, vibrant color finish with exceptional resistance to corrosion and skin acids.
+- **Reinforced Hardware:** Precision-engineered 3-barrel hinges providing structural stability and consistent operational smoothness for long-term use.
+- **Ergonomic Design:** Integrated one-piece nose pads designed for a secure, pressure-free fit and enhanced comfort during extended wear.
+- **Optical Versatility:** Compatible with premium nylon or AC lenses, offering full customization for UV protection and specialized coatings.
+- **Scalable Production:** Professional OEM & ODM manufacturing capabilities with a flexible 300-piece MOQ tailored for Premium Eyewear Brands and Private Label Distributors.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- High-End Optical Chains
+- Boutique Fashion Labels
+- Concept & Multi-Brand Stores
+
+## Overview
+
+Blending retro aesthetics with modern materials, the KS-6017 features a refined combination of premium acetate fronts and aerospace-grade titanium temples. This hybrid construction offers a sophisticated visual depth while maintaining a lightweight profile essential for high-end optical wear.
+
+The frames utilize advanced vacuum ion plating for superior color retention and a 3-barrel hinge system that ensures lasting structural reliability across daily use.
+
+With a flexible 300-piece minimum order quantity and comprehensive ODM support, this model empowers independent eyewear designers and luxury brands to execute bespoke private label collections with precision-engineered quality.

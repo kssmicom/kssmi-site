@@ -1,0 +1,66 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Titanium Optical Frames"
+slug: "ks-6042-titanium-optical-frames"
+itemNo: "KS-6042"
+date: "2026-04-06"
+colors: "Golden, Silvery"
+materials: "Premium Titanium"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-18-145mm & Customization"
+frameMaterial: "Premium Titanium & Customization"
+lensMaterial: "Nylon Lens & Customization"
+designStyle: "Luxury, Classic, Unisex"
+nosePads: "Adjustable Metal Nose Pads"
+hinge: "3 Barrels"
+electroplating: "Ion Plating"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6042-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6042-1.webp"
+gallery:
+  - "/media/products/ks-6042-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6042-2.webp"
+  - "/media/products/ks-6042-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6042-3.webp"
+  - "/media/products/ks-6042-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6042-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Geometric Titanium Optical Frames OEM Factory | KS-6042"
+seoDescription: "Geometric titanium optical frames under a decorative brow bar; set the front detailing and frame fit through ODM development, minimum 300 pairs/model."
+seoKeywords: "custom geometric titanium optical frames, geometric titanium optical frames manufacturer, titanium optical frames OEM factory, private label titanium optical frames, OEM/ODM titanium eyewear supplier, brow bar titanium eyewear development, square titanium optical frames manufacturer"
+---
+
+## Technical Features
+- **Aerospace-Grade Material:** Premium titanium construction offering an exceptionally lightweight feel with superior corrosion resistance and durability.
+- **Advanced Surface Technology:** High-precision ion plating finish ensuring long-lasting color vibrance and a premium metallic texture.
+- **Precision Hardware:** Robust three-barrel hinges engineered for structural stability and smooth, repeatable opening and closing.
+- **Premium Optics:** Tenacious nylon lenses providing excellent clarity with full customization options for tints and technical coatings.
+- **Adjustable Comfort:** Precision-engineered metal nose pads allowing for granular adjustments to ensure a perfect, hypoallergenic fit.
+- **Scalable Manufacturing:** Full OEM & ODM customization capabilities with a flexible MOQ of 300 pieces tailored for Premium Eyewear Brands and High-End Optical Chains.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- High-End Optical Chains
+- Department Store Groups
+
+## Overview
+
+Combining structural longevity with an exceptionally lightweight profile, the KS-6042 is precision-crafted from premium aerospace-grade titanium.
+
+The frame features high-definition ion plating and robust three-barrel hinges, paired with adjustable metal nose pads for a hypoallergenic, custom fit.
+
+Supporting full ODM/OEM scope with a flexible 300-piece minimum order quantity, Kssmi provides high-end optical chains and premium brands with scalable, luxury manufacturing solutions.
+

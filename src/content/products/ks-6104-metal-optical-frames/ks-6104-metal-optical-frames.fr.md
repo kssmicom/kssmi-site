@@ -1,0 +1,71 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Monture Optique en Métal Personnalisée"
+slug: "ks-6104-metal-optical-frames"
+itemNo: "KS-6104"
+date: "2026-05-01"
+colors: "Noir avec Or Brillant, Écaille avec Or Brillant"
+materials: "Acétate Premium et Métal"
+serviceMode: "Fabrication sous Contrat & Conception et Fabrication ( Personnalisation )"
+moq: "300 paires/modèle"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-19-140mm & Personnalisation"
+frameMaterial: "Monture en Acétate Premium et Branches en Métal"
+lensMaterial: "Verres AC, TAC, Nylon Tenace & Personnalisation"
+designStyle: "Unique, Classique, Tendance, Mode, Élégant, Tendance, Luxe, Unisex"
+nosePads: "Plaquettes de Nez Intégrées en Silicone Transparent"
+hinge: "Charnières à Structure Composite 2+1 Barillet & Personnalisation"
+electroplating: "Placage Ionique"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-1.webp"
+gallery:
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-2.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-3.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-4.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-5.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-6.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-7.webp"
+  - "/media/products/ks-6104-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6104-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricant de montures rondes acétate et métal sur mesure | KS-6104"
+seoDescription: "Face ronde en acétate, branches fines en métal doré et finition ion-plaquée. Développez les coloris et les dimensions autour de ce modèle ; 300 paires/modèle."
+seoKeywords: "montures optiques rondes acétate et métal, fabricant de montures en acétate sur mesure, montures optiques en marque propre, montures optiques OEM ODM, montures à face acétate et branches métalliques, fabricant de lunettes sur mesure, usine de montures optiques à placage ionique"
+---
+
+## Caractéristiques Techniques
+
+- **Construction Hybride de la Monture :** Face avant en acétate premium associée à des branches en métal raffiné, combinant la polyvalence esthétique chaleureuse de l'acétate avec la précision structurelle du métal pour une silhouette distinctive et tendance.
+- **Excellence de Surface :** Placage ionique appliqué à tous les composants métalliques, offrant une finition uniforme et résistante à la corrosion qui conserve son éclat lors d'un usage quotidien prolongé.
+- **Quincaillerie Durable :** Charnières stables à structure composite 2+1 barillet, conçues pour un fonctionnement fluide à long terme et un alignement constant de la monture tout au long du cycle de vie du produit.
+- **Optique Premium :** Choix de verres AC, TAC ou Nylon Tenace avec options de personnalisation complètes, assurant clarté optique et résistance aux chocs adaptées à un large éventail d'applications retail et de prescription.
+- **Confort Toute la Journée :** Plaquettes de nez intégrées en silicone transparent offrant un ajustement sûr et hypoallergénique, s'adaptant à divers profils faciaux pour des sessions de port prolongées.
+- **Production Évolutive :** Capacités complètes de personnalisation OEM et ODM — incluant huit méthodes d'application du logo — avec une quantité minimale de commande de 300 pièces par modèle, conçues pour les Marques de Lunettes Premium et les Marques de Mode Boutique.
+
+## Parfait Pour
+
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Distributeurs de Marque de Distributeur
+- Maisons de Mode de Luxe
+- Chaînes Optiques Haut de Gamme
+- Groupes de Grands Magasins
+
+## Aperçu
+
+La chaleur de l'acétate et la précision du métal coexistent rarement dans une seule monture — le KS-6104 fait de cette combinaison son identité fondamentale. Une face avant en acétate premium porte le caractère visuel et la profondeur chromatique, tandis que les branches en métal raffiné apportent la discipline structurelle exigée par la production à grand volume.
+
+Les composants métalliques à placage ionique et les charnières composites 2+1 barillet assurent une uniformité de surface et une fiabilité mécanique qui résistent à un usage quotidien prolongé, avec des plaquettes de nez en silicone transparent qui complètent l'ajustement pour une large gamme de profils faciaux.
+
+Des collections de marque privée aux débuts des maisons de mode de luxe, ce modèle supporte une personnalisation complète OEM et ODM — matériaux, coloris et huit méthodes d'application du logo — avec un minimum de 300 pièces par modèle.

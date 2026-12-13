@@ -11,7 +11,7 @@ materials:
       - 'Anahtar deliği köprü ve perçin vurguları'
       - 'Zamansız koleksiyonlar için uygundur'
     slug: 'classic-vintage'
-    image: '/media/products/kjs-012-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-012-1.webp'
+    image: '/media/products/ks-6108-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6108-1.webp'
 
   - name: 'Minimalist / Modern'
     subtitle: 'Sadelik ve hafifliğe odaklanan temiz bir stil yönü.'
@@ -20,7 +20,7 @@ materials:
       - 'Vidasız menteşeler ve ultra ince çerçeveler'
       - 'Göze çarpmayan günlük kullanım için uygundur'
     slug: 'minimalist-modern'
-    image: '/media/products/kao-501-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-501-1.webp'
+    image: '/media/products/ks-6222-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6222-1.webp'
 
   - name: 'İş / Profesyonel'
     subtitle: 'Temiz ve istikrarlı kullanım için tasarlanmış zarif bir stil yönü.'
@@ -29,7 +29,7 @@ materials:
       - 'Yarım çerçeve veya çerçevesiz seçenekler'
       - 'Ofis ve günlük profesyonel kullanım için uygundur'
     slug: 'business-professional'
-    image: '/media/products/kto-006-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-006-1.webp'
+    image: '/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-1.webp'
 
   - name: 'Moda / Avant-Garde'
     subtitle: 'Görsel etkiye ve trend ifadesine odaklanan cesur bir stil yönü.'
@@ -38,7 +38,7 @@ materials:
       - 'Renk blokajı ve düzensiz kesimler'
       - 'Moda öncüsü koleksiyonlar için uygundur'
     slug: 'fashion-avant-garde'
-    image: '/media/products/kso-011-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-011-1.webp'
+    image: '/media/products/ks-6264-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6264-1.webp'
 
   - name: 'Spor / Performans'
     subtitle: 'Hareket ve koruma için tasarlanmış fonksiyonel bir stil yönü.'
@@ -47,7 +47,7 @@ materials:
       - 'Darbeye dayanıklı ve kaymaz özellikler'
       - 'Aktif ve açık hava kullanımı için uygundur'
     slug: 'sport-performance'
-    image: '/media/products/kss-044-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-044-1.webp'
+    image: '/media/products/ks-6138-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6138-1.webp'
 
   - name: 'Büyük Boy / Glamour'
     subtitle: 'Güçlü yüz kaplaması ile iddialı bir stil yönü.'
@@ -56,5 +56,5 @@ materials:
       - 'Çok parlak yüzeyler ve dekoratif vurgular'
       - 'Etkileyici moda görünümleri için uygundur'
     slug: 'oversized-glamour'
-    image: '/media/products/kjs-019-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-019-1.webp'
+    image: '/media/products/ks-6088-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6088-1.webp'
 ---

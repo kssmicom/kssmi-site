@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kacamata Hitam Asetat Kustom"
+slug: "ks-6244-acetate-sunglasses"
+itemNo: "KS-6244"
+date: "2026-05-09"
+colors: "Ireng & Putih & Abrit & Bulus"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "OEM (Produksi Kontrak) & ODM (Desain lan Produksi) ( Kustomisasi )"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "57-18-140mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nylon Kuat & Kustomisasi"
+designStyle: "Fesyen, Gaya, Tren, Mewah, Unisex"
+nosePads: "Bantalan Irung Terintegrasi"
+hinge: "Engsel Struktur 4+3 Barrel & Kustomisasi"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-1.webp"
+gallery:
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-2.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-3.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-4.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-5.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-6.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-7.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-8.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-9.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-10.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-11.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-12.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-13.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-14.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-15.webp"
+  - "/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pabrik OEM kacamata hitam asetat persegi dawa miturut pesenan | KS-6244"
+seoDescription: "Kacamata hitam asetat Mazzucchelli persegi panjang, dikembangake kanggo produksi OEM lan label pribadi, kanthi pilihan lensa nilon lan 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat persegi panjang, kacamata hitam asetat kustom OEM, pabrik kacamata hitam asetat Mazzucchelli, produsen kacamata hitam label pribadi, produksi kacamata hitam OEM, pemasok rangka asetat, produsen kacamata hitam kustom"
+---
+
+## Fitur
+
+- **Bahan Premium:** Konstruksi asetat Mazzucchelli, JIMEI, JINYU kelas dhuwur sing nawakake estetika apik kanthi daya tahan sing luar biasa lan kenyamanan sing entheng.
+- **Hardware Kuat:** Engsel struktur 4+3 barrel sing dirancang kanthi presisi kanggo stabilitas sing unggul lan kelancaran operasional sing awet.
+- **Optik Unggul:** Lensa nylon kuat kanthi kajelasan dhuwur sing nyedhiyakake resistensi dampak sing apik banget lan pilihan serbaguna kanggo warna lan lapisan khusus.
+- **Ergonomi Terintegrasi:** Bantalan irung sing terintegrasi kanthi mulus lan geometri frame 57mm sing seimbang njamin pas sing stabil lan bebas tekanan kanggo macem-macem profil rai.
+- **Kustomisasi Merek:** Teknik aplikasi logo sing lengkap—saka ukiran laser nganti aksen logam—disesuaikan kanggo memenuhi standar label premium sing ketat.
+- **Manufaktur Skalabel:** Layanan OEM lan ODM sing dioptimalake kanthi MOQ 300 pcs sing fleksibel, khusus kanggo Omah Fashion Mewah lan Pendesain Kacamata Independen.
+
+## Cocok kanggo
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Label Busuk Fashion
+- Ritel Bebas Bea & Perjalanan
+
+## Ringkasan
+
+Digawe saka asetat Mazzucchelli, JIMEI, JINYU premium, model iki nggabungake palet warna sing cerah karo lensa nylon kajelasan dhuwur kanggo estetika tingkat mewah sing canggih.
+
+Engsel struktur 4+3 barrel lan bantalan irung terintegrasi njamin stabilitas struktur sing awet lan pas ergonomis sing seimbang ing geometri 57mm.
+
+Kasedhiya kanggo kustomisasi OEM lan ODM lengkap kanthi MOQ 300 pcs sing fleksibel, frame serbaguna iki ngidini omah fashion mewah lan desainer independen nyedhiyakake koleksi kacamata kustom kanthi skala gedhe.

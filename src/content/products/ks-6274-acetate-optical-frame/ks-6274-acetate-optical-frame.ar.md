@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "إطار بصري مخصص من الأسيتات"
+slug: "ks-6274-acetate-optical-frame"
+itemNo: "KS-6274"
+date: "2026-05-10"
+colors: "أحمر & هافانا & أخضر نيون & أسود"
+materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر & خدمة مخصصة"
+serviceMode: "تصنيع بالتفويض & تصميم وتصنيع (خدمة مخصصة)"
+moq: "300 زوج/نموذج (100 زوج/لون)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "50-19-145 مم & خدمة مخصصة"
+frameMaterial: "إطار وأذرع من الأسيتات الفاخر"
+lensMaterial: "عدسة نايلون متينة & خدمة مخصصة"
+designStyle: "أنيق، ريترو، عصري، موضة، فاخر، للجنسين"
+nosePads: "وسائد أنف مدمجة"
+hinge: "مفصلات بهيكل برشام 4+3 براميل & خدمة مخصصة (5 براميل & مفصلات زنبركية)"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+acetateFeature: "خفيف الوزن & متين & حيوي"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-1.webp"
+gallery:
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-2.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-3.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-4.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-5.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-6.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-7.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-8.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-9.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-10.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-11.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-12.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-13.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-14.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-15.webp"
+  - "/media/products/ks-6274-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6274-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع إطارات أسيتات مستطيلة بحواف دائرية حسب الطلب | KS-6274"
+seoDescription: "إطارات بصرية مستطيلة بحواف دائرية بلون أحمر شفاف من أسيتات Mazzucchelli. عدّل اللون والنسب لتطوير ODM؛ 300 زوج/نموذج."
+seoKeywords: "مصنع إطارات بصرية من أسيتات Mazzucchelli, إطارات أسيتات مستطيلة بحواف دائرية مخصصة, إطارات أسيتات حمراء شفافة OEM, مصنع إطارات بصرية بعلامة تجارية خاصة ODM, مورد إطارات نظارات أسيتات مخصصة, تخصيص لون إطار أسيتات, تطوير نظارات أسيتات بحواف دائرية"
+---
+
+## الميزات
+
+- **هيكل من الأسيتات الفاخر:** أسيتات Mazzucchelli, JIMEI, JINYU عالي الجودة يوفر إطاراً حيوياً وخفيف الوزن ومتيناً لجمالية راقية.
+- **هندسة دقيقة:** مفصلات قوية بهيكل برشام 4+3 براميل مصممة لثبات فائق وسلاسة تشغيل دائمة.
+- **بصريات عالية الأداء:** عدسات نايلون متينة تتميز بمقاومة استثنائية للصدمات وخيارات تخصيص متعددة للعلامات التجارية المتميزة.
+- **تصميم مريح:** وسائد أنف مدمجة مصممة لملاءمة سلسة وبدون ضغط وتوزيع متوازن للوزن.
+- **علامة تجارية مميزة:** خيارات واسعة لتخصيص الشعار بما في ذلك الليزر والنقش المعدني والختم الحراري لتحديد موقع العلامة التجارية بدقة.
+- **إنتاج قابل للتوسع:** قدرات تخصيص OEM وODM كاملة مع حد أدنى منخفض للطلب يبلغ 300 قطعة مصممة لمصممي النظارات المستقلين وعلامات الأزياء الراقية.
+
+## مثالي لـ
+
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- بيوت أزياء فاخرة
+- علامات الأزياء الراقية
+- سلاسل بصرية راقية
+
+## نظرة عامة
+
+يجد التصميم البصري المعاصر تعبيره من خلال تركيبة أسيتات Mazzucchelli, JIMEI, JINYU عالية اللمعان، مما يوفر أساساً خفيف الوزن وحيوياً لمحافظ النظارات المتميزة.
+
+يضمن دمج نظام مفصلات البرشام المكون من 4+3 براميل والمصمم بدقة طول العمر الميكانيكي وملاءمة آمنة وخالية من الضغط.
+
+من خلال دعم OEM وODM الشامل والحد الأدنى لكمية الطلب البالغ 300 قطعة، توفر Kssmi نطاق التصنيع والتخصيص المطلوب من قبل المصممين المستقلين ودور الأزياء الفاخرة.

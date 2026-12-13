@@ -11,7 +11,7 @@ materials:
       - 'Bantu ndhelikake pinggir lensa sing luwih kandel'
       - 'Cocog kanggo umume bahan pigura'
     slug: 'full-rim-eyewear'
-    image: '/media/products/kas-010-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-010-1.webp'
+    image: '/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp'
 
   - name: 'Pigura Setengah'
     subtitle: 'Konstruksi entheng sing ngidini pinggir ngisor lensa mbukak.'
@@ -20,7 +20,7 @@ materials:
       - 'Bidang pandang ngisor sing luwih cetha'
       - 'Nggunakake kabel nilon utawa sistem suspensi sing padha'
     slug: 'half-rim-eyewear'
-    image: '/media/products/kjs-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-020-1.webp'
+    image: '/media/products/ks-6202-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6202-1.webp'
 
   - name: 'Tanpa Pigura'
     subtitle: 'Konstruksi minimalis ing ngendi lensa dipasang langsung ing piranti pigura.'
@@ -29,7 +29,7 @@ materials:
       - 'Mbutuhake lensa sing kuwat lan pengeboran sing tliti'
       - 'Cocog kanggo desain sing resik lan wicaksana'
     slug: 'rimless-eyewear'
-    image: '/media/products/krs-205-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-205-1.webp'
+    image: '/media/products/ks-6273-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6273-1.webp'
 
   - name: 'Klip-Tambah'
     subtitle: 'Konstruksi serbaguna sing ngidini klip srengenge dipasang ing pigura optik.'
@@ -38,7 +38,7 @@ materials:
       - 'Lampiran klip magnetik utawa sejajar'
       - 'Praktis kanggo kacamata fungsi pindho'
     slug: 'clip-on-eyewear'
-    image: '/media/products/kts-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-020-1.webp'
+    image: '/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp'
 
   - name: 'Bisa Dilipat'
     subtitle: 'Konstruksi kompak sing bisa dilipat kanggo panyimpenan lan perjalanan sing gampang.'
@@ -47,7 +47,7 @@ materials:
       - 'Ukuran panyimpenan sing gampang dilebokake ing kanthong'
       - 'Mbutuhake kontrol panutupan sing presisi'
     slug: 'folding-eyewear'
-    image: '/media/products/kts-207-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-207-1.webp'
+    image: '/media/products/ks-6057-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6057-1.webp'
 
   - name: 'Bisa Dibalik'
     subtitle: 'Konstruksi lapis ganda kanthi bagean lensa ngarep sing bisa dibalik menyang ndhuwur.'
@@ -56,5 +56,5 @@ materials:
       - 'Mekanisme engsel sing dipasang ing sisih dhuwur'
       - 'Gaya fungsional inspirasi retro'
     slug: 'flip-up-eyewear'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-1.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-1.webp'
 ---

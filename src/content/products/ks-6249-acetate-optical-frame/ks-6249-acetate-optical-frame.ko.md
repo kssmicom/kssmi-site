@@ -1,0 +1,74 @@
+---
+# ─────────────────────────────────────────────────────
+title: "고객 맞춤형 아세테이트 안경테"
+slug: "ks-6249-acetate-optical-frame"
+itemNo: "KS-6249"
+date: "2026-05-10"
+colors: "투명, 하바나, 블랙"
+materials: "프리미엄 Mazzucchelli, JIMEI, JINYU 아세테이트 & 맞춤 서비스"
+serviceMode: "OEM (위탁 생산) & ODM (디자인 생산) (맞춤 서비스)"
+moq: "300 개/모델 (100 개/색상)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "50-22-145mm & 맞춤 서비스"
+frameMaterial: "프리미엄 아세테이트 프레임 및 템플"
+lensMaterial: "내구성 강한 나일론 렌즈 및 맞춤 서비스"
+designStyle: "클래식, 레트로, 스타일리시, 트렌디, 패션, 럭셔리, 공용"
+nosePads: "일체형 코받침"
+hinge: "3+2 배럴 리벳 구조 경첩 및 맞춤 서비스 (5 배럴 및 스프링 경첩)"
+logo: "프린트, 레이저, 레이저 도색, 핫 스탬핑, 메탈 로고, 엠보싱, 크리스탈, 입체 스티커"
+service: "OEM / ODM 제조 맞춤 서비스"
+acetateFeature: "가볍고 내구성이 뛰어나며 활기찬 느낌"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-1.webp"
+gallery:
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-2.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-3.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-4.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-5.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-6.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-7.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-8.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-9.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-10.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-11.webp"
+  - "/media/products/ks-6249-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6249-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "프라이빗 라벨 라운드 스퀘어 아세테이트 안경테 OEM 공장 | KS-6249"
+seoDescription: "거북이 등껍질 색상의 둥근 사각 마추켈리 아세테이트 안경테입니다. 거북이 등껍질 색의 깊이와 안경테 치수를 OEM/ODM으로 개발하세요. 300개/모델."
+seoKeywords: "둥근 사각 아세테이트 안경테, 마추켈리 아세테이트 안경테, 맞춤 아세테이트 안경테 제조업체, 자체 브랜드 안경테 ODM, 거북이 등껍질 아세테이트 안경테, 아세테이트 안경 공장, 아세테이트 색조 개발"
+---
+
+## 주요 특징
+
+- **프리미엄 소재:** 고급 Mazzucchelli, JIMEI, JINYU 아세테이트로 정밀하게 제작되어, 가벼우면서도 매우 튼튼한 구조와 선명하고 오래 지속되는 색상의 깊이를 선사합니다.
+- **정밀 하드웨어:** 신뢰성이 높은 3+2 배럴 리벳 경첩 구조로 템플의 부드럽고 안정적인 움직임을 제공하며, 맞춤형 스프링 경첩 옵션도 선택 가능합니다.
+- **강력한 옵틱:** 뛰어난 선명도와 내충격성을 자랑하는 고내구성 나일론 렌즈를 채택했으며, 다양한 맞춤형 코팅 옵션을 제공합니다.
+- **일체형 편안함:** 정밀하게 조정된 50-22-145mm 프레임 설계와 매끄러운 일체형 코받침의 결합으로 균형 잡히고 흘러내림 없는 착용감을 선사합니다.
+- **독자적 브랜딩:** 정밀 레이저 각인, 핫 스탬핑, 메탈 로고 인서트 등 프라이빗 라벨 브랜드 고객을 위한 광범위한 개인화 맞춤 서비스를 지원합니다.
+- **유연한 대량 생산:** 프리미엄 안경 브랜드 및 독립 안경 디자이너를 위해 모델당 300개의 낮은 최소 주문 수량(MOQ)으로 유연한 OEM 및 ODM 제조 서비스를 제공합니다.
+
+## 추천 대상
+- 프리미엄 아이웨어 브랜드
+- 독립 아이웨어 디자이너
+- 프라이빗 레이블 유통업체
+- 부틱 패션 브랜드
+- 안경 도매상
+- 이커머스 D2C 브랜드
+
+## 개요
+
+클래식한 안경 디자인과 고급 소재의 예술성이 결합된 KS-6249은 프리미엄 Mazzucchelli, JIMEI, JINYU 아세테이트의 활기찬 색상 깊이를 잘 보여주는 유니섹스 안경테입니다.
+
+정밀하게 설계된 3+2 배럴 리벳 경첩으로 구조적 내구성을 더욱 강화했으며, 수작업 연마 마감과 일체형 코받침을 적용해 일상 속에서 편안하고 흘러내림 없는 균형 잡힌 핏을 보장합니다.
+
+맞춤형 컬러, 나일론 렌즈, 독창적인 로고 적용 옵션을 활용해 독립 브랜드와 프리미엄 안경 브랜드들은 고용량 OEM 및 ODM 제조 서비스를 통해 이 클래식 실루엣을 자사 컬렉션에 완벽하게 추가할 수 있습니다.

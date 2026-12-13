@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Frame Optik Asetat Kustom"
+slug: "ks-6146-acetate-optical-frame"
+itemNo: "KS-6146"
+date: "2026-05-10"
+colors: "Ireng & Bening & Bulus & Lorek"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-22-145mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nylon Kuat & Kustomisasi"
+designStyle: "Klasik, Gaya, Fashion, Trendi, Mewah, Unisex"
+nosePads: "Bantalan Irung Dadi Siji"
+hinge: "Engsel Struktur Rivet 4+3 Barrel & Kustomisasi (5 Barrel & Engsel Pegas)"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-1.webp"
+gallery:
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-2.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-3.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-4.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-5.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-6.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-7.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-8.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-9.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-10.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-11.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-12.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-13.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-14.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-15.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen OEM Frame Optik Bunder Asetat | KS-6146"
+seoDescription: "Frame optik bunder cilik saka asetat Mazzucchelli motif bulus kanthi rim tipis. Warna lan ukuran bisa dicocogake kanggo lini label pribadi sampeyan; 300 pasang/model."
+seoKeywords: "frame optik bunder asetat, produsen kacamata pesenan, frame optik OEM ODM, kacamata asetat merek dhewe, frame asetat Mazzucchelli, frame bunder cilik, produsen frame asetat pesenan"
+---
+
+## Fitur
+
+- **Bahan Premium:** Digawe saka asetat Mazzucchelli, JIMEI, JINYU sing misuwur ing donya, nyedhiyakake jerone warna sing padhang lan ketahanan sing luar biasa.
+- **Hardware Sing Kuat:** Nganggo struktur engsel rivet 4+3 barrel kanthi presisi dhuwur kanggo stabilitas sing unggul lan kinerja operasional sing lancar.
+- **Optik Unggul:** Dilengkapi lensa nylon sing kuat sing ndhukung macem-macem pilihan pewarnaan lan lapisan kustom kanggo kabutuhan pasar sing beda-beda.
+- **Desain Ergonomis:** Bantalan irung sing dadi siji lan gagang asetat sing dipoles nganggo tangan, njamin panggunaan sing nyaman lan tanpa tekanan sedina muput.
+- **Branding Kustom:** Teknik aplikasi logo sing macem-macem kalebu laser, logam, lan timbulan kanggo nggawe identitas merek sing unik lan nyawiji.
+- **Produksi Skalabel:** Kapasitas kustomisasi OEM lan ODM sing lengkap kanthi MOQ 300 pcs sing fleksibel, dirancang kanggo Merek Kacamata Premium lan Rumah Mode Mewah.
+
+## Cocok kanggo
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Label Busuk Fashion
+- Toko Konsep & Multi-Merek
+
+## Ringkesan
+
+Asetat Mazzucchelli, JIMEI, JINYU nyedhiyakake jerone warna lan ketahanan sing dadi dhasar kanggo KS-6146, sing nyukupi standar ketat tren fashion global.
+
+Saben frame dikunci nganggo sistem engsel rivet 4+3 barrel kanthi presisi dhuwur, sing nyelarasake kerajinan tradisional karo kinerja sing bisa dipercaya sing dibutuhake kanggo panggunaan saben dina sing premium.
+
+Produksi OEM/ODM sing fleksibel lan jumlah pesanan minimal 300 unit menehi kekuwatan kanggo label mewah lan distributor pribadi kanggo mujudake visi merek pesenan khusus liwat macem-macem pilihan logo lan bahan kustom.

@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Frame Optik Asetat Kustom"
+slug: "ks-6234-acetate-optical-frame"
+itemNo: "KS-6234"
+date: "2026-05-10"
+colors: "Ireng & Biru & Bulus & Zaitun"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-19-145mm & Kustomisasi"
+frameMaterial: "Frame lan Temple Asetat Premium"
+lensMaterial: "Lensa Nylon Kuat & Kustomisasi"
+designStyle: "Unik, Klasik, Retro, Stylish, Trendy, Fesyen, Mewah, Unisex"
+nosePads: "Bantalan Irung Terintegrasi"
+hinge: "Engsel Struktur Rivet 4+3 Barrel & Kustomisasi (5 Barrel & Engsel Pegas)"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-1.webp"
+gallery:
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-2.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-3.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-4.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-5.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-6.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-7.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-8.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-9.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-10.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-11.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-12.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-13.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-14.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-15.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen OEM Bingkai Optik Asetat Persegi Dawa Pesenan | KS-6234"
+seoDescription: "Frame optik persegi panjang saka asetat Mazzucchelli kanthi garis alis lurus. Nyesuaikake kombinasi warna lan ukuran kanggo OEM/ODM; 300 pasang/model."
+seoKeywords: "frame optik asetat Mazzucchelli, frame kacamata asetat persegi panjang, produsen frame optik kustom, frame asetat label pribadi ODM, pabrik kacamata asetat, supplier frame persegi panjang OEM, pangembangan desain frame persegi panjang"
+---
+
+## Fitur
+- **Bahan Premium:** Frame lan temple asetat Mazzucchelli, JIMEI, JINYU kelas dhuwur sing menehi estetika sing padhang, entheng, lan awet.
+- **Hardware Awet:** Engsel struktur rivet 4+3 barrel sing dirancang kanthi presisi njamin kelancaran operasional sing luar biasa lan umur struktur sing dawa.
+- **Optik Premium:** Lensa nylone sing kuat nyedhiyakake resistensi impact sing unggul lan pilihan kustomisasi serbaguna kanggo warna lan lapisan khusus.
+- **Kenyamanan Ergonomis:** Bantalan irung sing terintegrasi kanthi mulus dirancang kanggo nyedhiyakake pas sing aman, hipoalergenik, lan nyaman kanggo panggunaan sing suwe.
+- **Estetika Halus:** Konstruksi asetat sing entheng nanging kuwat sing njaga intensitas warna sing padhang lan integritas struktural.
+- **Produksi Scalable:** Kapabilitas kustomisasi OEM & ODM lengkap kanthi jumlah pesenan minimal 300 unit sing disesuaiake kanggo Rumah Mode Mewah lan Pendesain Kacamata Independen.
+
+## Cocok kanggo
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Chain Optik High-End
+- Toko Konsep & Multi-Merek
+
+## Ringkesan
+
+Nggabungake asetat premium Mazzucchelli, JIMEI, JINYU, KS-6234 nampilake profil inspirasi retro klasik sing dirancang kanggo pasar optik kelas dhuwur. Frame sing entheng njaga kedalaman warna sing kuat nalika nawakake daya tahan sing dibutuhake kanggo nyandhang saben dina.
+
+Engsel rivet 4+3 barrel sing dirancang kanthi presisi lan bantalan irung sing terintegrasi nyedhiyakake keseimbangan umur panjang struktur lan kenyamanan ergonomis.
+
+Kanthi dhukungan lengkap kanggo kustomisasi OEM lan ODM ing jumlah pesenan minimal 300 unit, model iki ngidini desainer independen kanggo nggedhekake koleksi mewah pesenan kanthi gampang.

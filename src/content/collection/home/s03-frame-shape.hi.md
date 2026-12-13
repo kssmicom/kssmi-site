@@ -11,7 +11,7 @@ materials:
       - 'धातु या एसीटेट में अच्छा काम करता है'
       - 'रेट्रो-प्रेरित डिज़ाइनों में आम'
     slug: 'round-eyewear'
-    image: '/media/products/kso-010-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-010-13.webp'
+    image: '/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-13.webp'
 
   - name: 'अंडाकार चश्मे'
     subtitle: 'एक गोल फ्रेम आकार जो अपनी ऊंचाई से थोड़ा चौड़ा होता है।'
@@ -20,7 +20,7 @@ materials:
       - 'कई चेहरों के आकार पर फबता है'
       - 'अक्सर मिनी धातु या एसीटेट फ्रेम में उपयोग किया जाता है'
     slug: 'oval-eyewear'
-    image: '/media/products/kas-501-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-501-13.webp'
+    image: '/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-13.webp'
 
   - name: 'चौकोर चश्मे'
     subtitle: 'एक मजबूत ज्यामितीय रूपरेखा के साथ एक संतुलित फ्रेम आकार।'
@@ -29,7 +29,7 @@ materials:
       - 'तेज या नरम कोनों के साथ उपलब्ध'
       - 'आधुनिक और क्लासिक शैलियों के लिए अच्छा'
     slug: 'square-eyewear'
-    image: '/media/products/kjs-004-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-004-1.webp'
+    image: '/media/products/ks-6153-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6153-1.webp'
 
   - name: 'आयताकार चश्मे'
     subtitle: 'अधिक सुव्यवस्थित प्रोफ़ाइल के साथ एक चौड़ा, चपटा फ्रेम आकार।'
@@ -38,7 +38,7 @@ materials:
       - 'अक्सर टाइटेनियम डिज़ाइनों में उपयोग किया जाता है'
       - 'साफ-सुथरे रोजमर्रा के पहनने के लिए उपयुक्त'
     slug: 'rectangle-eyewear'
-    image: '/media/products/kas-131-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-131-9.webp'
+    image: '/media/products/ks-6054-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6054-9.webp'
 
   - name: 'हेक्सागोनल चश्मे'
     subtitle: 'एक आधुनिक किनारे के साथ छह-पक्षीय ज्यामितीय फ्रेम आकार।'
@@ -47,7 +47,7 @@ materials:
       - 'दृश्य चरित्र के साथ मजबूत रेखाएं'
       - 'एसीटेट या धातु में अच्छा काम करता है'
     slug: 'hexagonal-eyewear'
-    image: '/media/products/kas-125-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-125-1.webp'
+    image: '/media/products/ks-6174-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6174-1.webp'
 
   - name: 'अष्टकोणीय चश्मे'
     subtitle: 'एक परिष्कृत आधुनिक अनुभव के साथ आठ-पक्षीय ज्यामितीय फ्रेम आकार।'
@@ -65,7 +65,7 @@ materials:
       - 'मजबूत रेट्रो अपील'
       - 'ऑप्टिकल और फैशन फ्रेम में आम'
     slug: 'panto-eyewear'
-    image: '/media/products/kas-310-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-310-5.webp'
+    image: '/media/products/ks-6011-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6011-5.webp'
 
   - name: 'डी-फ्रेम चश्मे'
     subtitle: 'एक सपाट शीर्ष और एक गोल निचले किनारे के साथ एक फ्रेम आकार।'
@@ -74,7 +74,7 @@ materials:
       - 'मोटे एसीटेट फ्रेम में अच्छा काम करता है'
       - 'रेट्रो और आधुनिक संग्रह में लोकप्रिय'
     slug: 'd-frame-eyewear'
-    image: '/media/products/kas-309-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-309-1.webp'
+    image: '/media/products/ks-6258-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6258-1.webp'
 
   - name: 'एविएटर चश्मे'
     subtitle: 'डबल ब्रिज के साथ टियरड्रॉप आकार का फ्रेम।'
@@ -83,7 +83,7 @@ materials:
       - 'व्यापक लेंस कवरेज प्रदान करता है'
       - 'धूप के चश्मे और ऑप्टिकल शैलियों के लिए उपयुक्त'
     slug: 'aviator-eyewear'
-    image: '/media/products/kas-344-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-344-1.webp'
+    image: '/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-1.webp'
 
   - name: 'समलम्बाकार चश्मे'
     subtitle: 'चौड़े शीर्ष और संकीर्ण तल के साथ एक फ्रेम आकार।'
@@ -92,7 +92,7 @@ materials:
       - 'मजबूत और पहनने में आसान'
       - 'एसीटेट धूप के चश्मे में आम'
     slug: 'wayfarer-eyewear'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-9.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-9.webp'
 
   - name: 'कैट-आई चश्मे'
     subtitle: 'बाहरी कोनों को ऊपर की ओर उठाए हुए एक फ्रेम आकार।'
@@ -101,7 +101,7 @@ materials:
       - 'चेहरे पर एक दृश्य लिफ्ट जोड़ता है'
       - 'फैशन-फॉरवर्ड संग्रह में लोकप्रिय'
     slug: 'cat-eye-eyewear'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-1.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-1.webp'
 
   - name: 'बटरफ्लाई चश्मे'
     subtitle: 'एक ओवरसाइज़्ड फ्रेम आकार जो ब्रिज से बाहर की ओर चौड़ा होता है।'
@@ -110,7 +110,7 @@ materials:
       - 'मजबूत चेहरे का कवरेज प्रदान करता है'
       - 'महिलाओं के धूप के चश्मे में आम'
     slug: 'butterfly-eyewear'
-    image: '/media/products/kjs-001-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-001-1.webp'
+    image: '/media/products/ks-6124-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6124-1.webp'
 
   - name: 'ब्रोलाइन चश्मे'
     subtitle: 'एक मजबूत ऊपरी रिम के साथ एक मिश्रित-सामग्री फ्रेम आकार।'
@@ -119,7 +119,7 @@ materials:
       - 'विभिन्न सामग्रियों को जोड़ती है'
       - 'अक्सर ऑप्टिकल संग्रह में उपयोग किया जाता है'
     slug: 'browline-eyewear'
-    image: '/media/products/kjs-018-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-018-3.webp'
+    image: '/media/products/ks-6066-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6066-3.webp'
 
   - name: 'रैप-अराउंड चश्मे'
     subtitle: 'एक घुमावदार फ्रेम आकार जो चेहरे के समोच्च का अनुसरण करता है।'
@@ -128,5 +128,5 @@ materials:
       - 'बेहतर साइड कवरेज'
       - 'प्रदर्शन आईवियर में आम'
     slug: 'wrap-around-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 ---

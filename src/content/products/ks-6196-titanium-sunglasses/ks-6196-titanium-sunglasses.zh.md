@@ -1,0 +1,70 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制钛金太阳镜"
+slug: "ks-6196-titanium-sunglasses"
+itemNo: "KS-6196"
+date: "2026-04-07"
+colors: "黑色 & 烟灰色"
+materials: "优质钛金"
+serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
+moq: "300 副/款"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Titanium Sunglasses"
+series: "sunglasses, titanium-sunglasses, luxury-eyewear, luxury-titanium-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "45-25-145mm & 定制服务"
+frameMaterial: "优质钛金镜框与镜腿"
+lensMaterial: "韧性尼龙镜片 & 定制服务"
+designStyle: "独特、时尚、有型、潮流、奢华、中性"
+nosePads: "硅胶鼻托"
+hinge: "2+1 桶形结构铰链 & 定制服务"
+logo: "印刷、镭射、镭射抹油、热烫印、金属标、压纹、水晶、立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-1.webp"
+gallery:
+  - "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-2.webp"
+  - "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-3.webp"
+  - "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-4.webp"
+  - "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-5.webp"
+  - "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-6.webp"
+  - "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-7.webp"
+  - "/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "定制一体式盾形钛金属太阳镜制造商 | KS-6196"
+seoDescription: "包覆式盾形太阳镜，钛金属镜腿搭配一体式尼龙镜片。可通过ODM开发盾形镜片轮廓与色调；300付/款起订。"
+seoKeywords: "钛金属太阳镜制造商, 定制一体式盾形太阳镜, 自有品牌钛金属太阳镜, ODM 盾形太阳镜制造商, OEM 钛金属太阳镜工厂, 定制钛金属眼镜开发, 钛金属太阳镜供应商"
+---
+
+## 特点
+
+- **航空级材料：** 优质钛金框架和镜腿，提供极轻的佩戴感和极高的强度重量比。
+- **耐用五金：** 稳定的 2+1 桶形结构铰链，专为长期运行的顺滑性和可靠性而设计。
+- **优质光学：** 韧性尼龙镜片，提供广泛的定制染色和涂层选项。
+- **全天舒适：** 低过敏性硅胶鼻托，为长时间佩戴提供稳固舒适的贴合。
+- **定制风格：** 独特且潮流的中性设计语言，适用于高端时尚应用和奢华系列。
+- **可扩展生产：** 全方位的 OEM & ODM 定制能力，起订量低至 300 付，专为高端眼镜品牌和独立眼镜设计师量身定制。
+
+## 适用对象
+
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 奢侈时装品牌
+- 运动与汽车生活方式品牌
+- 免税与旅游零售
+
+## 概览
+
+KS-6196 采用优质钛金，为高端眼镜系列提供卓越的强度重量比。这款极轻的镜架采用独特的中性设计，吸引高端时尚和奢华零售市场。
+
+精密设计的 2+1 桶形铰链确保了结构的长久耐用，而韧性尼龙镜片则为日常佩戴提供了卓越的光学清晰度。
+
+支持全方位的 OEM 和 ODM 定制，起订量仅为 300 付，可米 助力独立设计师和精品品牌轻松将定制奢华太阳镜推向市场。

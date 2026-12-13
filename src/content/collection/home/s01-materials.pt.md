@@ -11,7 +11,7 @@ materials:
       - 'Cores ricas em camadas e acabamento polido'
       - 'Fácil de moldar em silhuetas ousadas'
     slug: 'acetate-eyewear'
-    image: '/media/products/kas-007-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-007-1.webp'
+    image: '/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-1.webp'
 
   - name: 'Óculos de Titânio'
     subtitle: 'Um material metálico leve premium com resistência, resistência à corrosão e conforto.'
@@ -20,7 +20,7 @@ materials:
       - 'Muito leve, forte e hipoalergênico'
       - 'Ideal para designs minimalistas premium'
     slug: 'titanium-eyewear'
-    image: '/media/products/kts-212-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-212-1.webp'
+    image: '/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-1.webp'
 
   - name: 'Óculos de Beta-Titânio'
     subtitle: 'Um metal flexível premium com excelente recuperação de forma e perfis finos.'
@@ -29,7 +29,7 @@ materials:
       - 'Excelente recuperação à flexão'
       - 'Bom para designs finos sem parafusos'
     slug: 'beta-titanium-eyewear'
-    image: '/media/products/kjs-005-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-005-1.webp'
+    image: '/media/products/ks-6076-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6076-1.webp'
 
   - name: 'Óculos de Monel / Alpaca'
     subtitle: 'Um material metálico clássico com moldagem estável e montagem fácil.'
@@ -38,7 +38,7 @@ materials:
       - 'Fácil de formar e ajustar'
       - 'Bom para designs de inspiração vintage'
     slug: 'monel-nickel-silver-eyewear'
-    image: '/media/products/kjs-024-metal-sunglasses/oem-odm-customized-metal-sunglasses-kjs-024-1.webp'
+    image: '/media/products/ks-6170-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6170-1.webp'
 
   - name: 'Óculos de Fibra de Carbono'
     subtitle: 'Um material de alto desempenho com uma estrutura forte e leve.'
@@ -47,7 +47,7 @@ materials:
       - 'Muito leve com alta resistência'
       - 'Textura tecida distinta e apelo moderno'
     slug: 'carbon-fiber-eyewear'
-    image: '/media/products/kss-033-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-033-1.webp'
+    image: '/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-1.webp'
 
   - name: 'Óculos de Nylon'
     subtitle: 'Um material resistente de alto desempenho com durabilidade contra intempéries.'
@@ -56,7 +56,7 @@ materials:
       - 'Estruturas resistentes a rachaduras e estresse'
       - 'Bom para designs de roupas ativas'
     slug: 'nylon-eyewear'
-    image: '/media/products/kas-311-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-311-1.webp'
+    image: '/media/products/ks-6183-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6183-1.webp'
 
   - name: 'Óculos de TR-90'
     subtitle: 'Um material de memória ultraleve com flexibilidade e conforto durante todo o dia.'
@@ -65,7 +65,7 @@ materials:
       - 'Flexível com recuperação de forma'
       - 'Confortável para uso prolongado'
     slug: 'tr90-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 
   - name: 'Óculos de Policarbonato (PC)'
     subtitle: 'Um material de alto impacto projetado para durabilidade e produção em massa.'
@@ -74,7 +74,7 @@ materials:
       - 'Resistente a quebras e durável'
       - 'Adequado para programas em grande escala'
     slug: 'polycarbonate-pc-eyewear'
-    image: '/media/products/kas-142-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-142-1.webp'
+    image: '/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-1.webp'
 
   - name: 'Óculos de Aço Inoxidável'
     subtitle: 'Um metal durável com perfis finos e desgaste confiável.'
@@ -83,7 +83,7 @@ materials:
       - 'Forte e adequado para formas finas'
       - 'Adequado para designs modernos e limpos'
     slug: 'stainless-steel-eyewear'
-    image: '/media/products/kms-227-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-227-1.webp'
+    image: '/media/products/ks-6093-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6093-1.webp'
 
   - name: 'Óculos de Metal com Memória'
     subtitle: 'Um metal de recuperação de forma projetado para uso diário flexível.'
@@ -92,7 +92,7 @@ materials:
       - 'Ajuda a reduzir danos do uso diário'
       - 'Adiciona valor funcional às coleções'
     slug: 'memory-metal-eyewear'
-    image: '/media/products/kms-136-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-136-1.webp'
+    image: '/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp'
 
   - name: 'Óculos de Alumínio'
     subtitle: 'Um metal leve com estrutura rígida e acabamento de superfície arrojado.'
@@ -101,7 +101,7 @@ materials:
       - 'Leve, rígido e fácil de finalizar'
       - 'Funciona bem com cores anodizadas'
     slug: 'aluminum-eyewear'
-    image: '/media/products/kms-229-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-229-1.webp'
+    image: '/media/products/ks-6277-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6277-1.webp'
 
   - name: 'Óculos de Bio-Acetato'
     subtitle: 'Um material à base de plantas com a aparência e o toque do acetato.'
@@ -110,7 +110,7 @@ materials:
       - 'Biodegradável e à base de plantas'
       - 'Bom para coleções focadas em ESG'
     slug: 'bio-acetate-eyewear'
-    image: '/media/products/kas-020-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-020-4.webp'
+    image: '/media/products/ks-6200-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6200-4.webp'
 
   - name: 'Óculos de Madeira / Bambu'
     subtitle: 'Um material natural com textura granulada e uma aparência distinta.'
@@ -128,7 +128,7 @@ materials:
       - 'Acabamento natural e artesanal'
       - 'Material premium altamente distinto'
     slug: 'buffalo-horn-eyewear'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
 
   - name: 'Óculos de Injeção CP'
     subtitle: 'Um material moldado econômico para uma produção de moda eficiente.'
@@ -137,7 +137,7 @@ materials:
       - 'Acabamento brilhante e produção eficiente'
       - 'Bom para programas de volume comercial'
     slug: 'injection-cp-eyewear'
-    image: '/media/products/kas-301-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-301-5.webp'
+    image: '/media/products/ks-6026-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6026-5.webp'
 
   - name: 'Óculos de Ultem (PEI)'
     subtitle: 'Uma resina de alta estabilidade com resistência ao calor e forte retenção de forma.'

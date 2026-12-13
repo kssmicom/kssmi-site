@@ -1,0 +1,75 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Asetat Optik Çerçeve"
+slug: "ks-6276-acetate-optical-frame"
+itemNo: "KS-6276"
+date: "2026-05-10"
+colors: "Mat zeytin yeşili, Mat pembe, Kaplumbağa"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
+serviceMode: "Sözleşmeli Üretim & Tasarım ve Üretim (Özelleştirme)"
+moq: "300 çift/model (100 çift/renk)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "55-17-145mm & Özelleştirme"
+frameMaterial: "Premium Asetat Çerçeve ve Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Retro, Şık, Klasik, Trend, Moda, Lüks, Unisex"
+nosePads: "Asetat Entegre Burun Tamponları"
+hinge: "3+2 Menteşe Yapısı & Özelleştirme (5 Menteşeli ve Yaylı Menteşeler)"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+acetateFeature: "Hafif, Dayanıklı ve Canlı"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-1.webp"
+gallery:
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-2.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-3.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-4.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-5.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-6.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-7.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-8.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-9.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-10.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-11.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Mazzucchelli Kedi Gözü Asetat Çerçeve OEM Üreticisi | KS-6276"
+seoDescription: "Yukarı kalkık üst hatlı geniş kedi gözü Mazzucchelli asetat optik çerçeveler. Silueti ve rengi özel etiket için uyarlayın; 300 çift/model."
+seoKeywords: "kedi gözü asetat optik çerçeveler, Mazzucchelli asetat gözlük üreticisi, özel üretim kedi gözü çerçeve üreticisi, özel etiket asetat gözlük ODM, zeytin ve kaplumbağa asetat çerçeveler, kedi gözü gözlük fabrikası, kedi gözü çerçeve geliştirme"
+---
+
+## Özellikler
+
+- **Premium Malzeme:** Ultra hafif ama olağanüstü dayanıklı bir yapı sunan premium Mazzucchelli, JIMEI, JINYU asetattan üretilmiş olup, canlı ve derin tonlu renk estetiğine sahiptir.
+- **Gelişmiş Donanım:** Sapların kararlı ve pürüzsüz hareket etmesini sağlayan, yaylı menteşe ve 5 menteşeli seçeneklerine sahip yüksek güvenilirlikli 3+2 menteşe yapısı.
+- **Güçlü Optik:** Tamamen özel kaplama ve özelleştirme hizmetleriyle birlikte olağanüstü optik netlik ve darbe direnci sunan yüksek dayanıklılıklı naylon lensler.
+- **Entegre Konfor:** Dengeli, kaymayan bir uyum sağlamak için özel olarak tasarlanmış 55-17-145mm geometrisiyle birleştirilmiş kusursuz entegre asetat burun tamponları.
+- **Özel Markalama:** Hassas lazer markalama, sıcak baskı, kabartma ve özel metal parçalar da dahil olmak üzere geniş özel marka logo özelleştirme seçenekleri.
+- **Ölçeklenebilir Üretim:** Premium Gözlük Markaları ve Bağımsız Gözlük Tasarımcıları için özel olarak tasarlanmış, model başına 300 adetlik düşük minimum sipariş miktarıyla tam OEM ve ODM üretim desteği.
+
+## İçin Mükemmel
+
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Butik Moda Markaları
+- Yüksek Segment Optik Zincirleri
+- Duty-Free ve Seyahat Perakendecileri
+
+## Genel Bakış
+
+Mazzucchelli, JIMEI, JINYU asetatı bir araya getiren KS-6276 çerçevesi, kalıcı fiziksel dirençle birleşen zarif bir renk derinliği elde eder. Zengin zeytin yeşili, yumuşak pembe ve klasik kaplumbağa desenleriyle sunulan retro-klasik unisex şekli, her türlü üst düzey gözlük serisine birinci sınıf bir katkı sağlar.
+
+Hassas üretim, 55-17-145mm geometrisinin entegre asetat burun tamponları ve 3+2 menteşe ile uyum içinde çalışarak pürüzsüz bir hareket ve dengeli, baskısız bir uyum sunmasını sağlar.
+
+Kssmi, 300 adetlik minimum siparişten başlayarak özel logo uygulama yöntemleri ve özel lens konfigürasyonları sunarak çok yönlü OEM/ODM özelleştirmesiyle bağımsız tasarımcıları ve butik markaları tamamen destekler.

@@ -11,7 +11,7 @@ materials:
       - '풍부한 레이어 색상 및 광택 마감'
       - '대담한 실루엣으로 쉽게 성형 가능'
     slug: 'acetate-eyewear'
-    image: '/media/products/kas-007-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-007-1.webp'
+    image: '/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-1.webp'
 
   - name: '티타늄 안경'
     subtitle: '강도, 내식성 및 편안함을 갖춘 가벼운 프리미엄 금속 소재입니다.'
@@ -20,7 +20,7 @@ materials:
       - '매우 가볍고 튼튼하며 저자극성'
       - '미니멀한 프리미엄 디자인에 이상적'
     slug: 'titanium-eyewear'
-    image: '/media/products/kts-212-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-212-1.webp'
+    image: '/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-1.webp'
 
   - name: '베타 티타늄 안경'
     subtitle: '뛰어난 형태 복원력과 얇은 프로파일을 갖춘 유연한 프리미엄 금속입니다.'
@@ -29,7 +29,7 @@ materials:
       - '뛰어난 굽힘 복원력'
       - '슬림한 나사 없는 디자인에 적합'
     slug: 'beta-titanium-eyewear'
-    image: '/media/products/kjs-005-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-005-1.webp'
+    image: '/media/products/ks-6076-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6076-1.webp'
 
   - name: '모넬 / 양백 안경'
     subtitle: '안정적인 성형과 조립이 용이한 클래식한 금속 소재입니다.'
@@ -38,7 +38,7 @@ materials:
       - '성형 및 조정이 용이함'
       - '빈티지에서 영감을 받은 디자인에 적합'
     slug: 'monel-nickel-silver-eyewear'
-    image: '/media/products/kjs-024-metal-sunglasses/oem-odm-customized-metal-sunglasses-kjs-024-1.webp'
+    image: '/media/products/ks-6170-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6170-1.webp'
 
   - name: '탄소 섬유 안경'
     subtitle: '가볍고 튼튼한 구조의 고성능 소재입니다.'
@@ -47,7 +47,7 @@ materials:
       - '높은 강도와 매우 가벼운 무게'
       - '독특한 직조 질감과 모던한 매력'
     slug: 'carbon-fiber-eyewear'
-    image: '/media/products/kss-033-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-033-1.webp'
+    image: '/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-1.webp'
 
   - name: '나일론 안경'
     subtitle: '내구성과 내후성을 갖춘 강인한 고성능 소재입니다.'
@@ -56,7 +56,7 @@ materials:
       - '균열 및 응력에 강한 구조'
       - '액티브웨어 디자인에 적합'
     slug: 'nylon-eyewear'
-    image: '/media/products/kas-311-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-311-1.webp'
+    image: '/media/products/ks-6183-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6183-1.webp'
 
   - name: 'TR-90 안경'
     subtitle: '유연성과 하루 종일 편안함을 제공하는 초경량 메모리 소재입니다.'
@@ -65,7 +65,7 @@ materials:
       - '형태 복원력이 뛰어난 유연성'
       - '장시간 착용해도 편안함'
     slug: 'tr90-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 
   - name: '폴리카보네이트 (PC) 안경'
     subtitle: '내구성과 대량 생산을 위해 설계된 내충격성 소재입니다.'
@@ -74,7 +74,7 @@ materials:
       - '비산 방지 및 뛰어난 내구성'
       - '대량 생산 프로그램에 적합'
     slug: 'polycarbonate-pc-eyewear'
-    image: '/media/products/kas-142-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-142-1.webp'
+    image: '/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-1.webp'
 
   - name: '스테인리스 스틸 안경'
     subtitle: '얇은 프로파일과 안정적인 내마모성을 갖춘 튼튼한 금속입니다.'
@@ -83,7 +83,7 @@ materials:
       - '튼튼하고 슬림한 형태에 적합'
       - '깔끔하고 모던한 디자인에 적합'
     slug: 'stainless-steel-eyewear'
-    image: '/media/products/kms-227-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-227-1.webp'
+    image: '/media/products/ks-6093-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6093-1.webp'
 
   - name: '형상 기억 합금 안경'
     subtitle: '유연한 일상 착용을 위해 설계된 형태 복원 금속입니다.'
@@ -92,7 +92,7 @@ materials:
       - '일상적인 사용으로 인한 손상 감소'
       - '컬렉션에 기능적 가치 더함'
     slug: 'memory-metal-eyewear'
-    image: '/media/products/kms-136-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-136-1.webp'
+    image: '/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp'
 
   - name: '알루미늄 안경'
     subtitle: '단단한 구조와 대담한 표면 마감을 갖춘 가벼운 금속입니다.'
@@ -101,7 +101,7 @@ materials:
       - '가볍고 단단하며 마감이 쉬움'
       - '아노다이징 컬러와 잘 어울림'
     slug: 'aluminum-eyewear'
-    image: '/media/products/kms-229-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-229-1.webp'
+    image: '/media/products/ks-6277-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6277-1.webp'
 
   - name: '바이오 아세테이트 안경'
     subtitle: '아세테이트의 외관과 느낌을 살린 식물성 소재입니다.'
@@ -110,7 +110,7 @@ materials:
       - '생분해성 및 식물 기반'
       - 'ESG에 중점을 둔 컬렉션에 적합'
     slug: 'bio-acetate-eyewear'
-    image: '/media/products/kas-020-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-020-4.webp'
+    image: '/media/products/ks-6200-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6200-4.webp'
 
   - name: '나무 / 대나무 안경'
     subtitle: '나뭇결 무늬와 독특한 외관을 가진 천연 소재입니다.'
@@ -128,7 +128,7 @@ materials:
       - '자연스럽고 수작업으로 마감'
       - '매우 독특한 프리미엄 소재'
     slug: 'buffalo-horn-eyewear'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
 
   - name: '인젝션 CP 안경'
     subtitle: '효율적인 패션 생산을 위한 가성비 좋은 성형 소재입니다.'
@@ -137,7 +137,7 @@ materials:
       - '광택 마감 및 효율적인 생산'
       - '상업용 대량 프로그램에 적합'
     slug: 'injection-cp-eyewear'
-    image: '/media/products/kas-301-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-301-5.webp'
+    image: '/media/products/ks-6026-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6026-5.webp'
 
   - name: '울템 (PEI) 안경'
     subtitle: '내열성과 강력한 형태 유지력을 갖춘 안정성이 높은 수지입니다.'

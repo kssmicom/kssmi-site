@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính Mát Axetat Tùy Chỉnh"
+slug: "ks-6151-acetate-sunglasses"
+itemNo: "KS-6151"
+date: "2026-05-12"
+colors: "Đen & Hồng & Đồi Mồi & Trong Suốt"
+materials: "Axetat Cao Cấp Mazzucchelli, JIMEI, JINYU & Tùy Chỉnh Theo Yêu Cầu"
+serviceMode: "OEM & ODM ( Tùy Chỉnh Theo Yêu Cầu )"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "53-19-145mm & Tùy Chỉnh Theo Yêu Cầu"
+frameMaterial: "Gọng và Càng Kính Axetat Cao Cấp"
+lensMaterial: "Tròng Kính Nylon Bền Bỉ & Tùy Chỉnh Theo Yêu Cầu"
+designStyle: "Độc Đáo, Phong Cách, Thời Trang, Xu Hướng, Cổ Điển, Unisex"
+nosePads: "Đệm Mũi Liền Gọng"
+hinge: "Bản Lề Cấu Trúc 4+3 Thùng & Tùy Chỉnh Theo Yêu Cầu (5 Thùng & Bản Lề Lò Xo)"
+logo: "In, Laser, Laser Đổ Dầu, Ép Kim, Huy Hiệu Kim Loại, Dập Nổi, Đính Đá, Nhãn Dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền & Màu Sắc Rực Rỡ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-1.webp"
+gallery:
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-2.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-3.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-4.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-5.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-6.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-7.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-8.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-9.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-10.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-11.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-12.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-13.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-14.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-15.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Xưởng OEM kính mát tròn axetat Mazzucchelli theo yêu cầu | KS-6151"
+seoDescription: "Kính mát tròn axetat Mazzucchelli với viền mỏng và các tông trong suốt, hồng hoặc havana, sản xuất theo lô nhãn hiệu riêng OEM/ODM. MOQ 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát axetat theo yêu cầu, kính mát tròn axetat Mazzucchelli, xưởng kính mát tròn axetat, kính mát tròn nhãn hiệu riêng, sản xuất kính axetat OEM ODM, kính mát axetat Mazzucchelli theo yêu cầu, đối tác phát triển kính mát axetat"
+---
+
+## Đặc điểm
+
+- **Chất liệu nghệ nhân:** Cấu trúc axetat cao cấp Mazzucchelli, JIMEI, JINYU mang lại cảm giác sang trọng khi chạm vào với độ bền vượt trội và khả năng giữ màu sắc rực rỡ.
+- **Phụ kiện gia cố:** Bản lề cấu trúc 4+3 thùng được thiết kế chính xác để mang lại sự vận hành mượt mà đặc biệt và độ ổn định của gọng kính.
+- **Quang học tiên tiến:** Tròng kính nylon bền bỉ cung cấp độ rõ nét cao và khả năng bảo vệ chống va đập mạnh mẽ để bảo vệ mắt khỏi ánh nắng mặt trời cao cấp.
+- **Thoải mái tối ưu:** Đệm mũi liền gọng và kích thước công thái học 53-19-145mm được chế tác để đeo cả ngày và mang lại sự vừa vặn an toàn, cân bằng.
+- **Bền bỉ siêu nhẹ:** Thành phần axetat mật độ cao đảm bảo trải nghiệm nhẹ như lông vũ mà không ảnh hưởng đến độ bền cấu trúc hoặc khả năng đàn hồi lâu dài.
+- **Sản xuất linh hoạt:** Dịch vụ tùy chỉnh OEM và ODM toàn diện với MOQ 300 chiếc linh hoạt được thiết kế riêng cho các thương hiệu kính mắt cao cấp và các nhà thời trang xa xỉ.
+
+## Phù hợp cho
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhãn thời trang boutique
+- Nhà thời trang xa xỉ
+- Cửa hàng khái niệm & đa nhãn
+
+## Tổng quan
+
+Được chế tác từ sự pha trộn tinh tế giữa axetat cao cấp Mazzucchelli, JIMEI, JINYU, những chiếc kính mát này ưu tiên cả chiều sâu cấu trúc và lớp hoàn thiện có độ bóng cao. Chất liệu gọng kính nhẹ và rực rỡ đảm bảo cảm giác cao cấp phù hợp với các tiêu chuẩn thời trang đẳng cấp thế giới.
+
+Bản lề cấu trúc 4+3 thùng được thiết kế chính xác và thiết kế đệm mũi liền gọng mang lại sự vừa vặn ổn định, cân bằng để đeo cả ngày.
+
+Với MOQ 300 chiếc linh hoạt và hỗ trợ OEM/ODM toàn diện cho logo và màu sắc tùy chỉnh, mẫu kính này cho phép các nhãn hiệu boutique và nhà thiết kế độc lập mở rộng bộ sưu tập kính mắt độc đáo của họ một cách liền mạch.

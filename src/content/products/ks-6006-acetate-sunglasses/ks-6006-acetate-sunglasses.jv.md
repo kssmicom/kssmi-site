@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kacamata Hitam Asetat Kustom"
+slug: "ks-6006-acetate-sunglasses"
+itemNo: "KS-6006"
+date: "2026-05-06"
+colors: "Bulus & Coklat & Ireng & Floral & Purple-Stripe"
+materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-19-143mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nylon Kuat & Kustomisasi"
+designStyle: "Kendel, Fashion, Gaya, Populer, Trendi, Unisex"
+nosePads: "Bantalan Irung Integrasi"
+hinge: "Engsel Struktur Tong 2+1 & Kustomisasi"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng & Awet & Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-1.webp"
+gallery:
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-2.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-3.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-4.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-5.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-6.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-7.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-8.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-9.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-10.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-11.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-12.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-13.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-14.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-15.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-16.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-17.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-18.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-19.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen kacamata hitam asetat mripat kucing label pribadi | KS-6006"
+seoDescription: "Kacamata hitam mripat kucing tipis saka asetat Mazzucchelli kanthi lensa nilon; nyesuaikan wujud lan warna kanggo produksi label pribadi. 300 pasang/model."
+seoKeywords: "kacamata hitam asetat mripat kucing Mazzucchelli, produsen kacamata hitam mripat kucing tipis, kacamata hitam mripat kucing OEM label pribadi, pabrik kacamata hitam asetat kustom, pangembangan ODM kacamata hitam asetat, pemasok kacamata hitam lensa nilon, pemasok rangka kacamata asetat"
+---
+
+## Fitur
+
+- **Bahan Frame Premium:** Konstruksi asetat Mazzucchelli, JIMEI, JINYU kelas dhuwur sing nawakake finish kilap sing jero lan padhang kanthi daya tahan struktural sing luar biasa kanggo lini fashion kelas atas.
+- **Hardware Awet:** Engsel struktur tong 2+1 sing dirancang kanthi presisi kanggo kelancaran operasional sing konsisten lan stabilitas frame jangka panjang.
+- **Optik Unggul:** Lensa nylon kuat sing nawakake resistensi dampak dhuwur lan kejelasan optik, kanthi kustomisasi sing bisa diskalakan kanggo perlindungan UV lan lapisan khusus.
+- **Pas Ergonomis:** Bantalan irung integrasi sing diukir kanthi lancar ing struktur asetat kanggo pas sing aman lan tanpa tekanan sing nambah kenyamanan sedina muput.
+- **Arsitektur Entheng:** Komposisi asetat sing dioptimalake menehi rasa entheng nanging kuwat, ngimbangi gaya kendel karo kenyamanan nganggo sedina muput sing unggul.
+- **Produksi sing Bisa Diskalakan:** Kapabilitas kustomisasi OEM lan ODM lengkap kanthi MOQ profesional 300-piece sing dicocokake kanggo Merek Kacamata Premium lan Distributor Label Pribadi.
+
+## Cocok kanggo
+
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Label Busuk Fashion
+- Rumah Mode Mewah
+- Toko Konsep & Multi-Merek
+
+## Ringkasan
+
+Digawe saka pilihan asetat Mazzucchelli, JIMEI, JINYU premium sing dikurasi, KS-6006 ngimbangi kedalaman warna sing padhang kanthi finish kilap dhuwur sing nemtokake kacamata mewah kontemporer.
+
+Integritas struktural dipasang dening sistem engsel tong 2+1 sing dirancang kanthi presisi, dipasangake karo bantalan irung integrasi kanggo njamin pas sing aman lan ergonomis kanggo macem-macem wangun pasuryan.
+
+Ndukung kustomisasi OEM lan ODM sing jembar saka aplikasi logo pesenan nganti warna kustom, proses manufaktur kita ngidini omah mode mewah lan label independen kanggo nggedhekake koleksi kanthi minimal 300 pcs sing bisa diatur.

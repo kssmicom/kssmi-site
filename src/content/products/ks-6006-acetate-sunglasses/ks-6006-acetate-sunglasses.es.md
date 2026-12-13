@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Gafas de Sol de Acetato Personalizadas"
+slug: "ks-6006-acetate-sunglasses"
+itemNo: "KS-6006"
+date: "2026-05-06"
+colors: "Habana & Marrón & Negro & Floral & Purple-Stripe"
+materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalización"
+serviceMode: "Fabricación OEM / ODM – Personalización"
+moq: "300 pares/modelo (100 pares/color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-19-143mm & Personalización"
+frameMaterial: "Montura y Varillas de Acetato Premium"
+lensMaterial: "Lentes de Nylon Tenaz & Personalización"
+designStyle: "Audaz, Moderno, Elegante, Popular, Tendencia, Unisex"
+nosePads: "Almohadillas Nasales Integradas"
+hinge: "Bisagras con Estructura de 2+1 Barril & Personalización"
+logo: "Impresión Tampográfica, Grabado Láser, Grabado Láser con Esmalte, Estampado en Caliente, Logotipo Metálico, Logo en Relieve, Decoración de Cristal, Adhesivo 3D"
+service: "Fabricación OEM / ODM – Personalización"
+acetateFeature: "Ligero & Duradero & Vibrante"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-1.webp"
+gallery:
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-2.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-3.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-4.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-5.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-6.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-7.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-8.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-9.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-10.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-11.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-12.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-13.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-14.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-15.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-16.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-17.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-18.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-19.webp"
+  - "/media/products/ks-6006-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6006-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricante de gafas de sol cat-eye de acetato de marca propia | KS-6006"
+seoDescription: "Gafas de sol cat-eye finas de acetato Mazzucchelli con lentes de nylon; adaptamos el perfil y el color para producción de marca privada. 300 pares/modelo."
+seoKeywords: "gafas de sol cat-eye de acetato Mazzucchelli, fabricante de gafas de sol cat-eye finas, gafas de sol cat-eye OEM de marca privada, fábrica de gafas de sol de acetato personalizadas, desarrollo ODM de gafas de sol de acetato, proveedor de gafas de sol con lentes de nylon, búsqueda de monturas de acetato"
+---
+
+## Características
+
+- **Material de Montura Premium:** Construcción de acetato Mazzucchelli, JIMEI, JINYU de alta calidad que ofrece un acabado vibrante y de gran brillo con una durabilidad estructural excepcional para líneas de alta moda.
+- **Herrajes Duraderos:** Bisagras de precisión con estructura de 2+1 barril diseñadas para una suavidad operativa constante y estabilidad de la montatura a largo plazo.
+- **Óptica Superior:** Lentes de nylon tenaz que ofrecen alta resistencia a los impactos y claridad óptica, con personalización escalable para protección UV y recubrimientos especializados.
+- **Ajuste Ergonómico:** Almohadillas nasales integradas talladas sin costuras en la estructura de acetato para un ajuste seguro y sin presión que mejora la comodidad durante todo el día.
+- **Arquitectura Ligera:** Composición de acetato optimizada que ofrece una sensación ligera pero robusta, equilibrando un estilo audaz con una superior usabilidad diaria.
+- **Producción Escalable:** Capacidades completas de personalización OEM y ODM con un MOQ profesional de 300 piezas adaptado a marcas de gafas premium y distribuidores de marca propia.
+
+## Perfecto Para
+
+- Marcas de Gafas Premium
+- Diseñadores Independientes de Gafas
+- Distribuidores de Marca Propia
+- Etiquetas de Moda Boutique
+- Casas de Moda de Lujo
+- Tiendas de Concepto y Multi-Marca
+
+## Descripción General
+
+Fabricadas con una selección curada de acetato premium Mazzucchelli, JIMEI, JINYU, las KS-6006 equilibran una vibrante profundidad de color con un acabado de gran brillo que define las gafas de lujo contemporáneas.
+
+La integridad estructural está anclada por un sistema de bisagras de 2+1 barril diseñado con precisión, combinado con almohadillas nasales integradas para asegurar un ajuste ergonómico y seguro para diversas formas de rostro.
+
+Al admitir una amplia personalización OEM y ODM, desde aplicaciones de logotipos personalizados hasta combinaciones de colores a medida, nuestro proceso de fabricación permite a las casas de moda de lujo y a las etiquetas independientes ampliar sus colecciones con un mínimo manejable de 300 piezas.

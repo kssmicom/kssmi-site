@@ -1,0 +1,75 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kacamata Hitam Asetat Mewah Kustom"
+slug: "ks-6285-acetate-sunglasses"
+itemNo: "KS-6285"
+date: "2026-05-10"
+colors: "Havana & Ireng & Putih"
+materials: "Premium Asetat Mazzucchelli, JIMEI, JINYU & Kustomisasi"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, luxury-eyewear, luxury-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-18-145mm & Kustomisasi"
+frameMaterial: "Frame lan Gagang Asetat Premium"
+lensMaterial: "Lensa Nilon Kuat & Kustomisasi"
+designStyle: "Unik, Mewah, Gaya, Trendi, Unisex"
+nosePads: "Bantalan Irung Integrasi"
+hinge: "Engsel Struktur 4+3 Barrel & Kustomisasi (5 Barrel lan Engsel Pegas)"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+acetateFeature: "Entheng, Awet & Padhang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-1.webp"
+gallery:
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-2.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-3.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-4.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-5.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-6.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-7.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-8.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-9.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-10.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-11.webp"
+  - "/media/products/ks-6285-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6285-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen Kacamata Hitam Oval Pesenan | KS-6285"
+seoDescription: "Kacamata hitam oval kanthi rim tipis lan gagang asetat Mazzucchelli. Temtokake werna asetat lan werna lensa nilon kanggo OEM label pribadi; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam asetat Mazzucchelli, kacamata hitam oval gagang asetat OEM, pabrik kacamata hitam oval label pribadi, panyedhiya kacamata hitam oval pesenan, pangembangan kacamata hitam oval OEM, kacamata hitam asetat Mazzucchelli ODM, produksi kacamata hitam oval"
+---
+
+## Fitur
+
+- **Bahan Premium:** Digawe saka asetat Mazzucchelli, JIMEI, JINYU kelas dhuwur kanggo nyedhiyakake tampilan sing entheng, awet, lan padhang sing nambah nilai merek premium.
+- **Hardware Awet:** Nduweni sistem engsel struktur 4+3 barrel sing kuwat sing dirancang kanggo kelancaran operasional jangka panjang lan integritas struktural.
+- **Optik Performa Dhuwur:** Dilengkapi lensa nilon sing kuat sing nawakake kajelasan lan resistensi dampak sing unggul kanthi macem-macem pilihan warna lan lapisan kustom.
+- **Ergonomi Integrasi:** Dirancang kanthi bantalan irung integrasi kanggo nyedhiyakake estetika sing mulus lan kenyamanan sing bisa dipercaya kanggo macem-macem struktur pasuryan.
+- **Branding Serbaguna:** Ndhukung macem-macem teknik logo kalebu laser, cap panas, lan embos logam kanggo integrasi identitas merek sing tepat.
+- **Produksi Skalabel:** Layanan kustomisasi OEM lan ODM sing komprehensif kanthi MOQ 300 pcs sing dicocogake kanggo Rumah Mode Mewah lan Pendesain Kacamata Independen.
+
+## Cocok kanggo
+
+- Merek Kacamata Premium
+- Pendesain Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Label Busuk Fashion
+- Ritel Bebas Bea & Perjalanan
+
+## Ringkesan
+
+Asetat Mazzucchelli, JIMEI, JINYU kelas dhuwur dadi inti saka KS-6285, nggawe frame sing padhang lan entheng sing cocog karo syarat canggih saka merek kacamata mewah.
+
+Integrasi sistem engsel 4+3 barrel lan bantalan irung sing mulus njamin umur dawa struktural lan linuwih ergonomis ing macem-macem proses produksi.
+
+Kanthi nawakake MOQ 300 pcs sing fleksibel lan ruang lingkup kustomisasi OEM/ODM sing lengkap, Kssmi mbisakake desainer independen lan rumah mode kanggo ngluncurake koleksi kustom kanthi presisi lan skala.

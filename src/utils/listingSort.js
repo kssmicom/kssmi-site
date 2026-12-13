@@ -1,3 +1,4 @@
+import { compareProductOrder } from './productOrder.js';
 // Shared listing-page constants and comparators. These must live in a plain
 // module (not page frontmatter) because Astro hoists getStaticPaths out of the
 // component scope: page-level consts are invisible inside it.
@@ -23,6 +24,6 @@ export function sortEyewearItems(items) {
     const dateA = a.data.date ? new Date(a.data.date).getTime() : 0;
     const dateB = b.data.date ? new Date(b.data.date).getTime() : 0;
     if (dateA !== dateB) return dateB - dateA;
-    return b.id.localeCompare(a.id);
+    return compareProductOrder(b, a);
   });
 }

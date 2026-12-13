@@ -1,0 +1,73 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Cermin Mata Hitam Asetat Tersuai"
+slug: "ks-6127-acetate-sunglasses"
+itemNo: "KS-6127"
+date: "2026-05-09"
+colors: "Hitam & Mustard & Maple"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
+serviceMode: "Pembuatan OEM / ODM – Penyesuaian"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-22-145mm & Penyesuaian"
+frameMaterial: "Bingkai dan Tempe Asetat Premium"
+lensMaterial: "Lensa Nilon yang Kukuh & Penyesuaian"
+designStyle: "Bertenaga, Ringkas, Klasik, Fesyen, Mewah, Unisex"
+nosePads: "Alas Hidung Bersepadu"
+hinge: "Engsel Struktur 3+2 Tong & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+acetateFeature: "Ringan & Tahan Lama & Bertenaga"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-1.webp"
+gallery:
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-2.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-3.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-4.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-5.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-6.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-7.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-8.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-9.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-10.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-11.webp"
+  - "/media/products/ks-6127-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6127-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Kilang OEM cermin mata hitam asetat segi empat sama dengan rim atas rata tersuai | KS-6127"
+seoDescription: "Cermin mata hitam asetat segi empat sama daripada Mazzucchelli, JIMEI atau JINYU dengan rim atas rata. Bangunkan garis bingkai atas bersegi dan pilih tona kanta untuk OEM; 300 pasang/model."
+seoKeywords: "pengilang cermin mata hitam segi empat asetat, kilang cermin mata hitam asetat rim atas rata, cermin mata hitam asetat label peribadi OEM, pembekal cermin mata hitam asetat Mazzucchelli, cermin mata hitam segi empat OEM ODM, pembangunan cermin mata hitam asetat tersuai, pengilang cermin mata hitam tersuai"
+---
+
+## Ciri-ciri Utama
+- **Asetat Premium:** Pembinaan asetat Mazzucchelli, JIMEI, JINYU yang digilap tangan menawarkan ketahanan yang luar biasa dan kedalaman warna yang bertenaga untuk penjenamaan mewah.
+- **Engsel Ketepatan:** Engsel struktur 3+2 tong yang teguh direka untuk kelancaran operasi yang konsisten dan integriti struktur jangka panjang.
+- **Optik Berprestasi Tinggi:** Lensa nilon yang kukuh memberikan kejelasan unggul dan rintangan hentaman, dengan pilihan penyesuaian penuh untuk salutan lensa khusus.
+- **Reka Bentuk Ergonomik:** Alas hidung bersepadu dan kontur tempe yang halus memastikan padanan yang selamat dan tanpa tekanan untuk keselesaan sepanjang hari.
+- **Estetika Tersuai:** Profil reka bentuk unisex yang bertenaga yang menggabungkan kemewahan klasik dengan trend fesyen moden dengan lancar untuk memenuhi pelbagai koleksi runcit.
+- **Pengeluaran Boleh Skala:** Perkhidmatan penyesuaian OEM dan ODM yang komprehensif dengan kuantiti pesanan minimum yang rendah sebanyak 300 unit yang disesuaikan untuk Rumah Fesyen Mewah dan Pereka Kacamata Bebas.
+
+## Sesuai Untuk
+- Merek Kacamata Premium
+- Pereka Kacamata Bebas
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Label Fesyen Boutique
+- Kedai Konsep & Berbilang Jenama
+
+## Gambaran Keseluruhan
+
+Menggabungkan kedalaman warna yang bertenaga dengan integriti struktur asetat Mazzucchelli, JIMEI, JINYU yang digilap tangan, KS-6127 mewakili asas yang serba boleh untuk koleksi kacamata mewah.
+
+Profil unisexnya yang seimbang diperkukuhkan oleh engsel 3+2 tong yang direka dengan ketepatan dan alas hidung bersepadu, memastikan padanan yang halus dan tahan lama untuk dipakai sepanjang hari.
+
+Menyokong penyesuaian tempahan yang meluas daripada skema warna yang unik kepada pelbagai aplikasi logo, model ini memberikan fleksibiliti pembuatan dan MOQ rendah yang diperlukan oleh pereka bebas dan rumah fesyen mewah untuk memperluaskan visi mereka.

@@ -11,7 +11,7 @@ materials:
       - '強い視覚的インパクト'
       - '太めのセルフレームに最適'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: 'クリア / クリスタル'
     subtitle: '光の透過率が高い、透明またはわずかに着色された色。'
     points:
@@ -19,7 +19,7 @@ materials:
       - '内部の金具が見えるデザイン'
       - 'ミニマリストなフレームに最適'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: 'ミルキー / オパール'
     subtitle: '柔らかく曇った効果を持つ半透明のカラー。'
     points:
@@ -27,7 +27,7 @@ materials:
       - '柔らかなパステル調の外観'
       - '女性向けや若者向けのスタイルに最適'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: 'ネオン / 蛍光色'
     subtitle: '彩度が高く、非常に明るいカラー。'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'エネルギッシュでモダン'
       - 'スポーツやユースコレクションに最適'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: 'べっ甲 / ハバナ'
     subtitle: 'ブラウン、ブラック、アンバーのトーンが混ざり合ったクラシックな斑模様。'
     points:
@@ -43,7 +43,7 @@ materials:
       - '温かみがあり、時代を超越した魅力'
       - 'クラシックやヴィンテージスタイルに最適'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: 'ストライプ / 縞模様'
     subtitle: '素材を貫く目に見える縞模様を持つ線形のカラーパターン。'
     points:
@@ -51,7 +51,7 @@ materials:
       - '構造的でグラフィカル'
       - 'ビジネスや建築的なスタイルに最適'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: 'ホーン / ウッド / マーブル'
     subtitle: '角、木、石を模倣した自然にインスパイアされたテクスチャー。'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'プレミアムで職人技が光る'
       - 'ラグジュアリーやエコなフレームに最適'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: 'グリッター / ラメ'
     subtitle: '反射するフレークや箔が素材に埋め込まれた仕上げ。'
     points:
@@ -67,7 +67,7 @@ materials:
       - '装飾的で大胆'
       - '個性的なファッションフレームに最適'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: 'グラデーション'
     subtitle: '暗い色から明るい色へのスムーズな色の移行。'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'より軽く見える視覚効果'
       - '日常使いやオーバーサイズのフレームに最適'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: 'バイカラー / ツートン'
     subtitle: '2つの対照的な色の間の明確な分割。'
     points:
@@ -83,7 +83,7 @@ materials:
       - '大胆でグラフィカル'
       - 'レトロやストリートウェアのスタイルに最適'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: 'ラミネート / 貼り合わせ'
     subtitle: '異なる色を接着する多層アセテートプロセス。'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'ブランドカラーの厳密なコントロール'
       - 'プレミアムなOEMフレームに最適'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: 'カラーブロック'
     subtitle: '別々の色付きパーツから作られたフレーム。'
     points:
@@ -99,7 +99,7 @@ materials:
       - '柔軟なカラーミックス'
       - 'ユース向けやモジュール式ラインに最適'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: '光沢 vs マット'
     subtitle: '反射と手触りを変える表面処理。'
     points:
@@ -107,7 +107,7 @@ materials:
       - '光沢は輝き、マットはグリップ力を提供'
       - 'ラグジュアリーやアクティブなスタイルに最適'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: '標準メッキ'
     subtitle: 'メタルフレーム上の電気メッキによる金属コーティング。'
     points:
@@ -115,7 +115,7 @@ materials:
       - '腐食を防ぐのに役立つ'
       - 'アビエーターやメタルフレームに最適'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'アンティーク仕上げ'
     subtitle: 'ヴィンテージの外観を作り出す、経年変化した金属仕上げ。'
     points:
@@ -123,7 +123,7 @@ materials:
       - '歴史を感じさせるデザイン'
       - 'ヴィンテージのメタルスタイルに最適'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: 'エナメル / 七宝'
     subtitle: '金属部品の溝に充填された色付き樹脂。'
     points:
@@ -131,5 +131,5 @@ materials:
       - 'フラットで正確な仕上がり'
       - '繊細なコンビネーションメタルフレームに最適'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

@@ -255,7 +255,7 @@ test('tampered sessionStorage is sanitized and never leaks onto plain /quote/ ac
 });
 
 test('normal product inquiry page ignores ?specs= and keeps product attribution intact', async ({ page }, testInfo) => {
-  await page.goto('/product/krs-210-rimless-sunglasses/?specs=KS-LN-001&product_name=Spoofed&sku=FAKE');
+  await page.goto('/product/ks-6139-rimless-sunglasses/?specs=KS-LN-001&product_name=Spoofed&sku=FAKE');
   await dismissCookieBannerIfPresent(page);
 
   const form = page.locator('#inquiry-form');
@@ -263,12 +263,12 @@ test('normal product inquiry page ignores ?specs= and keeps product attribution 
   await expect(page.locator('#selected-specs-panel')).toBeHidden();
   await expect(page.locator('#details')).toHaveValue('');
   await expect(form.locator('input[name="source"]')).toHaveValue('product_page');
-  await expect(form.locator('input[name="product_sku"]')).toHaveValue('KRS-210');
-  await expect(form.locator('input[name="product_name"]')).toHaveValue('KRS-210 Custom Rimless Sunglasses');
+  await expect(form.locator('input[name="product_sku"]')).toHaveValue('KS-6139');
+  await expect(form.locator('input[name="product_name"]')).toHaveValue('KS-6139 Custom Rimless Sunglasses');
 
   await page.fill('#name', 'Product Buyer');
   await page.fill('#email', 'product-buyer@example.com');
-  await page.fill('#details', 'Interested in KRS-210 standard samples.');
+  await page.fill('#details', 'Interested in KS-6139 standard samples.');
   await page.check('#inquiry-privacy-consent');
   await page.evaluate(() => { window.turnstileToken = 'mock-turnstile-token'; });
   await page.click('#submit-btn');
@@ -277,9 +277,9 @@ test('normal product inquiry page ignores ?specs= and keeps product attribution 
   expect(testInfo.submittedForms.length).toBe(1);
   const fields = submittedFieldMap(testInfo.submittedForms[0]);
   expect(fields.source).toBe('product_page');
-  expect(fields.product_sku).toBe('KRS-210');
-  expect(fields.product_name).toBe('KRS-210 Custom Rimless Sunglasses');
-  expect(fields.details).toBe('Interested in KRS-210 standard samples.');
+  expect(fields.product_sku).toBe('KS-6139');
+  expect(fields.product_name).toBe('KS-6139 Custom Rimless Sunglasses');
+  expect(fields.details).toBe('Interested in KS-6139 standard samples.');
   expect(fields.details).not.toContain('KS-LN-001');
 
   await expectCleanPage(page, testInfo);
@@ -290,7 +290,7 @@ test('entity-encoded onerror handler on product page executes in browser without
   let failedOnce = false;
   let sawRetryRequest = false;
 
-  await page.route('**/media/products/krs-210-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-210-1.webp*', async (route) => {
+  await page.route('**/media/products/ks-6139-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6139-1.webp*', async (route) => {
     const reqUrl = route.request().url();
     if (!reqUrl.startsWith(origin)) return route.abort();
     if (!failedOnce && !reqUrl.includes('retry=1')) {
@@ -303,7 +303,7 @@ test('entity-encoded onerror handler on product page executes in browser without
     return route.continue();
   });
 
-  await page.goto('/product/krs-210-rimless-sunglasses/');
+  await page.goto('/product/ks-6139-rimless-sunglasses/');
   await expect.poll(() => failedOnce).toBe(true);
   await expect.poll(() => sawRetryRequest).toBe(true);
   await expect.poll(async () => page.evaluate(() => {

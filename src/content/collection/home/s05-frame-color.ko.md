@@ -11,7 +11,7 @@ materials:
       - '강력한 시각적 효과'
       - '대담한 아세테이트 프레임에 적합'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: '투명 / 크리스탈'
     subtitle: '빛 투과율이 높은 맑거나 투명한 컬러입니다.'
     points:
@@ -19,7 +19,7 @@ materials:
       - '내부 하드웨어 노출'
       - '미니멀한 프레임 디자인에 이상적'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: '밀키 / 오팔'
     subtitle: '부드럽고 흐릿한 효과가 있는 반투명 색상입니다.'
     points:
@@ -27,7 +27,7 @@ materials:
       - '부드러운 파스텔 톤 외관'
       - '여성스럽고 젊은 스타일에 적합'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: '네온 / 형광'
     subtitle: '채도가 매우 높고 밝은 색상입니다.'
     points:
@@ -35,7 +35,7 @@ materials:
       - '에너지 넘치고 현대적임'
       - '스포츠 및 유스 컬렉션에 적합'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: '톨토이즈 / 하바나'
     subtitle: '브라운, 블랙, 앰버 톤이 섞인 클래식한 얼룩 무늬입니다.'
     points:
@@ -43,7 +43,7 @@ materials:
       - '따뜻하고 유행을 타지 않음'
       - '클래식 및 빈티지 스타일에 이상적'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: '스트라이프 / 줄무늬'
     subtitle: '소재 전체에 보이는 줄무늬가 있는 선형 색상 패턴입니다.'
     points:
@@ -51,7 +51,7 @@ materials:
       - '구조적이고 그래픽적임'
       - '비즈니스 및 건축적 스타일에 적합'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: '혼 / 우드 / 마블'
     subtitle: '동물의 뿔, 나무 또는 돌을 모방한 자연에서 영감을 받은 질감입니다.'
     points:
@@ -59,7 +59,7 @@ materials:
       - '프리미엄 및 수공예 느낌'
       - '럭셔리 및 에코 친화적 프레임에 적합'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: '글리터 / 스파클'
     subtitle: '소재에 반사되는 조각이나 포일이 내장된 마감입니다.'
     points:
@@ -67,7 +67,7 @@ materials:
       - '장식적이고 대담함'
       - '개성 있는 패션 프레임에 적합'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: '그라데이션'
     subtitle: '어두운 색에서 밝은 색으로 매끄럽게 전환되는 색상입니다.'
     points:
@@ -75,7 +75,7 @@ materials:
       - '더 가벼운 시각적 느낌'
       - '데일리 착용 및 오버사이즈 프레임에 적합'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: '투톤 / 바이컬러'
     subtitle: '대조되는 두 가지 색상이 명확하게 구분되는 디자인입니다.'
     points:
@@ -83,7 +83,7 @@ materials:
       - '대담하고 그래픽적임'
       - '레트로 및 스트리트웨어 스타일에 적합'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: '라미네이트'
     subtitle: '서로 다른 색상을 결합하는 다층 아세테이트 공정입니다.'
     points:
@@ -91,7 +91,7 @@ materials:
       - '강력한 브랜드 색상 제어'
       - '프리미엄 OEM 프레임에 이상적'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: '컬러 블록'
     subtitle: '서로 다른 색상의 부품으로 조립된 프레임입니다.'
     points:
@@ -99,7 +99,7 @@ materials:
       - '유연한 색상 혼합'
       - '유스 및 모듈러 라인에 적합'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: '유광 vs 무광'
     subtitle: '빛 반사와 촉감을 변화시키는 표면 처리입니다.'
     points:
@@ -107,7 +107,7 @@ materials:
       - '유광은 빛나고, 무광은 그립감을 제공'
       - '럭셔리 또는 액티브 스타일에 적합'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: '일반 도금'
     subtitle: '메탈 프레임에 전기 도금된 금속 코팅입니다.'
     points:
@@ -115,7 +115,7 @@ materials:
       - '부식 방지에 도움'
       - '에비에이터 및 메탈 프레임에 이상적'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: '앤틱 마감'
     subtitle: '빈티지한 느낌을 연출하는 에이징 금속 마감입니다.'
     points:
@@ -123,7 +123,7 @@ materials:
       - '역사적인 느낌을 줌'
       - '빈티지 메탈 스타일에 적합'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: '에나멜 / 수지'
     subtitle: '금속 부품의 홈을 채운 컬러 수지입니다.'
     points:
@@ -131,5 +131,5 @@ materials:
       - '매끄럽고 정밀한 마감'
       - '디테일한 콤비네이션 메탈 프레임에 적합'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

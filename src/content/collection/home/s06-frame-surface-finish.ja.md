@@ -11,7 +11,7 @@ materials:
       - '素材の色の深みを高め、汚れの蓄積を防ぎます。'
       - 'クラシックなアセテートフレーム、ラグジュアリーなメタルコレクションに最適。'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'マット / サンドブラスト'
     subtitle: '研磨粒子で物理的に表面を変化させることによって作られた、非反射性のつや消し仕上げ。'
     points:
@@ -19,7 +19,7 @@ materials:
       - '指紋や小さな傷を隠し、触覚的なグリップを提供します。'
       - 'インダストリアルデザインのメタルフレーム、モダンなTR-90またはアセテートのスポーツモデルに最適。'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'ブラッシュド'
     subtitle: '金属表面に一方向の細い線を削り入れた、テクスチャーのある仕上げ。'
     points:
@@ -27,7 +27,7 @@ materials:
       - '粗削りな機械的質感を加え、日常のわずかな摩耗を隠します。'
       - '男性的なメタルフレーム、チタン製の建築的なデザインに最適。'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'ダイヤモンドカット'
     subtitle: 'フレームに多次元的で光を反射するファセットを彫り込む、精密なCNC機械加工技術。'
     points:
@@ -35,7 +35,7 @@ materials:
       - '重量を追加することなく、シャープな構造的コントラストを生み出します。'
       - '厚みのあるアセテートフレーム、プレミアムな太縁のチタンモデルに最適。'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'ローレット / コインエッジ'
     subtitle: '金属製のリムやコンポーネントに連続した溝のパターンをプレスする物理的なスタンピングプロセス。'
     points:
@@ -43,7 +43,7 @@ materials:
       - '触覚的なグリップと複雑な機械的なディテールを追加します。'
       - 'ヴィンテージ風のワイヤーフレーム、プレミアムなサングラスのテンプルやエンドピースのディテールに最適。'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'IPメッキ / PVD'
     subtitle: '耐久性のある超薄型金属層をフレームに結合させる真空コーティングプロセス。'
     points:
@@ -51,7 +51,7 @@ materials:
       - '極めて高い耐擦傷性と低アレルギー性の保護を提供します。'
       - 'チタンおよびステンレススチール製の中高級の光学およびサングラスフレームに最適。'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'カラーペインティング'
     subtitle: 'フレームにスプレーし、硬化させて、ソリッドな非金属のカラー層を作成する液体コーティング。'
     points:
@@ -59,7 +59,7 @@ materials:
       - '正確なパントンカラーの照合とツートンのマスキングを可能にします。'
       - 'ファッショナブルなメタルフレーム、カラフルな子供用メガネに最適。'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'エナメル / エポキシ'
     subtitle: '金属の空洞に注入し、硬化させて硬いセラミックのような象眼細工を形成する着色樹脂。'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'フレーム全体を塗装することなく、鮮やかで局所的な色の深みを追加します。'
       - 'プレミアムな女性用メタルフレーム、ディテールの細かいレトロなサングラスのリムに最適。'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'ラバーコーティング'
     subtitle: '硬いフレームやテンプルに塗布される、ソフトタッチのポリウレタンコーティング。'
     points:
@@ -75,7 +75,7 @@ materials:
       - '肌のような滑り止めのグリップを提供し、汗に強いです。'
       - 'スポーツサングラス、TR-90スポーツウェアフレームに最適。'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'アルマイト（陽極酸化）'
     subtitle: 'アルミニウムやチタンの自然な酸化層を厚くして構造色を生み出す電気化学プロセス。'
     points:
@@ -83,7 +83,7 @@ materials:
       - '重量を追加したり剥がれたりすることなく金属を着色し、耐食性が非常に高いです。'
       - 'アルミニウム・マグネシウム製のスポーツフレーム、軽量なベータチタンのアイウェアに最適。'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'アンティーク仕上げ'
     subtitle: 'メッキや部分的なブラッシングを行って、経年変化した金属をシミュレートする複数のステップによる仕上げプロセス。'
     points:
@@ -91,7 +91,7 @@ materials:
       - '金属を実際の腐食から保護しながら、本格的なヴィンテージの美学を生み出します。'
       - '伝統的な光学コレクション、クラシックなアビエーターやパントの復刻版に最適。'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'ケミカルエッチング'
     subtitle: '金属表面に直接、高密度の精密なパターンを溶解する酸ベースのサブトラクティブプロセス。'
     points:
@@ -99,5 +99,5 @@ materials:
       - '機械的な彫刻よりも効率的に、広い領域に複雑なテクスチャーを再現します。'
       - 'ヴィンテージ風の金属ブリッジやテンプルのディテール、プレミアムな装飾リムに最適。'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

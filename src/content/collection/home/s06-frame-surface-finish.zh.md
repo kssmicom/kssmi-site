@@ -11,7 +11,7 @@ materials:
       - '提升材质本色深度，表面不易藏污垢。'
       - '适用于经典板材镜架，奢华金属系列。'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: '哑光 / 喷砂'
     subtitle: '通过砂粒物理撞击改变表面，形成的无反光磨砂饰面。'
     points:
@@ -19,7 +19,7 @@ materials:
       - '隐藏指纹与细微划痕，提供微涩的触感阻尼。'
       - '适用于工业风金属镜框，现代TR-90或板材运动款式。'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: '拉丝'
     subtitle: '在金属表面刮擦出致密单向线条的物理纹理工艺。'
     points:
@@ -27,7 +27,7 @@ materials:
       - '增加原始机械质感，掩盖日常佩戴的轻微磨损。'
       - '适用于硬派金属镜架，结构主义纯钛设计。'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: '钻石切削 / 高光切边'
     subtitle: '利用CNC高光刀具在镜架边缘削出多维反光切面的精密加工技术。'
     points:
@@ -35,7 +35,7 @@ materials:
       - '在不增加重量的前提下制造强烈的结构视觉对比。'
       - '适用于厚板材镜架，高端厚圈纯钛款式。'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: '滚花 / 钱币纹'
     subtitle: '在金属圈丝或配件上压印连续凹槽图案的物理模压工艺。'
     points:
@@ -43,7 +43,7 @@ materials:
       - '增加触感阻尼，提供复杂的机械细节装饰。'
       - '适用于复古金属丝镜架，高端太阳镜桩头与镜腿细节。'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: '真空离子电镀 (IP/PVD)'
     subtitle: '在真空中将超薄金属层牢固结合在镜架基材上的镀膜工艺。'
     points:
@@ -51,7 +51,7 @@ materials:
       - '提供极高的抗刮擦能力与防过敏保护。'
       - '适用于中高端钛金属与不锈钢光学及太阳镜架。'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: '烤漆 / 喷漆'
     subtitle: '喷涂在金属基材上并固化成非金属纯色涂层的液体漆面工艺。'
     points:
@@ -59,7 +59,7 @@ materials:
       - '实现精确的潘通色号匹配与局部双色遮蔽效果。'
       - '适用于时尚色彩金属镜框，高饱和度儿童眼镜。'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: '滴胶 / 冷珐琅'
     subtitle: '将有色树脂手工或机器注入金属凹槽，固化成坚硬类陶瓷镶嵌物的工艺。'
     points:
@@ -67,7 +67,7 @@ materials:
       - '在不进行全框喷涂的情况下，增加局部鲜艳的色彩层次。'
       - '适用于高端女士金属镜架，细节丰富的复古太阳镜圈丝。'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: '橡胶漆涂层 / 手感漆'
     subtitle: '喷涂于硬质镜框或镜腿表面的聚氨酯类柔感涂层。'
     points:
@@ -75,7 +75,7 @@ materials:
       - '提供类肤的防滑握感并具备基础抗汗性能。'
       - '适用于运动太阳镜，TR-90户外运动镜架。'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: '阳极氧化'
     subtitle: '通过电化学加厚铝或钛表面自然氧化层以产生结构色的工艺。'
     points:
@@ -83,7 +83,7 @@ materials:
       - '不增加重量且永不脱落的着色方式，耐腐蚀性极高。'
       - '适用于铝镁合金运动镜架，轻量化β钛眼镜。'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: '做旧 / 仿古工艺'
     subtitle: '结合电镀与局部手工扫刷脱色，以模拟岁月痕迹的多步骤表面处理工艺。'
     points:
@@ -91,7 +91,7 @@ materials:
       - '在防止金属发生真实腐蚀的同时，制造逼真的年代感美学。'
       - '适用于复刻版光学系列，经典飞行员或Panto款式。'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: '化学蚀刻 / 腐蚀'
     subtitle: '利用酸液在金属表面直接咬花溶解出高密度精密图案的减材工艺。'
     points:
@@ -99,5 +99,5 @@ materials:
       - '比机械镭雕或铣削更高效地在金属大面积区域复制复杂纹理。'
       - '适用于带有复古雕花的中梁与镜腿，高端装饰性金属前圈。'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

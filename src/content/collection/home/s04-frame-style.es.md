@@ -11,7 +11,7 @@ materials:
       - 'Puentes de ojo de cerradura y detalles de remaches'
       - 'Adecuado para colecciones atemporales'
     slug: 'classic-vintage'
-    image: '/media/products/kjs-012-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-012-1.webp'
+    image: '/media/products/ks-6108-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6108-1.webp'
 
   - name: 'Minimalista / Moderno'
     subtitle: 'Una dirección de estilo limpia centrada en la simplicidad y ligereza.'
@@ -20,7 +20,7 @@ materials:
       - 'Bisagras sin tornillos y aros ultrafinos'
       - 'Adecuado para el uso diario discreto'
     slug: 'minimalist-modern'
-    image: '/media/products/kao-501-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-501-1.webp'
+    image: '/media/products/ks-6222-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6222-1.webp'
 
   - name: 'Negocios / Profesional'
     subtitle: 'Una dirección de estilo refinada construida para un uso limpio y estable.'
@@ -29,7 +29,7 @@ materials:
       - 'Opciones de media montura o sin montura'
       - 'Adecuado para uso en la oficina y uso profesional diario'
     slug: 'business-professional'
-    image: '/media/products/kto-006-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-006-1.webp'
+    image: '/media/products/ks-6017-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6017-1.webp'
 
   - name: 'Moda / Vanguardia'
     subtitle: 'Una dirección de estilo audaz centrada en el impacto visual y la expresión de tendencias.'
@@ -38,7 +38,7 @@ materials:
       - 'Bloqueo de color y cortes irregulares'
       - 'Adecuado para colecciones lideradas por la moda'
     slug: 'fashion-avant-garde'
-    image: '/media/products/kso-011-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-011-1.webp'
+    image: '/media/products/ks-6264-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6264-1.webp'
 
   - name: 'Deporte / Rendimiento'
     subtitle: 'Una dirección de estilo funcional diseñada para el movimiento y la protección.'
@@ -47,7 +47,7 @@ materials:
       - 'Características resistentes a impactos y antideslizantes'
       - 'Adecuado para uso activo y al aire libre'
     slug: 'sport-performance'
-    image: '/media/products/kss-044-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-044-1.webp'
+    image: '/media/products/ks-6138-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6138-1.webp'
 
   - name: 'Oversize / Glamour'
     subtitle: 'Una dirección de estilo llamativa con gran cobertura facial.'
@@ -56,5 +56,5 @@ materials:
       - 'Acabados de alto pulido y acentos decorativos'
       - 'Adecuado para looks de moda expresivos'
     slug: 'oversized-glamour'
-    image: '/media/products/kjs-019-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-019-1.webp'
+    image: '/media/products/ks-6088-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6088-1.webp'
 ---

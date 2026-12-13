@@ -1,0 +1,68 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Lunettes de Soleil en Fibre de Carbone Personnalisées"
+slug: "ks-6072-carbon-fiber-sunglasses"
+itemNo: "KS-6072"
+date: "2026-04-05"
+colors: "Couleur Fibre de Carbone d'Origine (Noir Mat, Noir Brillant, Tissage Coloré, Carbone Forgé)"
+materials: "Fibre de Carbone Premium"
+serviceMode: "OEM & ODM ( Personnalisation )"
+moq: "200 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & Personnalisation"
+frameMaterial: "Monture et Branches en Fibre de Carbone Premium"
+lensMaterial: "Verre en Nylon Tenace & Personnalisation"
+designStyle: "Classique, Mode, Élégant, Tendance, Luxe, Unisexe"
+nosePads: "Plaquettes de Nez en Silicone"
+hinge: "Charnières à Structure en Barillet 2+1 & Personnalisation"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+carbonFiberFeature: "Légèreté & Rapport Résistance/Poids Élevé & Flexibilité & Durabilité & Hypoallergénique & Texture Unique"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-1.webp"
+gallery:
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-2.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-3.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-4.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-5.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-6.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricant OEM de lunettes de soleil rondes en fibre de carbone sur mesure | KS-6072"
+seoDescription: "Lunettes de soleil rondes en fibre de carbone à tissage fin et verres en nylon ; portez finitions en carbone forgé ou mates en production ODM. Commandes dès 200 paires/modèle."
+seoKeywords: "lunettes de soleil rondes en fibre de carbone, fabricant de lunettes de soleil rondes sur mesure, lunettes de soleil en carbone tissé fin, lunettes de soleil en carbone forgé OEM, lunettes de soleil rondes marque privée, développement de lunettes de soleil en fibre de carbone OEM ODM, fournisseur de lunettes de soleil en fibre de carbone légères"
+---
+
+## Caractéristiques
+
+- **Matériau de Qualité Aérospatiale :** Monture et branches en fibre de carbone premium offrant une sensation ultra-légère avec un rapport résistance/poids extrême.
+- **Matériel Durable :** Charnières stables à structure en barillet 2+1 conçues pour une fluidité de fonctionnement et une fiabilité à long terme.
+- **Optique Premium :** Verres en nylon tenace offrant une résistance supérieure aux chocs avec une personnalisation étendue pour les teintes et les revêtements.
+- **Confort et Sécurité :** Plaquettes de nez en silicone hypoallergénique conçues pour offrir un ajustement sûr et confortable tout au long de la journée.
+- **Texture Unique :** Motifs de tissage en fibre de carbone distinctifs disponibles en finitions mates, brillantes ou forgées pour une esthétique de luxe haut de gamme.
+- **Personnalisation Évolutive :** Services OEM et ODM complets incluant de multiples techniques d'application de logo et un faible MOQ de 200 pièces.
+
+## Parfait Pour
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Marques de Mode Boutique
+- Maisons de Mode de Luxe
+- Marques Sportives et Lifestyle Automobile
+- Groupes de Grands Magasins
+
+## Aperçu
+
+Fabriquées à partir de fibre de carbone de qualité aérospatiale, les KS-6072 apportent une esthétique sophistiquée et de haute résistance aux collections de lunettes modernes. Leurs motifs de tissage distinctifs et leur architecture ultra-légère offrent une expérience tactile haut de gamme qui répond aux standards du marché du luxe.
+
+Les charnières à barillet 2+1 de précision et les verres en nylon résistants aux chocs garantissent une longévité structurelle et une clarté optique pour une utilisation haute performance.
+
+Nous offrons un support ODM et OEM complet—des textures forgées sur mesure aux diverses applications de logos—avec un minimum de 200 pièces pour aider les marques premium à développer leurs portefeuilles de lunettes exclusifs.

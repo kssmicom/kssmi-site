@@ -1,0 +1,65 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Carbon Fiber Optical Frame"
+slug: "ks-6118-carbon-fiber-optical-frame"
+itemNo: "KS-6118"
+date: "2026-04-05"
+colors: "Black"
+materials: "Premium Carbon Fiber and Titanium"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "200 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-17-140mm & Customization"
+frameMaterial: "Premium Carbon Fiber Frame and Titanium Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Classic, Fashion, Stylish, Trendy, Luxury, Unisex"
+nosePads: "Rubber Nose Pads"
+hinge: "2+1 Barrel Structure Hinges & Customization"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+carbonFiberFeature: "Lightweight & High Strength-to-Weight Ratio & Flexibility & Durability & Hypoallergenic & Unique Texture"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-1.webp"
+gallery:
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-2.webp"
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-3.webp"
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Square Carbon Fiber Eyeglass Frames Manufacturer | KS-6118"
+seoDescription: "Black square carbon fiber optical frames with titanium temples. Our factory runs OEM and private label production of the model with a 200 pairs/model minimum."
+seoKeywords: "square carbon fiber optical frames, custom carbon fiber eyeglass frames, black carbon fiber frames, private label optical frames manufacturer, OEM carbon fiber eyewear factory, ODM square frames development, titanium temple frame supplier"
+---
+
+## Technical Features
+- **Aerospace-Grade Material:** Premium carbon fiber frame combined with titanium temples for an extreme strength-to-weight ratio and lasting durability.
+- **Engineered Comfort:** Integrated rubber nose pads providing a secure, non-slip fit and enhanced comfort for extended daily wear.
+- **Precision Hardware:** Stable 2+1 barrel structure hinges engineered for consistent operational smoothness and frame stability.
+- **Premium Optics:** Tenacious nylon lenses with extensive custom tinting and coating options available to meet diverse market demands.
+- **Manufacturing Excellence:** Precision-crafted components showcasing a unique carbon fiber texture with hypoallergenic properties for high-end retail appeal.
+- **B2B Customization:** Scalable OEM and ODM manufacturing supporting custom logos, sizes, and colors with a low MOQ of 200 pieces.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- High-End Optical Chains
+- Luxury Fashion Houses
+- Sports & Automotive Lifestyle Labels
+
+## Overview
+
+The KS-6118 represents the pinnacle of hybrid material engineering, merging aerospace-grade carbon fiber with sleek titanium temples. This combination ensures a sophisticated, ultra-lightweight profile that commands attention in the luxury optical market.
+
+Precision-engineered 2+1 barrel hinges work in tandem with integrated rubber nose pads to provide a stable, non-slip fit for all-day professional wear. Every frame showcases the distinct, high-tech texture of carbon fiber while maintaining hypoallergenic safety for discerning end-users.
+
+Available for comprehensive OEM and ODM development with a flexible 200-piece minimum order quantity, this model enables independent labels and established fashion houses to launch bespoke eyewear lines with world-class manufacturing standards.

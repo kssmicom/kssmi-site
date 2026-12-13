@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制板材太阳镜"
+slug: "ks-6046-acetate-sunglasses"
+itemNo: "KS-6046"
+date: "2026-05-09"
+colors: "黑色 & 灰色 & 玳瑁色 & 桃色 & 棕色"
+materials: "优质 马祖凯利、集美、金余板材 & 定制服务"
+serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制服务 )"
+moq: "300 副/款（每色100副）"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "46-24-145mm & 定制服务"
+frameMaterial: "优质板材镜框与镜腿"
+lensMaterial: "坚韧尼龙镜片 & 定制服务"
+designStyle: "独特, 大胆, 时尚, 潮酷, 奢华, 中性"
+nosePads: "一体式鼻托"
+hinge: "4+3 连体结构铰链 & 定制服务"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+acetateFeature: "轻盈 & 耐用 & 鲜艳"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-1.webp"
+gallery:
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-2.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-3.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-4.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-5.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-6.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-7.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-8.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-9.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-10.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-11.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-12.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-13.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-14.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-15.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-16.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-17.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-18.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-19.webp"
+  - "/media/products/ks-6046-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6046-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "自有品牌小框圆形板材太阳镜OEM工厂 | KS-6046"
+seoDescription: "采用Mazzucchelli（马祖凯利）板材的小框圆形太阳镜。按自有品牌订单需求调整镜框尺寸与镜片搭配，300付/款起订。"
+seoKeywords: "马祖凯利板材太阳镜, 小框圆形板材太阳镜, 圆形板材太阳镜制造商, 定制板材太阳镜OEM, 自有品牌圆形太阳镜ODM, 板材太阳镜设计开发, 尼龙镜片太阳镜供应商"
+---
+
+## 特点
+
+- **优质材质：** 高级 马祖凯利、集美、金余板材结构，具有出色的耐用性和鲜艳的色彩深度，确保持久的审美吸引力。
+- **坚固五金：** 精密设计的 4+3 连体结构铰链，旨在提供卓越的稳定性和顺滑的长效操作性能。
+- **高清光学：** 坚韧尼龙镜片提供清晰的视野和高抗冲击性，并提供丰富的色调和涂层定制选项。
+- **人体工学舒适度：** 一体式鼻托设计确保佩戴稳固且无压迫感，适合各种脸型全天候佩戴。
+- **手工工艺：** 专业手工抛光的板材镜框，带来高级、轻盈的质感，以及奢华眼镜特有的高光泽饰面。
+- **可扩展生产：** 全方位的 OEM 和 ODM 能力，起订量 300 件，专为独立眼镜设计师和精品时尚品牌量身定制。
+
+## 适用对象
+
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 奢侈时装品牌
+- 精品时尚品牌
+- 免税与旅游零售
+
+## 概览
+
+采用高级 马祖凯利、集美、金余板材打造，这些镜框具有大胆、专注于奢华的设计语言，强调鲜艳的色彩深度和持久的结构稳定性。
+
+4+3 连体铰链与无压迫感鼻托设计的结合，提供了高端零售受众所期待的精致触感和长期耐用性。
+
+通过集美、金余的 OEM 和 ODM 服务模式提供广泛的定制选择，该型号使独立设计师能够以 300 件的最低产量启动高端自有品牌系列。

@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Bingkai Optik Gentian Karbon Tersuai"
+slug: "ks-6036-carbon-fiber-optical-frame"
+itemNo: "KS-6036"
+date: "2026-04-05"
+colors: "Kayu Keemasan & Gentian Karbon Hijau Corak Twill & Gentian Karbon Corak Kosong Gun Matt & Kayu Gentian Karbon Corak Kosong Perak Matt"
+materials: "Gentian Karbon Premium dan Titanium"
+serviceMode: "Pembuatan OEM (Pengilangan Kontrak) & Pembuatan ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
+moq: "200 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-21-145mm & Penyesuaian"
+frameMaterial: "Bingkai Gentian Karbon Premium dan Gagang Titanium"
+lensMaterial: "Kanta Nilon Teguh & Penyesuaian"
+designStyle: "Klasik, Fesyen, Bergaya, Trendi, Mewah, Unisex"
+nosePads: "Alas Hidung Getah"
+hinge: "Engsel Struktur Tong 2+1 & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+carbonFiberFeature: "Ringan & Nisbah Kekuatan-ke-Berat Tinggi & Fleksibiliti & Ketahanan & Hipolergenik & Tekstur Unik"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-1.webp"
+gallery:
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-2.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-3.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-4.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-5.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-6.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-7.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-8.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-9.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-10.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-11.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-12.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-13.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-14.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-15.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Bingkai Optik Bulat Gentian Karbon OEM Pengeluar | KS-6036"
+seoDescription: "Bingkai optik bulat gentian karbon dengan tangkai titanium. Sesuaikan padanan dan kemasan untuk label peribadi, pengeluaran OEM/ODM bermula 200 pasang/model."
+seoKeywords: "bingkai optik gentian karbon, bingkai cermin mata bulat gentian karbon, bingkai optik bulat tersuai, bingkai gentian karbon label peribadi, pengeluar cermin mata gentian karbon OEM, kilang bingkai optik ODM, pembekal cermin mata karbon titanium"
+---
+
+## Ciri-ciri Utama
+- **Bahan Gred Aeroangkasa:** Bingkai gentian karbon premium dan gagang titanium menawarkan rasa ultra-ringan dengan nisbah kekuatan-ke-berat yang melampau.
+- **Perkakasan Tahan Lama:** Engsel struktur tong 2+1 yang stabil direka untuk kelancaran operasi jangka panjang dan kestabilan bingkai.
+- **Optik Premium:** Kanta nilon teguh memberikan rintangan hentaman yang unggul dengan pilihan penyesuaian yang meluas untuk pelanggan B2B global.
+- **Keselesaan Sepanjang Hari:** Alas hidung getah ergonomik direka untuk muat yang selamat dan hipoalergenik semasa pemakaian harian yang berpanjangan.
+- **Tekstur Eksklusif:** Kemasan gentian karbon unik termasuk corak urat kayu dan twill, memberikan estetika mewah yang tinggi.
+- **Pembuatan Boleh Skala:** Keupayaan penyesuaian OEM & ODM profesional dengan MOQ rendah 200 unit untuk pengedaran seluruh dunia.
+
+## Sesuai Untuk
+- Merek Kacamata Premium
+- Pereka Kacamata Bebas
+- Label Fesyen Boutique
+- Rantai Optik Bergengsi
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+
+## Gambaran Keseluruhan
+
+Direka dengan gabungan berprestasi tinggi gentian karbon premium dan titanium ringan, KS-6036 menawarkan profil struktur yang sofistikated dengan nisbah kekuatan-ke-berat yang luar biasa. Corak urat kayu dan twill yang unik pada bingkai ini memberikan kelebihan visual yang ketara bagi jenama yang menyasarkan sektor kacamata mewah.
+
+Sistem engsel tong 2+1 yang dibina dengan ketepatan memastikan kestabilan mekanikal yang konsisten, manakala alas hidung getah ergonomik memberikan keselesaan hipoalergenik sepanjang hari.
+
+Menawarkan skop penyesuaian ODM dan OEM yang lengkap dengan kuantiti pesanan minimum 200 unit yang rendah, model ini membolehkan pereka bebas dan peruncit mewah untuk meningkatkan koleksi mewah tersuai dengan ketepatan pembuatan.
+

@@ -11,7 +11,7 @@ materials:
       - 'يساعد في إخفاء حواف العدسات السميكة'
       - 'يتوافق مع معظم مواد الإطارات'
     slug: 'full-rim-eyewear'
-    image: '/media/products/kas-010-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-010-1.webp'
+    image: '/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp'
 
   - name: 'نصف إطار'
     subtitle: 'بنية خفيفة الوزن تترك الحافة السفلية للعدسة مفتوحة.'
@@ -20,7 +20,7 @@ materials:
       - 'مجال رؤية سفلي أكثر وضوحاً'
       - 'يستخدم خيط نايلون أو أنظمة تعليق مشابهة'
     slug: 'half-rim-eyewear'
-    image: '/media/products/kjs-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-020-1.webp'
+    image: '/media/products/ks-6202-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6202-1.webp'
 
   - name: 'بدون إطار'
     subtitle: 'بنية بسيطة حيث يتم تركيب العدسات مباشرة على الأجزاء المعدنية للإطار.'
@@ -29,7 +29,7 @@ materials:
       - 'تتطلب عدسات قوية وتثقيباً دقيقاً'
       - 'مناسبة للتصاميم الأنيقة وغير البارزة'
     slug: 'rimless-eyewear'
-    image: '/media/products/krs-205-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-krs-205-1.webp'
+    image: '/media/products/ks-6273-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6273-1.webp'
 
   - name: 'كليب أون'
     subtitle: 'بنية متعددة الاستخدامات تتيح تركيب مشبك شمسي على الإطارات الطبية.'
@@ -38,7 +38,7 @@ materials:
       - 'تثبيت المشبك مغناطيسياً أو بالتعشيق'
       - 'عملي للنظارات ذات الاستخدام المزدوج'
     slug: 'clip-on-eyewear'
-    image: '/media/products/kts-020-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-020-1.webp'
+    image: '/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp'
 
   - name: 'قابل للطي'
     subtitle: 'بنية مدمجة يمكن طيها لسهولة التخزين والسفر.'
@@ -47,7 +47,7 @@ materials:
       - 'حجم تخزين صغير يناسب الجيب'
       - 'يتطلب تحكماً دقيقاً في الإغلاق'
     slug: 'folding-eyewear'
-    image: '/media/products/kts-207-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-207-1.webp'
+    image: '/media/products/ks-6057-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6057-1.webp'
 
   - name: 'قلب للأعلى'
     subtitle: 'بنية مزدوجة الطبقة مع قسم عدسة أمامي يمكن قلبه للأعلى.'
@@ -56,5 +56,5 @@ materials:
       - 'آلية مفصلة علوية التركيب'
       - 'أسلوب عملي مستوحى من الطراز الكلاسيكي'
     slug: 'flip-up-eyewear'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-1.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-1.webp'
 ---

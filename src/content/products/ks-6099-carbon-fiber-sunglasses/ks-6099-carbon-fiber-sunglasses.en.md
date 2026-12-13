@@ -1,0 +1,67 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Carbon Fiber Sunglasses"
+slug: "ks-6099-carbon-fiber-sunglasses"
+itemNo: "KS-6099"
+date: "2026-04-01"
+colors: "Original Carbon Fiber Color (Matte Black, Glossy Black, Colored Weave, Forged Carbon)"
+materials: "Premium Carbon Fiber"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "200 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+frameMaterial: "Premium Aerospace-Grade Carbon Fiber"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+size: "49-19-145mm & Customization"
+designStyle: "Classic, Technical, Luxury, Unisex"
+nosePads: "Hypoallergenic Silicone Nose Pads"
+hinge: "2+1 Barrel Structure Hinges & Customization"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM Custom Manufacturing"
+carbonFiberFeature: "Ultra-Lightweight, High Strength-to-Weight Ratio, Precision CNC Machined, Highly Durable"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-1.webp"
+gallery:
+  - "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-2.webp"
+  - "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-3.webp"
+  - "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Rectangular Carbon Fiber Sunglasses Manufacturer | KS-6099"
+seoDescription: "Rectangular carbon fiber sunglasses with a matte carbon weave front and nylon lenses; choose the lens tint and frame fit for OEM orders at 200 pairs/model."
+seoKeywords: "rectangular carbon fiber sunglasses, custom carbon fiber sunglasses manufacturer, matte carbon weave sunglasses factory, nylon lens sunglasses OEM, private label rectangular sunglasses, OEM ODM carbon fiber sunglasses development, full-rim carbon fiber sunglasses supplier"
+---
+
+## Technical Features
+
+- **Aerospace-Grade Material:** Premium carbon fiber frame offering an ultra-lightweight feel with an extreme strength-to-weight ratio, precision CNC machined for consistent quality across production runs.
+- **Premium Optics:** Tenacious nylon lenses with extensive custom tinting and coating options to meet diverse market demands.
+- **Precision Hardware:** Stable 2+1 barrel structure hinges engineered for long-term operational smoothness and repeatable performance.
+- **All-Day Comfort:** Hypoallergenic silicone nose pads designed for secure, comfortable fit during extended wear periods.
+- **Scalable Production:** Full OEM and ODM customization capabilities including logo application (print, laser, hot stamping, metal, embossing), with a low minimum order quantity of 200 pieces per model.
+- **Dimensional Flexibility:** Available in standard 49-19-145mm sizing with full customization options to support private-label and brand-specific requirements.
+
+## Perfect For
+
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- Sports & Automotive Lifestyle Labels
+- Department Store Groups
+
+## Overview
+
+Engineered for durability without the bulk, the KS-6099 utilizes aerospace-grade carbon fiber precision CNC-machined for a flawless finish. The ultra-lightweight frame balances high-performance strength with the sophisticated aesthetics required by premium brands.
+
+The stable 2+1 barrel hinge architecture and hypoallergenic silicone nose pads ensure long-term comfort and reliable operation across years of daily use.
+
+Providing full OEM and ODM customization starting at a 200-piece minimum order quantity, this model offers a scalable foundation for luxury fashion houses and sports lifestyle labels seeking a distinct market edge.

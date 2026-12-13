@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Acetate Sunglasses"
+slug: "ks-6151-acetate-sunglasses"
+itemNo: "KS-6151"
+date: "2026-05-12"
+colors: "Black & Pink & Havana & Clear"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetate & Customization"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model (100 Pair/Color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "53-19-145mm & Customization"
+frameMaterial: "Premium Acetate Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Unique, Stylish, Fashion, Trendy, Classic, Unisex"
+nosePads: "Integrated Nose Pads"
+hinge: "4+3 Barrel Structure Hinges & Customization (5 Barrels & Spring Hinges)"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM Customization"
+acetateFeature: "Lightweight & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-1.webp"
+gallery:
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-2.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-3.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-4.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-5.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-6.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-7.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-8.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-9.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-10.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-11.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-12.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-13.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-14.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-15.webp"
+  - "/media/products/ks-6151-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6151-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Mazzucchelli Round Acetate Sunglasses OEM Factory | KS-6151"
+seoDescription: "Round Mazzucchelli acetate sunglasses with slim rims and clear, pink or havana tones, produced as private label OEM/ODM runs. MOQ 300 pairs/model."
+seoKeywords: "custom acetate sunglasses manufacturer, Mazzucchelli round acetate sunglasses, round acetate sunglasses factory, private label round sunglasses, OEM ODM acetate eyewear production, custom Mazzucchelli acetate sunglasses, acetate sunglasses development partner"
+---
+
+## Technical Features
+
+- **Artisan Material:** Premium Mazzucchelli, JIMEI, JINYU acetate construction offering a luxurious hand-feel with superior durability and vibrant color retention.
+- **Reinforced Hardware:** Precision-engineered 4+3 barrel structure hinges designed for exceptional operational smoothness and frame stability.
+- **Advanced Optics:** Tenacious nylon lenses providing high-definition clarity and robust impact protection for premium sun safety.
+- **Optimized Comfort:** Integrated nose pads and ergonomic 53-19-145mm dimensions crafted for all-day wearability and a secure, balanced fit.
+- **Lightweight Durability:** High-density acetate composition ensuring a featherlight experience without compromising on structural strength or long-term resilience.
+- **Scalable Production:** Comprehensive OEM and ODM customization services with a flexible 300-piece MOQ tailored for Premium Eyewear Brands and Luxury Fashion Houses.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Boutique Fashion Labels
+- Luxury Fashion Houses
+- Concept & Multi-Brand Stores
+
+## Overview
+
+Crafted from a refined blend of premium Mazzucchelli, JIMEI, JINYU acetate, these sunglasses prioritize both structural depth and a high-luster finish. The lightweight, vibrant frame material ensures a premium hand-feel that resonates with luxury-tier fashion standards.
+
+Precision-engineered 4+3 barrel structure hinges and an integrated nose pad design provide a stable, balanced fit for all-day wearability.
+
+With a flexible 300-piece MOQ and comprehensive OEM/ODM support for custom logos and colors, this model allows boutique labels and independent designers to seamlessly scale their unique eyewear collections.

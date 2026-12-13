@@ -2044,7 +2044,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                             <?php if (!$productDatesValid): ?>
                                 <p class="error" role="alert"><?php echo htmlspecialchars($dateError); ?></p>
                             <?php elseif (empty($products)): ?>
-                                <div class="empty"><div class="empty-icon">📦</div><p>No product pageviews yet</p></div>
+                                <div class="empty"><div class="empty-icon">📦</div><p>No product activity yet</p></div>
                             <?php else: ?>
                                 <div class="table-wrapper">
                                     <table>
@@ -2055,6 +2055,9 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                                 <th>URL</th>
                                                 <th style="text-align:center;">Views</th>
                                                 <th style="text-align:center;">Visitors</th>
+                                                <th title="Unique visitors who saw at least half of the card or clicked it">Card viewers</th>
+                                                <th title="Unique visitors who clicked this product card">Clickers</th>
+                                                <th title="Clickers divided by card viewers">Card CTR</th>
                                             </tr>
                                         </thead>
                                         <tbody>
@@ -2062,7 +2065,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                                 <tr>
                                                     <td style="color:#999;font-size:12px;"><?php echo $rank++; ?></td>
                                                     <td class="mono" style="font-weight:600;"><?php echo htmlspecialchars($p['sku']); ?></td>
-                                                    <td class="url-cell"><a href="<?php echo safeHref($p['url']); ?>" target="_blank" rel="noopener noreferrer" style="font-size:12px;"><?php echo htmlspecialchars($p['url']); ?></a></td>
+                                                    <td class="url-cell"><?php if ($p['url']): ?><a href="<?php echo safeHref($p['url']); ?>" target="_blank" rel="noopener noreferrer" style="font-size:12px;"><?php echo htmlspecialchars($p['url']); ?></a><?php else: ?>—<?php endif; ?></td>
                                                     <td style="text-align:center;font-weight:600;"><?php echo number_format($p['views']); ?></td>
                                                     <td style="text-align:center;">
                                                         <?php if ($p['visitors'] > 0): ?>
@@ -2071,6 +2074,9 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                                             <?php echo number_format($p['visitors']); ?>
                                                         <?php endif; ?>
                                                     </td>
+                                                    <td><?php echo number_format($p['impressions']); ?></td>
+                                                    <td><?php echo number_format($p['clicks']); ?></td>
+                                                    <td><?php echo $p['impressions'] ? number_format(100*$p['clicks']/$p['impressions'],1).'%' : '—'; ?></td>
                                                 </tr>
                                             <?php endforeach; ?>
                                         </tbody>

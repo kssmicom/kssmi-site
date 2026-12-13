@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "نظارات شمسية أسيتات مخصصة"
+slug: "ks-6004-acetate-sunglasses"
+itemNo: "KS-6004"
+date: "2026-05-12"
+colors: "أسود & مخطط & هافانا & زيتوني"
+materials: "أسيتات Mazzucchelli, JIMEI, JINYU فاخر & خدمة مخصصة"
+serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
+moq: "300 زوج/نموذج (100 زوج/لون)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-145mm & خدمة مخصصة"
+frameMaterial: "إطار وأذرع من الأسيتات الفاخر"
+lensMaterial: "عدسات نايلون متينة & خدمة مخصصة"
+designStyle: "كلاسيكي، ريترو، عصري، أنيق، للجنسين"
+nosePads: "وسائد أنف مدمجة"
+hinge: "مفصلات بهيكل 4+3 براميل & خدمة مخصصة (5 براميل ومفصلات زنبركية)"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+acetateFeature: "خفيف الوزن & متين & ألوان حيوية"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-1.webp"
+gallery:
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-2.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-3.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-4.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-5.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-6.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-7.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-8.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-9.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-10.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-11.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-12.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-13.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-14.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-15.webp"
+  - "/media/products/ks-6004-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6004-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع OEM لنظارات شمسية أسيتات بعين القط للعلامات الخاصة | KS-6004"
+seoDescription: "نظارات شمسية أسيتات بعين القط بزوايا خارجية مرتفعة من أسيتات Mazzucchelli. طوّروا الشكل الرجعي ودرجة العدسات للعلامة الخاصة؛ 300 زوج/موديل."
+seoKeywords: "مصنع نظارات شمسية أسيتات بعين القط حسب الطلب, نظارات شمسية أسيتات بعين القط OEM ODM, نظارات شمسية بعين القط أسيتات بعلامة خاصة, مصنع نظارات شمسية أسيتات Mazzucchelli, مورد نظارات شمسية أسيتات بعين القط, نظارات شمسية بعين القط بعدسات نايلون OEM, مصنع نظارات شمسية أسيتات حسب الطلب"
+---
+
+## الميزات
+
+- **اختيار مواد فاخرة:** هيكل من أسيتات Mazzucchelli, JIMEI, JINYU عالي الجودة يوفر إحساساً بخفة الوزن مع متانة استثنائية وعمق ألوان حيوي.
+- **أجزاء معدنية قوية:** مفصلات بهيكل 4+3 براميل مصممة بدقة توفر سلاسة تشغيل طويلة الأمد ومحاذاة ثابتة للإطار.
+- **بصريات عالية الأداء:** عدسات نايلون متينة توفر مقاومة فائقة للصدمات ووضوحاً بصرياً مع خيارات تخصيص وطلاء متنوعة.
+- **راحة مريحة:** تضمن وسائد الأنف المدمجة وتصميم الجسر المكرر للجنسين ملاءمة آمنة ومضادة للحساسية للارتداء اليومي لفترات طويلة.
+- **علامة تجارية حسب الطلب:** قدرات تخصيص واسعة تشمل الحفر بالليزر، وإدراج الشعارات المعدنية، والختم الحراري لمحاذاة العلامة التجارية بدقة.
+- **تصنيع قابل للتطوير:** خدمات OEM و ODM شاملة مع حد أدنى مرن للطلب يبلغ 300 قطعة محسّن لبيوت الأزياء الفاخرة ومصممي النظارات المستقلين.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- علامات الأزياء الراقية
+- متاجر المفهوم والعلامات التجارية المتعددة
+- تجزئة المعفى من الرسوم الجمركية والسفر
+
+## نظرة عامة
+
+يحدد أسيتات Mazzucchelli, JIMEI, JINYU عالي الجودة الأناقة الهيكلية لطراز KS-6004، مما يوفر إحساساً بخفة الوزن وتشبعاً لونياً عميقاً. يجمع هذا التصميم الكلاسيكي للجنسين بين جماليات الريترو ومتطلبات الموضة الحديثة.
+
+تم تصميم الإطار بنظام مفصلات دقيق 4+3 براميل ووسائد أنف مدمجة، وهو يحافظ على محاذاة وراحة متسقتين طوال الاستخدام اليومي.
+
+توفر Kssmi خدمات OEM/ODM شاملة ودعماً كاملاً للتخصيص بحد أدنى 300 قطعة، مما يتيح للعلامات التجارية الفاخرة توسيع مجموعات النظارات الفريدة الخاصة بها بكفاءة.

@@ -224,12 +224,29 @@ const faq = defineCollection({
 });
 
 // ── Feature (Eyewear Landing Pages) ────────────────────────────────────────────
+const featureFiles = glob({
+  pattern: '**/*.md',
+  base: './src/content/feature',
+  generateId: generateFullPathId,
+});
+
+// Empty is a supported state for this optional collection. Keep Astro's
+// watcher active and forward every other loader warning unchanged.
 const feature = defineCollection({
-  loader: glob({
-    pattern: '**/*.md',
-    base: './src/content/feature',
-    generateId: generateFullPathId,
-  }),
+  loader: {
+    ...featureFiles,
+    async load(context: Parameters<typeof featureFiles.load>[0]) {
+      const logger = context.logger.fork('feature');
+      logger.warn = (message) => {
+        if (message === 'No files found matching "**/*.md" in directory "src/content/feature"') {
+          logger.debug(message);
+        } else {
+          context.logger.warn(message);
+        }
+      };
+      await featureFiles.load({ ...context, logger });
+    },
+  },
   schema: z.object({
     lang: LangEnum.default('en'),
     title: z.string().optional(),

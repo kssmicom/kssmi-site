@@ -11,7 +11,7 @@ materials:
       - 'Apik digunakake ing logam utawa asetat'
       - 'Umum ing desain inspirasi retro'
     slug: 'round-eyewear'
-    image: '/media/products/kso-010-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-010-13.webp'
+    image: '/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-13.webp'
 
   - name: 'Kacamata Oval'
     subtitle: 'Wujud pigura bunder sing rada luwih amba tinimbang dhuwure.'
@@ -20,7 +20,7 @@ materials:
       - 'Pas kanggo akeh wujud rai'
       - 'Asring digunakake ing pigura logam mini utawa asetat'
     slug: 'oval-eyewear'
-    image: '/media/products/kas-501-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-501-13.webp'
+    image: '/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-13.webp'
 
   - name: 'Kacamata Kotak'
     subtitle: 'Wujud pigura sing seimbang kanthi garis geometris sing kuwat.'
@@ -29,7 +29,7 @@ materials:
       - 'Kasedhiya kanthi sudut sing landhep utawa alus'
       - 'Apik kanggo gaya modern lan klasik'
     slug: 'square-eyewear'
-    image: '/media/products/kjs-004-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-004-1.webp'
+    image: '/media/products/ks-6153-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6153-1.webp'
 
   - name: 'Kacamata Persegi Panjang'
     subtitle: 'Wujud pigura sing amba lan warata kanthi profil sing luwih rapi.'
@@ -38,7 +38,7 @@ materials:
       - 'Asring digunakake ing desain titanium'
       - 'Cocog kanggo nyandhang saben dina sing resik'
     slug: 'rectangle-eyewear'
-    image: '/media/products/kas-131-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-131-9.webp'
+    image: '/media/products/ks-6054-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6054-9.webp'
 
   - name: 'Kacamata Heksagonal'
     subtitle: 'Wujud pigura geometris enem sisih kanthi sentuhan modern.'
@@ -47,7 +47,7 @@ materials:
       - 'Garis sing kuwat kanthi karakter visual'
       - 'Apik digunakake ing asetat utawa logam'
     slug: 'hexagonal-eyewear'
-    image: '/media/products/kas-125-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-125-1.webp'
+    image: '/media/products/ks-6174-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6174-1.webp'
 
   - name: 'Kacamata Oktagonal'
     subtitle: 'Wujud pigura geometris wolung sisih kanthi rasa modern sing apik.'
@@ -65,7 +65,7 @@ materials:
       - 'Daya tarik retro sing kuwat'
       - 'Umum ing pigura optik lan fashion'
     slug: 'panto-eyewear'
-    image: '/media/products/kas-310-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-310-5.webp'
+    image: '/media/products/ks-6011-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6011-5.webp'
 
   - name: 'Kacamata Pigura D'
     subtitle: 'Wujud pigura kanthi sisih ndhuwur warata lan pinggir ngisor bunder.'
@@ -74,7 +74,7 @@ materials:
       - 'Apik digunakake ing pigura asetat sing luwih kandel'
       - 'Populer ing koleksi retro lan modern'
     slug: 'd-frame-eyewear'
-    image: '/media/products/kas-309-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-309-1.webp'
+    image: '/media/products/ks-6258-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6258-1.webp'
 
   - name: 'Kacamata Aviator'
     subtitle: 'Pigura wujud tetesan banyu kanthi jembatan ganda.'
@@ -83,7 +83,7 @@ materials:
       - 'Nyedhiyakake jangkoan lensa sing wiyar'
       - 'Cocog kanggo kacamata hitam lan gaya optik'
     slug: 'aviator-eyewear'
-    image: '/media/products/kas-344-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-344-1.webp'
+    image: '/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-1.webp'
 
   - name: 'Kacamata Trapesium'
     subtitle: 'Wujud pigura kanthi sisih ndhuwur sing luwih amba lan sisih ngisor sing luwih sempit.'
@@ -92,7 +92,7 @@ materials:
       - 'Kuwat lan gampang digunakake'
       - 'Umum ing kacamata hitam asetat'
     slug: 'wayfarer-eyewear'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-9.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-9.webp'
 
   - name: 'Kacamata Mripat Kucing'
     subtitle: 'Wujud pigura kanthi sudut njaba sing munggah.'
@@ -101,7 +101,7 @@ materials:
       - 'Nambah efek visual munggah menyang rai'
       - 'Populer ing koleksi fashion sing maju'
     slug: 'cat-eye-eyewear'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-1.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-1.webp'
 
   - name: 'Kacamata Kupu-kupu'
     subtitle: 'Wujud pigura ukuran gedhe sing dadi amba metu saka jembatan.'
@@ -110,7 +110,7 @@ materials:
       - 'Nyedhiyakake jangkoan rai sing kuwat'
       - 'Umum ing kacamata hitam wanita'
     slug: 'butterfly-eyewear'
-    image: '/media/products/kjs-001-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-001-1.webp'
+    image: '/media/products/ks-6124-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6124-1.webp'
 
   - name: 'Kacamata Garis Alis'
     subtitle: 'Wujud pigura bahan campuran kanthi pinggiran ndhuwur sing luwih kuwat.'
@@ -119,7 +119,7 @@ materials:
       - 'Nggabungake bahan sing beda'
       - 'Asring digunakake ing koleksi optik'
     slug: 'browline-eyewear'
-    image: '/media/products/kjs-018-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-018-3.webp'
+    image: '/media/products/ks-6066-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6066-3.webp'
 
   - name: 'Kacamata Mbungkus'
     subtitle: 'Wujud pigura mlengkung sing ngetutake kontur rai.'
@@ -128,5 +128,5 @@ materials:
       - 'Jangkoan sisih sing luwih apik'
       - 'Umum ing kacamata kinerja dhuwur'
     slug: 'wrap-around-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 ---

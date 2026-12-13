@@ -1,0 +1,71 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Cermin Mata Hitam Gentian Karbon Tersuai"
+slug: "ks-6067-carbon-fiber-sunglasses"
+itemNo: "KS-6067"
+date: "2026-04-05"
+colors: "Warna Gentian Karbon Asal (Hitam Matte, Hitam Berkilat, Tenunan Berwarna, Karbon Tempa)"
+materials: "Gentian Karbon Premium"
+serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
+moq: "200 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & Penyesuaian"
+frameMaterial: "Bingkai dan Temple Gentian Karbon Premium"
+lensMaterial: "Kanta Nilon Teguh & Penyesuaian"
+designStyle: "Klasik, Fesyen, Bergaya, Trendi, Mewah, Unisex"
+nosePads: "Alas Hidung Silikon"
+hinge: "Engsel Struktur Tong 2+1 & Penyesuaian"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+carbonFiberFeature: "Ringan, Nisbah Kekuatan-ke-Berat Tinggi, Fleksibiliti, Ketahanan, Hipoalergenik, Tekstur Unik"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-1.webp"
+gallery:
+  - "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-2.webp"
+  - "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-3.webp"
+  - "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-4.webp"
+  - "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-5.webp"
+  - "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-6.webp"
+  - "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-7.webp"
+  - "/media/products/ks-6067-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6067-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pengilang cermin mata hitam gentian karbon atas tebal tersuai | KS-6067"
+seoDescription: "Cermin mata hitam gentian karbon dengan bahagian atas tebal dan rim bawah nipis; sesuaikan perkadaran hadapan dan kemasan karbon untuk label peribadi, dari 200 pasang/model."
+seoKeywords: "cermin mata hitam atas tebal gentian karbon tersuai, pengilang cermin mata hitam atas tebal gentian karbon, kilang cermin mata hitam gentian karbon OEM, cermin mata hitam gentian karbon label peribadi, pembekal cermin mata gentian karbon OEM/ODM, pembangunan cermin mata hitam gentian karbon, pengilang cermin mata hitam atas tebal"
+---
+
+## Ciri-ciri Utama
+
+- **Bahan Gred Aeroangkasa:** Bingkai dan temple gentian karbon premium yang menawarkan rasa ultra-ringan dengan nisbah kekuatan-ke-berat yang melampau.
+- **Kejuruteraan Ketepatan:** Engsel struktur tong 2+1 yang stabil direka untuk kelancaran operasi jangka panjang dan integriti struktur yang boleh diulang.
+- **Optik Premium:** Kanta nilon yang teguh memberikan kejelasan berprestasi tinggi dengan pilihan warna dan salutan tersuai yang meluas tersedia.
+- **Keselesaan Dioptimumkan:** Alas hidung silikon hipoalergenik dan struktur fleksibel memastikan padanan yang selamat dan bebas tekanan untuk kegunaan profesional yang berpanjangan.
+- **Estetika Tersuai:** Pelbagai pilihan kemasan termasuk Hitam Matte, Hitam Berkilat dan Karbon Tempa untuk memadankan identiti jenama mewah tertentu.
+- **Pengeluaran Boleh Skala:** Perkhidmatan penyesuaian OEM & ODM penuh dengan MOQ 200 unit yang kompetitif disesuaikan untuk pasaran eksport global.
+
+## Sesuai Untuk
+
+- Jenama Kacamata Premium
+- Pereka Kacamata Bebas
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Jenama Gaya Hidup Sukan & Automotif
+- Label Fesyen Boutique
+
+## Gambaran Keseluruhan
+
+Menggabungkan ketahanan gred aeroangkasa dengan profil ultra-ringan, KS-6067 direka daripada gentian karbon premium untuk jenama yang mengutamakan estetika berprestasi tinggi.
+
+Bingkai ini menampilkan sistem engsel laras 2+1 yang ditentukur dengan ketepatan dan kanta nilon yang teguh, memastikan kestabilan struktur dan kejelasan optik dalam reka bentuk yang anggun dan hipoalergenik.
+
+Dengan sokongan untuk kemasan Matte, Berkilat atau Karbon Tempa dan MOQ rendah 200 unit, skop OEM/ODM penuh kami membolehkan pereka untuk menyepadukan gaya mata gentian karbon tersuai terus daripada pengilang ke dalam portfolio mewah.

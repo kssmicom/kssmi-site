@@ -34,7 +34,7 @@ seoTitle:
   zh: "定制金属光学眼镜架 OEM/ODM 工厂｜300付起订｜可米"
   hi: "कस्टम मेटल ऑप्टिकल फ्रेम्स OEM/ODM | 300 जोड़ी | Kssmi"
   vi: "Gọng kính kim loại OEM/ODM | MOQ 300 cặp | Kssmi"
-  jv: "Bingkai Optik Logam OEM/ODM | MOQ 300 Pasang | Kssmi"
+  jv: "Bingkai Kacamata Logam OEM/ODM wiwit 300 Pasang | Kssmi"
   ms: "Bingkai Optik Logam OEM/ODM | MOQ 300 Pasang | Kssmi"
   tg: "Чорчӯбаи оптикии металлӣ OEM/ODM | MOQ 300 ҷуфт | Kssmi"
 seoDescription:

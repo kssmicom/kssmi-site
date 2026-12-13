@@ -11,7 +11,7 @@ materials:
       - 'Таъсири визуалии қавӣ'
       - 'Барои чорчӯбаҳои ғафси асетатӣ мувофиқ аст'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: 'Шаффоф / Кристалл'
     subtitle: 'Ранги шаффоф ё каме рангкардашуда бо гузарониши баланди нур.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Қисмҳои дохилиро нишон медиҳад'
       - 'Барои тарҳҳои минималистии чорчӯба беҳтарин аст'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: 'Ширӣ / Опал'
     subtitle: 'Ранги нимашшаффоф бо таъсири мулоими абрнок.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Намуди мулоими пастелӣ'
       - 'Барои услубҳои занона ва ҷавонон мувофиқ аст'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: 'Неон / Флуорессент'
     subtitle: 'Ранги ултра-дурахшон бо сершавии баланд.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Пурқувват ва муосир'
       - 'Барои коллексияҳои варзишӣ ва ҷавонон мувофиқ аст'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: 'Сангпушт / Гавана'
     subtitle: 'Омехтаи классикии доғдори оҳангҳои қаҳваранг, сиёҳ ва қаҳрабо.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Гарм ва безамон'
       - 'Барои услубҳои классикӣ ва винтажӣ беҳтарин аст'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: 'Рахдор / Хатдор'
     subtitle: 'Намунаи ранги хаттӣ бо рахҳои намоён дар саросари мавод.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Сохторӣ ва графикӣ'
       - 'Барои услубҳои тиҷоратӣ ва меъморӣ мувофиқ аст'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: 'Шох / Чӯб / Мармар'
     subtitle: 'Матни аз табиат илҳомёфта, ки шох, чӯб ё сангро тақлид мекунад.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Аълосифат ва ҳунармандӣ'
       - 'Барои чорчӯбаҳои боҳашамат ва экологӣ мувофиқ аст'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: 'Ҷилодор / Дурахшон'
     subtitle: 'Пардоз бо пораҳои инъикоскунанда ё фолгаи дар мавод ҷойгиршуда.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Ороишӣ ва ҷасур'
       - 'Барои чорчӯбаҳои мӯди ҷолиб мувофиқ аст'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: 'Градиент / Пажмурдашавӣ'
     subtitle: 'Гузариши мулоими ранг аз торик ба равшан.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Эҳсоси визуалии сабуктар'
       - 'Барои пӯшидани ҳаррӯза ва чорчӯбаҳои калон мувофиқ аст'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: 'Дуранга / Би-колор'
     subtitle: 'Тақсимоти равшан байни ду ранги муқобил.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Ҷасур ва графикӣ'
       - 'Барои услубҳои ретро ва либоси кӯча мувофиқ аст'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: 'Ламинатсияшуда'
     subtitle: 'Раванди қабати асетатӣ, ки рангҳои гуногунро пайваст мекунад.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Назорати қавии ранги бренд'
       - 'Барои чорчӯбаҳои премиуми OEM беҳтарин аст'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: 'Блоки ранг'
     subtitle: 'Чорчӯбаи аз қисмҳои рангаи ҷудогона сохташуда.'
     points:
@@ -99,7 +99,7 @@ materials:
       - 'Омехтаи чандири рангҳо'
       - 'Барои хатҳои ҷавонон ва модулӣ мувофиқ аст'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: 'Ҷилодор бар зидди Мат'
     subtitle: 'Табобати рӯизаминӣ, ки инъикос ва ламс карданро тағйир медиҳад.'
     points:
@@ -107,7 +107,7 @@ materials:
       - 'Ҷилодор медурахшад, мат чангро таъмин мекунад'
       - 'Барои услубҳои боҳашамат ё фаъол мувофиқ аст'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: 'Рӯйпӯши стандартӣ'
     subtitle: 'Рӯйпӯши металлии электроплитшуда дар чорчӯбаҳои металлӣ.'
     points:
@@ -115,7 +115,7 @@ materials:
       - 'Барои муқовимат ба зангзанӣ кӯмак мекунад'
       - 'Барои авиатсионӣ ва чорчӯбаҳои металлӣ беҳтарин аст'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Пардозҳои антиқа'
     subtitle: 'Пардози металлии кӯҳна, ки намуди винтажӣ эҷод мекунад.'
     points:
@@ -123,7 +123,7 @@ materials:
       - 'Эҳсоси илҳомбахши таърихӣ'
       - 'Барои услубҳои металлии винтажӣ мувофиқ аст'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: 'Сирдор / Қатрон'
     subtitle: 'Қатрони ранга, ки дар чуқуриҳои қисмҳои металлӣ пур карда шудааст.'
     points:
@@ -131,5 +131,5 @@ materials:
       - 'Ҳамвор ва дақиқ'
       - 'Барои чорчӯбаҳои металлии омехтаи муфассал мувофиқ аст'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

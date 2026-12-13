@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Gọng Kính Cận Axetat Tùy Chỉnh"
+slug: "ks-6074-acetate-optical-frame"
+itemNo: "KS-6074"
+date: "2026-05-10"
+colors: "Hồng & Đồi mồi & Trong suốt & Đen"
+materials: "Axetat Mazzucchelli, JIMEI, JINYU Cao Cấp & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "53-19-145mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và Càng Kính Axetat Cao Cấp"
+lensMaterial: "Tròng Kính Nylon Bền Bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Độc đáo, Cổ điển, Retro, Phong cách, Thời thượng, Hợp mốt, Xa xỉ, Unisex"
+nosePads: "Đệm Mũi Liền Gọng"
+hinge: "Bản lề Cấu trúc Đinh tán 4+3 Barrel & Tùy chỉnh theo yêu cầu (5 Barrel & Bản lề Lò xo)"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền & Sống động"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-1.webp"
+gallery:
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-2.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-3.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-4.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-5.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-6.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-7.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-8.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-9.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-10.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-11.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-12.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-13.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-14.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-15.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất gọng kính acetate panto theo yêu cầu | KS-6074"
+seoDescription: "Gọng kính quang học panto tròn bằng acetate Mazzucchelli, JIMEI hoặc JINYU; điều chỉnh màu sắc và kích thước cho sản xuất nhãn hiệu riêng, 300 cặp/mẫu."
+seoKeywords: "gọng kính quang học acetate Mazzucchelli, nhà sản xuất gọng kính acetate panto, gọng kính panto theo yêu cầu OEM, gọng kính quang học acetate nhãn hiệu riêng, nhà máy gọng kính acetate panto, kích thước gọng kính acetate theo yêu cầu, nhà cung cấp kính acetate ODM"
+---
+
+## Đặc điểm
+
+- **Chất liệu Cao cấp:** Cấu trúc axetat Mazzucchelli, JIMEI, JINYU cao cấp mang lại cảm giác nhẹ nhàng với độ sâu màu sắc sống động và bền bỉ.
+- **Phụ kiện Bền bỉ:** Bản lề đinh tán 4+3 barrel chắc chắn được thiết kế để mang lại sự ổn định vượt trội và vận hành trơn tru lâu dài.
+- **Quang học Chính xác:** Tròng kính nylon bền bỉ với các tùy chọn tùy chỉnh toàn diện cho nhiều màu sắc và lớp phủ khác nhau.
+- **Thoải mái Tối đa:** Đệm mũi liền gọng được thiết kế theo nhân trắc học đảm bảo sự vừa vặn chắc chắn, không gây áp lực khi đeo cả ngày.
+- **Thẩm mỹ Đa dạng:** Thiết kế unisex cổ điển nhưng hợp thời trang với kích thước tiêu chuẩn 53-19-145mm, hoàn toàn có thể thích ứng với các yêu cầu thương hiệu cụ thể.
+- **Sản xuất Linh hoạt:** Dịch vụ tùy chỉnh OEM và ODM toàn diện bao gồm nhiều kỹ thuật in logo cho các Nhà Thời Trang Xa Xỉ và Nhà Thiết Kế Kính Mắt Độc Lập.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhà thời trang xa xỉ
+- Nhãn thời trang boutique
+- Cửa hàng khái niệm & đa nhãn
+
+## Tổng quan
+
+Axetat Mazzucchelli, JIMEI, JINYU tạo nên cốt lõi sống động của KS-6074, mang đến một bộ gọng nhẹ với cường độ màu sắc sâu và khả năng phục hồi bền bỉ. Thiết kế này kết nối phong cách retro cổ điển với thẩm mỹ thời thượng hiện đại, tạo nền tảng đa năng cho các bộ sưu tập đương đại.
+
+Cấu trúc bản lề đinh tán 4+3 barrel đảm bảo sự ổn định lâu dài và chuyển động linh hoạt, trong khi đệm mũi liền gọng mang lại sự vừa vặn chắc chắn và không gây áp lực cho nhiều kiểu khuôn mặt khác nhau.
+
+Với số lượng đặt hàng tối thiểu 300 cái linh hoạt và hỗ trợ OEM/ODM sâu rộng, mẫu gọng này cho phép các nhà thời trang xa xỉ và nhãn hiệu boutique thực hiện việc xây dựng thương hiệu riêng thông qua khắc laser chính xác và cấu hình phụ kiện tùy chỉnh.

@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kacamata Hitam Titanium Kustom"
+slug: "ks-6061-titanium-sunglasses"
+itemNo: "KS-6061"
+date: "2026-04-07"
+colors: "Selaka Ireng & Bulus Selaka & Kencana Ijo Peteng & Bulus Kencana"
+materials: "Premium Titanium"
+serviceMode: "Produksi Kontrak & Desain lan Produksi"
+moq: "300 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Titanium Sunglasses"
+series: "sunglasses, titanium-sunglasses, luxury-eyewear, luxury-titanium-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145mm & Kustomisasi"
+frameMaterial: "Frame lan Temple Premium Titanium"
+lensMaterial: "Lensa Nylon Kuat & Kustomisasi"
+designStyle: "Unik, Fesyen, Gaya, Tren, Mewah, Unisex"
+nosePads: "Bantalan Irung Siji Potongan"
+hinge: "Engsel Struktur Tong 2+1 & Kustomisasi"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-1.webp"
+gallery:
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-2.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-3.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-4.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-5.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-6.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-7.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-8.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-9.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-10.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-11.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-12.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-13.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-14.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-15.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen Kacamata Hitam Titanium Geometris Kustom | KS-6061"
+seoDescription: "Kacamata hitam titanium geometris kanthi rangka tipis bingkai kebak. Pangembangan OEM lan label pribadi nyakup finishing logam lan pilihan warna; 300 pasang/model."
+seoKeywords: "produsen kacamata hitam titanium, kacamata hitam titanium geometris kustom, pemasok kacamata hitam label pribadi, pabrik kacamata hitam OEM ODM, kacamata titanium bingkai kebak, pangembangan kacamata hitam logam kustom, pemasok kacamata hitam titanium"
+---
+
+## Fitur
+- **Struktur Premium Titanium:** Frame lan temple titanium kelas dhuwur sing menehi rasa ultra-entheng kanthi rasio kekuatan-kanggo-bobot sing luar biasa lan tahan karat.
+- **Hardware Awet:** Engsel struktur tong 2+1 sing stabil dirancang kanggo kelancaran operasional jangka panjang lan integritas struktural.
+- **Optik Performa Dhuwur:** Lensa nylon kuat sing nyedhiyakale kajelasan lan daya tahan sing unggul kanthi perlindungan UV lengkap lan pilihan kustomisasi sing serba guna.
+- **Kenyamanan Ergonomis:** Bantalan irung siji potongan terintegrasi sing dirancang kanggo pas sing aman, nyaman lan estetika minimalis sing resik.
+- **Finishing Artisanal:** Desain sing digawe kanthi teliti kasedhiya ing palet warna sing canggih kalebu Selaka Ireng, Bulus Selaka, lan Kencana Ijo Peteng.
+- **Kustomisasi sing Bisa Diskalakake:** Layanan OEM & ODM sing komprehensif kanthi aplikasi logo sing akeh lan MOQ murah 300 pcs sing dirancang kanggo Merek Kacamata Premium lan Rumah Mode Mewah.
+
+## Cocok kanggo
+- Merek Kacamata Premium
+- Penzel Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Merek Gaya Hidup Olahraga & Otomotif
+- P中小uters Dutypirlalu & Journey
+
+## Ringkesan
+
+Dirancang kanggo pasar high-end sing nuntut daya tahan entheng lan desain kontemporer sing paling apik, model KS-6061 nampilake estetika titanium kelas premium sing apik. Frame hipoalergenik nawakake rasio kekuatan-kanggo-bobot sing luar biasa, njamin kenyamanan sedina muput kanggo sing nganggo sing paling teliti.
+
+Saben frame dirancang kanthi sistem engsel tong 2+1 sing kuwat lan bantalan irung siji potongan sing terintegrasi kanggo nyedhiyakake campuran stabilitas struktural lan desain minimalis sing lancar.
+
+Kssmi nyedhiyakake manufaktur OEM lan ODM skala penuh kanggo model iki, ndukung kustomisasi logo sing akeh lan ukuran bespoke ing minimal pesenan 300 pcs kanggo rumah mode mewah lan desainer independen.

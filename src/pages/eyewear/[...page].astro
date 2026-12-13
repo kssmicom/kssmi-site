@@ -5,13 +5,13 @@
 // page automatically becomes the real listing once content is added.
 import ProductListingPage from '../../components/pages/ProductListingPage.astro';
 import SectionPlaceholder from '../../components/pages/SectionPlaceholder.astro';
-import { getCollection } from 'astro:content';
+import { getFeatureEntries } from '../../utils/featureEntries';
 import { getTranslations } from '../../translations';
 import { cardSrc } from '../../utils/image';
 import { PAGE_SIZE, sortEyewearItems } from '../../utils/listingSort.js';
 
 export async function getStaticPaths() {
-  const all = await getCollection('feature');
+  const all = await getFeatureEntries();
   const sorted = sortEyewearItems(all.filter((p: any) => p.data.lang === 'en'));
   const totalPages = Math.ceil(sorted.length / PAGE_SIZE);
   const paths = [{ params: { page: undefined }, props: { sorted, pageNum: 1 } }];

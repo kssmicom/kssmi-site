@@ -41,11 +41,12 @@ function r404_get(int $port, string $path): array
     return [(int)($statusMatch[1] ?? 0), $location];
 }
 
+r404_write("{$tree}/api/product-aliases.php", (string)file_get_contents("{$root}/public/api/product-aliases.php"));
 r404_write("{$tree}/404-router.php", (string)file_get_contents("{$root}/public/404-router.php"));
 r404_write("{$tree}/index.html", '<!doctype html><title>Home</title>');
 r404_write("{$tree}/404.html", '<!doctype html><title>Page Not Found</title>');
 r404_write("{$tree}/faq/index.html", '<!doctype html><title>FAQ</title>');
-r404_write("{$tree}/product/krs-210/index.html", '<!doctype html><title>KRS-210</title>');
+r404_write("{$tree}/product/krs-210/index.html", '<!doctype html><title>KS-6139</title>');
 r404_write("{$tree}/en/sitemap.xml", '<?xml version="1.0"?><urlset/>');
 r404_write("{$tree}/en/llms.txt", 'llms');
 // Stand-in for the web server: real files directly, everything else to the router.
@@ -113,12 +114,12 @@ try {
         ['/faq/', 200, ''],
         ['/zh/missing/', 404, ''],
         // Removed duplicate product pages keep their old URL via 301.
-        ['/product/kts-211-titanium-sunglasses/', 301, '/product/krs-211-rimless-sunglasses/'],
-        ['/en/product/kts-211-titanium-sunglasses/', 301, '/product/krs-211-rimless-sunglasses/'],
-        ['/zh/product/kts-211-titanium-sunglasses/', 301, '/zh/product/krs-211-rimless-sunglasses/'],
-        ['/product/kmo-232-metal-optical-frames/', 301, '/product/kmo-227-metal-optical-frames/'],
-        ['/product/kmo-233-metal-optical-frames', 301, '/product/kmo-228-metal-optical-frames/'],
-        ['/ja/product/kmo-233-metal-optical-frames/', 301, '/ja/product/kmo-228-metal-optical-frames/'],
+        ['/product/kts-211-titanium-sunglasses/', 301, '/product/ks-6132-rimless-sunglasses/'],
+        ['/en/product/kts-211-titanium-sunglasses/', 301, '/product/ks-6132-rimless-sunglasses/'],
+        ['/zh/product/kts-211-titanium-sunglasses/', 301, '/zh/product/ks-6132-rimless-sunglasses/'],
+        ['/product/kmo-232-metal-optical-frames/', 301, '/product/ks-6083-metal-optical-frames/'],
+        ['/product/kmo-233-metal-optical-frames', 301, '/product/ks-6104-metal-optical-frames/'],
+        ['/ja/product/kmo-233-metal-optical-frames/', 301, '/ja/product/ks-6104-metal-optical-frames/'],
         // Non-canonical targets must never redirect (no protocol-relative //faq/).
         ['/en//faq/', 404, ''],
         ['/en//faq', 404, ''],

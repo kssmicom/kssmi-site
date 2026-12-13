@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムアセテート光学フレーム"
+slug: "ks-6243-acetate-optical-frame"
+itemNo: "KS-6243"
+date: "2026-05-10"
+colors: "ブラック & ロイヤルブルー & ブラウン & オリーブ"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
+moq: "300 本/モデル（各色100本）"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "50-22-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレーム・テンプル"
+lensMaterial: "高耐久ナイロンレンズ & カスタマイズ対応"
+designStyle: "レトロ, クラシック, ユニーク, トレンディ, スタイリッシュ, ファッション, ラグジュアリー, ユニセックス"
+nosePads: "一体型ノーズパッド"
+hinge: "4+3バレルリベット構造ヒンジ & カスタマイズ対応（5バレル・スプリングヒンジ）"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-1.webp"
+gallery:
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-2.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-3.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-4.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-5.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-6.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-7.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-8.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-9.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-10.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-11.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-12.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-13.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-14.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-15.webp"
+  - "/media/products/ks-6243-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6243-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "特注スクエアアセテート眼鏡フレームメーカー | KS-6243"
+seoDescription: "マツケリ（Mazzucchelli）アセテートのスクエア光学フレーム。上部コーナーは面取り仕上げ。OEM/ODM向けに配色とサイズを調整。300本/モデル。"
+seoKeywords: "マツケリアセテート光学フレーム, スクエアアセテート眼鏡フレーム, 光学フレームカスタム製造, プライベートブランドアセテートフレームODM, アセテート眼鏡工場, スクエア光学フレームOEMサプライヤー, レトロアセテートフレーム開発"
+---
+
+## 特徴
+
+- **プレミアムアセテート構造：** 高品質な Mazzucchelli, JIMEI, JINYU アセテートを使用し、高級アイウェアコレクションに鮮やかな色の深みと軽量な耐久性を提供します。
+- **強化ハードウェア：** 耐久性に優れた4+3バレルリベットヒンジを採用し、卓越した構造的整合性と一定でスムーズなテンプルの動きを実現します。
+- **優れたレンズ技術：** 高精度な光学性能を備えた耐衝撃性ナイロンレンズを使用し、特殊コーティングの多様なカスタマイズオプションを提供します。
+- **統合された人間工学：** 精密に成形された一体型ノーズパッドにより、さまざまな顔の形に合わせて、圧迫感のないバランスの取れたフィット感を実現します。
+- **職人による仕上げ：** クラシックなラグジュアリーと現代のファッショントレンドを融合させた、レトロな美しさを醸し出すハンドポリッシュ（手磨き）フレームです。
+- **グローバルカスタマイズ：** ラグジュアリーファッションブランドや独立系アイウェアデザイナー向けに設計された、300個からの柔軟な最小注文数（MOQ）によるプロフェッショナルなOEM/ODM生産体制。
+
+## 最適
+
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- ブティックファッションブランド
+- コンセプトストア・マルチブランド店
+
+## 概要
+
+プレミアムな Mazzucchelli, JIMEI, JINYU アセテートから作られたこのモデルは、深い色彩のプロファイルと職人によるハンドポリッシュ仕上げの表面を通じて、洗練されたレトロな美しさを体現しています。
+
+強化された4+3バレルリベットヒンジ構造は、高級アイウェア基準に求められる機械的精度と構造的弾力性を提供します。
+
+柔軟な300個の最小注文数で包括的なOEMおよびODMカスタマイズをサポートするこのフレームは、独立系デザイナーやラグジュアリーファッションブランドが独自のブランドビジョンを実現するための拡張性の高いソリューションを提供します。

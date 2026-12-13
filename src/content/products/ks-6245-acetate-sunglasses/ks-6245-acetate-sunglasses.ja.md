@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムアセテートサングラス"
+slug: "ks-6245-acetate-sunglasses"
+itemNo: "KS-6245"
+date: "2026-05-06"
+colors: "グレー & グロッシーハバナ & マットハバナ & クリア & ブラック"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート ＆ カスタマイズ対応"
+serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
+moq: "300 本/モデル (100本/カラー)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "51-23-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレーム・テンプル"
+lensMaterial: "高耐久ナイロンレンズ & カスタマイズ対応"
+designStyle: "大胆, 際立つ, ファッション, スタイリッシュ, 人気, トレンディ, ユニセックス"
+nosePads: "一体型ノーズパッド"
+hinge: "3+2 バレル構造ヒンジ & カスタマイズ対応"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-1.webp"
+gallery:
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-2.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-3.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-4.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-5.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-6.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-7.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-8.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-9.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-10.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-11.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-12.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-13.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-14.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-15.webp"
+  - "/media/products/ks-6245-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6245-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM/ODM厚枠アセテートサングラスのメーカー | KS-6245"
+seoDescription: "マツケリ（Mazzucchelli）またはJIMEIのアセテートを使った厚枠サングラスを手作業で研磨。マットまたは光沢仕上げを貴社ブランド向けに開発します。300本/モデル。"
+seoKeywords: "マツケリアセテートサングラス, 厚枠アセテートサングラスのメーカー, 手研磨アセテートサングラスOEM, カスタムアセテートサングラスの工場, プライベートブランドアセテートサングラスのメーカー, マットアセテートサングラスの開発, アセテートアイウェアのODM製造"
+---
+
+## 特徴
+
+- **プレミアム素材：** 世界的に有名な Mazzucchelli, JIMEI, JINYU（JIMEI, JINYU）のアセテートを使用し、職人が手作業で磨き上げたフレーム。卓越した耐久性と鮮やかな色の深みを実現しています。
+- **高耐久ハードウェア：** 精密設計された3+2バレルヒンジにより、構造的な安定性とスムーズな開閉動作を長期にわたって維持します。
+- **高性能オプティクス：** 耐衝撃性に優れたナイロンレンズを採用し、ハイエンドなファッションアイウェア基準を満たすクリアな視界と耐久性を提供します。
+- **人間工学に基づいたデザイン：** 一体型ノーズパッドと精密にバランス調整されたフレーム形状（51-23-145mm）により、一日中快適な掛け心地と汎用性の高いフィット感を実現しました。
+- **軽量かつ強固：** 高密度アセテート構造により、大胆なデザイン美と、長時間の着用でも疲れにくい軽量な質感を両立させています。
+- **柔軟な生産体制：** ラグジュアリーファッションハウスや独立系アイウェアデザイナー向けに、MOQ300個からの包括的なOEMおよびODMカスタマイズサービスを提供します。
+
+## 最適
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ブティックファッションブランド
+- コンセプトストア・マルチブランド店
+- ラグジュアリーファッションブランド
+
+## 概覧
+
+プレミアムな Mazzucchelli, JIMEI, JINYU のアセテートから作られた KS-6245 は、大胆なユニセックスデザインと鮮やかな色の深みを兼ね備えています。手作業で磨き上げられたこのフレームは、高密度な素材と現代的なファッション美学を重視するブランドにとって、多用途な基盤となります。
+
+3+2バレルヒンジと耐衝撃ナイロンレンズの統合により、ラグジュアリー市場の基準で求められる構造的完全性と光学性能を提供します。
+
+300個からの完全なOEMおよびODMカスタマイズをサポートすることで、独立系デザイナーやプレミアムラベルが、世界中の顧客にオーダーメイドで生産準備の整ったアイウェアを届けることを可能にします。

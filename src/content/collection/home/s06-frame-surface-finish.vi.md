@@ -11,7 +11,7 @@ materials:
       - 'Tăng cường chiều sâu màu sắc của vật liệu và chống tích tụ bụi bẩn.'
       - 'Lý tưởng cho gọng axetat cổ điển, bộ sưu tập kim loại sang trọng.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Mờ / Phun cát'
     subtitle: 'Lớp hoàn thiện mờ, không phản chiếu được tạo ra bằng cách thay đổi vật lý bề mặt với các hạt mài mòn.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Che giấu dấu vân tay và các vết xước nhỏ, mang lại cảm giác cầm nắm chắc chắn.'
       - 'Lý tưởng cho gọng kim loại thiết kế công nghiệp, các mẫu thể thao TR-90 hoặc axetat hiện đại.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Xước'
     subtitle: 'Lớp hoàn thiện có kết cấu với các đường nét tinh xảo, một chiều được cạo vào bề mặt kim loại.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Thêm kết cấu cơ học thô và che đi sự hao mòn nhẹ hàng ngày.'
       - 'Lý tưởng cho gọng kim loại nam tính, thiết kế kiến trúc bằng titan.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Cắt kim cương'
     subtitle: 'Kỹ thuật gia công CNC chính xác giúp điêu khắc các mặt cắt đa chiều, hắt sáng vào gọng kính.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Tạo ra độ tương phản cấu trúc sắc nét mà không làm tăng trọng lượng.'
       - 'Lý tưởng cho gọng axetat có cấu hình dày, các mẫu titan viền dày cao cấp.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Khía nhám / Cạnh đồng xu'
     subtitle: 'Một quá trình dập vật lý ép các mẫu rãnh liên tục vào viền kim loại hoặc các bộ phận.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Thêm độ bám và chi tiết cơ học phức tạp.'
       - 'Lý tưởng cho gọng dây lấy cảm hứng từ phong cách cổ điển, các chi tiết cuối và càng kính râm cao cấp.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Mạ IP / PVD'
     subtitle: 'Quy trình phủ chân không giúp liên kết một lớp kim loại siêu mỏng, bền bỉ vào gọng kính.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Cung cấp khả năng chống trầy xước cực cao và bảo vệ ít gây dị ứng.'
       - 'Lý tưởng cho gọng kính râm và kính cận bằng titan và thép không gỉ từ trung cấp đến cao cấp.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Sơn màu'
     subtitle: 'Một lớp phủ lỏng được phun lên gọng và sấy khô để tạo ra một lớp màu sắc rắn, phi kim loại.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Cho phép kết hợp màu Pantone chính xác và che phủ hai tông màu.'
       - 'Lý tưởng cho gọng kim loại thời trang, kính trẻ em nhiều màu sắc.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Tráng men / Epoxy'
     subtitle: 'Một loại nhựa có màu được bơm vào các khoang kim loại và sấy khô để tạo thành một lớp khảm cứng như gốm.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Thêm chiều sâu màu sắc sống động, cục bộ mà không cần sơn toàn bộ gọng.'
       - 'Lý tưởng cho gọng kim loại cao cấp dành cho nữ, viền kính râm cổ điển chi tiết.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Phủ cao su'
     subtitle: 'Một lớp phủ polyurethane mềm mại được áp dụng cho gọng hoặc càng kính cứng.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Cung cấp độ bám chống trượt giống như da thật và chống mồ hôi.'
       - 'Lý tưởng cho kính râm thể thao, gọng kính thể thao TR-90.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Anodizing'
     subtitle: 'Một quá trình điện hóa làm dày lớp oxit tự nhiên của nhôm hoặc titan để tạo ra màu cấu trúc.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Tạo màu cho kim loại mà không làm tăng trọng lượng hoặc bong tróc, có khả năng chống ăn mòn cao.'
       - 'Lý tưởng cho gọng thể thao hợp kim nhôm-magiê, kính beta-titan siêu nhẹ.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Hoàn thiện giả cổ'
     subtitle: 'Một quá trình hoàn thiện nhiều bước bao gồm mạ và chải xước chọn lọc để mô phỏng kim loại lâu năm.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Tạo ra tính thẩm mỹ cổ điển đích thực trong khi vẫn niêm phong kim loại chống ăn mòn thực sự.'
       - 'Lý tưởng cho các bộ sưu tập kính di sản, tái bản các kiểu dáng aviator hoặc panto cổ điển.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Ăn mòn hóa học'
     subtitle: 'Quy trình trừ gốc axit giúp hòa tan các hoa văn chính xác có mật độ cao trực tiếp vào bề mặt kim loại.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Tái tạo các kết cấu phức tạp trên diện tích lớn hiệu quả hơn so với khắc cơ học.'
       - 'Lý tưởng cho cầu kính kim loại và chi tiết càng kính lấy cảm hứng từ phong cách cổ điển, viền trang trí cao cấp.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

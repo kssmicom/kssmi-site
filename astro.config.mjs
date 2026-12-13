@@ -54,6 +54,17 @@ export default defineConfig({
     },
     plugins: [
       tailwindcss(),
+      {
+        name: 'english-inquiry-preview',
+        // Astro treats a trailing /en/ as a default-locale prefix in dev.
+        // Keep the public path and the static output identical.
+        configureServer(server) {
+          server.middlewares.use((req, _res, next) => {
+            req.url = req.url?.replace(/^\/inquiry-form\/en\/?(?=\?|$)/, '/inquiry-form/english/');
+            next();
+          });
+        },
+      },
     ],
     server: {
       watch: {

@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Frame Optik Titanium Kustom"
+slug: "ks-6294-titanium-optical-frames"
+itemNo: "KS-6294"
+date: "2026-04-06"
+colors: "Bulus Kencana & Bulus Selaka & Kencana & Selaka"
+materials: "Titanium Premium"
+serviceMode: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+moq: "300 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-16-148mm & Kustomisasi"
+frameMaterial: "Frame lan temple titanium premium"
+lensMaterial: "Lensa AC lan lensa nilon sing kuwat & Kustomisasi"
+designStyle: "Stylish, trendi, kasual, mewah, unisex"
+nosePads: "Bantalan irung siji keping"
+hinge: "Engsel struktur 3 laras & Kustomisasi"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-1.webp"
+gallery:
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-2.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-3.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-4.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-5.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-6.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-7.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-8.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-9.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-10.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-11.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-12.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-13.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-14.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-15.webp"
+  - "/media/products/ks-6294-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6294-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produsen Frame Optik Bunder Titanium OEM/ODM | KS-6294"
+seoDescription: "Frame optik bunder tipis saka titanium warna emas lan bulus; karo minimal 300 pasang/model, ambane rim lan pasé bisa diatur kanggo proyek ODM."
+seoKeywords: "frame optik bunder titanium, produsen frame titanium kustom, pabrik frame titanium rim tipis, pemasok frame titanium label pribadi, produksi frame optik OEM/ODM, frame optik titanium emas kustom, produsen kacamata titanium kustom"
+---
+
+## Fitur
+
+- **Bahan Premium:** Frame lan temple titanium premium sing nawakake rasa ultra-enteng kanthi resistensi karat lan daya tahan sing luar biasa.
+- **Hardware Awet:** Engsel struktur 3 laras sing stabil dirancang kanggo kelancaran operasional jangka panjang lan integritas struktural.
+- **Optik Halus:** Pilihan lensa serbaguna kalebu lensa AC lan lensa nilon sing kuwat kanthi kustomisasi lengkap kanggo macem-macem kahanan cahya.
+- **Desain Ergonomis:** Bantalan irung siji keping sing menehi kecocokan sing lancar lan nyaman kanggo panggunaan saben dina sing suwe tanpa titik tekanan.
+- **Estetika Mewah:** Campuran canggih saka unsur desain sing apik lan trendi sing dicocokake kanggo pasar kacamata mewah kelas dhuwur.
+- **Produksi Scalable:** Kapabilitas kustomisasi OEM & ODM sing komprehensif kanthi MOQ 300 pcs sing gampang diatur, dioptimalake kanggo Merek Kacamata Premium lan Distributor Label Pribadi.
+
+## Cocok kanggo
+
+- Merek Kacamata Premium
+- Penzel Kacamata Independen
+- Distributor Label Pribadi
+- Rumah Mode Mewah
+- Chain Optik High-End
+- Label Busuk Fashion
+
+## Ringkesan
+
+Bingkai iki nggunakake titanium premium kanggo menehi pengalaman ultra-enteng kanthi resistensi karat sing unggul kanggo koleksi optik mewah.
+
+Sistem engsel 3-laras sing dirancang kanthi presisi lan bantalan irung siji keping sing ergonomis njamin stabilitas struktur sing tahan suwe lan kenyamanan saben dina.
+
+Ndukung kustomisasi pesenan lengkap kanthi jumlah pesenan minimal 300 pcs, Kssmi nyedhiyakake solusi manufaktur sing bisa diskalakan kanggo desainer independen lan distributor label pribadi.

@@ -1,0 +1,65 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制碳纤维太阳镜"
+slug: "ks-6125-carbon-fiber-sunglasses"
+itemNo: "KS-6125"
+date: "2026-04-05"
+colors: "原碳纤维色 (哑光黑, 亮光黑, 彩色编制, 锻造碳)"
+materials: "优质碳纤维"
+serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
+moq: "200 副/款"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & 定制服务"
+frameMaterial: "优质碳纤维镜框与镜腿"
+lensMaterial: "韧性尼龙镜片 & 定制服务"
+designStyle: "经典, 时尚, 型格, 潮流, 奢华, 中性"
+nosePads: "硅胶鼻托"
+hinge: "2+1 桶形结构铰链 & 定制服务"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+carbonFiberFeature: "轻质 & 高强度重量比 & 柔韧性 & 耐用性 & 低致敏性 & 独特纹理"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6125-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6125-1.webp"
+gallery:
+  - "/media/products/ks-6125-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6125-2.webp"
+  - "/media/products/ks-6125-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6125-3.webp"
+  - "/media/products/ks-6125-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6125-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "自有品牌圆角方形碳纤维太阳镜OEM制造商 | KS-6125"
+seoDescription: "软方框碳纤维太阳镜，眉线略微上扬；可针对自有品牌生产调整配戴贴合与碳纤维饰面，200 付/款起。"
+seoKeywords: "定制软方框碳纤维太阳镜, 软方框碳纤维太阳镜制造商, 碳纤维太阳镜 OEM 工厂, 自有品牌方框太阳镜, OEM/ODM 碳纤维眼镜供应商, 碳纤维太阳镜开发, 定制方框碳纤维太阳镜工厂"
+---
+
+## 特点
+- **航空航天级材料：** 优质碳纤维结构，提供超轻质感和极高的强度重量比。
+- **独特纹理：** 天然编织碳纤维图案，展现独特的高端美感，兼具卓越的耐用性和柔韧性。
+- **耐用硬件：** 稳固的 2+1 桶形结构铰链，旨在实现长期操作的顺滑度和一致的性能。
+- **优质光学：** 韧性尼龙镜片，提供卓越的清晰度，并支持广泛的定制染色和涂层选项。
+- **舒适与安全：** 低致敏性硅胶鼻托，专为全天佩戴的舒适感和稳固贴合而设计。
+- **批量化生产：** 具备完整的 OEM 和 ODM 定制能力，低起订量 200 付，支持全球品牌出口。
+
+## 适用对象
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 奢侈时装品牌
+- 运动与汽车生活方式品牌
+- 百货集团
+
+## 概述
+
+KS-6125 展现了优质碳纤维的原始技术美感，为高端市场提供了卓越的强度重量比。
+
+采用稳固的 2+1 桶形铰链和低致敏性硅胶鼻托设计，这款镜框实现了长期的结构完整性和佩戴舒适度。
+
+灵活的代工生产/设计制造（OEM/ODM）定制服务以及 200 付的低起订量，使该型号成为品牌拓展豪华性能眼镜系列的理想基础。

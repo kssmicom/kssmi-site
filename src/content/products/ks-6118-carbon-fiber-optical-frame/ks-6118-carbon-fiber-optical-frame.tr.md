@@ -1,0 +1,65 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Karbon Fiber Optik Çerçeve"
+slug: "ks-6118-carbon-fiber-optical-frame"
+itemNo: "KS-6118"
+date: "2026-04-05"
+colors: "Siyah"
+materials: "Premium Karbon Fiber ve Titanyum"
+serviceMode: "OEM ve ODM ( Özelleştirme )"
+moq: "200 çift/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-17-140mm & Özelleştirme"
+frameMaterial: "Premium Karbon Fiber Çerçeve ve Titanyum Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Klasik, Moda, Şık, Trend, Lüks, Unisex"
+nosePads: "Kauçuk Burun Tamponları"
+hinge: "2+1 Varil Yapılı Menteşeler & Özelleştirme"
+logo: "Baskı, Lazer, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+carbonFiberFeature: "Hafiflik & Yüksek Mukavemet-Ağırlık Oranı & Esneklik & Dayanıklılık & Hipolerjenik & Benzersiz Doku"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-1.webp"
+gallery:
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-2.webp"
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-3.webp"
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Özel üretim kare karbon elyaf optik çerçeveler üreticisi | KS-6118"
+seoDescription: "Siyah kare karbon elyaf optik çerçeveler ve titanyum sap. Fabrikamız modeli 200 çift/model minimumla OEM ve özel etiket olarak üretir."
+seoKeywords: "kare karbon elyaf optik çerçeveler, özel karbon gözlük çerçeveleri, siyah karbon elyaf çerçeveler, özel etiket optik çerçeve üreticisi, OEM karbon gözlük fabrikası, ODM kare çerçeve geliştirme, titanyum saplı çerçeve tedarikçisi"
+---
+
+## Teknik Özellikler
+- **Havacılık Sınıfı Malzeme:** Olağanüstü güç-ağırlık oranı ve kalıcı dayanıklılık için titanyum saplarla birleştirilmiş birinci sınıf karbon fiber çerçeve.
+- **Mühendislik Konforu:** Güvenli, kaymaz bir uyum sağlayan ve uzun süreli günlük kullanım için konforu artıran entegre kauçuk burun tamponları.
+- **Hassas Donanım:** Tutarlı çalışma pürüzsüzlüğü ve çerçeve stabilitesi için tasarlanmış sağlam 2+1 varil yapılı menteşeler.
+- **Premium Optik:** Çeşitli pazar taleplerini karşılamak için kapsamlı özel renklendirme ve kaplama seçenekleri sunan dayanıklı naylon lensler.
+- **Üretim Mükemmelliği:** Üst düzey perakende çekiciliği için hipoalerjenik özelliklere sahip benzersiz bir karbon fiber dokusu sergileyen hassas işlenmiş bileşenler.
+- **B2B Özelleştirme:** 200 adetlik düşük MOQ ile özel logoları, boyutları ve renkleri destekleyen ölçeklenebilir OEM ve ODM üretimi.
+
+## İçin Mükemmel
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Yüksek Segment Optik Zincirleri
+- Lüks Moda Evleri
+- Spor ve Otomotiv Yaşam Tarzı Markaları
+
+## Genel Bakış
+
+KS-6118, havacılık sınıfı karbon fiberi şık titanyum saplarla birleştirerek hibrit malzeme mühendisliğinin zirvesini temsil eder. Bu kombinasyon, lüks optik pazarında dikkat çeken sofistike ve ultra hafif bir profil sağlar.
+
+Hassas mühendislikle üretilen 2+1 varil menteşeler, gün boyu profesyonel kullanım için sabit ve kaymaz bir uyum sağlamak üzere entegre kauçuk burun tamponlarıyla birlikte çalışır. Her çerçeve, karbon fiberin belirgin, yüksek teknolojili dokusunu sergilerken, titiz son kullanıcılar için hipoalerjenik güvenliği korur.
+
+200 adetlik esnek minimum sipariş miktarı ile kapsamlı OEM ve ODM geliştirme için uygun olan bu model, bağımsız markaların ve yerleşik moda evlerinin dünya standartlarında üretim standartlarıyla ısmarlama gözlük serileri başlatmasını sağlar.

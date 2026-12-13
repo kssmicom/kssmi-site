@@ -3,6 +3,7 @@
  * Related Products Component
  * Selects deterministic, genuinely related products server-side.
  */
+import { compareProductOrder } from '../../utils/productOrder.js';
 import { getCollection } from 'astro:content';
 import { getTranslations } from '../../translations';
 import { cardSrc } from '../../utils/image';
@@ -108,6 +109,8 @@ const candidateProducts = allProducts
       displayName,
       cover: p.data.cover || null,
       itemNo,
+      tags,
+      date: p.data.date,
       score,
       sameProductType,
       sameMaterialFamily,
@@ -118,7 +121,7 @@ const candidateProducts = allProducts
   .filter(p => p.sameProductType && p.sameMaterialFamily)
   .sort((a, b) =>
     b.score - a.score ||
-    stableCompare(a.itemNo || a.slug, b.itemNo || b.slug) ||
+    compareProductOrder({ ...a, id: a.itemNo || a.slug }, { ...b, id: b.itemNo || b.slug }) ||
     stableCompare(a.slug, b.slug)
   );
 
@@ -187,10 +190,11 @@ const viewAllCollections = (pt as any).viewAllCollections || 'View All Collectio
       type="application/json"
       data-related-products-data
       set:html={JSON.stringify({
-        storageKey: `related-products:${lang}:${currentProductId}`,
+        currentSku: currentProduct.data.itemNo,
         currentPath,
         viewDetails,
-        candidates: candidateProducts.map(({ slug, title, displayName, cover, itemNo }) => ({
+        candidates: candidateProducts.map(({ slug, title, displayName, cover, itemNo, tags, date, score }) => ({
+          tags, date, score,
           slug,
           title,
           displayName,
@@ -203,7 +207,11 @@ const viewAllCollections = (pt as any).viewAllCollections || 'View All Collectio
 </section>
 
 <script>
+  import { historyForCatalog, preference } from '../../scripts/catalogClient.js';
   type RelatedProduct = {
+    tags: string[];
+    date: string;
+    score: number;
     slug: string;
     title: string;
     displayName: string;
@@ -212,15 +220,15 @@ const viewAllCollections = (pt as any).viewAllCollections || 'View All Collectio
   };
 
   type RelatedProductsPayload = {
-    storageKey: string;
+    currentSku: string;
     currentPath: string;
     viewDetails: string;
     candidates: RelatedProduct[];
   };
 
-  const relatedProductData = document.querySelector<HTMLScriptElement>('[data-related-products-data]');
-
-  if (relatedProductData?.textContent) {
+  function refreshRelated() {
+    const relatedProductData = document.querySelector<HTMLScriptElement>('[data-related-products-data]');
+    if (!relatedProductData?.textContent) return;
     const payload = JSON.parse(relatedProductData.textContent) as RelatedProductsPayload;
     const grid = relatedProductData.parentElement?.querySelector<HTMLElement>('[data-related-products]');
 
@@ -233,29 +241,14 @@ const viewAllCollections = (pt as any).viewAllCollections || 'View All Collectio
       return Math.floor(Math.random() * limit);
     };
 
-    const previousSelection = () => {
-      try {
-        const saved = JSON.parse(sessionStorage.getItem(payload.storageKey) || '[]');
-        return Array.isArray(saved) ? new Set(saved.filter((slug): slug is string => typeof slug === 'string')) : new Set<string>();
-      } catch {
-        return new Set<string>();
-      }
-    };
-
     const chooseProducts = () => {
-      const previous = previousSelection();
-      // With a normal product pool, avoid every card shown on the prior visit.
-      // If a category is very small, gracefully fall back to the full pool.
-      const pool = payload.candidates.filter(product => !previous.has(product.slug));
-      const source = pool.length >= 4 ? pool : payload.candidates;
-      const shuffled = [...source];
-
-      for (let index = shuffled.length - 1; index > 0; index -= 1) {
-        const swapIndex = randomIndex(index + 1);
-        [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
-      }
-
-      return shuffled.slice(0, 4);
+      const history = historyForCatalog().filter((v: {sku:string})=>v.sku!==payload.currentSku);
+      const candidates = payload.candidates.map(product => ({
+        product,
+        weight: product.score / 100 + preference(history, product.itemNo, product.tags, product.date)
+          + randomIndex(100) / 100
+      }));
+      return candidates.sort((a,b)=>b.weight-a.weight).slice(0,4).map(c=>c.product);
     };
 
     const svg = (path: string, extraClass = '') => {
@@ -326,16 +319,12 @@ const viewAllCollections = (pt as any).viewAllCollections || 'View All Collectio
       if (!grid) return;
       const products = chooseProducts();
       grid.replaceChildren(...products.map(createCard));
-      try {
-        sessionStorage.setItem(payload.storageKey, JSON.stringify(products.map(product => product.slug)));
-      } catch {
-        // Private browsing may deny session storage; random selection still works.
-      }
     };
-
     redraw();
-    addEventListener('pageshow', event => {
-      if (event.persisted) redraw();
-    });
   }
+  document.addEventListener('astro:page-load', refreshRelated);
+  window.addEventListener('vjt:consent-withdrawn', refreshRelated);
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) refreshRelated();
+  });
 </script>

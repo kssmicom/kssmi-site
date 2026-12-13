@@ -906,6 +906,40 @@
     }, false);
   }
 
+  // No extra requests: send a maximum of twelve card states with the
+  // existing authenticated heartbeat/leave packet for this page only.
+  var stopCards = function () {};
+  var cardSignals = {};
+  function observeCards() {
+    stopCards();
+    cardSignals = {};
+    if (!cycleIsCurrent() || !window.IntersectionObserver || !document.querySelectorAll) return;
+    var cards = document.querySelectorAll('[data-catalog-sku]');
+    if (!cards.length) return;
+    var observer = new IntersectionObserver(function (entries) {
+      if (!cycleIsCurrent() || document.visibilityState !== 'visible') return;
+      entries.forEach(function (entry) {
+        if (entry.intersectionRatio >= 0.5) record(entry.target, 1);
+      });
+    }, { threshold: 0.5 });
+    function record(card, value) {
+      var sku = card.dataset.catalogSku;
+      if (!cycleIsCurrent() || !/^KS-[0-9]{4,8}$/.test(sku)) return;
+      if (cardSignals[sku] || Object.keys(cardSignals).length < 12)
+        cardSignals[sku] = Math.max(cardSignals[sku] || 0, value);
+    }
+    function click(event) {
+      var card = event.target.closest && event.target.closest('[data-catalog-sku]');
+      if (card && event.isTrusted) record(card, 2);
+    }
+    cards.forEach(function (card) { observer.observe(card); });
+    document.addEventListener('click', click, true);
+    stopCards = function () {
+      observer.disconnect();
+      document.removeEventListener('click', click, true);
+    };
+  }
+
   function flushPageview(reason) {
     var pageview = readScoped(PAGE_KEY);
     if (!pageview) return;
@@ -933,7 +967,7 @@
     writePath(path);
 
     if (!flushed || reason === 'beforeunload' || reason === 'pagehide' || reason === 'spa-navigate') {
-      post(cfg.routes.pageview, pageview, true);
+      post(cfg.routes.pageview, Object.assign({}, pageview, { product_cards: cardSignals }), true);
     }
     flushed = true;
   }
@@ -948,6 +982,7 @@
     Object.keys(pageview).forEach(function (key) { payload[key] = pageview[key]; });
     payload.leave_at = '';
     payload.event_type = 'heartbeat';
+    payload.product_cards = cardSignals;
     post(cfg.routes.pageview, payload, false);
   }
 
@@ -1254,6 +1289,7 @@
     }
 
     session = getSession(_deviceInfo);
+    observeCards();
     startTracking(pageview, session);
     return true;
   }
@@ -1337,6 +1373,8 @@
   };
 
   function stopForConsentChange() {
+    stopCards();
+    cardSignals = {};
     invalidateServerIdentity();
     initPromise = null;
     initPromiseUrl = '';

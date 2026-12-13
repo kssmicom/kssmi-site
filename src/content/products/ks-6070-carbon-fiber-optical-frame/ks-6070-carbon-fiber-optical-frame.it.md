@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Montatura Ottica Custom in Fibra di Carbonio"
+slug: "ks-6070-carbon-fiber-optical-frame"
+itemNo: "KS-6070"
+date: "2026-04-05"
+colors: "Legno Dorato & Fibra di Carbonio Verde Twill & Fibra di Carbonio Canna di Fucile Opaca Grana Liscia & Fibra di Carbonio Argento Opaco Legno Grana Liscia"
+materials: "Fibra di Carbonio Premium e Titanio"
+serviceMode: "OEM & ODM ( Personalizzazione )"
+moq: "200 paia/modello"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "49-21-140mm & Personalizzazione"
+frameMaterial: "Montatura in fibra di carbonio premium e aste in titanio"
+lensMaterial: "Lenti in nylon tenace e personalizzazione"
+designStyle: "Classico, Moda, Elegante, Di tendenza, Lusso, Unisex"
+nosePads: "Naselli in gomma"
+hinge: "Cerniere con struttura a barilotto 2+1 e personalizzazione"
+logo: "Stampa Tampografica, Incisione Laser, Incisione Laser con Smalto, Stampa a Caldo, Logo in Metallo, Logo a Rilievo, Decorazione in Cristallo, Logo 3D Adesivo"
+service: "Produzione OEM / ODM – Personalizzazione"
+carbonFiberFeature: "Leggerezza & Elevato rapporto resistenza-peso & Flessibilità & Durata & Ipoallergenico & Trama unica"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-1.webp"
+gallery:
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-2.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-3.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-4.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-5.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-6.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-7.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-8.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-9.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-10.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-11.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-12.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-13.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-14.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-15.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-16.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-17.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-18.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-19.webp"
+  - "/media/products/ks-6070-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6070-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabbrica di Montature Ottiche Tonde Sottili in Carbonio OEM | KS-6070"
+seoDescription: "Montature ottiche tonde sottili in fibra di carbonio con aste in titanio. L'adattamento ODM di bordo e finitura abilita il private label da 200 paia/modello."
+seoKeywords: "montature tonde sottili in fibra di carbonio, produttore di montature ottiche in carbonio, montature sottili personalizzate, montature ottiche private label, sviluppo ODM di occhialeria in carbonio, fabbrica OEM di montature per occhiali, montature in carbonio con aste in titanio"
+---
+
+## Caratteristiche
+
+- **Materiali Aerospace-Grade:** Frontale in fibra di carbonio ad alta resistenza e aste in titanio premium che offrono una sensazione ultra-leggera con un rapporto resistenza-peso estremo.
+- **Estetica Unica:** Componenti in fibra di carbonio lavorati a CNC con una trama intrecciata distintiva ed eccezionale durata a lungo termine.
+- **Hardware Resistente:** Cerniere stabili con struttura a barilotto 2+1 progettate per una scorrevolezza operativa costante durante tutto il ciclo di vita del prodotto.
+- **Ottica Premium:** Lenti in nylon tenace con ampie opzioni di colorazione e rivestimento personalizzate disponibili per soluzioni ottiche di fascia alta.
+- **Comfort per Tutto il Giorno:** Naselli in gomma ipoallergenica progettati per una vestibilità sicura e confortevole e un uso quotidiano senza peso.
+- **Produzione Scalabile:** Capacità di personalizzazione OEM e ODM complete con una quantità minima d'ordine bassa di 200 pezzi per l'esportazione B2B globale.
+
+## Perfetto Per
+- Marche di Occhiali Premium
+- Designer di Occhiali Indipendenti
+- Distributori Private Label
+- Case di Moda Lusso
+- Marchi Sportivi e Auto Lifestyle
+- Catene Ottiche di Alto Livello
+
+## Panoramica
+
+Combinando la fibra di carbonio di grado aerospaziale con il titanio premium, il modello KS-6070 offre un sofisticato equilibrio tra resistenza ad alte prestazioni ed estetica raffinata. Questo modello rappresenta l'apice dell'ingegneria dei materiali, progettato per i marchi di occhiali che danno priorità alla superiorità tecnica e al lusso leggero.
+
+La precisione della lavorazione CNC e un sistema stabile di cerniere a barilotto 2+1 assicurano una qualità di produzione costante e una scorrevolezza operativa a lungo termine.
+
+Con una portata ODM completa e un basso quantitativo minimo d'ordine di 200 pezzi, questa montatura consente ai designer indipendenti e alle case di moda di lusso di sviluppare collezioni bespoke private-label.

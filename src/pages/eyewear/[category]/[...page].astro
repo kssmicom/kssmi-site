@@ -1,13 +1,14 @@
 ---
+import { compareProductOrder } from '../../../utils/productOrder.js';
 import ProductCategoryPage from '../../../components/pages/ProductCategoryPage.astro';
-import { getCollection } from 'astro:content';
+import { getFeatureEntries } from '../../../utils/featureEntries';
 import { isCategoryMatch, getSlug } from '../../../utils/categoryMatching';
 import { cardSrc } from '../../../utils/image';
 // import { getProductLang } from '../../../utils/language';
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
   const lang = 'en';
-  const allProducts = await getCollection('feature');
+  const allProducts = await getFeatureEntries();
   if (allProducts.length === 0) return [];
 
   const allCategorySlugs = new Set<string>();
@@ -32,7 +33,7 @@ export async function getStaticPaths({ paginate }: { paginate: any }) {
       const dateA = a.data.date ? new Date(a.data.date).getTime() : 0;
       const dateB = b.data.date ? new Date(b.data.date).getTime() : 0;
       if (dateA !== dateB) return dateB - dateA;
-      return b.id.localeCompare(a.id);
+      return compareProductOrder(b, a);
     });
 
     return paginate(sorted, {
@@ -60,7 +61,7 @@ const lang = detectedLang;
 const currentPath = lang === 'en' ? '' : lang + '/';
 
 // Fetch fresh — getStaticPaths props may not preserve content entries
-const allProducts = await getCollection('feature');
+const allProducts = await getFeatureEntries();
 // (currentPath is now set above based on locale detection)
 
 // Filter to current language

@@ -1,0 +1,81 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Металлические Солнцезащитные Очки на Заказ"
+slug: "ks-6188-metal-sunglasses"
+itemNo: "KS-6188"
+date: "2026-04-06"
+colors: "Серебристо-Зеленый & Серебристо-Фиолетовый & Серебристо-Синий & Золотисто-Коричневый & Золотисто-Серый"
+materials: "Премиум Металл"
+serviceMode: "Контрактное Производство (OEM) & Проектирование и Производство (ODM) ( Индивидуальный заказ )"
+moq: "300 пар/модель"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145мм & Индивидуальный заказ"
+frameMaterial: "Оправа и заушники из Премиум Металла"
+lensMaterial: "Прочные нейлоновые линзы & Индивидуальный заказ"
+designStyle: "Мода, Стильный, Трендовый, Роскошь, Унисекс"
+nosePads: "Силиконовые Носоупоры"
+hinge: "Петли с цилиндрической структурой 2+1 & Индивидуальный заказ"
+electroplating: "Ионное покрытие"
+logo: "Тампопечать, Лазерная Гравировка, Лазерная Гравировка с Цветной Эмалью, Горячее Тиснение, Металлический Логотип, Тиснение Логотипа, Декор Кристаллами, Объемная Наклейка"
+service: "Контрактное производство / Производство по ODM – Индивидуальный заказ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-1.webp"
+gallery:
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-2.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-3.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-4.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-6.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-7.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-8.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-9.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-10.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-11.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-12.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-13.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-14.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-15.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-16.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-17.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-18.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-19.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Производитель квадратных металлических солнечных очков на заказ | KS-6188"
+seoDescription: "Квадратные металлические солнечные очки со скруглёнными углами, витым мостом и нейлоновыми линзами; переднюю часть и ионное напыление делаем под вашу марку. 300 пар/модель."
+seoKeywords: "производитель солнечных очков, производитель солнечных очков на заказ, производитель солнечных очков под частной маркой, солнечные очки из металла на заказ, фабрика квадратных солнечных очков со скруглёнными углами, производство очков OEM/ODM, производитель очков на заказ"
+---
+
+## Особенности
+- **Авиационный Металл:** Оправа и заушники из высококачественного индустриального металла, обеспечивающие сверхпрочную, но легкую конструкцию для премиальных розничных коллекций.
+- **Прецизионная Фурнитура:** Интегрированные петли с цилиндрической структурой 2+1, разработанные для интенсивного использования и длительной плавности хода.
+- **Высокоэффективная Оптика:** Прочные нейлоновые линзы, обладающие исключительной ударопрочностью и оптической четкостью, полностью адаптируемые под индивидуальные требования бренда.
+- **Превосходный Комфорт:** Гипоаллергенные силиконовые носоупоры, разработанные для комфорта и стабильности в течение всего дня, минимизирующие давление на переносицу.
+- **Глобальные Стандарты Спецификаций:** Стандартизированные размеры 52-17-145 мм, оптимизированные для универсальной посадки унисекс, отвечающие потребностям международной аудитории.
+- **Масштабируемая Настройка:** Гибкие производственные процессы OEM и ODM с низким MOQ в 300 штук, разработанные для **брендов премиальных очков** и **дистрибьюторов частных марок**.
+
+## Идеально Для
+- Премиальные бренды очков
+- Независимые дизайнеры очков
+- Дистрибьюторы частных марок
+- Дома моды люкс
+- Премиальные оптические сети
+- Бутиковые модные бренды
+
+## Обзор
+
+Индустриальная устойчивость встречается с современной элегантностью в модели KS-6188, отличающейся архитектурой из высококачественного металла аэрокосмического класса. Эта сверхпрочная оправа сочетает в себе структурную целостность и легкий профиль, что делает ее краеугольным камнем для портфелей очков премиум-класса.
+
+Техническое совершенство интегрировано в каждую деталь, от высокочастотных шарниров с цилиндрической структурой 2+1 до гипоаллергенных силиконовых носоупоров. Эти компоненты в сочетании с ударопрочными нейлоновыми линзами обеспечивают стабильную посадку и превосходный комфорт для различных групп потребителей по всему миру.
+
+Поддерживая низкий минимальный объем заказа в 300 единиц, мы обеспечиваем полную гибкость настройки ODM и OEM, позволяя превратить этот универсальный дизайн в фирменный актив бренда. Наши производственные мощности позволяют премиальным брендам и независимым дизайнерам поставлять индивидуальное качество в коммерческих масштабах.

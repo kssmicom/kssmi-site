@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "कस्टम एसीटेट ऑप्टिकल फ्रेम"
+slug: "ks-6236-acetate-optical-frame"
+itemNo: "KS-6236"
+date: "2026-05-10"
+colors: "जैतून & काला & धारीदार & हवाना"
+materials: "प्रीमियम Mazzucchelli, JIMEI, JINYU एसीटेट & कस्टमाइज़ेशन"
+serviceMode: "OEM / ODM निर्माण – कस्टमाइज़ेशन सेवा"
+moq: "300 जोड़ी/मॉडल (100 जोड़ी/रंग)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-145mm & कस्टमाइज़ेशन"
+frameMaterial: "प्रीमियम एसीटेट फ्रेम और टेंपल"
+lensMaterial: "मजबूत नायलॉन लेंस & कस्टमाइज़ेशन"
+designStyle: "क्लासिक, ट्रेंडी, फैशन, स्टाइलिश, लक्ज़री, यूनिसेक्स"
+nosePads: "एकीकृत नाक पैड (Nose Pads)"
+hinge: "4+3 बैरल रिवेट स्ट्रक्चर हिंज & कस्टमाइज़ेशन (5 बैरल और स्प्रिंग हिंज)"
+logo: "प्रिंट, लेज़र, लेज़र विथ ऑयल, हॉट स्टैम्पिंग, मेटल लोगो, एम्बॉसिंग, क्रिस्टल, अप-स्टिकर"
+service: "OEM / ODM निर्माण – कस्टमाइज़ेशन सेवा"
+acetateFeature: "हल्का & टिकाऊ & जीवंत"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-1.webp"
+gallery:
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-2.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-3.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-4.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-5.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-6.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-7.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-8.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-9.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-10.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-11.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-12.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-13.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-14.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-15.webp"
+  - "/media/products/ks-6236-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6236-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Mazzucchelli कैट-आई एसीटेट फ्रेम OEM निर्माता | KS-6236"
+seoDescription: "जैतून रंग की Mazzucchelli एसीटेट से बने छोटे कैट-आई ऑप्टिकल फ्रेम, पतली ऊपरी रेखा के साथ। अपनी प्राइवेट लेबल लाइन के लिए रंग और आयाम अनुकूलित करें; 300 जोड़ी/मॉडल।"
+seoKeywords: "कैट-आई एसीटेट फ्रेम निर्माता, कस्टम चश्मा निर्माता, Mazzucchelli एसीटेट फ्रेम, जैतून रंग के एसीटेट फ्रेम, प्राइवेट लेबल एसीटेट चश्मे, OEM ODM ऑप्टिकल फ्रेम, छोटे कैट-आई चश्मे"
+---
+
+## विशेषताएं
+
+- **प्रीमियम सामग्री चयन:** उच्च श्रेणी के Mazzucchelli, JIMEI, JINYU एसीटेट निर्माण जो एक परिष्कृत सौंदर्य के लिए हल्का, टिकाऊ और जीवंत फिनिश प्रदान करते हैं।
+- **मजबूत हार्डवेयर:** असाधारण परिचालन सुगमता और दीर्घकालिक स्थिरता के लिए इंजीनियर किए गए मजबूत 4+3 बैरल रिवेट स्ट्रक्चर हिंज।
+- **एकीकृत एर्गोनॉमिक्स:** पूरे दिन पहनने के आराम के लिए एक सुरक्षित और दबाव-मुक्त फिट प्रदान करने के लिए डिज़ाइन किए गए सटीक-तैयार एकीकृत नाक पैड।
+- **बहुमुखी ऑप्टिक्स:** विशेष रंगों और उन्नत कोटिंग्स के लिए व्यापक कस्टमाइज़ेशन विकल्पों के साथ उच्च-तनाव वाले नायलॉन लेंस।
+- **परिष्कृत आयाम:** विविध वैश्विक बाजारों के लिए एक अनुकूलित फिट सुनिश्चित करने के लिए उपलब्ध पूर्ण कस्टमाइज़ेशन के साथ मानक 51-18-145mm आकार।
+- **स्केलेबल उत्पादन:** प्रीमियम आईवियर ब्रांडों और बुटीक फैशन लेबल के लिए तैयार 300 पीस के कम MOQ के साथ व्यापक OEM और ODM क्षमताएं।
+
+## इनके लिए आदर्श
+- प्रीमियम आईवियर ब्रांड
+- स्वतंत्र आईवियर डिज़ाइनर
+- प्राइवेट लेबल वितरक
+- बुटीक फैशन लेबल
+- लक्ज़री फैशन हाउस
+- हाई-एंड ऑप्टिकल चेन
+
+## अवलोकन
+
+Mazzucchelli, JIMEI, JINYU एसीटेट की जीवंत गहराई के संयोजन के साथ, यह ऑप्टिकल फ्रेम टिकाऊपन और हल्के लक्ज़री का एक परिष्कृत संतुलन प्रदान करता है। गहरा जैतून से लेकर क्लासिक हवाना तक का समृद्ध रंग पैलेट आधुनिक, हाई-फैशन सौंदर्यशास्त्र के लिए तैयार की गई एक डिज़ाइन भाषा को दर्शाता है।
+
+लंबे समय तक चलने के लिए इंजीनियर, 4+3 बैरल रिवेट हिंज सिस्टम निर्बाध यांत्रिक प्रदर्शन सुनिश्चित करता है, जो निरंतर पहनने के आराम के लिए एकीकृत नाक पैड द्वारा पूरक है।
+
+300 पीस के MOQ पर हार्डवेयर और फिनिश में पूर्ण OEM/ODM कस्टमाइज़ेशन के साथ, KS-6236 बुटीक लेबल और लक्ज़री फैशन हाउस के लिए अपने बेस्पोक संग्रह का विस्तार करने के लिए एक बहुमुखी मंच प्रदान करता है।

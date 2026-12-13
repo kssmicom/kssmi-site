@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "कस्टम कार्बन फाइबर ऑप्टिकल फ्रेम"
+slug: "ks-6115-carbon-fiber-optical-frame"
+itemNo: "KS-6115"
+date: "2026-04-05"
+colors: "वुड गोल्डन और टवील ग्रेन ग्रीन कार्बन फाइबर और प्लेन ग्रेन कार्बन फाइबर मैट गन और वुड प्लेन ग्रेन कार्बन फाइबर मैट सिल्वर"
+materials: "प्रीमियम कार्बन फाइबर और टाइटेनियम"
+serviceMode: "OEM (अनुबंध निर्माण) और ODM (डिजाइन निर्माण) ( कस्टमाइज़ेशन )"
+moq: "200 जोड़ी/मॉडल"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-22-145mm & कस्टमाइज़ेशन"
+frameMaterial: "प्रीमियम कार्बन फाइबर फ्रेम और टाइटेनियम टेंपल"
+lensMaterial: "मजबूत नायलॉन लेंस और कस्टमाइज़ेशन"
+designStyle: "क्लासिक, फैशन, स्टाइलिश, ट्रेंडी, लग्जरी, यूनिसेक्स"
+nosePads: "रबर नोज पैड"
+hinge: "2+1 बैरल संरचना हिंज और कस्टमाइज़ेशन"
+logo: "प्रिंट, लेज़र, लेज़र विथ ऑयल, हॉट स्टैम्पिंग, मेटल लोगो, एम्बॉसिंग, क्रिस्टल, अप-स्टिकर"
+service: "OEM / ODM निर्माण – कस्टमाइज़ेशन सेवा"
+carbonFiberFeature: "हल्का वजन और उच्च शक्ति-से-वजन अनुपात और लचीलापन और स्थायित्व और हाइपोएलर्जेनिक और अद्वितीय बनावट"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-1.webp"
+gallery:
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-2.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-3.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-4.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-5.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-6.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-7.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-8.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-9.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-10.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-11.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-12.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-13.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-14.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-15.webp"
+  - "/media/products/ks-6115-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6115-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM कस्टम गोल कोने वाले चौकोर कार्बन फ्रेम निर्माता | KS-6115"
+seoDescription: "गोल कोनों वाले चौकोर कार्बन फाइबर ऑप्टिकल फ्रेम, टाइटेनियम टेंपल के साथ। 200 जोड़ी/मॉडल पर ट्विल, सादा या लकड़ी जैसा फिनिश चुनकर प्राइवेट लेबल OEM/ODM उत्पादन करें।"
+seoKeywords: "कार्बन फाइबर ऑप्टिकल फ्रेम, गोल कोने वाले चौकोर कार्बन फ्रेम, कस्टम कार्बन फाइबर चश्मा, प्राइवेट लेबल ऑप्टिकल फ्रेम OEM, कार्बन फाइबर फ्रेम निर्माता, ODM चश्मा फ्रेम सप्लायर, टाइटेनियम टेंपल ऑप्टिकल फ्रेम"
+---
+
+## विशेषताएं
+- **एयरोस्पेस-ग्रेड सामग्री:** प्रीमियम कार्बन फाइबर फ्रेम को टाइटेनियम टेंपल के साथ जोड़ा गया है, जो अत्यधिक ताकत-से-वजन अनुपात के साथ अल्ट्रा-लाइटवेट अनुभव प्रदान करता है।
+- **टिकाऊ हार्डवेयर:** स्थिर 2+1 बैरल संरचना हिंज लंबी अवधि के परिचालन सुचारू और फ्रेम स्थिरता के लिए इंजीनियर किए गए हैं।
+- **प्रीमियम ऑप्टिक्स:** वैश्विक बाजारों के लिए व्यापक कस्टमाइज़ेशन विकल्पों के साथ बेहतर प्रभाव प्रतिरोध प्रदान करने वाले मजबूत नायलॉन लेंस।
+- **दिन भर आराम:** लंबे समय तक दैनिक पहनने के लिए सुरक्षित और हाइपोएलर्जेनिक फिट के लिए डिज़ाइन किए गए एर्गोनोमिक रबर नोज पैड।
+- **विशेष बनावट:** लकड़ी के दाने और टवील पैटर्न में अद्वितीय कार्बन फाइबर बुनाई, समझदार ब्रांडों के लिए एक उच्च-स्तरीय, लग्जरी सौंदर्य प्रदान करती है।
+- **निर्माण लचीलापन:** स्केलेबल वैश्विक वितरण का समर्थन करने वाला 200 पीस के कम MOQ के साथ पेशेवर OEM और ODM सेवाएं।
+
+## इनके लिए आदर्श
+- प्रीमियम आईवियर ब्रांड
+- स्वतंत्र आईवियर डिज़ाइनर
+- प्राइवेट लेबल वितरक
+- खेल एवं ऑटोमोबाइल लाइफस्टाइल लेबल
+- लग्जरी फैशन हाउस
+- हाई-एंड ऑप्टिकल चेन
+
+## अवलोकन
+
+KS-6115 एयरोस्पेस-ग्रेड कार्बन फाइबर और परिष्कृत टाइटेनियम के एक परिष्कृत संलयन का प्रतिनिधित्व करता है, जो एक विशिष्ट लग्जरी सौंदर्य के साथ एक अल्ट्रा-लाइटवेट ऑप्टिकल समाधान प्रदान करता है। अद्वितीय लकड़ी के दाने और टवील बनावट एक प्रीमियम दृश्य पहचान प्रदान करते हैं जो हाई-एंड बुटीक और लाइफस्टाइल ब्रांडों के साथ मेल खाती है।
+
+दीर्घकालिक परिचालन सुचारू रूप से चलने के लिए इंजीनियर किए गए, 2+1 बैरल संरचना हिंज और हाइपोएलर्जेनिक रबर नोज पैड पहनने वाले के लिए असाधारण स्थिरता और दिन भर आराम सुनिश्चित करते हैं।
+
+200-पीस न्यूनतम ऑर्डर से शुरू होने वाले व्यापक OEM और ODM कस्टमाइज़ेशन का समर्थन करते हुए, Kssmi स्वतंत्र डिज़ाइनरों और प्राइवेट लेबल वितरकों को सटीक-इंजीनियर घटकों के साथ बेस्पोक आईवियर पोर्टफोलियो बनाने के लिए सशक्त बनाता है।

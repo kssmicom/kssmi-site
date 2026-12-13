@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Monture Optique en Fibre de Carbone Personnalisée"
+slug: "ks-6036-carbon-fiber-optical-frame"
+itemNo: "KS-6036"
+date: "2026-04-05"
+colors: "Bois Doré & Fibre de Carbone Vert Twill & Fibre de Carbone Grain Lisse Gun Mat & Bois Fibre de Carbone Grain Lisse Argent Mat"
+materials: "Fibre de Carbone Premium et Titane"
+serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
+moq: "200 paires/modèle"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-21-145mm & Personnalisation"
+frameMaterial: "Monture en Fibre de Carbone Premium et Branche en Titane"
+lensMaterial: "Verre en Nylon Tenace & Personnalisation"
+designStyle: "Classique, Mode, Élégant, Tendance, Luxe, Unisexe"
+nosePads: "Plaquettes de Nez en Caoutchouc"
+hinge: "Charnières à Structure en Barillet 2+1 & Personnalisation"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+carbonFiberFeature: "Légèreté & Rapport Résistance-Poids Élevé & Flexibilité & Durabilité & Hypoallergénique & Texture Unique"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-1.webp"
+gallery:
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-2.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-3.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-4.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-5.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-6.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-7.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-8.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-9.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-10.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-11.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-12.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-13.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-14.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-15.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricant de Montures Optiques Rondes en Fibre de Carbone OEM | KS-6036"
+seoDescription: "Montures optiques rondes en fibre de carbone avec branches en titane. Ajustement et finition adaptables en marque privée, OEM/ODM dès 200 paires/modèle."
+seoKeywords: "montures optiques en fibre de carbone, montures rondes en fibre de carbone, montures optiques rondes personnalisées, montures en carbone marque privée, fabricant OEM de lunetterie en carbone, usine ODM de montures optiques, fournisseur de lunettes carbone et titane"
+---
+
+## Caractéristiques
+- **Matériau de Qualité Aérospatiale :** Monture en fibre de carbone premium et branches en titane offrant une sensation ultra-légère avec un rapport résistance-poids extrême.
+- **Matériel Durable :** Charnières stables à structure en barillet 2+1 conçues pour une fluidité opérationnelle à long terme et une stabilité de la monture.
+- **Optique Premium :** Verres en nylon tenace offrant une résistance supérieure aux chocs avec de larges options de personnalisation pour les clients B2B mondiaux.
+- **Confort Toute la Journée :** Plaquettes de nez ergonomiques en caoutchouc conçues pour un ajustement sûr et hypoallergénique lors d'un port quotidien prolongé.
+- **Textures Exclusives :** Finitions uniques en fibre de carbone, y compris des motifs de grain de bois et de sergé, offrant une esthétique de luxe haut de gamme.
+- **Fabrication Évolutive :** Capacités professionnelles de personnalisation OEM et ODM avec un faible MOQ de 200 pièces pour une distribution mondiale.
+
+## Parfait Pour
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Marques de Mode Boutique
+- Chaînes Optiques Haut de Gamme
+- Distributeurs de Marque de Distributeur
+- Maisons de Mode de Luxe
+
+## Aperçu
+
+Conçue avec une fusion haute performance de fibre de carbone de qualité supérieure et de titane léger, la monture KS-6036 offre un profil structurel sophistiqué avec un rapport résistance-poids exceptionnel. Les motifs uniques de grain de bois et de sergé de la monture offrent un avantage visuel distinct pour les marques ciblant le secteur de la lunetterie de luxe.
+
+Un système de charnières à barillet 2+1 construit avec précision assure une stabilité mécanique constante, tandis que les plaquettes de nez ergonomiques en caoutchouc offrent un confort hypoallergénique tout au long de la journée.
+
+Offrant une portée complète de personnalisation ODM et OEM avec une faible quantité minimale de commande de 200 pièces, ce modèle permet aux designers indépendants et aux détaillants haut de gamme de développer des collections de luxe sur mesure avec une précision de fabrication.
+

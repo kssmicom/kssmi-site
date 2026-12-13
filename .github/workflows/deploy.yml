@@ -4,6 +4,9 @@ on:
   push:
     branches: [ main ]
   workflow_dispatch:
+  schedule:
+    # 03:17 Shanghai. Opt in only after approval for automatic production releases.
+    - cron: '17 19 * * *'
 
 permissions:
   contents: read
@@ -18,6 +21,7 @@ concurrency:
 
 jobs:
   build-release:
+    if: github.event_name != 'schedule' || (github.ref == 'refs/heads/main' && vars.KSSMI_DAILY_CATALOG == 'true')
     name: Build and seal release artifact
     runs-on: ubuntu-latest
     outputs:
@@ -130,6 +134,8 @@ jobs:
           php scripts/test-vjt-event-state.php
           php scripts/test-vjt-heartbeat.php
           php scripts/test-vjt-data-quality.php
+          php scripts/test-product-heat.php
+          node --test tests/catalog-rank.test.mjs
           php scripts/test-anon-page-path.php
           php scripts/test-http-security.php
           php scripts/test-access-jwt.php
@@ -149,6 +155,9 @@ jobs:
           npm run validate:lcp
           npm run validate:astro-syntax
           npm run validate:translations
+
+      - name: Read aggregate catalogue ranks
+        run: echo "KSSMI_PRODUCT_HEAT=$(node scripts/catalog-snapshot.mjs)" >> "$GITHUB_ENV"
 
       - name: Build Astro site
         run: npm run build
@@ -283,7 +292,7 @@ jobs:
   release-evidence:
     name: Publish release evidence and final signoff
     needs: [build-release, deploy-production]
-    if: ${{ always() }}
+    if: ${{ always() && needs.build-release.result != 'skipped' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
 

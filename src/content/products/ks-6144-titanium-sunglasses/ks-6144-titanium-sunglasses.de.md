@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Maßgeschneiderte Titan-Sonnenbrillen"
+slug: "ks-6144-titanium-sunglasses"
+itemNo: "KS-6144"
+date: "2026-04-07"
+colors: "Elegant Black & Rose gold & Gradient Blue & Dark green silver"
+materials: "Premium-Titan"
+serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
+moq: "300 Paar/Modell"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Titanium Sunglasses"
+series: "sunglasses, titanium-sunglasses, luxury-eyewear, luxury-titanium-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145mm & Individualisierung"
+frameMaterial: "Premium-Titan-Rahmen und -Bügel"
+lensMaterial: "Widerstandsfähiges Nylon-Glas & Individualisierung"
+designStyle: "Einzigartig, Mode, Stilvoll, Trendig, Luxus, Unisex"
+nosePads: "Einteilige Nasenpads"
+hinge: "2+1 Fassstruktur-Scharniere & Individualisierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-1.webp"
+gallery:
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-2.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-3.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-4.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-5.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-6.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-7.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-8.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-9.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-10.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-11.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-12.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-13.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-14.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-15.webp"
+  - "/media/products/ks-6144-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6144-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Abgerundet-quadratische Titan-Sonnenbrillen nach Maß vom Hersteller | KS-6144"
+seoDescription: "Eckige Titan-Sonnenbrillen mit leichtem, schmalem Rahmen und Bügel, begleitet durch ODM-Entwicklung mit Auswahl an Nylon-Gläsern; 300 Paar/Modell."
+seoKeywords: "Hersteller von Titan-Sonnenbrillen, eckige Titan-Sonnenbrillen nach Maß, Titan-Sonnenbrillen Private Label, Titan-Sonnenbrillen Fabrik OEM, ODM-Fertigung von Titan-Brillen, individuelle eckige Titan-Sonnenbrillen, Hersteller von Titan-Brillen"
+---
+
+## Eigenschaften
+
+- **Material in Luft- und Raumfahrtqualität:** Premium-Titanrahmen und -bügel für ein ultraleichtes Tragegefühl mit hoher Korrosionsbeständigkeit und außergewöhnlicher Langlebigkeit.
+- **Langlebige Hardware:** Stabile 2+1 Fassstruktur-Scharniere für langfristige Laufruhe und zuverlässiges Öffnen/Schließen.
+- **Premium-Optik:** Widerstandsfähige Nylongläser für überlegene Schlagfestigkeit und Klarheit, mit umfassenden Anpassungsmöglichkeiten für Tönungen und Beschichtungen.
+- **Ergonomischer Komfort:** Integrierte einteilige Nasenpads für einen sicheren, bequemen Sitz ohne die Notwendigkeit regelmäßiger Anpassungen.
+- **Individualisierungsvorteil:** Umfassende Logo-Applikationsmethoden, einschließlich Laser, Heißprägung und 3D-Metallaufkleber, zur Stärkung der Markenidentität.
+- **Skalierbare Produktion:** Volle OEM- und ODM-Anpassungsmöglichkeiten mit einer niedrigen MOQ von 300 Stück, zugeschnitten auf Premium-Brillenmarken und Eigenmarken-Distributoren.
+
+## Perfekt Für
+
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Luxusmodehäuser
+- Sport- und Auto-Lifestyle-Marken
+- Boutique-Modemarken
+
+## Übersicht
+
+Titan in Luft- und Raumfahrtqualität definiert die KS-6144 und bietet eine ultraleichte Architektur, die eine hohe Korrosionsbeständigkeit mit einer anspruchsvollen Luxusästhetik verbindet.
+
+Widerstandsfähige Nylongläser und ein 2+1-Fassscharniersystem bilden die technische Grundlage für überlegene optische Klarheit und langfristige mechanische Haltbarkeit.
+
+Mit umfassender OEM/ODM-Individualisierung und einer niedrigen MOQ von 300 Stück befähigt Kssmi Luxuslabels und unabhängige Designer, maßgeschneiderte Titanbrillen mit höchster Fertigungspräzision auf den Markt zu bringen.

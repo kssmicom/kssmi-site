@@ -1,4 +1,5 @@
 ---
+import { sortedCatalog } from '../../../utils/catalogBuild.js';
 import ProductCard from '../../../components/ProductCard.astro';
 import ProductListingPage from '../../../components/pages/ProductListingPage.astro';
 import { getCollection } from 'astro:content';
@@ -11,14 +12,7 @@ export async function getStaticPaths() {
   const languages = LANGUAGES.filter(l => l !== 'en');
   return languages.map((lang) => {
     const langProducts = allProducts.filter((p: any) => getProductLang(p) === lang);
-    const sortedProducts = langProducts.sort((a: any, b: any) => {
-      if (a.data.featured && !b.data.featured) return -1;
-      if (!a.data.featured && b.data.featured) return 1;
-      const dateA = a.data.date ? new Date(a.data.date).getTime() : 0;
-      const dateB = b.data.date ? new Date(b.data.date).getTime() : 0;
-      if (dateA !== dateB) return dateB - dateA;
-      return b.id.localeCompare(a.id);
-    });
+    const sortedProducts = sortedCatalog(langProducts);
     return { params: { lang }, props: { sortedProducts, lang } };
   });
 }

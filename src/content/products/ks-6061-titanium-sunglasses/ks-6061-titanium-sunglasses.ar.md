@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "نظارات شمسية تيتانيوم مخصصة"
+slug: "ks-6061-titanium-sunglasses"
+itemNo: "KS-6061"
+date: "2026-04-07"
+colors: "فضي أسود & فضي سلحفاة & ذهبي أخضر داكن & ذهبي سلحفاة"
+materials: "تيتانيوم فاخر"
+serviceMode: "تصنيع بالتفويض & تصميم وتصنيع"
+moq: "300 زوج/نموذج"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Titanium Sunglasses"
+series: "sunglasses, titanium-sunglasses, luxury-eyewear, luxury-titanium-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145مم & خدمة مخصصة"
+frameMaterial: "إطار وأذرع من التيتانيوم الفاخر"
+lensMaterial: "عدسات نايلون متينة & خدمة مخصصة"
+designStyle: "فريد، عصري، أنيق، رائج، فاخر، للجنسين"
+nosePads: "وسائد أنف قطعة واحدة"
+hinge: "مفصلات بهيكل برميل 2+1 & خدمة مخصصة"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-1.webp"
+gallery:
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-2.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-3.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-4.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-5.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-6.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-7.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-8.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-9.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-10.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-11.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-12.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-13.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-14.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-15.webp"
+  - "/media/products/ks-6061-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6061-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع نظارات شمسية هندسية من التيتانيوم حسب الطلب | KS-6061"
+seoDescription: "نظارات شمسية هندسية من التيتانيوم على إطار نحيف كامل الحافة. يشمل تطوير OEM والعلامة الخاصة تشطيب المعدن واختيار الألوان؛ الحد الأدنى 300 زوج/نموذج."
+seoKeywords: "مصنع نظارات شمسية من التيتانيوم, نظارات شمسية هندسية من التيتانيوم حسب الطلب, مورد نظارات شمسية بعلامة خاصة, مصنع نظارات شمسية OEM ODM, نظارات تيتانيوم بإطار كامل, تطوير نظارات شمسية معدنية حسب الطلب, مورد نظارات شمسية من التيتانيوم"
+---
+
+## الميزات
+- **هيكل تيتانيوم فاخر:** إطار وأذرع من التيتانيوم عالي الجودة يوفر شعوراً بخفة الوزن الفائقة مع نسبة قوة إلى وزن استثنائية ومقاومة للتآكل.
+- **أجزاء معدنية متينة:** مفصلات ثابتة بهيكل برميل 2+1 مصممة لسلاسة التشغيل على المدى الطويل والنزاهة الهيكلية.
+- **بصريات عالية الأداء:** عدسات نايلون متينة توفر وضوحاً ومتانة فائقين مع حماية كاملة من الأشعة فوق البنفسجية وخيارات تخصيص متعددة.
+- **راحة مريحة:** وسائد أنف مدمجة من قطعة واحدة مصممة لملاءمة آمنة ومريحة وجمالية نقية وبسيطة.
+- **لمسة نهائية حرفية:** تصميم مصنوع بدقة متوفر بلوحات ألوان متطورة تشمل الفضي الأسود، والسيلفر تورتوز، والذهبي الأخضر الداكن.
+- **تخصيص قابل للتوسع:** خدمات OEM و ODM شاملة مع تطبيقات شعار واسعة وحد أدنى للطلب منخفض يبلغ 300 قطعة مصممة لعلامات النظارات الفاخرة ودور الأزياء الراقية.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- بيوت أزياء فاخرة
+- علامات رياضية وأسلوب حياة السيارات
+- تجزئة المعفى من الرسوم الجمركية والسفر
+
+## نظرة عامة
+
+تم تصميم طراز KS-6061 للأسواق الراقية التي تتطلب أقصى درجات المتانة وخفة الوزن، وهو يعرض الجمالية الأنيقة للتيتانيوم من الدرجة الممتازة. توفر الإطارات المضادة للحساسية نسبة قوة إلى وزن استثنائية، مما يضمن الراحة طوال اليوم لأكثر المستخدمين تميزاً.
+
+تم تصميم كل إطار بنظام مفصلات برميل 2+1 قوي ووسائد أنف مدمجة من قطعة واحدة لتوفير مزيج سلس من الاستقرار الهيكلي والتصميم البسيط.
+
+توفر Kssmi تصنيع OEM و ODM واسع النطاق لهذا الطراز، مما يدعم التخصيص المكثف للشعارات والمقاسات المخصصة بحد أدنى للطلب يبلغ 300 قطعة فقط لدور الأزياء الفاخرة والمصممين المستقلين.

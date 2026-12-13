@@ -11,7 +11,7 @@ materials:
       - 'Дар металл ё ацетат хуб ба назар мерасад'
       - 'Дар тарҳҳои илҳомбахши ретро маъмул аст'
     slug: 'round-eyewear'
-    image: '/media/products/kso-010-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-kso-010-13.webp'
+    image: '/media/products/ks-6058-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6058-13.webp'
 
   - name: 'Айнакҳои Байзавӣ'
     subtitle: 'Шакли чорчӯбаи мудаввар, ки аз баландии худ каме васеътар аст.'
@@ -20,7 +20,7 @@ materials:
       - 'Ба бисёр шаклҳои рӯй мувофиқат мекунад'
       - 'Аксар вақт дар чорчӯбаҳои хурди металлӣ ё ацетатӣ истифода мешавад'
     slug: 'oval-eyewear'
-    image: '/media/products/kas-501-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-501-13.webp'
+    image: '/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-13.webp'
 
   - name: 'Айнакҳои Мураббаъ'
     subtitle: 'Шакли чорчӯбаи мутаносиб бо контури қавии геометрӣ.'
@@ -29,7 +29,7 @@ materials:
       - 'Бо кунҷҳои тез ё мулоим дастрас аст'
       - 'Барои услубҳои муосир ва классикӣ беҳтарин аст'
     slug: 'square-eyewear'
-    image: '/media/products/kjs-004-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-004-1.webp'
+    image: '/media/products/ks-6153-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6153-1.webp'
 
   - name: 'Айнакҳои Росткунҷа'
     subtitle: 'Шакли чорчӯбаи васеъ ва ҳамвор бо профили бештар соддакардашуда.'
@@ -38,7 +38,7 @@ materials:
       - 'Аксар вақт дар тарҳҳои титанӣ истифода мешавад'
       - 'Барои пӯшидани ҳаррӯзаи тоза мувофиқ аст'
     slug: 'rectangle-eyewear'
-    image: '/media/products/kas-131-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-131-9.webp'
+    image: '/media/products/ks-6054-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6054-9.webp'
 
   - name: 'Айнакҳои Шашгуша'
     subtitle: 'Шакли чорчӯбаи геометрии шашпаҳлӯ бо намуди муосир.'
@@ -47,7 +47,7 @@ materials:
       - 'Хатҳои қавӣ бо хусусияти визуалӣ'
       - 'Дар ацетат ё металл хуб ба назар мерасад'
     slug: 'hexagonal-eyewear'
-    image: '/media/products/kas-125-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-125-1.webp'
+    image: '/media/products/ks-6174-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6174-1.webp'
 
   - name: 'Айнакҳои Ҳаштгуша'
     subtitle: 'Шакли чорчӯбаи геометрии ҳаштпаҳлӯ бо эҳсоси муосири тозашуда.'
@@ -65,7 +65,7 @@ materials:
       - 'Ҷолибияти қавии ретро'
       - 'Дар чорчӯбаҳои оптикӣ ва мӯд маъмул аст'
     slug: 'panto-eyewear'
-    image: '/media/products/kas-310-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-310-5.webp'
+    image: '/media/products/ks-6011-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6011-5.webp'
 
   - name: 'Айнакҳои Чорчӯбаи D'
     subtitle: 'Шакли чорчӯба бо болои ҳамвор ва канори поёнии мудаввар.'
@@ -74,7 +74,7 @@ materials:
       - 'Дар чорчӯбаҳои ғафси ацетатӣ хуб ба назар мерасад'
       - 'Дар маҷмӯаҳои ретро ва муосир маъмул аст'
     slug: 'd-frame-eyewear'
-    image: '/media/products/kas-309-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-309-1.webp'
+    image: '/media/products/ks-6258-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6258-1.webp'
 
   - name: 'Айнакҳои Авиатор'
     subtitle: 'Чорчӯбаи қатрашакл бо пули дугона.'
@@ -83,7 +83,7 @@ materials:
       - 'Фарогирии васеи линзаро пешниҳод мекунад'
       - 'Барои айнаки офтобӣ ва услубҳои оптикӣ мувофиқ аст'
     slug: 'aviator-eyewear'
-    image: '/media/products/kas-344-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-344-1.webp'
+    image: '/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-1.webp'
 
   - name: 'Айнакҳои Трапеция'
     subtitle: 'Шакли чорчӯба бо қисми болоии васеътар ва қисми поёнии тангтар.'
@@ -92,7 +92,7 @@ materials:
       - 'Қавӣ ва пӯшиданаш осон'
       - 'Дар айнакҳои офтобии ацетатӣ маъмул аст'
     slug: 'wayfarer-eyewear'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-9.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-9.webp'
 
   - name: 'Айнакҳои Чашми Гурба'
     subtitle: 'Шакли чорчӯба бо кунҷҳои берунии баландбардошташуда.'
@@ -101,7 +101,7 @@ materials:
       - 'Ба рӯй эффекти визуалии болобардориро илова мекунад'
       - 'Дар маҷмӯаҳои мӯди пешрафта маъмул аст'
     slug: 'cat-eye-eyewear'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-1.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-1.webp'
 
   - name: 'Айнакҳои Шапалак'
     subtitle: 'Шакли чорчӯбаи калонҳаҷм, ки аз пул ба берун васеъ мешавад.'
@@ -110,7 +110,7 @@ materials:
       - 'Фарогирии қавии рӯйро пешниҳод мекунад'
       - 'Дар айнакҳои офтобии занона маъмул аст'
     slug: 'butterfly-eyewear'
-    image: '/media/products/kjs-001-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-001-1.webp'
+    image: '/media/products/ks-6124-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6124-1.webp'
 
   - name: 'Айнакҳои Броулайн'
     subtitle: 'Шакли чорчӯбаи маводи омехта бо ҳошияи болоии қавитар.'
@@ -119,7 +119,7 @@ materials:
       - 'Маводҳои гуногунро муттаҳид мекунад'
       - 'Аксар вақт дар маҷмӯаҳои оптикӣ истифода мешавад'
     slug: 'browline-eyewear'
-    image: '/media/products/kjs-018-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-018-3.webp'
+    image: '/media/products/ks-6066-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6066-3.webp'
 
   - name: 'Айнакҳои Печондашуда'
     subtitle: 'Шакли чорчӯбаи каҷ, ки контури рӯйро пайгирӣ мекунад.'
@@ -128,5 +128,5 @@ materials:
       - 'Фарогирии беҳтари паҳлӯӣ'
       - 'Дар айнакҳои варзишӣ ва функсионалӣ маъмул аст'
     slug: 'wrap-around-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 ---

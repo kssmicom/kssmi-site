@@ -11,7 +11,7 @@ materials:
       - 'Riches couleurs superposées et finition polie'
       - 'Facile à façonner en silhouettes audacieuses'
     slug: 'acetate-eyewear'
-    image: '/media/products/kas-007-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-007-1.webp'
+    image: '/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-1.webp'
 
   - name: 'Lunettes en Titane'
     subtitle: 'Un matériau métallique léger premium avec résistance, résistance à la corrosion et confort.'
@@ -20,7 +20,7 @@ materials:
       - 'Très léger, solide et hypoallergénique'
       - 'Idéal pour les designs minimalistes premium'
     slug: 'titanium-eyewear'
-    image: '/media/products/kts-212-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-212-1.webp'
+    image: '/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-1.webp'
 
   - name: 'Lunettes en Bêta-Titane'
     subtitle: 'Un métal flexible premium avec une excellente récupération de forme et des profils minces.'
@@ -29,7 +29,7 @@ materials:
       - 'Excellente récupération à la flexion'
       - 'Idéal pour les designs minces sans vis'
     slug: 'beta-titanium-eyewear'
-    image: '/media/products/kjs-005-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-005-1.webp'
+    image: '/media/products/ks-6076-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6076-1.webp'
 
   - name: 'Lunettes en Monel / Maillechort'
     subtitle: 'Un matériau métallique classique avec un façonnage stable et un assemblage facile.'
@@ -38,7 +38,7 @@ materials:
       - 'Facile à former et à ajuster'
       - 'Idéal pour les designs d''inspiration vintage'
     slug: 'monel-nickel-silver-eyewear'
-    image: '/media/products/kjs-024-metal-sunglasses/oem-odm-customized-metal-sunglasses-kjs-024-1.webp'
+    image: '/media/products/ks-6170-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6170-1.webp'
 
   - name: 'Lunettes en Fibre de Carbone'
     subtitle: 'Un matériau haute performance avec une structure solide et légère.'
@@ -47,7 +47,7 @@ materials:
       - 'Très léger avec une haute résistance'
       - 'Texture tissée distinctive et attrait moderne'
     slug: 'carbon-fiber-eyewear'
-    image: '/media/products/kss-033-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-033-1.webp'
+    image: '/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-1.webp'
 
   - name: 'Lunettes en Nylon'
     subtitle: 'Un matériau résistant haute performance avec une durabilité aux intempéries.'
@@ -56,7 +56,7 @@ materials:
       - 'Structures résistantes aux fissures et aux contraintes'
       - 'Idéal pour les designs de vêtements de sport'
     slug: 'nylon-eyewear'
-    image: '/media/products/kas-311-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-311-1.webp'
+    image: '/media/products/ks-6183-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6183-1.webp'
 
   - name: 'Lunettes en TR-90'
     subtitle: 'Un matériau à mémoire ultra-léger avec flexibilité et confort tout au long de la journée.'
@@ -65,7 +65,7 @@ materials:
       - 'Flexible avec récupération de forme'
       - 'Confortable pour un port prolongé'
     slug: 'tr90-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 
   - name: 'Lunettes en Polycarbonate (PC)'
     subtitle: 'Un matériau à fort impact conçu pour la durabilité et la production de masse.'
@@ -74,7 +74,7 @@ materials:
       - 'Résistant aux éclats et durable'
       - 'Convient aux programmes en vrac'
     slug: 'polycarbonate-pc-eyewear'
-    image: '/media/products/kas-142-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-142-1.webp'
+    image: '/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-1.webp'
 
   - name: 'Lunettes en Acier Inoxydable'
     subtitle: 'Un métal durable avec des profils minces et une usure fiable.'
@@ -83,7 +83,7 @@ materials:
       - 'Solide et adapté aux formes minces'
       - 'Convient aux designs modernes et épurés'
     slug: 'stainless-steel-eyewear'
-    image: '/media/products/kms-227-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-227-1.webp'
+    image: '/media/products/ks-6093-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6093-1.webp'
 
   - name: 'Lunettes en Métal à Mémoire'
     subtitle: 'Un métal à récupération de forme conçu pour un port quotidien flexible.'
@@ -92,7 +92,7 @@ materials:
       - 'Aide à réduire les dommages dus à l''utilisation quotidienne'
       - 'Ajoute une valeur fonctionnelle aux collections'
     slug: 'memory-metal-eyewear'
-    image: '/media/products/kms-136-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-136-1.webp'
+    image: '/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp'
 
   - name: 'Lunettes en Aluminium'
     subtitle: 'Un métal léger avec une structure rigide et une finition de surface audacieuse.'
@@ -101,7 +101,7 @@ materials:
       - 'Léger, rigide et facile à finir'
       - 'Fonctionne bien avec les couleurs anodisées'
     slug: 'aluminum-eyewear'
-    image: '/media/products/kms-229-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-229-1.webp'
+    image: '/media/products/ks-6277-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6277-1.webp'
 
   - name: 'Lunettes en Bio-Acétate'
     subtitle: "Un matériau à base de plantes avec l'apparence et la sensation de l'acétate."
@@ -110,7 +110,7 @@ materials:
       - 'Biodégradable et à base de plantes'
       - 'Idéal pour les collections axées sur l''ESG'
     slug: 'bio-acetate-eyewear'
-    image: '/media/products/kas-020-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-020-4.webp'
+    image: '/media/products/ks-6200-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6200-4.webp'
 
   - name: 'Lunettes en Bois / Bambou'
     subtitle: 'Un matériau naturel avec une texture de grain et une apparence distinctive.'
@@ -128,7 +128,7 @@ materials:
       - 'Finition naturelle et artisanale'
       - 'Matériau premium hautement distinctif'
     slug: 'buffalo-horn-eyewear'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
 
   - name: 'Lunettes en Injection CP'
     subtitle: 'Un matériau moulé économique pour une production de mode efficace.'
@@ -137,7 +137,7 @@ materials:
       - 'Finition brillante et production efficace'
       - 'Idéal pour les programmes de volumes commerciaux'
     slug: 'injection-cp-eyewear'
-    image: '/media/products/kas-301-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-301-5.webp'
+    image: '/media/products/ks-6026-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6026-5.webp'
 
   - name: 'Lunettes en Ultem (PEI)'
     subtitle: 'Une résine à haute stabilité avec une résistance à la chaleur et une forte rétention de forme.'

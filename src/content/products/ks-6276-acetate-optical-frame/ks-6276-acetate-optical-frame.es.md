@@ -1,0 +1,75 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Montatura Óptica de Acetato Personalizada"
+slug: "ks-6276-acetate-optical-frame"
+itemNo: "KS-6276"
+date: "2026-05-10"
+colors: "Verde oliva sólido, Rosa sólido, Tortuga"
+materials: "Acetato Premium Mazzucchelli, JIMEI, JINYU & Personalización"
+serviceMode: "Fabricación por Cuenta de Terceros & Diseño y Fabricación (Personalización)"
+moq: "300 pares/modelo (100 pares/color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "55-17-145mm & Personalización"
+frameMaterial: "Montura y Varillas de Acetato Premium"
+lensMaterial: "Lentes de Nylon Tenaz & Personalización"
+designStyle: "Retro, Elegante, Clásico, A la moda, Tendencia, Lujo, Unisex"
+nosePads: "Plaquetas Nasales Integradas de Acetato"
+hinge: "Bisagras de Estructura de 3+2 Barriletes & Personalización (5 Barriletes y Bisagras de Resorte)"
+logo: "Impresión Tampográfica, Grabado Láser, Grabado Láser con Esmalte, Estampado en Caliente, Logotipo Metálico, Logo en Relieve, Decoración de Cristal, Adhesivo 3D"
+service: "Fabricación OEM / ODM – Personalización"
+acetateFeature: "Ligero, Duradero y Vibrante"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-1.webp"
+gallery:
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-2.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-3.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-4.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-5.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-6.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-7.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-8.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-9.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-10.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-11.webp"
+  - "/media/products/ks-6276-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6276-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricante OEM de monturas cat-eye de acetato Mazzucchelli | KS-6276"
+seoDescription: "Monturas ópticas ojo de gato anchas de acetato Mazzucchelli con ceja elevada. Adapta la silueta elevada y el color a la marca privada; 300 pares/modelo."
+seoKeywords: "monturas ópticas ojo de gato de acetato, fabricante de gafas de acetato Mazzucchelli, fabricante de monturas ojo de gato a medida, gafas de acetato de marca privada ODM, monturas de acetato oliva y carey, fábrica de gafas ojo de gato, desarrollo de monturas ojo de gato"
+---
+
+## Características
+
+- **Material Premium:** Fabricado con acetato premium Mazzucchelli, JIMEI, JINYU, ofreciendo una estructura ultra ligera pero excepcionalmente duradera con una estética de color vibrante y profunda.
+- **Hardware de Ingeniería:** Bisagras de estructura de 3+2 barriletes de alta fiabilidad que proporcionan un movimiento de las varillas estable y suave, con opciones de bisagras de resorte y de 5 barriletes.
+- **Óptica Tenaz:** Lentes de nylon de alta durabilidad que ofrecen una claridad óptica excepcional y resistencia al impacto con servicios de revestimiento completamente personalizados.
+- **Confort Integrato:** Plaquetas nasales de acetato perfectamente integradas combinadas con una geometría a medida de 55-17-145mm para proporcionar un ajuste equilibrado y sin deslizamientos.
+- **Marca a la Medida:** Amplias opciones de personalización de logotipo para marcas propias, incluyendo grabado láser de precisión, estampado en caliente, relieves e insertos metálicos personalizados.
+- **Producción Escalable:** Soporte de fabricación OEM y ODM completo con una cantidad mínima de pedido baja de 300 unidades por modelo, adaptado para Marcas de Gafas Premium y Diseñadores Independientes de Gafas.
+
+## Perfecto Para
+
+- Marcas de Gafas Premium
+- Diseñadores Independientes de Gafas
+- Distribuidores de Marca Propia
+- Etiquetas de Moda Boutique
+- Cadenas Ópticas de Alta Gamma
+- Venta Duty-Free y Viajes
+
+## Resumen
+
+Al emparejar el acetato Mazzucchelli, JIMEI, JINYU, la montura KS-6276 logra una elegante profundidad de color combinada con una resistencia física duradera. Su silueta unisex retro-clásica, presentada en un rico verde oliva, un rosa suave y el clásico carey (tortuga), añade un punto de anclaje premium a cualquier línea de gafas de alta gama.
+
+La fabricación de precisión garantiza que la geometría de 55-17-145mm trabaje en armonía con las plaquetas nasales de acetato integradas y una bisagra de 3+2 barriletes para ofrecer un movimiento suave y un ajuste equilibrado y sin puntos de presión.
+
+Kssmi apoya plenamente a los diseñadores independientes y a los sellos boutique a través de una versátil personalización OEM/ODM, ofreciendo métodos de marca adaptados y configuraciones de lentes personalizadas a partir de un pedido mínimo de 300 unidades.

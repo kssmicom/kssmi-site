@@ -1,0 +1,85 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Metal Sunglasses"
+slug: "ks-6018-metal-sunglasses"
+itemNo: "KS-6018"
+date: "2026-04-06"
+colors: "Grey & Blue & Brown & Sunrise & Sunset"
+materials: "Premium Metal and Acetate"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "50-20-140mm & Customization"
+frameMaterial: "Premium  Metal Frame and Temple"
+lensMaterial: "AC Lens & Tenacious Nylon Lens & Customization"
+designStyle: "Cool Fashion, Stylish, Trendy, Luxury, Men"
+centerBeam: "Double Bridge Design"
+nosePads: "Premium Solicone Nose Pads"
+hinge: "2+1 Barrel Structure Hinges & Customization"
+electroplating: "Ion Plating"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+acetateFeature: "Lightweight & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-1.webp"
+gallery:
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-2.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-3.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-4.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-5.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-6.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-7.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-8.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-9.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-10.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-11.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-12.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-13.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-14.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-15.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-16.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-17.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-18.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-19.webp"
+  - "/media/products/ks-6018-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6018-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Double-Bridge Square Metal Sunglasses Factory | KS-6018"
+seoDescription: "Double-bridge square metal sunglasses. Adapt the upper bar and temple fit for private label production; MOQ 300 pairs/model."
+seoKeywords: "square double bridge metal sunglasses, custom metal sunglasses manufacturer, double bridge sunglasses OEM, private label metal sunglasses, square metal sunglasses factory, OEM ODM sunglasses development, metal sunglasses supplier"
+---
+
+## Technical Features
+
+- **Premium Metal Build:** High-grade metal frame and temples providing a lightweight yet exceptionally durable structure for luxury eyewear collections.
+- **Structural Double Bridge:** Dual-bridge architecture offering reinforced frame stability and a contemporary, high-fashion design profile.
+- **Durable Hardware:** Stable 2+1 barrel structure hinges engineered for consistent operational smoothness and long-term reliability.
+- **Versatile Lens Technology:** High-clarity nylon or AC lens options available with specialized coatings to meet premium brand standards.
+- **Hypoallergenic Comfort:** Premium silicone nose pads designed to provide a secure, pressure-free fit for extended all-day wear.
+- **Scalable Production:** Full OEM & ODM customization capabilities with a low 300-piece MOQ tailored for Premium Eyewear Brands and Private Label Distributors.
+
+## Perfect For
+
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- High-End Optical Chains
+- Duty-Free & Travel Retail
+
+## Overview
+
+Combining high-grade metal with sleek acetate accents, the KS-6018 reinterprets luxury eyewear through a bold double-bridge architecture.
+
+Engineered for durability, the 2+1 barrel hinges and hypoallergenic silicone nose pads ensure a stable, comfortable fit for high-fashion users.
+
+Supporting extensive private-label customization and a low 300-piece minimum order quantity, this model enables boutique brands to scale their premium sunglasses collections with precision-manufactured ODM solutions.

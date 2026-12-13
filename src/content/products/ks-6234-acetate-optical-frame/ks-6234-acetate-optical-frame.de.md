@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Individuelle Acetat-Brillenfassung"
+slug: "ks-6234-acetate-optical-frame"
+itemNo: "KS-6234"
+date: "2026-05-10"
+colors: "Schwarz & Königsblau & Schildpatt & Olive"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetat & Individualisierung"
+serviceMode: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+moq: "300 Paar/Modell (100 Paar/Farbe)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-19-145mm & Individualisierung"
+frameMaterial: "Premium Acetat Rahmen und Bügel"
+lensMaterial: "Widerstandsfähiges Nylon-Glas & Individualisierung"
+designStyle: "Einzigartig, Klassisch, Retro, Stilvoll, Trendig, Mode, Luxus, Unisex"
+nosePads: "Integrierte Nasenpads"
+hinge: "4+3 Fass-Nietstruktur-Scharniere & Individualisierung (5 Fässer & Federscharniere)"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+acetateFeature: "Leicht & Langlebig & Lebendig"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-1.webp"
+gallery:
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-2.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-3.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-4.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-5.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-6.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-7.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-8.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-9.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-10.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-11.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-12.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-13.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-14.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-15.webp"
+  - "/media/products/ks-6234-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6234-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM-Hersteller rechteckiger Acetatfassungen nach Maß | KS-6234"
+seoDescription: "Rechteckige optische Fassungen aus Mazzucchelli-Acetat mit gerader Brauenlinie. Farbvarianten und Größen für OEM/ODM entwickeln; 300 Paar/Modell."
+seoKeywords: "optische Fassungen aus Mazzucchelli-Acetat, rechteckige Acetat-Brillenfassungen, Hersteller individueller optischer Fassungen, Private-Label-Acetatfassungen ODM, Acetat-Brillenfabrik, OEM-Anbieter rechteckiger Fassungen, Entwicklung rechteckiger Fassungen"
+---
+
+## Eigenschaften
+- **Premium-Material:** Hochwertiger Mazzucchelli, JIMEI, JINYU-Acetatrahmen und -bügel für eine lebendige, leichte und langlebige Ästhetik.
+- **Langlebige Hardware:** Präzisionsgefertigte 4+3 Fass-Nietstruktur-Scharniere, die außergewöhnliche Laufruhe und strukturelle Langlebigkeit gewährleisten.
+- **Premium-Optik:** Widerstandsfähige Nylon-Gläser mit überlegener Stoßfestigkeit und vielseitigen Anpassungsoptionen für spezielle Tönungen und Beschichtungen.
+- **Ergonomischer Komfort:** Nahtlos integrierte Nasenpads, die einen sicheren, hypoallergenen und komfortablen Sitz für längeres Tragen bieten.
+- **Raffinierte Ästhetik:** Leichte und dennoch robuste Acetatkonstruktion, die eine lebendige Farbintensität und strukturelle Integrität bewahrt.
+- **Skalierbare Produktion:** Volle OEM- und ODM-Anpassungsmöglichkeiten mit einer niedrigen Mindestbestellmenge von 300 Stück, maßgeschneidert für Luxusmodehäuser und unabhängige Brillendesigner.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Eigenmarken-Distributoren
+- Luxusmodehäuser
+- Hochwertige Optikketten
+- Konzept- und Multi-Brand-Stores
+
+## Überblick
+
+Das Modell KS-6234 kombiniert hochwertiges Mazzucchelli, JIMEI, JINYU-Acetat und verfügt über ein klassisches, retro-inspiriertes Profil, das für gehobene Optikmärkte entwickelt wurde. Der leichte Rahmen bewahrt eine intensive Farbtiefe und bietet gleichzeitig die für den täglichen Gebrauch erforderliche Widerstandsfähigkeit.
+
+Präzisionsgefertigte 4+3 Fass-Niet-Scharniere und integrierte Nasenpads bieten eine raffinierte Balance zwischen struktureller Langlebigkeit und ergonomischem Komfort.
+
+Mit voller Unterstützung für OEM- und ODM-Anpassungen bei einer Mindestbestellmenge von 300 Stück ermöglicht dieses Modell unabhängigen Designern, maßgeschneiderte Luxuskollektionen mit Leichtigkeit zu skalieren.

@@ -1,0 +1,83 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Asetat Güneş Gözlüğü"
+slug: "ks-6219-acetate-sunglasses"
+itemNo: "KS-6219"
+date: "2026-05-07"
+colors: "Siyah & Şeffaf & Kaplumbağa & Zeytin"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
+serviceMode: "OEM / ODM Üretim – Özelleştirme"
+moq: "300 çift/model (100 çift/renk)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-23-150mm & Özelleştirme"
+frameMaterial: "Premium Asetat Çerçeve ve Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Cesur, Vintage, Moda, Şık, Trend, Unisex"
+nosePads: "Entegre Burun Tamponları"
+hinge: "3+2 Varil Yapılı Menteşeler & Özelleştirme"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+acetateFeature: "Hafif & Dayanıklı & Canlı"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-1.webp"
+gallery:
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-2.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-3.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-4.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-5.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-6.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-7.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-8.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-9.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-10.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-11.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-12.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-13.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-14.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-15.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-16.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-17.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-18.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-19.webp"
+  - "/media/products/ks-6219-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6219-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Özel Yuvarlak Asetat Güneş Gözlüğü OEM/ODM Fabrikası | KS-6219"
+seoDescription: "Kalın çerçeveli ve dış köşeleri yukarı kıvrık yuvarlak Mazzucchelli asetat güneş gözlüğü; özel etiket için naylon lens renklendirme, 300 çift/model."
+seoKeywords: "Mazzucchelli asetat güneş gözlüğü üreticisi, yuvarlak asetat güneş gözlüğü OEM, yuvarlak asetat güneş gözlüğü özel etiket, özel tonda renklendirilmiş naylon lensli güneş gözlüğü, OEM güneş gözlüğü fabrikası, kalın çerçeveli asetat gözlük tedarikçisi, özel asetat güneş gözlüğü üreticisi"
+---
+
+## Özellikler
+
+- **Premium Malzeme:** Dünyaca ünlü Mazzucchelli, JIMEI, JINYU asetattan üretilmiştir, olağanüstü dayanıklılık ve derin, canlı renk derinliği sunar.
+- **Sağlam Donanım:** Uzun süreli operasyonel pürüzsüzlük ve yapısal kararlılık için hassas bir şekilde tasarlanmış 3+2 varil menteşelerle donatılmıştır.
+- **Yüksek Etkili Optikler:** Üstün netlik ve darbe direnci sağlayan dayanıklı naylon lenslere sahiptir ve kapsamlı özel kaplama seçenekleri mevcuttur.
+- **Kusursuz Konfor:** Şık ve minimalist bir estetik sunarken sağlam ve rahat bir oturuş sağlayan entegre burun tamponları ile tasarlanmıştır.
+- **Çok Yönlü Uyum:** Uzmanlıkla dengelenmiş 49-23-150 mm oranları ve çeşitli küresel pazarlara uygun cesur unisex tasarım stili.
+- **Ölçeklenebilir Üretim:** Lüks Moda Evleri ve Bağımsız Gözlük Tasarımcıları için özel olarak tasarlanmış, 300 adetlik düşük MOQ ile kapsamlı OEM ve ODM hizmetleri.
+
+## İçin Mükemmel
+
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Lüks Moda Evleri
+- Butik Moda Markaları
+- Concept ve Çoklu Marka Mağazaları
+
+## Genel Bakış
+
+Dünyaca ünlü Mazzucchelli, JIMEI, JINYU asetattan üretilen KS-6219, çağdaş moda trendleriyle yankılanan cesur, vintage esintili bir estetiği bünyesinde barındırır. Malzemenin derin, canlı renk derinliği ve yüksek şeffaflıktaki bitişleri, premium gözlük koleksiyonları için sofistike bir temel sağlar.
+
+Entegre burun tamponları ve hassas bir şekilde tasarlanmış 3+2 varil menteşeler, sağlam performansı hafif bir unisex silüetle dengeleyerek kusursuz bir uyum ve kalıcı yapısal kararlılık sağlar.
+
+Esnek 300 adetlik MOQ ile tam OEM ve ODM hizmetleri aracılığıyla sunulan bu model, ısmarlama markalama ve özel lens kaplamaları için geniş bir kapsam sunarak lüks moda evlerini ve butik markaları özel marka tekliflerini ölçeklendirmeleri için güçlendirir.

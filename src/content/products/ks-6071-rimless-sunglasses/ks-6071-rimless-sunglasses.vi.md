@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát không gọng tùy chỉnh"
+slug: "ks-6071-rimless-sunglasses"
+itemNo: "KS-6071"
+date: "2026-04-06"
+colors: "Xanh lá gradient & Tím gradient & Nâu gradient & Xám gradient"
+materials: "Kim loại cao cấp & Chất liệu tùy chỉnh"
+serviceMode: "Sản xuất OEM & Thiết kế sản xuất ODM ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Rimless Sunglasses"
+series: "sunglasses, rimless-sunglasses, rimless-eyewear"
+
+# ─────────────────────────────────────────────────────
+size: "56-19-140mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính kim loại cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Thời trang, Phong cách, Xu hướng, Xa xỉ, Unisex"
+nosePads: "Đệm mũi Silicone"
+hinge: "Bản lề cấu trúc lò xo & Tùy chỉnh theo yêu cầu"
+electroplating: "Mạ Ion"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-1.webp"
+gallery:
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-2.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-3.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-4.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-5.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-6.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-7.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-8.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-9.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-10.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-11.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-12.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-13.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-14.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-15.webp"
+  - "/media/products/ks-6071-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6071-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát kim loại không gọng OEM/ODM theo yêu cầu | KS-6071"
+seoDescription: "Kính mát không gọng chữ nhật mềm bằng kim loại cao cấp với tròng nylon, sản xuất theo ODM nhãn riêng với tròng chuyển sắc riêng, tối thiểu 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát không gọng kim loại, kính mát kim loại đặt riêng OEM, nhà sản xuất kính mát nhãn riêng, nhà cung cấp ODM kính không gọng, nhà sản xuất kính mát tròng nylon, phát triển tròng chuyển sắc, xưởng kính mát đặt riêng"
+---
+
+## Đặc điểm
+
+- **Thiết kế không gọng:** Cấu trúc không gọng kiểu dáng đẹp, tối giản mang lại tính thẩm mỹ nhẹ nhàng với tầm nhìn cao cấp, không bị cản trở.
+- **Gọng kim loại cao cấp:** Càng kính và các thành phần kim loại cao cấp được chế tạo để có độ bền vượt trội và lớp hoàn thiện cao cấp, tinh tế.
+- **Phần cứng chính xác:** Bản lề cấu trúc lò xo ổn định được thiết kế để vận hành trơn tru nhất quán và mang lại cảm giác vừa vặn an toàn, linh hoạt cho mọi người dùng.
+- **Quang học hiệu suất cao:** Tròng kính nylon bền bỉ cung cấp khả năng chống va đập vượt trội và độ rõ nét quang học cấp độ chuyên nghiệp cho thị trường toàn cầu.
+- **Thoải mái cả ngày:** Đệm mũi silicone không gây dị ứng được thiết kế để mang lại cảm giác vừa vặn ổn định, không gây áp lực trong quá trình sử dụng chức năng kéo dài.
+- **Tùy chỉnh sẵn sàng xuất khẩu:** Khả năng OEM & ODM toàn diện với các tùy chọn logo linh hoạt và MOQ có thể mở rộng là 300 chiếc cho các nhà bán sỉ.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhà thời trang xa xỉ
+- Tập đoàn cửa hàng bách hóa
+- Bán lẻ miễn thuế và du lịch
+
+## Tổng quan
+
+Sự chính xác kết hợp với chủ nghĩa tối giản trong thiết kế không gọng này, nơi càng kính kim loại cao cấp mang lại kiểu dáng tinh tế, nhẹ nhàng cho các bộ sưu tập kính mắt xa xỉ.
+
+Bản lề lò xo tích hợp đảm bảo tính linh hoạt và độ bền nhất quán, trong khi tròng kính nylon chống va đập mang lại độ trong suốt quang học cấp độ chuyên nghiệp trong nhiều điều kiện ánh sáng khác nhau.
+
+Kssmi tạo điều kiện tích hợp thương hiệu hoàn toàn thông qua các dải màu gradient tròng kính linh hoạt và lớp hoàn thiện phần cứng theo yêu cầu, hỗ trợ các nhà thiết kế độc lập với số lượng đặt hàng tối thiểu có thể mở rộng là 300 chiếc.

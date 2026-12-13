@@ -1,0 +1,68 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kacamata Hitam Serat Karbon Kustom"
+slug: "ks-6072-carbon-fiber-sunglasses"
+itemNo: "KS-6072"
+date: "2026-04-05"
+colors: "Warna Serat Karbon Asli (Ireng Mat, Ireng Gilap, Anyaman Warna, Karbon Tempa)"
+materials: "Serat Karbon Premium"
+serviceMode: "OEM & ODM ( Kustomisasi )"
+moq: "200 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & Kustomisasi"
+frameMaterial: "Bingkai lan Gagang Serat Karbon Premium"
+lensMaterial: "Lensa Nilon Kuat & Kustomisasi"
+designStyle: "Klasik, Fesyen, Gaya, Tren, Mewah, Unisex"
+nosePads: "Bantalan Irung Silikon"
+hinge: "Engsel Struktur Tong 2+1 & Kustomisasi"
+logo: "Cetak, Laser, Laser Karang Lengo, Cap Panas, Logo Logam, Timbulan, Kristal, Stiker"
+service: "Produksi Kontrak / Desain lan Produksi – Kustomisasi"
+carbonFiberFeature: "Entheng & Rasio Kekuatan-marang-Bobot Dhuwur & Fleksibilitas & Kekuatan & Hypoallergenic & Tekstur Unik"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-1.webp"
+gallery:
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-2.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-3.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-4.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-5.webp"
+  - "/media/products/ks-6072-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6072-6.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM Produsen kacamata hitam bunder serat karbon khusus kustom | KS-6072"
+seoDescription: "Kacamata hitam bunder saka serat karbon kanthi anyaman karbon alus lan lensa nilon; gawa finishing tempa utawa matte menyang produksi ODM. Pesenan wiwit 200 pasang/model."
+seoKeywords: "kacamata hitam bunder serat karbon, produsen kacamata hitam bunder khusus, kacamata hitam anyaman karbon alus, kacamata hitam karbon tempa OEM, kacamata hitam bunder label pribadi, pangembangan kacamata hitam serat karbon OEM ODM, panyedhiya kacamata hitam serat karbon entheng"
+---
+
+## Fitur
+
+- **Bahan Kelas Aeroangkasa:** Bingkai lan gagang serat karbon premium sing nyedhiyakake rasa ultra-entheng kanthi rasio kekuatan-marang-bobot sing ekstrem.
+- **Hardware Awet:** Engsel struktur tong 2+1 sing stabil dirancang kanggo kelancaran operasional lan linuwih jangka panjang.
+- **Optik Premium:** Lensa nilon kuwat kanthi resistensi dampak sing unggul kanthi kustomisasi ekstensif kanggo warna lan lapisan.
+- **Kenyamanan & Keamanan:** Bantalan irung silikon hypoallergenic sing dirancang kanggo nyedhiyakake pas sing aman lan nyaman kanggo dienggo sedina muput.
+- **Tekstur Unik:** Pola anyaman serat karbon sing khas kasedhiya ing finishing ireng mat, gilap, utawa tempa kanggo estetika mewah sing mewah.
+- **Kustomisasi Skalabel:** Layanan OEM & ODM lengkap kalebu macem-macem teknik aplikasi logo lan MOQ rendah 200 pcs.
+
+## Cocok kanggo
+- Merek Kacamata Premium
+- Penzel Kacamata Independen
+- Label Busuk Fashion
+- Rumah Mode Mewah
+- Merek Gaya Hidup Olahraga & Otomotif
+- Group Store Departemen
+
+## Ringkesan
+
+Digawe saka serat karbon kelas aeroangkasa, KS-6072 nggawa estetika sing canggih lan kekuatan dhuwur kanggo koleksi kacamata modern. Pola anyaman sing khas lan arsitektur ultra-entheng nyedhiyakake pengalaman tutul premium sing cocog karo standar pasar mewah.
+
+Engsel tong 2+1 sing presisi lan lensa nilon tahan banting njamin umur dawa struktur lan kejelasan optik kanggo panggunaan kinerja dhuwur.
+
+Kita nyedhiyakake dhukungan ODM lan OEM sing lengkap—saka tekstur tempa kustom nganti macem-macem aplikasi logo—kanthi pesenan minimal 200 unit kanggo mbantu merek premium ngembangake portofolio kacamata eksklusif.

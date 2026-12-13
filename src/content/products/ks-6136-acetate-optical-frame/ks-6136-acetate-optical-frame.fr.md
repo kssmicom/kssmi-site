@@ -1,0 +1,75 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Monture Optique en Acétate Personnalisée"
+slug: "ks-6136-acetate-optical-frame"
+itemNo: "KS-6136"
+date: "2026-05-10"
+colors: "Écaille avec Bordeaux, Kaki, Olive Solide"
+materials: "Acétate Mazzucchelli, JIMEI, JINYU Premium & Personnalisation"
+serviceMode: "Fabrication sous Contrat & Conception et Fabrication (Personnalisation)"
+moq: "300 paires/modèle (100 paires/Couleur)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "49-21-140mm & Personnalisation"
+frameMaterial: "Monture et Branches en Acétate Premium"
+lensMaterial: "Verres en Nylon Tenaces et Personnalisation"
+designStyle: "Élégant, Tendance, Mode, Unique, Classique, Rétro, Luxe, Unisex"
+nosePads: "Plaquettes de Nez Intégrées"
+hinge: "Charnières à Structure de Rivet à 3+2 Barillets et Personnalisation (5 Barillets et Charnière à Ressort)"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+acetateFeature: "Léger, Durable et Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-1.webp"
+gallery:
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-2.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-3.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-4.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-5.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-6.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-7.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-8.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-9.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-10.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-11.webp"
+  - "/media/products/ks-6136-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6136-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricant montures carrées épaisses acétate marque privée | KS-6136"
+seoDescription: "Montures carrées épaisses en acétate Mazzucchelli, cercles écaille et branches bordeaux. Adaptez les associations de couleurs et les mesures ; 300 paires/modèle."
+seoKeywords: "fabricant de montures optiques en acétate Mazzucchelli, montures en acétate carrées épaisses personnalisées, montures optiques en acétate épais OEM, montures de vue en marque privée ODM, fournisseur de montures de vue en acétate écaille, usine de dimensions de monture en acétate personnalisées, développement de lunettes carrées épaisses"
+---
+
+## Caractéristiques
+
+- **Construction en Acétate Premium :** Fabriqué à partir d'acétate Mazzucchelli, JIMEI, JINYU de haute qualité, offrant une monture légère et durable avec un attrait esthétique vibrant.
+- **Conception de Matériel Robuste :** Conçu avec une structure de charnière à rivet stable à 3+2 barillets, offrant une fluidité opérationnelle fiable avec des options de mécanismes à ressort personnalisés.
+- **Optique Tenace :** Équipé de verres en nylon à haute résistance qui offrent une excellente durabilité ainsi que des possibilités complètes de personnalisation.
+- **Confort Intégré :** Comprend des plaquettes de nez parfaitement intégrées pour assurer un ajustement sûr et équilibré, adapté à un port quotidien continu.
+- **Applications de Marque Polyvalentes :** Prend en charge de vastes options de personnalisation de logo, y compris le laser de précision, le marquage à chaud et les détails métalliques pour élever l'identité de l'entreprise.
+- **Production Évolutive :** Fournit des services complets de fabrication OEM et ODM avec une quantité minimale de commande de 300 pièces, conçus pour les Marques de Lunettes Premium et les Designers de Lunettes Indépendants.
+
+## Parfait Pour
+
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Distributeurs de Marque de Distributeur
+- Maisons de Mode de Luxe
+- Magasins de Concept et Multi-Marques
+- Chaînes Optiques Haut de Gamme
+
+## Aperçu
+
+Conçu autour de l'éclat et de la durabilité exceptionnels de l'acétate Mazzucchelli, JIMEI, JINYU, le KS-6136 offre une structure de base pour des collections de lunettes sophistiquées.
+
+Le matériel de précision, doté d'une structure de charnière à rivet stable à 3+2 barillets et de plaquettes de nez parfaitement intégrées, offre une fluidité opérationnelle constante et un confort fiable tout au long de la journée.
+
+Avec une quantité minimale de commande flexible de 300 pièces et un support complet de fabrication OEM/ODM, cette plateforme dote les designers indépendants et les maisons de mode de luxe de l'agilité nécessaire pour faire évoluer des portefeuilles de produits exclusifs.

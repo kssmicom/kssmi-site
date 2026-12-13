@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムアセテート光学フレーム"
+slug: "ks-6146-acetate-optical-frame"
+itemNo: "KS-6146"
+date: "2026-05-10"
+colors: "ブラック & クリア & トータスシェル & ストライプ"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
+moq: "300 本/モデル (100本/カラー)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-22-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレームおよびテンプル"
+lensMaterial: "高靭性ナイロンレンズ & カスタマイズ対応"
+designStyle: "クラシック, スタイリッシュ, ファッション, トレンディ, ラグジュアリー, ユニセックス"
+nosePads: "ノーズパッド一体型"
+hinge: "4+3 バレルリベット構造ヒンジ & カスタマイズ対応 (5バレル & スプリングヒンジ)"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-1.webp"
+gallery:
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-2.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-3.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-4.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-5.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-6.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-7.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-8.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-9.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-10.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-11.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-12.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-13.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-14.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-15.webp"
+  - "/media/products/ks-6146-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6146-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "丸型アセテート光学フレームOEMメーカー | KS-6146"
+seoDescription: "細身のリムを持つ、小さな丸型光学フレーム。マツケリ（Mazzucchelli）のべっ甲調アセテートを使用しています。プライベートブランド向けに配色と寸法を調整できます。300本/モデル。"
+seoKeywords: "丸型アセテート光学フレーム, 特注眼鏡メーカー, OEM ODM光学フレーム, プライベートブランドアセテート眼鏡, マツケリアセテートフレーム, 小さな丸型眼鏡フレーム, 特注アセテートフレームメーカー"
+---
+
+## 特徴
+
+- **プレミアム素材:** 世界的に有名なMazzucchelli, JIMEI, JINYU社社のアセテートを採用し、鮮やかな色彩の深みと卓越した耐久性を実現しています。
+- **強化ハードウェア:** 高精度な4+3バレルリベット構造ヒンジを採用。優れた安定性とスムーズな開閉動作を保証します。
+- **優れた光学性能:** 市場の多様なニーズに応えるため、広範なカスタム染色やコーティングオプションに対応した高靭性ナイロンレンズを装備。
+- **エルゴノミクスデザイン:** 一体型のノーズパッドと手作業で磨き上げられたアセテートテンプルにより、一日中快適で圧迫感のないフィット感を提供します。
+- **カスタムブランディング:** レーザー、メタル、エンボスなど多彩なロゴ適用技術により、独自性のある一貫したブランドアイデンティティを構築可能です。
+- **柔軟な生産体制:** 高級アイウェアブランドやラグジュアリーファッションハウス向けに設計された、300個からの柔軟なMOQによる完全なOEM/ODMカスタマイズ機能を備えています。
+
+## 最適
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- ブティックファッションブランド
+- コンセプトストア・マルチブランド店
+
+## 概要
+
+Mazzucchelli, JIMEI, JINYU 社のアセテートは、KS-6146に世界的なファッションの厳しい基準を満たす色彩の深みと耐久性を提供します。
+
+各フレームは高精度な4+3バレルリベットヒンジシステムによって固定されており、伝統的な職人技とプレミアムな日常使用に求められる信頼性の高いパフォーマンスを両立させています。
+
+柔軟なOEM/ODM製造と300個の最小注文数量により、ラグジュアリーブランドやプライベートディストリビューターは、広範なカスタムロゴや素材オプションを通じてオーダーメイドのブランドビジョンを実現できます。

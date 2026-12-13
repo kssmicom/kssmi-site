@@ -1,0 +1,73 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Bingkai Optik Logam Tersuai"
+slug: "ks-6001-metal-optical-frames"
+itemNo: "KS-6001"
+date: "2026-04-06"
+colors: "Carbon-Ebony & White-Oak & Sapele & Ebony"
+materials: "Logam Premium"
+serviceMode: "OEM (Pengilangan Kontrak) & ODM (Pengilangan Reka Bentuk) ( Penyesuaian )"
+moq: "300 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Metal Optical Frames"
+series: "optical-frames, fashion-eyewear, metal-optical-frames, fashion-metal-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "46-22-145mm & Penyesuaian"
+frameMaterial: "Bingkai dan Gagang Logam Premium"
+lensMaterial: "Kanta Nilon Tahan Lasak & Penyesuaian"
+designStyle: "Unik, Fesyen, Bergaya, Trendi, Mewah, Unisex"
+nosePads: "Alas Hidung Logam"
+hinge: "Engsel Spring & Penyesuaian"
+electroplating: "Penyaduran Ion"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-1.webp"
+gallery:
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-2.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-3.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-4.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-5.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-6.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-7.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-8.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-9.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-10.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-11.webp"
+  - "/media/products/ks-6001-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6001-12.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pengilang Bingkai Optik Logam Bulat Tersuai | KS-6001"
+seoDescription: "Bingkai optik bulat dengan tangkai logam nipis, dihasilkan di bawah label peribadi dengan penyesuaian saiz dan padanan; minimum 300 pasang/model."
+seoKeywords: "pengilang bingkai optik bulat, bingkai optik bulat OEM tersuai, bingkai cermin mata label peribadi, kilang bingkai optik logam, pembekal bingkai cermin mata bulat, pembangunan bingkai optik ODM, pengilang bingkai tersuai"
+---
+
+## Ciri-ciri Utama
+- **Bahan Premium:** Bingkai dan gagang logam gred tinggi yang menawarkan estetika canggih dengan integriti struktur jangka panjang.
+- **Perkakasan Fleksibel:** Engsel struktur spring bersepadu yang direka untuk kesesuaian tepat dan kelancaran operasi yang berterusan.
+- **Optik Termaju:** Kanta nilon tahan lasak yang menawarkan kejelasan unggul dan rintangan hentaman dengan sokongan penyesuaian penuh.
+- **Reka Bentuk Ergonomik:** Alas hidung logam bersepadu yang direka untuk kedudukan stabil dan keselesaan pemakai yang dipertingkatkan.
+- **Kesesuaian Tersuai:** Dimensi standard 46-22-145mm dengan penyesuaian dimensi penuh untuk memenuhi keperluan jenama tertentu.
+- **Pengeluaran Boleh Skala:** Keupayaan OEM & ODM penuh dengan MOQ 300 unit yang fleksibel, dioptimumkan untuk Jenama Cermin Mata Premium dan Pereka Cermin Mata Berkesan.
+
+## Sesuai Untuk
+- Merek Kacamata Premium
+- Pereka Kacamata Berkesan
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Rantai Optik Bergengsi
+- Label Fesyen Boutique
+
+## Gambaran Keseluruhan
+
+Ketahanan struktur yang seimbang dan estetika yang canggih mentakrifkan KS-6001, sebuah model yang direka dengan teliti daripada logam premium untuk jenama global yang mementingkan kualiti.
+
+Setiap bingkai menggabungkan engsel spring kejuruteraan jitu dan alas hidung logam bersepadu, memastikan kelancaran operasi yang berterusan serta kesesuaian yang stabil dan ergonomik.
+
+Menawarkan skop pengilangan OEM/ODM penuh dengan minimum 300 unit yang rendah, siri serba boleh ini membolehkan rumah fesyen mewah dan label bebas untuk mengembangkan koleksi cermin mata bespoke dengan autonomi reka bentuk yang lengkap.

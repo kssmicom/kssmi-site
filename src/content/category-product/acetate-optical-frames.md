@@ -34,7 +34,7 @@ seoTitle:
   zh: "定制板材光学眼镜架 OEM/ODM 工厂｜300付起订｜可米"
   hi: "कस्टम एसीटेट ऑप्टिकल फ्रेम्स OEM/ODM | 300 MOQ | Kssmi"
   vi: "Gọng kính Acetate OEM/ODM | MOQ 300 cặp | Kssmi"
-  jv: "Bingkai Optik Asetat OEM/ODM | MOQ 300 Pasang | Kssmi"
+  jv: "Bingkai Kacamata Asetat OEM/ODM wiwit 300 Pasang | Kssmi"
   ms: "Bingkai Optik Asetat OEM/ODM | MOQ 300 Pasang | Kssmi"
   tg: "Чорчӯбаи оптикии асетат OEM/ODM | MOQ 300 | Kssmi"
 seoDescription:

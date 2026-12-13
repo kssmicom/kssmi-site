@@ -1,0 +1,63 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Occhiali da Sole in Metallo Personalizzati"
+slug: "ks-6142-metal-sunglasses"
+itemNo: "KS-6142"
+date: "2026-04-06"
+colors: "Canna di Fucile Lucido con Nero, Oro Rosa Lucido con Tartaruga, Oro Chiaro Lucido con montatura Oliva"
+materials: "Metallo Premium"
+serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) (Personalizzazione)"
+moq: "300 paia/modello"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "54-20-135mm & Personalizzazione"
+frameMaterial: "Montatura e Aste in Metallo Premium"
+lensMaterial: "Lenti in Nylon Tenace & Personalizzazione"
+designStyle: "Classico, Lineare, Moda, Di Tendenza, Elegante, Lusso, Unisex"
+nosePads: "Naselli in Silicone Trasparente"
+hinge: "Cerniere con Struttura a Barilotto 2+1 & Personalizzazione"
+electroplating: "Placcatura Ionica"
+logo: "Stampa Tampografica, Incisione Laser, Incisione Laser con Smalto, Stampa a Caldo, Logo in Metallo, Logo a Rilievo, Decorazione in Cristallo, Logo 3D Adesivo"
+service: "Produzione OEM / ODM – Personalizzazione"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6142-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6142-1.webp"
+gallery: []
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabbrica di OEM occhiali da sole ovali sottili in metallo private label | KS-6142"
+seoDescription: "Occhiali da sole ovali sottili in gunmetal lucido, oro rosa o oro chiaro. Scegli il tono lenti e il colore per la tua linea a marchio proprio; 300 paia/modello."
+seoKeywords: "occhiali da sole ovali sottili in metallo, produttore di occhiali da sole in metallo su misura, fabbrica di occhiali da sole a marchio proprio, occhiali da sole in metallo oro rosa OEM, fornitore di occhiali da sole OEM ODM, sviluppo occhiali in metallo, produttore di occhiali da sole in metallo lucido"
+---
+
+## Caratteristiche
+
+- **Materiale Premium:** Montatura e aste in metallo di alta qualità, potenziate da una placcatura ionica avanzata per una resistenza duratura alla corrosione e una finitura raffinata.
+- **Hardware Durevole:** Cerniere stabili con struttura a barilotto 2+1 progettate per una scorrevolezza operativa a lungo termine.
+- **Ottica Premium:** Lenti in nylon tenace che offrono un'eccezionale resistenza agli urti e una nitidezza ottica superba con opzioni di lenti personalizzabili.
+- **Comfort Tutto il Giorno:** Naselli in silicone trasparente progettati per distribuire uniformemente la pressione per una vestibilità leggera e antiscivolo.
+- **Personalizzazione del Marchio:** Ampie opzioni di applicazione del logo, tra cui incisione laser di precisione, stampa tampografica e stampa a caldo, per un branding flessibile.
+- **Produzione Scalabile:** Servizi completi di personalizzazione OEM e ODM con una quantità minima d'ordine ridotta di 300 pezzi, ideale per marchi di occhiali premium e boutique di moda.
+
+## Perfetto Per
+- Marche di Occhiali Premium
+- Designer di Occhiali Indipendenti
+- Distributori Private Label
+- Catene Ottiche di Alto Livello
+- Case di Moda Lusso
+- Vendita Duty-Free e Viaggi
+
+## Panoramica
+
+La finitura avanzata con placcatura ionica conferisce al KS-6142 la sua caratteristica lucentezza metallica premium, offrendo un'eccezionale resistenza alla corrosione e una sensazione di lusso e raffinatezza. Questa montatura in metallo di alta gamma dal design lineare è progettata per arricchire i portafogli di fascia alta con il suo raffinato fascino di moda unisex.
+
+Progettata con naselli in silicone trasparente e un affidabile sistema di cerniere a barilotto 2+1, garantisce una distribuzione equilibrata del peso insieme a una costante affidabilità meccanica a lungo termine.
+
+Kssmi offre ampie opzioni di branding su misura, configurazioni di lenti in nylon personalizzabili e adattamenti della montatura con un basso ordine minimo di 300 pezzi, consentendo ai designer di occhiali indipendenti e alle case di moda di lusso di creare collezioni personalizzate senza alcun sforzo.

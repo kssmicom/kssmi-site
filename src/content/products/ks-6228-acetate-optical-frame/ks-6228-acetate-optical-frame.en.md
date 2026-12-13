@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Acetate Optical Frame"
+slug: "ks-6228-acetate-optical-frame"
+itemNo: "KS-6228"
+date: "2026-05-10"
+colors: "Black & Havana & Red & Translucent-Grey & Brown-Stripe & Neon-Green"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Acetate & Customization"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model (100 Pair/Color)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "50-21-145mm & Customization"
+frameMaterial: "Premium Acetate Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Unique, Classic, Retro, Stylish, Trendy, Fashion, Luxury, Unisex"
+nosePads: "Integrated Nose Pads"
+hinge: "4+3 Barrel Rivet Structure Hinges & Customization (5 Barrels & Spring Hinges)"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM Customization"
+acetateFeature: "Lightweight & Durable & Vibrant"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-1.webp"
+gallery:
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-2.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-3.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-4.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-5.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-6.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-7.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-8.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-9.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-10.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-11.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-12.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-13.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-14.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-15.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-16.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-17.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-18.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-19.webp"
+  - "/media/products/ks-6228-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6228-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Mazzucchelli Round Acetate Optical Frames OEM Factory | KS-6228"
+seoDescription: "Slim round acetate optical frames in Mazzucchelli, JIMEI or JINYU acetate; rework the colour palette and frame dimensions under OEM/ODM at 300 pairs/model."
+seoKeywords: "Mazzucchelli acetate optical frames, round acetate frames manufacturer, custom round acetate eyeglass frames, private label round optical frames, slim acetate eyewear OEM factory, round acetate frames supplier, custom acetate colour palette"
+---
+
+## Technical Features
+
+- **Premium Materials:** High-grade Mazzucchelli, JIMEI, JINYU acetate construction offering exceptional structural integrity and a vibrant, high-gloss aesthetic.
+- **Engineered Hardware:** Robust 4+3 barrel rivet hinge architecture precision-crafted for long-term operational stability and smoothness.
+- **Optical Excellence:** Tenacious nylon lenses providing superior impact resistance and clarity, with versatile customization for various lens treatments.
+- **Ergonomic Comfort:** Seamlessly integrated nose pads and an optimized frame weight for a secure and comfortable fit during all-day wear.
+- **Versatile Customization:** Wide array of logo techniques and color palettes allowing for unique brand differentiation and market-specific styling.
+- **Scalable Production:** Full OEM & ODM manufacturing capabilities with a strategic MOQ of 300 pieces tailored for Independent Eyewear Designers and Boutique Fashion Labels.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Boutique Fashion Labels
+- Luxury Fashion Houses
+- Concept & Multi-Brand Stores
+
+## Overview
+
+Crafting a balance between heritage aesthetics and modern durability, the KS-6228 utilizes a premium blend of Mazzucchelli, JIMEI, JINYU acetate to deliver a high-gloss, structurally superior finish.
+
+The precision-engineered 4+3 barrel rivet hinges ensure seamless operational stability, while the integrated nose pads provide an ergonomic fit optimized for all-day comfort.
+
+With a versatile 300-piece minimum order quantity and comprehensive OEM/ODM support, this model empowers independent eyewear designers and luxury fashion houses to bring bespoke, market-ready collections to life.

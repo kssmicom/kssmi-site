@@ -11,7 +11,7 @@ materials:
       - 'Güçlü görsel etki'
       - 'Kalın asetat çerçeveler için uygun'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: 'Şeffaf / Kristal'
     subtitle: 'Yüksek ışık geçirgenliğine sahip şeffaf veya hafif renkli bir renk.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'İç donanımı gösterir'
       - 'Minimalist çerçeve tasarımları için ideal'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: 'Sütlü / Opal'
     subtitle: 'Yumuşak, bulutlu bir etkiye sahip yarı saydam bir renk.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Yumuşak pastel görünüm'
       - 'Kadınsı ve genç stiller için uygun'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: 'Neon / Floresan'
     subtitle: 'Yüksek doygunluğa sahip ultra parlak bir renk.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Enerjik ve modern'
       - 'Spor ve genç koleksiyonlar için uygun'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: 'Kaplumbağa Kabuğu / Havana'
     subtitle: 'Kahverengi, siyah ve amber tonlarının klasik benekli karışımı.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Sıcak ve zamansız'
       - 'Klasik ve vintage stiller için ideal'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: 'Çizgili / Damarlı'
     subtitle: 'Malzeme boyunca uzanan görünür şeritlere sahip doğrusal renk deseni.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Yapılandırılmış ve grafiksel'
       - 'İş ve mimari stiller için uygun'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: 'Boynuz / Ahşap / Mermer'
     subtitle: 'Boynuz, ahşap veya taşı taklit eden doğadan ilham alan doku.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Premium ve el işçiliği'
       - 'Lüks ve eko-ilhamlı çerçeveler için uygun'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: 'Parıltılı / Simli'
     subtitle: 'Malzemeye gömülü yansıtıcı pullar veya folyo ile kaplama.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Dekoratif ve cesur'
       - 'Gösterişli moda çerçeveler için uygun'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: 'Degrade / Geçişli'
     subtitle: 'Koyudan açığa doğru pürüzsüz bir renk geçişi.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Daha hafif görsel his'
       - 'Günlük kullanım ve büyük çerçeveler için uygun'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: 'Çift Renkli / İki Tonlu'
     subtitle: 'İki zıt renk arasında belirgin bir ayrım.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Cesur ve grafiksel'
       - 'Retro ve sokak giyimi stilleri için uygun'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: 'Lamine'
     subtitle: 'Farklı renkleri birbirine bağlayan katmanlı asetat işlemi.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Güçlü marka rengi kontrolü'
       - 'Premium OEM çerçeveler için ideal'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: 'Renk Bloklama'
     subtitle: 'Ayrı renkli parçalardan yapılmış bir çerçeve.'
     points:
@@ -99,7 +99,7 @@ materials:
       - 'Esnek renk karışımı'
       - 'Gençlik ve modüler seriler için uygun'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: 'Parlak ve Mat'
     subtitle: 'Yansımayı ve dokunuşu değiştiren bir yüzey işlemi.'
     points:
@@ -107,7 +107,7 @@ materials:
       - 'Parlak parlar, mat kavrama sağlar'
       - 'Lüks veya aktif stiller için uygun'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: 'Standart Kaplama'
     subtitle: 'Metal çerçevelerde elektrokaplamalı metalik kaplama.'
     points:
@@ -115,7 +115,7 @@ materials:
       - 'Korozyona direnmeye yardımcı olur'
       - 'Aviator ve metal çerçeveler için ideal'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Antik Kaplamalar'
     subtitle: 'Vintage bir görünüm yaratan eskitilmiş metal kaplama.'
     points:
@@ -123,7 +123,7 @@ materials:
       - 'Tarihten ilham alan his'
       - 'Vintage metal stiller için uygun'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: 'Emaye / Reçine'
     subtitle: 'Metal parçalar üzerindeki oluklara doldurulmuş renkli reçine.'
     points:
@@ -131,5 +131,5 @@ materials:
       - 'Hizalı ve hassas'
       - 'Detaylı kombinasyon metal çerçeveler için uygun'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

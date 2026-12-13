@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Karbon Fiber Optik Çerçeve"
+slug: "ks-6036-carbon-fiber-optical-frame"
+itemNo: "KS-6036"
+date: "2026-04-05"
+colors: "Altın Meşesi & Dimi Desenli Yeşil Karbon Fiber & Düz Desenli Karbon Fiber Mat Tabanca & Ahşap Düz Desenli Karbon Fiber Mat Gümüş"
+materials: "Premium Karbon Fiber ve Titanyum"
+serviceMode: "Sözleşmeli Üretim (OEM) & Tasarım ve Üretim (ODM) ( Özelleştirme )"
+moq: "200 çift/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-21-145mm & Özelleştirme"
+frameMaterial: "Premium Karbon Fiber Çerçeve ve Titanyum Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Klasik, Moda, Şık, Trend, Lüks, Unisex"
+nosePads: "Burun Tamponları (Kauçuk)"
+hinge: "2+1 Namlu Yapılı Menteşeler & Özelleştirme"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+carbonFiberFeature: "Hafiflik & Yüksek Mukavemet-Ağırlık Oranı & Esneklik & Dayanıklılık & Hipolerjenik & Benzersiz Doku"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-1.webp"
+gallery:
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-2.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-3.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-4.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-5.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-6.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-7.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-8.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-9.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-10.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-11.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-12.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-13.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-14.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-15.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Yuvarlak Karbon Elyaf Optik Çerçeve OEM Üretici | KS-6036"
+seoDescription: "Yuvarlak karbon elyaf optik çerçeveler ve titanyum sap. Oturma ve yüzey özel etiket geliştirmesine uyarlanır; OEM/ODM üretimi 200 çift/modelden başlar."
+seoKeywords: "karbon elyaf optik çerçeveler, yuvarlak karbon elyaf gözlük çerçeveleri, özel yuvarlak optik çerçeveler, özel etiket karbon çerçeveler, OEM karbon gözlük üreticisi, ODM optik çerçeve fabrikası, karbon titanyum gözlük tedarikçisi"
+---
+
+## Özellikler
+- **Havacılık Sınıfı Malzeme:** Ekstrem mukavemet-ağırlık oranı ile ultra hafif bir his sunan birinci sınıf karbon fiber çerçeve ve titanyum saplar.
+- **Dayanıklı Donanım:** Uzun süreli operasyonel pürüzsüzlük ve çerçeve stabilitesi için tasarlanmış sağlam 2+1 namlu yapılı menteşeler.
+- **Premium Optik:** Küresel B2B müşterileri için kapsamlı özelleştirme seçenekleriyle üstün darbe direnci sağlayan dayanıklı naylon lensler.
+- **Tüm Gün Konfor:** Uzun süreli günlük kullanım sırasında güvenli ve hipoalerjenik bir uyum için tasarlanmış ergonomik kauçuk burun tamponları.
+- **Özel Dokular:** Yüksek kaliteli, lüks bir estetik sunan ahşap desenli ve dimi desenli benzersiz karbon fiber kaplamalar.
+- **Ölçeklenebilir Üretim:** Dünya çapında dağıtım için 200 adetlik düşük MOQ ile profesyonel OEM ve ODM özelleştirme yetenekleri.
+
+## İçin Mükemmel
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Butik Moda Markaları
+- Yüksek Segment Optik Zincirleri
+- Özel Marka Dağıtımcıları
+- Lüks Moda Evleri
+
+## Genel Bakış
+
+Birinci sınıf karbon fiber ve hafif titanyumun yüksek performanslı birleşimiyle tasarlanan KS-6036, olağanüstü bir mukavemet-ağırlık oranıyla sofistike bir yapısal profil sunar. Çerçevenin benzersiz ahşap desenli ve dimi dokuları, lüks gözlük sektörünü hedefleyen markalar için belirgin bir görsel avantaj sağlar.
+
+Hassas bir şekilde inşa edilen 2+1 namlu menteşe sistemi tutarlı bir mekanik stabilite sağlarken, ergonomik kauçuk burun tamponları gün boyu hipoalerjenik konfor sunar.
+
+200 adetlik düşük minimum sipariş miktarı ile tam ODM ve OEM özelleştirme kapsamı sunan bu model, bağımsız tasarımcıların ve üst düzey perakendecilerin ısmarlama lüks koleksiyonlarını üretim hassasiyetiyle ölçeklendirmelerine olanak tanır.

@@ -1,0 +1,87 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát Axetat tùy chỉnh"
+slug: "ks-6140-acetate-sunglasses"
+itemNo: "KS-6140"
+date: "2026-05-09"
+colors: "Đen & Đen tuyền & Havana & Đỏ kẹo & Đồi mồi hồng & Trắng kem"
+materials: "Premium Axetat Mazzucchelli, JIMEI, JINYU & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "51-18-140mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính Axetat cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Táo bạo, Cổ điển, Thời thượng, Thời trang, Phong cách, Unisex"
+nosePads: "Đệm mũi tích hợp"
+hinge: "Bản lề cấu trúc 3+2 & Tùy chỉnh theo yêu cầu"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ, bền và rực rỡ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-1.webp"
+gallery:
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-2.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-3.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-4.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-5.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-6.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-7.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-8.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-9.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-10.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-11.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-12.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-13.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-14.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-15.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-16.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-17.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-18.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-19.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-20.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-21.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-22.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-23.webp"
+  - "/media/products/ks-6140-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6140-24.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Xưởng OEM kính mát axetat chữ nhật bo góc theo yêu cầu | KS-6140"
+seoDescription: "Kính mát axetat chữ nhật bo góc màu havana bằng axetat Mazzucchelli, JIMEI hoặc JINYU. Điều chỉnh kích thước gọng và màu tròng cho sản xuất OEM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát theo yêu cầu, kính mát axetat OEM ODM, kính mát axetat nhãn hiệu riêng, nhà sản xuất kính mát axetat Mazzucchelli, xưởng kính mát axetat chữ nhật, nhà cung cấp kính mát axetat havana, kính mát axetat OEM theo yêu cầu"
+---
+
+## Thông số kỹ thuật
+
+- **Cấu trúc Axetat cao cấp:** Gọng và càng kính bằng axetat Mazzucchelli, JIMEI, JINYU chất lượng cao mang lại cảm giác nhẹ nhàng với độ sâu màu sắc đặc biệt và độ bền lâu dài.
+- **Phần cứng chính xác:** Bản lề cấu trúc 3+2 ổn định được thiết kế để vận hành trơn tru liên tục và mang lại cảm giác cao cấp khi chạm vào.
+- **Quang học hiệu suất cao:** Tròng kính nylon bền bỉ mang lại khả năng chống va đập và độ rõ nét quang học vượt trội, hoàn toàn có thể tùy chỉnh để đáp ứng các yêu cầu cụ thể của thương hiệu.
+- **Sự thoải mái tối ưu:** Đệm mũi tích hợp liền mạch được thiết kế để phân bổ trọng lượng đồng đều, mang lại sự thoải mái cả ngày cho nhiều cấu trúc khuôn mặt khác nhau.
+- **Thẩm mỹ đa dạng:** Thiết kế unisex táo bạo, lấy cảm hứng từ phong cách cổ điển, kết hợp giữa nét truyền thống với xu hướng thời trang hiện đại, lý tưởng cho nhiều phân khúc thị trường.
+- **Sản xuất linh hoạt:** Khả năng tùy chỉnh OEM và ODM đầy đủ với số lượng đặt hàng tối thiểu thấp chỉ 300 chiếc, được tối ưu hóa cho các Thương hiệu Kính mắt Cao cấp và Nhà thiết kế Kính mắt Độc lập.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhãn thời trang boutique
+- Nhà thời trang xa xỉ
+- Cửa hàng khái niệm & đa nhãn
+
+## Tổng quan
+
+Thẩm mỹ cổ điển táo bạo kết hợp với chiều sâu của vật liệu cao cấp trong mẫu KS-6140, được chế tác từ axetat Mazzucchelli, JIMEI, JINYU chất lượng cao để đảm bảo lớp hoàn thiện rực rỡ và bền bỉ.
+
+Mỗi chiếc gọng đều có bản lề 3+2 được kỹ thuật chính xác và đệm mũi tích hợp, mang lại sự cân bằng liền mạch giữa tính ổn định cấu trúc và sự thoải mái về mặt công thái học.
+
+Hiện có sẵn để tùy chỉnh OEM và ODM toàn diện với MOQ 300 chiếc dễ quản lý, mẫu unisex linh hoạt này cung cấp cho các nhãn hiệu boutique và nhà thời trang xa xỉ một giải pháp có thể mở rộng để sản xuất kính mắt cao cấp.

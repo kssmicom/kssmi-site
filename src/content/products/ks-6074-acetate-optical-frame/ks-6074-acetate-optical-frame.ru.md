@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Индивидуальная Оправа из Ацетата"
+slug: "ks-6074-acetate-optical-frame"
+itemNo: "KS-6074"
+date: "2026-05-10"
+colors: "Розовый & Черепаховый & Прозрачный & Черный"
+materials: "Премиум Ацетат Mazzucchelli, JIMEI, JINYU & Индивидуальный заказ"
+serviceMode: "Контрактное производство (OEM) & Проектирование и Производство (ODM) ( Индивидуальный заказ )"
+moq: "300 пар/модель (100 пар/цвет)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "53-19-145mm & Индивидуальный заказ"
+frameMaterial: "Премиальная Оправа и Заушники из Ацетата"
+lensMaterial: "Прочные Нейлоновые Линзы & Индивидуальный заказ"
+designStyle: "Уникальный, Классический, Ретро, Стильный, Трендовый, Модный, Роскошный, Унисекс"
+nosePads: "Интегрированные Носоупоры"
+hinge: "Петли с Структурой Заклепок 4+3 Barrel & Индивидуальный заказ (5 Barrels и Пружинные Петли)"
+logo: "Тампопечать, Лазерная Гравировка, Лазерная Гравировка с Цветной Эмалью, Горячее Тиснение, Металлический Логотип, Тиснение Логотипа, Декор Кристаллами, Объемная Наклейка"
+service: "Контрактное производство / Производство по ODM – Индивидуальный заказ"
+acetateFeature: "Легкий & Долговечный & Яркий"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-1.webp"
+gallery:
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-2.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-3.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-4.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-5.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-6.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-7.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-8.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-9.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-10.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-11.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-12.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-13.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-14.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-15.webp"
+  - "/media/products/ks-6074-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6074-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Производитель ацетатных оправ панто на заказ | KS-6074"
+seoDescription: "Круглые оптические оправы панто из ацетата Mazzucchelli, JIMEI или JINYU; адаптация цветов и размеров под производство частной марки, 300 пар/модель."
+seoKeywords: "оптические оправы из ацетата Mazzucchelli, производитель ацетатных оправ панто, индивидуальные оправы панто OEM, оптические оправы из ацетата под частной маркой, фабрика ацетатных оправ панто, индивидуальные размеры ацетатных оправ, поставщик ацетатных очков ODM"
+---
+
+## Особенности
+
+- **Премиальный Материал:** Высококачественный ацетат Mazzucchelli, JIMEI, JINYU, обеспечивающий легкость, а также яркую и долговечную глубину цвета.
+- **Надежная Фурнитура:** Прочные петли на заклепках 4+3 barrel, разработанные для исключительной стабильности и долговечной плавности работы.
+- **Прецизионная Оптика:** Прочные нейлоновые линзы с полными возможностями индивидуализации различных оттенков и покрытий.
+- **Повышенный Комфорт:** Эргономичные интегрированные носоупоры, обеспечивающие надежную и комфортную посадку в течение всего дня.
+- **Универсальная Эстетика:** Классический, но модный дизайн унисекс стандартного размера 53-19-145 мм, полностью адаптируемый под специфические требования бренда.
+- **Масштабируемое Производство:** Полный спектр услуг по OEM и ODM индивидуализации, включая различные техники нанесения логотипа для люксовых домов моды и независимых дизайнеров очков.
+
+## Идеально Для
+
+- Премиальные бренды очков
+- Независимые дизайнеры очков
+- Дистрибьюторы частных марок
+- Дома моды люкс
+- Бутиковые модные бренды
+- Концептуальные и мультибрендовые магазины
+
+## Обзор
+
+Ацетат Mazzucchelli, JIMEI, JINYU составляет яркую основу модели KS-6074, предлагая легкую оправу с глубокой интенсивностью цвета и долговечностью. Этот дизайн объединяет классический ретро-стиль с современной модной эстетикой, создавая универсальную базу для современных коллекций.
+
+Конструкция петель на заклепках 4+3 barrel гарантирует долгосрочную стабильность и плавность движений, а интегрированные носоупоры обеспечивают надежную посадку без давления для различных типов лица.
+
+Благодаря гибкому минимальному объему заказа в 300 штук и обширной поддержке OEM/ODM, эта оправа позволяет люксовым домам моды и бутиковым брендам создавать уникальный брендинг с помощью прецизионной лазерной гравировки и индивидуальных конфигураций фурнитуры.

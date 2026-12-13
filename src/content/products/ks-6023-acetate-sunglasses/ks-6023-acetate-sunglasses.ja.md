@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタム高級アセテートサングラス"
+slug: "ks-6023-acetate-sunglasses"
+itemNo: "KS-6023"
+date: "2026-05-10"
+colors: "ブラック & メテオクリスタル & タンザナイト & ボンバルディ"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
+moq: "300 本/モデル (100本/カラー)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, luxury-eyewear, luxury-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-18-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレームおよびテンプル"
+lensMaterial: "高靭性ナイロンレンズ & カスタマイズ対応"
+designStyle: "ユニーク, ラグジュアリー, スタイリッシュ, トレンディ, ユニセックス"
+nosePads: "一体型ノーズパッド"
+hinge: "4+3バレル構造ヒンジ & カスタマイズ対応 (5バレルおよびスプリングヒンジ)"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-1.webp"
+gallery:
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-2.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-3.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-4.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-5.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-6.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-7.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-8.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-9.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-10.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-11.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-12.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-13.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-14.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-15.webp"
+  - "/media/products/ks-6023-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6023-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "特注存在感のあるスクエアアセテートサングラスOEM工場 | KS-6023"
+seoDescription: "厚みのあるリムとワイドな眉ラインを持つ大胆なスクエアアセテートサングラス。ナイロンレンズを指定でき、カラーと寸法の調整に対応、300本/モデル。"
+seoKeywords: "カスタムサングラスメーカー, アセテートサングラスOEM ODM, プライベートブランドアセテートサングラス, マツケリアセテートサングラスメーカー, スクエア太リムアセテートサングラス, カスタムスクエアサングラス工場, カスタムアセテートサングラスOEM"
+---
+
+## 特徴
+
+- **プレミアム素材：** 高品質な Mazzucchelli, JIMEI, JINYU アセテート構造により、ラグジュアリーな美学にふさわしい鮮やかな仕上げと卓越した耐久性を提供します。
+- **耐久性のあるハードウェア：** 長期的な動作の滑らかさと構造的安定性のために設計された、堅牢な4+3バレル構造のヒンジ。
+- **プレミアム光学：** 優れた耐衝撃性と透明度を誇る高靭性ナイロンレンズ。幅広いカスタムティントオプションに対応。
+- **人間工学に基づいたデザイン：** 一体型ノーズパッドと精密に設計された52-18-145mmフレームにより、さまざまな顔の形に快適かつ確実にフィットします。
+- **特注ブランディング：** レーザー、レーザー色入れ、メタルエンボス加工など、独自のブランドアイデンティティを構築するための多彩なロゴ適用技術。
+- **スケーラブルな生産：** 300個の最小注文数量で、高級ファッションハウスやブティックファッションブランドに合わせた完全なOEMおよびODMカスタマイズ機能。
+
+## 最適
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- ブティックファッションブランド
+- コンセプトストア・マルチブランド店
+
+## 概要
+
+鮮やかな Mazzucchelli, JIMEI, JINYU アセテートが、このユニセックスフレームに独特のラグジュアリーな個性をもたらし、軽量ながら耐久性に優れたプロファイルを長期間維持します。
+
+構造的な完全性は精密な4+3バレルヒンジシステムによって強化されており、ハイエンドの小売環境においてスムーズな動作と長期的な安定性を保証します。
+
+300個からの幅広いOEMおよびODMサービスを提供することで、Kssmiは独立デザイナーが独自のブランディングやカスタムレンズ仕様を導入するための製造上の柔軟性を提供します。

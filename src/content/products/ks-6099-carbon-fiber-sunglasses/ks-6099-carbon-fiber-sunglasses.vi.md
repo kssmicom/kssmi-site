@@ -1,0 +1,67 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính Mát Sợi Carbon Tùy Chỉnh"
+slug: "ks-6099-carbon-fiber-sunglasses"
+itemNo: "KS-6099"
+date: "2026-04-01"
+colors: "Màu Sợi Carbon Nguyên Bản (Đen Nhám, Đen Bóng, Vân Sợi Màu, Carbon Đúc)"
+materials: "Sợi Carbon Cao Cấp"
+serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
+moq: "200 cặp/mẫu"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+frameMaterial: "Sợi Carbon Cao Cấp Cấp Độ Hàng Không Vũ Trụ"
+lensMaterial: "Tròng Kính Nylon Bền Bỉ & Tùy Chỉnh"
+size: "49-19-145mm & Tùy chỉnh theo yêu cầu"
+designStyle: "Cổ điển, Kỹ thuật, Xa xỉ, Unisex"
+nosePads: "Đệm Mũi Silicone Không Gây Dị Ứng"
+hinge: "Bản Lề Cấu Trúc Thùng 2+1 & Tùy Chỉnh"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+carbonFiberFeature: "Siêu Nhẹ, Tỷ Lệ Độ Bền Trên Trọng Lượng Cao, Gia Công CNC Chính Xác, Độ Bền Cực Cao"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-1.webp"
+gallery:
+  - "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-2.webp"
+  - "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-3.webp"
+  - "/media/products/ks-6099-carbon-fiber-sunglasses/oem-odm-customized-luxury-carbon-fiber-sunglasses-ks-6099-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát chữ nhật sợi carbon tùy chỉnh | KS-6099"
+seoDescription: "Kính mát chữ nhật sợi carbon với mặt trước dệt carbon mờ và tròng nylon; chọn màu tròng và độ vừa cho đơn OEM, với số lượng 200 cặp/mẫu."
+seoKeywords: "kính mát chữ nhật sợi carbon, nhà sản xuất kính mát sợi carbon tùy chỉnh, xưởng kính mát dệt carbon mờ, kính mát tròng nylon OEM, kính mát chữ nhật nhãn riêng, phát triển kính mát sợi carbon OEM ODM, nhà cung cấp kính mát sợi carbon gọng đầy đủ"
+---
+
+## Đặc điểm
+
+- **Chất liệu cấp độ hàng không vũ trụ:** Gọng sợi carbon cao cấp mang lại cảm giác siêu nhẹ với tỷ lệ độ bền trên trọng lượng cực cao, được gia công CNC chính xác để có chất lượng đồng nhất.
+- **Quang học cao cấp:** Tròng kính nylon bền bỉ với các tùy chọn nhuộm màu và phủ lớp bảo vệ tùy chỉnh rộng rãi để đáp ứng nhu cầu thị trường đa dạng.
+- **Phần cứng chính xác:** Bản lề cấu trúc thùng 2+1 ổn định được thiết kế để vận hành trơn tru lâu dài và hiệu suất nhất quán.
+- **Thoải mái cả ngày:** Đệm mũi silicone không gây dị ứng được thiết kế để vừa vặn an toàn, thoải mái trong thời gian đeo dài.
+- **Sản xuất linh hoạt:** Khả năng tùy chỉnh OEM và ODM đầy đủ bao gồm ứng dụng logo (in, laser, ép kim, kim loại, dập nổi), với số lượng đặt hàng tối thiểu thấp là 200 chiếc mỗi mẫu.
+- **Kích thước linh hoạt:** Có sẵn kích thước tiêu chuẩn 49-19-145mm với các tùy chọn tùy chỉnh đầy đủ để hỗ trợ các yêu cầu nhãn hiệu riêng và thương hiệu cụ thể.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhà thời trang xa xỉ
+- Thương hiệu thể thao và ô tô
+- Tập đoàn cửa hàng bách hóa
+
+## Tổng quan sản phẩm
+
+Được thiết kế để đảm bảo độ bền mà không gây nặng nề, KS-6099 sử dụng sợi carbon cấp hàng không vũ trụ được gia công CNC chính xác để có lớp hoàn thiện hoàn hảo. Gọng kính siêu nhẹ cân bằng giữa sức mạnh hiệu suất cao với tính thẩm mỹ tinh tế mà các thương hiệu cao cấp yêu cầu.
+
+Cấu trúc bản lề thùng 2+1 ổn định và đệm mũi silicone không gây dị ứng đảm bảo sự thoải mái lâu dài và vận hành đáng tin cậy qua nhiều năm sử dụng hàng ngày.
+
+Cung cấp khả năng tùy chỉnh OEM và ODM đầy đủ bắt đầu từ số lượng đặt hàng tối thiểu 200 chiếc, mẫu kính này mang lại nền tảng có thể mở rộng cho các hãng thời trang xa xỉ và các thương hiệu phong cách sống thể thao đang tìm kiếm lợi thế thị trường khác biệt.

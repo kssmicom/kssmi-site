@@ -1,4 +1,5 @@
 ---
+import { sortedCatalog } from '../../../../utils/catalogBuild.js';
 import ProductCard from '../../../../components/ProductCard.astro';
 import ProductCategoryPage from '../../../../components/pages/ProductCategoryPage.astro';
 import { getCollection } from 'astro:content';
@@ -40,14 +41,7 @@ export async function getStaticPaths({ paginate }: { paginate: any }) {
       });
       if (categoryProducts.length > 0 || SIDEBAR_SLUGS.includes(canonicalSlug)) {
 
-    const sorted = categoryProducts.sort((a: any, b: any) => {
-          if (a.data.featured && !b.data.featured) return -1;
-          if (!a.data.featured && b.data.featured) return 1;
-          const dateA = a.data.date ? new Date(a.data.date).getTime() : 0;
-          const dateB = b.data.date ? new Date(b.data.date).getTime() : 0;
-          if (dateA !== dateB) return dateB - dateA;
-          return b.id.localeCompare(a.id);
-        });
+    const sorted = sortedCatalog(categoryProducts, true);
         paths.push(...paginate(sorted, {
           params: { lang, category: canonicalSlug },
           pageSize: 12,

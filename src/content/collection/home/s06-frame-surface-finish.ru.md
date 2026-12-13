@@ -11,7 +11,7 @@ materials:
       - 'Усиливает глубину цвета материала и препятствует скоплению грязи.'
       - 'Идеально для классических ацетатных оправ, роскошных коллекций из металла.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Матовая / Пескоструйная обработка'
     subtitle: 'Неотражающая, матовая поверхность, создаваемая путем физического изменения поверхности абразивными частицами.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Скрывает отпечатки пальцев и мелкие царапины, обеспечивая тактильное сцепление.'
       - 'Идеально для металлических оправ в индустриальном дизайне, современных спортивных моделей из TR-90 или ацетата.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Сатинирование (Крацевание)'
     subtitle: 'Текстурированная отделка с тонкими однонаправленными линиями, нанесенными на металлическую поверхность.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Добавляет грубую механическую текстуру и маскирует мелкий повседневный износ.'
       - 'Идеально для мужских металлических оправ, архитектурных дизайнов из титана.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Алмазная Грань'
     subtitle: 'Прецизионная технология обработки с ЧПУ, при которой на оправе вырезаются многомерные, отражающие свет грани.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Создает резкий структурный контраст без добавления веса.'
       - 'Идеально для ацетатных оправ толстого профиля, премиальных титановых моделей с толстым ободком.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Накатка / Монетная Кромка'
     subtitle: 'Процесс физической штамповки, при котором непрерывные рифленые узоры вдавливаются в металлические ободки или детали.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Добавляет тактильное сцепление и сложные механические детали.'
       - 'Идеально для проволочных оправ в винтажном стиле, премиальных деталей заушников и наконечников солнцезащитных очков.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'IP Покрытие / PVD'
     subtitle: 'Процесс вакуумного покрытия, при котором к оправе прочно прикрепляется прочный ультратонкий металлический слой.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Обеспечивает исключительную устойчивость к царапинам и гипоаллергенную защиту.'
       - 'Идеально для оптических и солнцезащитных оправ среднего и высокого класса из титана и нержавеющей стали.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Окрашивание'
     subtitle: 'Жидкое покрытие, распыляемое на оправу и отверждаемое для создания сплошного неметаллического цветного слоя.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Позволяет точное соответствие цвета Pantone и двухцветное маскирование.'
       - 'Идеально для модных металлических оправ, красочных детских очков.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Эмаль / Эпоксидная Смола'
     subtitle: 'Цветная смола вводится в металлические углубления и отверждается с образованием твердой вставки, похожей на керамику.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Добавляет яркую локализованную глубину цвета без полной окраски оправы.'
       - 'Идеально для женских металлических оправ премиум-класса, детализированных ободков ретро-солнцезащитных очков.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Прорезиненное Покрытие'
     subtitle: 'Полиуретановое покрытие софт-тач, наносимое на жесткие оправы или заушники.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Обеспечивает похожее на кожу нескользящее сцепление и устойчиво к поту.'
       - 'Идеально для спортивных солнцезащитных очков, спортивных оправ TR-90.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Анодирование'
     subtitle: 'Электрохимический процесс, который утолщает естественный оксидный слой алюминия или титана для создания структурного цвета.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Окрашивает металл, не добавляя веса и не отслаиваясь, обладает высокой устойчивостью к коррозии.'
       - 'Идеально для спортивных оправ из алюминиево-магниевого сплава, легких очков из бета-титана.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Состаренная Отделка'
     subtitle: 'Многоступенчатый процесс отделки, включающий нанесение покрытия и выборочную крацовку для имитации состаренного металла.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Создает аутентичную винтажную эстетику, одновременно защищая металл от реальной коррозии.'
       - 'Идеально для оптических коллекций наследия, классических переизданий авиаторов или панто.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Химическое Травление'
     subtitle: 'Процесс на основе кислоты, который растворяет точные узоры высокой плотности прямо в металлической поверхности.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Воспроизводит сложные текстуры на больших площадях более эффективно, чем механическая гравировка.'
       - 'Идеально для винтажных металлических переносиц и деталей заушников, декоративных ободков премиум-класса.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

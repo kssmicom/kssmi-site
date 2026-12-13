@@ -1,0 +1,81 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムアセテート光学フレーム"
+slug: "ks-6051-acetate-optical-frame"
+itemNo: "KS-6051"
+date: "2026-05-10"
+colors: "クリーム & ハバナ & ブラック & ホワイト"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "受託製造 (OEM) & 設計製造 (ODM) ( カスタマイズ対応 )"
+moq: "300 本/モデル (各色100本)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, luxury-eyewear, acetate-optical-frames, luxury-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-19-140mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレーム・テンプル"
+lensMaterial: "高靭性ナイロンレンズ & カスタマイズ対応"
+designStyle: "滑らか, 独特, レトロ, スタイリッシュ, トレンディ, ファッション, クラシック, ラグジュアリー, ユニセックス"
+nosePads: "ノーズパッド一体型"
+hinge: "4+3 バレルリベット構造ヒンジ & カスタマイズ対応 (5バレル & スプリングヒンジ)"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-1.webp"
+gallery:
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-2.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-3.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-4.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-5.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-6.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-7.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-8.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-9.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-10.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-11.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-12.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-13.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-14.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-15.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-16.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-17.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-18.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-19.webp"
+  - "/media/products/ks-6051-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6051-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "プライベートブランドスリムオーバルアセテートフレームOEM 工場 | KS-6051"
+seoDescription: "手研磨の曲線と軽量設計を持つマツケリ（Mazzucchelli）アセテートのスリムオーバル光学フレーム。カラーとフィット感をODMで調整、300本/モデル。"
+seoKeywords: "カスタムアイウェアメーカー, 光学フレームOEM ODM, プライベートブランドアセテートフレーム, マツケリアセテート光学フレーム, スリムオーバルアセテート眼鏡フレーム, 手研磨アセテートフレームメーカー, カスタムアセテートフレームOEM"
+---
+## 特徴
+
+- **プレミアム素材：** Mazzucchelli, JIMEI, JINYU（ジンユ）のエリートアセテートを使用し、手作業で仕上げられています。軽量な質感とともに、長期的な耐久性と鮮やかな色の深みを提供します。
+- **精密なハードウェア：** 優れた構造安定性と、長期にわたるスムーズで信頼性の高い動作のために設計された、堅牢な4+3バレルリベットヒンジシステムを採用しています。
+- **優れた光学性能：** 卓越した透明度を提供する高靭性ナイロンレンズを装備しており、さまざまな色合いや保護コーティングで完全にカスタマイズ可能です。
+- **シームレスな快適性：** ノーズパッド一体型のデザインは、低刺激で確実なフィット感を提供し、フレームの滑らかな美しさを損なうことなく一日中快適な装着感を実現します。
+- **職人による仕上げ：** 高級ファッション市場が求めるハイエンドな職人技を反映し、プレミアムな光沢を実現するために細部まで丁寧に手作業で磨き上げられています。
+- **B2Bカスタマイズ：** 300個という小ロットのMOQ（最小注文数量）で、完全なOEMおよびODMカスタマイズに対応しており、独立系眼鏡デザイナーやブティックファッションブランドに最適化されています。
+
+## 最適
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- ブティックファッションブランド
+- 百貨店グループ
+
+## 概要
+
+職人技の深みが際立つKS-6051は、Mazzucchelli, JIMEI, JINYUのエリートアセテートを使用し、軽量な快適さと永続的な色の鮮やかさのバランスを実現しています。
+
+堅牢な4+3バレルリベットヒンジ構造は、構造的な完全性の基盤を提供し、ラグジュアリーファッションの厳しい基準を満たす手磨きのコンターによって補完されています。
+
+包括的なOEMおよびODMサポートと柔軟な300個の最小注文数量を通じて、Kssmiはプレミアムアイウェアブランドが精密に設計された品質でカスタムデザインを拡張することを可能にします。

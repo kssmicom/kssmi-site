@@ -1,0 +1,65 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Armação Óptica de Fibra de Carbono Sob Medida"
+slug: "ks-6118-carbon-fiber-optical-frame"
+itemNo: "KS-6118"
+date: "2026-04-05"
+colors: "Preto"
+materials: "Fibra de Carbono Premium e Titânio"
+serviceMode: "OEM & ODM ( Personalização )"
+moq: "200 pares/modelo"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-17-140mm & Personalização"
+frameMaterial: "Armação de Fibra de Carbono Premium e Haste de Titânio"
+lensMaterial: "Lente de Nylon Tenaz & Personalização"
+designStyle: "Clássico, Fashion, Elegante, Tendência, Luxo, Unissex"
+nosePads: "Ponteiras Nasais de Borracha"
+hinge: "Dobradiças de Estrutura de Barril 2+1 & Personalização"
+logo: "Impressão, Laser, Laser com Esmalte, Estampagem a Quente, Metal, Relevo, Cristal, Adesivo 3D"
+service: "Fabricação OEM / ODM – Personalização"
+carbonFiberFeature: "Leveza & Alta Relação Resistência-Peso & Flexibilidade & Durabilidade & Hipoalergênico & Textura Única"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-1.webp"
+gallery:
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-2.webp"
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-3.webp"
+  - "/media/products/ks-6118-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6118-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricante de armações ópticas quadradas em fibra de carbono sob medida | KS-6118"
+seoDescription: "Armações ópticas quadradas pretas em fibra de carbono com hastes em titânio. A nossa fábrica produz o modelo em OEM e marca própria desde 200 pares/modelo."
+seoKeywords: "armações ópticas quadradas em fibra de carbono, armações de óculos em carbono personalizadas, armações pretas em fibra de carbono, fabricante de armações ópticas marca própria, fábrica OEM de óculos em carbono, desenvolvimento ODM de armações quadradas, fornecedor de armações com hastes em titânio"
+---
+
+## Características Técnicas
+- **Material de Grau Aeroespacial:** Armação de fibra de carbono premium combinada com hastes de titânio para uma relação resistência-peso extrema e durabilidade duradoura.
+- **Conforto de Engenharia:** Ponteiras nasais de borracha integradas que proporcionam um ajuste seguro e antiderrapante, melhorando o conforto para uso diário prolongado.
+- **Ferragens de Precisão:** Dobradiças estáveis de estrutura de barril 2+1 projetadas para uma suavidade operacional consistente e estabilidade da armação.
+- **Ótica Premium:** Lentes de nylon tenaz com amplas opções de tingimento e revestimento personalizadas disponíveis para atender às diversas demandas do mercado.
+- **Excelência na Fabricação:** Componentes fabricados com precisão que exibem uma textura única de fibra de carbono com propriedades hipoalergênicas para um apelo de varejo de alto nível.
+- **Personalização B2B:** Fabricação OEM e ODM escalável que suporta logotipos, tamanhos e cores personalizados com um MOQ baixo de 200 peças.
+
+## Perfeito Para
+- Marcas de Óculos Premium
+- Designers de Óculos Independentes
+- Distribuidores de Marca Própria
+- Lojas Ópticas Premium
+- Casas de Moda de Luxo
+- Marcas Esportivas e Lifestyle Automotivo
+
+## Visão Geral
+
+O KS-6118 representa o ápice da engenharia de materiais híbridos, fundindo fibra de carbono de grau aeroespacial com hastes elegantes de titânio. Esta combinação garante um perfil sofisticado e ultra-leve que capta a atenção no mercado óptico de luxo.
+
+As dobradiças de barril 2+1 projetadas com precisão trabalham em conjunto com as ponteiras nasais de borracha integradas para fornecer um ajuste estável e antiderrapante para uso profissional durante todo o dia. Cada armação exibe a textura distinta e de alta tecnologia della fibra de carbono, mantendo ao mesmo tempo a segurança hipoalergênica para utilizadores finais exigentes.
+
+Disponível para um desenvolvimento abrangente OEM e ODM com uma quantidade mínima de pedido flexível de 200 peças, este modelo permite que etiquetas independentes e casas de moda estabelecidas lancem linhas de óculos sob medida com padrões de fabricação de classe mundial.

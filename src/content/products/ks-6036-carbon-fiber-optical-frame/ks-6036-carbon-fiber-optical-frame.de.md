@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Individueller Kohlefaser-Brillenrahmen"
+slug: "ks-6036-carbon-fiber-optical-frame"
+itemNo: "KS-6036"
+date: "2026-04-05"
+colors: "Holz Golden & Twill Grain Grünes Kohlefaser & Plain Grain Kohlefaser Matt Gun & Holz Plain Grain Kohlefaser Matt Silber"
+materials: "Premium-Kohlefaser und Titan"
+serviceMode: "Auftragsfertigung (OEM) & Design und Fertigung (ODM) ( Individualisierung )"
+moq: "200 Paar/Modell"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-21-145mm & Individualisierung"
+frameMaterial: "Premium-Kohlefaserrahmen und Titanbügel"
+lensMaterial: "Widerstandsfähiges Nylon-Glas & Individualisierung"
+designStyle: "Klassisch, Mode, Stilvoll, Trendig, Luxus, Unisex"
+nosePads: "Nasenpads aus Gummi"
+hinge: "2+1 Fassstruktur-Scharniere & Individualisierung"
+logo: "Tampondruck, Lasergravur, Lasergravur mit Farbauslegung, Heißprägung, Metal-Logo, Logo-Prägung, Kristall-Verzierung, 3D-Aufkleber"
+service: "Auftragsfertigung / Design und Fertigung – Individualisierung"
+carbonFiberFeature: "Leichtigkeit & Hohes Festigkeits-Gewichts-Verhältnis & Flexibilität & Langlebigkeit & Hypoallergen & Einzigartige Textur"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-1.webp"
+gallery:
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-2.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-3.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-4.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-5.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-6.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-7.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-8.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-9.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-10.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-11.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-12.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-13.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-14.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-15.webp"
+  - "/media/products/ks-6036-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6036-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM-Hersteller runder Carbonfaser-Brillenfassungen | KS-6036"
+seoDescription: "Runde Brillenfassungen aus Carbonfaser mit Titanbügeln. Passform und Finish für Private Label anpassbar, OEM/ODM-Fertigung ab 200 Paar/Modell."
+seoKeywords: "Brillenfassungen aus Carbonfaser, runde Brillen aus Carbonfaser, individuelle runde Brillen, Carbonfaser-Brillenfassungen Private Label, OEM-Hersteller von Carbonfaser-Brillenfassungen, ODM-Fabrik für Brillenfassungen, Lieferant von Carbon-Titan-Brillen"
+---
+
+## Eigenschaften
+- **Material in Luft- und Raumfahrtqualität:** Premium-Kohlefaserrahmen und Titanbügel bieten ein ultraleichtes Gefühl bei einem extremen Festigkeits-Gewichts-Verhältnis.
+- **Langlebige Hardware:** Stabile 2+1-Fassstruktur-Scharniere, entwickelt für langfristige Laufruhe und Rahmenstabilität.
+- **Premium-Optik:** Widerstandsfähige Nylon-Gläser bieten überlegene Stoßfestigkeit mit umfangreichen Anpassungsoptionen für globale B2B-Kunden.
+- **Ganztägiger Komfort:** Ergonomische Nasenpads aus Gummi für einen sicheren, hypoallergenen Sitz bei längerem täglichen Tragen.
+- **Exklusive Texturen:** Einzigartige Kohlefaser-Oberflächen, einschließlich Holzmaserung und Twill-Muster, die eine hochwertige Luxus-Ästhetik vermitteln.
+- **Skalierbare Fertigung:** Professionelle OEM- & ODM-Anpassungsfähigkeiten mit einer niedrigen Mindestbestellmenge von 200 Stück für den weltweiten Vertrieb.
+
+## Perfekt Für
+- Premium Brillenmarken
+- Unabhängige Brillendesigner
+- Boutique-Modemmarken
+- Hochwertige Optikketten
+- Eigenmarken-Distributoren
+- Luxusmodehäuser
+
+## Übersicht
+
+Entwickelt mit einer Hochleistungsfusion aus Premium-Kohlefaser und leichtem Titan, bietet der KS-6036-Rahmen ein anspruchsvolles strukturelles Profil mit einem außergewöhnlichen Festigkeits-Gewichts-Verhältnis. Die einzigartigen Holzmaserungs- und Twill-Muster des Rahmens bieten einen deutlichen visuellen Vorteil für Marken, die auf den Luxusbrillensektor abzielen.
+
+Ein präzisionsgefertigtes 2+1-Fassscharniersystem gewährleistet eine konstante mechanische Stabilität, während die ergonomischen Nasenpads aus Gummi den ganzen Tag über hypoallergenen Komfort bieten.
+
+Mit einem umfassenden ODM- und OEM-Anpassungsumfang bei einer niedrigen Mindestbestellmenge von 200 Stück ermöglicht dieses Modell unabhängigen Designern und gehobenen Einzelhändlern, maßgeschneiderte Luxuskollektionen mit fertigungstechnischer Präzision zu skalieren.

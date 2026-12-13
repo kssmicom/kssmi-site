@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát Axetat tùy chỉnh"
+slug: "ks-6129-acetate-sunglasses"
+itemNo: "KS-6129"
+date: "2026-05-09"
+colors: "Đỏ kẹo & Đồi mồi hồng & Trắng kem & Đen"
+materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất gia công & Thiết kế sản xuất ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-22-140mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và Càng kính Axetat cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Táo bạo, Cổ điển, Phổ biến, Hợp thời trang, Thời trang, Phong cách, Unisex"
+nosePads: "Đệm mũi liền khối"
+hinge: "Bản lề cấu trúc thùng 3+2 & Tùy chỉnh theo yêu cầu"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền & Sống động"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-1.webp"
+gallery:
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-2.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-3.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-4.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-5.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-6.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-7.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-8.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-10.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-11.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-12.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-13.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-14.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-15.webp"
+  - "/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất OEM kính mát axetat vuông theo yêu cầu | KS-6129"
+seoDescription: "Kính mát vuông dáng nổi bật bằng axetat Mazzucchelli với góc ngoài tạo hình khối; nhận phát triển nhãn riêng, điều chỉnh độ rộng và nhuộm tròng, 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát acetate Mazzucchelli, kính mát vuông acetate OEM, nhà máy kính mát axetat nhãn hiệu riêng, nhà sản xuất gọng acetate đặt riêng, nhà cung cấp kính mát axetat tạo hình khối, phát triển kính mát ODM, nhà sản xuất kính mát vuông cá tính"
+---
+
+## Đặc điểm
+
+- **Chất liệu gọng cao cấp:** Được chế tác tinh xảo từ axetat Mazzucchelli, JIMEI, JINYU chất lượng cao, mang lại cảm giác nhẹ nhàng với độ bền vượt trội và độ sâu màu sắc sống động.
+- **Bản lề chính xác:** Bản lề cấu trúc thùng 3+2 chắc chắn được thiết kế để vận hành trơn tru lâu dài và ổn định về cấu trúc.
+- **Quang học hiệu suất cao:** Tròng kính nylon bền bỉ cung cấp độ rõ nét vượt trội và khả năng chống va đập với nhiều tùy chọn màu sắc tùy chỉnh có sẵn.
+- **Sự thoải mái tối ưu:** Đệm mũi liền khối được thiết kế để vừa vặn, không gây dị ứng, đảm bảo sự ổn định và thoải mái suốt cả ngày.
+- **Thiết kế vượt thời gian:** Thẩm mỹ unisex táo bạo, lấy cảm hứng từ phong cách cổ điển, kết hợp phong cách truyền thống với sức hút xu hướng hiện đại cho các phân khúc thị trường đa dạng.
+- **Sản xuất linh hoạt:** Khả năng tùy chỉnh OEM và ODM toàn diện với số lượng đặt hàng tối thiểu thấp 300 chiếc được thiết kế riêng cho các Nhà thời trang xa xỉ và Nhà thiết kế kính mắt độc lập.
+
+## Phù hợp cho
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhãn thời trang boutique
+- Cửa hàng khái niệm & đa nhãn
+- Bán lẻ miễn thuế và du lịch
+
+## Tổng quan
+
+Độ sâu màu sắc sống động và tính toàn vẹn cấu trúc cao cấp hội tụ trong KS-6129, một mẫu kính được chế tác từ axetat Mazzucchelli, JIMEI, JINYU chất lượng cao để nắm bắt tính thẩm mỹ táo bạo, lấy cảm hứng từ phong cách cổ điển.
+
+Sự ổn định về cấu trúc được duy trì thông qua bản lề thùng 3+2 chắc chắn, trong khi đệm mũi liền khối mang lại sự vừa vặn linh hoạt, thoải mái cho nhiều hình dạng khuôn mặt khác nhau.
+
+Bằng cách cung cấp khả năng tùy chỉnh OEM/ODM toàn diện với số lượng đặt hàng tối thiểu thấp chỉ 300 chiếc, mẫu kính này cho phép các nhà thiết kế độc lập và các nhà thời trang xa xỉ tung ra các bộ sưu tập tinh tế, sẵn sàng cho thị trường.

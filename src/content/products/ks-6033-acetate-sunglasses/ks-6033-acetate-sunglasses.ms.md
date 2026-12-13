@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Cermin Mata Hitam Asetat Tersuai"
+slug: "ks-6033-acetate-sunglasses"
+itemNo: "KS-6033"
+date: "2026-05-12"
+colors: "Hitam Padu & Kura-kura Amber & Kura-kura Gelap & Jingga Kemerahan"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
+serviceMode: "Pembuatan OEM (Kontrak) & Pembuatan ODM (Reka Bentuk) ( Penyesuaian )"
+moq: "300 pasang/model (100 pasang setiap warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "50-23-145mm & Penyesuaian"
+frameMaterial: "Bingkai dan Tangkai Asetat Premium"
+lensMaterial: "Lensa Nylon Teguh & Penyesuaian"
+designStyle: "Fesyen, Bergaya, Klasik, Trendi, Unik, Unisex"
+nosePads: "Alas Hidung Titanium Fleksibel Boleh Laras"
+hinge: "Engsel Struktur 2+1 Barrel & Penyesuaian (5 Barrel & Engsel Spring)"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+acetateFeature: "Ringan & Tahan Lama & Cemerlang"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-1.webp"
+gallery:
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-2.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-3.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-4.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-5.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-6.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-7.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-8.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-9.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-10.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-11.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-12.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-13.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-14.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-15.webp"
+  - "/media/products/ks-6033-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6033-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pengilang OEM cermin mata hitam asetat aviator tersuai | KS-6033"
+seoDescription: "Cermin mata hitam aviator daripada asetat Mazzucchelli dengan jambatan berganda. Bangunkan kesesuaian dan perkadaran bingkai untuk label peribadi; 300 pasang/model."
+seoKeywords: "cermin mata hitam asetat aviator Mazzucchelli, cermin mata hitam asetat aviator tersuai, kilang cermin mata hitam aviator label peribadi, pengeluar OEM cermin mata hitam aviator, pembekal kanta cermin mata hitam nilon tersuai, pembekal cermin mata asetat, pembangunan padanan cermin mata hitam asetat"
+---
+
+## Ciri-ciri Utama
+- **Bahan Premium:** Asetat Mazzucchelli, JIMEI, JINYU yang digilap tangan menawarkan kemasan yang kaya dan cemerlang dengan ketahanan serta kedalaman warna yang luar biasa.
+- **Kejuruteraan Ketepatan:** Engsel struktur 2+1 barrel berkualiti tinggi yang direka untuk ketegangan yang konsisten dan kelancaran operasi jangka panjang.
+- **Keselesaan Dipertingkatkan:** Alas hidung titanium fleksibel boleh laras yang memberikan padanan ringan dan boleh disesuaikan untuk keselesaan sepanjang hari merentasi pelbagai profil wajah.
+- **Optik Termaju:** Lensa nylon teguh yang memberikan kejelasan dan rintangan hentaman yang unggul, dengan sokongan penuh untuk warna tersuai dan salutan khusus.
+- **Pembinaan Halus:** Reka bentuk bingkai dan tangkai asetat bersepadu yang mengimbangi integriti struktur dengan estetika yang bergaya dan ringan.
+- **Pengeluaran Boleh Skala:** Pilihan penyesuaian OEM dan ODM yang komprehensif dengan kuantiti pesanan minimum rendah sebanyak 300 unit, disesuaikan khusus untuk Jenama Kacamata Premium dan Pereka Kacamata Bebas.
+
+## Sesuai Untuk
+- Jenama Kacamata Premium
+- Pereka Kacamata Bebas
+- Pengedar Label Peribadi
+- Label Fesyen Boutique
+- Rumah Fesyen Mewah
+- Runcit Bebas Cukai & Perjalanan
+
+## Gambaran Keseluruhan
+
+Dihasilkan daripada asetat Mazzucchelli, JIMEI, JINYU yang digilap tangan, reka bentuk ini menawarkan kedalaman warna yang cemerlang dan kemasan premium yang sesuai untuk rumah fesyen mewah. Seni bina bingkainya yang ringan mengimbangi gaya moden dengan integriti struktur yang diharapkan daripada kacamata mewah.
+
+Engsel 2+1 barrel berkualiti tinggi dan alas hidung titanium boleh laras memastikan padanan yang selamat dan boleh disesuaikan serta operasi yang lancar untuk keselesaan jangka panjang.
+
+Jenama boleh memanfaatkan keupayaan penuh OEM dan ODM Kssmi dengan kuantiti pesanan minimum 300 unit yang rendah untuk mencipta koleksi tempahan khas yang menampilkan logo tersuai dan kemasan asetat khusus.

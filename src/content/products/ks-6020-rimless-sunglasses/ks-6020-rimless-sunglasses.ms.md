@@ -1,0 +1,81 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Cermin Mata Hitam Tanpa Bingkai Tersuai"
+slug: "ks-6020-rimless-sunglasses"
+itemNo: "KS-6020"
+date: "2026-04-06"
+colors: "Gradien-Biru-Keemasan & Gradien-Hijau-Keperakan & Gradien-Kelabu-Keperakan & Gradien-Coklat-Keemasan & Gradien-Hijau-Keemasan"
+materials: "Logam Premium & Bahan Suai"
+serviceMode: "OEM & ODM ( Penyesuaian )"
+moq: "300 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Rimless Sunglasses"
+series: "sunglasses, rimless-sunglasses, rimless-eyewear"
+
+# ─────────────────────────────────────────────────────
+size: "54-21-140mm & Penyesuaian"
+frameMaterial: "Bingkai dan Temple Logam Premium"
+lensMaterial: "Lensa Nilon Tahan Lasak & Penyesuaian"
+designStyle: "Fesyen, Bergaya, Trendi, Mewah, Unisex"
+nosePads: "Alas Hidung Logam"
+hinge: "Engsel Struktur Gabungan & Penyesuaian"
+electroplating: "Penyaduran Ion"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-1.webp"
+gallery:
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-2.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-3.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-4.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-5.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-6.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-7.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-8.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-9.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-10.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-11.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-12.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-13.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-14.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-15.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-16.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-17.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-18.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-19.webp"
+  - "/media/products/ks-6020-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6020-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Flat-Top Pengeluar cermin mata hitam logam tanpa bingkai tersuai | KS-6020"
+seoDescription: "Cermin mata hitam tanpa bingkai segi empat tepat daripada logam premium dengan kanta nilon berperingkat, dibangun melalui reka bentuk ODM label peribadi; 300 pasang/model."
+seoKeywords: "pengeluar cermin mata hitam tanpa bingkai segi empat tepat, cermin mata hitam logam tersuai OEM, kilang cermin mata hitam label peribadi, pembekal ODM cermin mata tanpa bingkai, pengeluar cermin mata hitam kanta nilon, pembangunan reka bentuk cermin mata hitam, pengeluar cermin mata hitam tersuai"
+---
+
+## Ciri-ciri Utama
+- **Estetik Tanpa Bingkai:** Struktur tanpa bingkai minimalis yang menampilkan komponen logam premium untuk tarikan fesyen mewah yang bergaya.
+- **Kejuruteraan Ketepatan:** Engsel struktur gabungan yang tahan lama direka untuk operasi yang konsisten, lancar dan kebolehpercayaan jangka panjang.
+- **Prestasi Lensa Elit:** Lensa nilon tahan hentaman yang menawarkan kejelasan optik luar biasa dengan kemungkinan pewarnaan yang boleh disesuaikan sepenuhnya.
+- **Keselesaan Diperhalusi:** Alas hidung logam yang anggun memberikan kesesuaian yang stabil dan hipoalergenik untuk pemakaian harian yang dilanjutkan.
+- **Gaya Canggih:** Reka bentuk unisex yang trendi yang memenuhi segmen pasaran premium yang mencari penyelesaian cermin mata yang mementingkan fesyen.
+- **Pembuatan Tersuai:** Perkhidmatan OEM dan ODM yang komprehensif dengan pelbagai pilihan penjenamaan dan kuantiti pesanan minimum 300 unit yang boleh diskalakan.
+
+## Sesuai Untuk
+- Merek Kacamata Premium
+- Pereka Kacamata Berkesan
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- runcit Dutypirlalu & Perjalanan
+- Label Fesyen Boutique
+
+## Gambaran Keseluruhan
+
+Menggabungkan minimalisme mewah dengan integriti struktur, reka bentuk tanpa bingkai ini menggunakan kerangka logam premium untuk mencapai estetik yang canggih dan mewah.
+
+Penyepaduan engsel struktur gabungan kejuruteraan ketepatan dan lensa nilon tahan hentaman memastikan rasa ringan tanpa menjejaskan ketahanan jangka panjang.
+
+Disokong oleh kuantiti pesanan minimum 300 unit yang fleksibel, perkhidmatan OEM dan ODM kami yang komprehensif membolehkan rumah fesyen mewah dan label butik untuk melaksanakan penjenamaan tersuai berskala penuh.

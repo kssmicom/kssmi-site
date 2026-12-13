@@ -11,7 +11,7 @@ materials:
       - 'Meningkatkan kedalaman warna bahan dan menentang pengumpulan kotoran.'
       - 'Sesuai untuk bingkai asetat klasik, koleksi logam mewah.'
     slug: 'polished'
-    image: '/media/products/kas-017-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-017-3.webp'
+    image: '/media/products/ks-6128-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6128-3.webp'
   - name: 'Mat / Diletup Pasir'
     subtitle: 'Kemasan beku tanpa pantulan yang dicipta dengan mengubah permukaan secara fizikal menggunakan zarah pelelas.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Menyembunyikan cap jari dan calar kecil, memberikan cengkaman sentuhan.'
       - 'Sesuai untuk bingkai logam reka bentuk industri, model sukan TR-90 atau asetat moden.'
     slug: 'matte-sandblasted'
-    image: '/media/products/kmo-234-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-234-1.webp'
+    image: '/media/products/ks-6120-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6120-1.webp'
   - name: 'Diberus'
     subtitle: 'Kemasan bertekstur yang menampilkan garisan sehala yang halus pada permukaan logam.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Menambah tekstur mekanikal mentah dan menutupi kehausan harian yang kecil.'
       - 'Sesuai untuk bingkai logam maskulin, reka bentuk seni bina titanium.'
     slug: 'brushed'
-    image: '/media/products/kms-117-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-117-5.webp'
+    image: '/media/products/ks-6012-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6012-5.webp'
   - name: 'Potongan Berlian'
     subtitle: 'Teknik pemesinan CNC ketepatan yang mengukir segi pelbagai dimensi yang memantulkan cahaya pada bingkai.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Mencipta kontras struktur yang tajam tanpa menambah berat.'
       - 'Sesuai untuk bingkai asetat berprofil tebal, model titanium berbingkai tebal premium.'
     slug: 'diamond-cut'
-    image: '/media/products/kas-111-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-111-9.webp'
+    image: '/media/products/ks-6129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6129-9.webp'
   - name: 'Penyelut / Tepi Syiling'
     subtitle: 'Proses pengecapan fizikal yang menekan corak alur berterusan ke dalam rim logam atau komponen.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Menambah cengkaman sentuhan dan butiran mekanikal yang rumit.'
       - 'Sesuai untuk bingkai dawai inspirasi vintaj, butiran pelipis cermin mata hitam premium dan kepingan hujung.'
     slug: 'knurling'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Penyaduran IP / PVD'
     subtitle: 'Proses salutan vakum yang mengikat lapisan logam nipis yang tahan lama pada bingkai.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Memberikan ketahanan calar yang melampau dan perlindungan hipoalergenik.'
       - 'Sesuai untuk bingkai optik dan cermin mata hitam titanium dan keluli tahan karat mewah dan pertengahan.'
     slug: 'ip-plating'
-    image: '/media/products/kjs-015-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-015-1.webp'
+    image: '/media/products/ks-6117-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6117-1.webp'
   - name: 'Pengecatan Warna'
     subtitle: 'Salutan cecair disembur pada bingkai dan dirawat untuk mencipta lapisan warna pepejal bukan logam.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Membolehkan padanan warna Pantone yang tepat dan pelekat dwitone.'
       - 'Sesuai untuk bingkai logam fesyen, cermin mata kanak-kanak yang berwarna-warni.'
     slug: 'color-painting'
-    image: '/media/products/kmo-251-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-251-1.webp'
+    image: '/media/products/ks-6297-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6297-1.webp'
   - name: 'Enamel / Epoksi'
     subtitle: 'Resin berwarna yang disuntik ke dalam rongga logam dan dirawat untuk membentuk tatah seperti seramik yang keras.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Menambah kedalaman warna yang terang dan setempat tanpa mengecat keseluruhan bingkai.'
       - 'Sesuai untuk bingkai logam wanita premium, rim cermin mata hitam retro yang terperinci.'
     slug: 'enamel'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
   - name: 'Berasaskan Getah'
     subtitle: 'Salutan poliuretana sentuhan lembut yang disapu pada bingkai atau pelipis yang tegar.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Menawarkan cengkaman anti-gelincir seperti kulit dan tahan peluh.'
       - 'Sesuai untuk cermin mata hitam sukan, bingkai pakaian aktif TR-90.'
     slug: 'rubberized'
-    image: '/media/products/kmo-256-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-256-1.webp'
+    image: '/media/products/ks-6114-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6114-1.webp'
   - name: 'Penganodan'
     subtitle: 'Proses elektrokimia yang menebalkan lapisan oksida semula jadi aluminium atau titanium untuk menghasilkan warna struktur.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Mewarnakan logam tanpa menambah berat atau mengelupas, sangat tahan kakisan.'
       - 'Sesuai untuk bingkai sukan aluminium-magnesium, cermin mata beta-titanium ringan.'
     slug: 'anodizing'
-    image: '/media/products/kto-018-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-018-1.webp'
+    image: '/media/products/ks-6180-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6180-1.webp'
   - name: 'Kemasan Antik'
     subtitle: 'Proses penamat pelbagai langkah yang melibatkan penyaduran dan pemberusan terpilih untuk mensimulasikan logam lama.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Mencipta estetika vintaj yang tulen sambil mengedap logam terhadap kakisan sebenar.'
       - 'Sesuai untuk koleksi optik warisan, penerbitan semula juruterbang atau panto klasik.'
     slug: 'antique-finish'
-    image: '/media/products/kto-022-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-kto-022-1.webp'
+    image: '/media/products/ks-6181-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6181-1.webp'
   - name: 'Goresan Kimia'
     subtitle: 'Proses penolakan berasaskan asid yang melarutkan corak ketumpatan tinggi yang tepat secara langsung ke dalam permukaan logam.'
     points:
@@ -99,5 +99,5 @@ materials:
       - 'Menghasilkan semula tekstur kompleks pada kawasan yang luas dengan lebih cekap daripada ukiran mekanikal.'
       - 'Sesuai untuk jambatan logam inspirasi vintaj dan butiran pelipis, rim hiasan premium.'
     slug: 'chemical-etching'
-    image: '/media/products/kms-139-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-139-5.webp'
+    image: '/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp'
 ---

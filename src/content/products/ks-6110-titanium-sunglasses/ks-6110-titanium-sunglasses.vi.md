@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát Titan tùy chỉnh"
+slug: "ks-6110-titanium-sunglasses"
+itemNo: "KS-6110"
+date: "2026-04-07"
+colors: "Đen & Xanh lá & Hồng & Đồi mồi & Hồng phấn"
+materials: "Titan cao cấp"
+serviceMode: "OEM & ODM ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Titanium Sunglasses"
+series: "sunglasses, titanium-sunglasses, luxury-eyewear, luxury-titanium-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính Titan cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Độc đáo, Thời trang, Phong cách, Xu hướng, Xa xỉ, Unisex"
+nosePads: "Đệm mũi đúc nguyên khối"
+hinge: "Bản lề cấu trúc thùng 2+1 & Tùy chỉnh theo yêu cầu"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-1.webp"
+gallery:
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-2.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-3.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-4.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-5.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-6.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-7.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-8.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-9.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-10.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-11.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-12.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-13.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-14.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-15.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-16.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-17.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-18.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-19.webp"
+  - "/media/products/ks-6110-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6110-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát titan tròn OEM theo yêu cầu | KS-6110"
+seoDescription: "Kính mát titan tròn với vành và càng kính mảnh, unisex bằng titan cao cấp, sản xuất theo quy cách OEM với lựa chọn tròng nylon; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát titan, kính mát titan tròn đặt riêng, kính mát titan nhãn hiệu riêng, nhà máy kính mát titan OEM, sản xuất kính titan ODM, kính mát titan tròn tùy chỉnh, nhà sản xuất kính titan"
+---
+
+## Đặc điểm
+
+- **Cấu trúc Titan:** Gọng và càng kính bằng titan cấp hàng không vũ trụ cao cấp mang lại cảm giác siêu nhẹ với tỷ lệ độ bền trên trọng lượng vượt trội.
+- **Phụ kiện chính xác:** Bản lề cấu trúc thùng 2+1 ổn định được thiết kế để vận hành trơn tru lâu dài và độ bền công nghiệp.
+- **Quang học hiệu suất cao:** Tròng kính nylon bền bỉ mang lại độ rõ nét vượt trội và khả năng chống va đập với các tùy chọn nhuộm màu và phủ lớp bảo vệ tùy chỉnh rộng rãi.
+- **Thiết kế ưu tiên sự thoải mái:** Đệm mũi đúc nguyên khối tích hợp mang lại sự vừa vặn an toàn, ổn định trong khi vẫn duy trì thẩm mỹ kiểu dáng đẹp và tối giản.
+- **Xây dựng thương hiệu riêng:** Nhiều phương pháp áp dụng logo bao gồm laser và dập nổi để đảm bảo khả năng hiển thị thương hiệu tác động cao cho các Thương hiệu Kính mắt Cao cấp.
+- **Sản xuất có thể mở rộng:** Khả năng tùy chỉnh OEM & ODM đầy đủ với MOQ 300 cái được thiết kế riêng cho các Nhà thiết kế kính mắt độc lập và Nhà phân phối nhãn hiệu riêng.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhà thời trang xa xỉ
+- Bán lẻ miễn thuế và du lịch
+- Thương hiệu thể thao và ô tô
+
+## Tổng quan
+
+Được chế tác từ titan cấp hàng không vũ trụ, KS-6110 cân bằng giữa sự thoải mái siêu nhẹ với khả năng phục hồi cấu trúc cần thiết cho kính mát cao cấp. Thẩm mỹ tối giản và đặc tính chất liệu cao cấp khiến nó trở thành lựa chọn nổi bật cho các bộ sưu tập xa xỉ ưu tiên cả độ bền và phong cách.
+
+Mẫu kính này có bản lề thùng 2+1 được kỹ thuật chính xác và tròng kính nylon có độ rõ nét cao, đảm bảo vận hành trơn tru lâu dài và hiệu suất thị giác vượt trội.
+
+Chúng tôi hỗ trợ tùy chỉnh OEM và ODM đầy đủ—bao gồm các lớp hoàn thiện đặt làm riêng và vị trí đặt logo—với số lượng đặt hàng tối thiểu là 300 cái, cho phép các nhà thiết kế độc lập và các thương hiệu boutique mở rộng danh mục nhãn hiệu riêng của họ với kính mắt titan chất lượng chuyên nghiệp.

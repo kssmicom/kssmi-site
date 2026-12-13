@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタマイズ対応アセテートサングラス"
+slug: "ks-6226-acetate-sunglasses"
+itemNo: "KS-6226"
+date: "2026-05-12"
+colors: "ブラック & レッド & ハバナ & ネオングリーン"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "受託製造 (OEM) & 設計製造 (ODM) (カスタマイズ対応)"
+moq: "300 本/モデル (100 本/カラー)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "51-19-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレーム・テンプル"
+lensMaterial: "高靭性ナイロンレンズ & カスタマイズ対応"
+designStyle: "スタイリッシュ、クラシック、トレンディ、ファッション、ユニーク、ユニセックス"
+nosePads: "一体型ノーズパッド"
+hinge: "4+3 バレルリベット構造ヒンジ & カスタマイズ対応 (5 バレル・スプリングヒンジ)"
+logo: "印刷、レーザー刻印、レーザー色入れ、箔押し、メタル装飾、エンボス加工、クリスタル装飾、立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量・高耐久・鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-1.webp"
+gallery:
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-2.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-3.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-4.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-5.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-6.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-7.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-8.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-9.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-10.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-11.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-12.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-13.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-14.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-15.webp"
+  - "/media/products/ks-6226-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6226-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "特注角丸長方形アセテートサングラス工場 | KS-6226"
+seoDescription: "細いテンプルと鮮やかなレッドやハバナの色合いを持つ角丸長方形サングラス。マツケリ（Mazzucchelli）アセテート製で、プライベートブランドのOEM/ODMラインとして生産。最小発注300本/モデル。"
+seoKeywords: "角丸長方形アセテートサングラス, アセテートサングラス特注工場, マツケリアセテートサングラスメーカー, 角丸サングラスプライベートブランド, アセテートサングラスOEM ODM生産, 角丸長方形アイウェア特注, アセテートサングラスOEM開発"
+---
+
+## 特徴
+
+- **プレミアム素材：** 高品質な Mazzucchelli, JIMEI, JINYU アセテート 構造により、軽量で耐久性があり、鮮やかな仕上がりで高級感を演出します。
+- **高耐久ハードウェア：** 常にスムーズな動作と長期的な構造的完全性を維持するように設計された、堅牢な 4+3 バレルリベット構造ヒンジ を採用。
+- **高性能光学レンズ：** 優れた透明度と耐衝撃性を備えた高靭性ナイロンレンズ。完全なカスタマイズオプションも利用可能です。
+- **人間工学に基づいた設計：** 一体型ノーズパッドと精密にバランスの取れた構造により、一日中快適に過ごせる安全で低刺激なフィット感を実現。
+- **多彩なデザイン性：** クラシックとトレンドの要素をシームレスに融合させた、スタイリッシュでユニークなユニセックスデザイン。世界市場での訴求力を備えています。
+- **拡張可能な製造体制：** 高級ファッションハウスや独立系アイウェアデザイナー向けに、競争力のある最小注文数300個からの包括的なOEMおよびODMカスタマイズを提供。
+
+## 最適
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- ブティックファッションブランド
+- 免税店・旅行小売
+
+## 概要
+
+プレミアムな Mazzucchelli, JIMEI, JINYU アセテート から精密に作られた KS-6226 は、世界の高級市場の厳しい要求に応える、鮮やかで耐久性のある美しさを提供します。
+
+各フレームには、堅牢な 4+3 バレルリベット構造ヒンジ と一体型ノーズパッドが採用されており、常にスムーズな動作と優れた装着感を実現しています。
+
+競争力のある最小注文数 300 個 で、広範な特注変更をサポート。この多用途なモデルにより、ラグジュアリーファッションブランドや独立系デザイナーは、信頼できる 受託製造 (OEM) および 設計製造 (ODM) を通じてポートフォリオを拡大することが可能です。

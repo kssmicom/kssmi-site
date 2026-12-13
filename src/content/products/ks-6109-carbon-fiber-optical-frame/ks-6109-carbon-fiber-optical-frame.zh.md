@@ -1,0 +1,77 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制碳纤维光学镜架"
+slug: "ks-6109-carbon-fiber-optical-frame"
+itemNo: "KS-6109"
+date: "2026-04-05"
+colors: "碳纤维 & 锡兰乌木 & 白橡木 & 沙比利木"
+materials: "优质碳纤维与钛金属"
+serviceMode: "代工生产 (OEM) & 设计制造 (ODM)"
+moq: "200 副/款"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Carbon Fiber"
+series: "optical-frames, carbon-fiber-eyewear, carbon-fiber-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-150mm & 定制服务"
+frameMaterial: "优质碳纤维镜框与钛金属镜腿"
+lensMaterial: "坚韧尼龙镜片 & 定制服务"
+designStyle: "独特, 时尚, 格调, 潮流, 奢华, 中性"
+nosePads: "金属鼻托"
+hinge: "2+1 桶形结构铰链 & 定制服务"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+carbonFiberFeature: "轻质 & 高强度重量比 & 柔韧性 & 耐用性 & 低致敏性 & 独特纹理"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-1.webp"
+gallery:
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-2.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-3.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-4.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-5.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-6.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-7.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-8.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-9.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-10.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-11.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-12.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-13.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-14.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-15.webp"
+  - "/media/products/ks-6109-carbon-fiber-optical-frame/oem-odm-customized-carbon-fiber-optical-frame-ks-6109-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "定制长方形碳纤维光学镜架工厂 | KS-6109"
+seoDescription: "长方形碳纤维光学镜架，木纹前框搭配纤细钛金属镜腿；可针对自有品牌调整纹理与贴合度。200 付/款起。"
+seoKeywords: "定制长方形碳纤维光学镜架, 木纹碳纤维镜架制造商, 钛金属镜腿光学镜架工厂, 自有品牌碳纤维眼镜架, 碳纤维光学镜架OEM, 长方形眼镜架供应商, 定制 碳纤维眼镜开发"
+---
+
+## 特点
+- **航空级材料：** 高性能碳纤维镜框与轻质钛金属镜腿，提供卓越的耐用性和超轻的佩戴感。
+- **耐用五金：** 精密设计的 2+1 桶形结构铰链，确保长期使用的顺滑度与稳定性。
+- **优质光学：** 坚韧尼龙镜片，符合高端眼镜标准，提供卓越的抗冲击性和光学清晰度。
+- **全天舒适：** 低致敏性金属鼻托，专为长时间佩戴的稳定性与舒适度而设计。
+- **奢华美学：** 独特的碳纤维编织纹理配合高级表面处理，展现精致的高端时尚魅力。
+- **规模化生产：** 全面的 OEM 和 ODM 定制支持，为全球批发商提供 200 付的起订量策略。
+
+## 适用对象
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 奢侈时装品牌
+- 运动与汽车生活方式品牌
+- 高端光学连锁
+
+## 概览
+
+将高性能碳纤维与精干的钛金属镜腿相结合，KS-6109 堪称坚固且精致的眼镜工程典范。其独特的编织纹理和高级表面处理专为满足奢华光学市场的需求而设计。
+
+集成精密设计的 2+1 桶形结构铰链系统和低致敏性金属鼻托，确保了操作的持续顺滑以及稳固舒适的佩戴体验。
+
+凭借灵活的 200 付起订量，我们提供全面的 ODM 和 OEM 支持，助力独立设计师和高端零售商轻松扩展其定制眼镜系列。

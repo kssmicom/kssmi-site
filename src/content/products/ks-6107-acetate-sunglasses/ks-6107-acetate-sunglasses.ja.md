@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムアセテートサングラス"
+slug: "ks-6107-acetate-sunglasses"
+itemNo: "KS-6107"
+date: "2026-05-09"
+colors: "ブラック & ホワイト & グリーン & トータスシェル"
+materials: "プレミアム アセテート Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "受託製造 (OEM) & 設計製造 (ODM) (カスタマイズ対応)"
+moq: "300 本/モデル (100 本/カラー)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "61-11-140mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレーム・テンプル"
+lensMaterial: "高耐久ナイロンレンズ & カスタマイズ対応"
+designStyle: "フラットトップ, オーバーサイズ, 大胆, ラグジュアリー, ユニセックス"
+nosePads: "一体型ノーズパッド"
+hinge: "3+2 枚蝶番構造 & カスタマイズ対応"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-1.webp"
+gallery:
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-2.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-3.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-4.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-5.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-6.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-7.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-8.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-9.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-10.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-11.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-12.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-13.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-14.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-15.webp"
+  - "/media/products/ks-6107-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6107-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "特注マツケリアセテートフラットトップサングラスOEM工場 | KS-6107"
+seoDescription: "マツケリ（Mazzucchelli）アセテートのオーバーサイズなフラットトップサングラス。OEM自社ブランド案件向けに、ナイロンレンズ選択と300本/モデルから対応します。"
+seoKeywords: "フラットトップサングラスメーカー, オーバーサイズアセテートサングラスOEM, マツケリアセテートサングラス工場, カスタムフラットトップサングラス, オーバーサイズプライベートブランドサングラス, アセテートサングラスサプライヤー, OEMサングラス開発"
+---
+
+## 特徴
+
+- **プレミアム素材:** Mazzucchelli, JIMEI, JINYU の高級アセテートを採用。洗練された美しさと、鮮やかで深みのある色彩を長期間維持します。
+- **精密設計:** プロ仕様の耐久性とスムーズな動作を実現するため、安定した 3+2 枚蝶番構造を採用しています。
+- **優れた光学性能:** 耐衝撃性と視覚的な透明度に優れた高耐久ナイロンレンズを使用。幅広いカスタマイズオプションも用意しています。
+- **人間工学に基づいた快適性:** 一体型ノーズパッドと軽量フレーム構造により、一日中着用しても疲れない、安定したバランスの良いフィット感を実現。
+- **多様なブランディング:** レーザー刻印、メタル装飾、箔押しなど、ブランドアイデンティティに応じた多彩なロゴ加工が可能です。
+- **柔軟な生産体制:** 最小注文数量（MOQ） 300 個 からの完全な OEM・ODM 対応。高級アイウェアブランドやラグジュアリーファッションハウスに最適です。
+
+## 最適
+
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- コンセプトストア・マルチブランド店
+- 百貨店グループ
+
+## 概要
+
+大胆なオーバーサイズプロポーションと特徴的なフラットトップシルエットが際立つ KS-6107 は、Mazzucchelli, JIMEI, JINYU のプレミアムアセテートを贅沢に使用し、類まれな深みと耐久性を実現しています。
+
+精密に設計された 3+2 枚蝶番と高耐久ナイロンレンズにより、頻繁な使用においても構造的な整合性と視界の明瞭さを維持します。
+
+最小注文数量 300 個 からの完全な OEM および ODM カスタマイズに対応。ラグジュアリーファッションハウスや独立系デザイナーが独自のアイウェアコンセプトを具現化するための、拡張性の高いベースモデルとなります。

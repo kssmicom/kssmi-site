@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát Axetat tùy chỉnh"
+slug: "ks-6062-acetate-sunglasses"
+itemNo: "KS-6062"
+date: "2026-05-09"
+colors: "Đen & Đồi mồi & Xám hồng nhạt & Hồng mờ"
+materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "54-19-140mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính Axetat cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Độc đáo, Phong cách, Thời thượng, Xa xỉ, Unisex"
+nosePads: "Đệm mũi liền khối"
+hinge: "Bản lề cấu trúc 3+2 thùng & Tùy chỉnh theo yêu cầu"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền & Rực rỡ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-1.webp"
+gallery:
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-2.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-3.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-4.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-5.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-6.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-7.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-8.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-9.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-10.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-11.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-12.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-13.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-14.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-15.webp"
+  - "/media/products/ks-6062-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6062-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát bầu dục mảnh theo yêu cầu | KS-6062"
+seoDescription: "Kính mát bầu dục mảnh với mặt trước kết hợp vật liệu và càng bằng axetat Mazzucchelli. Tùy chỉnh lựa chọn tròng nylon cho đơn nhãn hiệu riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát bầu dục, kính mát mảnh đặt riêng OEM, xưởng kính mát càng axetat Mazzucchelli, kính mát bầu dục nhãn hiệu riêng, nhà cung cấp kính mát, nhà sản xuất kính mát OEM, kính mát bầu dục đặt riêng"
+---
+
+## Đặc điểm
+- **Chất liệu cao cấp:** Cấu tạo từ Axetat Mazzucchelli, JIMEI, JINYU cao cấp mang lại gọng kính rực rỡ, nhẹ và bền cho các thương hiệu thời trang xa xỉ.
+- **Phụ kiện chắc chắn:** Bản lề cấu trúc 3+2 thùng chuyên nghiệp được thiết kế để vận hành trơn tru liên tục và độ bền lâu dài.
+- **Quang học vượt trội:** Tròng kính nylon bền bỉ hiệu suất cao với khả năng nhuộm màu và phủ lớp bảo vệ tùy chỉnh rộng rãi cho các nhà thiết kế kính mắt cao cấp.
+- **Thiết kế công thái học:** Đệm mũi liền khối mượt mà mang lại cảm giác vừa vặn an toàn, thoải mái khi đeo hàng ngày trong thời gian dài trên mọi hình dáng khuôn mặt.
+- **Nghệ thuật chế tác tinh xảo:** Kích thước gọng kính 54-19-140mm được chế tác tỉ mỉ đảm bảo tính thẩm mỹ unisex tinh tế với lớp hoàn thiện đánh bóng thủ công cao cấp.
+- **Sản xuất linh hoạt:** Khả năng tùy chỉnh OEM và ODM toàn diện với số lượng đặt hàng tối thiểu thấp 300 chiếc được thiết kế riêng cho các nhãn hiệu thời trang Boutique và nhà thiết kế kính mắt độc lập.
+
+## Phù hợp cho
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhãn thời trang boutique
+- Nhà thời trang xa xỉ
+- Cửa hàng khái niệm & đa nhãn
+
+## Tổng quan
+Được chế tác tỉ mỉ từ axetat Mazzucchelli, JIMEI, JINYU chính hãng, dòng KS-6062 nhấn mạnh vào độ sâu màu sắc rực rỡ và độ bền cao cấp cho thị trường xa xỉ.
+
+Sự kết hợp của bản lề cấu trúc 3+2 thùng và đệm mũi công thái học mang lại sự cân bằng hoàn hảo giữa độ tin cậy cơ học và sự thoải mái khi đeo hàng ngày.
+
+Kssmi hỗ trợ tùy chỉnh toàn diện theo yêu cầu và xây dựng thương hiệu riêng bắt đầu từ 300 chiếc, cung cấp cho các nhà thiết kế độc lập một con đường linh hoạt để sản xuất kính mắt cao cấp.

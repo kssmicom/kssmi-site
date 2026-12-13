@@ -11,7 +11,7 @@ materials:
       - 'Dampak visual sing kuwat'
       - 'Cocog kanggo pigura asetat sing kandel'
     slug: 'solid-opaque'
-    image: '/media/products/kas-129-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-129-9.webp'
+    image: '/media/products/ks-6289-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6289-9.webp'
   - name: 'Bening / Kristal'
     subtitle: 'Warna bening utawa rada diwarnai kanthi transmisi cahya sing dhuwur.'
     points:
@@ -19,7 +19,7 @@ materials:
       - 'Nuduhake piranti keras ing njero'
       - 'Becik kanggo desain pigura minimalis'
     slug: 'transparent-crystal'
-    image: '/media/products/kas-106-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-106-13.webp'
+    image: '/media/products/ks-6147-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6147-13.webp'
   - name: 'Susu / Opal'
     subtitle: 'Warna semi-transparan kanthi efek alus kaya awan.'
     points:
@@ -27,7 +27,7 @@ materials:
       - 'Tampilan pastel sing alus'
       - 'Cocog kanggo gaya feminin lan pemuda'
     slug: 'milky-opal'
-    image: '/media/products/kas-113-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-113-9.webp'
+    image: '/media/products/ks-6133-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6133-9.webp'
   - name: 'Neon / Fluoresen'
     subtitle: 'Warna ultra-padhang kanthi saturasi dhuwur.'
     points:
@@ -35,7 +35,7 @@ materials:
       - 'Energik lan modern'
       - 'Cocog kanggo olahraga lan koleksi pemuda'
     slug: 'neon-fluorescent'
-    image: '/media/products/kas-102-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-102-21.webp'
+    image: '/media/products/ks-6261-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6261-21.webp'
   - name: 'Penyu / Havana'
     subtitle: 'Campuran klasik saka warna coklat, ireng, lan ambar.'
     points:
@@ -43,7 +43,7 @@ materials:
       - 'Anget lan langgeng'
       - 'Becik kanggo gaya klasik lan vintage'
     slug: 'tortoise-havana'
-    image: '/media/products/kas-122-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-122-1.webp'
+    image: '/media/products/ks-6065-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6065-1.webp'
   - name: 'Garis-garis / Striated'
     subtitle: 'Pola warna linear kanthi garis-garis sing katon ing bahan.'
     points:
@@ -51,7 +51,7 @@ materials:
       - 'Terstruktur lan grafis'
       - 'Cocog kanggo gaya bisnis lan arsitektur'
     slug: 'striated-striped'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
   - name: 'Sungu / Kayu / Marmer'
     subtitle: 'Tekstur sing diilhami saka alam sing nirokake sungu, kayu, utawa watu.'
     points:
@@ -59,7 +59,7 @@ materials:
       - 'Premium lan digawe tangan'
       - 'Cocog kanggo pigura mewah lan inspirasi lingkungan'
     slug: 'horn-wood-marble'
-    image: '/media/products/kas-126-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-126-1.webp'
+    image: '/media/products/ks-6085-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6085-1.webp'
   - name: 'Kelip-kelip / Sparkle'
     subtitle: 'A rampung kanthi serpihan reflektif utawa foil sing dilebokake ing materi.'
     points:
@@ -67,7 +67,7 @@ materials:
       - 'Dekoratif lan wani'
       - 'Cocog kanggo pigura fashion sing nyolok'
     slug: 'glitter-sparkle'
-    image: '/media/products/kjs-023-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-023-1.webp'
+    image: '/media/products/ks-6056-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6056-1.webp'
   - name: 'Gradasi / Fade'
     subtitle: 'Transisi warna sing alus saka peteng menyang padhang.'
     points:
@@ -75,7 +75,7 @@ materials:
       - 'Krasa visual sing luwih entheng'
       - 'Cocog kanggo panggunaan saben dina lan pigura gedhe'
     slug: 'gradient-fade'
-    image: '/media/products/kas-101-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-101-13.webp'
+    image: '/media/products/ks-6008-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6008-13.webp'
   - name: 'Loro Warna / Bi-color'
     subtitle: 'Bagean sing jelas antarane rong warna sing beda.'
     points:
@@ -83,7 +83,7 @@ materials:
       - 'Wani lan grafis'
       - 'Cocog kanggo gaya retro lan busana jalanan'
     slug: 'two-tone-bi-color'
-    image: '/media/products/kao-341-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-341-1.webp'
+    image: '/media/products/ks-6293-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6293-1.webp'
   - name: 'Dilaminasi'
     subtitle: 'Proses asetat berlapis sing nggabungake warna sing beda-beda.'
     points:
@@ -91,7 +91,7 @@ materials:
       - 'Kontrol warna merek sing kuwat'
       - 'Becik kanggo pigura OEM premium'
     slug: 'laminated'
-    image: '/media/products/kas-119-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-119-1.webp'
+    image: '/media/products/ks-6028-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6028-1.webp'
   - name: 'Blok Warna'
     subtitle: 'Pigura sing digawe saka bagean warna sing kapisah.'
     points:
@@ -99,7 +99,7 @@ materials:
       - 'Campuran warna sing fleksibel'
       - 'Cocog kanggo garis pemuda lan modular'
     slug: 'color-block'
-    image: '/media/products/kao-015-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-015-1.webp'
+    image: '/media/products/ks-6239-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6239-1.webp'
   - name: 'Glossy vs Matte'
     subtitle: 'Perawatan permukaan sing ngganti pantulan lan sentuhan.'
     points:
@@ -107,7 +107,7 @@ materials:
       - 'Glossy sumunar, matte menehi genggeman'
       - 'Cocog kanggo gaya mewah utawa aktif'
     slug: 'glossy-vs-matte'
-    image: '/media/products/kao-310-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-kao-310-1.webp'
+    image: '/media/products/ks-6208-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6208-1.webp'
   - name: 'Plating Standar'
     subtitle: 'Lapisan logam dilapisi listrik ing pigura logam.'
     points:
@@ -115,7 +115,7 @@ materials:
       - 'Mbantu nahan karat'
       - 'Becik kanggo penerbang lan pigura logam'
     slug: 'standard-plating'
-    image: '/media/products/kjs-013-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-013-1.webp'
+    image: '/media/products/ks-6254-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6254-1.webp'
   - name: 'Rampung Antik'
     subtitle: 'Rampung logam sing wis tuwa sing nggawe tampilan vintage.'
     points:
@@ -123,7 +123,7 @@ materials:
       - 'Rasa sejarah sing diilhami'
       - 'Cocog kanggo gaya logam vintage'
     slug: 'antique-finishes'
-    image: '/media/products/kjs-022-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-022-3.webp'
+    image: '/media/products/ks-6035-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6035-3.webp'
   - name: 'Enamel / Resin'
     subtitle: 'Resin warna sing diisi ing alur ing bagean logam.'
     points:
@@ -131,5 +131,5 @@ materials:
       - 'Rata lan presisi'
       - 'Cocog kanggo pigura logam kombinasi sing rinci'
     slug: 'enamel-epoxy'
-    image: '/media/products/kmo-257-metal-optical-frames/oem-odm-customized-metal-optical-frames-kmo-257-1.webp'
+    image: '/media/products/ks-6155-metal-optical-frames/oem-odm-customized-metal-optical-frames-ks-6155-1.webp'
 ---

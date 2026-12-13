@@ -1,0 +1,67 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Carbon Fiber Sunglasses"
+slug: "ks-6266-carbon-fiber-sunglasses"
+itemNo: "KS-6266"
+date: "2026-04-05"
+colors: "Original Carbon Fiber Color (Matte Black, Glossy Black, Colored Weave, Forged Carbon)"
+materials: "Premium Carbon Fiber"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "200 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Carbon Fiber"
+series: "sunglasses, carbon-fiber-eyewear, carbon-fiber-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "49-19-145mm & Customization"
+frameMaterial: "Premium Carbon Fiber Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Classic, Fashion, Stylish, Trendy, Luxury, Unisex"
+nosePads: "Silicone Nose Pads"
+hinge: "2+1 Barrel Structure Hinges & Customization"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+carbonFiberFeature: "Lightweight & High Strength-to-Weight Ratio & Flexibility & Durability & Hypoallergenic & Unique Texture"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-1.webp"
+gallery:
+  - "/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-2.webp"
+  - "/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-3.webp"
+  - "/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-4.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Custom Flat-Top Square Carbon Fiber Sunglasses Factory | KS-6266"
+seoDescription: "Flat-top square carbon fiber sunglasses; specify matte, glossy or forged carbon finishes and the frame fit for private label work, 200 pairs/model per style."
+seoKeywords: "custom flat-top square carbon fiber sunglasses, flat top square carbon fiber sunglasses manufacturer, carbon fiber sunglasses factory, private label flat-top sunglasses, OEM/ODM carbon fiber sunglasses supplier, forged carbon sunglasses development, custom carbon fiber sunglasses manufacturer"
+---
+
+## Technical Features
+
+- **Aerospace-Grade Material:** Premium carbon fiber frame and temples offering an ultra-lightweight feel with an extreme strength-to-weight ratio.
+- **Durable Hardware:** Stable 2+1 barrel structure hinges engineered for long-term operational smoothness and structural integrity.
+- **Premium Optics:** Tenacious nylon lenses providing high-performance clarity with extensive custom tinting and coating options.
+- **All-Day Comfort:** Hypoallergenic silicone nose pads designed for a secure, pressure-free fit during extended professional use.
+- **Aesthetic Versatility:** Multiple carbon fiber finishes including Matte Black, Glossy Black, and Forged Carbon to suit diverse brand identities.
+- **Scalable Production:** Comprehensive OEM & ODM customization services with a competitive 200-piece MOQ for global wholesale distribution.
+
+## Perfect For
+
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- Luxury Fashion Houses
+- Sports & Automotive Lifestyle Labels
+- Concept & Multi-Brand Stores
+
+## Overview
+
+Crafted for discerning brands, the KS-6266 combines the technical superiority of aerospace-grade carbon fiber with a timeless, unisex aesthetic. Its ultra-lightweight frame provides exceptional strength and a distinctive texture that signals premium quality to the high-end retail market.
+
+The integration of precision-engineered 2+1 barrel hinges and hypoallergenic silicone nose pads ensures all-day comfort and long-term durability across diverse user profiles.
+
+Supporting full OEM and ODM scope with a low 200-piece minimum order quantity, this model allows luxury labels and independent designers to easily integrate advanced material innovation into their private label collections.

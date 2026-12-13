@@ -11,7 +11,7 @@ materials:
       - 'समृद्ध स्तरित रंग और पॉलिश फिनिश'
       - 'बोल्ड सिल्हूट में आकार देना आसान'
     slug: 'acetate-eyewear'
-    image: '/media/products/kas-007-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-007-1.webp'
+    image: '/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-1.webp'
 
   - name: 'टाइटेनियम आईवियर'
     subtitle: 'ताकत, जंग प्रतिरोध और आराम के साथ एक हल्का प्रीमियम धातु सामग्री।'
@@ -20,7 +20,7 @@ materials:
       - 'बहुत हल्का, मजबूत और हाइपोएलर्जेनिक'
       - 'मिनिमलिस्ट प्रीमियम डिज़ाइनों के लिए आदर्श'
     slug: 'titanium-eyewear'
-    image: '/media/products/kts-212-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kts-212-1.webp'
+    image: '/media/products/ks-6196-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6196-1.webp'
 
   - name: 'बीटा टाइटेनियम आईवियर'
     subtitle: 'उत्कृष्ट आकार पुनर्प्राप्ति और पतली प्रोफ़ाइल के साथ एक लचीली प्रीमियम धातु।'
@@ -29,7 +29,7 @@ materials:
       - 'उत्कृष्ट बेंडिंग रिकवरी'
       - 'पतले, स्क्रूलेस डिज़ाइन के लिए अच्छा'
     slug: 'beta-titanium-eyewear'
-    image: '/media/products/kjs-005-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-kjs-005-1.webp'
+    image: '/media/products/ks-6076-titanium-sunglasses/oem-odm-customized-titanium-sunglasses-ks-6076-1.webp'
 
   - name: 'मोनेल / निकल सिल्वर आईवियर'
     subtitle: 'स्थिर आकार देने और आसान असेंबली के साथ एक क्लासिक धातु सामग्री।'
@@ -38,7 +38,7 @@ materials:
       - 'बनाने और समायोजित करने में आसान'
       - 'विंटेज-प्रेरित डिज़ाइनों के लिए अच्छा'
     slug: 'monel-nickel-silver-eyewear'
-    image: '/media/products/kjs-024-metal-sunglasses/oem-odm-customized-metal-sunglasses-kjs-024-1.webp'
+    image: '/media/products/ks-6170-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6170-1.webp'
 
   - name: 'कार्बन फाइबर आईवियर'
     subtitle: 'एक मजबूत, हल्के ढांचे के साथ एक उच्च प्रदर्शन सामग्री।'
@@ -47,7 +47,7 @@ materials:
       - 'उच्च शक्ति के साथ बहुत हल्का'
       - 'विशिष्ट बुनी हुई बनावट और आधुनिक अपील'
     slug: 'carbon-fiber-eyewear'
-    image: '/media/products/kss-033-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-kss-033-1.webp'
+    image: '/media/products/ks-6266-carbon-fiber-sunglasses/oem-odm-customized-carbon-fiber-sunglasses-ks-6266-1.webp'
 
   - name: 'नायलॉन आईवियर'
     subtitle: 'मौसम प्रतिरोध और स्थायित्व के साथ एक कठोर प्रदर्शन सामग्री।'
@@ -56,7 +56,7 @@ materials:
       - 'दरार और तनाव प्रतिरोधी संरचनाएं'
       - 'एक्टिववियर डिज़ाइनों के लिए अच्छा'
     slug: 'nylon-eyewear'
-    image: '/media/products/kas-311-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-311-1.webp'
+    image: '/media/products/ks-6183-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6183-1.webp'
 
   - name: 'TR-90 आईवियर'
     subtitle: 'लचीलेपन और पूरे दिन के आराम के साथ एक अल्ट्रा-लाइट मेमोरी सामग्री।'
@@ -65,7 +65,7 @@ materials:
       - 'आकार की रिकवरी के साथ लचीला'
       - 'लंबे समय तक पहनने के लिए आरामदायक'
     slug: 'tr90-eyewear'
-    image: '/media/products/kas-164-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-164-1.webp'
+    image: '/media/products/ks-6162-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6162-1.webp'
 
   - name: 'पॉलीकार्बोनेट (PC) आईवियर'
     subtitle: 'टिकाऊपन और बड़े पैमाने पर उत्पादन के लिए डिज़ाइन की गई एक उच्च-प्रभाव वाली सामग्री।'
@@ -74,7 +74,7 @@ materials:
       - 'शैटर-रेज़िस्टेंट और टिकाऊ'
       - 'थोक कार्यक्रमों के लिए उपयुक्त'
     slug: 'polycarbonate-pc-eyewear'
-    image: '/media/products/kas-142-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-142-1.webp'
+    image: '/media/products/ks-6244-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6244-1.webp'
 
   - name: 'स्टेनलेस स्टील आईवियर'
     subtitle: 'पतले प्रोफाइल और विश्वसनीय पहनने के साथ एक टिकाऊ धातु।'
@@ -83,7 +83,7 @@ materials:
       - 'मजबूत और पतले आकारों के लिए उपयुक्त'
       - 'स्वच्छ आधुनिक डिज़ाइनों के लिए उपयुक्त'
     slug: 'stainless-steel-eyewear'
-    image: '/media/products/kms-227-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-227-1.webp'
+    image: '/media/products/ks-6093-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6093-1.webp'
 
   - name: 'मेमोरी मेटल आईवियर'
     subtitle: 'लचीले दैनिक पहनने के लिए डिज़ाइन किया गया एक आकार-पुनर्प्राप्ति धातु।'
@@ -92,7 +92,7 @@ materials:
       - 'दैनिक उपयोग से होने वाले नुकसान को कम करने में मदद करता है'
       - 'कलेक्शन में कार्यात्मक मूल्य जोड़ता है'
     slug: 'memory-metal-eyewear'
-    image: '/media/products/kms-136-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-136-1.webp'
+    image: '/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp'
 
   - name: 'एल्यूमीनियम आईवियर'
     subtitle: 'कठोर संरचना और बोल्ड सतह परिष्करण के साथ एक हल्का धातु।'
@@ -101,7 +101,7 @@ materials:
       - 'हल्का, कठोर और परिष्कृत करने में आसान'
       - 'एनोडाइज़्ड रंगों के साथ अच्छी तरह से काम करता है'
     slug: 'aluminum-eyewear'
-    image: '/media/products/kms-229-metal-sunglasses/oem-odm-customized-metal-sunglasses-kms-229-1.webp'
+    image: '/media/products/ks-6277-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6277-1.webp'
 
   - name: 'बायो-एसीटेट आईवियर'
     subtitle: 'एसीटेट के रूप और अनुभव के साथ एक पौधे-आधारित सामग्री।'
@@ -110,7 +110,7 @@ materials:
       - 'बायोडिग्रेडेबल और पौधे-आधारित'
       - 'ईएसजी-केंद्रित कलेक्शन के लिए अच्छा'
     slug: 'bio-acetate-eyewear'
-    image: '/media/products/kas-020-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-020-4.webp'
+    image: '/media/products/ks-6200-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6200-4.webp'
 
   - name: 'लकड़ी / बांस आईवियर'
     subtitle: 'ग्रेन बनावट और एक विशिष्ट रूप के साथ एक प्राकृतिक सामग्री।'
@@ -128,7 +128,7 @@ materials:
       - 'प्राकृतिक और दस्तकारी फिनिश'
       - 'अत्यधिक विशिष्ट प्रीमियम सामग्री'
     slug: 'buffalo-horn-eyewear'
-    image: '/media/products/kas-304-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-304-5.webp'
+    image: '/media/products/ks-6279-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6279-5.webp'
 
   - name: 'इंजेक्शन सीपी आईवियर'
     subtitle: 'कुशल फैशन उत्पादन के लिए एक लागत प्रभावी मोल्डेड सामग्री।'
@@ -137,7 +137,7 @@ materials:
       - 'चमकदार फिनिश और कुशल उत्पादन'
       - 'वाणिज्यिक वॉल्यूम कार्यक्रमों के लिए अच्छा'
     slug: 'injection-cp-eyewear'
-    image: '/media/products/kas-301-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-kas-301-5.webp'
+    image: '/media/products/ks-6026-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6026-5.webp'
 
   - name: 'अल्टेम (PEI) आईवियर'
     subtitle: 'गर्मी प्रतिरोध और मजबूत आकार प्रतिधारण के साथ एक उच्च-स्थिरता राल।'

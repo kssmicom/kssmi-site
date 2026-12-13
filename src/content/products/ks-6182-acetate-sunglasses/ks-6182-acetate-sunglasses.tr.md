@@ -1,0 +1,78 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Lüks Asetat Güneş Gözlükleri"
+slug: "ks-6182-acetate-sunglasses"
+itemNo: "KS-6182"
+date: "2026-05-10"
+colors: "Siyah-Altın & Siyah-Gümüş & Kristal & Kırmızı"
+materials: "Premium Mazzucchelli, JIMEI, JINYU Asetat & Özelleştirme"
+serviceMode: "OEM / ODM Üretim – Özelleştirme"
+moq: "300 çift/model (100 çift/renk)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, luxury-eyewear, luxury-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-18-145mm & Özelleştirme"
+frameMaterial: "Premium Asetat Çerçeve ve Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Cesur, Lüks, Şık, Benzersiz, Trend, Unisex"
+nosePads: "Entegre Burun Tamponları"
+hinge: "3+2 Menteşe Yapısı & Özelleştirme (5 Menteşeli & Yaylı Menteşeler)"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+acetateFeature: "Hafif & Dayanıklı & Canlı"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-1.webp"
+gallery:
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-2.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-3.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-4.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-5.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-6.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-7.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-8.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-9.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-10.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-11.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-12.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-13.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-14.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-15.webp"
+  - "/media/products/ks-6182-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6182-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Özel Sekizgen Asetat Güneş Gözlüğü Üreticisi | KS-6182"
+seoDescription: "Yarı şeffaf kırmızı asetatlı cesur sekizgen güneş gözlükleri, naylon lensli. Lens özelliklerini seçin ve asetat renklerini uyarlayın, 300 çift/model."
+seoKeywords: "özel güneş gözlüğü üreticisi, asetat güneş gözlükleri OEM ODM, özel etiket asetat güneş gözlükleri, Mazzucchelli asetat güneş gözlüğü üreticisi, sekizgen asetat güneş gözlüğü fabrikası, özel naylon lensli güneş gözlükleri, özel asetat güneş gözlükleri OEM"
+---
+
+## Özellikler
+
+- **Premium Malzeme:** Canlı, hafif ve dayanıklı bir estetik sunan yüksek kaliteli Mazzucchelli, JIMEI, JINYU asetat yapı.
+- **Güvenilir Donanım:** Tutarlı çalışma pürüzsüzlüğü ve uzun süreli dayanıklılık için tasarlanmış profesyonel 3+2 menteşe yapısı.
+- **Gelişmiş Optik:** Kapsamlı özel renklendirme ve kaplama seçenekleri sunan, üstün netlik sağlayan dayanıklı naylon lensler.
+- **Ergonomik Tasarım:** Sorunsuz bir uyum ve gün boyu artırılmış kullanım konforu için tasarlanmış entegre burun tamponları.
+- **Hassas Mühendislik:** Ismarlama marka spesifikasyonları için tam özelleştirme destekli, rafine 52-18-145mm çerçeve boyutları.
+- **Ölçeklenebilir Üretim:** Lüks Moda Evleri ve Premium Gözlük Markaları için özel olarak hazırlanmış, 300 adetlik düşük minimum sipariş miktarı ile tam OEM ve ODM özelleştirme yetenekleri.
+
+## İçin Mükemmel
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Lüks Moda Evleri
+- Butik Moda Markaları
+- Duty-Free ve Seyahat Perakendecileri
+
+## Genel Bakış
+
+Mazzucchelli asetatın canlı estetiğini yüksek performanslı naylon optiklerle birleştiren bu çerçeveler, cesur tasarım ve malzeme uzun ömürlülüğünün sentezini temsil ediyor. Benzersiz, unisex profil, çağdaş lüks gözlük pazarının değişen taleplerine hitap ediyor.
+
+Hassas mühendislikle üretilmiş 3+2 menteşeler ve ergonomik entegre köprü, tutarlı mekanik performans ve farklı yüz şekillerinde sorunsuz bir uyum sağlar.
+
+300 adetten başlayan tam OEM ve ODM özelleştirme seçeneğiyle sunulan bu model, premium markaların vizyonlarını Kssmi'nin uzman üretim tecrübesiyle büyütmelerine olanak tanır.

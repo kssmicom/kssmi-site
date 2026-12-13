@@ -1,0 +1,63 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Custom Metal Sunglasses"
+slug: "ks-6142-metal-sunglasses"
+itemNo: "KS-6142"
+date: "2026-04-06"
+colors: "Glossy Gunmetal with Black, Glossy Rose-Gold with Tortoise, Glossy Light-Gold with Olive frame"
+materials: "Premium Metal"
+serviceMode: "OEM & ODM ( Customization )"
+moq: "300 Pair/Model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "54-20-135mm & Customization"
+frameMaterial: "Premium Metal Frame and Temple"
+lensMaterial: "Tenacious Nylon Lens & Customization"
+designStyle: "Classic, Sleek, Fashion, Stylish, Trendy, Luxury, Unisex"
+nosePads: "Clear Silicone Nose Pads"
+hinge: "2+1 Barrel Structure Hinges & Customization"
+electroplating: "Ion Plating"
+logo: "Print, Laser, Laser With Oil, Hot Stamping, Metal, Embossing, Crystal, Up-sticker"
+service: "OEM / ODM customization"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6142-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6142-1.webp"
+gallery: []
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Slim Oval Metal Sunglasses Private Label OEM Factory | KS-6142"
+seoDescription: "Slim oval metal sunglasses in glossy gunmetal, rose-gold or light-gold finishes. Choose the lens tint and colourway for your private label run, 300 pairs/model."
+seoKeywords: "slim oval metal sunglasses, custom metal sunglasses manufacturer, private label sunglasses factory, rose gold metal sunglasses OEM, OEM ODM sunglasses supplier, metal eyewear development, glossy metal sunglasses manufacturer"
+---
+
+## Technical Features
+
+- **Premium Material:** High-grade metal frame and temple construction enhanced by advanced ion plating for long-lasting corrosion resistance and a refined finish.
+- **Durable Hardware:** Stable 2+1 barrel structure hinges engineered for long-term operational smoothness.
+- **Premium Optics:** Tenacious nylon lenses offering excellent impact resistance and pristine optical clarity with custom lens options.
+- **All-Day Comfort:** Clear silicone nose pads engineered to distribute pressure evenly for a lightweight, slip-free fit.
+- **Brand Personalization:** Comprehensive logo application options, including precision laser etching, printing, and hot stamping, for flexible branding.
+- **Scalable Production:** Full OEM & ODM customization services with a low minimum order quantity of 300 pieces tailored for Premium Eyewear Brands and Boutique Fashion Labels.
+
+## Perfect For
+- Premium Eyewear Brands
+- Independent Eyewear Designers
+- Private Label Distributors
+- High-End Optical Chains
+- Luxury Fashion Houses
+- Duty-Free & Travel Retail
+
+## Overview
+
+Advanced ion-plated finishing gives the KS-6142 its distinctive premium metallic lustre, providing exceptional corrosion resistance and a polished, luxury feel. This sleek, high-grade metal frame is designed to complement upscale portfolios with its refined, unisex fashion appeal.
+
+Engineered with clear silicone nose pads and a dependable 2+1 barrel hinge system, it ensures balanced weight distribution alongside consistent, long-term mechanical reliability.
+
+Kssmi provides extensive bespoke branding options, customizable nylon lens configurations, and frame adaptations with a low 300-piece minimum order quantity, empowering independent eyewear designers and luxury fashion houses to effortlessly curate custom collections.

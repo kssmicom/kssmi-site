@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制金属太阳镜"
+slug: "ks-6075-metal-sunglasses"
+itemNo: "KS-6075"
+date: "2026-04-06"
+colors: "磨砂银 & 玫瑰金 & 闪光金 & 浅金色"
+materials: "优质金属"
+serviceMode: "代工生产 (OEM) & 设计制造 (ODM) ( 定制服务 )"
+moq: "300 副/款"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "63-13-145mm & 定制服务"
+frameMaterial: "优质金属镜框和镜腿"
+lensMaterial: "韧性尼龙镜片 & 定制服务"
+designStyle: "精致, 时尚, 时髦, 潮流, 奢华, 女性"
+centerBeam: "双中梁设计"
+nosePads: "硅胶鼻托"
+hinge: "2+1 桶形结构铰链 & 定制服务"
+electroplating: "离子电镀"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+acetateFeature: "轻巧 & 耐用 & 鲜艳"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-1.webp"
+gallery:
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-2.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-3.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-4.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-5.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-6.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-7.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-8.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-9.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-10.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-11.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-12.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-13.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-14.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-15.webp"
+  - "/media/products/ks-6075-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6075-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "OEM 大框蝴蝶形金属太阳镜 制造商 | KS-6075"
+seoDescription: "双梁之下舒展的超大框蝴蝶形镜框；可按品牌比例调整镜圈宽度与镜片颜色。最低 300 付/款。"
+seoKeywords: "大框蝴蝶形金属太阳镜, 大框太阳镜定制制造商, 蝴蝶形太阳镜OEM工厂 工厂, 大框太阳镜自有品牌, 双梁蝴蝶形太阳镜, OEM ODM大框太阳镜生产, 奢华蝴蝶形太阳镜供应商"
+---
+## 技术特点
+- **优质金属镜框：** 高等级金属结构，为奢华眼镜系列提供精致、耐用的基础。
+- **双中梁设计：** 现代双中梁架构，提供增强的结构完整性和大胆的潮流美学。
+- **耐用硬件：** 稳定的 2+1 桶形结构铰链，专为长期运行的顺畅性和可靠性而设计。
+- **卓越光学性能：** 韧性尼龙镜片，提供出色的清晰度和耐冲击性，并具有广泛的定制选项。
+- **提升舒适度：** 柔软、低致敏性的硅胶鼻托，确保佩戴稳固且全天无压感。
+- **可扩展生产：** 全方位的 OEM & ODM 定制能力，低至 300 付的起订量，专为高端眼镜品牌和精品时尚品牌量身定制。
+
+## 适用对象
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 高端光学连锁
+- 奢侈时装品牌
+- 精品时尚品牌
+
+## 概览
+
+KS-6075 通过其高级金属架构和前卫的双梁设计定义了现代优雅。这种精致的轮廓在结构完整性与专为高端女性眼镜市场打造的大胆奢华美学之间实现了平衡。
+
+配备精密设计的 2+1 铰链结构和防过敏硅胶鼻托，镜架提供长期的运行可靠性和无压迫感的工学贴合。
+
+支持广泛的代工生产（OEM）和设计制造（ODM）定制，起订量仅为 300 付/款，可米 助力精品时尚品牌和独立设计师以完美的制造精度推出定制眼镜系列。
+

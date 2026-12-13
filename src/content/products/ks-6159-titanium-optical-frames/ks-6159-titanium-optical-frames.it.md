@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Montature Ottiche in Titanio Personalizzate"
+slug: "ks-6159-titanium-optical-frames"
+itemNo: "KS-6159"
+date: "2026-05-02"
+colors: "Oro Rosso & Oro Arancio & Argento Rosso & Argento Bianco"
+materials: "Titanio Premium"
+serviceMode: "Produzione per Conto Terzi (OEM) & Design e Produzione (ODM) ( Personalizzazione )"
+moq: "300 paia/modello (100 paia/colore)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "55-19-140mm & Personalizzazione"
+frameMaterial: "Montatura in Titanio Premium"
+lensMaterial: "Lente AC & Lente in Nylon Tenace & Personalizzazione"
+designStyle: "Elegante, Alla Moda, Casual, Classico, Lusso, Unisex"
+nosePads: "Naselli Integrati"
+hinge: "Cerniere con Struttura a Barilotto 4+3 & Personalizzazione"
+logo: "Stampa, Laser, Incisione Laser con Smalto, Stampa a Caldo, Logo in Metallo, Logo a Rilievo, Decorazione in Cristallo, Logo 3D Adesivo"
+service: "Produzione OEM / ODM – Personalizzazione"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-1.webp"
+gallery:
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-2.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-3.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-4.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-5.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-6.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-7.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-8.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-9.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-10.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-11.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-12.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-13.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-14.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-15.webp"
+  - "/media/products/ks-6159-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6159-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Produttore di montature ottiche tonde in titanio su misura OEM | KS-6159"
+seoDescription: "Montature ottiche tonde in titanio con frontale sottile; definisci profilo del frontale, calzata e colori per la produzione private label; minimo 300 paia/modello."
+seoKeywords: "montature ottiche tonde in titanio, produttore di montature ottiche in titanio su misura, montature ottiche in titanio a marchio privato, fornitore di montature sottili in titanio, sviluppo di montature ottiche OEM ODM, produttore di occhiali su misura, fabbrica di montature ottiche interamente in titanio"
+---
+
+## Caratteristiche
+- **Materiale di Grado Aerospaziale:** Montatura in titanio premium che offre una sensazione ultra leggera con un rapporto resistenza-peso estremo per una durata a lungo termine.
+- **Hardware Superiore:** Cerniere con struttura a barilotto 4+3 professionali, progettate per una fluidità operativa costante e la massima stabilità della montatura.
+- **Ottica Avanzata:** Opzioni di lenti in AC e nylon tenace ad alte prestazioni con ampie capacità di colorazione e rivestimento personalizzate disponibili.
+- **Comfort Ergonomico:** Naselli integrati progettati per una vestibilità sicura e ipoallergenica e un comfort d'uso per tutto il giorno.
+- **Ingegneria di Precisione:** Costruzione ad alta tolleranza che garantisce un allineamento esatto e una finitura di lusso che soddisfa gli standard dei rivenditori di ottica di fascia alta.
+- **Produzione Scalabile:** Capacità complete di personalizzazione OEM e ODM con una quantità minima d'ordine ridotta di 300 pezzi, su misura per marchi di occhiali premium e case di moda di lusso.
+
+## Perfetto Per
+- Marche di Occhiali Premium
+- Designer di Occhiali Indipendenti
+- Distributori Private Label
+- Catene Ottiche di Alto Livello
+- Case di Moda Lusso
+- Marchi Sportivi e Auto Lifestyle
+
+## Panoramica
+
+Realizzata con precisione in titanio premium, questa montatura unisex offre un eccezionale rapporto resistenza-peso che definisce l'occhialeria ottica di lusso ad alte prestazioni. La sua composizione di grado aerospaziale garantisce un'integrità strutturale duratura mantenendo una sensazione di leggerezza per chi la indossa.
+
+L'architettura presenta naselli integrati e un sistema di cerniere a barilotto 4+3, progettato per la fluidità meccanica e un comfort prolungato su diverse forme del viso.
+
+Supportando un'ampia personalizzazione OEM e ODM con una quantità minima d'ordine ridotta di 300 pezzi, questo modello consente alle case di moda di lusso e ai designer di occhiali boutique di integrare finiture su misura nelle loro collezioni di punta.

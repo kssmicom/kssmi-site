@@ -1,0 +1,81 @@
+---
+# ─────────────────────────────────────────────────────
+title: "نظارات شمسية معدنية مخصصة"
+slug: "ks-6188-metal-sunglasses"
+itemNo: "KS-6188"
+date: "2026-04-06"
+colors: "فضي-أخضر & فضي-أرجواني & فضي-أزرق & ذهبي-بني & ذهبي-رمادي"
+materials: "معدن فاخر"
+serviceMode: "تصنيع بالتفويض (OEM) & تصميم وتصنيع (ODM) ( خدمة مخصصة )"
+moq: "300 زوج/نموذج"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145مم & خدمة مخصصة"
+frameMaterial: "إطار وأذرع من المعدن الفاخر"
+lensMaterial: "عدسات نايلون متينة & خدمة مخصصة"
+designStyle: "موضة، أنيق، عصري، فاخر، للجنسين"
+nosePads: "وسائد أنف من السيليكون"
+hinge: "مفصلات بهيكل برميلي 2+1 & خدمة مخصصة"
+electroplating: "طلاء أيوني"
+logo: "طباعة سلك سكرين، نقر بالليزر، حفر ليزر مع طلاء المينا، ختم حراري، شعار معدني، شعار بارز، مرصع بالكريستال، ملصق بارز ثلاثي الأبعاد"
+service: "تصنيع بالتفويض / تصميم وتصنيع – خدمة مخصصة"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-1.webp"
+gallery:
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-2.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-3.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-4.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-6.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-7.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-8.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-9.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-10.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-11.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-12.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-13.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-14.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-15.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-16.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-17.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-18.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-19.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "مصنع نظارات شمسية معدنية مربعة بزوايا دائرية حسب الطلب | KS-6188"
+seoDescription: "نظارات شمسية معدنية مربعة بزوايا دائرية، بجسر معدني مجدول وعدسات نايلون؛ يمكن تكييف الواجهة وطلاء الأيون بما يناسب علامتكم التجارية. 300 زوج/نموذج."
+seoKeywords: "مصنع نظارات شمسية, مصنع نظارات شمسية مخصصة, مصنع نظارات شمسية بعلامة خاصة, نظارات شمسية معدنية مخصصة, مصنع نظارات شمسية مربعة بزوايا دائرية, تصنيع نظارات OEM/ODM, مصنع نظارات مخصصة"
+---
+
+## الميزات
+- **معدن درجة الطيران:** هيكل إطار وأذرع من المعدن الصناعي الفاخر يوفر بنية فائقة المرونة وخفيفة الوزن لمجموعات التجزئة الراقية.
+- **قطع غيار دقيقة:** مفصلات مدمجة بهيكل برميلي 2+1 مصممة للاستخدام عالي التردد وسلاسة التشغيل على المدى الطويل.
+- **بصريات عالية الأداء:** عدسات نايلون متينة توفر مقاومة استثنائية للصدمات ووضوحاً بصرياً، قابلة للتكيف تماماً مع متطلبات العلامة التجارية المخصصة.
+- **راحة فائقة:** وسائد أنف من السيليكون مضادة للحساسية مصممة للراحة والاستقرار طوال اليوم، مما يقلل من الضغط على جسر الأنف.
+- **معايير المواصفات العالمية:** أبعاد موحدة 52-17-145 مم محسنة لتناسب الجنسين بشكل عالمي، وتلبي التفضيلات الديموغرافية الدولية المتنوعة.
+- **تخصيص قابل للتوسع:** تدفقات عمل إنتاج OEM وODM مرنة مع حد أدنى منخفض للطلب يبلغ 300 قطعة مصممة لـ **علامات النظارات الفاخرة** و **موزعي العلامات التجارية الخاصة**.
+
+## مثالي لـ
+- علامات النظارات الفاخرة
+- مصممو النظارات المستقلون
+- موزعو العلامات التجارية الخاصة
+- بيوت أزياء فاخرة
+- سلاسل بصرية راقية
+- علامات الأزياء الراقية
+
+## نظرة عامة
+
+تلتقي المتانة الصناعية بالأناقة المعاصرة في طراز KS-6188، الذي يتميز ببنية معدنية فاخرة من الدرجة المستخدمة في صناعة الطيران. يوازن هذا الإطار فائق المرونة بين السلامة الهيكلية والوزن الخفيف، مما يجعله حجر الزاوية لمجموعات النظارات الراقية.
+
+يتم دمج التميز التقني في كل التفاصيل، بدءًا من مفصلات الهيكل الأسطواني 2+1 عالية التردد وحتى وسائد الأنف المصنوعة من السيليكون المضاد للحساسية. توفر هذه المكونات، المقترنة بعدسات النايلون المقاومة للصدمات، ملاءمة متسقة وراحة فائقة لمختلف الفئات الديموغرافية الدولية.
+
+من خلال الحفاظ على حد أدنى منخفض لطلب الكمية يبلغ 300 قطعة، فإننا نوفر مرونة كاملة في تخصيص التصميم الأصلي (ODM) وتصنيع المعدات الأصلية (OEM) لتحويل هذا التصميم متعدد الاستخدامات إلى أصل مميز للعلامة التجارية. يدعم نطاق التصنيع لدينا العلامات التجارية المتميزة والمصممين المستقلين في تقديم جودة مخصصة على نطاق تجاري.

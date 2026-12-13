@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát Axetat tùy chỉnh"
+slug: "ks-6173-acetate-sunglasses"
+itemNo: "KS-6173"
+date: "2026-05-12"
+colors: "Đen & Kem & Havana & Socola"
+materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) (Tùy chỉnh theo yêu cầu)"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "55-19-140mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính Axetat cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Độc đáo, Sang trọng, Thời thượng, Thời trang, Cổ điển, Unisex"
+nosePads: "Đệm mũi liền khối"
+hinge: "Bản lề cấu trúc 4+3 chấu & Tùy chỉnh theo yêu cầu (5 chấu & Bản lề lò xo)"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền & Màu sắc rực rỡ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-1.webp"
+gallery:
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-2.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-3.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-4.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-5.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-6.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-7.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-8.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-9.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-10.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-11.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-12.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-13.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-14.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-15.webp"
+  - "/media/products/ks-6173-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6173-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát oval mảnh bằng axetat theo yêu cầu | KS-6173"
+seoDescription: "Kính mát oval mảnh bằng axetat Mazzucchelli với tròng nylon. Chúng tôi chỉnh gọng oval hẹp và tông kem hoặc havana; 300 cặp/mẫu."
+seoKeywords: "kính mát oval mảnh axetat Mazzucchelli, nhà sản xuất kính mát oval mảnh, nhà máy kính mát axetat theo yêu cầu OEM, phát triển kính mát oval nhãn riêng, nhà cung cấp kính mát axetat tròng nylon, sản xuất ODM kính mát axetat, tìm nguồn gọng kính mát oval axetat"
+---
+
+## Đặc điểm
+
+- **Chất liệu cao cấp:** Cấu tạo từ Axetat Mazzucchelli, JIMEI, JINYU cao cấp mang lại cảm giác nhẹ nhàng, chiều sâu màu sắc rực rỡ và độ bền lâu dài.
+- **Phụ kiện phần cứng chính xác:** Bản lề cấu trúc 4+3 chấu chắc chắn được thiết kế để mang lại sự ổn định vượt trội khi vận hành và độ tin cậy trọn đời.
+- **Quang học hiệu suất cao:** Tròng kính nylon bền bỉ cung cấp độ rõ nét vượt trội và khả năng chống va đập với khả năng tùy chỉnh rộng rãi cho màu sắc và lớp phủ.
+- **Thiết kế công thái học:** Đệm mũi liền khối được thiết kế mang lại tính thẩm mỹ liền mạch và sự thoải mái, vừa vặn an toàn cho nhiều kiểu khuôn mặt khác nhau.
+- **Tùy chỉnh mở rộng:** Các phương pháp in logo toàn diện—bao gồm laser, kim loại và dập nổi—cho phép căn chỉnh chính xác theo thương hiệu.
+- **Sản xuất linh hoạt:** Khả năng tùy chỉnh OEM và ODM toàn diện với MOQ thấp chỉ 300 chiếc, được thiết kế riêng cho các Thương hiệu Kính mắt Cao cấp và Nhà thiết kế Kính mắt Độc lập.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhà thời trang xa xỉ
+- Nhãn thời trang boutique
+- Tập đoàn cửa hàng bách hóa
+
+## Tổng quan
+
+Sự kết hợp giữa Axetat Mazzucchelli, JIMEI, JINYU cao cấp, KS-6173 mang đến chiều sâu màu sắc rực rỡ và độ bền nhẹ, đáp ứng các tiêu chuẩn khắt khe của các nhãn hiệu thời trang cao cấp.
+
+Cấu trúc bản lề 4+3 chấu chính xác đảm bảo sự ổn định vận hành lâu dài, trong khi tròng kính nylon bền bỉ và đệm mũi liền khối mang đến sự cân bằng hoàn hảo giữa độ rõ nét của hình ảnh và sự thoải mái suốt cả ngày.
+
+Hiện có sẵn để tùy chỉnh OEM và ODM toàn diện với MOQ 300 chiếc linh hoạt, mẫu kính này giúp các nhà thiết kế độc lập và các thương hiệu xa xỉ tích hợp các ứng dụng logo riêng biệt và các lớp hoàn thiện tùy chỉnh vào bộ sưu tập kính mắt theo mùa của họ.

@@ -1,0 +1,68 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Gọng kính cận Axetat tùy chỉnh"
+slug: "ks-6141-acetate-optical-frame"
+itemNo: "KS-6141"
+date: "2026-05-10"
+colors: "Đen, Havana"
+materials: "Axetat cao cấp Mazzucchelli, JIMEI, JINYU & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất gia công (OEM) & Thiết kế và sản xuất (ODM) ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "48-21-145mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng kính và càng kính bằng Axetat cao cấp"
+lensMaterial: "Tròng kính Nylon dai & Tùy chỉnh theo yêu cầu"
+designStyle: "Cổ điển, Hoài cổ, Phong cách, Hợp thời trang, Thời trang, Sang trọng, Unisex"
+nosePads: "Đệm mũi liền vành"
+hinge: "Bản lề cấu trúc chốt 3+2 & Tùy chỉnh theo yêu cầu (Chốt 5 mảnh & Bản lề lò xo)"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền & Màu sắc rực rỡ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-1.webp"
+gallery:
+  - "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-2.webp"
+  - "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-3.webp"
+  - "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-4.webp"
+  - "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-5.webp"
+  - "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-6.webp"
+  - "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-7.webp"
+  - "/media/products/ks-6141-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6141-8.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất OEM gọng kính axetat vuông mềm theo yêu cầu | KS-6141"
+seoDescription: "Gọng kính axetat vuông mềm với vành dày và viền dưới bo tròn. Phát triển tỷ lệ và màu axetat cho chương trình ODM; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất gọng kính axetat Mazzucchelli, gọng kính axetat vuông mềm đặt riêng, gọng kính vuông vành dày OEM, gọng kính axetat nhãn hiệu riêng, nhà cung cấp kính mắt havana dáng vuông mềm, tùy chỉnh kích thước gọng kính axetat, phát triển kính mắt axetat vuông"
+---
+
+## Đặc điểm
+- **Cấu trúc Axetat cao cấp:** Được chế tác từ chất liệu axetat Mazzucchelli, JIMEI, JINYU cao cấp, mang lại nền tảng nhẹ, độ bền cực cao và màu sắc rực rỡ cho các dòng kính mắt sang trọng.
+- **Phụ kiện kim loại bền bỉ:** Được thiết kế với bản lề cấu trúc chốt 3+2, đi kèm tùy chọn bản lề chốt 5 mảnh và bản lề lò xo tùy chỉnh, đem lại độ ổn định vượt trội cho gọng kính và sự êm ái khi vận hành lâu dài.
+- **Tròng kính chất lượng cao:** Được trang bị tròng kính Nylon dai mang đến độ trong suốt quang học xuất sắc và khả năng chống va đập vượt trội, cùng với đầy đủ các tùy chọn tùy chỉnh.
+- **Sự thoải mái về cấu trúc:** Sở hữu thiết kế đệm mũi liền vành mang đến một kiểu dáng liền mạch, chuẩn công thái học và sự thoải mái tối đa cho người đeo suốt cả ngày dài.
+- **Kích thước được may đo:** Được hoàn thiện theo các thông số tiêu chuẩn 48-21-145mm cùng các tùy chọn tùy chỉnh kích thước để phù hợp với nhân khẩu học của từng thị trường khu vực khác nhau.
+- **Sản xuất linh hoạt:** Cung cấp dịch vụ tùy chỉnh OEM và ODM toàn diện với số lượng đặt hàng tối thiểu dễ tiếp cận chỉ từ 300 chiếc, được thiết kế riêng cho Thương hiệu kính mắt cao cấp và Nhà phân phối thương hiệu riêng.
+
+## Phù hợp cho
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Cửa hàng khái niệm & đa nhãn
+- Bán lẻ miễn thuế và du lịch
+- Nhà bán sỉ kính mắt
+
+## Tổng quan
+Đối với các nhà thiết kế boutique muốn tìm kiếm và nắm giữ vẻ đẹp thẩm mỹ retro cổ điển cùng một lớp hoàn thiện sang trọng, hiện đại, gọng kính KS-6141 chính là sự lựa chọn đặc biệt hoàn hảo. Được chế tác từ chất liệu axetat Mazzucchelli, JIMEI, JINYU cao cấp, gọng kính mang lại chiều sâu màu sắc rực rỡ và độ bền lâu dài mà không làm mất đi cảm giác nhẹ nhàng, thoải mái.
+
+Thiết kế đệm mũi tích hợp liền vành cùng cấu trúc bản lề chốt 3+2 mạnh mẽ đảm bảo rằng sự thoải mái cho người đeo cả ngày sẽ luôn đồng hành cùng độ tin cậy về cấu trúc và hiệu suất vận hành êm ái, bền bỉ.
+
+Với sự hỗ trợ toàn diện cho việc cá nhân hóa thương hiệu, may đo kích thước riêng biệt và cấu hình bản lề thay thế, Kssmi cung cấp khả năng tùy chỉnh OEM/ODM mở rộng ở số lượng đặt hàng tối thiểu dễ dàng tiếp cận chỉ từ 300 chiếc để tích hợp liền mạch vào các bộ sưu tập cao cấp.

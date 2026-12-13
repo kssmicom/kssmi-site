@@ -216,14 +216,21 @@ try {
     $view->execute(['s1','one','https://kssmi.com/zh/product/kao-001-acetate-optical-frame/?ref=test', $start, 0]);
     $view->execute(['s1','one','/product/kao-001/', $start, 0]);
     $products = vjt_get_products();
-    kssmi_quality_assert(count($products) === 1 && $products[0]['sku'] === 'KAO-001'
+    kssmi_quality_assert(count($products) === 1 && $products[0]['sku'] === 'KS-6134'
         && $products[0]['views'] === 2 && $products[0]['visitors'] === 1, 'Products group by SKU, excluding categories');
-    foreach (['KAO-001', 'KAO-001-ACETATE-OPTICAL-FRAME'] as $filter) {
+    foreach (['KAO-001', 'KAO-001-ACETATE-OPTICAL-FRAME', 'KS-6134'] as $filter) {
         $matches = vjt_get_visitors_list(['product_sku'=>$filter]);
         kssmi_quality_assert(array_column($matches['items'], 'visitor_id') === ['one'], 'SKU and legacy links agree');
     }
     kssmi_quality_assert(vjt_get_visitors_list(['product_sku'=>'KIDS-EYEWEAR'])['total'] === 0,
         'invalid product filter never matches category visitors');
+
+    $view->execute(['s1','one','/product', $start, 0]);
+    $db->exec("UPDATE pageviews SET step_order=10 WHERE url='/product'");
+    vjt_merge_product_cards($db,'one','s1','/product',10,['KS-6134'=>2,'KS-6003'=>1]);
+    $metrics=array_column(vjt_get_products(),null,'sku');
+    kssmi_quality_assert($metrics['KS-6134']['clicks']===1 && $metrics['KS-6003']['impressions']===1
+        && $metrics['KS-6003']['clicks']===0,'card-only products and clicks appear in dashboard');
 
     // One returning visitor, one who only saw the SKU before the selected day.
     $db->exec("UPDATE visitors SET first_seen_at='2025-01-01 00:00:00'");
@@ -236,7 +243,7 @@ try {
     $dayFilter = ['product_sku'=>'KAO-001', 'prod_date_from'=>'2026-03-31', 'prod_date_to'=>'2026-03-31'];
     $bySku = array_column(vjt_get_products('2026-03-31', '2026-03-31'), null, 'sku');
     $returning = vjt_get_visitors_list($dayFilter);
-    kssmi_quality_assert($bySku['KAO-001']['views'] === 2 && $bySku['KAO-001']['visitors'] === $returning['total']
+    kssmi_quality_assert($bySku['KS-6134']['views'] === 2 && $bySku['KS-6134']['visitors'] === $returning['total']
         && array_column($returning['items'], 'visitor_id') === ['one'], 'product activity matches returning visitors at both Beijing boundaries');
     kssmi_quality_assert(vjt_get_visitors_list($dayFilter + ['date_from'=>'2026-03-31'])['total'] === 0,
         'first visit and product activity are independent filters');
@@ -249,7 +256,7 @@ try {
     ] as $dates) {
         $rows = array_column(vjt_get_products($dates['prod_date_from'] ?? '', $dates['prod_date_to'] ?? ''), null, 'sku');
         $list = vjt_get_visitors_list($dates + ['product_sku'=>'KAO-001']);
-        kssmi_quality_assert(($rows['KAO-001']['visitors'] ?? 0) === $list['total'], 'product ranges agree across views');
+        kssmi_quality_assert(($rows['KS-6134']['visitors'] ?? 0) === $list['total'], 'product ranges agree across views');
     }
     $view->execute(['s2','two',$skuPath, '2026-03-31 01:00:00', 1]);
     $paged = $dayFilter + ['sort_by'=>'visitor_id', 'sort_order'=>'asc', 'per_page'=>1];

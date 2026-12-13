@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Bingkai Optik Asetat Tersuai"
+slug: "ks-6240-acetate-optical-frame"
+itemNo: "KS-6240"
+date: "2026-05-10"
+colors: "Hitam & Ungu Berasap & Kura-kura & Coklat"
+materials: "Asetat Premium Mazzucchelli, JIMEI, JINYU & Penyesuaian"
+serviceMode: "Pembuatan OEM / ODM – Penyesuaian"
+moq: "300 pasang/model (100 pasang/warna)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "50-21-145mm & Penyesuaian"
+frameMaterial: "Bingkai dan Gagang Asetat Premium"
+lensMaterial: "Lensa Nilon Lasak & Penyesuaian"
+designStyle: "Retro, Klasik, Bergaya, Trendi, Fesyen, Mewah, Unisex"
+nosePads: "Alas Hidung Bersepadu"
+hinge: "Engsel Struktur Rivet 4+3 Barrel & Penyesuaian (5 Barrel & Engsel Spring)"
+logo: "Cetak, Laser, Laser Dengan Minyak, Setem Panas, Lencana Logam, Timbulan, Kristal, Pelekat"
+service: "Pembuatan OEM / ODM – Penyesuaian"
+acetateFeature: "Ringan & Tahan Lama & Bersemangat"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-1.webp"
+gallery:
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-2.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-3.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-4.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-5.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-6.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-7.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-8.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-9.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-10.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-11.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-12.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-13.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-14.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-15.webp"
+  - "/media/products/ks-6240-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6240-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Pengilang Bingkai Optik Asetat Mata Kucing Tersuai | KS-6240"
+seoDescription: "Bingkai optik mata kucing daripada asetat Mazzucchelli dengan kening luar yang terangkat. Sesuaikan gabungan warna dan lebar untuk OEM/ODM; 300 pasang/model."
+seoKeywords: "bingkai optik asetat Mazzucchelli, bingkai cermin mata asetat mata kucing, pengilang bingkai mata kucing tersuai, bingkai asetat label peribadi ODM, kilang cermin mata asetat, pembekal bingkai mata kucing OEM, pembangunan warna bingkai mata kucing"
+---
+
+## Ciri-ciri Utama
+
+- **Pemilihan Bahan Premium:** Dibina dengan asetat Mazzucchelli, JIMEI, JINYU gred tinggi, memberikan warna-warna yang menyerlah serta struktur yang ringan dan tahan lama.
+- **Perkakasan Diperkukuh:** Menampilkan sistem engsel struktur rivet 4+3 barrel yang teguh, direka untuk kestabilan luar biasa dan kelancaran operasi jangka panjang.
+- **Optik Berprestasi Tinggi:** Dilengkapi dengan lensa nilon lasak yang menawarkan rintangan hentaman dan kejelasan yang unggul, dengan penyesuaian fleksibel untuk warna dan salutan.
+- **Keselesaan Ergonomik:** Alas hidung bersepadu yang direka untuk padanan yang kemas dan pengagihan berat yang seimbang, memastikan pemakaian yang selesa sepanjang hari.
+- **Ketukangan Artistik:** Bingkai dan gagang asetat yang digilap tangan memberikan estetika premium yang halus, sesuai untuk pasaran fesyen mewah.
+- **Pengeluaran Boleh Skala:** Perkhidmatan penyesuaian OEM dan ODM lengkap dengan MOQ rendah sebanyak 300 unit, disesuaikan khusus untuk Rumah Fesyen Mewah dan Pereka Kacamata Bebas.
+
+## Sesuai Untuk
+
+- Jenama Kacamata Premium
+- Pereka Kacamata Bebas
+- Pengedar Label Peribadi
+- Rumah Fesyen Mewah
+- Label Fesyen Boutique
+- Rantai Optik Bergengsi
+
+## Gambaran Keseluruhan
+
+Koleksi eyewear mewah mendapat manfaat daripada gabungan asetat Mazzucchelli, JIMEI, JINYU pada KS-6240, kombinasi yang mengimbangi estetika digilap tangan yang menyerlah dengan umur panjang struktur yang luar biasa.
+
+Penyepaduan engsel rivet 4+3 barrel dan reka bentuk titi ergonomik yang kemas memastikan setiap bingkai memberikan keselesaan yang konsisten dan ketahanan berprestasi tinggi dalam setiap kelompok pengeluaran.
+
+Dengan menawarkan penyesuaian ODM dan OEM yang komprehensif bermula daripada hanya 300 unit, Kssmi membolehkan label baru muncul dan butik terkemuka untuk meningkatkan penawaran eyewear premium mereka dengan penjenamaan tersuai dan kemasan bahan yang unik.

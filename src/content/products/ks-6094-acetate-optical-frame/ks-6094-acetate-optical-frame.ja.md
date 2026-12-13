@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムアセテート光学フレーム"
+slug: "ks-6094-acetate-optical-frame"
+itemNo: "KS-6094"
+date: "2026-05-10"
+colors: "ブラック & ハバナ & オリバー & シャンパン"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "受託製造 (OEM) & 設計製造 (ODM) ( カスタマイズ対応 )"
+moq: "300 本/モデル (100本/カラー)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "52-19-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレーム・テンプル"
+lensMaterial: "高耐久ナイロンレンズ & カスタマイズ対応"
+designStyle: "クラシック, レトロ, スタイリッシュ, トレンディ, ファッション, ユニセックス"
+nosePads: "ノーズパッド一体型"
+hinge: "4+3バレルリベット構造ヒンジ & カスタマイズ対応 (5バレル・スプリングヒンジ)"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-1.webp"
+gallery:
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-2.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-3.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-4.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-5.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-6.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-7.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-8.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-9.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-10.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-11.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-12.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-13.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-14.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-15.webp"
+  - "/media/products/ks-6094-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6094-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "特注長方形アセテート眼鏡フレームOEM工場 | KS-6094"
+seoDescription: "オリーブ色のフラットブラウの長方形光学フレーム、マツケリ（Mazzucchelli）アセテート製です。フレーム寸法とカラーをOEM・ODMプログラム向けに調整できます。300本/モデル。"
+seoKeywords: "マツケリアセテート光学フレームメーカー, 長方形アセテートフレーム特注, フラットブラウアセテートフレームOEM, プライベートブランド眼鏡フレームODM工場, オリーブアセテート光学フレームサプライヤー, アセテートフレーム寸法特注, 長方形眼鏡開発"
+---
+
+## 特徴
+
+- **プレミアムアセテート組成：** 世界クラスの Mazzucchelli, JIMEI, JINYU アセテートから作られ、超軽量な掛け心地と卓越した構造的耐久性、鮮やかな色彩の深みを実現しています。
+- **堅牢なハードウェア：** 最大限の安定性と長期にわたるスムーズな動作のために設計された、プロ仕様の 4+3 バレルリベットヒンジ構造を採用しています。
+- **高度な光学ベース：** 優れた耐衝撃性と透明度を提供する高耐久ナイロンレンズを装備し、特殊コーティングの柔軟なカスタマイズオプションも用意しています。
+- **一体感のある快適性：** 長時間の日常使用でも、安全で低刺激なフィット感を提供するように精密に設計された一体型ノーズパッド。
+- **洗練された美学：** プレミアム素材の自然な光沢と洗練されたデザインプロファイルを際立たせる、手磨き仕上げ。
+- **スケーラブルな生産：** 最小注文数量300個からのフルOEMおよびODMカスタマイズ機能を備え、独立系アイウェアデザイナーやブティックファッションブランド向けに最適化されています。
+
+## 最適
+
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- 高級眼鏡チェーン
+- ブティックファッションブランド
+- コンセプトストア・マルチブランド店
+
+## 概要
+
+軽量な快適さと鮮やかな視覚的深みのバランスを追求したこのフレームは、プレミアムな Mazzucchelli, JIMEI, JINYU アセテートを使用し、現代のファッションハウスの厳しい基準を満たしています。
+
+堅牢な 4+3 バレルリベットヒンジ構造が長期的な構造的完全性を保証し、素材の洗練されたプロファイルを際立たせる手磨き仕上げによって補完されています。
+
+300個という管理しやすい最小注文数量でのフルOEMおよびODMカスタマイズに対応した KS-6094 は、ラグジュアリーアイウェアコレクションの拡大を目指すブティックレーベルに、スケーラブルな基盤を提供します。

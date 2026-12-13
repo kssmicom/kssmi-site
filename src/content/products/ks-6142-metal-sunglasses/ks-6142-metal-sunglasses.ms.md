@@ -1,0 +1,63 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Cermin Mata Hitam Logam Tersuai"
+slug: "ks-6142-metal-sunglasses"
+itemNo: "KS-6142"
+date: "2026-04-06"
+colors: "Gunmetal Berkilat dengan Hitam, Emas Mawar Berkilat dengan Kerang, Emas Terang Berkilat dengan bingkai Zaitun"
+materials: "Logam Premium"
+serviceMode: "Pengilang Peralatan Asal (OEM) & Pengilang Reka Bentuk Asal (ODM) (Penyesuaian)"
+moq: "300 pasang/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "54-20-135mm & Penyesuaian"
+frameMaterial: "Bingkai dan Gagang Logam Premium"
+lensMaterial: "Kanta Nilon Tahan Lasak & Penyesuaian"
+designStyle: "Klasik, Ramping, Bergaya, Kemas, Trendi, Mewah, Unisex"
+nosePads: "Pad Hidung Silikon Lut Sinar"
+hinge: "Engsel Struktur Tong 2+1 & Penyesuaian"
+electroplating: "Penyaduran Ion"
+logo: "Percetakan Pad, Ukiran Laser, Laser dengan Isian Warna, Setem Panas, Logo Logam, Logo Timbul, Hiasan Kristal, Pelekat 3D"
+service: "Pengilangan OEM / ODM – Penyesuaian"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6142-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6142-1.webp"
+gallery: []
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Kilang OEM cermin mata hitam logam oval nipis label peribadi | KS-6142"
+seoDescription: "Cermin mata hitam logam oval nipis dengan kemasan gunmetal berkilat, rose-gold atau emas cerah. Pilih tona kanta dan warna untuk label peribadi anda; 300 pasang/model."
+seoKeywords: "cermin mata hitam logam oval nipis, pengeluar cermin mata hitam logam tersuai, kilang cermin mata hitam label peribadi, cermin mata hitam logam rose-gold OEM, pembekal cermin mata hitam OEM ODM, pembangunan cermin mata logam, pengeluar cermin mata hitam logam berkilat"
+---
+
+## Ciri-ciri
+
+- **Bahan Premium:** Bingkai dan gagang logam berkualiti tinggi, dipertingkatkan dengan penyaduran ion termaju untuk rintangan kakisan tahan lama dan kemasan yang halus.
+- **Perkakasan Tahan Lama:** Engsel struktur tong 2+1 yang stabil direka untuk kelancaran operasi jangka panjang.
+- **Optik Premium:** Kanta nilon tahan lasak yang menawarkan rintangan hentaman yang luar biasa dan kejelasan optik yang cemerlang dengan pilihan kanta yang boleh disesuaikan.
+- **Keselesaan Sepanjang Hari:** Pad hidung silikon lut sinar yang direka untuk mengagihkan tekanan secara merata untuk pemakaian yang ringan dan tidak licin.
+- **Peribadi Jenama:** Pilihan aplikasi logo yang komprehensif termasuk ukiran laser berketepatan tinggi, percetakan pad dan setem panas, untuk penjenamaan yang fleksibel.
+- **Pengeluaran Boleh Skala:** Perkhidmatan penyesuaian OEM dan ODM yang lengkap dengan MOQ rendah sebanyak 300 unit yang disesuaikan untuk jenama cermin mata premium dan butik fesyen.
+
+## Sesuai Untuk
+- Jenama Cermin Mata Premium
+- Pereka Cermin Mata Bebas
+- Pengedar Label Peribadi
+- Rangkaian Optik High-End
+- Butik Fesyen Mewah
+- Peruncit Bebas Cukai & Pelancongan
+
+## Gambaran Keseluruhan
+
+Kemasan penyaduran ion yang canggih memberikan KS-6142 kilauan logam premium yang tersendiri, memberikan rintangan kakisan yang luar biasa serta rasa mewah yang kemas. Bingkai logam berkualiti tinggi yang ramping ini direka untuk melengkapkan portfolio mewah dengan daya tarikan fesyen unisex yang halus.
+
+Direka dengan pad hidung silikon lut sinar dan sistem engsel tong 2+1 yang boleh dipercayai, ia memastikan pengagihan berat yang seimbang di samping kebolehpercayaan mekanikal jangka panjang yang konsisten.
+
+Kssmi menawarkan pilihan penjenamaan tersuai yang luas, konfigurasi kanta nilon yang boleh disesuaikan, dan pengubahsuaian bingkai dengan MOQ rendah sebanyak 300 unit, membolehkan pereka cermin mata bebas dan butik fesyen mewah mencipta koleksi eksklusif mereka sendiri dengan mudah.

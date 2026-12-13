@@ -212,6 +212,12 @@ try {
         ]);
     }
 
+    // Attach bounded, cumulative impressions/clicks to this authenticated
+    // pageview only. Late heartbeat packets cannot undo a recorded click.
+    if (($isHeartbeat || !empty($data['leave_at'])) && !empty($data['product_cards'])
+        && is_array($data['product_cards']) && (int)($data['step_order'] ?? 0)>0) {
+        vjt_merge_product_cards($db, $visitorId, $sessionId, $data['url'], (int)$data['step_order'], $data['product_cards']);
+    }
     $db->commit();
     vjt_geo_after_commit();
     echo json_encode(['success' => true]);

@@ -1,0 +1,76 @@
+---
+# ─────────────────────────────────────────────────────
+title: "定制钛金属光学镜架"
+slug: "ks-6105-titanium-optical-frames"
+itemNo: "KS-6105"
+date: "2026-04-06"
+colors: "金色 & 银色 & 玳瑁银 & 玳瑁金"
+materials: "优质钛金属"
+serviceMode: "代工生产 & 设计制造 ( 定制服务 )"
+moq: "300 副/款"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Titanium Optical Frames"
+series: "optical-frames, titanium-optical-frames, luxury-eyewear, luxury-titanium-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "54-16-148mm & 定制服务"
+frameMaterial: "优质钛金属镜框与镜腿"
+lensMaterial: "AC 镜片 & 高韧性尼龙镜片 & 定制服务"
+designStyle: "时尚, 潮流, 休闲, 奢华, 中性"
+nosePads: "一体式鼻托"
+hinge: "3 连环结构铰链 & 定制服务"
+logo: "印刷, 镭射, 镭射抹油, 热烫印, 金属标, 压纹, 水晶, 立体贴标"
+service: "代工生产 / 设计制造 定制服务"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-1.webp"
+gallery:
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-2.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-3.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-4.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-5.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-6.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-7.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-8.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-9.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-10.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-11.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-12.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-13.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-14.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-15.webp"
+  - "/media/products/ks-6105-titanium-optical-frames/oem-odm-customized-titanium-optical-frames-ks-6105-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "定制圆角方形钛金属光学镜架OEM工厂 | KS-6105"
+seoDescription: "圆角方形钛金属光学镜架，采用纤细镜圈与镜腿，可按本型号开发自有品牌；最低起订量300 付/款。"
+seoKeywords: "钛金属光学镜架制造商, 定制圆角方形钛镜架, 自有品牌钛光学镜架, OEM钛眼镜架, 钛光学镜架工厂, 圆角方形钛眼镜, 定制钛眼镜制造商"
+---
+
+## 特点
+- **航空级钛金属：** 高强度钛金属结构，为高端眼镜系列提供超轻盈的佩戴感和卓越的耐用性。
+- **精密工程：** 专业 3 连环铰链，提供出色的操作顺滑度和长期结构完整性。
+- **先进镜片选项：** 兼容高清晰度 AC 或高韧性尼龙镜片，支持多种光学性能需求。
+- **提升舒适度：** 一体式鼻托设计，确保佩戴稳固且无压力感，适合全天候长期佩戴。
+- **专业定制：** 丰富的 Logo 应用，包括镭射雕刻和金属压纹，确保高端品牌定位。
+- **规模化制造：** 全面的 OEM 和 ODM 生产能力，300 付起订量，专为高端眼镜品牌和独立眼镜设计师优化。
+
+## 适用对象
+- 高端眼镜品牌
+- 独立眼镜设计师
+- 私有品牌经销商
+- 奢侈时装品牌
+- 眼镜批发商
+- 精品时尚品牌
+
+## 概览
+
+专为挑剔的佩戴者设计，KS-6105 采用优质钛金属，在强度耐用性与超轻盈手感之间实现了完美平衡。这种材质的选择确保了精致的外观，既能经受日常使用的考验，又始终保持轻便舒适。
+
+精密的技术体现在 3 连环铰链结构和一体式鼻托中，两者协同工作，为各种脸型提供稳固的贴合感和长期的机械可靠性。
+
+工厂支持 300 付的低起订量，提供从定制 Logo 镭射处理到个性化材质工艺的全方位 ODM 服务，助力独立设计师轻松推出高端光学系列。

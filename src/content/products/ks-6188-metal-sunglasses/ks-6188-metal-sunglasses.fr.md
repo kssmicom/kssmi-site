@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Lunettes de Soleil en Métal Personnalisées"
+slug: "ks-6188-metal-sunglasses"
+itemNo: "KS-6188"
+date: "2026-04-06"
+colors: "Argent-Vert & Argent-Violet & Argent-Bleu & Doré-Brun & Doré-Gris"
+materials: "Métal Premium"
+serviceMode: "Fabrication sous Contrat (OEM) & Conception et Fabrication (ODM) ( Personnalisation )"
+moq: "300 paires/modèle"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Metal Sunglasses"
+series: "sunglasses, fashion-eyewear, metal-sunglasses, fashion-metal-sunglasses"
+
+
+# ─────────────────────────────────────────────────────
+size: "52-17-145mm & Personnalisation"
+frameMaterial: "Monture et Branches en Métal Premium"
+lensMaterial: "Verres en Nylon Tenace & Personnalisation"
+designStyle: "Mode, Élégant, Tendance, Luxe, Unisexe"
+nosePads: "Plaquettes de Nez en Silicone"
+hinge: "Charnières à Structure en Barillet 2+1 & Personnalisation"
+electroplating: "Placage Ionique"
+logo: "Impression Tampon, Gravure Laser, Gravure Laser Émaillée, Marquage à Chaud, Logo Métallique, Logo en Relief, Décoration en Cristal, Autocollant 3D"
+service: "Fabrication OEM / ODM – Personnalisation"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-1.webp"
+gallery:
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-2.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-3.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-4.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-5.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-6.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-7.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-8.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-9.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-10.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-11.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-12.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-13.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-14.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-15.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-16.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-17.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-18.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-19.webp"
+  - "/media/products/ks-6188-metal-sunglasses/oem-odm-customized-metal-sunglasses-ks-6188-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Fabricant de lunettes de soleil carrées aux angles arrondis en métal sur mesure | KS-6188"
+seoDescription: "Lunettes de soleil carrées aux angles arrondis en métal, pont torsadé et verres en nylon ; la face et la finition ionique s'adaptent à votre marque. 300 paires/modèle."
+seoKeywords: "fabricant de lunettes de soleil, fabricant de lunettes de soleil sur mesure, fabricant de lunettes de soleil en marque propre, lunettes de soleil en métal sur mesure, usine de lunettes de soleil carrées aux angles arrondis, fabrication de lunettes OEM/ODM, fabricant de lunettes sur mesure"
+---
+
+## Caractéristiques
+- **Métal de Qualité Aérospatiale :** Monture et branches en métal industriel haut de gamme offrant une structure ultra-résistante mais légère pour les collections de détail haut de gamme.
+- **Matériel de Précision :** Charnières intégrées à structure en barillet 2+1 conçues pour un usage fréquent et une fluidité opérationnelle à long terme.
+- **Optique de Haute Performance :** Verres en nylon tenace offrant une résistance aux chocs et une clarté optique exceptionnelles, entièrement adaptables aux exigences sur mesure de la marque.
+- **Confort Supérieur :** Plaquettes de nez en silicone hypoallergénique conçues pour le confort quotidien et la stabilité, minimisant la pression sur l'arête nasale.
+- **Normes de Spécifications Mondiales :** Dimensions standardisées 52-17-145mm optimisées pour un ajustement universel unisexe, répondant aux diverses préférences démographiques internationales.
+- **Personnalisation Évolutive :** Flux de production OEM & ODM flexibles avec un faible MOQ de 300 pièces, conçus pour les **Marques de Lunettes Premium** et les **Distributeurs de Marque de Distributeur**.
+
+## Parfait Pour
+- Marques de Lunettes Premium
+- Designers de Lunettes Indépendants
+- Distributeurs de Marque de Distributeur
+- Maisons de Mode de Luxe
+- Chaînes Optiques Haut de Gamme
+- Marques de Mode Boutique
+
+## Aperçu
+
+La résilience industrielle rencontre l'élégance contemporaine dans le modèle KS-6188, doté d'une architecture métallique de qualité aérospatiale haut de gamme. Cette monture ultra-résistante équilibre l'intégrité structurelle avec un profil léger, ce qui en fait une pierre angulaire pour les portefeuilles de lunettes haut de gamme.
+
+L'excellence technique est intégrée dans chaque détail, des charnières à structure en barillet 2+1 à haute fréquence aux plaquettes de nez en silicone hypoallergénique. Ces composants, associés à des verres en nylon résistants aux chocs, offrent un ajustement constant et un confort supérieur pour divers profils démographiques internationaux.
+
+En maintenant une quantité minimale de commande faible de 300 pièces, nous offrons une flexibilité totale de personnalisation ODM et OEM pour transformer ce design polyvalent en un atout de marque distinctif. Notre échelle de fabrication soutient les marques premium et les designers indépendants dans la livraison d'une qualité sur mesure à une échelle commerciale.

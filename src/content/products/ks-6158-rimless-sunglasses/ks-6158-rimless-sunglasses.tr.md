@@ -1,0 +1,79 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Özel Çerçevesiz Güneş Gözlükleri"
+slug: "ks-6158-rimless-sunglasses"
+itemNo: "KS-6158"
+date: "2026-04-06"
+colors: "Gradyan-Kahverengi & Gradyan-Mavi & Gradyan-Gri & Füme-Gri"
+materials: "Premium Metal & Özel Malzeme"
+serviceMode: "OEM & ODM ( Özelleştirme )"
+moq: "300 çift/model"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Rimless Sunglasses"
+series: "sunglasses, rimless-sunglasses, rimless-eyewear"
+
+# ─────────────────────────────────────────────────────
+size: "54-20-140mm & Özelleştirme"
+frameMaterial: "Premium Metal Çerçeve ve Sap"
+lensMaterial: "Dayanıklı Naylon Lens & Özelleştirme"
+designStyle: "Moda, Şık, Trend, Lüks, Unisex"
+nosePads: "Metal Burun Tamponları"
+hinge: "Yaylı Menteşe Yapısı & Özelleştirme"
+electroplating: "İyon Kaplama"
+logo: "Tampo Baskı, Lazer Markalama, Boya Dolgulu Lazer, Sıcak Baskı, Metal Logo, Kabartma Logo, Kristal Süsleme, 3D Etiket"
+service: "OEM / ODM Üretim – Özelleştirme"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-1.webp"
+gallery:
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-2.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-3.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-4.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-5.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-6.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-7.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-8.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-9.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-10.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-11.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-12.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-13.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-14.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-15.webp"
+  - "/media/products/ks-6158-rimless-sunglasses/oem-odm-customized-rimless-sunglasses-ks-6158-16.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Özel Üretim Sekizgen Çerçevesiz Metal Güneş Gözlüğü OEM Fabrikası | KS-6158"
+seoDescription: "Sekizgen çerçevesiz güneş gözlükleri; premium metal sap ve naylon lenslerle, OEM üretimlerde özel etiket lens tonu ve malzeme seçimi sunar, 300 çift/model."
+seoKeywords: "sekizgen çerçevesiz güneş gözlüğü üreticisi, özel metal güneş gözlüğü OEM, özel etiket güneş gözlüğü fabrikası, çerçevesiz gözlük ODM tedarikçisi, naylon lensli güneş gözlüğü üreticisi, özel lens tonu geliştirme, özel güneş gözlüğü üreticisi"
+---
+
+## Özellikler
+
+- **Premium Metal Yapı:** Uzun ömürlü dayanıklılık ve rafine lüks estetik için tasarlanmış yüksek kaliteli metal çerçeve ve saplar.
+- **Minimalist Çerçevesiz Tasarım:** Ultra hafif bir his ve modern, şık bir profil sunan sofistike çerçevesiz mimari.
+- **Hassas Yaylı Menteşeler:** Çalışma pürüzsüzlüğü ve çeşitli yüz şekilleri için esnek, güvenli bir uyum sağlayan gelişmiş yay yapılı menteşeler.
+- **Yüksek Performanslı Optik:** Tam UV koruması ve özelleştirme özelliklerine sahip, birden fazla gradyan ve renk tonu seçeneğiyle sunulan dayanıklı naylon lensler.
+- **Dayanıklı Metal Burun Tamponları:** Gün boyu dengeli destek ve rahat, tutarlı bir uyum için tasarlanmış entegre metal burun tamponları.
+- **Tam OEM ve ODM Ölçeklenebilirliği:** 300 adetlik profesyonel B2B minimum sipariş miktarı ile logolar, malzemeler ve boyutlar dahil olmak üzere kapsamlı özelleştirme seçenekleri.
+
+## İçin Mükemmel
+
+- Premium Gözlük Markaları
+- Bağımsız Gözlük Tasarımcıları
+- Özel Marka Dağıtımcıları
+- Yüksek Segment Optik Zincirleri
+- E-ticaret D2C Markaları
+- Departman Mağazası Grupları
+
+## Genel Bakış
+
+Çerçevesiz estetik, minimalist profili ve premium metal sap yapısıyla tanımlanan KS-6158 modelinde yapısal bütünlükle buluşuyor.
+
+Hassas yaylı menteşeler ve dayanıklı naylon lenslerle tasarlanan bu çerçeveler, uzun süreli ticari kullanım boyunca geometrisini koruyan, güvenli ve basınçsız bir uyum sunar.
+
+Özel cam renklerinden çok aşamalı logo uygulamalarına kadar tam ısmarlama özelleştirmeyi 300 adetlik MOQ ile destekleyen bu seri, butik moda markalarının yüksek segment bir çerçevesiz koleksiyonu üretim hassasiyetiyle sunmasına olanak tanır.

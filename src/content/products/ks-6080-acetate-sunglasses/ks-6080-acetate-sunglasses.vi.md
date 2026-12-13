@@ -1,0 +1,87 @@
+---
+# ─────────────────────────────────────────────────────
+title: "Kính mát Axetat tùy chỉnh"
+slug: "ks-6080-acetate-sunglasses"
+itemNo: "KS-6080"
+date: "2026-05-12"
+colors: "Trong suốt & Xanh ô liu & Sâm panh & Havana & Xám bán trong suốt & Đen"
+materials: "Axetat Mazzucchelli, JIMEI, JINYU cao cấp & Tùy chỉnh theo yêu cầu"
+serviceMode: "Sản xuất gia công & Thiết kế và sản xuất ( Tùy chỉnh theo yêu cầu )"
+moq: "300 cặp/mẫu (100 cặp/màu)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Sunglasses"
+material: "Acetate Sunglasses"
+series: "sunglasses, acetate-sunglasses, fashion-eyewear, fashion-acetate-sunglasses"
+
+# ─────────────────────────────────────────────────────
+size: "57-14-145mm & Tùy chỉnh theo yêu cầu"
+frameMaterial: "Gọng và càng kính Axetat cao cấp"
+lensMaterial: "Tròng kính Nylon bền bỉ & Tùy chỉnh theo yêu cầu"
+designStyle: "Thời trang, Phong cách, Xu hướng, Cổ điển, Độc đáo, Unisex"
+nosePads: "Đệm mũi liền gọng"
+hinge: "Bản lề cấu trúc 4+3 chấu & Tùy chỉnh theo yêu cầu (5 chấu & Bản lề lò xo)"
+logo: "In, Laser, Laser đổ dầu, Ép kim, Huy hiệu kim loại, Dập nổi, Đính đá, Nhãn dán 3D"
+service: "Sản xuất OEM / ODM – Tùy chỉnh theo yêu cầu"
+acetateFeature: "Nhẹ & Bền bỉ & Rực rỡ"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-1.webp"
+gallery:
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-2.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-3.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-4.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-5.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-6.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-7.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-8.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-9.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-10.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-11.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-12.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-13.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-14.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-15.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-16.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-17.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-18.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-19.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-20.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-21.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-22.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-23.webp"
+  - "/media/products/ks-6080-acetate-sunglasses/oem-odm-customized-acetate-sunglasses-ks-6080-24.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "Nhà sản xuất kính mát vuông axetat nhãn riêng | KS-6080"
+seoDescription: "Kính mát vuông axetat với vành trên phẳng bằng axetat Mazzucchelli, JIMEI hoặc JINYU. Điều chỉnh phom dáng và màu axetat theo nhãn riêng; 300 cặp/mẫu."
+seoKeywords: "nhà sản xuất kính mát vuông axetat, kính mát vuông axetat nhãn riêng, kính mát axetat Mazzucchelli OEM, kính mát axetat vành trên phẳng theo yêu cầu, xưởng kính mát axetat OEM ODM, điều chỉnh thiết kế kính mát axetat, nhà cung cấp kính axetat theo yêu cầu"
+---
+
+## Đặc điểm
+
+- **Chất liệu cao cấp:** Sử dụng axetat Mazzucchelli, JIMEI, JINYU chất lượng cao mang đến gọng kính rực rỡ, nhẹ và bền bỉ với bề mặt được đánh bóng bằng tay cao cấp.
+- **Phụ kiện bền bỉ:** Bản lề cấu trúc 4+3 chấu chắc chắn được thiết kế để mang lại sự ổn định vượt trội và vận hành trơn tru lâu dài.
+- **Quang học tiên tiến:** Tròng kính nylon chống va đập mang lại độ rõ nét và độ bền tuyệt vời, với nhiều tùy chọn lớp phủ tùy chỉnh có sẵn.
+- **Thiết kế tiện dụng:** Đệm mũi liền gọng và kích thước 57-14-145mm được thiết kế chính xác mang lại sự thoải mái suốt cả ngày và phù hợp cho cả nam và nữ.
+- **Cá nhân hóa thương hiệu:** Các kỹ thuật in logo toàn diện bao gồm laser, ép kim và dập nổi kim loại để nâng tầm bản sắc thương hiệu.
+- **Sản xuất linh hoạt:** Khả năng tùy chỉnh OEM & ODM đầy đủ với số lượng đặt hàng tối thiểu thấp chỉ 300 chiếc, được thiết kế riêng cho các nhà thời trang xa xỉ và các nhà thiết kế kính mắt độc lập.
+
+## Phù hợp cho
+
+- Thương hiệu kính mắt cao cấp
+- Nhà thiết kế kính mắt độc lập
+- Nhà phân phối thương hiệu riêng
+- Nhãn thời trang boutique
+- Nhà thời trang xa xỉ
+- Bán lẻ miễn thuế và du lịch
+
+## Tổng quan
+
+Được chế tác từ axetat Mazzucchelli, JIMEI, JINYU cao cấp, mẫu kính này mang lại bề mặt đánh bóng bằng tay rực rỡ, nắm bắt được tinh hoa của kính mắt xa xỉ đương đại.
+
+Việc tích hợp bản lề 4+3 chấu và thiết kế 57-14-145mm tiện dụng đảm bảo tính toàn vẹn của cấu trúc lâu dài và sự thoải mái đặc biệt khi đeo.
+
+Hỗ trợ tùy chỉnh OEM và ODM đầy đủ với số lượng đặt hàng tối thiểu linh hoạt 300 chiếc, KS-6080 cho phép các nhà thiết kế độc lập và các nhãn hiệu boutique thực hiện các tầm nhìn thương hiệu độc đáo và có lợi nhuận cao.

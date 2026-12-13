@@ -1,0 +1,82 @@
+---
+# ─────────────────────────────────────────────────────
+title: "カスタムアセテート光学フレーム"
+slug: "ks-6087-acetate-optical-frame"
+itemNo: "KS-6087"
+date: "2026-05-10"
+colors: "ブラック & グレー & ブラウン & オリーブ"
+materials: "プレミアム Mazzucchelli, JIMEI, JINYU アセテート & カスタマイズ対応"
+serviceMode: "OEM製造 / ODM設計製造 カスタマイズ対応"
+moq: "300 本/モデル (100本/カラー)"
+
+# ── ASTRO ROUTING & ARCHITECTURE DATA ────────────────
+productType: "Optical Frames"
+material: "Acetate Optical Frames"
+series: "optical-frames, fashion-eyewear, acetate-optical-frames, fashion-acetate-optical-frames"
+
+# ─────────────────────────────────────────────────────
+size: "46-23-145mm & カスタマイズ対応"
+frameMaterial: "プレミアムアセテートフレーム・テンプル"
+lensMaterial: "高耐久ナイロンレンズ & カスタマイズ対応"
+designStyle: "クラシック, ファッション, スタイリッシュ, トレンディ, ラグジュアリー, ユニセックス"
+nosePads: "ノーズパッド一体型"
+hinge: "4+3 バレルリベット構造ヒンジ & カスタマイズ対応 (5 バレル & スプリングヒンジ)"
+logo: "印刷, レーザー刻印, レーザー色入れ, 箔押し, メタル装飾, エンボス加工, クリスタル装飾, 立体ステッカー"
+service: "OEM製造 / ODM設計製造 カスタマイズ対応"
+acetateFeature: "軽量 & 耐久性 & 鮮やか"
+
+# ─────────────────────────────────────────────────────
+cover: "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-1.webp"
+gallery:
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-2.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-3.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-4.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-5.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-6.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-7.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-8.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-9.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-10.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-11.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-12.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-13.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-14.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-15.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-16.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-17.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-18.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-19.webp"
+  - "/media/products/ks-6087-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6087-20.webp"
+customizable: true
+featured: true
+
+# ── SEO & GEO METADATA ───────────────────────────────
+seoTitle: "特注クリアアセテート長方形フレームメーカー | KS-6087"
+seoDescription: "クリアな長方形アセテート眼鏡フレームのOEM/ODM特注生産。ご指定のフレームデザインに合わせて前枠のプロポーションと配色を調整できます。300本/モデル。"
+seoKeywords: "クリアアセテート光学フレーム, 特注アセテートフレームメーカー, OEM ODM光学フレーム, プライベートブランドアセテート眼鏡, マツケリアセテートフレーム, 長方形眼鏡フレームOEM, 特注眼鏡メーカー"
+---
+
+## 特徴
+
+- **プレミアム素材：** 高品質な Mazzucchelli, JIMEI, JINYU アセテート構造により、軽量な使用感、卓越した耐久性、そして鮮やかな色の深みを実現しています。
+- **精密ハードウェア：** 安定性の向上と長期的なスムーズな動作のために設計された、特殊な 4+3 バレルリベット構造ヒンジを採用。
+- **高度な光学系：** 優れた透明度を提供する高耐久ナイロンレンズを採用し、ティントや特殊な保護コーティングの完全なカスタマイズが可能です。
+- **統合された快適性：** 最適な重量配分と安全で低刺激なフィット感のために設計された、プロフェッショナルな成形ノーズパッド一体型デザイン。
+- **オーダーメイドの美学：** 46-23-145mm の洗練されたサイズ、多種多様なカラーバリエーション、そして独自のブランドアイデンティティに適応可能な多用途なデザインプロファイル。
+- **スケーラブルな生産：** 300 個という低い最小注文数量で、ラグジュアリーファッションハウスや独立系アイウェアデザイナー向けに最適化された、完全な OEM および ODM カスタマイズ機能。
+
+## 最適
+- プレミアムアイウェアブランド
+- 独立眼鏡デザイナー
+- プライベートブランド卸売業者
+- ラグジュアリーファッションブランド
+- ブティックファッションブランド
+- 高級眼鏡チェーン
+
+## 概要
+
+Mazzucchelli, JIMEI, JINYU アセテートがこのフレームの基盤となり、鮮やかな彩度と卓越した耐久性を兼ね備えたプレミアムな仕上がりを実現しています。洗練された 46-23-145mm のプロファイルは、ラグジュアリーブランドのアイデンティティのための多用途なキャンバスとなります。
+
+4+3 バレルリベットヒンジと高耐久ナイロンレンズの統合により、技術的なパフォーマンスと一日中持続する快適な装着感のバランスが取れた製品となっています。
+
+独立系デザイナーやプライベートブランド卸売業者向けに最適化された当社の製造プロセスは、完全なデザイン独占性のための 300 ユニットという低い MOQ を通じて、包括的なカスタマイズをサポートします。

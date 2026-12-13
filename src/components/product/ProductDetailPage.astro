@@ -294,7 +294,7 @@ const evidenceKind = isAcetateEvidence ? 'acetate' : 'metal';
   {productSchema && <script type="application/ld+json" set:html={JSON.stringify(productSchema)} />}
 
   <div class="sr-only" data-pagefind-meta="title">{productDisplayName}</div>
-  {itemNo && <div class="sr-only" data-pagefind-meta="itemNo">{itemNo}</div>}
+  {itemNo && <div class="sr-only" data-pagefind-meta="itemNo" data-view-sku={itemNo} data-view-series={product.data.series || categories}>{itemNo}</div>}
   {itemNo && <div class="sr-only" data-pagefind-weight="10">{itemNo}</div>}
   {materials && <div class="sr-only" data-pagefind-meta="materials">{materials}</div>}
   {colors && <div class="sr-only" data-pagefind-meta="colors">{colors}</div>}

@@ -4,10 +4,13 @@ import TurnstileApiLoader from '../../components/TurnstileApiLoader.astro';
 
 export async function getStaticPaths() {
   const languages = ['en','it','es','fr','de','pt','ru','ja','tr','ar','ko','zh','hi','vi','jv','ms','tg'];
-  return languages.map(lang => ({ params: { lang } }));
+  return languages.map(lang => ({
+    params: { lang: import.meta.env.DEV && lang === 'en' ? 'english' : lang },
+    props: { lang },
+  }));
 }
 
-const { lang } = Astro.params;
+const { lang } = Astro.props;
 ---
 
 <!-- Legacy standalone fragment: pages now render the form inline, so nothing

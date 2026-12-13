@@ -168,9 +168,9 @@ Defined in `src/content.config.ts` using content loaders:
 **Products** use product folders containing one Markdown file per language:
 ```
 src/content/products/
-└── kao-001-acetate-optical-frame/
-    ├── kao-001-acetate-optical-frame.en.md
-    ├── kao-001-acetate-optical-frame.it.md
+└── ks-6134-acetate-optical-frame/
+    ├── ks-6134-acetate-optical-frame.en.md
+    ├── ks-6134-acetate-optical-frame.it.md
     └── ...
 ```
 
@@ -226,9 +226,9 @@ public/media/
 
 **Frontmatter format:**
 ```yaml
-cover: "/media/products/kso-005/OEM-ODM-Customize-Luxury-Optical-Glasses-KSO-005-1.webp"
+cover: "/media/products/ks-6134-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6134-1.webp"
 gallery:
-  - "/media/products/kso-005/OEM-ODM-Customize-Luxury-Optical-Glasses-KSO-005-2.webp"
+  - "/media/products/ks-6134-acetate-optical-frame/oem-odm-customized-acetate-optical-frame-ks-6134-2.webp"
 ```
 
 **Product image derivatives:** policy is fixed and centralized in
@@ -281,21 +281,16 @@ pixels; the larger asset supports high-density screens.
   legal empty-media placeholders, and exact-case `dist/media` files, while
   accounting for non-product catalog/category/pagination/redirect routes.
 
+### Product ranking
+
+Use the workspace [product-ranking skill](../.agent/SKILLS/product-ranking/SKILL.md) and [catalogue guide](docs/catalog-ranking.md) for selections and expiry. All locales share src/config/product-selection.json. Do not use legacy featured flags to manage placements.
+
 ### Product Naming Convention
 
-The following are existing naming families, not an exhaustive SKU schema.
-Current folders also include names such as `kao-001-acetate-optical-frame`;
-inspect the actual product before choosing a slug or moving assets.
-
-| Type | Prefix | Example |
-|------|--------|---------|
-| Optical Frames | KSO | KSO-005, KSO-006 |
-| Sunglasses | KSS | KSS-011, KSS-012 |
-| Metal Sunglasses | KMS | KMS-007, KMS-117 |
-| Titanium Optical | KTO | KTO-001, KTO-002 |
-| Titanium Sunglasses | KTS | KTS-020, KTS-206 |
-| Rimless Optical | KRO | KRO-203 |
-| Rimless Sunglasses | KRS | KRS-201, KRS-202 |
+Use the shared internal product-sku-registry skill before assigning a new KS number.
+The initial mixed allocation starts at KS-6001. Numbers are globally unique and never reused.
+Use one slug across all locales. Match media directories to content slugs and include the lowercase KS number in every image, derivative and poster filename. Keep old image redirects. Product type comes
+from product data, independent of SKU. Keep the private registry outside this repository.
 
 ### URL Structure
 
@@ -632,3 +627,5 @@ All pages and components use a unified responsive width system:
 8. **GTM and consent**: preserve the current delayed GTM loading and Consent Mode
    initialization in `Layout.astro`; do not move third-party analytics ahead
    of its consent defaults or replace the current interaction/timer policy.
+
+跑 Rank、换季选款、区域排序、只排太阳镜及新品增量分析使用 [product-seasonal-ranking](../.agent/SKILLS/product-seasonal-ranking/SKILL.md)。只分析时不写入、不构建。
