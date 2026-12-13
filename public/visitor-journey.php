@@ -1114,11 +1114,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     <?php if (!empty($trendData)): ?>
                     <div class="panel">
                         <div class="panel-header">
-                            <div>
-                                <div>SMTP-Verified Canonical Inquiry Trend</div>
-                                <div style="font-size:11px;font-weight:400;color:#888;margin-top:2px;">C = confirmed inquiries · L = unique linked inquirers per interval. A returning visitor may appear in multiple intervals.</div>
-                            </div>
-                            <div style="display:flex;gap:4px;">
+                            <div style="display:flex;gap:4px;margin-inline-start:auto;">
                                 <a href="?tab=overview&trend=days" class="trend-tab <?php echo $trendPeriod === 'days' ? 'trend-tab-active' : ''; ?>">30 Days</a>
                                 <a href="?tab=overview&trend=months" class="trend-tab <?php echo $trendPeriod === 'months' ? 'trend-tab-active' : ''; ?>">12 Months</a>
                                 <a href="?tab=overview&trend=years" class="trend-tab <?php echo $trendPeriod === 'years' ? 'trend-tab-active' : ''; ?>">5 Years</a>
