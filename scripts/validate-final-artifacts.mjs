@@ -7,6 +7,7 @@
  *
  * 用法：node scripts/validate-final-artifacts.mjs dist
  */
+import { checkCatalogUrls } from './check-catalog-urls.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { blogTableLayoutErrors } from './blog-layout-checks.mjs';
@@ -18,10 +19,16 @@ let childSitemapCount = 0;
 
 function fail(msg) { errors.push(msg); }
 
+const catalogUrls = new Set();
 // Search cards must resolve in the final build, including localized pages.
 for (const lang of KEEP) {
   const prefix = lang === 'en' ? '' : '/' + lang;
   const rows = JSON.parse(fs.readFileSync(path.join(dist, 'api/search-index', lang + '.json'), 'utf8'));
+  const dir = path.join(dist, lang);
+  const lists = Object.fromEntries(fs.readdirSync(dir).filter(n => /^llms.*\.txt$/.test(n))
+    .map(n => [n, fs.readFileSync(path.join(dir, n), 'utf8')]));
+  const xml = fs.readFileSync(path.join(dir, 'sitemap-products.xml'), 'utf8');
+  for (const url of checkCatalogUrls(lang, rows, xml, lists)) catalogUrls.add(url);
   const seen = new Set();
   for (const { url } of rows) {
     const route = url.replace(/\/$/, '');
@@ -111,6 +118,12 @@ function verifyLandmarks(dir) {
     if (entry.isDirectory()) { verifyLandmarks(file); continue; }
     if (!entry.name.endsWith('.html')) continue;
     const html = fs.readFileSync(file, 'utf8');
+    const page = 'https://kssmi.com/' + path.relative(dist, file).split(path.sep).join('/').replace(/index\.html$/, '');
+    if (catalogUrls.has(page) && !html.includes('<link rel="canonical" href="' + page + '"'))
+      fail('Product canonical mismatch: ' + page);
+    for (const [, href] of html.matchAll(/<a\b[^>]*?\shref=["'](?:https:\/\/kssmi\.com)?(\/(?:[a-z]{2}\/)?product\/ks-[^"'?#]+)["'?#]/gi)) {
+      if (!catalogUrls.has('https://kssmi.com' + href)) fail(page + ' invalid product href ' + href);
+    }
     if (/\bclass=["'][^"']*\bblog-prose\b/.test(html)) {
       for (const error of blogTableLayoutErrors(html)) {
         fail(`${path.relative(dist, file)}: ${error}`);

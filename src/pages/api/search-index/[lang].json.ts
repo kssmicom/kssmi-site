@@ -1,3 +1,4 @@
+import { pagePath } from '../../../utils/pagePath.js';
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { getTranslations, LANGUAGES } from '../../../translations';
@@ -118,6 +119,7 @@ export const GET: APIRoute = async ({ params }) => {
     // Deduplicate by URL
     const seen = new Set<string>();
     const deduped = results.filter((r: any) => {
+        r.url = pagePath(r.url);
         if (seen.has(r.url)) return false;
         seen.add(r.url);
         return true;

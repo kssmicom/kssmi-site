@@ -1,3 +1,4 @@
+import { pagePath } from '../utils/pagePath.js';
 import fs from 'fs';
 import path from 'path';
 import yaml from 'js-yaml';
@@ -98,8 +99,7 @@ const processCollection = (collectionName, titlePathPattern) => {
             const urlPrefix = lang === 'en' ? '' : `/${lang}`;
             const slugPart = data.slug ? data.slug.replace(/\/$/, '') : file.replace(/\.[a-z]{2}\.mdx?$/, '').replace(/\.md$/, '');
             const urlPathParams = titlePathPattern ? `${titlePathPattern}/` : '';
-            const trailing = collectionName === 'blog' ? '/' : '';
-            const url = `${SITE_URL}${urlPrefix}/${urlPathParams}${slugPart}${trailing}`;
+            const url = SITE_URL + pagePath(`${urlPrefix}/${urlPathParams}${slugPart}`);
 
             const label = data.itemNo ? `${data.title} (${data.itemNo})` : `${data.title}`;
 

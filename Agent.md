@@ -629,3 +629,6 @@ All pages and components use a unified responsive width system:
    of its consent defaults or replace the current interaction/timer policy.
 
 跑 Rank、换季选款、区域排序、只排太阳镜及新品增量分析使用 [product-seasonal-ranking](../.agent/SKILLS/product-seasonal-ranking/SKILL.md)。只分析时不写入、不构建。
+
+### Directory URL contract
+Use `src/utils/pagePath.js` for generated page paths, including search results and client-side product recommendations. Store bare slugs. Keep file paths unchanged. English product pages use `/product/<slug>/` and translations use `/<lang>/product/<slug>/`. Run `node --test tests/catalog-urls.test.mjs` and `npm run build` for new product releases. Final artifact checks compare search, AI lists, sitemaps, rendered links and canonical URLs. Fix the generator if a check fails.

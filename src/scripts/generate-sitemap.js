@@ -1,3 +1,4 @@
+import { pagePath } from '../utils/pagePath.js';
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
@@ -274,7 +275,7 @@ locales.forEach(lang => {
   const categoryTemplateDate = newestDateString([fileDate(categoryRouteFile), fileDate(categoryComponentFile)]);
   for (const slug of productCategorySlugs) {
     coreUrls.push({
-      url: `${baseUrl}/product/${slug}/`,
+      url: SITE_URL + pagePath(`${langUrlPrefix}/product/${slug}`),
       lastmod: newestDateString([fileDate(path.join(categoryProductDir, `${slug}.md`)), categoryTemplateDate]),
     });
   }

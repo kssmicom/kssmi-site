@@ -1,4 +1,5 @@
 ---
+import { pagePath } from '../../utils/pagePath.js';
 import { render, type CollectionEntry } from 'astro:content';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -175,13 +176,13 @@ if (type === 'product' && product) {
   if (parentEntry) {
     breadcrumbItems.push({
       label: (t.sidebar as any)[parentEntry.key] || parentEntry.slug,
-      href: `/${currentPath}product/${parentEntry.slug}`
+      href: pagePath(`/${currentPath}product/${parentEntry.slug}`)
     });
   }
   if (subEntry) {
     breadcrumbItems.push({
       label: (t.sidebar as any)[subEntry.key] || subEntry.slug,
-      href: `/${currentPath}product/${subEntry.slug}`
+      href: pagePath(`/${currentPath}product/${subEntry.slug}`)
     });
   }
   breadcrumbItems.push({ label: productDisplayName, href: '#' });
