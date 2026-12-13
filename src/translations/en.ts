@@ -212,11 +212,8 @@ export default {
       allProducts: "All Products",
       productsInCategory: "products in this category",
       // Sidebar CTA
-      needCustomSolutions: "Need Custom Eyewear?",
-      oemServices: "We offer full Contract Manufacturing & Design Manufacturing services for your brand.",
-      oemOdmGuideAnchor: "OEM vs ODM for eyewear brands",
-      frameMaterialsGuideSentence: "Choosing between acetate, titanium, carbon fiber and metal frames? Compare their weight, durability and comfort in {anchor}.",
-      frameMaterialsGuideAnchor: "our eyewear frame materials comparison guide",
+      needCustomSolutions: "Tired of vague factory quotes?",
+      oemServices: "Send your sketch or reference SKU for itemized OEM/ODM pricing and lead time before sampling.",
       // Certifications
       certificationsTitle: "Certifications & Compliance",
       certificationsSubtitle: "International Quality Standards",

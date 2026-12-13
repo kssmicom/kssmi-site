@@ -338,7 +338,7 @@ const languageNames = {
           'hidden sm:block whitespace-nowrap px-3.5 xl:px-4 2xl:px-6 py-2 xl:py-2.5 text-xs 2xl:text-sm font-Manrope font-bold uppercase tracking-[0.1em] 2xl:tracking-[0.15em] active:scale-95 transition-all duration-300 rounded-xs hover:-translate-y-0.5 active:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5',
           transparent
             ? 'bg-white/15 backdrop-blur-md text-white border border-white/40 hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:text-slate-900 active:text-slate-900 focus-visible:text-slate-900 focus-within:text-slate-900 shadow-lg hover:shadow-xl active:shadow-xl focus-visible:shadow-xl focus-within:shadow-xl'
-            : 'bg-[#5D4E37] text-white hover:bg-[#4A3D2E] active:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E] shadow-lg',
+            : 'bg-[#4F4336] text-white hover:bg-[#3D3329] active:bg-[#3D3329] focus-visible:bg-[#3D3329] focus-within:bg-[#3D3329] shadow-md',
         ]}>
           {t.cta.quote}
         </a>
@@ -408,7 +408,7 @@ const languageNames = {
       </div>
     ))}
     <div class="pt-6 mt-6 border-t border-stone-100">
-      <a href={`/${currentPath}quote`} class="block w-full py-4 bg-[#5D4E37] text-white text-center text-sm font-bold uppercase tracking-widest rounded-xs shadow-lg">
+      <a href={`/${currentPath}quote`} class="block w-full py-4 bg-[#4F4336] text-white text-center text-sm font-bold uppercase tracking-widest rounded-xs shadow-md">
         {t.cta.quote}
       </a>
     </div>
@@ -549,13 +549,13 @@ const languageNames = {
   }
   /* When scrolled, the Quote CTA flips back to brown-fill (Kssmi's brand color) */
   .site-header.is-scrolled a[href$="/quote"] {
-    background-color: #5D4E37 !important;
+    background-color: #4F4336 !important;
     color: white !important;
     border-color: transparent !important;
     backdrop-filter: none !important;
   }
   .site-header.is-scrolled a[href$="/quote"]:is(:hover, :active, :focus-visible, :focus-within) {
-    background-color: #4A3D2E !important;
+    background-color: #3D3329 !important;
   }
 
   /* Respect prefers-reduced-motion — kill the blur transition */

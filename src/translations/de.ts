@@ -199,11 +199,8 @@ export default {
       allProducts: "Alle Produkte",
       productsInCategory: "Produkte in dieser Kategorie",
       // Sidebar CTA
-      needCustomSolutions: "Benötigen Sie massgeschneiderte Brillen?",
-      oemOdmGuideAnchor: "OEM vs. ODM für Eyewear-Marken",
-      frameMaterialsGuideSentence: "Sie schwanken zwischen Acetat-, Titan-, Carbonfaser- und Metallfassungen? Vergleichen Sie Gewicht, Haltbarkeit und Komfort in {anchor}.",
-      frameMaterialsGuideAnchor: "unserem Vergleich der Fassungsmaterialien",
-      oemServices: "Wir bieten vollständige Auftragsfertigung und Design und Fertigung Dienstleistungen für Ihre Marke.",
+      needCustomSolutions: "Genug von unklaren Fabrikpreisen?",
+      oemServices: "Senden Sie Ihre Skizze oder Referenznummer für detaillierte OEM/ODM-Preise und Lieferzeiten vor dem Musterbau.",
       // Certifications
       certificationsTitle: "Zertifizierungen und Konformität",
       certificationsSubtitle: "Internationale Qualitätsstandards",

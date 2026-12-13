@@ -449,7 +449,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
 <section id="inquiry-form-section" class="pt-8 pb-16 lg:pt-12 lg:pb-24 bg-[#F5F5F4] contain-below-fold--lg" dir={isRTL ? 'rtl' : 'ltr'}>
   <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1860px] mx-auto px-4">
     <div class="text-center mb-10">
-      <h2 class="font-Playfair text-[22px] sm:text-[28px] lg:text-[34px] font-bold mb-4 text-[#5D4E37] leading-tight">
+      <h2 class="font-Playfair text-[22px] sm:text-[28px] lg:text-[34px] font-bold mb-4 text-[#3B2F26] leading-tight">
         {pt.projectFormTitle}
       </h2>
       <p class="text-stone-600 max-w-4xl mx-auto text-base sm:text-lg leading-relaxed">
@@ -511,7 +511,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
               name="attachments[]"
               multiple
               accept=".pdf,.jpg,.jpeg,.png,.webp,.docx,.xlsx,.dwg,.dxf,.stp,.step,.igs,.iges,.stl,.ai,.eps,.psd,.cdr,.3dm,.sldprt,.sldasm,.ipt,.iam,.x_t,application/pdf,image/jpeg,image/png,image/webp,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-              class="block w-full min-w-0 sm:w-56 sm:flex-none text-sm text-stone-700 file:me-4 file:rounded-lg file:border-0 file:bg-[#5D4E37] file:px-4 file:py-2.5 file:font-semibold file:text-white hover:file:bg-[#4A3D2E] active:file:bg-[#4A3D2E] focus-visible:file:bg-[#4A3D2E] focus-within:file:bg-[#4A3D2E] focus:outline-hidden"
+              class="block w-full min-w-0 sm:w-56 sm:flex-none text-sm text-stone-700 file:me-4 file:rounded-lg file:border-0 file:bg-[#4F4336] file:px-4 file:py-2.5 file:font-semibold file:text-white hover:file:bg-[#3D3329] active:file:bg-[#3D3329] focus-visible:file:bg-[#3D3329] focus-within:file:bg-[#3D3329] focus:outline-hidden"
               aria-label={attachmentInputLabel}
               aria-describedby="attachment-help attachment-list"
             />
@@ -520,7 +520,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
             <p class="mt-2 text-[13px] text-stone-600">{attachmentCopy.dropHint}</p>
             <p id="attachment-help" class="mt-2 text-sm leading-relaxed text-stone-600">
               {attachmentCopy.helper}{' '}
-              <a href="mailto:sales@kssmi.com" data-vjt-contact="mailto" data-vjt-placement="inquiry-attachment-email" class="text-[#5D4E37] underline decoration-[#8B7355]/50 underline-offset-2 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:text-[#4A3D2E] active:text-[#4A3D2E] focus-visible:text-[#4A3D2E] focus-within:text-[#4A3D2E]">sales#kssmi.com</a>.
+              <a href="mailto:sales@kssmi.com" data-vjt-contact="mailto" data-vjt-placement="inquiry-attachment-email" class="text-stone-700 underline decoration-stone-400 underline-offset-2 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:text-stone-900 active:text-stone-900 focus-visible:text-stone-900 focus-within:text-stone-900">sales#kssmi.com</a>.
             </p>
           </div>
           <ul id="attachment-list" class="hidden mt-2 space-y-1 text-sm text-stone-700" aria-live="polite"></ul>
@@ -624,7 +624,7 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
         <div>
           <div class="flex items-start gap-3">
             <input id="inquiry-privacy-consent" name="inquiry_privacy_consent" type="checkbox" value="1" required
-              class="mt-1 h-4 w-4 shrink-0 accent-[#5D4E37]" />
+              class="mt-1 h-4 w-4 shrink-0 accent-[#4F4336]" />
             <label for="inquiry-privacy-consent" class="text-sm leading-relaxed text-stone-800">
               {inquiryConsentText[lang] || inquiryConsentText.en}
             </label>
@@ -656,10 +656,10 @@ const inquiryFormScriptUrl = isDev ? '/js/inquiry-form.js' : runtimeAssetUrl('in
           <button
             type="submit"
             id="submit-btn"
-            class="group w-full bg-[#5D4E37] text-white py-4 px-6 rounded-lg font-semibold
-                   hover:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg active:translate-y-0 active:bg-[#4a4030]
+            class="group w-full bg-[#4F4336] text-white py-4 px-6 rounded-lg font-semibold
+                   hover:bg-[#3D3329] focus-visible:bg-[#3D3329] focus-within:bg-[#3D3329] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-within:-translate-y-0.5 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg active:translate-y-0 active:bg-[#3D3329]
                    transition-[background-color,box-shadow,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none
-                   focus:outline-hidden focus:ring-2 focus:ring-[#8B7355] focus:ring-offset-2
+                   focus:outline-hidden focus:ring-2 focus:ring-[#4F4336] focus:ring-offset-2
                    flex items-center justify-center gap-2
                    disabled:opacity-50 disabled:cursor-not-allowed"
           >

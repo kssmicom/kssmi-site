@@ -9,6 +9,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { isCategoryMatch } from '../../utils/categoryMatching';
 import Pagination from '../../components/Pagination.astro';
+import SidebarQuoteCard from '../../components/SidebarQuoteCard.astro';
 import { buildPrimaryCategories, buildSidebarTags } from '../../utils/sidebar';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import { buildCollectionPageSchema } from '../../utils/collectionSchema';
@@ -123,7 +124,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
               <a
                 href={`/${currentPath}${baseSegment}`}
                 data-sidebar-active="true"
-                class="flex items-center justify-between py-1.5 px-2 text-sm lg:text-base font-bold bg-[#5D4E37] text-white rounded-lg mb-3"
+                class="flex items-center justify-between py-1.5 px-2 text-sm lg:text-base font-bold bg-[#4F4336] text-white rounded-lg mb-3"
               >
                 <span>{baseSegment === 'blog' ? t.sidebar.all_posts : baseSegment === 'eyewear' ? t.sidebar.all_features : t.sidebar.all_products}</span>
                 <span class="text-xs font-normal text-white/70">{allProducts.length}</span>
@@ -180,18 +181,12 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
               </div>
             </div>
 
-            <div class="bg-[#5D4E37] rounded-xl p-6 text-white">
-              <p class="font-bold mb-2">{pt.needCustomSolutions || 'Need Custom Eyewear?'}</p>
-              <p class="text-sm text-white mb-4">
-                {pt.oemServices || 'We offer full Contract Manufacturing & Design Manufacturing services for your brand.'}
-              </p>
-              <a
-                href={`/${currentPath}quote`}
-                class="inline-block bg-white text-[#5D4E37] px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 hover:scale-105 active:scale-105 focus-visible:scale-105 focus-within:scale-105 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg"
-              >
-                {t.cta.quote || 'Get Quote'}
-              </a>
-            </div>
+            <SidebarQuoteCard
+              title={pt.needCustomSolutions || 'Need Custom Eyewear?'}
+              description={pt.oemServices || 'We offer full Contract Manufacturing & Design Manufacturing services for your brand.'}
+              quoteHref={`/${currentPath}quote`}
+              quoteLabel={t.cta.quote || 'Get Quote'}
+            />
           </div>
         </aside>
 

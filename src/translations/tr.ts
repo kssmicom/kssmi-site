@@ -199,11 +199,8 @@ export default {
       allProducts: "Tüm Ürünler",
       productsInCategory: "bu kategorideki ürün",
       // Sidebar CTA
-      needCustomSolutions: "Özel Gözlük mü Gerekiyor?",
-      oemOdmGuideAnchor: "Gözlük markaları için OEM ve ODM farkları",
-      frameMaterialsGuideSentence: "Asetat, titanyum, karbon fiber ve metal çerçeveler arasında mı kararsınız? Ağırlık, dayanıklılık ve konfor farklarını {anchor} içinde karşılaştırın.",
-      frameMaterialsGuideAnchor: "gözlük çerçeve malzemeleri karşılaştırma rehberimiz",
-      oemServices: "Markanız için tam kapsamlı Sözleşmeli Üretim ve Tasarım ve Üretim hizmetleri sunuyoruz.",
+      needCustomSolutions: "Belirsiz fabrika tekliflerinden bıktınız mı?",
+      oemServices: "Numune öncesi kalem kalem OEM/ODM fiyat ve termin almak için çiziminizi veya model kodunu paylaşın.",
       // Certifications
       certificationsTitle: "Sertifikalar ve Uyumluluk",
       certificationsSubtitle: "Uluslararası Kalite Standartları",

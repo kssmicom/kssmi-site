@@ -3,6 +3,7 @@
  * Blog Left Sticky Sidebar — mirrors FaqSidebar.astro & ProductListingPage.astro.
  */
 import { MIN_BLOG_ARCHIVE_INDEX_COUNT, type BlogTopicNode } from './blogData';
+import SidebarQuoteCard from '../SidebarQuoteCard.astro';
 
 interface Props {
   lang: string;
@@ -44,7 +45,7 @@ const isAllActive = !activeTopic && !activeSubtopic;
         class:list={[
           'flex items-center justify-between py-1.5 px-2 text-sm lg:text-base font-bold rounded-lg transition-colors mb-3',
           isAllActive
-            ? 'bg-[#5D4E37] text-white'
+            ? 'bg-[#4F4336] text-white'
             : 'text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
         ]}
       >
@@ -67,7 +68,7 @@ const isAllActive = !activeTopic && !activeSubtopic;
                   class:list={[
                     'flex items-center justify-between gap-2 py-2 px-2 text-sm font-bold rounded-lg transition-colors',
                     isTopicExact
-                      ? 'bg-[#5D4E37] text-white'
+                      ? 'bg-[#4F4336] text-white'
                       : 'text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
                   ]}
                 >
@@ -97,7 +98,7 @@ const isAllActive = !activeTopic && !activeSubtopic;
                             class:list={[
                               'flex items-center justify-between gap-2 py-1.5 px-2 text-sm rounded-sm transition-colors leading-snug',
                               isSubActive
-                                ? 'bg-[#5D4E37] text-white font-medium'
+                                ? 'bg-[#4F4336] text-white font-medium'
                                 : 'text-gray-600 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
                             ]}
                           >
@@ -123,18 +124,12 @@ const isAllActive = !activeTopic && !activeSubtopic;
       </div>
     </div>
 
-    <div class="bg-[#5D4E37] rounded-xl p-6 text-white">
-      <p class="font-bold mb-2">{pt.needCustomSolutions || 'Need Custom Eyewear?'}</p>
-      <p class="text-sm text-white mb-4">
-        {pt.oemServices || 'We offer full Contract Manufacturing & Design Manufacturing services for your brand.'}
-      </p>
-      <a
-        href={`/${currentPath}quote`}
-        class="inline-block bg-white text-[#5D4E37] px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 hover:scale-105 active:scale-105 focus-visible:scale-105 focus-within:scale-105 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg"
-      >
-        {t.cta.quote || 'Get Quote'}
-      </a>
-    </div>
+    <SidebarQuoteCard
+      title={pt.needCustomSolutions || 'Need Custom Eyewear?'}
+      description={pt.oemServices || 'We offer full Contract Manufacturing & Design Manufacturing services for your brand.'}
+      quoteHref={`/${currentPath}quote`}
+      quoteLabel={t.cta.quote || 'Get Quote'}
+    />
   </div>
 </aside>
 

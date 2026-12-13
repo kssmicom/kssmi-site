@@ -192,11 +192,8 @@ export default {
       allProducts: "모든 상품",
       productsInCategory: "이 카테고리의 제품수",
       // Sidebar CTA
-      needCustomSolutions: "맞춤형 안경이 필요하신가요?",
-      oemOdmGuideAnchor: "아이웨어 브랜드를 위한 OEM vs ODM",
-      frameMaterialsGuideSentence: "아세테이트·티타늄·카본파이버·메탈 프레임 사이에서 고민되시나요? 무게·내구성·착용감은 {anchor}에서 비교하세요.",
-      frameMaterialsGuideAnchor: "안경테 소재 비교 가이드",
-      oemServices: "귀사의 브랜드를 위한 완전한 위탁생산 및 디자인 제조 서비스를 제공합니다.",
+      needCustomSolutions: "모호한 공장 견적에 지치셨나요?",
+      oemServices: "도면이나 참고 모델을 보내주시면 샘플 제작 전 항목별 OEM/ODM 단가와 납기를 안내해 드립니다.",
       // Certifications
       certificationsTitle: "인증 및 규정 준수",
       certificationsSubtitle: "국제 품질 표준",

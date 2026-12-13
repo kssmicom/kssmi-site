@@ -199,11 +199,8 @@ export default {
       allProducts: "すべての製品",
       productsInCategory: "カテゴリ内の製品",
       // Sidebar CTA
-      needCustomSolutions: "カスタムアイウェアが必要ですか？",
-      oemOdmGuideAnchor: "アイウェアブランドのためのOEMとODMの違い",
-      frameMaterialsGuideSentence: "アセテート・チタン・カーボンファイバー・メタルフレームで迷っていませんか？重量・耐久性・かけ心地の違いは{anchor}で比較できます。",
-      frameMaterialsGuideAnchor: "メガネフレーム素材比較ガイド",
-      oemServices: "貴社ブランド向けの完全な受託製造・設計製造サービスを提供します。",
+      needCustomSolutions: "曖昧な工場見積もりにお困りですか？",
+      oemServices: "図面や参考品番を送るだけで、試作前に明細付きのOEM/ODM単価と納期をご案内します。",
       // Certifications
       certificationsTitle: "認証・コンプライアンス",
       certificationsSubtitle: "国際品質基準",

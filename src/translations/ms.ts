@@ -192,11 +192,8 @@ export default {
       allProducts: "Semua Produk",
       productsInCategory: "produk dalam kategori ini",
       // Sidebar CTA
-      needCustomSolutions: "Perlukan Cermin Mata Tersuai?",
-      oemOdmGuideAnchor: "OEM berbanding ODM untuk jenama cermin mata",
-      frameMaterialsGuideSentence: "Masih teragak-agak antara bingkai asetat, titanium, gentian karbon dan logam? Bandingkan berat, ketahanan dan keselesaan dalam {anchor}.",
-      frameMaterialsGuideAnchor: "panduan perbandingan bahan bingkai cermin mata kami",
-      oemServices: "Kami menawarkan perkhidmatan Pengeluaran Kontrak dan Reka Bentuk dan Pengeluaran penuh untuk jenama anda.",
+      needCustomSolutions: "Penat dengan sebut harga kilang yang kabur?",
+      oemServices: "Hantar lakaran atau kod rujukan anda untuk harga OEM/ODM terperinci dan tempoh siap sebelum persampelan.",
       // Certifications
       certificationsTitle: "Pensijilan & Pematuhan",
       certificationsSubtitle: "Piawaian Kualiti Antarabangsa",

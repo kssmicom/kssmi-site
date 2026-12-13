@@ -79,13 +79,13 @@ const benefits = [
   <div class="w-[95%] lg:w-[92%] 2xl:w-[87%] max-w-[1240px] mx-auto px-4">
     <div class="text-center max-w-4xl mx-auto mb-10 lg:mb-12">
       {eyebrow && (
-        <p class="inline-flex items-center text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#8B7355] mb-4">
+        <p class="inline-flex items-center text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#4F4336] mb-4">
           {eyebrow}
         </p>
       )}
 
       {heading && (
-        <h1 class="font-Playfair text-[24px] sm:text-[30px] lg:text-[38px] font-bold text-[#4A3D2E] leading-[1.15] tracking-tight mb-5">
+        <h1 class="font-Playfair text-[24px] sm:text-[30px] lg:text-[38px] font-bold text-[#3B2F26] leading-[1.15] tracking-tight mb-5">
           {heading}
         </h1>
       )}
@@ -106,7 +106,7 @@ const benefits = [
         <div class="mt-7">
           <a
             href="#inquiry-form-lazy"
-            class="inline-flex items-center justify-center gap-2 bg-[#5D4E37] text-white px-7 py-3.5 rounded-lg text-sm font-bold tracking-wide shadow-md hover:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E] active:bg-[#4a4030] transition-colors duration-200 focus:outline-hidden focus:ring-2 focus:ring-[#8B7355] focus:ring-offset-2"
+            class="inline-flex items-center justify-center gap-2 bg-[#4F4336] text-white px-7 py-3.5 rounded-lg text-sm font-bold tracking-wide shadow-md hover:bg-[#3D3329] focus-visible:bg-[#3D3329] focus-within:bg-[#3D3329] active:bg-[#3D3329] transition-colors duration-200 focus:outline-hidden focus:ring-2 focus:ring-[#4F4336] focus:ring-offset-2"
           >
             {ctaText}
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -124,7 +124,7 @@ const benefits = [
     </div>
 
     {resultsHeading && (
-      <h2 class="font-Playfair text-2xl md:text-[28px] font-bold text-[#4A3D2E] text-center mb-7">
+      <h2 class="font-Playfair text-2xl md:text-[28px] font-bold text-[#3B2F26] text-center mb-7">
         {resultsHeading}
       </h2>
     )}
@@ -133,20 +133,20 @@ const benefits = [
       {benefits.map((benefit, i) => (
         <div
           class:list={[
-            'benefit-card group bg-[#FCFAF8] rounded-xl p-7 lg:p-8 ring-1 ring-[#8B7355]/15 motion-safe:animate-[benefitFadeInUp_0.5s_ease-out_both]',
-            'text-start shadow-sm hover:-translate-y-1 active:-translate-y-1 focus-visible:-translate-y-1 focus-within:-translate-y-1 hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg hover:bg-white active:bg-white focus-visible:bg-white focus-within:bg-white hover:ring-[#8B7355]/30 active:ring-[#8B7355]/30 focus-visible:ring-[#8B7355]/30 focus-within:ring-[#8B7355]/30 transition-all duration-300 ease-out',
+            'benefit-card group bg-[#F5F4F0] rounded-xl p-7 lg:p-8 ring-1 ring-[#E4DFD5] motion-safe:animate-[benefitFadeInUp_0.5s_ease-out_both]',
+            'text-start shadow-sm hover:-translate-y-1 active:-translate-y-1 focus-visible:-translate-y-1 focus-within:-translate-y-1 hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md hover:bg-[#FAF9F6] active:bg-[#FAF9F6] focus-visible:bg-[#FAF9F6] focus-within:bg-[#FAF9F6] hover:ring-[#4F4336]/35 active:ring-[#4F4336]/35 focus-visible:ring-[#4F4336]/35 focus-within:ring-[#4F4336]/35 transition-all duration-300 ease-out',
             `kx-stagger-8-${i}`,
           ]}
         >
           <div class="flex items-center justify-between mb-6">
-            <div class="w-12 h-12 bg-white ring-1 ring-[#8B7355]/15 rounded-xl flex items-center justify-center shadow-xs group-hover:bg-[#4A3D2E]/5 group-active:bg-[#4A3D2E]/5 group-focus-visible:bg-[#4A3D2E]/5 group-focus-within:bg-[#4A3D2E]/5 group-hover:ring-[#8B7355]/30 group-active:ring-[#8B7355]/30 group-focus-visible:ring-[#8B7355]/30 group-focus-within:ring-[#8B7355]/30 transition-colors duration-300">
-              <svg class="w-6 h-6 text-[#5D4E37] group-hover:scale-110 group-active:scale-110 group-focus-visible:scale-110 group-focus-within:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <div class="w-12 h-12 bg-white ring-1 ring-[#E4DFD5] rounded-xl flex items-center justify-center shadow-xs group-hover:bg-[#4F4336]/8 group-active:bg-[#4F4336]/8 group-focus-visible:bg-[#4F4336]/8 group-focus-within:bg-[#4F4336]/8 group-hover:ring-[#4F4336]/30 group-active:ring-[#4F4336]/30 group-focus-visible:ring-[#4F4336]/30 group-focus-within:ring-[#4F4336]/30 transition-colors duration-300">
+              <svg class="w-6 h-6 text-[#4F4336] group-hover:scale-110 group-active:scale-110 group-focus-visible:scale-110 group-focus-within:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d={benefit.iconPath} />
               </svg>
             </div>
-            <span class="font-Playfair text-2xl font-bold text-[#8B7355]/45" aria-hidden="true">{benefit.number}</span>
+            <span class="font-Playfair text-2xl font-bold text-[#4F4336]/35" aria-hidden="true">{benefit.number}</span>
           </div>
-          <h3 class="text-lg font-bold text-[#5D4E37] mb-3">
+          <h3 class="text-lg font-bold text-stone-900 mb-3">
             {benefit.title}
           </h3>
           <p class="text-sm text-stone-600 leading-relaxed">

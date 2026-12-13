@@ -192,11 +192,8 @@ export default {
       allProducts: "सभी उत्पाद",
       productsInCategory: "इस श्रेणी में उत्पाद",
       // Sidebar CTA
-      needCustomSolutions: "कस्टम आईवियर चाहिए?",
-      oemOdmGuideAnchor: "आईवियर ब्रांड्स के लिए OEM बनाम ODM",
-      frameMaterialsGuideSentence: "एसिटेट, टाइटेनियम, कार्बन फाइबर और मेटल फ्रेम में उलझन है? वज़न, टिकाऊपन और आराम की तुलना {anchor} में करें।",
-      frameMaterialsGuideAnchor: "हमारी फ्रेम मटेरियल तुलना गाइड",
-      oemServices: "हम आपके ब्रांड के लिए पूर्ण अनुबंध निर्माण और डिजाइन और निर्माण सेवाएं प्रदान करते हैं।",
+      needCustomSolutions: "अस्पष्ट फैक्ट्री कोट्स से परेशान हैं?",
+      oemServices: "सैंपलिंग से पहले स्पष्ट OEM/ODM कीमत और लीड टाइम पाने के लिए अपना स्केच या रेफरेंस मॉडल भेजें।",
       // Certifications
       certificationsTitle: "प्रमाणन और अनुपालन",
       certificationsSubtitle: "अंतर्राष्ट्रीय गुणवत्ता मानक",

@@ -199,11 +199,8 @@ export default {
       allProducts: "Tous les Produits",
       productsInCategory: "produits dans cette categorie",
       // Sidebar CTA
-      needCustomSolutions: "Besoin de lunettes personnalisees?",
-      oemOdmGuideAnchor: "OEM vs ODM pour les marques de lunettes",
-      frameMaterialsGuideSentence: "Vous hésitez entre des montures en acétate, titane, fibre de carbone et métal ? Comparez poids, durabilité et confort dans {anchor}.",
-      frameMaterialsGuideAnchor: "notre guide comparatif des matériaux de montures",
-      oemServices: "Nous offrons des services complets de Fabrication sous Contrat et Conception et Fabrication pour votre marque.",
+      needCustomSolutions: "Las des devis d'usine imprécis ?",
+      oemServices: "Envoyez votre croquis ou référence pour obtenir prix OEM/ODM détaillés et délais avant l'échantillonnage.",
       // Certifications
       certificationsTitle: "Certifications et Conformité",
       certificationsSubtitle: "Normes Internationales de Qualité",

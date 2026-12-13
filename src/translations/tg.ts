@@ -192,11 +192,8 @@ export default {
       allProducts: "Ҳамаи Маҳсулот",
       productsInCategory: "маҳсулот дар ин категория",
       // Sidebar CTA
-      needCustomSolutions: "Ба Айнаки Фармоишӣ Эҳтиёҷ Доред?",
-      oemOdmGuideAnchor: "OEM ва ODM барои брендҳои айнак",
-      frameMaterialsGuideSentence: "Байни чаҳорчӯбаҳои ацетат, титан, нахи карбон ва металл интихоб кардан душвор аст? Вазн, давомдорӣ ва роҳатиро дар {anchor} муқоиса кунед.",
-      frameMaterialsGuideAnchor: "раҳнамои муқоисаи маводи чаҳорчӯбаи айнаки мо",
-      oemServices: "Мо хидматҳои пураи Истехсолоти Шартномавӣ ва Тарроҳӣ ва Истехсолот-ро барои бренди шумо пешниҳод мекунем.",
+      needCustomSolutions: "Аз нархномаҳои норавшани корхона хаста шудед?",
+      oemServices: "Нақша ё рамзи намунаро фиристед, то пеш аз омодасозии намуна нархи дақиқи OEM/ODM ва мӯҳлатро гиред.",
       // Certifications
       certificationsTitle: "Сертификатсия ва Мутобиқат",
       certificationsSubtitle: "Стандартҳои Байналмилалии Сифат",

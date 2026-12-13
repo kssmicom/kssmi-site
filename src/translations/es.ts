@@ -199,11 +199,8 @@ export default {
       allProducts: "Todos los Productos",
       productsInCategory: "productos en esta categoría",
       // Sidebar CTA
-      needCustomSolutions: "¿Necesitas gafas personalizadas?",
-      oemOdmGuideAnchor: "OEM vs ODM para marcas de gafas",
-      frameMaterialsGuideSentence: "¿Dudando entre monturas de acetato, titanio, fibra de carbono y metal? Compara peso, durabilidad y comodidad en {anchor}.",
-      frameMaterialsGuideAnchor: "nuestra guía comparativa de materiales de monturas",
-      oemServices: "Ofrecemos servicios completos de Fabricación por Cuenta de Terceros y Diseño y Fabricación para tu marca.",
+      needCustomSolutions: "¿Cansado de presupuestos poco claros?",
+      oemServices: "Envía tu boceto o referencia para recibir precios OEM/ODM desglosados y plazos antes de muestrear.",
       // Certifications
       certificationsTitle: "Certificaciones y Cumplimiento",
       certificationsSubtitle: "Estándares Internacionales de Calidad",

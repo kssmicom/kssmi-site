@@ -192,11 +192,8 @@ export default {
       allProducts: "جميع المنتجات",
       productsInCategory: "منتج في هذه الفئة",
       // Sidebar CTA
-      needCustomSolutions: "تحتاج نظارات مخصصة؟",
-      oemOdmGuideAnchor: "الفرق بين OEM و ODM لعلامات النظارات",
-      frameMaterialsGuideSentence: "تحتار بين إطارات الأسيتات والتيتانيوم وألياف الكربون والمعدن؟ قارن الوزن والمتانة والراحة في {anchor}.",
-      frameMaterialsGuideAnchor: "دليلنا لمقارنة مواد إطارات النظارات",
-      oemServices: "نحن نقدم خدمات تصنيع بالتفويض وتصميم وتصنيع بالكامل لعلامتك التجارية.",
+      needCustomSolutions: "هل سئمت من عروض الأسعار الغامضة؟",
+      oemServices: "أرسل رسمك أو رقم الموديل لتحصل على تسعير OEM/ODM مفصل ومدة التسليم قبل العينات.",
       // Certifications
       certificationsTitle: "الشهادات والامتثال",
       certificationsSubtitle: "معايير الجودة الدولية",
