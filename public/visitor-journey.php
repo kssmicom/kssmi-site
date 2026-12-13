@@ -373,6 +373,27 @@ if ($isAuthenticated && isset($_POST['delete_visitor'])
     }
 }
 
+$prodDateFrom = $_GET['prod_date_from'] ?? '';
+$prodDateTo   = $_GET['prod_date_to'] ?? '';
+$productDates = array_filter(
+    ['prod_date_from' => $prodDateFrom, 'prod_date_to' => $prodDateTo],
+    static fn($value) => $value !== ''
+);
+
+$contactDatesValid = vjt_contact_dates_valid($_GET);
+$productDatesValid = vjt_contact_dates_valid(['date_from'=>$prodDateFrom, 'date_to'=>$prodDateTo]);
+$visitorDatesValid = $contactDatesValid && $productDatesValid;
+$dateError = 'Enter valid dates with the start on or before the end.';
+
+// Validate before opening a CSV stream, so an invalid range cannot broaden an export.
+if ($isAuthenticated && (
+    ((isset($_GET['export_csv']) || isset($_GET['export_contacts_csv'])) && !$contactDatesValid)
+    || (isset($_GET['export_visitors_csv']) && !$visitorDatesValid)
+)) {
+    http_response_code(400);
+    exit($dateError);
+}
+
 // Handle CSV export
 if ($isAuthenticated && isset($_GET['export_csv'])) {
     session_write_close();
@@ -383,11 +404,6 @@ if ($isAuthenticated && isset($_GET['export_csv'])) {
         'date_to' => $_GET['date_to'] ?? '',
     ]);
     exit;
-}
-$contactDatesValid = vjt_contact_dates_valid($_GET);
-if ($isAuthenticated && isset($_GET['export_contacts_csv']) && !$contactDatesValid) {
-    http_response_code(400);
-    exit('Enter valid dates with the start on or before the end.');
 }
 if ($isAuthenticated && isset($_GET['export_contacts_csv'])) {
     session_write_close();
@@ -403,15 +419,10 @@ if ($isAuthenticated && isset($_GET['export_gsc_csv'])) {
     $days = in_array((int)($_GET['days'] ?? 28), [7, 28, 90], true) ? (int)($_GET['days'] ?? 28) : 28;
     vjt_export_gsc_keywords_csv_start($days);
 }
+$visBase = ['tab'=>'visitors'] + vjt_visitor_params($_GET);
 if ($isAuthenticated && isset($_GET['export_visitors_csv'])) {
-    vjt_export_visitors_csv_start([
-        'search' => $_GET['search'] ?? '', 'device' => $_GET['device'] ?? '', 'source' => $_GET['source'] ?? '',
-        'sessions_min' => $_GET['sessions_min'] ?? '', 'sessions_max' => $_GET['sessions_max'] ?? '',
-        'submissions_min' => $_GET['submissions_min'] ?? '', 'submissions_max' => $_GET['submissions_max'] ?? '',
-        'session_time_min' => $_GET['session_time_min'] ?? '', 'country' => $_GET['country'] ?? '', 'product_sku' => $_GET['product'] ?? '',
-        'date_from' => $_GET['date_from'] ?? '', 'date_to' => $_GET['date_to'] ?? '',
-        'sort_by' => $_GET['sort'] ?? 'last_seen_at', 'sort_order' => $_GET['order'] ?? 'desc',
-    ]);
+    session_write_close();
+    vjt_export_visitors_csv_start(vjt_visitor_filters($visBase));
 }
 if ($isAuthenticated && !empty($_GET['export_journey_csv']) && !empty($_GET['visitor_id'])) {
     vjt_export_journey_csv_start($_GET['visitor_id']);
@@ -479,7 +490,7 @@ $leadDateFrom = $_GET['date_from'] ?? '';
 $leadDateTo   = $_GET['date_to'] ?? '';
 $leadTotal    = 0;
 
-if ($isAuthenticated && $tab === 'submissions') {
+if ($isAuthenticated && $tab === 'submissions' && $contactDatesValid) {
     $result = vjt_get_leads_list([
         'status' => $leadStatus,
         'channel' => $leadChannel,
@@ -490,6 +501,7 @@ if ($isAuthenticated && $tab === 'submissions') {
     ]);
     $leads = $result['items'];
     $leadTotal = $result['total'];
+    $leadPage = $result['page'];
 }
 
 // ── Traffic Performance ──────────────────────────────────────────────────────
@@ -497,14 +509,8 @@ if ($isAuthenticated && $tab === 'submissions') {
 $trafficData = null;
 $trafficPeriod = $_GET['tp'] ?? 'days';
 if ($isAuthenticated && $tab === 'traffic') {
-    if ($trafficPeriod === 'months') {
-        $trafficSince = vjt_utc_since_seconds(365 * 86400);
-    } elseif ($trafficPeriod === 'years') {
-        $trafficSince = vjt_utc_since_seconds(5 * 365 * 86400);
-    } else {
-        $trafficSince = vjt_utc_since_seconds(30 * 86400);
-    }
-    $trafficData = vjt_get_traffic_data($trafficSince);
+    if (!in_array($trafficPeriod, ['days','months','years'], true)) $trafficPeriod = 'days';
+    $trafficData = vjt_get_traffic_data($trafficPeriod);
 }
 
 // ── Anonymous Today (fully anonymous, count-only) ────────────────────────────
@@ -516,6 +522,9 @@ if ($isAuthenticated && $tab === 'today') {
 
 // ── Visitors list ────────────────────────────────────────────────────────────
 
+$visDates = array_filter([
+    'date_from' => $_GET['date_from'] ?? '', 'date_to' => $_GET['date_to'] ?? '',
+], static fn($value) => $value !== '');
 $visPage    = max(1, (int)($_GET['vp'] ?? 1));
 $visPerPage = 100;
 $visSearch       = $_GET['search'] ?? '';
@@ -532,29 +541,14 @@ $visSortBy    = $_GET['sort'] ?? 'last_seen_at';
 $visSortOrder = $_GET['order'] ?? 'desc';
 $visTotal     = 0;
 
-if ($isAuthenticated && $tab === 'visitors') {
-    $result = vjt_get_visitors_list([
-        'search' => $visSearch,
-        'device' => $visDevice,
-        'source' => $visSource,
-        'sessions_min' => $visSessionsMin,
-        'sessions_max' => $visSessionsMax,
-        'submissions_min' => $visSubmissionsMin,
-        'submissions_max' => $visSubmissionsMax,
-        'session_time_min' => $visSessionTimeMin,
-        'country' => $visCountry,
-        'product_sku' => $visProduct,
-        'date_from' => $_GET['date_from'] ?? '',
-        'date_to' => $_GET['date_to'] ?? '',
-        'sort_by' => $visSortBy,
-        'sort_order' => $visSortOrder,
+if ($isAuthenticated && $tab === 'visitors' && $visitorDatesValid) {
+    $result = vjt_get_visitors_list(vjt_visitor_filters($visBase) + [
         'page' => $visPage,
         'per_page' => $visPerPage,
     ]);
     $visitors = $result['items'];
     $visTotal = $result['total'];
-
-
+    $visPage = $result['page'];
 }
 
 // ── Journey detail ───────────────────────────────────────────────────────────
@@ -571,9 +565,7 @@ if ($isAuthenticated && $tab === 'countries') {
 }
 
 $products = [];
-$prodDateFrom = $_GET['prod_date_from'] ?? '';
-$prodDateTo   = $_GET['prod_date_to'] ?? '';
-if ($isAuthenticated && $tab === 'products') {
+if ($isAuthenticated && $tab === 'products' && $productDatesValid) {
     $products = vjt_get_products($prodDateFrom, $prodDateTo);
 }
 
@@ -657,7 +649,7 @@ function sortLink($column, $label, $currentSort, $currentOrder) {
     if ($currentSort === $column) {
         $arrow = $currentOrder === 'asc' ? ' ▲' : ' ▼';
     }
-    $params = $_GET;
+    $params = ['tab'=>'visitors'] + vjt_visitor_params($_GET);
     $params['sort'] = $column;
     $params['order'] = $newOrder;
     $params['vp'] = 1; // reset to page 1 on re-sort
@@ -1387,7 +1379,9 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     <div class="panel">
                         <div class="panel-header">
                             <div>
+                                <?php if ($contactDatesValid): ?>
                                 <a href="?tab=submissions&export_csv=1&status=<?php echo urlencode($leadStatus); ?><?php echo $leadChannel ? '&channel=' . urlencode($leadChannel) : ''; ?><?php echo $leadDateFrom ? '&date_from=' . urlencode($leadDateFrom) : ''; ?><?php echo $leadDateTo ? '&date_to=' . urlencode($leadDateTo) : ''; ?>" class="btn btn-success btn-small">Export CSV (<?php echo number_format($leadTotal); ?> rows)</a>
+                                <?php endif; ?>
                             </div>
                         </div>
                         <div class="panel-body">
@@ -1395,20 +1389,6 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                 <summary>Filters <span class="filter-summary-hint"></span></summary>
                             <form class="filters" method="GET">
                                 <input type="hidden" name="tab" value="submissions">
-                                <input type="hidden" name="csrf_token" id="vjt_csrf" value="<?php echo htmlspecialchars(kssmi_admin_csrf_token()); ?>">
-                                <select name="status">
-                                    <option value="contact" <?php echo $leadStatus === 'contact' ? 'selected' : ''; ?>>Canonical Inquiry Successes</option>
-                                    <option value="">All Canonical Rows</option>
-                                    <option value="success" <?php echo $leadStatus === 'success' ? 'selected' : ''; ?>>SMTP-Verified Inquiry</option>
-                                    <option value="intent" <?php echo $leadStatus === 'intent' ? 'selected' : ''; ?>>Raw Intent (Core only)</option>
-                                    <option value="error" <?php echo $leadStatus === 'error' ? 'selected' : ''; ?>>Outcome Error (Core only)</option>
-                                </select>
-                                <select name="channel">
-                                    <option value="">All Channels</option>
-                                    <option value="inquiry" <?php echo $leadChannel === 'inquiry' ? 'selected' : ''; ?>>Inquiry Form</option>
-                                    <option value="whatsapp" <?php echo $leadChannel === 'whatsapp' ? 'selected' : ''; ?>>WhatsApp Intent (Core only)</option>
-                                    <option value="mailto" <?php echo $leadChannel === 'mailto' ? 'selected' : ''; ?>>Mailto Intent (Core only)</option>
-                                </select>
                                 <input type="date" name="date_from" value="<?php echo htmlspecialchars($leadDateFrom); ?>" placeholder="From">
                                 <input type="date" name="date_to" value="<?php echo htmlspecialchars($leadDateTo); ?>" placeholder="To">
                                 <button type="submit" class="btn btn-primary btn-small">Filter</button>
@@ -1419,7 +1399,9 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                             </form>
                             </details>
 
-                            <?php if (empty($leads)): ?>
+                            <?php if (!$contactDatesValid): ?>
+                                <p class="error" role="alert"><?php echo htmlspecialchars($dateError); ?></p>
+                            <?php elseif (empty($leads)): ?>
                                 <div class="empty"><div class="empty-icon">📋</div><p>No SMTP-verified canonical inquiry Leads found</p></div>
                             <?php else: ?>
                                 <div class="table-wrapper">
@@ -1514,11 +1496,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                     </div>
 
                     <!-- Pageviews Trend -->
-                    <?php
-                    $trendChartData = $trafficData['dailyTrend'] ?? [];
-                    if ($trafficPeriod === 'months') $trendChartData = $trafficData['monthlyTrend'] ?? [];
-                    elseif ($trafficPeriod === 'years') $trendChartData = $trafficData['yearlyTrend'] ?? [];
-                    ?>
+                    <?php $trendChartData = $trafficData['trend']; ?>
                     <?php if (!empty($trendChartData)): ?>
                     <div class="panel">
                         <div class="panel-header">
@@ -1645,24 +1623,28 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                 <?php elseif ($tab === 'visitors'): ?>
                     <!-- Visitors List -->
                     <div class="panel">
-                        <div class="panel-header">Visitors (<?php echo number_format($visTotal); ?>)<a href="?<?php echo htmlspecialchars(http_build_query([
-                            'tab'=>'visitors', 'export_visitors_csv'=>1, 'search'=>$visSearch, 'source'=>$visSource, 'device'=>$visDevice,
-                            'sessions_min'=>$visSessionsMin, 'sessions_max'=>$visSessionsMax,
-                            'submissions_min'=>$visSubmissionsMin, 'submissions_max'=>$visSubmissionsMax,
-                            'session_time_min'=>$visSessionTimeMin, 'country'=>$visCountry, 'product'=>$visProduct,
-                            'date_from'=>$_GET['date_from'] ?? '', 'date_to'=>$_GET['date_to'] ?? '',
-                            'sort'=>$visSortBy, 'order'=>$visSortOrder,
-                        ])); ?>" class="btn btn-success btn-small">Export CSV (filtered)</a></div>
+                        <div class="panel-header">
+                            Visitors (<?php echo number_format($visTotal); ?>)
+                            <?php if ($visitorDatesValid): ?>
+                                <a href="?<?php echo htmlspecialchars(http_build_query($visBase + ['export_visitors_csv'=>1])); ?>" class="btn btn-success btn-small">Export CSV (filtered)</a>
+                            <?php endif; ?>
+                        </div>
                         <div class="panel-body">
                             <details class="filter-disclosure" open>
                                 <summary>Filters <span class="filter-summary-hint"></span></summary>
                             <form class="filters" method="GET">
                                 <input type="hidden" name="tab" value="visitors">
+                                <?php foreach ($visDates as $name => $value): ?>
+                                    <input type="hidden" name="<?php echo $name; ?>" value="<?php echo htmlspecialchars($value); ?>">
+                                <?php endforeach; ?>
                                 <?php if ($visCountry !== ''): ?>
                                     <input type="hidden" name="country" value="<?php echo htmlspecialchars($visCountry); ?>">
                                 <?php endif; ?>
                                 <?php if ($visProduct !== ''): ?>
                                     <input type="hidden" name="product" value="<?php echo htmlspecialchars($visProduct); ?>">
+                                    <?php foreach ($productDates as $name => $value): ?>
+                                        <input type="hidden" name="<?php echo $name; ?>" value="<?php echo htmlspecialchars($value); ?>">
+                                    <?php endforeach; ?>
                                 <?php endif; ?>
                                 <input type="text" name="search" value="<?php echo htmlspecialchars($visSearch); ?>" placeholder="Search ID, IP, country, browser..." style="width:250px;">
                                 <button type="submit" class="btn btn-primary btn-small">Search</button>
@@ -1716,13 +1698,15 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                         <a href="?tab=visitors" title="Remove product filter" style="color:#e74c3c;text-decoration:none;font-weight:700;">✕</a>
                                     </span>
                                 <?php endif; ?>
-                                <?php if ($visSearch || $visDevice || $visSource || $visCountry !== '' || $visProduct !== '' || $visSessionsMin !== '' || $visSessionsMax !== '' || $visSubmissionsMin !== '' || $visSubmissionsMax !== '' || $visSessionTimeMin !== ''): ?>
+                                <?php if ($visDates || $visSearch || $visDevice || $visSource || $visCountry !== '' || $visProduct !== '' || $visSessionsMin !== '' || $visSessionsMax !== '' || $visSubmissionsMin !== '' || $visSubmissionsMax !== '' || $visSessionTimeMin !== ''): ?>
                                     <a href="?tab=visitors" class="btn btn-secondary btn-small">Clear</a>
                                 <?php endif; ?>
                             </form>
                             </details>
 
-                            <?php if (empty($visitors)): ?>
+                            <?php if (!$visitorDatesValid): ?>
+                                <p class="error" role="alert"><?php echo htmlspecialchars($dateError); ?></p>
+                            <?php elseif (empty($visitors)): ?>
                                 <div class="empty"><div class="empty-icon">👥</div><p>No visitors found</p></div>
                             <?php else: ?>
                                 <div class="table-wrapper">
@@ -1766,19 +1750,6 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                 </div>
 
                                 <?php
-                                    $visBase = ['tab' => 'visitors'];
-                                    if ($visSearch !== '')        $visBase['search'] = $visSearch;
-                                    if ($visDevice !== '')        $visBase['device'] = $visDevice;
-                                    if ($visSource !== '')        $visBase['source'] = $visSource;
-                                    if ($visSessionsMin !== '')   $visBase['sessions_min'] = $visSessionsMin;
-                                    if ($visSessionsMax !== '')   $visBase['sessions_max'] = $visSessionsMax;
-                                    if ($visSubmissionsMin !== '') $visBase['submissions_min'] = $visSubmissionsMin;
-                                    if ($visSubmissionsMax !== '') $visBase['submissions_max'] = $visSubmissionsMax;
-                                    if ($visSessionTimeMin !== '') $visBase['session_time_min'] = $visSessionTimeMin;
-                                    if ($visCountry !== '')       $visBase['country'] = $visCountry;
-                                    if ($visProduct !== '')       $visBase['product'] = $visProduct;
-                                    $visBase['sort'] = $visSortBy;
-                                    $visBase['order'] = $visSortOrder;
                                     echo vjtPagination('vp', $visPage, $visTotalPages, $visBase);
                                 ?>
                             <?php endif; ?>
@@ -2074,7 +2045,9 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                             </form>
                             </details>
 
-                            <?php if (empty($products)): ?>
+                            <?php if (!$productDatesValid): ?>
+                                <p class="error" role="alert"><?php echo htmlspecialchars($dateError); ?></p>
+                            <?php elseif (empty($products)): ?>
                                 <div class="empty"><div class="empty-icon">📦</div><p>No product pageviews yet</p></div>
                             <?php else: ?>
                                 <div class="table-wrapper">
@@ -2097,7 +2070,7 @@ function vjtPagination($pageParam, $currentPage, $totalPages, $baseParams) {
                                                     <td style="text-align:center;font-weight:600;"><?php echo number_format($p['views']); ?></td>
                                                     <td style="text-align:center;">
                                                         <?php if ($p['visitors'] > 0): ?>
-                                                            <a href="?tab=visitors&product=<?php echo urlencode($p['sku']); ?>" class="link" style="font-weight:600;" title="View visitors who viewed this product"><?php echo number_format($p['visitors']); ?></a>
+                                                            <a href="?<?php echo htmlspecialchars(http_build_query(['tab'=>'visitors', 'product'=>$p['sku']] + $productDates)); ?>" class="link" style="font-weight:600;" title="View visitors who viewed this product"><?php echo number_format($p['visitors']); ?></a>
                                                         <?php else: ?>
                                                             <?php echo number_format($p['visitors']); ?>
                                                         <?php endif; ?>

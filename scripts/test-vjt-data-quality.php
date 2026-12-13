@@ -117,6 +117,207 @@ try {
         && $after['aiReferrals'][0]['leads'] === 0, 'manual deletion updates Overview and AI');
     $db->rollBack();
 
+    // The GSC API includes both dates. UTC midnight may be a different local day.
+    foreach ([
+        [7, '2026-01-05T00:30:00+08:00', '2025-12-27', '2026-01-02'],
+        [28, '2024-03-02T12:00:00Z', '2024-02-02', '2024-02-29'],
+        [90, '2026-04-03T12:00:00Z', '2026-01-02', '2026-04-01'],
+    ] as [$days, $instant, $start, $end]) {
+        $range = vjt_gsc_query_period($days, new DateTimeImmutable($instant));
+        kssmi_quality_assert($range === ['days'=>$days, 'start_date'=>$start, 'end_date'=>$end],
+            "GSC inclusive UTC range for $days days");
+    }
+
+    $db->beginTransaction();
+    $db->exec("INSERT INTO visitors(visitor_id) VALUES ('one'), ('two')");
+    $db->exec("INSERT INTO sessions(session_id, visitor_id) VALUES ('s1','one'), ('s2','two')");
+    $view = $db->prepare("INSERT INTO pageviews(session_id, visitor_id, url, visited_at, duration_seconds)
+        VALUES (?, ?, ?, ?, ?)");
+    foreach ([
+        ['days', '2026-03-01 16:00:00', 30, '2026-03-02'],
+        ['months', '2025-03-31 16:00:00', 12, '2025-04'],
+        ['years', '2021-12-31 16:00:00', 5, 2022],
+    ] as [$period, $start, $size, $firstKey]) {
+        $db->exec('DELETE FROM pageviews');
+        $before = (new DateTimeImmutable($start, new DateTimeZone('UTC')))->modify('-1 second')->format('Y-m-d H:i:s');
+        $view->execute(['s1','one','/before/', $before, 100]);
+        $view->execute(['s1','one','/start/', $start, 2]);
+        $view->execute(['s2','two','/end/', '2026-03-31 02:30:00', 4]);
+        $view->execute(['s2','two','/future/', '2026-03-31 02:30:01', 100]);
+        $traffic = vjt_get_traffic_data($period, $now);
+        $trend = $traffic['trend'];
+        kssmi_quality_assert(count($trend) === $size && array_key_first($trend) === $firstKey
+            && reset($trend) === 1 && end($trend) === 1 && array_sum($trend) === 2,
+            "Traffic $period includes both boundaries and all calendar buckets");
+        if ($period === 'months') {
+            kssmi_quality_assert(isset($trend['2026-02'], $trend['2025-12'], $trend['2026-01']), 'month-end rollover');
+        }
+        $urls = array_column($traffic['topPages'], 'url');
+        sort($urls);
+        kssmi_quality_assert($traffic['totalPageviews'] === 2 && $traffic['uniqueUrls'] === 2
+            && $urls === ['/end/', '/start/'] && $traffic['avgDwellAll'] == 3
+            && $traffic['totalSessions'] === 2 && $traffic['bounceRate'] == 100,
+            "Traffic $period cards and ranking use the chart window");
+    }
+    $db->exec("UPDATE pageviews SET visited_at='2026-03-01 16:00:00' WHERE url='/start/'");
+    $add->execute(['prior-lead','2026-03-01 15:59:59','one','s1']);
+    $add->execute(['current-lead','2026-03-31 02:30:00','two','s2']);
+    $db->exec("UPDATE contact_events SET page_path = CASE vjt_session_id WHEN 's1' THEN '/start/' ELSE '/end/' END");
+    $traffic = vjt_get_traffic_data('days', $now);
+    $leads = array_column($traffic['topPages'], 'submissions', 'url');
+    kssmi_quality_assert($leads['/start/'] === 0 && $leads['/end/'] === 1 && $traffic['bounceRate'] == 50,
+        'only leads inside the window affect page attribution and bounce rate');
+
+    $legacy = vjt_get_traffic_data('2026-03-31 00:00:00', $now);
+    kssmi_quality_assert($legacy['totalPageviews'] === 1 && count($legacy['dailyTrend']) === 30
+        && count($legacy['monthlyTrend']) === 12 && count($legacy['yearlyTrend']) === 5, 'legacy UTC cutoff');
+
+    $db->exec('DELETE FROM pageviews');
+    foreach (['kids-eyewear','kids-optical-frames','kids-sunglasses','kao-001/2'] as $category) {
+        $view->execute(['s2','two',"/product/$category/", $start, 0]);
+    }
+    $view->execute(['s1','one','https://kssmi.com/zh/product/kao-001-acetate-optical-frame/?ref=test', $start, 0]);
+    $view->execute(['s1','one','/product/kao-001/', $start, 0]);
+    $products = vjt_get_products();
+    kssmi_quality_assert(count($products) === 1 && $products[0]['sku'] === 'KAO-001'
+        && $products[0]['views'] === 2 && $products[0]['visitors'] === 1, 'Products group by SKU, excluding categories');
+    foreach (['KAO-001', 'KAO-001-ACETATE-OPTICAL-FRAME'] as $filter) {
+        $matches = vjt_get_visitors_list(['product_sku'=>$filter]);
+        kssmi_quality_assert(array_column($matches['items'], 'visitor_id') === ['one'], 'SKU and legacy links agree');
+    }
+    kssmi_quality_assert(vjt_get_visitors_list(['product_sku'=>'KIDS-EYEWEAR'])['total'] === 0,
+        'invalid product filter never matches category visitors');
+
+    // One returning visitor, one who only saw the SKU before the selected day.
+    $db->exec("UPDATE visitors SET first_seen_at='2025-01-01 00:00:00'");
+    $skuPath = '/product/kao-001/';
+    $view->execute(['s2','two',$skuPath, '2026-03-30 15:59:59', 1]);
+    $view->execute(['s2','two','/product/kao-002/', '2026-03-31 01:00:00', 1]);
+    $view->execute(['s1','one',$skuPath, '2026-03-30 16:00:00', 1]);
+    $view->execute(['s1','one',$skuPath, '2026-03-31 15:59:59', 1]);
+    $view->execute(['s1','one',$skuPath, '2026-03-31 16:00:00', 1]);
+    $dayFilter = ['product_sku'=>'KAO-001', 'prod_date_from'=>'2026-03-31', 'prod_date_to'=>'2026-03-31'];
+    $bySku = array_column(vjt_get_products('2026-03-31', '2026-03-31'), null, 'sku');
+    $returning = vjt_get_visitors_list($dayFilter);
+    kssmi_quality_assert($bySku['KAO-001']['views'] === 2 && $bySku['KAO-001']['visitors'] === $returning['total']
+        && array_column($returning['items'], 'visitor_id') === ['one'], 'product activity matches returning visitors at both Beijing boundaries');
+    kssmi_quality_assert(vjt_get_visitors_list($dayFilter + ['date_from'=>'2026-03-31'])['total'] === 0,
+        'first visit and product activity are independent filters');
+    foreach ([
+        ['prod_date_from'=>'2026-03-31'],
+        ['prod_date_to'=>'2026-03-30'],
+        ['prod_date_from'=>'2026-04-01', 'prod_date_to'=>'2026-03-31'],
+        ['prod_date_from'=>'2026-02-30'],
+        [],
+    ] as $dates) {
+        $rows = array_column(vjt_get_products($dates['prod_date_from'] ?? '', $dates['prod_date_to'] ?? ''), null, 'sku');
+        $list = vjt_get_visitors_list($dates + ['product_sku'=>'KAO-001']);
+        kssmi_quality_assert(($rows['KAO-001']['visitors'] ?? 0) === $list['total'], 'product ranges agree across views');
+    }
+    $view->execute(['s2','two',$skuPath, '2026-03-31 01:00:00', 1]);
+    $paged = $dayFilter + ['sort_by'=>'visitor_id', 'sort_order'=>'asc', 'per_page'=>1];
+    kssmi_quality_assert(vjt_get_visitors_list($paged)['items'][0]['visitor_id'] === 'one'
+        && vjt_get_visitors_list($paged + ['page'=>2])['items'][0]['visitor_id'] === 'two',
+        'product dates survive sorted pagination');
+    $db->rollBack();
+    kssmi_quality_assert(vjt_get_traffic_data('days', $now)['totalPageviews'] === 0 && !$db->inTransaction(),
+        'empty Traffic snapshot releases its transaction');
+
+    // A TTL alone cannot distinguish adjacent days or a pre-fix reporting window.
+    $period = vjt_gsc_query_period(7, new DateTimeImmutable('2026-01-04T00:00:00Z'));
+    $cache = $period + ['ok'=>true, 'cached_at'=>time()];
+    kssmi_quality_assert(vjt_gsc_cache_matches($cache, $period)
+        && !vjt_gsc_cache_matches($cache, vjt_gsc_query_period(7, new DateTimeImmutable('2026-01-05T00:00:00Z')))
+        && !vjt_gsc_cache_matches(['start_date'=>'2025-12-26'] + $cache, $period)
+        && !vjt_gsc_cache_matches(['cached_at'=>time()-3601] + $cache, $period), 'GSC cache is bound to both dates and TTL');
+
+    foreach ([['date_from'=>'2026-02-29'], ['date_from'=>'2026-05-02','date_to'=>'2026-05-01']] as $invalid) {
+        foreach (['vjt_get_leads_list', 'vjt_get_visitors_list'] as $read) {
+            try {
+                $read($invalid);
+                kssmi_quality_assert(false, "$read must reject an invalid range");
+            } catch (InvalidArgumentException $expected) {}
+        }
+    }
+
+    $db->beginTransaction();
+    $insert = $db->prepare("INSERT INTO visitors(visitor_id, country, first_seen_at) VALUES (?, ?, ?)");
+    for ($i=1; $i<=101; $i++) {
+        $id = sprintf('v%03d', $i);
+        $insert->execute([$id, $i === 1 ? 'DE' : '', '2026-02-28 16:00:00']);
+        $add->execute([$id,'2026-02-28 16:00:00','','']);
+    }
+    $pageTwo = ['page'=>2, 'per_page'=>100];
+    foreach (['vjt_get_leads_list', 'vjt_get_visitors_list'] as $read) {
+        $last = $read($pageTwo);
+        kssmi_quality_assert($last['page'] === 2 && count($last['items']) === 1, "$read last page");
+    }
+    $db->exec("DELETE FROM visitors WHERE visitor_id='v101'");
+    $db->exec("DELETE FROM contact_events WHERE event_id='v101'");
+    foreach (['vjt_get_leads_list', 'vjt_get_visitors_list'] as $read) {
+        $last = $read($pageTwo);
+        kssmi_quality_assert($last['page'] === 1 && count($last['items']) === 100, "$read clamps after deletion");
+    }
+    kssmi_quality_assert(vjt_get_leads_list($pageTwo + ['skip_count'=>true])['items'] === [], 'CSV reaches EOF after a full batch');
+    foreach ([['status'=>'intent'], ['status'=>'error'], ['channel'=>'whatsapp'], ['channel'=>'mailto']] as $obsolete) {
+        kssmi_quality_assert(vjt_get_leads_list($obsolete)['total'] === 0, 'legacy Core filters cannot widen a Leads export');
+    }
+    $db->exec("INSERT INTO sessions(session_id,visitor_id,started_at,last_seen_at,utm_source) VALUES
+        ('s3','v001','2026-03-03 00:00:00','2026-03-03 00:00:03','facebook'),
+        ('s1','v001','2026-03-01 00:00:00','2026-03-01 00:00:01',''),
+        ('s2','v001','2026-03-02 00:00:00','2026-03-02 00:00:02','google')");
+    $add->execute(['linked1','2026-03-01 00:00:00','v001','s1']);
+    $add->execute(['linked2','2026-03-02 00:00:00','v001','s2']);
+    $counts = array_column(vjt_get_countries(), null, 'code');
+    kssmi_quality_assert($counts['UNKNOWN']['visitors'] === 99 && $counts['DE']['visitors'] === 1
+        && $counts['DE']['sessions'] === 3 && $counts['DE']['submissions'] === 1, 'country counts deduplicate repeat leads');
+    $filters = ['search'=>'ger', 'source'=>'search', 'sessions_min'=>'3', 'sessions_max'=>'3',
+        'submissions_min'=>'1', 'submissions_max'=>'1', 'session_time_min'=>'6'];
+    $matched = vjt_get_visitors_list($filters);
+    kssmi_quality_assert($matched['total'] === 1 && $matched['items'][0]['visitor_id'] === 'v001'
+        && $matched['items'][0]['session_time'] === 6, 'first non-direct source, aggregate filters and country search');
+    $params = vjt_visitor_params(['date_from'=>'2026-03-01', 'date_to'=>'2026-03-01', 'vp'=>'2',
+        'sort'=>'visitor_id', 'order'=>'asc', 'sessions_max'=>'0', 'export_visitors_csv'=>'1']);
+    kssmi_quality_assert(!isset($params['vp']) && !isset($params['export_visitors_csv'])
+        && isset($params['date_from'], $params['date_to'], $params['sessions_max']), 'paging retains dates and zero filters');
+    $filters = vjt_visitor_filters($params);
+    $csv = fopen('php://memory', 'w+');
+    vjt_write_visitors_csv($csv, $filters + ['page'=>2, 'per_page'=>1]);
+    rewind($csv);
+    fgetcsv($csv);
+    $ids = [];
+    while (($row = fgetcsv($csv)) !== false) $ids[] = $row[0];
+    fclose($csv);
+    kssmi_quality_assert(count($ids) === 99 && $ids[0] === 'v002' && end($ids) === 'v100'
+        && $ids === array_column(vjt_get_visitors_list($filters + ['per_page'=>100])['items'], 'visitor_id'),
+        'CSV ignores pagination but preserves the filtered order');
+    foreach (['visitor_id','first_seen_at','last_seen_at','country','device_type','browser',
+        'sessions','submissions','session_time','source'] as $column) {
+        $sort = ['sort_by'=>$column, 'per_page'=>50];
+        $first = vjt_get_visitors_list($sort)['items'];
+        $second = vjt_get_visitors_list($sort + ['page'=>2])['items'];
+        kssmi_quality_assert(count(array_unique(array_column(array_merge($first, $second), 'visitor_id'))) === 100,
+            "stable visitor pagination by $column");
+    }
+    $db->rollBack();
+
+    // Exceed the former 100k cutoff without retaining the exported rows in PHP.
+    $db->beginTransaction();
+    $db->exec("WITH RECURSIVE seq(n) AS (SELECT 1 UNION ALL SELECT n+1 FROM seq WHERE n<100001)
+        INSERT INTO visitors(visitor_id) SELECT printf('v%06d', n) FROM seq");
+    $csv = tmpfile();
+    kssmi_quality_assert($csv !== false, 'create temporary CSV');
+    vjt_write_visitors_csv($csv, ['sort_by'=>'visitor_id', 'sort_order'=>'asc']);
+    rewind($csv);
+    fgetcsv($csv);
+    $count = 0;
+    while (($row = fgetcsv($csv)) !== false) {
+        kssmi_quality_assert($row[0] === sprintf('v%06d', ++$count), 'visitor CSV order and uniqueness');
+    }
+    fclose($csv);
+    kssmi_quality_assert($count === 100001, 'visitor CSV exceeds former row cap');
+    $db->rollBack();
+
     // ── Time normalization ──
     kssmi_quality_assert(vjt_to_beijing('2026-07-30T02:15:00.000Z') === '2026-07-30 02:15:00', 'ISO ingest stores UTC');
     kssmi_quality_assert(vjt_format_for_admin('2026-07-30 02:15:00') === '2026-07-30 10:15:00', 'admin display uses Beijing time');
@@ -210,7 +411,7 @@ try {
     kssmi_quality_assert($source['source_type'] === 'ai', 'source type is persisted');
     kssmi_quality_assert((int)$source['source_model_version'] === VJT_SOURCE_MODEL_VERSION, 'source rule version is persisted');
 
-    echo "VJT UTC/IP/source runtime test passed.\n";
+    echo "VJT data quality and dashboard runtime tests passed.\n";
 } finally {
     kssmi_quality_remove_tree($testDirectory);
 }

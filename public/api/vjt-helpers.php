@@ -2200,11 +2200,16 @@ function vjt_get_overview($since = null, $period = 'days', ?DateTimeImmutable $n
     $window = vjt_overview_window($period, $now ?? new DateTimeImmutable());
     // Keep the explicit UTC cutoff available to existing non-dashboard callers.
     if ($since !== null) $window['from'] = $since;
+    return vjt_dashboard_snapshot($window, 'vjt_overview_snapshot');
+}
+
+// Keep all queries for a dashboard view on the same SQLite read snapshot.
+function vjt_dashboard_snapshot(array $criteria, callable $read): array {
     $db = vjt_db();
     $ownTransaction = !$db->inTransaction();
     if ($ownTransaction) $db->beginTransaction();
     try {
-        $result = vjt_overview_snapshot($db, $window);
+        $result = $read($db, $criteria);
         if ($ownTransaction) $db->commit();
         return $result;
     } catch (Throwable $error) {
@@ -2328,21 +2333,20 @@ function vjt_overview_snapshot(PDO $db, array $window): array {
 // ── Dashboard: Canonical Leads List ──────────────────────────────────────────
 
 function vjt_get_leads_list($filters) {
-    $db = vjt_db();
+    if (!vjt_contact_dates_valid($filters)) throw new InvalidArgumentException('Invalid lead date range.');
+    return vjt_dashboard_snapshot($filters, 'vjt_leads_snapshot');
+}
+
+function vjt_leads_snapshot(PDO $db, array $filters): array {
+    // Never widen a bookmarked Core-only filter to all canonical Leads.
+    $status = $filters['status'] ?? '';
+    $channel = strtolower(trim((string)($filters['channel'] ?? ($filters['plugin'] ?? ''))));
+    if (!in_array($status, ['', 'contact', 'success'], true)
+        || !in_array($channel, ['', 'inquiry', 'kssmi-inquiry'], true)) {
+        return ['items'=>[], 'total'=>0, 'page'=>1];
+    }
     $where = [];
     $params = [];
-    if (($filters['status'] ?? '') === 'contact') {
-        $where[] = "ce.status IN ('success','intent')";
-    } elseif (in_array($filters['status'] ?? '', ['success', 'intent', 'error'], true)) {
-        $where[] = "ce.status = ?";
-        $params[] = $filters['status'];
-    }
-    $channel = strtolower(trim((string)($filters['channel'] ?? ($filters['plugin'] ?? ''))));
-    if ($channel === 'kssmi-inquiry') $channel = 'inquiry';
-    if (in_array($channel, ['whatsapp', 'mailto', 'inquiry'], true)) {
-        $where[] = "ce.channel = ?";
-        $params[] = $channel;
-    }
     if (!empty($filters['date_from'])) {
         $utcFrom = vjt_admin_date_to_utc($filters['date_from']);
         if ($utcFrom) { $where[] = "ce.occurred_at >= ?"; $params[] = $utcFrom; }
@@ -2366,6 +2370,8 @@ function vjt_get_leads_list($filters) {
 
     $page = max(1, (int)($filters['page'] ?? 1));
     $perPage = max(1, (int)($filters['per_page'] ?? 50));
+    // CSV batches have no count and must be able to read past the final page.
+    if ($total !== null) $page = min($page, max(1, (int)ceil($total / $perPage)));
     $offset = ($page - 1) * $perPage;
 
     // Linked Core events are grouped by Visitor ID. Without Analytics linkage
@@ -2416,7 +2422,7 @@ function vjt_get_leads_list($filters) {
         $item['display_status'] = $item['status'];
     }
     unset($item);
-    return ['items' => $items, 'total' => $total];
+    return ['items' => $items, 'total' => $total, 'page' => $page];
 }
 
 // Backward-compatible name for callers/bookmarks retained during the Contact
@@ -2427,158 +2433,124 @@ function vjt_get_submissions_list($filters) {
 
 // ── Dashboard: Visitors List ─────────────────────────────────────────────────
 
-function vjt_get_visitors_list($filters) {
-    $db = vjt_db();
+// Register only on dashboard requests. SQLite can then filter and sort before PHP
+// materialises rows, while still using the same source, country and SKU rules.
+function vjt_register_visitor_functions(PDO $db): void {
+    static $registered = false;
+    if ($registered) return;
+    $scalar = method_exists($db, 'createFunction') ? 'createFunction' : 'sqliteCreateFunction';
+    $aggregate = method_exists($db, 'createAggregate') ? 'createAggregate' : 'sqliteCreateAggregate';
+    $db->$scalar('vjt_country_name', 'vjt_country_name', 1);
+    $db->$scalar('vjt_country_alpha3', 'vjt_country_alpha3', 1);
+    $db->$scalar('vjt_product_sku', static fn($url) => vjt_contact_page_context($url)[1], 1);
+    $db->$aggregate('vjt_first_source',
+        static function ($best, $index, $referrer, $utm_source, $utm_medium, $started, $rowid) {
+            $source = vjt_classify_source(compact('referrer', 'utm_source', 'utm_medium'));
+            // Earliest identifiable source, then Direct, then Internal.
+            $rank = match ($source) { 'internal' => 2, 'direct' => 1, default => 0 };
+            $candidate = [$rank, $started, $rowid, $source];
+            return $best === null || $candidate < $best ? $candidate : $best;
+        },
+        static fn($best) => $best[3] ?? 'direct', 5);
+    $registered = true;
+}
 
-    // Pre-aggregate per-visitor sessions, canonical Core Leads, session time, source
-    $visitorSessions = [];
-    $visitorSubmissions = [];
-    $visitorSource = [];
-    $visitorSourceRank = [];
-    $visitorSessionTime = [];
+// Only carry supported query parameters through paging, sorting and export.
+function vjt_visitor_params(array $query): array {
+    $keys = ['search','source','device','sessions_min','sessions_max','submissions_min','submissions_max',
+        'session_time_min','country','product','date_from','date_to','prod_date_from','prod_date_to','sort','order'];
+    return array_filter(array_intersect_key($query, array_flip($keys)), static fn($v) => $v !== '');
+}
 
-    // Stream rows (fetch one at a time) instead of fetchAll() so we never hold
-    // the whole sessions table in memory alongside the aggregate maps.
-    $sessStmt = $db->prepare("SELECT visitor_id, referrer, utm_source, utm_medium, started_at, last_seen_at FROM sessions ORDER BY started_at ASC");
-    $sessStmt->execute();
-    while ($s = $sessStmt->fetch()) {
-        $vid = $s['visitor_id'];
-        $visitorSessions[$vid] = ($visitorSessions[$vid] ?? 0) + 1;
-        $candidateSource = vjt_classify_source($s);
-        $candidateRank = !in_array($candidateSource, ['direct', 'internal'], true) ? 2 : ($candidateSource === 'direct' ? 1 : 0);
-        // Match WP-VJT 8.0.2's useful attribution rule: prefer the earliest
-        // identifiable non-direct source instead of permanently locking a
-        // visitor to an initial Direct/Internal session.
-        if (!isset($visitorSource[$vid]) || $candidateRank > $visitorSourceRank[$vid]) {
-            $visitorSource[$vid] = $candidateSource;
-            $visitorSourceRank[$vid] = $candidateRank;
-        }
-        $st = strtotime($s['started_at'] ?? '');
-        $ls = strtotime($s['last_seen_at'] ?? '');
-        if ($st && $ls && $ls > $st) {
-            $visitorSessionTime[$vid] = ($visitorSessionTime[$vid] ?? 0) + ($ls - $st);
-        }
-    }
-    $validVisitorLeadLink = vjt_contact_link_exists_sql('c');
-    $subStmt = $db->prepare("SELECT vjt_visitor_id AS visitor_id,
-        MAX(CASE WHEN status IN ('success','intent') THEN 1 ELSE 0 END) c
-        FROM canonical_contact_events c WHERE $validVisitorLeadLink
-        GROUP BY vjt_visitor_id");
-    $subStmt->execute();
-    while ($r = $subStmt->fetch()) { $visitorSubmissions[$r['visitor_id']] = (int)$r['c']; }
+function vjt_visitor_filters(array $params): array {
+    $params['product_sku'] = $params['product'] ?? '';
+    $params['sort_by'] = $params['sort'] ?? 'last_seen_at';
+    $params['sort_order'] = $params['order'] ?? 'desc';
+    unset($params['product'], $params['sort'], $params['order']);
+    return $params;
+}
 
-    $search         = trim($filters['search'] ?? '');
-    $device         = $filters['device'] ?? '';
-    $source         = $filters['source'] ?? '';
-    $sessionsMin    = $filters['sessions_min'] ?? '';
-    $sessionsMax    = $filters['sessions_max'] ?? '';
-    $submissionsMin = $filters['submissions_min'] ?? '';
-    $submissionsMax = $filters['submissions_max'] ?? '';
-    $sessionTimeMin = $filters['session_time_min'] ?? '';
-    $countryExact   = strtoupper(trim($filters['country'] ?? '')); // exact alpha-2 match (Countries tab drill-down)
-    $productSku     = strtoupper(trim($filters['product_sku'] ?? '')); // visitors who viewed this product (Products tab drill-down)
-    $dateFrom       = $filters['date_from'] ?? '';
-    $dateTo         = $filters['date_to'] ?? '';
-
-    // Build the set of visitors who viewed the given product SKU (same regex as vjt_get_products).
-    // Only runs when the product drill-down is active, so the common path pays nothing.
-    $productVisitorSet = null;
-    if ($productSku !== '') {
-        $productVisitorSet = [];
-        $pvStmt = $db->prepare("SELECT DISTINCT visitor_id, url FROM pageviews WHERE url <> '' AND url LIKE '%/product/%'");
-        $pvStmt->execute();
-        while ($pv = $pvStmt->fetch()) {
-            if (preg_match('#/product/(k[\w-]+)/?#i', $pv['url'], $m) && strtoupper($m[1]) === $productSku) {
-                $productVisitorSet[$pv['visitor_id']] = true;
-            }
-        }
-    }
-
-    // Narrow visitors at the DB level where we can
+function vjt_visitor_query(PDO $db, array $filters): array {
+    vjt_register_visitor_functions($db);
+    if (!vjt_contact_dates_valid($filters)) throw new InvalidArgumentException('Invalid visitor date range.');
     $where = [];
     $params = [];
-    if ($device)   { $where[] = "device_type = ?"; $params[] = $device; }
-    if ($dateFrom) {
-        $utcFrom = vjt_admin_date_to_utc($dateFrom);
-        if ($utcFrom) { $where[] = "first_seen_at >= ?"; $params[] = $utcFrom; }
+    $country = "COALESCE(NULLIF(upper(trim(v.country)), ''), 'UNKNOWN')";
+    $search = trim($filters['search'] ?? '');
+    if ($search !== '') {
+        $fields = ['v.first_ip', 'v.browser', 'v.visitor_id', $country, "vjt_country_name($country)", "vjt_country_alpha3($country)"];
+        $where[] = '(' . implode(' OR ', array_map(static fn($f) => "instr(lower($f), :search) > 0", $fields)) . ')';
+        $params['search'] = strtolower($search);
     }
-    if ($dateTo) {
-        $utcTo = vjt_admin_date_to_utc($dateTo, true);
-        if ($utcTo) { $where[] = "first_seen_at <= ?"; $params[] = $utcTo; }
+    $cc = strtoupper(trim($filters['country'] ?? ''));
+    if ($cc !== '') {
+        $where[] = "$country = :country";
+        $params['country'] = $cc;
     }
-    $whereSql = $where ? ('WHERE ' . implode(' AND ', $where)) : '';
-    $stmt = $db->prepare("SELECT * FROM visitors $whereSql");
-    $stmt->execute($params);
-
-    // Stream visitor rows so the full table is never materialised at once;
-    // only the post-filter $filtered list is kept.
-    $filtered = [];
-    while ($v = $stmt->fetch()) {
-        $vid = $v['visitor_id'];
-        $cc = strtoupper(trim((string)($v['country'] ?? '')));
-        if ($cc === '') $cc = 'UNKNOWN';
-        if ($countryExact !== '' && $cc !== $countryExact) continue;
-        if ($productVisitorSet !== null && !isset($productVisitorSet[$vid])) continue;
-        if ($search) {
-            $matchIp = stripos($v['first_ip'] ?? '', $search) !== false;
-            $matchBrowser = stripos($v['browser'] ?? '', $search) !== false;
-            $matchVid = stripos($vid, $search) !== false;
-            $matchCountry =
-                   stripos(vjt_country_name($cc), $search) !== false      // full name: United States
-                || stripos(vjt_country_alpha3($cc), $search) !== false     // alpha-3: USA / SGP
-                || stripos($cc, $search) !== false;                       // alpha-2: US / SG
-            if (!$matchIp && !$matchBrowser && !$matchVid && !$matchCountry) continue;
+    foreach (['device'=>'v.device_type', 'source'=>'source'] as $key => $column) {
+        if (($filters[$key] ?? '') === '') continue;
+        $where[] = "$column = :$key";
+        $params[$key] = $filters[$key];
+    }
+    foreach (['date_from'=>'>=', 'date_to'=>'<='] as $key => $op) {
+        if (($filters[$key] ?? '') === '') continue;
+        $where[] = "v.first_seen_at $op :$key";
+        $params[$key] = vjt_admin_date_to_utc($filters[$key], $key === 'date_to');
+    }
+    foreach (['sessions_min'=>'sessions >=', 'sessions_max'=>'sessions <=',
+        'submissions_min'=>'submissions >=', 'submissions_max'=>'submissions <=', 'session_time_min'=>'session_time >='] as $key => $op) {
+        if (($filters[$key] ?? '') === '') continue;
+        $where[] = "$op CAST(:$key AS INTEGER)";
+        $params[$key] = (int)$filters[$key];
+    }
+    $product = trim($filters['product_sku'] ?? '');
+    if ($product !== '') {
+        $sku = vjt_contact_sku($product);
+        if ($sku === '') {
+            $where[] = '0';
+        } else {
+            [$condition, $dates] = vjt_product_conditions($filters['prod_date_from'] ?? '', $filters['prod_date_to'] ?? '');
+            $where[] = "v.visitor_id IN (SELECT visitor_id FROM pageviews WHERE $condition AND vjt_product_sku(url) = :sku)";
+            $params += $dates + ['sku'=>$sku];
         }
-        $vSource = $visitorSource[$vid] ?? 'direct';
-        if ($source && $vSource !== $source) continue;
-        $vSessions = $visitorSessions[$vid] ?? 0;
-        if ($sessionsMin !== '' && $vSessions < (int)$sessionsMin) continue;
-        if ($sessionsMax !== '' && $vSessions > (int)$sessionsMax) continue;
-        $vSubmissions = $visitorSubmissions[$vid] ?? 0;
-        if ($submissionsMin !== '' && $vSubmissions < (int)$submissionsMin) continue;
-        if ($submissionsMax !== '' && $vSubmissions > (int)$submissionsMax) continue;
-        $vSessionTime = $visitorSessionTime[$vid] ?? 0;
-        if ($sessionTimeMin !== '' && $vSessionTime < (int)$sessionTimeMin) continue;
-        $filtered[] = [
-            'visitor_id'    => $vid,
-            'first_ip'      => $v['first_ip'] ?? '',
-            'country'       => $v['country'] ?? '',
-            'city'          => $v['city'] ?? '',
-            'browser'       => $v['browser'] ?? 'Unknown',
-            'device_type'   => $v['device_type'] ?? 'Unknown',
-            'screen_resolution' => $v['screen_resolution'] ?? '',
-            'timezone'      => $v['timezone'] ?? '',
-            'language'      => $v['language'] ?? '',
-            'first_seen_at' => $v['first_seen_at'] ?? '',
-            'last_seen_at'  => $v['last_seen_at'] ?? '',
-            'user_agent'    => $v['user_agent'] ?? '',
-            'sessions'      => $vSessions,
-            'submissions'   => $vSubmissions,
-            'session_time'  => $vSessionTime,
-            'source'        => $vSource,
-        ];
     }
+    $valid = vjt_contact_link_exists_sql('c');
+    $sql = "SELECT v.visitor_id, v.first_ip, COALESCE(v.country,'') country, v.city, v.user_agent,
+        COALESCE(v.browser,'Unknown') browser, COALESCE(v.device_type,'Unknown') device_type,
+        v.screen_resolution, v.timezone, v.language, v.first_seen_at, v.last_seen_at,
+        (SELECT COUNT(*) FROM sessions s WHERE s.visitor_id=v.visitor_id) sessions,
+        EXISTS(SELECT 1 FROM canonical_contact_events c WHERE c.vjt_visitor_id=v.visitor_id AND $valid) submissions,
+        (SELECT COALESCE(SUM(MAX(0, strftime('%s',last_seen_at)-strftime('%s',started_at))),0)
+            FROM sessions s WHERE s.visitor_id=v.visitor_id) session_time,
+        (SELECT vjt_first_source(referrer,utm_source,utm_medium,started_at,rowid)
+            FROM sessions s WHERE s.visitor_id=v.visitor_id) source
+        FROM visitors v";
+    if ($where) $sql .= ' WHERE ' . implode(' AND ', $where);
+    $sort = $filters['sort_by'] ?? 'last_seen_at';
+    $order = match ($sort) {
+        'visitor_id','first_seen_at','last_seen_at' => "v.$sort",
+        'device_type','browser' => "v.$sort COLLATE NOCASE",
+        'country' => 'vjt_country_name(v.country) COLLATE NOCASE',
+        'sessions','submissions','session_time','source' => $sort,
+        default => 'v.last_seen_at',
+    };
+    $direction = strtolower($filters['sort_order'] ?? 'desc') === 'asc' ? 'ASC' : 'DESC';
+    return [$sql, " ORDER BY $order $direction, v.rowid $direction", $params];
+}
 
-    // Sort
-    $allowedSorts = ['visitor_id', 'first_seen_at', 'last_seen_at', 'country', 'device_type', 'browser', 'sessions', 'submissions', 'session_time', 'source'];
-    $sortBy    = in_array($filters['sort_by'] ?? '', $allowedSorts) ? $filters['sort_by'] : 'last_seen_at';
-    $sortOrder = strtolower($filters['sort_order'] ?? 'desc') === 'asc' ? 'asc' : 'desc';
-    $numericCols = ['sessions', 'submissions', 'session_time'];
-    usort($filtered, function($a, $b) use ($sortBy, $sortOrder, $numericCols) {
-        $va = $a[$sortBy] ?? '';
-        $vb = $b[$sortBy] ?? '';
-        if ($sortBy === 'country') { $va = vjt_country_name($va); $vb = vjt_country_name($vb); }
-        if (in_array($sortBy, $numericCols)) $cmp = (int)$va <=> (int)$vb;
-        else $cmp = strcasecmp((string)$va, (string)$vb);
-        return $sortOrder === 'asc' ? $cmp : -$cmp;
+function vjt_get_visitors_list($filters) {
+    return vjt_dashboard_snapshot($filters, static function (PDO $db, array $filters) {
+        [$sql, $order, $params] = vjt_visitor_query($db, $filters);
+        $count = $db->prepare("SELECT COUNT(*) FROM ($sql)");
+        $count->execute($params);
+        $total = (int)$count->fetchColumn();
+        $perPage = max(1, (int)($filters['per_page'] ?? 50));
+        $page = min(max(1, (int)($filters['page'] ?? 1)), max(1, (int)ceil($total / $perPage)));
+        $offset = ($page - 1) * $perPage;
+        $stmt = $db->prepare("$sql$order LIMIT $perPage OFFSET $offset");
+        $stmt->execute($params);
+        return ['items'=>$stmt->fetchAll(), 'total'=>$total, 'page'=>$page];
     });
-
-    $total = count($filtered);
-    $page = max(1, (int)($filters['page'] ?? 1));
-    $perPage = max(1, (int)($filters['per_page'] ?? 50));
-    $offset = ($page - 1) * $perPage;
-
-    return ['items' => array_slice($filtered, $offset, $perPage), 'total' => $total];
 }
 
 // ── Dashboard: Journey Detail ────────────────────────────────────────────────
@@ -2825,8 +2797,7 @@ function vjt_gsc_diagnostics($testConnection = false) {
         if (!$diagnostics['ready']) {
             $result = ['ok'=>false, 'tested_at'=>gmdate('Y-m-d H:i:s') . ' UTC', 'message'=>'Local GSC configuration is incomplete.'];
         } else {
-            $end = gmdate('Y-m-d', time() - 2 * 86400);
-            $start = gmdate('Y-m-d', strtotime($end . ' -6 days'));
+            ['start_date'=>$start, 'end_date'=>$end] = vjt_gsc_query_period(7);
             $probe = vjt_gsc_search_analytics(['startDate'=>$start, 'endDate'=>$end, 'dimensions'=>['query'], 'rowLimit'=>1], true);
             $result = [
                 'ok' => $probe['ok'],
@@ -2841,11 +2812,12 @@ function vjt_gsc_diagnostics($testConnection = false) {
     return $diagnostics;
 }
 
-function vjt_gsc_query_period($days = 28) {
+function vjt_gsc_query_period($days = 28, ?DateTimeImmutable $now = null) {
     $days = in_array((int)$days, [7, 28, 90], true) ? (int)$days : 28;
-    $end = gmdate('Y-m-d', time() - 2 * 86400);
-    $start = gmdate('Y-m-d', strtotime($end . ' -' . ($days - 1) . ' days'));
-    return ['days'=>$days, 'start_date'=>$start, 'end_date'=>$end];
+    // Both API dates are inclusive. Keep the existing two-day reporting lag in UTC.
+    $end = ($now ?? new DateTimeImmutable())->setTimezone(new DateTimeZone('UTC'))->modify('-2 days');
+    $start = $end->modify('-' . ($days - 1) . ' days');
+    return ['days'=>$days, 'start_date'=>$start->format('Y-m-d'), 'end_date'=>$end->format('Y-m-d')];
 }
 
 function vjt_gsc_normalize_query_row($row) {
@@ -2859,6 +2831,13 @@ function vjt_gsc_normalize_query_row($row) {
     ];
 }
 
+function vjt_gsc_cache_matches($cached, array $period): bool {
+    return is_array($cached) && !empty($cached['ok'])
+        && ($cached['start_date'] ?? null) === $period['start_date']
+        && ($cached['end_date'] ?? null) === $period['end_date']
+        && (int)($cached['cached_at'] ?? 0) > time() - 3600;
+}
+
 function vjt_gsc_query_page($days = 28, $page = 1, $perPage = 100) {
     $period = vjt_gsc_query_period($days);
     $days = $period['days'];
@@ -2869,7 +2848,7 @@ function vjt_gsc_query_page($days = 28, $page = 1, $perPage = 100) {
     $startRow = ($page - 1) * $perPage;
     $cacheKey = 'gsc_query_page_' . $days . '_' . $page . '_' . $perPage;
     $cached = json_decode((string)vjt_meta_get($cacheKey, ''), true);
-    if (is_array($cached) && !empty($cached['ok']) && (int)($cached['cached_at'] ?? 0) > time() - 3600) {
+    if (vjt_gsc_cache_matches($cached, $period)) {
         $cached['cached'] = true;
         return $cached;
     }
@@ -2995,52 +2974,50 @@ function vjt_wipe_all_data() {
 
 // ── Dashboard: Traffic Performance ──────────────────────────────────────────
 
-function vjt_get_traffic_data($since) {
-    $db = vjt_db();
-    $validTrafficLeadLink = vjt_contact_link_exists_sql('c');
+function vjt_get_traffic_data($since, ?DateTimeImmutable $now = null): array {
+    $now ??= new DateTimeImmutable();
+    $byPeriod = in_array($since, ['days', 'months', 'years'], true);
+    $window = vjt_overview_window($byPeriod ? $since : 'days', $now);
+    // Older callers pass a UTC cutoff and expect all three calendar charts.
+    if (!$byPeriod) $window['from'] = $since;
+    return vjt_dashboard_snapshot($window, static function (PDO $db, array $window) use ($now, $byPeriod): array {
+        $report = vjt_traffic_snapshot($db, $window);
+        if ($byPeriod) {
+            $report['trend'] = vjt_traffic_trend($db, $window);
+            return $report;
+        }
+        foreach (['days'=>'dailyTrend', 'months'=>'monthlyTrend', 'years'=>'yearlyTrend'] as $period => $key) {
+            $report[$key] = vjt_traffic_trend($db, vjt_overview_window($period, $now));
+        }
+        return $report;
+    });
+}
 
-    $totalPageviewsStmt = $db->prepare("SELECT COUNT(*) c FROM pageviews WHERE visited_at >= ?");
-    $totalPageviewsStmt->execute([$since]);
-    $totalPageviews = (int)$totalPageviewsStmt->fetch()['c'];
-
-    // Daily trend (30 days)
-    $dailyTrend = [];
-    for ($i = 29; $i >= 0; $i--) { $dailyTrend[date('Y-m-d', strtotime("-{$i} days"))] = 0; }
-    $dailyTrendStmt = $db->prepare("SELECT substr(datetime(visited_at, '+8 hours'),1,10) d, COUNT(*) c FROM pageviews
-        WHERE visited_at >= ? GROUP BY d");
-    $dailyTrendStmt->execute([vjt_admin_date_to_utc(date('Y-m-d', strtotime('-29 days')))]);
-    $rows = $dailyTrendStmt->fetchAll();
-    foreach ($rows as $r) { if (isset($dailyTrend[$r['d']])) $dailyTrend[$r['d']] = (int)$r['c']; }
-
-    // Monthly trend (12 months)
-    $monthlyTrend = [];
-    for ($i = 11; $i >= 0; $i--) { $monthlyTrend[date('Y-m', strtotime("-{$i} months"))] = 0; }
-    $monthlyTrendStmt = $db->prepare("SELECT substr(datetime(visited_at, '+8 hours'),1,7) m, COUNT(*) c FROM pageviews GROUP BY m");
-    $monthlyTrendStmt->execute();
-    $rows = $monthlyTrendStmt->fetchAll();
-    foreach ($rows as $r) { if (isset($monthlyTrend[$r['m']])) $monthlyTrend[$r['m']] = (int)$r['c']; }
-
-    // Yearly trend
-    $yearlyTrend = [];
-    $minYear = (int)date('Y');
-    $yearlyTrendStmt = $db->prepare("SELECT substr(datetime(visited_at, '+8 hours'),1,4) y, COUNT(*) c FROM pageviews GROUP BY y");
-    $yearlyTrendStmt->execute();
-    $rows = $yearlyTrendStmt->fetchAll();
-    $yearCounts = [];
-    foreach ($rows as $r) {
-        $y = (int)$r['y'];
-        if ($y > 0) { $yearCounts[(string)$r['y']] = (int)$r['c']; if ($y < $minYear) $minYear = $y; }
+function vjt_traffic_trend(PDO $db, array $window): array {
+    $range = [$window['from'], $window['through']];
+    $trend = $window['keys'];
+    $width = (int)$window['width'];
+    $trendStmt = $db->prepare("SELECT substr(datetime(visited_at, '+8 hours'),1,$width) bucket, COUNT(*) views
+        FROM pageviews WHERE visited_at BETWEEN ? AND ? GROUP BY bucket");
+    $trendStmt->execute($range);
+    foreach ($trendStmt as $row) {
+        if (isset($trend[$row['bucket']])) $trend[$row['bucket']] = (int)$row['views'];
     }
-    for ($y = $minYear; $y <= (int)date('Y'); $y++) { $yearlyTrend[(string)$y] = $yearCounts[(string)$y] ?? 0; }
+    return $trend;
+}
+
+function vjt_traffic_snapshot(PDO $db, array $window): array {
+    $validTrafficLeadLink = vjt_contact_link_exists_sql('c');
+    $range = [$window['from'], $window['through']];
 
     // Top pages (views, active-time-first average, max scroll) within window
     $topPagesStmt = $db->prepare("SELECT url,
             COUNT(*) views,
             AVG(CASE WHEN active_duration_seconds > 0 THEN active_duration_seconds WHEN duration_seconds > 0 THEN duration_seconds END) avg_dur,
             MAX(CASE WHEN max_scroll_depth > 0 THEN max_scroll_depth ELSE scroll_depth END) max_scroll
-        FROM pageviews WHERE visited_at >= ? AND url <> ''
+        FROM pageviews WHERE visited_at BETWEEN ? AND ? AND url <> ''
         GROUP BY url ORDER BY views DESC LIMIT 20");
-    $topPagesStmt->execute([$since]);
+    $topPagesStmt->execute($range);
     $rows = $topPagesStmt->fetchAll();
     $topPages = [];
     foreach ($rows as $r) {
@@ -3065,9 +3042,9 @@ function vjt_get_traffic_data($since) {
             $paths = array_keys($pathIndexes);
             $place = implode(',', array_fill(0, count($paths), '?'));
             $stmt = $db->prepare("SELECT c.page_path, COUNT(DISTINCT c.vjt_visitor_id) c FROM canonical_contact_events c
-                WHERE occurred_at >= ? AND $validTrafficLeadLink
+                WHERE c.occurred_at BETWEEN ? AND ? AND $validTrafficLeadLink
                   AND c.page_path IN ($place) GROUP BY c.page_path");
-            $stmt->execute(array_merge([$since], $paths));
+            $stmt->execute(array_merge($range, $paths));
             foreach ($stmt->fetchAll() as $r) {
                 foreach ($pathIndexes[$r['page_path']] ?? [] as $index) {
                     $topPages[$index]['submissions'] = (int)$r['c'];
@@ -3076,9 +3053,10 @@ function vjt_get_traffic_data($since) {
         }
     }
 
-    $uniqueUrlsStmt = $db->prepare("SELECT COUNT(DISTINCT url) c FROM pageviews WHERE visited_at >= ? AND url <> ''");
-    $uniqueUrlsStmt->execute([$since]);
-    $uniqueUrls = (int)$uniqueUrlsStmt->fetch()['c'];
+    $countsStmt = $db->prepare("SELECT COUNT(*) views, COUNT(DISTINCT NULLIF(url, '')) urls
+        FROM pageviews WHERE visited_at BETWEEN ? AND ?");
+    $countsStmt->execute($range);
+    $counts = $countsStmt->fetch();
 
     // Bounce rate: single-page sessions without an engagement signal or Lead.
     // Old rows fall back to duration/scroll because they predate is_engaged.
@@ -3094,29 +3072,27 @@ function vjt_get_traffic_data($since) {
                 CASE WHEN EXISTS (
                     SELECT 1 FROM canonical_contact_events c WHERE c.vjt_session_id = p.session_id
                     AND c.vjt_visitor_id = p.visitor_id
+                    AND c.occurred_at BETWEEN ? AND ?
                     AND $validBounceLeadLink
                 ) THEN 1 ELSE 0 END has_lead
-            FROM pageviews p WHERE p.visited_at >= ? GROUP BY p.session_id
+            FROM pageviews p WHERE p.visited_at BETWEEN ? AND ? GROUP BY p.session_id
         )");
-    $bounceStmt->execute([$since]);
+    $bounceStmt->execute(array_merge($range, $range));
     $bounceRow = $bounceStmt->fetch();
     $totalSessions = (int)($bounceRow['total_sessions'] ?? 0);
     $bounceSessions = (int)($bounceRow['bounces'] ?? 0);
     $bounceRate = $totalSessions > 0 ? round(($bounceSessions / $totalSessions) * 100) : 0;
 
     $dwellStmt = $db->prepare("SELECT AVG(CASE WHEN active_duration_seconds > 0 THEN active_duration_seconds ELSE duration_seconds END) a FROM pageviews
-        WHERE visited_at >= ? AND duration_seconds > 0");
-    $dwellStmt->execute([$since]);
+        WHERE visited_at BETWEEN ? AND ? AND duration_seconds > 0");
+    $dwellStmt->execute($range);
     $dwellRow = $dwellStmt->fetch();
     $avgDwellAll = $dwellRow && $dwellRow['a'] !== null ? round($dwellRow['a']) : 0;
 
     return [
-        'totalPageviews' => $totalPageviews,
-        'dailyTrend'     => $dailyTrend,
-        'monthlyTrend'   => $monthlyTrend,
-        'yearlyTrend'    => $yearlyTrend,
+        'totalPageviews' => (int)$counts['views'],
         'topPages'       => $topPages,
-        'uniqueUrls'     => $uniqueUrls,
+        'uniqueUrls'     => (int)$counts['urls'],
         'bounceRate'     => $bounceRate,
         'totalSessions'  => $totalSessions,
         'avgDwellAll'    => $avgDwellAll,
@@ -3289,39 +3265,14 @@ function vjt_get_countries() {
     $countries = [];
     $validCountryLeadLink = vjt_contact_link_exists_sql('c');
 
-    $countryRowsStmt = $db->prepare("SELECT COALESCE(NULLIF(upper(trim(country)), ''), 'UNKNOWN') cc,
-        COUNT(*) c FROM visitors GROUP BY cc");
-    $countryRowsStmt->execute();
-    $rows = $countryRowsStmt->fetchAll();
-    foreach ($rows as $r) {
-        $cc = $r['cc'];
-        $countries[$cc] = ['code' => $cc, 'visitors' => (int)$r['c'], 'sessions' => 0, 'submissions' => 0];
-    }
-
-    // visitor → country map (stream rows to keep peak memory low)
-    $visitorCountry = [];
-    $vcStmt = $db->prepare("SELECT visitor_id, COALESCE(NULLIF(upper(trim(country)), ''), 'UNKNOWN') country FROM visitors");
-    $vcStmt->execute();
-    while ($v = $vcStmt->fetch()) {
-        $visitorCountry[$v['visitor_id']] = !empty($v['country']) ? strtoupper($v['country']) : 'UNKNOWN';
-    }
-    $csStmt = $db->prepare("SELECT visitor_id FROM sessions");
-    $csStmt->execute();
-    while ($s = $csStmt->fetch()) {
-        $cc = $visitorCountry[$s['visitor_id']] ?? 'UNKNOWN';
-        if (isset($countries[$cc])) $countries[$cc]['sessions']++;
-    }
-    $cbStmt = $db->prepare("SELECT c.vjt_visitor_id AS visitor_id FROM canonical_contact_events c
-        WHERE $validCountryLeadLink");
-    $cbStmt->execute();
-    $countryLeadVisitors = [];
-    while ($sub = $cbStmt->fetch()) {
-        $cc = $visitorCountry[$sub['visitor_id']] ?? 'UNKNOWN';
-        $countryLeadVisitors[$cc][$sub['visitor_id']] = true;
-    }
-    foreach ($countryLeadVisitors as $cc => $set) {
-        if (isset($countries[$cc])) $countries[$cc]['submissions'] = count($set);
-    }
+    // Count each visitor once, even with many sessions and repeated inquiries.
+    $rows = $db->query("SELECT COALESCE(NULLIF(upper(trim(v.country)), ''), 'UNKNOWN') code,
+        COUNT(*) visitors,
+        SUM((SELECT COUNT(*) FROM sessions s WHERE s.visitor_id=v.visitor_id)) sessions,
+        SUM(EXISTS(SELECT 1 FROM canonical_contact_events c
+            WHERE c.vjt_visitor_id=v.visitor_id AND $validCountryLeadLink)) submissions
+        FROM visitors v GROUP BY code");
+    foreach ($rows as $row) $countries[$row['code']] = $row;
 
     uasort($countries, function ($a, $b) { return $b['visitors'] - $a['visitors']; });
     return array_values($countries);
@@ -3329,29 +3280,36 @@ function vjt_get_countries() {
 
 // ── Dashboard: Products ─────────────────────────────────────────────────────
 
-function vjt_get_products($dateFrom = '', $dateTo = '') {
-    $db = vjt_db();
-    $where = ["url <> ''"];
+// Product activity dates filter pageviews, independently of the visitor's first visit.
+function vjt_product_conditions(string $dateFrom, string $dateTo): array {
+    $where = ["url LIKE '%/product/%'"];
     $params = [];
-    if ($dateFrom) {
-        $utcFrom = vjt_admin_date_to_utc($dateFrom);
-        if ($utcFrom) { $where[] = "visited_at >= ?"; $params[] = $utcFrom; }
+    if (!vjt_contact_dates_valid(['date_from'=>$dateFrom, 'date_to'=>$dateTo])) {
+        $where[] = '0';
+    } else {
+        if ($dateFrom !== '') {
+            $where[] = 'visited_at >= :prod_from';
+            $params['prod_from'] = vjt_admin_date_to_utc($dateFrom);
+        }
+        if ($dateTo !== '') {
+            $where[] = 'visited_at <= :prod_to';
+            $params['prod_to'] = vjt_admin_date_to_utc($dateTo, true);
+        }
     }
-    if ($dateTo) {
-        $utcTo = vjt_admin_date_to_utc($dateTo, true);
-        if ($utcTo) { $where[] = "visited_at <= ?"; $params[] = $utcTo; }
-    }
-    $whereSql = 'WHERE ' . implode(' AND ', $where);
+    return [implode(' AND ', $where), $params];
+}
 
-    $stmt = $db->prepare("SELECT url, visitor_id FROM pageviews $whereSql");
+function vjt_get_products($dateFrom = '', $dateTo = '') {
+    [$where, $params] = vjt_product_conditions($dateFrom, $dateTo);
+    $stmt = vjt_db()->prepare("SELECT url, visitor_id FROM pageviews WHERE $where");
     $stmt->execute($params);
 
     // Stream pageviews — this can be the largest table; never materialise it all.
     $products = [];
     while ($pv = $stmt->fetch()) {
         $url = $pv['url'] ?? '';
-        if (!preg_match('#/product/(k[\w-]+)/?#i', $url, $m)) continue;
-        $sku = strtoupper($m[1]);
+        [, $sku] = vjt_contact_page_context($url);
+        if ($sku === '') continue;
         if (!isset($products[$sku])) {
             $products[$sku] = ['sku' => $sku, 'views' => 0, 'visitors' => 0, 'visitor_set' => [], 'url_counts' => []];
         }
@@ -3568,14 +3526,29 @@ function vjt_export_gsc_keywords_csv_start($days = 28) {
 }
 
 function vjt_export_visitors_csv_start($filters) {
-    $result = vjt_get_visitors_list(array_merge($filters, ['page'=>1, 'per_page'=>100000]));
+    $out = fopen('php://output', 'w');
     header('Content-Type: text/csv; charset=utf-8');
     header('X-Content-Type-Options: nosniff');
     header('Content-Disposition: attachment; filename=vjt-visitors-' . date('Y-m-d') . '.csv');
-    $out = fopen('php://output', 'w');
+    vjt_write_visitors_csv($out, $filters);
+    fclose($out);
+    exit;
+}
+
+// A single ordered cursor retains one SQLite snapshot, with no OFFSET or row cap.
+function vjt_write_visitors_csv($out, array $filters): void {
+    $db = vjt_db();
+    [$sql, $order, $params] = vjt_visitor_query($db, $filters);
+    $rows = $db->prepare($sql . $order);
+    $rows->execute($params);
     fputcsv($out, ['Visitor ID','First Seen','Last Seen','Country','Device','Browser','Source','Sessions','Leads','Session Time (s)']);
-    foreach ($result['items'] as $v) fputcsv($out, vjt_csv_safe_row([$v['visitor_id'], vjt_format_for_admin($v['first_seen_at']), vjt_format_for_admin($v['last_seen_at']), vjt_country_name($v['country']), $v['device_type'], $v['browser'], $v['source'], $v['sessions'], $v['submissions'], $v['session_time']]));
-    fclose($out); exit;
+    foreach ($rows as $v) {
+        fputcsv($out, vjt_csv_safe_row([
+            $v['visitor_id'], vjt_format_for_admin($v['first_seen_at']), vjt_format_for_admin($v['last_seen_at']),
+            vjt_country_name($v['country']), $v['device_type'], $v['browser'], $v['source'],
+            $v['sessions'], $v['submissions'], $v['session_time'],
+        ]));
+    }
 }
 
 function vjt_export_journey_csv_start($visitorId) {
