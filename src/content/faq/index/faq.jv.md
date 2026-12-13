@@ -1,7 +1,7 @@
 ---
 lang: "jv"
 slug: "faq"
-seoTitle: "FAQ Pabrik Kacamata: Kacamata Ireng Asetat, Logam & TR-90 | Kssmi"
+seoTitle: "Pitakonan bab pesenan kacamata: jumlah minimal, conto lan wektu produksi | Kssmi"
 seoDescription: "FAQ saka Kssmi, pabrik kacamata ing Shenzhen wiwit 2003: MOQ, OEM/ODM, sampel, wektu produksi, kacamata ireng lan frame optik asetat, logam & TR-90, QC lan pengiriman."
 heading: "Pitakonan sing Kerep Ditakoni"
 subtitle: "Kabeh sing perlu sampeyan ngerteni babagan kerja sama karo Kssmi Eyewear"

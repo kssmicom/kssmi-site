@@ -1,7 +1,7 @@
 ---
 lang: "tr"
 slug: "faq"
-seoTitle: "Gözlük Fabrikası SSS: Asetat, Metal ve TR-90 Güneş Gözlükleri | Kssmi"
+seoTitle: "Gözlük siparişi: minimum adet, numune ve üretim süresi | Kssmi SSS"
 seoDescription: "2003'ten beri Shenzhen'de gözlük fabrikası olan Kssmi'den SSS: MOQ, OEM/ODM, numune, üretim süresi, asetat, metal ve TR-90 güneş gözlükleri ile optik çerçeveler, kalite kontrol ve sevkiyat."
 heading: "Sıkça Sorulan Sorular"
 subtitle: "Kssmi Eyewear ile çalışmak hakkında bilmeniz gereken her şey"

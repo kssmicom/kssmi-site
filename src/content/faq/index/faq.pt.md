@@ -1,8 +1,8 @@
 ---
 lang: "pt"
 slug: "faq"
-seoTitle: "FAQ fábrica de óculos: óculos de sol de acetato, metal e TR-90 | Kssmi"
-seoDescription: "Perguntas frequentes da Kssmi, fábrica de óculos em Shenzhen desde 2003: MOQ, OEM/ODM, amostras, prazos, óculos de sol e armações de acetato, metal e TR-90, qualidade e envio."
+seoTitle: "Guia de encomendas de óculos: MOQ, OEM e qualidade | Kssmi"
+seoDescription: "Consulte as perguntas frequentes sobre quantidades mínimas, amostras OEM/ODM, custos de moldes, prazos de produção e controlo de qualidade dos óculos Kssmi."
 heading: "Perguntas frequentes"
 subtitle: "Tudo o que você precisa saber para trabalhar com a Kssmi Eyewear"
 ui:

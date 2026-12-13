@@ -89,12 +89,17 @@ const heading = activeSub
 let pageTitle = activeSub
   ? `${activeSub.name} — ${copy.seoTitle}`
   : copy.seoTitle;
-let pageDescription = copy.seoDescription;
+const start = totalItems > 0 ? (currentPage - 1) * CUSTOMIZATION_PAGE_SIZE + 1 : 0;
+const end = Math.min(currentPage * CUSTOMIZATION_PAGE_SIZE, totalItems);
+const resultCount = formatCustomTemplate(cl.ui.showingCounter, { start, end, total: totalItems });
+let pageDescription = activeSub
+  ? `${heading} — ${resultCount} · ${cl.ui.zoomHint}`
+  : copy.seoDescription;
 
 if (currentPage > 1) {
   const pageLabel = (t.pagination?.page || 'Page {n}').replace('{n}', String(currentPage));
   pageTitle = `${pageTitle} – ${pageLabel}`;
-  pageDescription = `${pageLabel}: ${pageDescription}`;
+  if (!activeSub) pageDescription = `${pageLabel}: ${pageDescription}`;
 }
 
 // Breadcrumb matching /product/ hierarchy
@@ -122,8 +127,6 @@ const paginationCategorySlug = activeSub
     ? activeGroup.slug
     : undefined;
 
-const start = totalItems > 0 ? (currentPage - 1) * CUSTOMIZATION_PAGE_SIZE + 1 : 0;
-const end = Math.min(currentPage * CUSTOMIZATION_PAGE_SIZE, totalItems);
 const lcpImage = items[0] ? customizationCardSrc(items[0]) : undefined;
 
 const faqSchema = currentPage === 1 && copy.faqs.length > 0 ? {
@@ -360,7 +363,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
           <!-- Results Counter -->
           <div class="flex flex-wrap justify-between items-center gap-2 mb-3 text-[13px] sm:text-sm text-stone-600">
             <span class="tabular-nums">
-              {formatCustomTemplate(cl.ui.showingCounter, { start, end, total: totalItems })}
+              {resultCount}
             </span>
             <span class="text-[13px] text-stone-600">
               {cl.ui.zoomHint}

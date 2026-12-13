@@ -1,8 +1,8 @@
 ---
 lang: "de"
 slug: "faq"
-seoTitle: "Brillenfabrik FAQ: Sonnenbrillen aus Acetat, Metall & TR-90 | Kssmi"
-seoDescription: "FAQ von Kssmi, Brillenfabrik in Shenzhen seit 2003: MOQ, OEM/ODM, Muster, Lieferzeit, Sonnenbrillen und Korrekturfassungen aus Acetat, Metall & TR-90, QC und Versand."
+seoTitle: "Brillen bestellen: Mindestmengen, Muster und Qualität | Kssmi FAQ"
+seoDescription: "Antworten zu Mindestbestellmengen, OEM- und ODM-Mustern, Werkzeugkosten, Produktionszeiten und Qualitätsprüfungen bei Kssmi."
 heading: "Häufig gestellte Fragen"
 subtitle: "Alles, was Sie über die Zusammenarbeit mit Kssmi Eyewear wissen müssen"
 ui:

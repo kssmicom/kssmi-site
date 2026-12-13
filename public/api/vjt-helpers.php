@@ -2006,13 +2006,31 @@ function vjt_source_from_host($host) {
     ];
     if (isset($aliases[$host])) return $aliases[$host];
 
-    foreach (vjt_source_catalog() as $channel => $domains) {
-        if (vjt_source_host_matches($host, $domains)) return $channel;
+    // Index the fixed catalog once, never visitor-provided domains. Match only
+    // whole DNS labels so subdomains work without accepting lookalike suffixes.
+    static $channels = null;
+    if ($channels === null) {
+        $channels = [];
+        foreach (vjt_source_catalog() as $channel => $domains) {
+            foreach ($domains as $domain) $channels[$domain] = $channel;
+        }
+    }
+    $host = preg_replace('/^www\./', '', trim($host, " .\t\n\r\0\x0B"));
+    while ($host !== '') {
+        if (isset($channels[$host])) return $channels[$host];
+        $dot = strpos($host, '.');
+        if ($dot === false) break;
+        $host = substr($host, $dot + 1);
     }
     return 'other';
 }
 
-function vjt_classify_source($session) {
+function vjt_is_bing_chat(string $host, $referrer): bool {
+    return ($host === 'bing.com' || str_ends_with($host, '.bing.com'))
+        && preg_match('#^/chat(?:/|$)#i', (string)parse_url((string)$referrer, PHP_URL_PATH));
+}
+
+function vjt_classify_source($session, ?string $host = null) {
     $referrer = $session['referrer'] ?? '';
     $utmSource = strtolower(trim((string)($session['utm_source'] ?? '')));
     $utmMedium = strtolower(trim((string)($session['utm_medium'] ?? '')));
@@ -2028,13 +2046,12 @@ function vjt_classify_source($session) {
         if ($utmClass !== 'other' || $utmMedium !== '') return $utmClass;
     }
 
-    $host = vjt_normalize_referrer_host($referrer);
-    $referrerPath = strtolower((string)parse_url((string)$referrer, PHP_URL_PATH));
-    if (vjt_source_host_matches($host, ['bing.com']) && preg_match('#^/chat(?:/|$)#', $referrerPath)) return 'ai';
+    $host ??= vjt_normalize_referrer_host($referrer);
+    if (vjt_is_bing_chat($host, $referrer)) return 'ai';
     return vjt_source_from_host($host);
 }
 
-function vjt_source_label($session) {
+function vjt_source_label($session, ?string $host = null) {
     $utmSource = trim((string)($session['utm_source'] ?? ''));
     $utmMedium = trim((string)($session['utm_medium'] ?? ''));
     if ($utmSource !== '' || $utmMedium !== '') {
@@ -2045,25 +2062,28 @@ function vjt_source_label($session) {
         return 'UTM: ' . ($source !== '' ? $source : '(source not set)') . ($medium !== '' ? ' / ' . $medium : '');
     }
 
-    $host = vjt_normalize_referrer_host($session['referrer'] ?? '');
+    $host ??= vjt_normalize_referrer_host($session['referrer'] ?? '');
     if ($host === '__internal__') return 'Internal';
     return $host === '' ? 'Direct' : $host;
 }
 
-function vjt_source_metadata($session) {
-    $host = vjt_normalize_referrer_host($session['referrer'] ?? '');
-    $type = vjt_classify_source($session);
+function vjt_source_slug($session, string $host, string $type): string {
     $utmSource = strtolower(trim((string)($session['utm_source'] ?? '')));
     $slug = $utmSource !== '' ? preg_replace('/[^a-z0-9._-]+/', '-', $utmSource) : $host;
     if ($slug === '' || $slug === '__internal__') $slug = $type;
     // Separate Bing chat from normal Bing search without treating all Bing as AI.
-    $path = strtolower((string)parse_url((string)($session['referrer'] ?? ''), PHP_URL_PATH));
-    if ($type === 'ai' && vjt_source_host_matches($host, ['bing.com']) && preg_match('#^/chat(?:/|$)#', $path)) $slug = 'copilot';
+    if ($type === 'ai' && vjt_is_bing_chat($host, $session['referrer'] ?? '')) $slug = 'copilot';
     foreach (['chatgpt', 'perplexity', 'gemini', 'copilot', 'claude', 'grok', 'deepseek', 'doubao'] as $ai) {
         if ($type === 'ai' && ($utmSource === $ai || strpos($host, $ai) !== false)) { $slug = $ai; break; }
     }
+    return vjt_clip($slug, 64);
+}
+
+function vjt_source_metadata($session) {
+    $host = vjt_normalize_referrer_host($session['referrer'] ?? '');
+    $type = vjt_classify_source($session, $host);
     return [
-        'source_slug' => vjt_clip($slug, 64),
+        'source_slug' => vjt_source_slug($session, $host, $type),
         'source_host' => vjt_clip($host === '__internal__' ? '' : $host, 190),
         'source_type' => vjt_clip($type, 32),
     ];
@@ -2243,9 +2263,9 @@ function vjt_overview_snapshot(PDO $db, array $window): array {
     $duration->execute($range);
     $average = $duration->fetchColumn();
 
-    // One row per active session, including sessions spanning the boundary.
-    // A linked inquiry is itself evidence of activity. Group before joining so
-    // duplicate successes never multiply sessions. Keep visitor-only activity.
+    // Use the time indexes on each side of the UNION. A visitor-only row
+    // also covers activity without a session. Ordering keeps the visitor
+    // count distinct when both sides match. A linked inquiry counts as activity.
     $sessions = $db->prepare("WITH converted AS (
         SELECT DISTINCT vjt_session_id, vjt_visitor_id FROM canonical_contact_events
         WHERE occurred_at BETWEEN :start AND :end AND vjt_visitor_id <> ''
@@ -2255,12 +2275,15 @@ function vjt_overview_snapshot(PDO $db, array $window): array {
         FROM sessions s LEFT JOIN converted c
           ON c.vjt_session_id=s.session_id AND c.vjt_visitor_id=s.visitor_id
         WHERE s.started_at BETWEEN :start AND :end OR s.last_seen_at BETWEEN :start AND :end
-           OR c.vjt_session_id IS NOT NULL
+           OR (s.session_id, s.visitor_id) IN (SELECT vjt_session_id, vjt_visitor_id FROM converted)
     )
-    SELECT v.visitor_id AS visitor, v.device_type, a.* FROM visitors v
-    LEFT JOIN active a ON a.visitor_id=v.visitor_id
-    WHERE v.last_seen_at BETWEEN :start AND :end OR a.session_id IS NOT NULL
-    ORDER BY v.visitor_id");
+    SELECT v.visitor_id AS visitor, v.device_type, a.session_id IS NOT NULL AS has_session, a.referrer, a.utm_source, a.utm_medium, a.landing_url, a.converted
+    FROM active a
+    JOIN visitors v ON v.visitor_id=a.visitor_id
+    UNION ALL
+    SELECT visitor_id, device_type, 0, NULL, NULL, NULL, NULL, 0
+    FROM visitors WHERE last_seen_at BETWEEN :start AND :end
+    ORDER BY visitor");
     $sessions->execute($range);
     $totalVisitors = $totalSessions = $totalLeads = 0;
     $deviceCounts = ['desktop'=>0, 'mobile'=>0, 'tablet'=>0, 'Unknown'=>0];
@@ -2268,6 +2291,7 @@ function vjt_overview_snapshot(PDO $db, array $window): array {
     $sourceVisitorCounts = $sourceLeadCounts = $sourceCounts;
     $refs = $platforms = [];
     $previous = null;
+    $plainSources = [];
     while ($s = $sessions->fetch()) {
         // Ordered by visitor, so de-duplication only needs the current visitor.
         if ($previous !== $s['visitor']) {
@@ -2277,11 +2301,23 @@ function vjt_overview_snapshot(PDO $db, array $window): array {
             $device = $s['device_type'] ?: 'Unknown';
             $deviceCounts[$device] = ($deviceCounts[$device] ?? 0) + 1;
         }
-        if ($s['session_id'] === null) continue;
+        if (!$s['has_session']) continue;
         $totalSessions++;
-        $meta = vjt_source_metadata($s);
-        $src = $meta['source_type'];
-        $label = vjt_source_label($s);
+        // Reuse only exact untagged referrers in this report. A campaign or
+        // even a different path (e.g. Bing Chat) can change the result.
+        $ref = $s['referrer'] ?? '';
+        $plain = ($s['utm_source'] ?? '') === '' && ($s['utm_medium'] ?? '') === '';
+        if ($plain && isset($plainSources[$ref])) {
+            [$src, $label, $platform] = $plainSources[$ref];
+        } else {
+            $host = vjt_normalize_referrer_host($ref);
+            $src = vjt_classify_source($s, $host);
+            $label = vjt_source_label($s, $host);
+            $platform = $src === 'ai' ? (vjt_source_slug($s, $host, $src) ?: 'other-ai') : null;
+            if ($plain && count($plainSources) < 16 && strlen($ref) <= 256) {
+                $plainSources[$ref] = [$src, $label, $platform];
+            }
+        }
         $lead = (bool)$s['converted'];
         $refs[$label] ??= ['sessions'=>0, 'visitors'=>0, 'leads'=>0];
         $refs[$label]['sessions']++;
@@ -2296,7 +2332,6 @@ function vjt_overview_snapshot(PDO $db, array $window): array {
             $converted['ref'][$label] = $converted['src'][$src] = true;
         }
         if ($src === 'ai') {
-            $platform = $meta['source_slug'] ?: 'other-ai';
             $platforms[$platform] ??= ['platform'=>$platform, 'sessions'=>0, 'visitors'=>0, 'leads'=>0, 'pages'=>[]];
             $platforms[$platform]['sessions']++;
             if (!isset($seen['ai'][$platform])) $platforms[$platform]['visitors']++;

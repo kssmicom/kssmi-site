@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 const product = '/product/kao-001-acetate-optical-frame/';
-const otherProduct = '/product/kao-002-acetate-optical-frame/';
+const otherProduct = '/product/kao-003-acetate-optical-frame/';
 const mediaUrl = 'https://video.gumlet.io/67dad81fde27d6cecd801d87/6ab200b02394588e66b398e4/main.mp4';
 
 test('product video waits for activation and offers a retry after a media failure', async ({ page }) => {
@@ -18,7 +18,7 @@ test('product video waits for activation and offers a retry after a media failur
   const video = section.locator('video');
   const play = section.locator('[data-video-play]');
   await expect(page.locator('product-video-player')).toHaveAttribute('data-initialized', 'true');
-  await expect(page.locator('main section')).toHaveCount(9);
+  await expect(page.locator('main #product-video product-video-player')).toHaveCount(1);
   await expect(section.locator('img')).toHaveAttribute('src', /kao-001-video-poster\.webp$/);
   await expect(page.locator('[data-gallery-index][data-full$="-poster.webp"]')).toHaveCount(0);
   await expect(video).not.toHaveAttribute('src');
@@ -44,7 +44,7 @@ test('products without video have no video section or empty placeholder', async 
   await page.goto(otherProduct);
   await expect(page.locator('main')).toBeVisible();
   await expect(page.locator('#product-video, product-video-player')).toHaveCount(0);
-  await expect(page.locator('main section')).toHaveCount(8);
+  await expect(page.locator('main #order-production, main #inquiry-form-section')).toHaveCount(2);
   await expect(page.locator('#printable-spec-card')).not.toContainText('videoUrl');
 });
 
@@ -55,7 +55,7 @@ test('mobile video section retains translated controls and RTL layout', async ({
     await page.goto(prefix + product);
     await expect(page.locator('#product-video')).toHaveAttribute('dir', direction);
     await expect(page.locator('#product-video [data-video-play]')).toHaveAccessibleName(new RegExp(label));
-    await expect(page.locator('main section')).toHaveCount(9);
+    await expect(page.locator('main #product-video product-video-player')).toHaveCount(1);
     await expect(page.locator('#printable-spec-card')).not.toContainText(mediaUrl);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }

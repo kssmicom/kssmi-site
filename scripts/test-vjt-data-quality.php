@@ -117,6 +117,43 @@ try {
         && $after['aiReferrals'][0]['leads'] === 0, 'manual deletion updates Overview and AI');
     $db->rollBack();
 
+    // A visitor may be active through last_seen_at, a session, a linked inquiry, or all three.
+    $db->beginTransaction();
+    $db->exec("INSERT INTO visitors(visitor_id,last_seen_at) VALUES
+        ('no-session','2026-03-03 00:00:00'), ('both','2026-03-03 00:00:00'),
+        ('converted','2025-01-01 00:00:00'), ('inactive','2025-01-01 00:00:00')");
+    $db->exec("INSERT INTO sessions(session_id,visitor_id,started_at,last_seen_at,referrer) VALUES
+        ('mixed','both','2026-03-03 00:00:00','2026-03-03 00:05:00','https://www.bing.com/chat'),
+        ('past','converted','2025-01-01 00:00:00','2025-01-01 00:05:00','https://www.google.com/'),
+        ('ignored','inactive','2025-01-01 00:00:00','2025-01-01 00:05:00','')");
+    $add->execute(['linked-old-session','2026-03-10 00:00:00','converted','past']);
+    $add->execute(['linked-old-repeat','2026-03-11 00:00:00','converted','past']);
+    $report = vjt_get_overview(null, 'days', $now);
+    kssmi_quality_assert($report['totalVisitors'] === 3 && $report['totalSessions'] === 2
+        && $report['totalLeads'] === 1 && $report['totalCore'] === 2
+        && $report['aiReferrals'][0]['platform'] === 'copilot', 'overview activity paths and deduplication');
+
+    // The same referrer can yield different channels when tagged or on another path.
+    $db->exec("INSERT INTO sessions(session_id,visitor_id,started_at,referrer,utm_medium) VALUES
+        ('chat-again','both','2026-03-04 00:00:00','https://www.bing.com/chat',''),
+        ('paid','both','2026-03-04 00:01:00','https://www.bing.com/chat','cpc'),
+        ('search','both','2026-03-04 00:02:00','https://www.bing.com/search','')");
+    $repeat = vjt_get_overview(null, 'days', $now);
+    kssmi_quality_assert($repeat['totalSessions'] === 5 && $repeat['totalVisitors'] === 3
+        && $repeat['aiReferrals'][0]['sessions'] === 2 && $repeat['aiReferrals'][0]['visitors'] === 1
+        && $repeat['topReferrerStats']['bing.com']['sessions'] === 3
+        && $repeat['topReferrerStats']['UTM: (source not set) / cpc']['sessions'] === 1,
+        'repeated referrals preserve Bing Chat, organic search and paid campaign distinctions');
+    foreach (vjt_source_catalog() as $channel => $domains) {
+        foreach ($domains as $domain) {
+            kssmi_quality_assert(vjt_source_from_host($domain) === $channel
+                && vjt_source_from_host('sub.' . strtoupper($domain)) === $channel, "source classification for $domain");
+        }
+    }
+    kssmi_quality_assert(vjt_source_from_host('notgoogle.com') === 'other'
+        && vjt_source_from_host('google.com.example') === 'other', 'source catalog respects domain boundaries');
+    $db->rollBack();
+
     // The GSC API includes both dates. UTC midnight may be a different local day.
     foreach ([
         [7, '2026-01-05T00:30:00+08:00', '2025-12-27', '2026-01-02'],

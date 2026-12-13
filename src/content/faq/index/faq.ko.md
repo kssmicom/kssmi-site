@@ -1,8 +1,8 @@
 ---
 lang: "ko"
 slug: "faq"
-seoTitle: "안경 공장 FAQ: 아세테이트·메탈·TR-90 선글라스 | Kssmi"
-seoDescription: "2003년부터 운영해 온 선전 안경 공장 Kssmi의 FAQ: MOQ, OEM/ODM, 샘플, 리드타임, 아세테이트·메탈·TR-90 선글라스와 안경테, 품질 관리, 배송."
+seoTitle: "안경 주문 가이드: 최소 주문 수량, 샘플 및 품질 검사 | Kssmi"
+seoDescription: "Kssmi 안경 주문 전 최소 주문 수량, OEM·ODM 샘플 비용, 금형 제작, 생산 일정 및 품질 검사에 관한 자주 묻는 질문을 확인하세요."
 heading: "자주 묻는 질문"
 subtitle: "Kssmi Eyewear와 함께 일하기 위해 알아야 할 모든 것"
 ui:

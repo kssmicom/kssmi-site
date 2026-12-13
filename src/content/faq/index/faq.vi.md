@@ -1,8 +1,8 @@
 ---
 lang: "vi"
 slug: "faq"
-seoTitle: "FAQ nhà máy kính mắt: kính râm acetate, kim loại và TR-90 | Kssmi"
-seoDescription: "Câu hỏi thường gặp từ Kssmi, nhà máy kính mắt tại Thâm Quyến từ năm 2003: MOQ, OEM/ODM, mẫu, thời gian sản xuất, kính râm và gọng kính acetate, kim loại và TR-90, QC và vận chuyển."
+seoTitle: "Hướng dẫn đặt hàng kính mắt: MOQ, OEM và kiểm tra chất lượng | Kssmi"
+seoDescription: "Tìm câu trả lời về số lượng đặt hàng tối thiểu, mẫu OEM/ODM, chi phí làm khuôn, thời gian sản xuất và kiểm tra chất lượng kính mắt tại Kssmi."
 heading: "Câu hỏi thường gặp"
 subtitle: "Mọi điều bạn cần biết khi hợp tác với Kssmi Eyewear"
 ui:

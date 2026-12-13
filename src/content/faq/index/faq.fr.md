@@ -1,7 +1,7 @@
 ---
 lang: "fr"
 slug: "faq"
-seoTitle: "FAQ usine de lunettes : solaires acétate, métal et TR-90 | Kssmi"
+seoTitle: "Commander des lunettes : quantités, échantillons et délais | FAQ Kssmi"
 seoDescription: "FAQ de Kssmi, usine de lunettes à Shenzhen depuis 2003 : MOQ, OEM/ODM, échantillons, délais, lunettes de soleil et montures en acétate, métal et TR-90, qualité et expédition."
 heading: "Questions fréquentes"
 subtitle: "Tout ce qu’il faut savoir pour travailler avec Kssmi Eyewear"
