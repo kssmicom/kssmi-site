@@ -27,3 +27,16 @@ test('new product must agree across search, sitemap and AI lists for its languag
     assert.throws(() => check(url,link,''));
   }
 });
+
+test('retired product identifiers cannot return to published content', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { rejectLegacyProduct } = await import('../scripts/legacy-product-check.mjs');
+  const aliases = readFileSync(new URL('../public/api/product-aliases.php', import.meta.url), 'utf8');
+  const entries = [...aliases.matchAll(/'\/product\/([a-z]+-\d+[a-z]?)-[^']+' => '(\/product\/[^']+)'/g)];
+  assert.ok(entries.length >= 300);
+  for (const [, old, target] of entries) {
+    assert.throws(() => rejectLegacyProduct('型号' + old.toUpperCase(), 'label'));
+    assert.throws(() => rejectLegacyProduct('/media/products/' + old + '-1.webp', 'image'));
+    assert.doesNotThrow(() => rejectLegacyProduct(target, 'product'));
+  }
+});

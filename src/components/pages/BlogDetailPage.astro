@@ -17,7 +17,6 @@ import { BLOG_POST_COMPONENTS } from '../blog/posts/registry';
 import {
   blogPath,
   buildBlogTopicTree,
-  getBlogAvailableLangs,
   getBlogPosts,
   MIN_BLOG_ARCHIVE_INDEX_COUNT,
 } from '../blog/blogData';
@@ -33,14 +32,13 @@ interface Props {
 const { lang = 'en', slug } = Astro.props;
 const isRTL = lang === 'ar';
 const currentPath = lang === 'en' ? '' : `${lang}/`;
-const t = await getTranslations(lang);
+const [t, allPosts] = await Promise.all([getTranslations(lang), getBlogPosts(lang)]);
 const ui = getBlogUi(lang);
-const allPosts = await getBlogPosts(lang);
 const post = allPosts.find((p) => p.slug === slug);
 if (!post) {
   throw new Error(`Missing blog article content for slug: ${slug}`);
 }
-const blogLangs = await getBlogAvailableLangs(slug);
+const blogLangs = post.availableLangs;
 
 const relatedPosts = allPosts
   .filter((p) => p.slug !== post.slug)
@@ -369,22 +367,3 @@ const faqSchema = faqItems.length > 0
 
   <Footer lang={lang} />
 </Layout>
-
-<style>
-  .blog-detail-inquiry :global(#inquiry-form-section) {
-    scroll-margin-top: 6rem;
-    padding-top: 1.5rem;
-    padding-bottom: 0;
-    background-color: transparent;
-  }
-
-  .blog-detail-inquiry :global(#inquiry-form-section > div) {
-    width: 100%;
-    max-width: none;
-    padding-inline: 0;
-  }
-
-  .blog-detail-inquiry :global(#inquiry-form-section > div > div:last-child) {
-    max-width: none;
-  }
-</style>

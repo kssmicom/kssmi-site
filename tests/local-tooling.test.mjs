@@ -621,7 +621,9 @@ test('--php-port propagates through state, readiness probe, --fresh and occupied
     const state2 = readState(root);
     assert.notEqual(state2.session, state1.session);
     assert.equal(state2.phpPort, phpPort2);
-    const res2 = await (await fetch('http://127.0.0.1:' + phpPort2 + '/probe.php')).json();
+    // The next synchronous command replaces this server on the same port.
+    // Do not leave a pooled connection to the old process for the fresh probe.
+    const res2 = await (await fetch('http://127.0.0.1:' + phpPort2 + '/probe.php', { headers: { Connection: 'close' } })).json();
     assert.equal(res2.phpPort, phpPort2);
     await assert.rejects(fetch('http://127.0.0.1:' + phpPort1 + '/probe.php'));
 

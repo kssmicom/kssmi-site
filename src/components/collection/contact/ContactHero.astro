@@ -12,9 +12,12 @@ if (!d) throw new Error(`Missing contact hero data for ${lang}`);
 const teamEntry =
   (await getEntry('collection', `about-us/010-team/s10_team.${lang}`)) ??
   (await getEntry('collection', 'about-us/010-team/s10_team.en'));
-const teamData = teamEntry?.data?.s10_team as any;
+const teamData = teamEntry?.data?.s10_team as {
+  heading?: string;
+  members?: { image?: string }[];
+} | undefined;
 const teamMembers = (teamData?.members || [])
-  .filter((member: { image?: string }) => Boolean(member.image))
+  .filter((member): member is { image: string } => Boolean(member.image))
   .map(({ image }: { image: string }) => {
     const thumb = thumbSrc(image);
     return { image, thumb, srcset: thumb === image ? undefined : `${thumb} 240w, ${image} 600w` };

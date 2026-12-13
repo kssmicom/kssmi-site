@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-10-24T01:05:40Z",
+  "verified_at": "2026-12-13T16:20:33Z",
   "sources": {
     "ipv4": "https://www.cloudflare.com/ips-v4/",
     "ipv6": "https://www.cloudflare.com/ips-v6/"

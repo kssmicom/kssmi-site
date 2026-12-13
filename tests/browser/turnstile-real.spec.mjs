@@ -10,7 +10,7 @@
 import { expect, test } from '@playwright/test';
 
 const HOST = 'kssmi.localhost';
-const PORT = 4321;
+import { port as PORT } from './site-origin.mjs';
 const ORIGIN = `http://${HOST}:${PORT}`;
 const KEYS = {
   invisiblePass: '1x00000000000000000000BB',
@@ -137,15 +137,19 @@ test('proof success (official pass key): capability minted, widget removed, cont
   await page.goto('/');
   // Contact measurement follows analytics consent, so grant it first.
   await page.locator('#cookie-btn-accept').click();
-  await expect.poll(() => testInfo.rec.capabilityPosts.length, { timeout: 30000 }).toBe(1);
-  expect(testInfo.rec.capabilityPosts[0]).toMatchObject({ mode: 'contact', turnstile_token: DUMMY_TOKEN, analytics: true });
-  expect(testInfo.rec.capabilityPosts[0].consent_cycle, 'capability bound to the consent cycle').toBeTruthy();
-  await expect(page.locator('#kssmi-vjt-capability-turnstile')).toHaveCount(0);
+  // Analytics and contact each request a separate proof after consent.
+  const contacts = () => testInfo.rec.capabilityPosts.filter(post => post.mode === 'contact');
+  await expect.poll(() => contacts().length, { timeout: 30000 }).toBe(1);
+  expect(contacts()[0]).toMatchObject({ mode: 'contact', turnstile_token: DUMMY_TOKEN, analytics: true });
+  expect(contacts()[0].consent_cycle, 'capability bound to the consent cycle').toBeTruthy();
+  // The queued analytics widget has a 15 second production challenge budget.
+  await expect(page.locator('#kssmi-vjt-capability-turnstile')).toHaveCount(0, { timeout: 20000 });
   expect(await cooldownUntil(page)).toBe(0);
   await clickContact(page);
   await expect.poll(() => testInfo.rec.intents.length).toBe(1);
   expect(testInfo.rec.intents[0].capability_token).toMatch(/\.local-test$/);
   await expectNoTurnstileErrors(page, testInfo);
+  expect(contacts()).toHaveLength(1);
 });
 
 test('proof failure (official fail key): cooldown starts, no Turnstile error, no new widget while cooling down', async ({ page }, testInfo) => {
@@ -177,10 +181,11 @@ test('proof recovery: a failed API load cools down, then the next retry succeeds
   // Simulate the 30-minute cooldown having passed. Contact Core's own retry
   // (15 s after the failure) must then load the API again and succeed.
   await page.evaluate((key) => sessionStorage.setItem(key, String(Date.now() - 1)), COOLDOWN_KEY);
-  await expect.poll(() => testInfo.rec.capabilityPosts.length, { timeout: 40000 }).toBe(1);
-  expect(testInfo.rec.capabilityPosts[0].turnstile_token).toBe(DUMMY_TOKEN);
+  const contacts = () => testInfo.rec.capabilityPosts.filter(post => post.mode === 'contact');
+  await expect.poll(() => contacts().length, { timeout: 40000 }).toBe(1);
+  expect(contacts()[0].turnstile_token).toBe(DUMMY_TOKEN);
   expect(testInfo.rec.apiLoads, 'API requested again after the failed load').toBe(2);
-  await expect(page.locator('#kssmi-vjt-capability-turnstile')).toHaveCount(0);
+  await expect(page.locator('#kssmi-vjt-capability-turnstile')).toHaveCount(0, { timeout: 20000 });
   await expectNoTurnstileErrors(page, testInfo, 2000);
 });
 
@@ -189,13 +194,18 @@ for (const phase of ['api', 'challenge']) {
     await setup(page, testInfo, { proofKey: KEYS.invisiblePass, delay: { [phase]: 6000 } });
     await page.goto('/');
     await page.locator('#cookie-btn-accept').click();
+    const widget = page.locator('#kssmi-vjt-capability-turnstile');
     if (phase === 'challenge') {
-      await expect(page.locator('#kssmi-vjt-capability-turnstile')).toHaveCount(1, { timeout: 20000 });
+      await expect(widget).toHaveCount(1, { timeout: 20000 });
+      await widget.evaluate(node => node.setAttribute('data-previous-proof', 'true'));
     } else {
       await expect.poll(() => testInfo.rec.apiLoads, { timeout: 20000 }).toBe(1);
     }
     await softNavigate(page, '/product/');
-    await expect(page.locator('#kssmi-vjt-capability-turnstile')).toHaveCount(0);
+    // The new page may immediately request its own proof. Check the old
+    // container separately and allow the new one to finish its normal cycle.
+    await expect(page.locator('[data-previous-proof]')).toHaveCount(0);
+    await expect(widget).toHaveCount(0, { timeout: 20000 });
     expect(await cooldownUntil(page), 'navigation never starts a cooldown').toBe(0);
     // The provider works on the new page.
     expect(await page.evaluate(() => window.KSSMI_VJT_CAPABILITY_PROOF())).toBe(DUMMY_TOKEN);

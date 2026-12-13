@@ -12,7 +12,7 @@ interface Props {
   topicTitle?: string;
   subtopicTitle?: string;
   viewDetailsLabel?: string;
-  isLcpCandidate?: boolean;
+  index: number;
 }
 
 const {
@@ -21,7 +21,7 @@ const {
   topicTitle,
   subtopicTitle,
   viewDetailsLabel = 'View Details',
-  isLcpCandidate = false,
+  index,
 } = Astro.props;
 
 const isRTL = lang === 'ar';
@@ -47,7 +47,7 @@ const searchHaystack = [
   dir={isRTL ? 'rtl' : 'ltr'}
 >
   <div class="kx-productcard-3 h-full flex flex-col">
-    <!-- Cover Image with Hover Overlay (matches ProductCard) -->
+    {/* Cover Image with Hover Overlay (matches ProductCard) */}
     <div class="relative aspect-[4/3] overflow-hidden bg-gray-100">
       {article.cover ? (
         <img
@@ -55,9 +55,9 @@ const searchHaystack = [
           alt={article.heading}
           width="400"
           height="300"
-          loading={isLcpCandidate ? 'eager' : 'lazy'}
-          fetchpriority={isLcpCandidate ? 'high' : 'auto'}
-          decoding="async"
+          loading={index === 0 ? 'eager' : 'lazy'}
+          fetchpriority={index === 0 ? 'high' : 'auto'}
+          decoding={index < 3 ? 'auto' : 'async'}
           class="kx-productcard-2"
         />
       ) : (
@@ -68,7 +68,7 @@ const searchHaystack = [
         </div>
       )}
 
-      <!-- Hover Overlay with "View Details" -->
+      {/* Hover Overlay with "View Details" */}
       <div class="kx-productcard-4">
         <span class="kx-productcard-1">
           {viewDetailsLabel}
@@ -79,7 +79,7 @@ const searchHaystack = [
       </div>
     </div>
 
-    <!-- Article Info - Center Aligned (matches ProductCard) -->
+    {/* Article Info - Center Aligned (matches ProductCard) */}
     <div class="p-4 xl:p-5 text-center flex-1 flex flex-col justify-center">
       <h2 class="kx-productcard-5 line-clamp-2">
         {article.heading}
@@ -93,9 +93,3 @@ const searchHaystack = [
     </div>
   </div>
 </a>
-
-<style>
-  a[data-faq-card][hidden] {
-    display: none;
-  }
-</style>

@@ -27,8 +27,8 @@ function createValidContentRoot() {
   }
   writeFixtureFile(
     root,
-    'products/kso-001/kso-001.en.md',
-    '---\ntitle: "KSO-001 Optical Frame"\ngallery:\n  - "/media/products/kso-001/kso-001-2.webp"\n---\nBody\n'
+    'products/ks-6001/ks-6001.en.md',
+    '---\ntitle: "KS-6001 Optical Frame"\ngallery:\n  - "/media/products/ks-6001/ks-6001-2.webp"\n---\nBody\n'
   );
   writeFixtureFile(
     root,
@@ -90,8 +90,8 @@ test('CRLF and gallery duplicating cover remain non-blocking warnings', () => {
   const root = createValidContentRoot();
   writeFixtureFile(
     root,
-    'products/kso-002/kso-002.en.md',
-    '---\r\ntitle: "KSO-002"\r\ncover: "/media/products/kso-002/main.webp"\r\ngallery:\r\n  - "/media/products/kso-002/main.webp"\r\n---\r\nBody\r\n'
+    'products/ks-6002/ks-6002.en.md',
+    '---\r\ntitle: "KS-6002"\r\ncover: "/media/products/ks-6002/main.webp"\r\ngallery:\r\n  - "/media/products/ks-6002/main.webp"\r\n---\r\nBody\r\n'
   );
 
   const res = runCli(['--content-root', root]);
@@ -105,7 +105,7 @@ test('YAML syntax errors fail with exit code 1', () => {
   const root = createValidContentRoot();
   writeFixtureFile(
     root,
-    'products/kso-001/bad-yaml.en.md',
+    'products/ks-6001/bad-yaml.en.md',
     '---\ntitle: "Unclosed quote\nmoq: 100\n---\n'
   );
 
@@ -119,7 +119,7 @@ test('UTF-8 BOM fails with exit code 1 and still reports accompanying syntax err
   const root = createValidContentRoot();
   writeFixtureFile(
     root,
-    'products/kso-001/bom-only.en.md',
+    'products/ks-6001/bom-only.en.md',
     '\uFEFF---\ntitle: "Valid except BOM"\n---\n'
   );
   const bomOnly = runCli(['--content-root', root]);
@@ -128,7 +128,7 @@ test('UTF-8 BOM fails with exit code 1 and still reports accompanying syntax err
 
   writeFixtureFile(
     root,
-    'products/kso-001/bom-only.en.md',
+    'products/ks-6001/bom-only.en.md',
     '\uFEFF---\ntitle: "Broken\n---\n'
   );
   const bomAndYaml = runCli(['--content-root', root]);
@@ -167,7 +167,7 @@ test('accepts valid YAML multiline block scalars, nested multiline text, colons/
 
   for (const [name, content] of validMultilineCases) {
     const root = createValidContentRoot();
-    writeFixtureFile(root, `products/kso-001/${name}`, content);
+    writeFixtureFile(root, `products/ks-6001/${name}`, content);
     const res = runCli(['--content-root', root]);
     assert.equal(res.status, 0, `expected ${name} to pass, got: ${res.stderr}\n${res.stdout}`);
   }
@@ -176,7 +176,7 @@ test('accepts valid YAML multiline block scalars, nested multiline text, colons/
   const badIndentAfterRoot = createValidContentRoot();
   writeFixtureFile(
     badIndentAfterRoot,
-    'products/kso-001/bad-indent.md',
+    'products/ks-6001/bad-indent.md',
     '---\ntitle: "Ok"\n  badKey: "oops"\n---\n',
   );
   const badIndentRes = runCli(['--content-root', badIndentAfterRoot]);
@@ -186,7 +186,7 @@ test('accepts valid YAML multiline block scalars, nested multiline text, colons/
   const topLevelIndented = createValidContentRoot();
   writeFixtureFile(
     topLevelIndented,
-    'products/kso-001/top-indented.md',
+    'products/ks-6001/top-indented.md',
     '---\n  title: "Indented top key"\n---\n',
   );
   const topIndentedRes = runCli(['--content-root', topLevelIndented]);
@@ -196,7 +196,7 @@ test('accepts valid YAML multiline block scalars, nested multiline text, colons/
   const dupAfterBlock = createValidContentRoot();
   writeFixtureFile(
     dupAfterBlock,
-    'products/kso-001/dup-after-block.md',
+    'products/ks-6001/dup-after-block.md',
     '---\ntitle: "Ok"\nnotes: |\n  Inside block\n  title: not a key\ntitle: "Real Duplicate"\n---\n',
   );
   const dupAfterBlockRes = runCli(['--content-root', dupAfterBlock]);
@@ -217,7 +217,7 @@ test('structural frontmatter and schema guard violations fail with exit code 1',
 
   for (const [name, content, pattern] of badCases) {
     const root = createValidContentRoot();
-    writeFixtureFile(root, `products/kso-001/${name}`, content);
+    writeFixtureFile(root, `products/ks-6001/${name}`, content);
     const res = runCli(['--content-root', root]);
     assert.equal(res.status, 1, `expected failure for ${name}`);
     assert.match(res.stderr, pattern, `expected ${pattern} for ${name}`);
@@ -230,7 +230,7 @@ test('unreadable markdown file fails with exit code 1 instead of being marked va
     return;
   }
   const root = createValidContentRoot();
-  const lockedFile = writeFixtureFile(root, 'products/kso-001/locked.en.md', '---\ntitle: "Locked"\n---\n');
+  const lockedFile = writeFixtureFile(root, 'products/ks-6001/locked.en.md', '---\ntitle: "Locked"\n---\n');
   fs.chmodSync(lockedFile, 0o000);
   try {
     const res = runCli(['--content-root', root]);

@@ -22,3 +22,28 @@
 .faq-page :is(h1, h2, h3, h4, p, a) {
   overflow-wrap: break-word;
 }
+
+.faq-page .faq-search-clear[hidden],
+.faq-page a[data-faq-card][hidden] {
+  display: none;
+}
+
+.faq-page .product-sidebar-scroll {
+  max-height: calc(100vh - 7rem);
+  max-height: calc(100dvh - 7rem);
+  scrollbar-width: thin;
+  scrollbar-color: #d6d3d1 transparent;
+}
+
+.faq-page .product-sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.faq-page .product-sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.faq-page .product-sidebar-scroll::-webkit-scrollbar-thumb {
+  background-color: #d6d3d1;
+  border-radius: 9999px;
+}

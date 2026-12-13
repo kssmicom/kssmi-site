@@ -34,6 +34,7 @@ export interface BlogPostSummary {
   published?: Date;
   tags: string[];
   readingMinutes: number;
+  availableLangs: string[];
   entry: CollectionEntry<'blog'>;
 }
 
@@ -109,6 +110,7 @@ export async function getBlogPosts(lang: string): Promise<BlogPostSummary[]> {
 
     posts.push({
       slug,
+      availableLangs: LANGUAGES.filter(code => langMap.has(code)),
       lang: (data.lang as string) || lang,
       title: data.title,
       seoTitle: (data.seoTitle as string) || data.title,
@@ -132,17 +134,6 @@ export async function getBlogPosts(lang: string): Promise<BlogPostSummary[]> {
     if (tA !== tB) return tB - tA;
     return a.slug.localeCompare(b.slug);
   });
-}
-
-/** Languages that actually have an entry for this blog slug, in site order. */
-export async function getBlogAvailableLangs(slug: string): Promise<string[]> {
-  const entries = await getCollection('blog');
-  const available = new Set<string>();
-  for (const entry of entries) {
-    if (getEntrySlug(entry) !== slug) continue;
-    available.add((entry.data.lang as string) || 'en');
-  }
-  return LANGUAGES.filter((lang) => available.has(lang));
 }
 
 export async function getBlogSlugs(lang: string = 'en'): Promise<string[]> {

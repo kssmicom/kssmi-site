@@ -1,3 +1,4 @@
+import { origin as testOrigin } from './site-origin.mjs';
 import { expect, test } from '@playwright/test';
 
 const product = '/product/ks-6134-acetate-optical-frame/';
@@ -11,7 +12,7 @@ test('product video waits for activation and offers a retry after a media failur
   await page.route('**/*', route => {
     const url = route.request().url();
     if (url === mediaUrl) requests.push(url);
-    return url.startsWith('http://127.0.0.1:4321') ? route.continue() : route.abort();
+    return url.startsWith(testOrigin) ? route.continue() : route.abort();
   });
   await page.goto(product);
   const section = page.locator('#product-video');
@@ -40,7 +41,7 @@ test('product video waits for activation and offers a retry after a media failur
 });
 
 test('products without video have no video section or empty placeholder', async ({ page }) => {
-  await page.route('**/*', route => route.request().url().startsWith('http://127.0.0.1:4321') ? route.continue() : route.abort());
+  await page.route('**/*', route => route.request().url().startsWith(testOrigin) ? route.continue() : route.abort());
   await page.goto(otherProduct);
   await expect(page.locator('main')).toBeVisible();
   await expect(page.locator('#product-video, product-video-player')).toHaveCount(0);
@@ -50,7 +51,7 @@ test('products without video have no video section or empty placeholder', async 
 
 test('mobile video section retains translated controls and RTL layout', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.route('**/*', route => route.request().url().startsWith('http://127.0.0.1:4321') ? route.continue() : route.abort());
+  await page.route('**/*', route => route.request().url().startsWith(testOrigin) ? route.continue() : route.abort());
   for (const [prefix, label, direction] of [['/zh', '播放产品视频', 'ltr'], ['/ar', 'تشغيل فيديو المنتج', 'rtl']]) {
     await page.goto(prefix + product);
     await expect(page.locator('#product-video')).toHaveAttribute('dir', direction);

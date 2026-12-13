@@ -1,3 +1,4 @@
+import { origin as testOrigin } from './site-origin.mjs';
 // Browser regression tests for Customization spec selection -> /quote/ handoff -> FormData.
 // Runs strictly against freshly built local dist/; aborts all third-party requests and
 // intercepts POST /send-mail.php locally so zero emails or network calls ever leave the host.
@@ -46,7 +47,7 @@ async function attachIsolationGuards(page, testInfo, origin) {
 }
 
 test.beforeEach(async ({ page, baseURL }, testInfo) => {
-  await attachIsolationGuards(page, testInfo, baseURL || 'http://127.0.0.1:4321');
+  await attachIsolationGuards(page, testInfo, baseURL || testOrigin);
 });
 
 async function dismissCookieBannerIfPresent(page) {
@@ -286,7 +287,7 @@ test('normal product inquiry page ignores ?specs= and keeps product attribution 
 });
 
 test('entity-encoded onerror handler on product page executes in browser without CSP violations', async ({ page, baseURL }, testInfo) => {
-  const origin = baseURL || 'http://127.0.0.1:4321';
+  const origin = baseURL || testOrigin;
   let failedOnce = false;
   let sawRetryRequest = false;
 

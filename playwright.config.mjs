@@ -5,7 +5,7 @@
 // from challenges.cloudflare.com with Cloudflare's published test site keys.
 import { defineConfig, devices } from '@playwright/test';
 
-const port = 4321;
+import { port, origin } from './tests/browser/site-origin.mjs';
 
 export default defineConfig({
   testDir: 'tests/browser',
@@ -15,7 +15,7 @@ export default defineConfig({
   reporter: process.env.CI ? [['list'], ['github']] : 'list',
   timeout: 45000,
   use: {
-    baseURL: `http://127.0.0.1:${port}`,
+    baseURL: origin,
     trace: 'retain-on-failure',
   },
   projects: [
@@ -23,8 +23,8 @@ export default defineConfig({
   ],
   webServer: {
     command: `node scripts/serve-dist.mjs dist ${port}`,
-    url: `http://127.0.0.1:${port}/`,
-    reuseExistingServer: !process.env.CI,
+    url: origin,
+    reuseExistingServer: false,
     timeout: 30000,
   },
 });

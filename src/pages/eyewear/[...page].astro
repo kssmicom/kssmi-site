@@ -14,7 +14,7 @@ export async function getStaticPaths() {
   const all = await getFeatureEntries();
   const sorted = sortEyewearItems(all.filter((p: any) => p.data.lang === 'en'));
   const totalPages = Math.ceil(sorted.length / PAGE_SIZE);
-  const paths = [{ params: { page: undefined }, props: { sorted, pageNum: 1 } }];
+  const paths: { params: { page?: string }; props: { sorted: typeof sorted; pageNum: number } }[] = [{ params: { page: undefined }, props: { sorted, pageNum: 1 } }];
   for (let p = 2; p <= totalPages; p++) {
     paths.push({ params: { page: String(p) }, props: { sorted, pageNum: p } });
   }

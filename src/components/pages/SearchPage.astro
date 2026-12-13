@@ -11,6 +11,7 @@ import { getTranslations, type Translations } from '../../translations';
 const { lang } = Astro.props;
 const t = await getTranslations(lang);
 const isRTL = lang === 'ar';
+const searchPath = lang === 'en' ? '/search/' : `/${lang}/search/`;
 
 // Translations for all languages
 const searchText = {
@@ -269,7 +270,7 @@ const searchKeywords = {
 
       <!-- Search Form Block -->
       <div class="max-w-3xl mx-auto mb-8 relative z-10">
-        <form action={`/${lang === 'en' ? 'search' : `${lang}/search`}`} method="GET" class="relative group">
+        <form action={searchPath} method="GET" class="relative group">
           <div class="absolute inset-0 bg-[#5D4E37]/5 rounded-full blur-md opacity-0 group-hover:opacity-100 group-active:opacity-100 group-focus-visible:opacity-100 group-focus-within:opacity-100 transition-opacity duration-500"></div>
 
           <div class="flex items-center border-2 border-stone-200 bg-white rounded-full overflow-hidden focus-within:border-[#8B7355] shadow-xs transition-all duration-300 focus-within:ring-4 focus-within:ring-[#8B7355]/10 relative z-10">
@@ -326,7 +327,7 @@ const searchKeywords = {
               const kw = (searchKeywords as any)[lang] || searchKeywords.en;
               const keys = ['optical', 'sunglasses', 'acetate', 'titanium', 'metal'] as const;
               return keys.map((k) => (
-                <a href={`/${lang === 'en' ? 'search' : `${lang}/search`}?q=${kw[k]}`} class="px-5 py-2.5 bg-white border border-stone-200 text-stone-700 text-xs font-bold tracking-wide uppercase rounded-xs hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355] hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] transition-all duration-300 shadow-xs hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md">
+                <a href={`${searchPath}?q=${encodeURIComponent(kw[k])}`} class="px-5 py-2.5 bg-white border border-stone-200 text-stone-700 text-xs font-bold tracking-wide uppercase rounded-xs hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355] hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] transition-all duration-300 shadow-xs hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md">
                   {kw[k]}
                 </a>
               ));
@@ -365,7 +366,7 @@ const searchKeywords = {
               const kw = (searchKeywords as any)[lang] || searchKeywords.en;
               const keys = ['optical', 'sunglasses', 'acetate', 'titanium', 'metal'] as const;
               return keys.map((k) => (
-                <a href={`/${lang === 'en' ? 'search' : `${lang}/search`}?q=${kw[k]}`} class="px-5 py-2.5 bg-white border border-stone-200 text-stone-700 text-xs font-bold tracking-wide uppercase rounded-xs hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355] hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] transition-all duration-300 shadow-xs hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md">
+                <a href={`${searchPath}?q=${encodeURIComponent(kw[k])}`} class="px-5 py-2.5 bg-white border border-stone-200 text-stone-700 text-xs font-bold tracking-wide uppercase rounded-xs hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355] hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] transition-all duration-300 shadow-xs hover:shadow-md active:shadow-md focus-visible:shadow-md focus-within:shadow-md">
                   {kw[k]}
                 </a>
               ));
@@ -640,7 +641,7 @@ const searchKeywords = {
   ) as Record<string, string>;
   // Read query fresh from URL each time (avoids stale-closure bugs)
   function getQuery(): string {
-    return new URLSearchParams(window.location.search).get('q') || '';
+    return new URLSearchParams(window.location.search).get('q')?.trim() || '';
   }
 
   // DOM elements
@@ -736,12 +737,14 @@ const searchKeywords = {
   // Fetches the live per-language search index covering products, blog posts,
   // landing pages and key static pages. New content is picked up instantly in
   // dev mode via Astro HMR.
-  async function initFuse(): Promise<boolean> {
+  async function initFuse(exactSku: string): Promise<boolean> {
     try {
       const res = await fetch(`/api/search-index/${lang}.json`, { cache: 'no-store' });
       if (!res.ok) throw new Error(`Failed to fetch search index: ${res.status}`);
       const items = await res.json() as SearchItem[];
 
+      rawItems = items;
+      if (exactSku) return true;
       const { default: Fuse } = await import('fuse.js');
       fuse = new Fuse(items, {
         keys: [
@@ -756,8 +759,6 @@ const searchKeywords = {
         ignoreLocation: true,
         minMatchCharLength: 2,
       });
-      // Keep raw items for the substring pre-filter without mutating Fuse internals.
-      rawItems = items;
       return true;
     } catch (err) {
       return false;
@@ -785,32 +786,22 @@ const searchKeywords = {
     showLoading();
 
     try {
-      if (!fuse) {
-        const initSuccess = await initFuse();
-        if (!initSuccess) {
-          showError();
-          return;
-        }
-      }
-
-      const activeFuse = fuse;
-      if (!activeFuse) {
-        showError();
-        return;
-      }
-
-      // 1. Guaranteed substring matches (always included)
-      const subMatches = substringFilter(rawItems, searchQuery);
-      const subMatchUrls = new Set(subMatches.map(i => i.url));
-
-      // 2. Fuse fuzzy matches
-      const fuseResults = activeFuse.search(searchQuery).map(r => r.item);
-
-      // 3. Merge: substring matches first, then additional Fuse results
-      const merged = [...subMatches];
-      for (const item of fuseResults) {
-        if (!subMatchUrls.has(item.url)) {
-          merged.push(item);
+      // A complete model number identifies one product. Never suggest a
+      // near match as the requested model, even if the model is unknown.
+      const digits = /^ks[\s‐‑–—-]*(\d{4,8})$/i.exec(searchQuery.normalize('NFKC'))?.[1];
+      const exactSku = digits ? 'KS-' + digits : '';
+      if (!await initFuse(exactSku)) return showError();
+      if (!searchPage?.isConnected) return;
+      let merged: SearchItem[];
+      if (exactSku) {
+        merged = rawItems.filter(item => item.itemNo === exactSku);
+      } else {
+        const activeFuse = fuse as FuseInstance<SearchItem> | null;
+        if (!activeFuse) return showError();
+        merged = substringFilter(rawItems, searchQuery);
+        const urls = new Set(merged.map(item => item.url));
+        for (const { item } of activeFuse.search(searchQuery)) {
+          if (!urls.has(item.url)) merged.push(item);
         }
       }
 
@@ -1044,23 +1035,7 @@ const searchKeywords = {
     }
   }
 
-  // Intercept mid-page search form submission
-  const searchForm = searchInput?.closest('form');
-  if (searchForm) {
-    searchForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const newQuery = searchInput?.value.trim() || '';
-      if (newQuery) {
-        const newUrl = new URL(window.location.href);
-        newUrl.searchParams.set('q', newQuery);
-        history.pushState({}, '', newUrl.toString());
-        performSearch(newQuery);
-      } else {
-        showEmpty();
-      }
-    });
-  }
-
+  // Let Astro handle the GET form and browser history together.
   // Run search on page load if query exists in URL
   const initialQuery = getQuery();
   if (initialQuery) {

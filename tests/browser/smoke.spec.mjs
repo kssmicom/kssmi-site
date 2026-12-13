@@ -3,7 +3,7 @@
 // consent paths, ClientRouter navigations, RTL layout, search and 404.
 import { expect, test } from '@playwright/test';
 
-const ORIGIN = 'http://127.0.0.1:4321';
+import { origin as ORIGIN } from './site-origin.mjs';
 
 // Fresh state per test; third-party requests are aborted and recorded; CSP
 // violations and uncaught page errors are collected.
@@ -285,8 +285,8 @@ for (const language of ['en', 'zh', 'ar']) {
 
 test('search: section titles lead to assembled pages', async ({ page }, testInfo) => {
   for (const [prefix, query, target] of [
-    ['/zh', '获取定制眼镜报价', '/zh/quote'],
-    ['', 'Privacy overview and controller', '/terms-privacy'],
+    ['/zh', '获取定制眼镜报价', '/zh/quote/'],
+    ['', 'Privacy overview and controller', '/terms-privacy/'],
     ['/zh', '可米', '/zh/'],
   ]) {
     await page.goto(prefix + '/search/?q=' + encodeURIComponent(query));
@@ -305,7 +305,7 @@ for (const [prefix, next, remove, size] of [
   ['', 'Next', 'Remove', 'per file'],
 ]) {
   test(`search: localized pagination ${prefix || 'en'}`, async ({ page }, testInfo) => {
-    await page.goto(prefix + '/search/?q=KAO');
+    await page.goto(prefix + '/search/?q=KS-');
     const nav = page.locator('#pagination-container');
     await expect(nav.getByRole('button', { name: next, exact: true })).toBeVisible();
     await nav.locator('[data-page="2"]').first().evaluate(btn => btn.click());
@@ -436,6 +436,14 @@ test('customization: reuse previews, zoom and transfer a selection to quote', as
     expect(requests.filter(url => url === src)).toHaveLength(1);
   }
   await expect(images.nth(2)).toHaveAttribute('loading', 'lazy');
+  const thirdPreview = await images.nth(2).evaluate(img => img.src);
+  const wideHint = page.locator('link[rel="preload"][as="image"][media="(min-width: 80rem)"]');
+  expect(await wideHint.evaluate(link => link.href)).toBe(thirdPreview);
+  await images.nth(2).evaluate(img => img.decode());
+  expect(requests.filter(url => url === thirdPreview)).toHaveLength(1);
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(await wideHint.evaluate(link => matchMedia(link.media).matches)).toBe(false);
+  await page.setViewportSize({ width: 1280, height: 720 });
   const hints = await page.locator('link[data-initial-only][as="script"]').evaluateAll(nodes => nodes.map(n => n.href));
   expect(hints).toHaveLength(3);
   for (const hint of hints) expect(requests.filter(url => url === hint), hint).toHaveLength(1);
@@ -452,5 +460,93 @@ test('customization: reuse previews, zoom and transfer a selection to quote', as
   await expect(toggle).toHaveAttribute('aria-pressed', 'true');
   await page.locator('[data-spec-quote-link]').click();
   await expect(page.locator('[data-quote-spec-remove]')).toHaveAttribute('data-quote-spec-remove', code);
+  await expectCleanPage(page, testInfo);
+});
+
+test('model search: one canonical result, no near matches and consistent history', async ({ page }, testInfo) => {
+  await page.goto('/zh/search/?q=ks6170');
+  const cards = page.locator('#search-results a.src-card');
+  await expect(cards).toHaveCount(1);
+  await expect(cards).toHaveAttribute('href', '/zh/product/ks-6170-metal-sunglasses/');
+  for (const selector of ['#header-search', '#mobile-search', '#search-page form']) {
+    await expect(page.locator(selector)).toHaveAttribute('action', '/zh/search/');
+  }
+  const input = page.locator('#search-input');
+  await input.fill('KS-99999999');
+  await input.press('Enter');
+  await expect(page.locator('#no-results')).toBeVisible();
+  await expect(page.locator('#count-number')).toHaveText('0');
+  await page.goBack();
+  await expect(input).toHaveValue('ks6170');
+  await expect(cards).toHaveCount(1);
+  await input.fill('ＫＳ－６００１');
+  await input.press('Enter');
+  await expect(cards).toHaveAttribute('href', '/zh/product/ks-6001-metal-optical-frames/');
+  await expectCleanPage(page, testInfo);
+});
+
+for (const section of ['faq', 'blog']) {
+  test(`${section}: reuse wide first-row covers, filter cards and open an article`, async ({ page }, testInfo) => {
+    const requests = [];
+    page.on('request', request => requests.push(request.url()));
+    await page.goto(`/${section}/`);
+    const cards = page.locator(`[data-${section}-card]`);
+    const covers = await cards.locator('img').evaluateAll(images => images.slice(0, 3).map(img => img.src));
+    const hints = page.locator('link[rel="preload"][as="image"][media]');
+    expect(await hints.evaluateAll(links => links.map(link => link.href))).toEqual(covers.slice(1));
+    for (const url of covers) expect(requests.filter(src => src === url)).toHaveLength(1);
+    await page.locator('#cookie-btn-reject').click();
+    const search = page.locator(`[data-${section}-card-search]`);
+    const clear = page.locator(`[data-${section}-card-search-clear]`);
+    await expect(clear).toBeHidden();
+    await search.fill('no-such-article-xyz987');
+    await expect(page.locator(`[data-${section}-card]:visible`)).toHaveCount(0);
+    await expect(page.locator(`[data-${section}-card-empty]`)).toBeVisible();
+    await clear.click();
+    await expect(search).toBeFocused();
+    await expect(cards.first()).toBeVisible();
+    const href = await cards.first().evaluate(card => card.href);
+    await cards.first().click();
+    await expect(page).toHaveURL(href);
+    if (section === 'faq') await expect(page.locator('[data-faq-search-clear]')).toBeHidden();
+    await expectCleanPage(page, testInfo);
+  });
+}
+
+test('product detail: gallery and SKU survive a round trip to quote', async ({ page }, testInfo) => {
+  const path = '/product/ks-6170-metal-sunglasses/';
+  await page.goto(path + '?sku=FAKE&specs=KS-LN-001');
+  await page.locator('#cookie-btn-reject').click();
+  const sku = page.locator('#inquiry-form [name="product_sku"]');
+  await expect(sku).toHaveValue('KS-6170');
+  await expect(page.locator('script[src*="InquiryCampaignContext"]')).toHaveCount(0);
+  const second = page.locator('[data-gallery-index="1"]');
+  const src = await second.getAttribute('data-full');
+  await second.click();
+  await expect(page.locator('[data-gallery-main-image]')).toHaveAttribute('src', src);
+  await page.locator('[data-gallery-open]').click();
+  await expect(page.locator('[data-gallery-dialog-image]')).toHaveAttribute('src', src);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('[data-gallery-dialog]')).toBeHidden();
+  await navigateWithin(page, '/quote');
+  await expect(page.locator('#inquiry-form-lazy')).toHaveAttribute('data-context-applied', 'true');
+  await page.goBack();
+  await expect(sku).toHaveValue('KS-6170');
+  await expectCleanPage(page, testInfo);
+});
+
+test('blog detail: reuse the cover and preserve article inquiry attribution', async ({ page }, testInfo) => {
+  const path = '/blog/eyewear-manufacturer-checklist/';
+  const requests = [];
+  page.on('request', request => requests.push(request.url()));
+  await page.goto(path);
+  const cover = page.locator('article img[fetchpriority="high"]');
+  const src = await cover.evaluate(async img => { await img.decode(); return img.currentSrc; });
+  expect(requests.filter(url => url === src)).toHaveLength(1);
+  await expect(page.locator('article .blog-faq')).toBeVisible();
+  const form = page.locator('#inquiry-form');
+  await expect(form.locator('[name="source"]')).toHaveValue('blog_page');
+  await expect(form.locator('[name="product_url"]')).toHaveValue(path);
+  await expect(form.locator('[name="product_name"]')).toHaveValue(await cover.getAttribute('alt'));
   await expectCleanPage(page, testInfo);
 });

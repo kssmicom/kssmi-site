@@ -29,9 +29,8 @@ interface Props {
 const { lang = 'en', activeTopic = null, activeSubtopic = null } = Astro.props;
 const isRTL = lang === 'ar';
 const currentPath = lang === 'en' ? '' : `${lang}/`;
-const t = await getTranslations(lang);
+const [t, allPosts] = await Promise.all([getTranslations(lang), getBlogPosts(lang)]);
 const ui = getBlogUi(lang);
-const allPosts = await getBlogPosts(lang);
 const topicTree = buildBlogTopicTree(lang, allPosts);
 
 const visiblePosts = allPosts.filter((post) => {
@@ -175,7 +174,10 @@ if (activeSubtopicObj) {
             </div>
           </div>
 
-          <!-- Blog Card Grid -->
+          {/* Layout preloads the first cover. Match xl:grid-cols-3 for the remaining first-row covers. */}
+          {visiblePosts.slice(1, 3).map(({ cover }) => cover && (
+            <link rel="preload" as="image" media="(min-width: 80rem)" href={cover} />
+          ))}
           <div data-blog-card-grid class="grid grid-cols-2 xl:grid-cols-3 gap-x-4 gap-y-6 xl:gap-x-6 xl:gap-y-10">
             {visiblePosts.map((post, index) => {
               const tObj = topicMap.get(post.blogTopic);
@@ -245,9 +247,3 @@ if (activeSubtopicObj) {
   document.addEventListener('astro:page-load', initBlogCardSearch);
   initBlogCardSearch();
 </script>
-
-<style>
-  .blog-search-clear[hidden] {
-    display: none;
-  }
-</style>

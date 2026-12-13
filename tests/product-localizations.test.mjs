@@ -32,7 +32,7 @@ function writeFile(filePath, content, { bom = false } = {}) {
 const SAMPLE_LOCALE_TEXT = {
   en: {
     title: 'Custom Titanium Optical Frame',
-    seoTitle: 'KTO-001 Custom Titanium Frame | Kssmi',
+    seoTitle: 'KS-6171 Custom Titanium Frame | Kssmi',
     seoDesc: 'Custom titanium eyewear frame engineered for B2B private label collections.',
     seoKeywords: 'titanium optical frame, custom eyewear factory',
     categories: 'Optical Frames, Titanium Frames',
@@ -79,7 +79,7 @@ function makeProductMd(slug, lang, overrides = {}) {
   const fm = {
     title,
     slug: overrides.slug ?? slug,
-    itemNo: overrides.itemNo ?? 'KTO-001',
+    itemNo: overrides.itemNo ?? 'KS-6171',
     date: overrides.date ?? '2026-05-01',
     colors: overrides.colors ?? 'Black',
     materials: overrides.materials ?? (isEn ? 'Beta Titanium' : `${locInfo.prefix} Material`),
@@ -236,12 +236,12 @@ test('collectKeyPaths addresses object keys inside arrays by position and skips 
 
 test('valid single SKU and --all catalog pass with localized categories, Latin short coincidences, Spanish "todo", and report JSON', () => {
   const { base, productsDir } = createProductsRoot();
-  seedSku(productsDir, 'kto-001-frame');
-  seedSku(productsDir, 'kto-002-frame');
+  seedSku(productsDir, 'ks-6171-frame');
+  seedSku(productsDir, 'ks-6271-frame');
 
   // Single SKU passes exit 0 (while Spanish "todo el día", Portuguese "todo o dia",
   // identical Latin colors: "Black", and localized `categories` are cleanly allowed)
-  const singleRes = runValidator(productsDir, ['kto-001-frame']);
+  const singleRes = runValidator(productsDir, ['ks-6171-frame']);
   assert.equal(singleRes.status, 0, singleRes.stderr + singleRes.stdout);
   assert.match(singleRes.stdout, /1 SKU\(s\) \(1\/1 complete across 17 languages\), 17 file\(s\), 0 hard errors/);
 
@@ -257,7 +257,7 @@ test('valid single SKU and --all catalog pass with localized categories, Latin s
 
 test('Finder metadata files do not block single-SKU or full-catalog validation and are left untouched', () => {
   const { productsDir } = createProductsRoot();
-  const slug = 'kto-finder';
+  const slug = 'ks-finder';
   seedSku(productsDir, slug);
   const metadata = Buffer.from('Finder directory display metadata');
   const paths = [path.join(productsDir, '.DS_Store'), path.join(productsDir, slug, '.DS_Store')];
@@ -278,10 +278,10 @@ test('Finder metadata files do not block single-SKU or full-catalog validation a
 
 test('Finder metadata exception does not hide other loose or hidden files', () => {
   const { productsDir } = createProductsRoot();
-  seedSku(productsDir, 'kto-unexpected');
+  seedSku(productsDir, 'ks-unexpected');
   for (const name of ['stray.md', '.keep', '.DS_Store.bak']) {
     writeFile(path.join(productsDir, name), 'not product content');
-    writeFile(path.join(productsDir, 'kto-unexpected', name), 'not product content');
+    writeFile(path.join(productsDir, 'ks-unexpected', name), 'not product content');
   }
   const result = runValidator(productsDir, ['--all']);
   assert.equal(result.status, 1);
@@ -293,8 +293,8 @@ test('Finder metadata exception does not hide other loose or hidden files', () =
 test('directories named .DS_Store are still validated rather than ignored', () => {
   for (const location of ['root', 'sku']) {
     const { productsDir } = createProductsRoot();
-    seedSku(productsDir, 'kto-directory');
-    fs.mkdirSync(path.join(productsDir, ...(location === 'sku' ? ['kto-directory'] : []), '.DS_Store'));
+    seedSku(productsDir, 'ks-directory');
+    fs.mkdirSync(path.join(productsDir, ...(location === 'sku' ? ['ks-directory'] : []), '.DS_Store'));
     const result = runValidator(productsDir, ['--all']);
     assert.equal(result.status, 1);
     assert.match(result.stderr, location === 'root' ? /MISSING_ENGLISH_BASELINE/ : /UNEXPECTED_FILE/);
@@ -304,10 +304,10 @@ test('directories named .DS_Store are still validated rather than ignored', () =
 test('symlinks named .DS_Store remain disallowed', { skip: process.platform === 'win32' }, () => {
   for (const location of ['root', 'sku']) {
     const { base, productsDir } = createProductsRoot();
-    seedSku(productsDir, 'kto-symlink');
+    seedSku(productsDir, 'ks-symlink');
     const target = path.join(base, 'metadata');
     writeFile(target, 'not a regular directory entry');
-    fs.symlinkSync(target, path.join(productsDir, ...(location === 'sku' ? ['kto-symlink'] : []), '.DS_Store'));
+    fs.symlinkSync(target, path.join(productsDir, ...(location === 'sku' ? ['ks-symlink'] : []), '.DS_Store'));
     const result = runValidator(productsDir, ['--all']);
     assert.equal(result.status, 1);
     assert.match(result.stderr, /SYMLINK_DISALLOWED/);
@@ -316,25 +316,25 @@ test('symlinks named .DS_Store remain disallowed', { skip: process.platform === 
 
 test('missing language file, unknown language file, and missing English baseline fail with exit 1', () => {
   const fxMissingLang = createProductsRoot();
-  seedSku(fxMissingLang.productsDir, 'kto-miss');
-  fs.unlinkSync(path.join(fxMissingLang.productsDir, 'kto-miss/kto-miss.tg.md'));
-  writeFile(path.join(fxMissingLang.productsDir, 'kto-miss/kto-miss.xx.md'), makeProductMd('kto-miss', 'en'));
-  const res1 = runValidator(fxMissingLang.productsDir, ['kto-miss']);
+  seedSku(fxMissingLang.productsDir, 'ks-miss');
+  fs.unlinkSync(path.join(fxMissingLang.productsDir, 'ks-miss/ks-miss.tg.md'));
+  writeFile(path.join(fxMissingLang.productsDir, 'ks-miss/ks-miss.xx.md'), makeProductMd('ks-miss', 'en'));
+  const res1 = runValidator(fxMissingLang.productsDir, ['ks-miss']);
   assert.equal(res1.status, 1);
   assert.match(res1.stderr, /MISSING_LANGUAGE_FILE/);
   assert.match(res1.stderr, /UNKNOWN_LANGUAGE_FILE/);
 
   const fxNoEn = createProductsRoot();
-  seedSku(fxNoEn.productsDir, 'kto-noen');
-  fs.unlinkSync(path.join(fxNoEn.productsDir, 'kto-noen/kto-noen.en.md'));
-  const res2 = runValidator(fxNoEn.productsDir, ['kto-noen']);
+  seedSku(fxNoEn.productsDir, 'ks-noen');
+  fs.unlinkSync(path.join(fxNoEn.productsDir, 'ks-noen/ks-noen.en.md'));
+  const res2 = runValidator(fxNoEn.productsDir, ['ks-noen']);
   assert.equal(res2.status, 1);
   assert.match(res2.stderr, /MISSING_ENGLISH_BASELINE/);
 });
 
 test('missing keys, translated top-level keys, and nested object key mismatches fail with MISSING_KEY / EXTRA_KEY', () => {
   const { productsDir } = createProductsRoot();
-  seedSku(productsDir, 'kto-keys', {
+  seedSku(productsDir, 'ks-keys', {
     en: { extraEntries: { specs: { bridge: '18mm', temple: '145mm' } } },
     ko: { omitKey: 'frameMaterial', extraEntries: { '안경테 소재': '티타늄', specs: { bridge: '18mm', temple: '145mm' } } },
     vi: { omitKey: 'hinge', extraEntries: { brace: 'Bản lề 2+1', specs: { bridge: '18mm', temple: '145mm' } } },
@@ -345,12 +345,12 @@ test('missing keys, translated top-level keys, and nested object key mismatches 
   for (const lang of LANGUAGES) {
     if (['en', 'ko', 'vi', 'de'].includes(lang)) continue;
     writeFile(
-      path.join(productsDir, `kto-keys/kto-keys.${lang}.md`),
-      makeProductMd('kto-keys', lang, { extraEntries: { specs: { bridge: '18mm', temple: '145mm' } } })
+      path.join(productsDir, `ks-keys/ks-keys.${lang}.md`),
+      makeProductMd('ks-keys', lang, { extraEntries: { specs: { bridge: '18mm', temple: '145mm' } } })
     );
   }
 
-  const res = runValidator(productsDir, ['kto-keys']);
+  const res = runValidator(productsDir, ['ks-keys']);
   assert.equal(res.status, 1);
   assert.match(res.stderr, /MISSING_KEY/);
   assert.match(res.stderr, /EXTRA_KEY/);
@@ -360,14 +360,14 @@ test('missing keys, translated top-level keys, and nested object key mismatches 
 
 test('values inside arrays of objects and localized string arrays pass; key order inside a mapping is not structure', () => {
   const { productsDir } = createProductsRoot();
-  seedSkuWithObjectArrays(productsDir, 'kto-arrays', {
+  seedSkuWithObjectArrays(productsDir, 'ks-arrays', {
     de: data => {
       data.reviewSpecs[0] = { value: data.reviewSpecs[0].value, label: data.reviewSpecs[0].label };
       return data;
     },
   });
 
-  const res = runValidator(productsDir, ['kto-arrays']);
+  const res = runValidator(productsDir, ['ks-arrays']);
   assert.equal(res.status, 0, res.stderr + res.stdout);
   assert.match(res.stdout, /0 hard errors/);
   assert.doesNotMatch(res.stdout + res.stderr, /MISSING_KEY|EXTRA_KEY/);
@@ -375,7 +375,7 @@ test('values inside arrays of objects and localized string arrays pass; key orde
 
 test('translated, missing and extra keys inside arrays fail at their exact position (nested objects and arrays included)', () => {
   const { productsDir } = createProductsRoot();
-  seedSkuWithObjectArrays(productsDir, 'kto-array-defects', {
+  seedSkuWithObjectArrays(productsDir, 'ks-array-defects', {
     // Translated key name in an array item
     de: data => {
       data.reviewSpecs[0] = { Etikett: 'MOQ', value: data.reviewSpecs[0].value };
@@ -413,7 +413,7 @@ test('translated, missing and extra keys inside arrays fail at their exact posit
     },
   });
 
-  const res = runValidator(productsDir, ['kto-array-defects']);
+  const res = runValidator(productsDir, ['ks-array-defects']);
   assert.equal(res.status, 1);
   assert.match(res.stderr, /\[ERROR MISSING_KEY\] 5/);
   assert.match(res.stderr, /\[ERROR EXTRA_KEY\] 5/);
@@ -436,12 +436,12 @@ test('translated, missing and extra keys inside arrays fail at their exact posit
 
 test('media arrays keep the exact-order check and never raise a key error', () => {
   const { productsDir } = createProductsRoot();
-  const image = n => `/media/products/kto-media-order/kto-media-order-${n}.webp`;
-  seedSku(productsDir, 'kto-media-order', {
+  const image = n => `/media/products/ks-media-order/ks-media-order-${n}.webp`;
+  seedSku(productsDir, 'ks-media-order', {
     ar: { gallery: [image(3), image(2)] },
   });
 
-  const res = runValidator(productsDir, ['kto-media-order']);
+  const res = runValidator(productsDir, ['ks-media-order']);
   assert.equal(res.status, 1);
   assert.match(res.stderr, /MEDIA_SEQUENCE_MISMATCH/);
   assert.doesNotMatch(res.stderr, /MISSING_KEY|EXTRA_KEY/);
@@ -449,18 +449,18 @@ test('media arrays keep the exact-order check and never raise a key error', () =
 
 test('machine field drift, media sequence mismatch, and derived cover ref fail with exit 1', () => {
   const { productsDir } = createProductsRoot();
-  seedSku(productsDir, 'kto-mach', {
+  seedSku(productsDir, 'ks-mach', {
     fr: { series: 'translated-optical-frames', itemNo: 'WRONG-999' },
     es: {
       gallery: [
-        '/media/products/kto-mach/kto-mach-3.webp',
-        '/media/products/kto-mach/kto-mach-2.webp',
+        '/media/products/ks-mach/ks-mach-3.webp',
+        '/media/products/ks-mach/ks-mach-2.webp',
       ],
     },
-    it: { cover: '/media/products/kto-mach/kto-mach-1-400.webp' },
+    it: { cover: '/media/products/ks-mach/ks-mach-1-400.webp' },
   });
 
-  const res = runValidator(productsDir, ['kto-mach']);
+  const res = runValidator(productsDir, ['ks-mach']);
   assert.equal(res.status, 1);
   assert.match(res.stderr, /MACHINE_FIELD_MISMATCH/);
   assert.match(res.stderr, /MEDIA_SEQUENCE_MISMATCH/);
@@ -469,7 +469,7 @@ test('machine field drift, media sequence mismatch, and derived cover ref fail w
 
 test('empty body, empty localized field, untranslated fields, missing script, literal \\n, and uppercase placeholders fail gate', () => {
   const fx = createProductsRoot();
-  seedSku(fx.productsDir, 'kto-trans', {
+  seedSku(fx.productsDir, 'ks-trans', {
     de: { body: '' },
     fr: { seoKeywords: '' },
     it: { title: SAMPLE_LOCALE_TEXT.en.title },
@@ -478,7 +478,7 @@ test('empty body, empty localized field, untranslated fields, missing script, li
     ja: { body: '## カスタムチタン\n\n\\n 改行リテラルを含みます TODO' },
   });
 
-  const res = runValidator(fx.productsDir, ['kto-trans']);
+  const res = runValidator(fx.productsDir, ['ks-trans']);
   assert.equal(res.status, 1);
   assert.match(res.stderr, /EMPTY_BODY/);
   assert.match(res.stderr, /EMPTY_LOCALIZED_FIELD/);
@@ -493,18 +493,18 @@ test('review advisories (numeric/unit drift, short body, heading/bullet drift, f
   const { base, productsDir } = createProductsRoot();
   seedSku(
     productsDir,
-    'kto-adv',
+    'ks-adv',
     {
       ja: { moq: '300 個/モデル (1色100個)' },
       de: { size: '52-18-145 & Individualisierung' },
       zh: { body: '钛金属光学镜架简短说明。' },
       es: { body: '## Enfoque Única\n\nTexto continuo sin encabezados secundarios ni lista de puntos para revisar.' },
     },
-    'kto-ADV'
+    'ks-ADV'
   );
 
   const reportOut = path.join(base, 'adv-report.json');
-  const res = runValidator(productsDir, ['kto-adv', '--report-out', reportOut]);
+  const res = runValidator(productsDir, ['ks-adv', '--report-out', reportOut]);
   assert.equal(res.status, 0, res.stderr + res.stdout);
 
   const report = JSON.parse(fs.readFileSync(reportOut, 'utf8'));
@@ -519,12 +519,12 @@ test('review advisories (numeric/unit drift, short body, heading/bullet drift, f
 
 test('fail-closed CLI usage errors, unknown SKU, UTF-8 BOM, malformed YAML, and missing dir exit 1', () => {
   const fx = createProductsRoot();
-  seedSku(fx.productsDir, 'kto-cli');
+  seedSku(fx.productsDir, 'ks-cli');
 
   // BOM and bad YAML
-  writeFile(path.join(fx.productsDir, 'kto-cli/kto-cli.de.md'), makeProductMd('kto-cli', 'de'), { bom: true });
-  writeFile(path.join(fx.productsDir, 'kto-cli/kto-cli.fr.md'), '---\ntitle: [broken\n---\n');
-  const badFilesRes = runValidator(fx.productsDir, ['kto-cli']);
+  writeFile(path.join(fx.productsDir, 'ks-cli/ks-cli.de.md'), makeProductMd('ks-cli', 'de'), { bom: true });
+  writeFile(path.join(fx.productsDir, 'ks-cli/ks-cli.fr.md'), '---\ntitle: [broken\n---\n');
+  const badFilesRes = runValidator(fx.productsDir, ['ks-cli']);
   assert.equal(badFilesRes.status, 1);
   assert.match(badFilesRes.stderr, /UTF8_BOM/);
   assert.match(badFilesRes.stderr, /CONTENT_PARSE_ERROR/);
@@ -532,7 +532,7 @@ test('fail-closed CLI usage errors, unknown SKU, UTF-8 BOM, malformed YAML, and 
   // Bare call without <slug> or --all rejected
   assert.equal(runValidator(fx.productsDir, []).status, 1);
   // Both <slug> and --all rejected
-  assert.equal(runValidator(fx.productsDir, ['kto-cli', '--all']).status, 1);
+  assert.equal(runValidator(fx.productsDir, ['ks-cli', '--all']).status, 1);
   // Unknown flag rejected
   assert.equal(runValidator(fx.productsDir, ['--all', '--bogus']).status, 1);
   // Unknown SKU rejected

@@ -111,6 +111,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.64.0",
+    "@types/node": "^24.19.5",
     "pagefind": "^1.4.0"
   }
 }

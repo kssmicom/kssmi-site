@@ -151,7 +151,7 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
   totalItems,
   startPosition: (currentPage - 1) * CUSTOMIZATION_PAGE_SIZE + 1,
   items: localizedItems.map((item) => ({
-    name: `${item.code} ${item.name}`,
+    name: `${item.code} ${item.title}`,
   })),
 }) : null;
 ---
@@ -359,6 +359,10 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
             </span>
           </div>
 
+          {/* Match xl:grid-cols-3 so the last first-row preview starts before layout. */}
+          {localizedItems[2] && (
+            <link rel="preload" as="image" media="(min-width: 80rem)" href={customizationCardSrc(localizedItems[2])} />
+          )}
           <!-- 3-Column Selectable Component Grid (mirrors /product/ grid density) -->
           <div class="grid grid-cols-2 xl:grid-cols-3 gap-x-4 gap-y-6 xl:gap-x-6 xl:gap-y-8">
             {localizedItems.map((item, idx) => {
@@ -426,7 +430,6 @@ const collectionSchema = !noindex ? buildCollectionPageSchema({
                       type="button"
                       data-spec-toggle
                       data-spec-code={item.code}
-                      data-spec-title={item.title}
                       aria-pressed="false"
                       class="w-full py-2 px-3 rounded-lg border border-stone-200 bg-[#faf8f4] text-[#5D4E37] text-[13px] font-Manrope font-bold tracking-wide flex items-center justify-center gap-1.5 hover:border-[#5D4E37] active:border-[#5D4E37] focus-visible:border-[#5D4E37] focus-within:border-[#5D4E37] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none cursor-pointer"
                     >

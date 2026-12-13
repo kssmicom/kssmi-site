@@ -20,7 +20,7 @@ export const GET: APIRoute = async ({ params }) => {
     const allProducts = await getCollection('products');
     allProducts
         .filter((product) => {
-            // IDs are like: yeto-lc001-metal-optical.en | yeto-lc001-metal-optical.ja
+            // IDs are like: ks-6170-metal-sunglasses.en | ks-6170-metal-sunglasses.ja
             // Use endsWith to robustly match the language suffix
             return product.id.endsWith(`.${lang}`);
         })

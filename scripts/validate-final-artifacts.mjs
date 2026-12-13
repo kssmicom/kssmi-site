@@ -7,6 +7,7 @@
  *
  * 用法：node scripts/validate-final-artifacts.mjs dist
  */
+import { rejectLegacyProduct } from './legacy-product-check.mjs';
 import { checkCatalogUrls } from './check-catalog-urls.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -115,9 +116,28 @@ let landmarkPages = 0;
 function verifyLandmarks(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const file = path.join(dir, entry.name);
+    rejectLegacyProduct(entry.name, file);
     if (entry.isDirectory()) { verifyLandmarks(file); continue; }
+    if (/\.(txt|xml|json|js|mjs|csv|webmanifest)$/i.test(entry.name)) {
+      rejectLegacyProduct(fs.readFileSync(file, 'utf8'), file);
+    }
     if (!entry.name.endsWith('.html')) continue;
     const html = fs.readFileSync(file, 'utf8');
+    rejectLegacyProduct(html, file);
+    for (const [, json] of html.matchAll(/<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+      try {
+        const schema = JSON.parse(json);
+        if (schema?.['@type'] !== 'CollectionPage') continue;
+        for (const item of schema.mainEntity?.itemListElement ?? []) {
+          if (!item.name?.trim() || /\b(?:undefined|null)\b/i.test(item.name)) {
+            fail(`${file} has an invalid collection item name: ${item.name}`);
+            break;
+          }
+        }
+      } catch (error) {
+        fail(`${file} has invalid JSON-LD: ${error.message}`);
+      }
+    }
     const page = 'https://kssmi.com/' + path.relative(dist, file).split(path.sep).join('/').replace(/index\.html$/, '');
     if (catalogUrls.has(page) && !html.includes('<link rel="canonical" href="' + page + '"'))
       fail('Product canonical mismatch: ' + page);

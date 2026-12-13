@@ -66,7 +66,7 @@ assert(
 // AJAX inquiry forms must therefore declare their real transport explicitly;
 // an omitted method defaults to GET in the DOM and silently drops attribution.
 const inquiryForm = read('src/components/InquiryForm.astro') + '\n' + read('public/js/inquiry-form.js');
-const inquiryFormLoader = read('src/components/InquiryFormLazy.astro');
+const inquiryFormLoader = read('src/components/InquiryFormLazy.astro') + '\n' + read('src/components/InquiryCampaignContext.astro');
 const notFoundPage = read('src/components/pages/NotFoundPage.astro');
 assert(
   /<form\s+id="inquiry-form"\s+method="post"\s+action="\/send-mail\.php"\s+data-astro-reload\b/.test(inquiryForm),

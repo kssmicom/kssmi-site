@@ -1,3 +1,4 @@
+import { port } from './site-origin.mjs';
 // Browser tests for the scripts moved out of inline <script> into
 // fingerprinted runtime assets (R-14): Header lifecycle, VJT Contact Core,
 // VJT capability proof, VJT tracker bootstrap, the inquiry form and the form
@@ -11,7 +12,7 @@
 import { expect, test } from '@playwright/test';
 
 const HOST = 'kssmi.localhost';
-const ORIGIN = `http://${HOST}:4321`;
+const ORIGIN = `http://${HOST}:${port}`;
 
 test.use({
   baseURL: ORIGIN,

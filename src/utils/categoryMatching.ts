@@ -60,3 +60,20 @@ export function isCategoryMatch(productCategory: string | string[] | undefined, 
     // Intersection Match: Every fragment of the target URL must exist somewhere in the product tags
     return targetFragments.every(f => combinedCats.includes(f));
 }
+
+/** Count identical series once per sidebar link, keeping the original matching rules. */
+export function createCategoryCounter(series: (string | string[])[]) {
+    const frequencies = new Map<string | string[], number>();
+    for (const value of series) {
+        frequencies.set(value, (frequencies.get(value) ?? 0) + 1);
+    }
+
+    return (href: string): number => {
+        const slug = href.split('/').pop() || '';
+        let count = 0;
+        for (const [value, frequency] of frequencies) {
+            if (isCategoryMatch(value, slug)) count += frequency;
+        }
+        return count;
+    };
+}

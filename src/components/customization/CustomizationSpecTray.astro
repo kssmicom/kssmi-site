@@ -119,10 +119,10 @@ const catalogSpecMap = buildLocalizedCatalogSpecMap(CUSTOMIZATION_GROUPS, cl);
 
   const readSpecs = (): SelectedSpec[] => {
     try {
-      const catalogMap = readCatalogMap();
-      if (!catalogMap) return [];
       const raw = sessionStorage.getItem(SPEC_STORAGE_KEY);
       if (!raw) return [];
+      const catalogMap = readCatalogMap();
+      if (!catalogMap) return [];
       const { specs, sanitized } = validateStoredSpecs(raw, catalogMap);
       if (sanitized) writeSpecs(specs);
       return specs;
@@ -145,7 +145,8 @@ const catalogSpecMap = buildLocalizedCatalogSpecMap(CUSTOMIZATION_GROUPS, cl);
     document.querySelectorAll<HTMLButtonElement>('[data-spec-toggle]').forEach((btn) => {
       const code = (btn.dataset.specCode || '').trim().toUpperCase();
       const active = codeSet.has(code);
-      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if (btn.getAttribute('aria-pressed') === String(active)) return;
+      btn.setAttribute('aria-pressed', String(active));
       btn.classList.toggle('bg-[#5D4E37]', active);
       btn.classList.toggle('text-white', active);
       btn.classList.toggle('border-[#5D4E37]', active);

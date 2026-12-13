@@ -18,11 +18,10 @@ interface Props {
 
 const { currentProductId, lang = 'en', limit = 4 } = Astro.props;
 const isRTL = lang === 'ar';
-const t = await getTranslations(lang);
+const [t, allProducts] = await Promise.all([getTranslations(lang), getCollection('products')]);
 const pt = (t as any).product || {};
 const currentPath = lang === 'en' ? '' : `${lang}/`;
 
-const allProducts = await getCollection('products');
 const currentProduct = allProducts.find(p => p.id === currentProductId);
 
 if (!currentProduct) return null;
@@ -77,26 +76,23 @@ const candidateProducts = allProducts
   })
   .map(p => {
     const tags = seriesTags(p.data.series);
+    // Only score products eligible for the same type and material rotation.
     const tagSet = new Set(tags);
-    const types = new Set(tags.filter(tag => PRODUCT_TYPE_TAGS.has(tag)));
-    const positioning = new Set(tags.filter(tag => POSITIONING_TAGS.has(tag)));
-    const specificSeries = new Set(tags.filter(tag =>
-      !PRODUCT_TYPE_TAGS.has(tag) && !POSITIONING_TAGS.has(tag)
-    ));
-    const materials = materialFamilies(tags);
-    const materialText = String(p.data.materials || '').trim().toLowerCase();
-    const sameProductType = currentTypes.size === 0 || matchingCount(currentTypes, types) > 0;
-    const sameMaterialFamily = currentMaterials.size === 0 || matchingCount(currentMaterials, materials) > 0;
+    const typeMatches = matchingCount(currentTypes, tagSet);
+    if (currentTypes.size && !typeMatches) return null;
+    const materialMatches = matchingCount(currentMaterials, materialFamilies(tags));
+    if (currentMaterials.size && !materialMatches) return null;
 
+    const materialText = String(p.data.materials || '').trim().toLowerCase();
     // Product type is the strongest signal. Material and specific series then
     // refine the result; positioning is deliberately only a small tie-breaker.
     const score =
-      matchingCount(currentTypes, types) * 1000 +
-      matchingCount(currentMaterials, materials) * 300 +
+      typeMatches * 1000 +
+      materialMatches * 300 +
       ([...tagSet].sort().join('|') === currentSeriesSignature ? 200 : 0) +
-      matchingCount(currentSpecificSeries, specificSeries) * 80 +
+      matchingCount(currentSpecificSeries, tagSet) * 80 +
       (currentMaterialText && materialText === currentMaterialText ? 40 : 0) +
-      matchingCount(currentPositioning, positioning) * 20;
+      matchingCount(currentPositioning, tagSet) * 20;
 
     const itemNo = p.data.itemNo || '';
     const title = p.data.title;
@@ -113,13 +109,9 @@ const candidateProducts = allProducts
       tags,
       date: p.data.date,
       score,
-      sameProductType,
-      sameMaterialFamily,
     };
   })
-  // Keep client-side rotation within the same product type and material
-  // family. The prior scoring only made these products rank first.
-  .filter(p => p.sameProductType && p.sameMaterialFamily)
+  .filter(p => p !== null)
   .sort((a, b) =>
     b.score - a.score ||
     compareProductOrder({ ...a, id: a.itemNo || a.slug }, { ...b, id: b.itemNo || b.slug }) ||
