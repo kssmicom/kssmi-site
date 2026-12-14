@@ -20,7 +20,7 @@ import PartnerBenefits from './S06_PartnerBenefits.astro';
 import OrderProduction from './S07_OrderProduction.astro';
 import InquirySection from './S08_InquirySection.astro';
 import RelatedProducts from './S09_RelatedProducts.astro';
-import { samplePricing } from '../../config/samplePricing';
+import { buildSampleOffer } from '../../config/productSchema';
 
 interface Props {
   product: CollectionEntry<'products'>;
@@ -250,20 +250,7 @@ if (type === 'product' && product) {
     "manufacturer": {
       "@id": `${siteUrl}/#organization`
     },
-    "offers": {
-      "@type": "Offer",
-      "@id": `${canonicalUrl}#ready-stock-sample-offer`,
-      "url": canonicalUrl,
-      "name": pt.samplePricing.readyStock,
-      "price": samplePricing.readyStock,
-      "priceCurrency": samplePricing.currency,
-      "availability": "https://schema.org/InStock",
-      "itemCondition": "https://schema.org/NewCondition",
-      "description": pt.samplePricing.readyStockDescription,
-      "seller": {
-        "@id": `${siteUrl}/#organization`
-      }
-    },
+    "offers": buildSampleOffer(lang, siteUrl, canonicalUrl, pt.samplePricing),
     "material": materials || undefined,
     "color": colors || undefined,
     "category": cats.length > 0 ? cats[0] : undefined,

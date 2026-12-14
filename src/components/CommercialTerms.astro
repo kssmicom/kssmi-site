@@ -1,0 +1,23 @@
+---
+import { commercialPolicy } from '../config/commercialPolicy';
+import { warrantyPolicy } from '../config/warrantyPolicy';
+import { shippingPolicy } from '../config/shippingPolicy';
+
+interface Props { lang: string }
+const { lang } = Astro.props;
+const policy = commercialPolicy(lang);
+const faq = lang === 'en' ? '/faq/' : `/${lang}/faq/`;
+---
+<dl data-commercial-terms class="mt-6 grid gap-5 border-t border-white/10 pt-5 text-start text-sm leading-relaxed text-stone-200 md:grid-cols-2">
+  {[
+    { label: policy.warrantyLabel, slug: warrantyPolicy.faq, lines: [policy.warranty, policy.returns] },
+    { label: policy.deliveryLabel, slug: shippingPolicy.faq, lines: [policy.delivery] },
+  ].map(({ label, slug, lines }) => (
+    <div>
+      <dt class="font-semibold text-[#E8C98F]">
+        <a class="underline underline-offset-4" href={faq + slug + '/'}>{label}</a>
+      </dt>
+      {lines.map(line => <dd class="mt-2">{line}</dd>)}
+    </div>
+  ))}
+</dl>

@@ -8,6 +8,7 @@
  * 用法：node scripts/validate-final-artifacts.mjs dist
  */
 import { rejectLegacyProduct } from './legacy-product-check.mjs';
+import { checkCommercialPolicy } from './check-commercial-policy.mjs';
 import { checkCatalogUrls } from './check-catalog-urls.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -124,9 +125,11 @@ function verifyLandmarks(dir) {
     if (!entry.name.endsWith('.html')) continue;
     const html = fs.readFileSync(file, 'utf8');
     rejectLegacyProduct(html, file);
+    let product;
     for (const [, json] of html.matchAll(/<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
       try {
         const schema = JSON.parse(json);
+        if (schema?.['@type'] === 'Product') product = schema;
         if (schema?.['@type'] !== 'CollectionPage') continue;
         for (const item of schema.mainEntity?.itemListElement ?? []) {
           if (!item.name?.trim() || /\b(?:undefined|null)\b/i.test(item.name)) {
@@ -139,6 +142,7 @@ function verifyLandmarks(dir) {
       }
     }
     const page = 'https://kssmi.com/' + path.relative(dist, file).split(path.sep).join('/').replace(/index\.html$/, '');
+    if (catalogUrls.has(page)) checkCommercialPolicy(page, html, product);
     if (catalogUrls.has(page) && !html.includes('<link rel="canonical" href="' + page + '"'))
       fail('Product canonical mismatch: ' + page);
     for (const [, href] of html.matchAll(/<a\b[^>]*?\shref=["'](?:https:\/\/kssmi\.com)?(\/(?:[a-z]{2}\/)?product\/ks-[^"'?#]+)["'?#]/gi)) {

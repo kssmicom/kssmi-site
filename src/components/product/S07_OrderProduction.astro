@@ -1,4 +1,5 @@
 ---
+import CommercialTerms from '../CommercialTerms.astro';
 import { samplePricing } from '../../config/samplePricing';
 import { formatDayRange, formatUsd, orderProduction } from '../../config/orderProduction';
 import { orderProductionCopy, orderProductionCta } from '../../content/orderProductionCopy';
@@ -206,6 +207,7 @@ const customProjectLabel = itemNo
               </div>
             </div>
           </div>
+          <CommercialTerms lang={lang} />
         </div>
 
         <div class="border-t border-white/10 bg-white/[0.025] px-6 py-8 lg:px-9 lg:py-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6 text-start">

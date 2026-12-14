@@ -9,6 +9,8 @@
  * Sidebar topics/subtopics with >= 1 article link to `/faq/<topic>/` and `/faq/<topic>/<subtopic>/`;
  * empty topics/subtopics render without links so zero 404s or empty listing pages are shipped.
  */
+import { commercialPolicy } from '../../config/commercialPolicy';
+import { warrantyPolicy } from '../../config/warrantyPolicy';
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { readdirSync } from 'node:fs';
 import path from 'node:path';
@@ -144,6 +146,14 @@ export async function getFaqArticles(lang: string): Promise<FaqArticle[]> {
     if (lang !== 'en' && !langMap.has(lang)) continue;
     const picked = langMap.get(lang) ?? enEntry;
     const data = picked.data;
+    let items = (data.items as FaqItem[]) || [];
+    // Use the same copy for the visible answer, FAQ JSON-LD and product offers.
+    if (slug === warrantyPolicy.faq && items.length) {
+      const policy = commercialPolicy(lang);
+      const first = items[0];
+      const answer = [policy.warranty, policy.returns, policy.arrival, first.answer].join('\n\n');
+      items = [{ ...first, answer }, ...items.slice(1)];
+    }
     articles.push({
       slug,
       lang: (data.lang as string) || lang,
@@ -157,7 +167,7 @@ export async function getFaqArticles(lang: string): Promise<FaqArticle[]> {
       seoKeywords: (data.seoKeywords as string | undefined) ?? (enEntry.data.seoKeywords as string | undefined),
       heading: (data.heading as string) || slug,
       subtitle: data.subtitle as string | undefined,
-      items: (data.items as FaqItem[]) || [],
+      items,
       translationLangs: faqArticleTranslationLangs(slug),
     });
   }
