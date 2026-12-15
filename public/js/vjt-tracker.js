@@ -11,6 +11,7 @@
   var HEARTBEAT_MS = 45000;
   var CAPABILITY_LOW_WATER = 3;
   var MAX_CAPABILITY_POOL = 32;
+  var MAX_SESSION_PAGEVIEWS = 24;
   var hiddenNames = [
     'vjt_visitor_id',
     'vjt_session_id',
@@ -348,6 +349,7 @@
         referrer         : attributedReferrer,
         originalReferrer : attributedReferrer,
         stepOrder        : 0,
+        pageviewBudgetReached: false,
         lastActivity     : now,
         utmSource        : utm['utm_source']   || (inheritCampaign ? previous.utmSource   || '' : ''),
         utmMedium        : utm['utm_medium']   || (inheritCampaign ? previous.utmMedium   || '' : ''),
@@ -628,6 +630,18 @@
       payload.session_id === serverIdentity.sessionId);
   }
 
+  function canTrackPageview(pageview, session) {
+    if (!pageview || !session || session.pageviewBudgetReached) return false;
+    return (Number(pageview.step_order) || 0) <= MAX_SESSION_PAGEVIEWS;
+  }
+
+  function markPageviewBudgetReached(sessionId) {
+    var current = readScoped(SESSION_KEY);
+    if (!current || (sessionId && current.id !== sessionId) || current.pageviewBudgetReached) return;
+    current.pageviewBudgetReached = true;
+    saveSession(current);
+  }
+
   function sendPageviewWithToken(url, payload, token, useBeacon) {
     if (!cycleIsCurrent() || !payloadMatchesServerIdentity(payload)) return false;
     var securedPayload = payloadWithCapability(payload, token);
@@ -644,6 +658,20 @@
       keepalive   : !!useBeacon,
       headers     : { 'Content-Type': 'application/json' },
       body        : JSON.stringify(securedPayload)
+    }).then(function (response) {
+      if (response && response.status === 429) {
+        markPageviewBudgetReached(payload.session_id);
+        return response;
+      }
+      if (response && response.ok) {
+        return response.clone().json().then(function (body) {
+          if (body && body.skipped === 'session_budget') {
+            markPageviewBudgetReached(payload.session_id);
+          }
+          return response;
+        }).catch(function () { return response; });
+      }
+      return response;
     }).catch(function () { return null; });
   }
 
@@ -873,7 +901,8 @@
   }
 
   function startTracking(pageview, session) {
-    post(cfg.routes.pageview, {
+    if (!canTrackPageview(pageview, session)) return false;
+    return post(cfg.routes.pageview, {
       visitor_id        : pageview.visitor_id,
       session_id        : pageview.session_id,
       url               : pageview.url,
@@ -967,14 +996,16 @@
     writePath(path);
 
     if (!flushed || reason === 'beforeunload' || reason === 'pagehide' || reason === 'spa-navigate') {
-      post(cfg.routes.pageview, Object.assign({}, pageview, { product_cards: cardSignals }), true);
+      if (canTrackPageview(pageview, readScoped(SESSION_KEY))) {
+        post(cfg.routes.pageview, Object.assign({}, pageview, { product_cards: cardSignals }), true);
+      }
     }
     flushed = true;
   }
 
   function sendHeartbeat() {
     var pageview = readScoped(PAGE_KEY);
-    if (!pageview || document.visibilityState !== 'visible' || !lastActivityAtMs || (Date.now() - lastActivityAtMs) > ACTIVE_WINDOW_MS) return;
+    if (!pageview || !canTrackPageview(pageview, readScoped(SESSION_KEY)) || document.visibilityState !== 'visible' || !lastActivityAtMs || (Date.now() - lastActivityAtMs) > ACTIVE_WINDOW_MS) return;
     maxScrollDepth = Math.max(maxScrollDepth, calcScrollDepth());
     updateActivityMetrics(pageview, Date.now(), true);
     writeScoped(PAGE_KEY, pageview);
@@ -1289,8 +1320,12 @@
     }
 
     session = getSession(_deviceInfo);
-    observeCards();
-    startTracking(pageview, session);
+    if (canTrackPageview(pageview, session)) {
+      observeCards();
+      startTracking(pageview, session);
+    } else {
+      stopCards();
+    }
     return true;
   }
 

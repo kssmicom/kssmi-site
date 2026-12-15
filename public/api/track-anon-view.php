@@ -96,7 +96,12 @@ if (vjt_is_bot($ua)) {
 // Lightweight init: ensures only the anonymous table + index + meta exist.
 // Unlike vjt_data_init(), it never triggers VJT schema migrations, JSON
 // migration, source backfill or cleanup from this public endpoint.
-vjt_anon_init();
-vjt_upsert_anon_view(vjt_anon_day(), $path);
+// Best-effort aggregate counter: never crash with a 500 on transient lock contention.
+try {
+    vjt_anon_init();
+    vjt_upsert_anon_view(vjt_anon_day(), $path);
+} catch (Throwable $e) {
+    error_log('VJT anon view error: ' . $e->getMessage());
+}
 
 http_response_code(204);

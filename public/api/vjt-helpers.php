@@ -248,10 +248,16 @@ function vjt_db() {
         $pdo = new PDO('sqlite:' . VJT_DB_PATH);
         $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
         $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
-        // WAL = concurrent reads while writing; far better than the old global flock()
-        $pdo->exec('PRAGMA journal_mode = WAL');
-        $pdo->exec('PRAGMA synchronous = NORMAL');
+        // Set busy_timeout before other PRAGMAs so even a contended open waits
+        // cleanly instead of failing immediately with SQLITE_BUSY.
         $pdo->exec('PRAGMA busy_timeout = 5000');
+        // WAL = concurrent reads while writing; check read-only first to avoid
+        // taking a write lock on every connection when WAL is already active.
+        $journalMode = strtolower((string)$pdo->query('PRAGMA journal_mode')->fetchColumn());
+        if ($journalMode !== 'wal') {
+            $pdo->exec('PRAGMA journal_mode = WAL');
+        }
+        $pdo->exec('PRAGMA synchronous = NORMAL');
         $pdo->exec('PRAGMA foreign_keys = OFF');
         // Analytics data and cached GSC access tokens must never be world-readable
         // or world-writable. The PHP worker that creates the DB remains its owner.
@@ -3183,9 +3189,16 @@ function vjt_anon_table_ddl() {
 // JSON migration, source backfill or cleanup on every anonymous page view.
 function vjt_anon_init() {
     $db = vjt_db();
-    $db->exec(vjt_anon_table_ddl());
-    $db->exec("CREATE INDEX IF NOT EXISTS idx_anon_day ON anon_views(day)");
-    $db->exec("CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT DEFAULT '')");
+    // Skip DDL once the anonymous counter objects exist; executing CREATE ... IF
+    // NOT EXISTS on every hit acquires unnecessary SQLite schema locks.
+    $existing = (int)$db->query(
+        "SELECT COUNT(*) FROM sqlite_master WHERE (type = 'table' AND name IN ('anon_views', 'meta')) OR (type = 'index' AND name = 'idx_anon_day')"
+    )->fetchColumn();
+    if ($existing < 3) {
+        $db->exec(vjt_anon_table_ddl());
+        $db->exec("CREATE INDEX IF NOT EXISTS idx_anon_day ON anon_views(day)");
+        $db->exec("CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT DEFAULT '')");
+    }
 }
 
 // Beijing (UTC+8) calendar day — same day boundary as the dashboard trends.

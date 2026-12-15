@@ -129,10 +129,25 @@ vjt_data_init();
 $browser = vjt_detect_browser($ua);
 $device  = vjt_detect_device($ua);
 $now     = date('Y-m-d H:i:s');
+$isLeave = !empty($data['leave_at']);
+$isHeartbeat = ($data['event_type'] ?? '') === 'heartbeat';
 
 try {
     $db = vjt_db();
     $db->beginTransaction();
+    // Preflight per-session pageview cap before consuming a capability or
+    // hitting trg_pageviews_session_budget. Leave/heartbeat updates only mutate
+    // existing rows and do not increase the session row count.
+    if (!$isLeave && !$isHeartbeat) {
+        $budgetStmt = $db->prepare('SELECT COUNT(*) FROM pageviews WHERE session_id = ?');
+        $budgetStmt->execute([$sessionId]);
+        if ((int)$budgetStmt->fetchColumn() >= VJT_SESSION_PAGEVIEW_MAX_ROWS) {
+            $db->rollBack();
+            http_response_code(200);
+            echo json_encode(['success' => true, 'skipped' => 'session_budget']);
+            exit;
+        }
+    }
     if (!kssmi_vjt_consume_capability($capability)) {
         $db->rollBack();
         http_response_code(409);
@@ -175,8 +190,6 @@ try {
     ]);
 
     // Handle leave event (update existing pageview) vs new pageview
-    $isLeave = !empty($data['leave_at']);
-    $isHeartbeat = ($data['event_type'] ?? '') === 'heartbeat';
     if ($isLeave || $isHeartbeat) {
         vjt_update_pageview_leave(
             $sessionId,
@@ -224,6 +237,11 @@ try {
 
 } catch (Throwable $e) {
     if (isset($db) && $db->inTransaction()) $db->rollBack();
+    if ($e instanceof PDOException && strpos($e->getMessage(), 'session pageview budget exceeded') !== false) {
+        http_response_code(200);
+        echo json_encode(['success' => true, 'skipped' => 'session_budget']);
+        exit;
+    }
     error_log('VJT pageview error: ' . $e->getMessage());
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Internal server error']);
