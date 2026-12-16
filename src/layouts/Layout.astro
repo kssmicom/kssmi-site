@@ -411,7 +411,7 @@ const websiteSchema = {
   height="0" width="0" class="hidden invisible"></iframe></noscript>
   {/* End Google Tag Manager (noscript) */}
   {/* Page Transition Loader */}
-  <div id="page-loader" class="fixed top-0 left-0 w-full h-[3px] bg-[#8B7355] z-[99999] origin-left scale-x-0 transition-transform duration-300 pointer-events-none"></div>
+  <div id="page-loader" class="fixed top-0 left-0 w-full h-[3.5px] z-[99999] origin-left pointer-events-none" aria-hidden="true"></div>
   <script is:inline>
     (() => {
     const lifecycleKey = '__kssmiClientRouterLifecycle';
@@ -422,6 +422,7 @@ const websiteSchema = {
 
     const controller = new AbortController();
     let resetTimer = 0;
+    let stallTimer = 0;
 
     function clearResetTimer() {
       if (!resetTimer) return;
@@ -429,38 +430,74 @@ const websiteSchema = {
       resetTimer = 0;
     }
 
+    function clearStallTimer() {
+      if (!stallTimer) return;
+      window.clearTimeout(stallTimer);
+      stallTimer = 0;
+    }
+
+    function resetLoader() {
+      clearResetTimer();
+      clearStallTimer();
+      const loader = document.getElementById('page-loader');
+      if (loader) {
+        loader.classList.remove('is-loading', 'is-finishing');
+        loader.style.removeProperty('transform');
+      }
+      document.body.style.cursor = 'default';
+    }
+
     // ClientRouter reuses the document's scripts. Re-inserting their preload
     // links on a return visit would request already executed assets again.
     document.addEventListener('astro:before-swap', ({ newDocument }) => {
       newDocument.querySelectorAll('link[data-initial-only]').forEach(link => link.remove());
     }, { signal: controller.signal });
-    document.addEventListener('astro:before-preparation', () => {
+    document.addEventListener('astro:before-preparation', (event) => {
       clearResetTimer();
+      clearStallTimer();
       const loader = document.getElementById('page-loader');
       if (loader) {
-        loader.style.transitionDuration = '3s';
-        loader.style.transform = 'scaleX(0.6)';
+        loader.classList.remove('is-loading', 'is-finishing');
+        loader.style.removeProperty('transform');
+        void loader.offsetWidth;
+        loader.classList.add('is-loading');
         document.body.style.cursor = 'wait';
+      }
+      const targetUrl = event && event.to ? String(event.to) : '';
+      if (targetUrl) {
+        stallTimer = window.setTimeout(() => {
+          stallTimer = 0;
+          resetLoader();
+          window.location.assign(targetUrl);
+        }, 15000);
       }
     }, { signal: controller.signal });
     document.addEventListener('astro:after-preparation', () => {
+      clearStallTimer();
       const loader = document.getElementById('page-loader');
       if (loader) {
-        loader.style.transitionDuration = '0.3s';
-        loader.style.transform = 'scaleX(1)';
+        const currentTransform = window.getComputedStyle(loader).transform;
+        loader.classList.remove('is-loading');
+        if (currentTransform && currentTransform !== 'none') {
+          loader.style.transform = currentTransform;
+        }
+        void loader.offsetWidth;
+        loader.style.removeProperty('transform');
+        loader.classList.add('is-finishing');
         document.body.style.cursor = 'default';
       }
     }, { signal: controller.signal });
     document.addEventListener('astro:page-load', () => {
+      clearStallTimer();
       const loader = document.getElementById('page-loader');
       if (loader) {
         clearResetTimer();
         resetTimer = window.setTimeout(() => {
           resetTimer = 0;
-          loader.style.transitionDuration = '0s';
-          loader.style.transform = 'scaleX(0)';
+          loader.classList.remove('is-loading', 'is-finishing');
+          loader.style.removeProperty('transform');
           document.body.style.cursor = 'default';
-        }, 300);
+        }, 420);
       }
 
       // Re-run URL cleanup after View Transitions
@@ -481,8 +518,7 @@ const websiteSchema = {
     window[lifecycleKey] = {
       destroy() {
         controller.abort();
-        clearResetTimer();
-        document.body.style.cursor = 'default';
+        resetLoader();
       },
     };
     })();
@@ -501,9 +537,45 @@ const websiteSchema = {
       overflow-x: hidden;
     }
 
-    /* Own compositing layer for the page loader (was an inline style) */
+    /* Own compositing layer and multi-stage progress bar for page transitions */
+    @keyframes pageLoaderProgress {
+      0% {
+        transform: scaleX(0.06) translateZ(0);
+        opacity: 1;
+      }
+      2.5% {
+        transform: scaleX(0.32) translateZ(0);
+        opacity: 1;
+      }
+      15% {
+        transform: scaleX(0.58) translateZ(0);
+        opacity: 1;
+      }
+      45% {
+        transform: scaleX(0.76) translateZ(0);
+        opacity: 1;
+      }
+      100% {
+        transform: scaleX(0.88) translateZ(0);
+        opacity: 1;
+      }
+    }
+
     #page-loader {
-      transform: translateZ(0);
+      background: linear-gradient(90deg, #5D4E37 0%, #C89B54 65%, #F3D08A 100%);
+      box-shadow: 0 0 10px rgba(200, 155, 84, 0.65);
+      transform: scaleX(0) translateZ(0);
+      opacity: 0;
+    }
+
+    #page-loader.is-loading {
+      animation: pageLoaderProgress 12s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    #page-loader.is-finishing {
+      transform: scaleX(1) translateZ(0);
+      opacity: 0;
+      transition: transform 200ms ease-out, opacity 220ms ease 180ms;
     }
 
     /* Default Latin Font */
