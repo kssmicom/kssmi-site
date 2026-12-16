@@ -8,6 +8,7 @@
  * 用法：node scripts/validate-final-artifacts.mjs dist
  */
 import { rejectLegacyProduct } from './legacy-product-check.mjs';
+import { checkProductColor } from './check-product-color.mjs';
 import { checkCommercialPolicy } from './check-commercial-policy.mjs';
 import { checkCatalogUrls } from './check-catalog-urls.mjs';
 import fs from 'node:fs';
@@ -142,7 +143,10 @@ function verifyLandmarks(dir) {
       }
     }
     const page = 'https://kssmi.com/' + path.relative(dist, file).split(path.sep).join('/').replace(/index\.html$/, '');
-    if (catalogUrls.has(page)) checkCommercialPolicy(page, html, product);
+    if (catalogUrls.has(page)) {
+      checkCommercialPolicy(page, html, product);
+      checkProductColor(page, html, product);
+    }
     if (catalogUrls.has(page) && !html.includes('<link rel="canonical" href="' + page + '"'))
       fail('Product canonical mismatch: ' + page);
     for (const [, href] of html.matchAll(/<a\b[^>]*?\shref=["'](?:https:\/\/kssmi\.com)?(\/(?:[a-z]{2}\/)?product\/ks-[^"'?#]+)["'?#]/gi)) {

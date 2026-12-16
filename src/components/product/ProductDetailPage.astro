@@ -20,6 +20,7 @@ import PartnerBenefits from './S06_PartnerBenefits.astro';
 import OrderProduction from './S07_OrderProduction.astro';
 import InquirySection from './S08_InquirySection.astro';
 import RelatedProducts from './S09_RelatedProducts.astro';
+import { productColor } from '../../config/productColor';
 import { buildSampleOffer } from '../../config/productSchema';
 
 interface Props {
@@ -192,6 +193,13 @@ if (type === 'product' && product) {
 
   // Generate schema specs
   const schemaSpecs: any[] = [];
+  const color = productColor(itemNo, colors);
+  if (colors && !color) {
+    schemaSpecs.push({
+      '@type': 'PropertyValue', propertyID: 'colorOptions',
+      name: pt.color || 'Colors', value: colors,
+    });
+  }
   if (itemNo) schemaSpecs.push({ "@type": "PropertyValue", "name": pt.itemNo || "Item Number", "value": itemNo });
   if (moq) schemaSpecs.push({ "@type": "PropertyValue", "name": pt.moq || "MOQ", "value": moq });
   if (serviceMode) schemaSpecs.push({ "@type": "PropertyValue", "name": pt.service || "Service Mode", "value": serviceMode });
@@ -252,7 +260,7 @@ if (type === 'product' && product) {
     },
     "offers": buildSampleOffer(lang, siteUrl, canonicalUrl, pt.samplePricing),
     "material": materials || undefined,
-    "color": colors || undefined,
+    color,
     "category": cats.length > 0 ? cats[0] : undefined,
     "additionalProperty": schemaSpecs.length > 0 ? schemaSpecs : undefined
   };

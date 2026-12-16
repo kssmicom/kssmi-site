@@ -62,7 +62,7 @@ const [customizationBefore, customizationAfter] = pt.customizationPositioning.sp
                   <div class="flex items-start gap-2.5 py-2 rounded-lg px-2 -mx-2 hover:bg-white/80 active:bg-white/80 focus-visible:bg-white/80 focus-within:bg-white/80 transition-[background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
                     <span class="w-1.5 h-1.5 rotate-45 bg-[#B45309] shrink-0 mt-1.5" aria-hidden="true"></span>
                     <span class="w-[38%] min-w-0 shrink-0 break-words text-sm text-[#52525B] sm:w-auto sm:min-w-[140px]">{pt.color}:</span>
-                    <span class="min-w-0 break-words text-sm font-medium text-[#18181B]">{colors}</span>
+                    <span data-product-colors class="min-w-0 break-words text-sm font-medium text-[#18181B]">{colors}</span>
                   </div>
                 )}
                 {materials && (
