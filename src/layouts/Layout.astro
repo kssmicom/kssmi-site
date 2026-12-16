@@ -290,16 +290,16 @@ const websiteSchema = {
   {/* View Transitions for SPA-like speed */}
   <ClientRouter />
 
-  {/* Speculative prerendering on hover/pointerdown for near-instant internal navigation */}
+  {/* Speculative HTML prefetch on hover/pointerdown; avoid prerendering full pages alongside ClientRouter */}
   <script type="speculationrules" set:html={JSON.stringify({
-    prerender: [{
+    prefetch: [{
       where: {
         and: [
           { href_matches: '/*' },
           { not: { href_matches: '/api/*' } },
           { not: { href_matches: '/inquiry-form/*' } },
           { not: { href_matches: '/*.php' } },
-          { not: { selector_matches: '[download], [data-astro-reload], [target=_blank]' } },
+          { not: { selector_matches: '[download], [data-astro-reload], [data-astro-prefetch], [target=_blank]' } },
         ],
       },
       eagerness: 'moderate',

@@ -1,6 +1,6 @@
 /**
  * Kssmi Eyewear Customization Component Catalog (Auto-generated from Kssmi media library).
- * Images live under /public/media/customization/<group>/<sub>/<file> with -900.webp card variants.
+ * Images live under /public/media/customization/<group>/<sub>/<file> with -600.webp card variants.
  */
 export interface CustomizationItem {
   code: string;
@@ -4643,7 +4643,7 @@ export function getCustomizationSubcategory(
 }
 
 export function customizationCardSrc(item: CustomizationItem): string {
-  return `/media/customization/${item.group}/${item.sub}/${item.file.replace(/\.webp$/i, '-900.webp')}`;
+  return `/media/customization/${item.group}/${item.sub}/${item.file.replace(/\.webp$/i, '-600.webp')}`;
 }
 
 export function customizationOriginalSrc(item: CustomizationItem): string {
