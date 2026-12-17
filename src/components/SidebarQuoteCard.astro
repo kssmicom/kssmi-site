@@ -9,15 +9,15 @@ interface Props {
 const { title, description, quoteHref, quoteLabel } = Astro.props;
 ---
 
-<div class="bg-[#F5F4F0] border border-stone-200/90 rounded-2xl p-6">
+<div class="bg-white border border-stone-200 shadow-xs rounded-2xl p-6">
   <p class="font-bold text-stone-900 mb-2">{title}</p>
-  <p class="text-sm text-stone-600 mb-5 leading-relaxed">
+  <p class="text-sm text-stone-800 mb-5 leading-relaxed">
     {description}
   </p>
   <div class="flex justify-end">
     <a
       href={quoteHref}
-      class="inline-flex items-center bg-[#4F4336] text-white px-4 py-2 rounded-lg text-sm font-semibold shadow-xs transition-[background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-[#3D3329] active:bg-[#3D3329] focus-visible:bg-[#3D3329] focus-within:bg-[#3D3329] hover:shadow-sm active:shadow-sm focus-visible:shadow-sm focus-within:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4F4336] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F5F4F0]"
+      class="inline-flex items-center bg-[#4F4336] text-white px-4 py-2 rounded-lg text-sm font-semibold shadow-xs transition-[background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none hover:bg-[#3D3329] active:bg-[#3D3329] focus-visible:bg-[#3D3329] focus-within:bg-[#3D3329] hover:shadow-sm active:shadow-sm focus-visible:shadow-sm focus-within:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4F4336] focus-visible:ring-offset-2 focus-visible:ring-offset-white"
     >
       <span>{quoteLabel}</span>
     </a>

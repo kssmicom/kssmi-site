@@ -84,7 +84,7 @@ breadcrumbItems.push({ label: article.heading, href: '#' });
                 class="flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-bold border bg-white text-[#5D4E37] border-stone-200 hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50 transition-colors"
               >
                 <span>{hub.ui.questionsTitle}</span>
-                <span class="text-[11px] text-stone-500">{allArticles.length}</span>
+                <span class="text-[11px] text-stone-700">{allArticles.length}</span>
               </a>
               {topicCards.filter((tc) => Boolean(tc.href)).map((tc) => {
                 const active = tc.key === article.faqTopic;
@@ -100,7 +100,7 @@ breadcrumbItems.push({ label: article.heading, href: '#' });
                     ]}
                   >
                     <span>{tc.title}</span>
-                    <span class:list={['text-[11px]', active ? 'text-white/80' : 'text-stone-500']}>
+                    <span class:list={['text-[11px]', active ? 'text-white/80' : 'text-stone-700']}>
                       {tc.count}
                     </span>
                   </a>
@@ -136,7 +136,7 @@ breadcrumbItems.push({ label: article.heading, href: '#' });
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
                   </svg>
                 </button>
-                <svg class="w-4 h-4 text-stone-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <svg class="w-4 h-4 text-stone-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                 </svg>
               </div>

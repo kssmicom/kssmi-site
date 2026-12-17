@@ -40,7 +40,7 @@ const materialVideos: Array<{ title: string; duration?: string; url: string; pos
             />
           </div>
         )}
-        <figcaption class="mt-3 text-[13px] leading-relaxed text-stone-600">
+        <figcaption class="mt-3 text-[13px] leading-relaxed text-stone-800">
           {d.imageCaption || 'Acetate finishing at the Kssmi factory, Longgang, Shenzhen.'}
         </figcaption>
       </figure>
@@ -60,8 +60,8 @@ const materialVideos: Array<{ title: string; duration?: string; url: string; pos
               {materials.map((material) => (
                 <tr class="align-top">
                   <th scope="row" class="w-[16%] px-5 py-5 font-semibold text-[#3B2F26]">{material.name}</th>
-                  <td class="w-[30%] px-5 py-5 leading-relaxed text-stone-600">{material.bestFor}</td>
-                  <td class="px-5 py-5 leading-relaxed text-stone-600">{material.detail}</td>
+                  <td class="w-[30%] px-5 py-5 leading-relaxed text-stone-800">{material.bestFor}</td>
+                  <td class="px-5 py-5 leading-relaxed text-stone-800">{material.detail}</td>
                 </tr>
               ))}
             </tbody>
@@ -73,7 +73,7 @@ const materialVideos: Array<{ title: string; duration?: string; url: string; pos
             <article class="rounded-2xl border border-stone-200 bg-[#FAF8F4] p-5 pe-12">
               <h3 class="text-base font-bold text-[#3B2F26]">{material.name}</h3>
               <p class="mt-2 text-sm font-medium leading-relaxed text-[#5D4E37]">{material.bestFor}</p>
-              <p class="mt-3 text-sm leading-relaxed text-stone-600">{material.detail}</p>
+              <p class="mt-3 text-sm leading-relaxed text-stone-800">{material.detail}</p>
             </article>
           ))}
         </div>
@@ -85,15 +85,15 @@ const materialVideos: Array<{ title: string; duration?: string; url: string; pos
         {(d.lensTitle || d.lensText) && (
           <div class="pe-12 md:pe-0">
             <h3 class="text-lg font-bold text-[#3B2F26]">{d.lensTitle}</h3>
-            <p class="mt-3 max-w-[60ch] text-sm leading-relaxed text-stone-600 md:text-base">{d.lensText}</p>
+            <p class="mt-3 max-w-[60ch] text-sm leading-relaxed text-stone-800 md:text-base">{d.lensText}</p>
           </div>
         )}
 
         {(d.brandingTitle || d.brandingText) && (
           <div class="pe-12 md:pe-0">
             <h3 class="text-lg font-bold text-[#3B2F26]">{d.brandingTitle}</h3>
-            <p class="mt-3 max-w-[60ch] text-sm leading-relaxed text-stone-600 md:text-base">{d.brandingText}</p>
-            {d.decorationNote && <p class="mt-3 max-w-[60ch] text-[13px] leading-relaxed text-stone-600">{d.decorationNote}</p>}
+            <p class="mt-3 max-w-[60ch] text-sm leading-relaxed text-stone-800 md:text-base">{d.brandingText}</p>
+            {d.decorationNote && <p class="mt-3 max-w-[60ch] text-[13px] leading-relaxed text-stone-800">{d.decorationNote}</p>}
           </div>
         )}
       </div>

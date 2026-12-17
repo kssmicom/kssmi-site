@@ -243,7 +243,7 @@ const searchKeywords = {
         <div class="inline-flex flex-col items-center justify-center w-20 h-20 rounded-full bg-white border border-stone-300 hover:border-[#8B7355] active:border-[#8B7355] focus-visible:border-[#8B7355] focus-within:border-[#8B7355] hover:shadow-lg active:shadow-lg focus-visible:shadow-lg focus-within:shadow-lg transition-all duration-700 ease-out mb-4 shadow-xs">
           <span class="text-sm font-bold text-[#503629] tracking-tight leading-none uppercase">{lang === 'zh' ? '可米' : 'KSSMI'}</span>
           <span class="h-[1px] w-4 bg-stone-400 mt-[2px]"></span>
-          <span class="text-[7px] font-bold uppercase tracking-[0.15em] text-stone-500 mt-[2px]">{eyewearText}</span>
+          <span class="text-[7px] font-bold uppercase tracking-[0.15em] text-stone-700 mt-[2px]">{eyewearText}</span>
         </div>
 
         <h1 class="text-[22px] md:text-[27px] font-bold text-[#5D4E37] mb-3 tracking-tight">
@@ -253,7 +253,7 @@ const searchKeywords = {
         <!-- Query display (updated by JS) -->
         <div id="search-info" class="hidden">
           <div class="inline-block relative">
-            <p class="text-lg text-stone-600 mb-2 font-light">
+            <p class="text-lg text-stone-800 mb-2 font-light">
               {(foundMatchesFor as any)[lang]} <span id="query-display" class="font-bold text-[#5D4E37] border-b-2 border-[#8B7355]/20"></span>
             </p>
           </div>
@@ -285,7 +285,7 @@ const searchKeywords = {
             >
 
             <!-- Clear Button (X icon) -->
-            <button type="button" id="search-clear" class="hidden px-2 text-stone-400 hover:text-stone-600 active:text-stone-600 focus-visible:text-stone-600 focus-within:text-stone-600 transition-colors" aria-label={t.nav.ariaClearSearch}>
+            <button type="button" id="search-clear" class="hidden px-2 text-stone-400 hover:text-stone-800 active:text-stone-800 focus-visible:text-stone-800 focus-within:text-stone-800 transition-colors" aria-label={t.nav.ariaClearSearch}>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
             </button>
 
@@ -306,7 +306,7 @@ const searchKeywords = {
           <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
           <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
         </svg>
-        <p class="mt-4 text-stone-600">{(searchText as any)[lang]}...</p>
+        <p class="mt-4 text-stone-800">{(searchText as any)[lang]}...</p>
       </div>
 
       <!-- Empty State -->
@@ -317,7 +317,7 @@ const searchKeywords = {
           </svg>
         </div>
         <h2 class="text-3xl font-bold text-[#5D4E37] mb-4">{(searchText as any)[lang]} {lang === 'zh' ? '可米' : 'Kssmi'}</h2>
-        <p class="text-base text-stone-600 mb-10 max-w-md mx-auto">{(searchPlaceholder as any)[lang]}</p>
+        <p class="text-base text-stone-800 mb-10 max-w-md mx-auto">{(searchPlaceholder as any)[lang]}</p>
 
         <!-- Suggestions -->
         <div class="mt-12 max-w-5xl mx-auto">
@@ -348,7 +348,7 @@ const searchKeywords = {
           </svg>
         </div>
         <h2 class="text-3xl font-bold text-[#5D4E37] mb-4">{(noResultsText as any)[lang]}</h2>
-        <p class="text-base text-stone-600 mb-10 max-w-md mx-auto" id="no-results-text">{(tryDifferentText as any)[lang]}</p>
+        <p class="text-base text-stone-800 mb-10 max-w-md mx-auto" id="no-results-text">{(tryDifferentText as any)[lang]}</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <a href={`/${lang === 'en' ? '' : lang + '/'}`} class="inline-flex items-center px-8 py-3 bg-[#5D4E37] text-white font-bold uppercase tracking-wider text-xs rounded-full hover:bg-[#4A3D2E] active:bg-[#4A3D2E] focus-visible:bg-[#4A3D2E] focus-within:bg-[#4A3D2E] transition-colors duration-300 shadow-lg">
             {t.nav?.home || 'Home'}
@@ -952,13 +952,13 @@ const searchKeywords = {
     // Desktop Page Numbers
     html += '<div class="hidden sm:flex items-center gap-1">';
     html += `<button data-page="1" class="${currentPage === 1 ? btnActiveClass : btnClass}"${currentAttr(1)}>1</button>`;
-    if (currentPage > 3) html += '<span class="px-2 text-gray-500">...</span>';
+    if (currentPage > 3) html += '<span class="px-2 text-gray-700">...</span>';
     for (let i = 2; i < totalPages; i++) {
       if (Math.abs(i - currentPage) <= 1) {
         html += `<button data-page="${i}" class="${i === currentPage ? btnActiveClass : btnClass}"${currentAttr(i)}>${i}</button>`;
       }
     }
-    if (currentPage < totalPages - 2) html += '<span class="px-2 text-gray-500">...</span>';
+    if (currentPage < totalPages - 2) html += '<span class="px-2 text-gray-700">...</span>';
     if (totalPages > 1) {
       html += `<button data-page="${totalPages}" class="${currentPage === totalPages ? btnActiveClass : btnClass}"${currentAttr(totalPages)}>${totalPages}</button>`;
     }
@@ -968,11 +968,11 @@ const searchKeywords = {
     html += '<div class="flex sm:hidden items-center gap-1 flex-nowrap">';
     if (currentPage > 1) {
       html += `<button data-page="1" class="${btnClass}">1</button>`;
-      if (currentPage > 3) html += '<span class="text-gray-500 text-xs px-0.5">...</span>';
+      if (currentPage > 3) html += '<span class="text-gray-700 text-xs px-0.5">...</span>';
     }
     html += `<span class="${btnActiveClass}" aria-current="page">${currentPage}</span>`;
     if (currentPage < totalPages) {
-      if (currentPage < totalPages - 2) html += '<span class="text-gray-500 text-xs px-0.5">...</span>';
+      if (currentPage < totalPages - 2) html += '<span class="text-gray-700 text-xs px-0.5">...</span>';
       html += `<button data-page="${totalPages}" class="${btnClass}">${totalPages}</button>`;
     }
     html += '</div>';

@@ -26,7 +26,7 @@ if (!d) throw new Error(`Missing contact visit data for ${lang}`);
           />
         </div>
         {d.imageCaption && (
-          <figcaption class="mt-3 text-[13px] leading-relaxed text-stone-600">{d.imageCaption}</figcaption>
+          <figcaption class="mt-3 text-[13px] leading-relaxed text-stone-800">{d.imageCaption}</figcaption>
         )}
       </figure>
 
@@ -42,7 +42,7 @@ if (!d) throw new Error(`Missing contact visit data for ${lang}`);
           <p class="text-[13px] font-medium text-[#6B5340]">{d.addressLabel}</p>
           <p class="mt-3 text-base font-medium leading-relaxed text-[#3B2F26]">{d.address}</p>
           {d.addressZh && (
-            <p class="mt-2 text-[13px] leading-relaxed text-stone-600" lang="zh-CN">{d.addressZh}</p>
+            <p class="mt-2 text-[13px] leading-relaxed text-stone-800" lang="zh-CN">{d.addressZh}</p>
           )}
           <a
             href={d.mapUrl}
@@ -69,7 +69,7 @@ if (!d) throw new Error(`Missing contact visit data for ${lang}`);
           </a>
         </div>
 
-        <p class="mt-5 pe-12 text-sm leading-relaxed text-stone-600 md:pe-0">{d.note}</p>
+        <p class="mt-5 pe-12 text-sm leading-relaxed text-stone-800 md:pe-0">{d.note}</p>
       </div>
     </div>
   </div>

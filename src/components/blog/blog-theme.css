@@ -4,13 +4,13 @@
  */
 .blog-page {
   --blog-ink: #1c1917;
-  --blog-body: #44403c;
-  --blog-muted: #78716c;
+  --blog-body: #292524;
+  --blog-muted: #44403c;
   --blog-line: #e7e5e4;
   --blog-line-soft: #f5f5f4;
   --blog-accent: #8B7355;
   --blog-accent-strong: #5D4E37;
-  --blog-accent-soft: #faf8f5;
+  --blog-accent-soft: #f5f5f4;
   color: var(--blog-ink);
 }
 

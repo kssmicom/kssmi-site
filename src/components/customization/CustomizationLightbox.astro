@@ -1,7 +1,7 @@
 ---
 /**
- * Customization Lightbox — CSP-safe original-image viewer with 2.5× hover/touch magnifying loupe.
- * Mirrors Yeetian's smooth circular loupe UX while using zero inline style="" attributes
+ * Customization Lightbox — CSP-safe original-image viewer with 1.5× hover/touch magnifying loupe.
+ * Mirrors smooth circular loupe UX while using zero inline style="" attributes
  * (passes validate-no-inline-style.mjs and static CSP hashes).
  * ClientRouter-safe: bundled once and uses document event delegation.
  */
@@ -22,7 +22,7 @@ const isRTL = lang === 'ar';
   aria-label={cl.ui.lightboxAria}
   class="custom-lightbox m-auto p-0 rounded-2xl bg-white text-stone-900 shadow-2xl max-w-[min(94vw,920px)] max-h-[94dvh] w-fit overflow-hidden border border-stone-200"
 >
-  <div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-stone-200 bg-[#FCFAF8]">
+  <div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-stone-200 bg-white">
     <div class="min-w-0 flex items-center gap-2.5">
       <span data-lb-code class="px-2 py-0.5 rounded-xs bg-[#5D4E37] text-white text-xs font-mono font-bold tracking-wider shrink-0"></span>
       <span data-lb-title class="text-sm font-bold text-stone-900 truncate"></span>
@@ -47,15 +47,15 @@ const isRTL = lang === 'ar';
     role="region"
     tabindex="0"
     aria-label={cl.ui.magnifierStageAria}
-    class="custom-lightbox__stage relative bg-stone-100 select-none"
+    class="custom-lightbox__stage relative bg-white select-none"
   >
     <img data-lb-img alt="" draggable="false" class="custom-lightbox__img" />
     <div data-lb-loupe aria-hidden="true" hidden class="custom-lightbox__loupe"></div>
   </div>
 
-  <div class="px-5 py-3 border-t border-stone-200 bg-white flex flex-wrap items-center justify-between gap-3 text-xs text-stone-600">
+  <div class="px-5 py-3 border-t border-stone-200 bg-white flex flex-wrap items-center justify-between gap-3 text-xs text-stone-800">
     <span data-lb-note></span>
-    <span class="font-mono text-[11px] text-stone-500 shrink-0">{cl.ui.magnifierHint}</span>
+    <span class="font-mono text-[11px] text-stone-700 shrink-0">{cl.ui.magnifierHint}</span>
   </div>
 </dialog>
 
@@ -95,7 +95,7 @@ const isRTL = lang === 'ar';
   .custom-lightbox__loupe {
     position: absolute;
     pointer-events: none;
-    border: 3px solid #ffffff;
+    border: 2px solid #ffffff;
     border-radius: 50%;
     box-shadow: 0 0 0 1px #5d4e37, 0 6px 22px rgb(0 0 0 / 0.28);
     background-color: #ffffff;
@@ -133,10 +133,10 @@ const isRTL = lang === 'ar';
       return;
     }
 
-    const diameter = Math.min(240, stage.clientWidth * 0.6);
+    const diameter = Math.min(150, Math.round(stage.clientWidth * 0.36));
     const radius = diameter / 2;
-    const border = 3;
-    const zoom = 2.5;
+    const border = 2;
+    const zoom = 1.35;
 
     const left = Math.max(0, Math.min(clientX - stageBounds.left - radius, stage.clientWidth - diameter));
     const top = Math.max(0, Math.min(clientY - stageBounds.top - radius, stage.clientHeight - diameter));

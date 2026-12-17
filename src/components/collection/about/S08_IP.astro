@@ -49,7 +49,7 @@ const icons = [
         )}
 
         {d.legalNote && (
-          <p class="mt-6 rounded-xl border border-[#C9A66B]/30 bg-[#faf8f4] p-4 pe-12 text-[13px] leading-relaxed text-stone-600 lg:pe-4">
+          <p class="mt-6 rounded-xl border border-[#C9A66B]/30 bg-[#faf8f4] p-4 pe-12 text-[13px] leading-relaxed text-stone-800 lg:pe-4">
             {d.legalNote}
           </p>
         )}
@@ -57,7 +57,7 @@ const icons = [
         {d.resourceUrl && (
           <div class="mt-4 rounded-xl border border-stone-200/90 bg-[#faf8f4] p-5 pe-12 lg:pe-5">
             <h3 class="text-sm font-bold leading-snug text-[#3B2F26]">{d.resourceTitle}</h3>
-            <p class="mt-2 text-[13px] leading-relaxed text-stone-600">{d.resourceText}</p>
+            <p class="mt-2 text-[13px] leading-relaxed text-stone-800">{d.resourceText}</p>
             <a
               href={d.resourceUrl}
               target="_blank"
@@ -82,14 +82,14 @@ const icons = [
               </svg>
             </span>
             <h3 class="mt-5 text-base font-bold leading-snug text-[#3B2F26]">{card.title}</h3>
-            <p class="mt-3 text-sm leading-relaxed text-stone-600">{card.description}</p>
+            <p class="mt-3 text-sm leading-relaxed text-stone-800">{card.description}</p>
           </div>
         ))}
       </div>
     </div>
 
     {d.closing && (
-      <p class="mt-10 max-w-4xl pe-12 text-sm leading-relaxed text-stone-600 md:pe-0 md:text-base">
+      <p class="mt-10 max-w-4xl pe-12 text-sm leading-relaxed text-stone-800 md:pe-0 md:text-base">
         {d.closing}
       </p>
     )}

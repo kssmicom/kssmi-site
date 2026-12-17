@@ -121,7 +121,7 @@ const placeholders: Record<string, string> = {
         if (query.trim() && !productsLoaded) {
           // Still loading products — show loading indicator
           if (searchResults) {
-            searchResults.innerHTML = '<div class="p-4 text-gray-500 text-center">Loading...</div>';
+            searchResults.innerHTML = '<div class="p-4 text-gray-700 text-center">Loading...</div>';
             searchResults.classList.remove('hidden');
           }
         } else {
@@ -161,7 +161,7 @@ const placeholders: Record<string, string> = {
       };
 
       if (results.length === 0) {
-        searchResults.innerHTML = `<div class="p-4 text-gray-500">${noResultsText[lang] || noResultsText.en}</div>`;
+        searchResults.innerHTML = `<div class="p-4 text-gray-700">${noResultsText[lang] || noResultsText.en}</div>`;
       } else {
         results.forEach(({ item }) => {
           const link = document.createElement('a');
@@ -180,11 +180,11 @@ const placeholders: Record<string, string> = {
               <div class="font-semibold text-gray-900 truncate">${item.title}</div>
               ${itemNoDisplay}
             </div>
-            <div class="text-sm text-gray-600 line-clamp-2">${item.excerpt || ''}</div>
+            <div class="text-sm text-gray-800 line-clamp-2">${item.excerpt || ''}</div>
             ${item.categories?.length ? `
               <div class="flex flex-wrap gap-1 mt-2">
                 ${item.categories.slice(0, 3).map((cat: string) =>
-                  `<span class="text-xs text-gray-600 bg-gray-100 px-2 py-0.5 rounded-sm">${cat}</span>`
+                  `<span class="text-xs text-gray-800 bg-gray-100 px-2 py-0.5 rounded-sm">${cat}</span>`
                 ).join('')}
               </div>
             ` : ''}

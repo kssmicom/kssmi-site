@@ -33,7 +33,7 @@ const { prefix, materials } = Astro.props;
           {m.name}
         </h3>
       </a>
-      <p class="text-xs md:text-sm text-stone-600 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] leading-relaxed mb-5 text-center transition-colors duration-300 cursor-pointer">
+      <p class="text-xs md:text-sm text-stone-800 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] leading-relaxed mb-5 text-center transition-colors duration-300 cursor-pointer">
         {m.subtitle}
       </p>
       <div class="w-10 h-px bg-stone-200 mx-auto mb-5 transition-all duration-500 group-hover:w-20 group-active:w-20 group-focus-visible:w-20 group-focus-within:w-20 group-hover:bg-stone-400 group-active:bg-stone-400 group-focus-visible:bg-stone-400 group-focus-within:bg-stone-400"></div>
@@ -52,7 +52,7 @@ const { prefix, materials } = Astro.props;
 <style is:global>
   @reference "../../../styles/global.css";
 
-  .mat-point { @apply flex items-start gap-3 text-xs md:text-sm text-stone-600 transition-all duration-300 cursor-default; }
+  .mat-point { @apply flex items-start gap-3 text-xs md:text-sm text-stone-800 transition-all duration-300 cursor-default; }
   .mat-dot { @apply mt-1.5 w-1.5 h-1.5 rounded-full bg-stone-300 shrink-0 transition-all duration-300; }
   .mat-text { @apply leading-snug transition-colors duration-300; }
 

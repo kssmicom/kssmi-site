@@ -38,7 +38,7 @@ const isAllActive = !activeTopic && !activeSubtopic;
     data-sidebar-scroll-key="kssmi-blog-sidebar-scroll"
     class="product-sidebar-scroll sticky top-24 overflow-y-auto overscroll-contain space-y-6 pe-1.5"
   >
-    <div class="bg-linear-to-br from-white to-[#faf8f5] rounded-xl shadow-xs p-6 border border-stone-200/50">
+    <div class="bg-white rounded-xl shadow-xs p-6 border border-stone-200/50">
       <a
         href={allHref}
         data-sidebar-active={isAllActive ? 'true' : undefined}
@@ -50,7 +50,7 @@ const isAllActive = !activeTopic && !activeSubtopic;
         ]}
       >
         <span>{allLabel}</span>
-        <span class:list={['text-xs font-normal', isAllActive ? 'text-white/70' : 'text-gray-500']}>
+        <span class:list={['text-xs font-normal', isAllActive ? 'text-white/70' : 'text-gray-700']}>
           {totalCount}
         </span>
       </a>
@@ -73,14 +73,14 @@ const isAllActive = !activeTopic && !activeSubtopic;
                   ]}
                 >
                   <span>{topic.title}</span>
-                  <span class:list={['text-xs shrink-0', isTopicExact ? 'text-white/70' : 'text-gray-500']}>
+                  <span class:list={['text-xs shrink-0', isTopicExact ? 'text-white/70' : 'text-gray-700']}>
                     {topic.count}
                   </span>
                 </a>
               ) : (
                 <div class="flex items-center justify-between gap-2 py-2 px-2 text-sm font-bold text-[#5D4E37] rounded-lg">
                   <span>{topic.title}</span>
-                  <span class="text-xs shrink-0 text-gray-500">{topic.count}</span>
+                  <span class="text-xs shrink-0 text-gray-700">{topic.count}</span>
                 </div>
               )}
 
@@ -99,18 +99,18 @@ const isAllActive = !activeTopic && !activeSubtopic;
                               'flex items-center justify-between gap-2 py-1.5 px-2 text-sm rounded-sm transition-colors leading-snug',
                               isSubActive
                                 ? 'bg-[#4F4336] text-white font-medium'
-                                : 'text-gray-600 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
+                                : 'text-gray-800 hover:text-[#5D4E37] active:text-[#5D4E37] focus-visible:text-[#5D4E37] focus-within:text-[#5D4E37] hover:bg-stone-50 active:bg-stone-50 focus-visible:bg-stone-50 focus-within:bg-stone-50',
                             ]}
                           >
                             <span>{sub.title}</span>
-                            <span class:list={['text-xs shrink-0', isSubActive ? 'text-white/80' : 'text-gray-500']}>
+                            <span class:list={['text-xs shrink-0', isSubActive ? 'text-white/80' : 'text-gray-700']}>
                               {sub.count}
                             </span>
                           </a>
                         ) : (
-                          <span class="flex items-center justify-between gap-2 py-1.5 px-2 text-sm text-gray-600 rounded-sm leading-snug">
+                          <span class="flex items-center justify-between gap-2 py-1.5 px-2 text-sm text-gray-800 rounded-sm leading-snug">
                             <span>{sub.title}</span>
-                            <span class="text-xs shrink-0 text-gray-500">{sub.count}</span>
+                            <span class="text-xs shrink-0 text-gray-700">{sub.count}</span>
                           </span>
                         )}
                       </li>
