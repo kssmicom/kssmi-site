@@ -57,9 +57,9 @@ items:
     imageAlt: "Apa aku bisa ngevaluasi sampel lan biaya pangembangan bisa dikreditake?"
   - question: "Bahan bingkai lan pilihan lensa apa sing kasedhiya?"
     answer: |-
-      **Bingkai:** asetat, titanium murni lan beta, baja tahan karat, paduan tembaga-nikel, serat karbon lan TR-90.
+      **Bingkai:** [asetat, titanium murni lan beta, baja tahan karat, paduan tembaga-nikel, serat karbon lan TR-90](/jv/blog/eyewear-frame-materials-comparison/).
 
-      **Lensa:** TAC, CR-39, PC lan nilon — lensa surya UV400 minangka standar, kanthi pilihan polarisasi, gradien, pangilon, fotokromik utawa saring cahya biru.
+      **Lensa:** [TAC, CR-39, PC lan nilon](/jv/blog/eyewear-lens-materials-comparison/) — lensa surya UV400 minangka standar, kanthi pilihan polarisasi, gradien, pangilon, fotokromik utawa saring cahya biru.
 
       - Bahan, lensa lan hardware dicocogake karo desain lan pasar sampeyan
       - Bingkai optik teka karo lensa demo; kita **ora** nggawe lensa resep
@@ -82,7 +82,7 @@ items:
     imageAlt: "Dokumen kualitas lan kepatuhan apa sing bisa diwenehake?"
   - question: "Apa sampeyan bisa masang logo lan nyedhiyakake kemasan ritel?"
     answer: |-
-      **Ya — kirim karya vektor, dimensi lan posisi kanggo ditinjau.** Kita ngukir utawa nyetak logo sampeyan lan ngembangake hardware merek sing cocog.
+      **Ya — kirim karya vektor, dimensi lan posisi kanggo ditinjau.** [Kita ngukir utawa nyetak logo sampeyan](/jv/blog/eyewear-branding-logo-hardware/) lan ngembangake hardware merek sing cocog.
 
       - Kita **ora** nggawe, nyediakake utawa adol maneh kemasan ritel khusus — pesen sarung, kothak lan kain pembersih langsung saka pemasok kemasan spesialis banjur kirimake menyang pabrik kita
       - Kita ngemas eyewear rampung menyang kemasan sing dikekspos pelanggan **tanpa biaya tambahan**, kanthi spesifikasi lan tanggal teka sing disepakati sadurunge

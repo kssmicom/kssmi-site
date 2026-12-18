@@ -111,7 +111,7 @@ Deux règles commerciales encadrent le TR-90 :
 
 ## Montures hybrides, percées (glasant), charnières et verres
 
-**Aucun composant n'est indépendant : face métal avec branches acétate, montage percé sans cerclage, type de charnière et minimums de teinte des verres redéfinissent le MOQ et l'outillage.**
+**Aucun composant n'est indépendant : face métal avec branches acétate, montage percé sans cerclage, [type de charnière](/fr/blog/eyewear-branding-logo-hardware/) et minimums de teinte des verres redéfinissent le MOQ et l'outillage.**
 
 - **Constructions hybrides.** Associer une face métallique à des branches en acétate ou TR-90 allie finesse frontale et confort auriculaire. Tout changement de matériau ou d'architecture crée un modèle distinct avec son propre MOQ.
 - **Faisabilité percée (glasant).** Courant en métal et titane, le montage percé est aussi réalisable en acétate et TR-90, sans toutefois égaler le rendu d'un métal doré à ornements moulés ; nous validons ce compromis avant prototypage. Pour le percé ou les bords exposés, les **verres en nylon** sont recommandés pour leur tenue mécanique, et tout remplacement de verre doit être effectué par un opticien.

@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "어떤 안경테 및 렌즈 소재를 다룰 수 있나요?"
     answer: |-
-      **안경테:** 아세테이트, 순수 티타늄 및 베타 티타늄, 스테인리스강, 백동 등 금속, 탄소섬유, TR-90.
+      **안경테:** [아세테이트, 순수 티타늄 및 베타 티타늄, 스테인리스강, 백동 등 금속, 탄소섬유, TR-90](/ko/blog/eyewear-frame-materials-comparison/).
 
-      **렌즈:** TAC, CR-39, 폴리카보네이트(PC), 나일론, 컴파운드 나일론 — 스포츠 및 안전용 프로젝트에는 **Trivex**도 제공합니다.
+      **렌즈:** [TAC, CR-39, 폴리카보네이트(PC), 나일론, 컴파운드 나일론](/ko/blog/eyewear-lens-materials-comparison/) — 스포츠 및 안전용 프로젝트에는 **Trivex**도 제공합니다.
 
       - 모든 선글라스에 **UV400** 렌즈가 기본 장착됩니다
       - 광학 안경테에는 투명 데모 렌즈가 포함되며, 당사는 **도수 렌즈를 생산하지 않습니다**

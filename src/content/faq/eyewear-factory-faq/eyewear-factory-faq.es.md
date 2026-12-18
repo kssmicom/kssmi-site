@@ -57,9 +57,9 @@ items:
     imageAlt: "¿Puedo evaluar muestras y se acreditan las tarifas de desarrollo?"
   - question: "¿Qué materiales de montura y opciones de lentes hay disponibles?"
     answer: |-
-      **Monturas:** acetato, titanio puro y beta, acero inoxidable, cuproníquel, fibra de carbono y TR-90.
+      **Monturas:** [acetato, titanio puro y beta, acero inoxidable, cuproníquel, fibra de carbono y TR-90](/es/blog/eyewear-frame-materials-comparison/).
 
-      **Lentes:** TAC, CR-39, PC y nailon — lentes de sol UV400 de serie, con opciones polarizadas, degradadas, espejadas, fotocromáticas o con filtro de luz azul.
+      **Lentes:** [TAC, CR-39, PC y nailon](/es/blog/eyewear-lens-materials-comparison/) — lentes de sol UV400 de serie, con opciones polarizadas, degradadas, espejadas, fotocromáticas o con filtro de luz azul.
 
       - Materiales, lentes y herrajes se adaptan a su diseño y a su mercado
       - Las monturas ópticas vienen con lentes de demostración; **no producimos lentes graduadas**
@@ -82,7 +82,7 @@ items:
     imageAlt: "¿Qué documentos de calidad y conformidad pueden facilitar?"
   - question: "¿Pueden aplicar mi logotipo y suministrar embalaje de venta?"
     answer: |-
-      **Sí: envíe arte vectorial, medidas y ubicación para revisión.** Grabamos o imprimimos su logotipo y desarrollamos herrajes de marca compatibles.
+      **Sí: envíe arte vectorial, medidas y ubicación para revisión.** [Grabamos o imprimimos su logotipo](/es/blog/eyewear-branding-logo-hardware/) y desarrollamos herrajes de marca compatibles.
 
       - **No fabricamos, suministramos ni revendemos embalaje de venta personalizado** — pida estuches, cajas y paños de limpieza directamente a un proveedor especializado en embalaje y envíelos a nuestra fábrica
       - Embalamos las gafas terminadas en el embalaje facilitado por el cliente **sin coste adicional**, con especificaciones y fechas de llegada acordadas de antemano

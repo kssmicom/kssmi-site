@@ -111,7 +111,7 @@ Dua peraturan komersial mengawal TR-90:
 
 ## Bingkai hibrid, tanpa bingkai (rimless), engsel dan kanta
 
-**Komponen tidak berdiri sendiri: hadapan logam dengan kaki asetat, binaan tanpa bingkai berlubang, bilangan gelang engsel dan minimum warna kanta semuanya mengubah MOQ akhir serta pelan acuan.**
+**Komponen tidak berdiri sendiri: hadapan logam dengan kaki asetat, binaan tanpa bingkai berlubang, [bilangan gelang engsel](/ms/blog/eyewear-branding-logo-hardware/) dan minimum warna kanta semuanya mengubah MOQ akhir serta pelan acuan.**
 
 - **Binaan hibrid.** Menggabungkan hadapan logam dengan kaki asetat atau TR-90 mengimbangi gaya hadapan nipis dan cengkaman telinga yang selesa. Sebarang perubahan bahan atau binaan mewujudkan model berasingan dengan MOQ tersendiri.
 - **Kebolehlaksanaan tanpa bingkai (kanta berlubang).** Standard dalam logam dan titanium serta boleh dibuat secara teknikal dalam asetat dan TR-90, namun tidak menyamai rupa logam saduran emas dengan hiasan tuangan; kami mengesahkan kesesuaian visual secara jujur sebelum sampel. Untuk tanpa bingkai atau tepi terdedah, **kanta nilon** disyorkan bagi ketahanan hentaman dan penukaran kanta harus dilakukan oleh ahli optik.

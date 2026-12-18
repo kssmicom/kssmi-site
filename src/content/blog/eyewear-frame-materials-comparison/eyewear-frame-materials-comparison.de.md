@@ -111,7 +111,7 @@ Zwei kaufmännische Regeln gelten für TR-90:
 
 ## Hybridfassungen, randlose Modelle, Scharniere und Gläser
 
-**Bauteile wirken nicht isoliert: Eine Metallfront mit Acetatbügeln, gebohrte randlose Gläser, Scharniergliederzahl und Glasfarb-MOQs beeinflussen gemeinsam Ihr endgültiges MOQ- und Werkzeugkonzept.**
+**Bauteile wirken nicht isoliert: Eine Metallfront mit Acetatbügeln, gebohrte randlose Gläser, [Scharniergliederzahl](/de/blog/eyewear-branding-logo-hardware/) und Glasfarb-MOQs beeinflussen gemeinsam Ihr endgültiges MOQ- und Werkzeugkonzept.**
 
 - **Hybrid-Konstruktionen.** Eine Metallfront mit Acetat- oder TR-90-Bügeln verbindet schlanke Frontoptik mit angenehmem Bügelhalt. Jeder Material- oder Bauartwechsel begründet ein eigenes Modell mit eigenem MOQ.
 - **Randlose Machbarkeit (Bohrbrillen).** Üblich bei Metall und Titan, ist eine gebohrte Konstruktion technisch auch in Acetat und TR-90 möglich — erreicht optisch jedoch nicht die Anmutung vergoldeter Metallfassungen mit Gussornamenten. Wir beraten vor dem Muster ehrlich zur optischen Wirkung. Für randlose Modelle oder offene Glaskanten empfehlen wir **Nylongläser** wegen hoher Kantenfestigkeit; ein Glaswechsel sollte durch einen Augenoptiker erfolgen.

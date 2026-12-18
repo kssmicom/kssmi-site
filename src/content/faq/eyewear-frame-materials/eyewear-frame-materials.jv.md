@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "Bahan bingkai lan lensa apa wae sing bisa sampeyan garap?"
     answer: |-
-      **Bingkai:** asetat, titanium murni lan beta-titanium, baja tahan karat, paduan tembaga-nikel lan logam liyane, serat karbon, TR-90.
+      **Bingkai:** [asetat, titanium murni lan beta-titanium, baja tahan karat, paduan tembaga-nikel lan logam liyane, serat karbon, TR-90](/jv/blog/eyewear-frame-materials-comparison/).
 
-      **Lensa:** TAC, CR-39, polikarbonat (PC), nilon, nilon komposit — ditambah **Trivex** kanggo proyek sing fokus olahraga lan keselamatan.
+      **Lensa:** [TAC, CR-39, polikarbonat (PC), nilon, nilon komposit](/jv/blog/eyewear-lens-materials-comparison/) — ditambah **Trivex** kanggo proyek sing fokus olahraga lan keselamatan.
 
       - Kabeh kacamata ireng nganggo lensa **UV400** minangka standar
       - Bingkai optik dikirim kanthi lensa demo bening; kita **ora** nggawe lensa resep

@@ -58,9 +58,9 @@ items:
     imageAlt: "Can I evaluate samples, and are development fees credited?"
   - question: "Which frame materials and lens options are available?"
     answer: |-
-      **Frames:** acetate, pure and beta titanium, stainless steel, cupronickel, carbon fibre and TR-90.
+      **Frames:** [acetate, pure and beta titanium, stainless steel, cupronickel, carbon fibre and TR-90](/blog/eyewear-frame-materials-comparison/).
 
-      **Lenses:** TAC, CR-39, PC and nylon — UV400 sun lenses as standard, with polarized, gradient, mirrored, photochromic or blue-light-filtering options.
+      **Lenses:** [TAC, CR-39, PC and nylon](/blog/eyewear-lens-materials-comparison/) — UV400 sun lenses as standard, with polarized, gradient, mirrored, photochromic or blue-light-filtering options.
 
       - Materials, lenses and hardware are matched to your design and market
       - Optical frames come with demo lenses; we do **not produce prescription lenses**
@@ -83,7 +83,7 @@ items:
     imageAlt: "What quality and compliance documents can you provide?"
   - question: "Can you add my logo and supply retail packaging?"
     answer: |-
-      **Yes — send vector artwork, dimensions and placement for review.** We engrave or print your logo and develop compatible branded hardware.
+      **Yes — send vector artwork, dimensions and placement for review.** We [engrave or print your logo](/blog/eyewear-branding-logo-hardware/) and develop compatible branded hardware.
 
       - We do **not manufacture, supply or resell custom retail packaging** — order cases, boxes and cleaning cloths directly from a specialist packaging supplier and send them to our factory
       - We pack finished eyewear into customer-supplied packaging at **no extra charge**, with specifications and arrival dates agreed in advance

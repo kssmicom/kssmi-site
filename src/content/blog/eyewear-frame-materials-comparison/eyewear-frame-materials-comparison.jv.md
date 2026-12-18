@@ -111,7 +111,7 @@ Loro aturan komersial ngatur TR-90:
 
 ## Bingkai hibrida, tanpa bingkai (rimless), engsel lan lensa
 
-**Komponen ora ngadeg dhewe: ngarep logam karo gagang asetat, konstruksi rimless dibor, jumlah cincin engsel lan minimal warna lensa kabeh ngowahi MOQ pungkasan lan rencana cetakan.**
+**Komponen ora ngadeg dhewe: ngarep logam karo gagang asetat, konstruksi rimless dibor, [jumlah cincin engsel](/jv/blog/eyewear-branding-logo-hardware/) lan minimal warna lensa kabeh ngowahi MOQ pungkasan lan rencana cetakan.**
 
 - **Konstruksi hibrida.** Ngabungake ngarep logam karo gagang asetat utawa TR-90 ngimbangi ngarep tipis lan genggeman kuping sing anget. Saben owah-owahan bahan utawa konstruksi nggawe model beda kanthi MOQ dhewe.
 - **Kelayakan tanpa bingkai (lensa dibor).** Umum ing logam lan titanium, uga bisa ditindakake ing asetat lan TR-90, nanging ora padha karo tampilan logam lapis emas karo ornamen cor; kita nerangake kesesuaian estetika kanthi jujur sadurunge sampel. Kanggo pinggir lensa katon disaranake **lensa nilon** sing kuwat lan tahan pecah, lan panggantos lensa kudu ditindakake dening ahli optik.

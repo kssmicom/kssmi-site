@@ -57,9 +57,9 @@ items:
     imageAlt: "Tôi có thể đánh giá mẫu không, và phí phát triển có được khấu trừ không?"
   - question: "Có những chất liệu gọng và tùy chọn tròng nào?"
     answer: |-
-      **Gọng:** acetate, titan nguyên chất và titan beta, thép không gỉ, hợp kim đồng-niken, sợi carbon và TR-90.
+      **Gọng:** [acetate, titan nguyên chất và titan beta, thép không gỉ, hợp kim đồng-niken, sợi carbon và TR-90](/vi/blog/eyewear-frame-materials-comparison/).
 
-      **Tròng:** TAC, CR-39, PC và nylon — tròng râm UV400 theo tiêu chuẩn, với các tùy chọn phân cực, chuyển sắc, tráng gương, quang sắc hoặc lọc ánh sáng xanh.
+      **Tròng:** [TAC, CR-39, PC và nylon](/vi/blog/eyewear-lens-materials-comparison/) — tròng râm UV400 theo tiêu chuẩn, với các tùy chọn phân cực, chuyển sắc, tráng gương, quang sắc hoặc lọc ánh sáng xanh.
 
       - Vật liệu, tròng và phụ kiện được phối hợp theo thiết kế và thị trường của bạn
       - Gọng quang học đi kèm tròng demo; chúng tôi **không sản xuất tròng theo độ kính**
@@ -82,7 +82,7 @@ items:
     imageAlt: "Các bạn có thể cung cấp tài liệu chất lượng và tuân thủ nào?"
   - question: "Các bạn có thể in logo và cung cấp bao bì bán lẻ không?"
     answer: |-
-      **Có — gửi artwork vector, kích thước và vị trí để đánh giá.** Chúng tôi khắc hoặc in logo của bạn và phát triển phụ kiện thương hiệu tương thích.
+      **Có — gửi artwork vector, kích thước và vị trí để đánh giá.** [Chúng tôi khắc hoặc in logo của bạn](/vi/blog/eyewear-branding-logo-hardware/) và phát triển phụ kiện thương hiệu tương thích.
 
       - Chúng tôi **không sản xuất, cung cấp hay bán lại bao bì bán lẻ tùy chỉnh** — hãy đặt hộp kính, hộp giấy và khăn lau trực tiếp từ nhà cung cấp bao bì chuyên môn rồi gửi đến nhà máy của chúng tôi
       - Chúng tôi đóng kính hoàn thành vào bao bì do khách hàng cung cấp **không tính phí thêm**, với quy cách và ngày hàng đến được thống nhất trước

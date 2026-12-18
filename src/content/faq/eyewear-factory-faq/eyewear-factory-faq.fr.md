@@ -57,9 +57,9 @@ items:
     imageAlt: "Puis-je évaluer des échantillons, et les frais de développement sont-ils crédités ?"
   - question: "Quels matériaux de montures et options de verres sont disponibles ?"
     answer: |-
-      **Montures :** acétate, titane pur et bêta, acier inoxydable, cupronickel, fibre de carbone et TR-90.
+      **Montures :** [acétate, titane pur et bêta, acier inoxydable, cupronickel, fibre de carbone et TR-90](/fr/blog/eyewear-frame-materials-comparison/).
 
-      **Verres :** TAC, CR-39, PC et nylon — verres solaires UV400 de série, avec options polarisantes, dégradées, miroir, photochromiques ou filtrant la lumière bleue.
+      **Verres :** [TAC, CR-39, PC et nylon](/fr/blog/eyewear-lens-materials-comparison/) — verres solaires UV400 de série, avec options polarisantes, dégradées, miroir, photochromiques ou filtrant la lumière bleue.
 
       - Matériaux, verres et quincaillerie sont adaptés à votre design et à votre marché
       - Les montures optiques arrivent avec des verres de démonstration ; nous ne produisons **pas de verres correcteurs**
@@ -82,7 +82,7 @@ items:
     imageAlt: "Quels documents de qualité et de conformité pouvez-vous fournir ?"
   - question: "Pouvez-vous apposer mon logo et fournir l’emballage de vente ?"
     answer: |-
-      **Oui — envoyez l’artwork vectoriel, les dimensions et l’emplacement pour étude.** Nous gravons ou imprimons votre logo et développons une quincaillerie de marque compatible.
+      **Oui — envoyez l’artwork vectoriel, les dimensions et l’emplacement pour étude.** [Nous gravons ou imprimons votre logo](/fr/blog/eyewear-branding-logo-hardware/) et développons une quincaillerie de marque compatible.
 
       - Nous **ne fabriquons, ne fournissons ni ne revendons aucun emballage de vente personnalisé** — commandez étuis, boîtes et chiffons directement auprès d’un fournisseur d’emballage spécialisé et faites-les livrer à notre usine
       - Nous conditionnons les lunettes finies dans l’emballage fourni par le client **sans frais supplémentaires**, avec spécifications et dates d’arrivée convenues à l’avance

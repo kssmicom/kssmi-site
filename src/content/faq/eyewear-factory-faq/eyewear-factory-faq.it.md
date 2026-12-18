@@ -57,9 +57,9 @@ items:
     imageAlt: "Posso valutare i campioni, e i costi di sviluppo vengono accreditati?"
   - question: "Quali materiali per montature e opzioni per le lenti sono disponibili?"
     answer: |-
-      **Montature:** acetato, titanio puro e beta, acciaio inossidabile, cupronichel, fibra di carbonio e TR-90.
+      **Montature:** [acetato, titanio puro e beta, acciaio inossidabile, cupronichel, fibra di carbonio e TR-90](/it/blog/eyewear-frame-materials-comparison/).
 
-      **Lenti:** TAC, CR-39, PC e nylon — lenti solari UV400 di serie, con opzioni polarizzate, sfumate, a specchio, fotochromiche o filtro luce blu.
+      **Lenti:** [TAC, CR-39, PC e nylon](/it/blog/eyewear-lens-materials-comparison/) — lenti solari UV400 di serie, con opzioni polarizzate, sfumate, a specchio, fotochromiche o filtro luce blu.
 
       - Materiali, lenti e componenti metallici vengono abbinati al vostro progetto e al vostro mercato
       - Le montature ottiche arrivano con lenti dimostrative; non produciamo **lenti correttive**
@@ -82,7 +82,7 @@ items:
     imageAlt: "Quali documenti di qualità e conformità potete fornire?"
   - question: "Potete applicare il mio logo e fornire il packaging retail?"
     answer: |-
-      **Sì — inviate artwork vettoriale, dimensioni e posizione per la revisione.** Incidiamo o stampiamo il vostro logo e sviluppiamo componenti brandizzati compatibili.
+      **Sì — inviate artwork vettoriale, dimensioni e posizione per la revisione.** [Incidiamo o stampiamo il vostro logo](/it/blog/eyewear-branding-logo-hardware/) e sviluppiamo componenti brandizzati compatibili.
 
       - Non produciamo, non forniamo né rivendiamo **packaging retail personalizzato** — ordinate custodie, box e panni per la pulizia direttamente da un fornitore di packaging specializzato e fateceli arrivare in fabbrica
       - Confezioniamo gli occhiali finiti nel packaging fornito dal cliente **senza costi aggiuntivi**, con specifiche e date di arrivo concordate in anticipo

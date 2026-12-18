@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "Com quais materiais de armação e lentes vocês trabalham?"
     answer: |-
-      **Armações:** acetato, titânio puro e beta-titânio, aço inoxidável, cuproníquel e outros metais, fibra de carbono, TR-90.
+      **Armações:** [acetato, titânio puro e beta-titânio, aço inoxidável, cuproníquel e outros metais, fibra de carbono, TR-90](/pt/blog/eyewear-frame-materials-comparison/).
 
-      **Lentes:** TAC, CR-39, policarbonato (PC), nylon, nylon composto — além de **Trivex** para projetos voltados a esporte e segurança.
+      **Lentes:** [TAC, CR-39, policarbonato (PC), nylon, nylon composto](/pt/blog/eyewear-lens-materials-comparison/) — além de **Trivex** para projetos voltados a esporte e segurança.
 
       - Todos os óculos de sol trazem lentes **UV400** de série
       - Armações ópticas vêm com lentes de demonstração transparentes; **não produzimos lentes de grau**

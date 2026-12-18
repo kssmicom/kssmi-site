@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "Hangi çerçeve ve lens malzemeleriyle çalışabilirsiniz?"
     answer: |-
-      **Çerçeveler:** asetat, saf titanyum ve beta-titanyum, paslanmaz çelik, bakır-nikel alaşımı ve diğer metaller, karbon fiber, TR-90.
+      **Çerçeveler:** [asetat, saf titanyum ve beta-titanyum, paslanmaz çelik, bakır-nikel alaşımı ve diğer metaller, karbon fiber, TR-90](/tr/blog/eyewear-frame-materials-comparison/).
 
-      **Lensler:** TAC, CR-39, polikarbonat (PC), naylon, kompozit naylon — spor ve güvenlik odaklı projeler için ayrıca **Trivex**.
+      **Lensler:** [TAC, CR-39, polikarbonat (PC), naylon, kompozit naylon](/tr/blog/eyewear-lens-materials-comparison/) — spor ve güvenlik odaklı projeler için ayrıca **Trivex**.
 
       - Tüm güneş gözlükleri standart olarak **UV400** lenslerle gelir
       - Optik çerçeveler şeffaf demo lenslerle sevk edilir; **numaralı lens üretmiyoruz**

@@ -111,7 +111,7 @@ Dos reglas comerciales rigen el TR-90:
 
 ## Monturas híbridas, al aire (sin montura), bisagras y lentes
 
-**Los componentes no actúan aislados: un frente metálico con varillas de acetato, un montaje al aire perforado, el número de anillos de bisagra y los mínimos de color de lente redefinen el MOQ y el utillaje final.**
+**Los componentes no actúan aislados: un frente metálico con varillas de acetato, un montaje al aire perforado, [el número de anillos de bisagra](/es/blog/eyewear-branding-logo-hardware/) y los mínimos de color de lente redefinen el MOQ y el utillaje final.**
 
 - **Construcciones híbridas.** Combinar frente metálico con varillas de acetato o TR-90 equilibra frente delgado y tacto cálido. Cualquier cambio de material o construcción genera un modelo distinto con su propio MOQ.
 - **Viabilidad al aire (lente perforada).** Habitual en metal y titanio, también es técnicamente factible en acetato y TR-90, aunque no iguala la estética de un metal dorado con adornos fundidos; confirmamos siempre ese encaje visual antes de muestrear. Para monturas al aire o bordes expuestos recomendamos **lentes de nailon** por su resistencia a impactos y perforaciones; el cambio de lentes debe realizarlo un óptico.

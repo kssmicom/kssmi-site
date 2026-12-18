@@ -111,7 +111,7 @@ TR-90 için iki ticari kural geçerlidir:
 
 ## Hibrit çerçeveler, çerçevesiz (faset) yapılar, menteşeler ve camlar
 
-**Bileşenler tek başına çalışmaz: asetat saplı metal ön çerçeve, delikli çerçevesiz yapı, menteşe halka sayısı ve cam rengi minimumları nihai MOQ ve kalıp planını doğrudan değiştirir.**
+**Bileşenler tek başına çalışmaz: asetat saplı metal ön çerçeve, delikli çerçevesiz yapı, [menteşe halka sayısı](/tr/blog/eyewear-branding-logo-hardware/) ve cam rengi minimumları nihai MOQ ve kalıp planını doğrudan değiştirir.**
 
 - **Hibrit yapılar.** Metal ön çerçeveyi asetat veya TR-90 saplarla birleştirmek ince ön görünüm ile konforlu kulak temasını dengeler. Malzeme veya yapıdaki her değişiklik kendi MOQ'una sahip ayrı bir model oluşturur.
 - **Çerçevesiz (delikli cam) uygunluğu.** Metal ve titanyumda standart olan bu yapı teknik olarak asetat ve TR-90'da da uygulanabilir; ancak döküm süslemeli altın kaplama metal görünümünü vermez ve numune öncesi estetik uyum açıkça teyit edilir. Delikli veya açık kenarlı modellerde kırılma direnci için **naylon camlar** önerilir ve cam değişimi bir optisyen tarafından yapılmalıdır.

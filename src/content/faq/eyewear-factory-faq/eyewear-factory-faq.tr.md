@@ -57,9 +57,9 @@ items:
     imageAlt: "Numuneleri değerlendirebilir miyim, geliştirme ücretleri mahsup edilir mi?"
   - question: "Hangi çerçeve malzemeleri ve lens seçenekleri mevcut?"
     answer: |-
-      **Çerçeveler:** asetat, saf ve beta titanyum, paslanmaz çelik, bakır-nikel alaşımı, karbon fiber ve TR-90.
+      **Çerçeveler:** [asetat, saf ve beta titanyum, paslanmaz çelik, bakır-nikel alaşımı, karbon fiber ve TR-90](/tr/blog/eyewear-frame-materials-comparison/).
 
-      **Lensler:** TAC, CR-39, PC ve naylon — standart olarak UV400 güneş lensleri; polarize, degrade, aynalı, fotokromik veya mavi ışık filtreli seçenekler mevcuttur.
+      **Lensler:** [TAC, CR-39, PC ve naylon](/tr/blog/eyewear-lens-materials-comparison/) — standart olarak UV400 güneş lensleri; polarize, degrade, aynalı, fotokromik veya mavi ışık filtreli seçenekler mevcuttur.
 
       - Malzemeler, lensler ve donanım, tasarımınıza ve pazarınıza göre eşleştirilir
       - Optik çerçeveler demo lenslerle gelir; **numaralı lens üretmiyoruz**
@@ -82,7 +82,7 @@ items:
     imageAlt: "Hangi kalite ve uygunluk belgelerini sağlayabilirsiniz?"
   - question: "Logomu ekleyebilir ve perakende ambalajı sağlayabilir misiniz?"
     answer: |-
-      **Evet — inceleme için vektör dosyanızı, ölçüleri ve yerleşimi gönderin.** Logonuzu kazır veya basar, uyumlu markalı donanım geliştiririz.
+      **Evet — inceleme için vektör dosyanızı, ölçüleri ve yerleşimi gönderin.** [Logonuzu kazır veya basar](/tr/blog/eyewear-branding-logo-hardware/), uyumlu markalı donanım geliştiririz.
 
       - **Özel perakende ambalajı üretmiyoruz, tedarik etmiyoruz veya yeniden satmıyoruz** — kılıfları, kutuları ve temizleme bezlerini doğrudan bir uzman ambalaj tedarikçisinden sipariş edin ve fabrikamıza gönderin
       - Bitmiş gözlükleri, şartname ve varış tarihleri önceden kararlaştırılmak koşuluyla, müşteri tarafından sağlanan ambalaja **ek ücret olmadan** paketleriz

@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "Bahan bingkai dan kanta apakah yang boleh anda gunakan?"
     answer: |-
-      **Bingkai:** asetat, titanium tulen dan beta-titanium, keluli tahan karat, kupronikel dan logam lain, gentian karbon, TR-90.
+      **Bingkai:** [asetat, titanium tulen dan beta-titanium, keluli tahan karat, kupronikel dan logam lain, gentian karbon, TR-90](/ms/blog/eyewear-frame-materials-comparison/).
 
-      **Kanta:** TAC, CR-39, polikarbonat (PC), nilon, nilon sebatian — serta **Trivex** untuk projek berasaskan sukan dan keselamatan.
+      **Kanta:** [TAC, CR-39, polikarbonat (PC), nilon, nilon sebatian](/ms/blog/eyewear-lens-materials-comparison/) — serta **Trivex** untuk projek berasaskan sukan dan keselamatan.
 
       - Semua cermin mata matahari menggunakan kanta **UV400** sebagai standard
       - Bingkai optik dihantar dengan kanta demo jernih; kami **tidak menghasilkan kanta preskripsi**

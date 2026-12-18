@@ -111,7 +111,7 @@ Hai quy tắc thương mại áp dụng cho TR-90:
 
 ## Gọng lai, kính khoan không viền, bản lề và tròng kính
 
-**Các bộ phận liên kết chặt với nhau: mặt trước kim loại phối càng acetate, kính khoan không viền, số đốt bản lề và MOQ màu tròng đều tác động trực tiếp đến MOQ cuối và kế hoạch khuôn.**
+**Các bộ phận liên kết chặt với nhau: mặt trước kim loại phối càng acetate, kính khoan không viền, [số đốt bản lề](/vi/blog/eyewear-branding-logo-hardware/) và MOQ màu tròng đều tác động trực tiếp đến MOQ cuối và kế hoạch khuôn.**
 
 - **Kết cấu lai (Hybrid).** Phối mặt kim loại với càng acetate hoặc TR-90 cân bằng vẻ thanh mảnh phía trước và độ êm sau tai. Mọi thay đổi vật liệu hoặc kết cấu đều tạo thành một mẫu riêng với MOQ riêng.
 - **Khả năng làm không viền (khoan lỗ).** Phổ biến ở kim loại và titan, kiểu khoan lỗ vẫn làm được ở acetate và TR-90 nhưng không đạt vẻ sang trọng như kim loại mạ vàng đúc họa tiết; chúng tôi luôn trao đổi thẳng thắn trước khi làm mẫu. Với kính khoan hoặc hở cạnh, khuyến nghị dùng **tròng nylon** để chống nứt vỡ, và việc thay tròng nên do kỹ thuật viên quang học thực hiện.

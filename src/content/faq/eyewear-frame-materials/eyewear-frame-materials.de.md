@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "Welche Fassungs- und Glasmaterialien verarbeiten Sie?"
     answer: |-
-      **Fassungen:** Acetat, Reintitan und Beta-Titan, Edelstahl, Kupfer-Nickel-Legierung und weitere Metalle, Kohlefaser, TR-90.
+      **Fassungen:** [Acetat, Reintitan und Beta-Titan, Edelstahl, Kupfer-Nickel-Legierung und weitere Metalle, Kohlefaser, TR-90](/de/blog/eyewear-frame-materials-comparison/).
 
-      **Gläser:** TAC, CR-39, Polycarbonat (PC), Nylon, Compound-Nylon — dazu **Trivex** für sport- und sicherheitsorientierte Projekte.
+      **Gläser:** [TAC, CR-39, Polycarbonat (PC), Nylon, Compound-Nylon](/de/blog/eyewear-lens-materials-comparison/) — dazu **Trivex** für sport- und sicherheitsorientierte Projekte.
 
       - Alle Sonnenbrillen erhalten standardmäßig **UV400**-Gläser
       - Korrekturfassungen werden mit klaren Demogläsern geliefert; wir fertigen **keine Korrektionsgläser**

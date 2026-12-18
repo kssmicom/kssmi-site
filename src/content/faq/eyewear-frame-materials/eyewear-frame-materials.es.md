@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "¿Con qué materiales de montura y lentes pueden trabajar?"
     answer: |-
-      **Monturas:** acetato, titanio puro y beta-titanio, acero inoxidable, cuproníquel y otros metales, fibra de carbono, TR-90.
+      **Monturas:** [acetato, titanio puro y beta-titanio, acero inoxidable, cuproníquel y otros metales, fibra de carbono, TR-90](/es/blog/eyewear-frame-materials-comparison/).
 
-      **Lentes:** TAC, CR-39, policarbonato (PC), nailon, nailon compuesto — más **Trivex** para proyectos orientados a deporte y seguridad.
+      **Lentes:** [TAC, CR-39, policarbonato (PC), nailon, nailon compuesto](/es/blog/eyewear-lens-materials-comparison/) — más **Trivex** para proyectos orientados a deporte y seguridad.
 
       - Todas las gafas de sol llevan lentes **UV400** de serie
       - Las monturas ópticas se envían con lentes de demostración transparentes; **no producimos lentes graduadas**

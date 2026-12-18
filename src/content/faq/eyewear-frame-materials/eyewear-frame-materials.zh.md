@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "你们能用哪些镜架和镜片材质？"
     answer: |-
-      **镜架：**板材（醋酸纤维）、纯钛和 β 钛、不锈钢、白铜及其他金属、碳纤维、TR-90。
+      **镜架：**[板材（醋酸纤维）、纯钛和 β 钛、不锈钢、白铜及其他金属、碳纤维、TR-90](/zh/blog/eyewear-frame-materials-comparison/)。
 
-      **镜片：**TAC、CR-39、聚碳酸酯（PC）、尼龙、复合尼龙——运动和防护类项目另可选 **Trivex**。
+      **镜片：**[TAC、CR-39、聚碳酸酯（PC）、尼龙、复合尼龙](/zh/blog/eyewear-lens-materials-comparison/)——运动和防护类项目另可选 **Trivex**。
 
       - 所有太阳镜标配 **UV400** 镜片
       - 光学镜架出厂配透明演示片；我们**不生产处方镜片**

@@ -11,9 +11,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "Con quali materiali per montature e lenti potete lavorare?"
     answer: |-
-      **Montature:** acetato, titanio puro e beta-titanio, acciaio inossidabile, cupronichel e altri metalli, fibra di carbonio, TR-90.
+      **Montature:** [acetato, titanio puro e beta-titanio, acciaio inossidabile, cupronichel e altri metalli, fibra di carbonio, TR-90](/it/blog/eyewear-frame-materials-comparison/).
 
-      **Lenti:** TAC, CR-39, policarbonato (PC), nylon, nylon composto — più **Trivex** per progetti orientati a sport e sicurezza.
+      **Lenti:** [TAC, CR-39, policarbonato (PC), nylon, nylon composto](/it/blog/eyewear-lens-materials-comparison/) — più **Trivex** per progetti orientati a sport e sicurezza.
 
       - Tutti gli occhiali da sole montano di serie lenti **UV400**
       - Le montature ottiche arrivano con lenti dimostrative; non produciamo **lenti correttive**

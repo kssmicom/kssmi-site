@@ -57,9 +57,9 @@ items:
     imageAlt: "Bolehkah saya menilai sampel, dan adakah yuran pembangunan dikreditkan?"
   - question: "Bahan bingkai dan pilihan kanta apakah yang tersedia?"
     answer: |-
-      **Bingkai:** asetat, titanium tulen dan beta, keluli tahan karat, kupronikel, gentian karbon dan TR-90.
+      **Bingkai:** [asetat, titanium tulen dan beta, keluli tahan karat, kupronikel, gentian karbon dan TR-90](/ms/blog/eyewear-frame-materials-comparison/).
 
-      **Kanta:** TAC, CR-39, PC dan nilon — kanta matahari UV400 sebagai standard, dengan pilihan terpolarisasi, bergradasi, bercermin, fotochromik atau penapis cahaya biru.
+      **Kanta:** [TAC, CR-39, PC dan nilon](/ms/blog/eyewear-lens-materials-comparison/) — kanta matahari UV400 sebagai standard, dengan pilihan terpolarisasi, bergradasi, bercermin, fotochromik atau penapis cahaya biru.
 
       - Bahan, kanta dan perkakasan dipadankan dengan reka bentuk dan pasaran anda
       - Bingkai optik datang dengan kanta demo; kami **tidak menghasilkan kanta preskripsi**
@@ -82,7 +82,7 @@ items:
     imageAlt: "Dokumen kualiti dan pematuhan apakah yang boleh anda sediakan?"
   - question: "Bolehkah anda menambah logo saya dan membekalkan pembungkusan runcit?"
     answer: |-
-      **Ya — hantar karya vektor, dimensi dan kedudukan untuk semakan.** Kami mengukir atau mencetak logo anda dan membangunkan perkakasan berjenama yang serasi.
+      **Ya — hantar karya vektor, dimensi dan kedudukan untuk semakan.** [Kami mengukir atau mencetak logo anda](/ms/blog/eyewear-branding-logo-hardware/) dan membangunkan perkakasan berjenama yang serasi.
 
       - Kami **tidak mengeluarkan, membekalkan atau menjual semula pembungkusan runcit tersuai** — pesanan beg, kotak dan kain pembersih terus daripada pembekal pembungkusan pakar dan hantarkannya ke kilang kami
       - Kami membungkus cermin mata siap ke dalam pembungkusan bekalan pelanggan **tanpa caj tambahan**, dengan spesifikasi dan tarikh ketibaan yang dipersetujui lebih awal

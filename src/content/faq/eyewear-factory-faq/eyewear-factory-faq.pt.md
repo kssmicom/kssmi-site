@@ -57,9 +57,9 @@ items:
     imageAlt: "Posso avaliar amostras e os custos de desenvolvimento são creditados?"
   - question: "Quais materiais de armação e opções de lentes estão disponíveis?"
     answer: |-
-      **Armações:** acetato, titânio puro e beta, aço inoxidável, cuproníquel, fibra de carbono e TR-90.
+      **Armações:** [acetato, titânio puro e beta, aço inoxidável, cuproníquel, fibra de carbono e TR-90](/pt/blog/eyewear-frame-materials-comparison/).
 
-      **Lentes:** TAC, CR-39, PC e nylon — lentes de sol UV400 de série, com opções polarizadas, degradê, espelhadas, fotocromáticas ou com filtro de luz azul.
+      **Lentes:** [TAC, CR-39, PC e nylon](/pt/blog/eyewear-lens-materials-comparison/) — lentes de sol UV400 de série, com opções polarizadas, degradê, espelhadas, fotocromáticas ou com filtro de luz azul.
 
       - Materiais, lentes e ferragens são compatibilizados com o seu design e mercado
       - Armações ópticas vêm com lentes de demonstração; **não produzimos lentes de grau**
@@ -82,7 +82,7 @@ items:
     imageAlt: "Quais documentos de qualidade e conformidade vocês fornecem?"
   - question: "Vocês aplicam meu logotipo e fornecem embalagem de varejo?"
     answer: |-
-      **Sim: envie arte vetorial, medidas e posicionamento para análise.** Gravamos ou imprimimos seu logotipo e desenvolvemos ferragens de marca compatíveis.
+      **Sim: envie arte vetorial, medidas e posicionamento para análise.** [Gravamos ou imprimimos seu logotipo](/pt/blog/eyewear-branding-logo-hardware/) e desenvolvemos ferragens de marca compatíveis.
 
       - **Não fabricamos, fornecemos nem revendemos embalagem de varejo personalizada** — compre estojos, caixas e panos de limpeza diretamente de um fornecedor especializado em embalagem e envie-os à nossa fábrica
       - Acondicionamos os óculos prontos na embalagem fornecida pelo cliente **sem custo adicional**, com especificações e datas de chegada acordadas previamente

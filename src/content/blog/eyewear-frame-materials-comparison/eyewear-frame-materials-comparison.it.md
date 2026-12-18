@@ -111,7 +111,7 @@ Due regole commerciali regolano il TR-90:
 
 ## Montature ibride, glasant senza montatura, cerniere e lenti
 
-**I componenti non lavorano isolati: frontale metallico con aste in acetato, costruzione glasant forata, tipo di cerniera e minimi colore delle lenti incidono tutti su MOQ e attrezzature.**
+**I componenti non lavorano isolati: frontale metallico con aste in acetato, costruzione glasant forata, [tipo di cerniera](/it/blog/eyewear-branding-logo-hardware/) e minimi colore delle lenti incidono tutti su MOQ e attrezzature.**
 
 - **Costruzioni ibride.** Abbinare frontale in metallo ad aste in acetato o TR-90 unisce estetica sottile e comfort dietro l'orecchio. Ogni cambio di materiale o costruzione costituisce un modello distinto con proprio MOQ.
 - **Fattibilità glasant (lente forata).** Comune su metallo e titanio, la costruzione glasant è tecnicamente realizzabile anche in acetato e TR-90, ma non replica l'estetica di un metallo dorato con fregi fusi; valutiamo sempre onestamente la resa prima del campione. Su modelli glasant o con bordo lente esposto raccomandiamo **lenti in nylon** per resistenza agli urti e tenuta sui fori; la sostituzione lenti va affidata a un ottico.

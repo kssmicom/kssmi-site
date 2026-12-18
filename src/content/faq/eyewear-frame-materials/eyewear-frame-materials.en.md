@@ -12,9 +12,9 @@ cover: "/media/faq/eyewear-frame-materials/cover.webp"
 items:
   - question: "Which frame and lens materials can you work with?"
     answer: |-
-      **Frames:** acetate, pure titanium and beta-titanium, stainless steel, cupronickel and other metals, carbon fibre, TR-90.
+      **Frames:** [acetate, pure titanium and beta-titanium, stainless steel, cupronickel and other metals, carbon fibre, TR-90](/blog/eyewear-frame-materials-comparison/).
 
-      **Lenses:** TAC, CR-39, polycarbonate (PC), nylon, compound nylon — plus **Trivex** for sports- and safety-oriented projects.
+      **Lenses:** [TAC, CR-39, polycarbonate (PC), nylon, compound nylon](/blog/eyewear-lens-materials-comparison/) — plus **Trivex** for sports- and safety-oriented projects.
 
       - All sunglasses carry **UV400** lenses as standard
       - Optical frames ship with clear demo lenses; we do **not produce prescription lenses**

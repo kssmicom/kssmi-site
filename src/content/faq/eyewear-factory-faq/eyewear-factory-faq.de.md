@@ -57,9 +57,9 @@ items:
     imageAlt: "Kann ich Muster bewerten, und werden Entwicklungskosten angerechnet?"
   - question: "Welche Fassungsmaterialien und Glasoptionen sind verfügbar?"
     answer: |-
-      **Fassungen:** Acetat, Rein- und Beta-Titan, Edelstahl, Kupfer-Nickel-Legierung, Kohlefaser und TR-90.
+      **Fassungen:** [Acetat, Rein- und Beta-Titan, Edelstahl, Kupfer-Nickel-Legierung, Kohlefaser und TR-90](/de/blog/eyewear-frame-materials-comparison/).
 
-      **Gläser:** TAC, CR-39, PC und Nylon — UV400-Sonnenschutzgläser als Standard, mit polarisierenden, Verlauf-, spiegelnden, selbsttönenden oder blaulichtfilternden Optionen.
+      **Gläser:** [TAC, CR-39, PC und Nylon](/de/blog/eyewear-lens-materials-comparison/) — UV400-Sonnenschutzgläser als Standard, mit polarisierenden, Verlauf-, spiegelnden, selbsttönenden oder blaulichtfilternden Optionen.
 
       - Materialien, Gläser und Beschläge werden auf Ihr Design und Ihren Markt abgestimmt
       - Korrekturfassungen kommen mit Demogläsern; wir fertigen **keine Korrektionsgläser**
@@ -82,7 +82,7 @@ items:
     imageAlt: "Welche Qualitäts- und Konformitätsdokumente können Sie bereitstellen?"
   - question: "Können Sie mein Logo anbringen und Verkaufsverpackungen beisteuern?"
     answer: |-
-      **Ja — senden Sie Vektordaten, Maße und Platzierung zur Prüfung.** Wir gravieren oder drucken Ihr Logo und entwickeln passende Markenbeschläge.
+      **Ja — senden Sie Vektordaten, Maße und Platzierung zur Prüfung.** Wir [gravieren oder drucken Ihr Logo](/de/blog/eyewear-branding-logo-hardware/) und entwickeln passende Markenbeschläge.
 
       - Wir **stellen keine individuellen Verkaufsverpackungen her, liefern sie nicht und verkaufen sie nicht weiter** — Etuis, Schachteln und Reinigungstücher bestellen Sie direkt bei einem Verpackungsspezialisten und senden sie an unsere Fabrik
       - Wir packen die fertigen Brillen **ohne Aufpreis** in von Kunden gelieferte Verpackungen; Spezifikationen und Ankunftstermine werden vorab vereinbart

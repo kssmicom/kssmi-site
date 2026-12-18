@@ -111,7 +111,7 @@ Duas regras comerciais regem o TR-90:
 
 ## Armações híbridas, sem aro (rimless), dobradiças e lentes
 
-**Os componentes não funcionam isoladamente: frente metálica com hastes de acetato, montagem furada sem aro, tipo de dobradiça e mínimos de cor de lente redefinem o MOQ e o ferramental.**
+**Os componentes não funcionam isoladamente: frente metálica com hastes de acetato, montagem furada sem aro, [tipo de dobradiça](/pt/blog/eyewear-branding-logo-hardware/) e mínimos de cor de lente redefinem o MOQ e o ferramental.**
 
 - **Construções híbridas.** Combinar frente metálica com hastes de acetato ou TR-90 equilibra frente fina e conforto auricular. Qualquer troca de material ou construção cria um modelo distinto com MOQ próprio.
 - **Viabilidade sem aro (lente furada).** Padrão em metal e titânio, também é tecnicamente viável em acetato e TR-90, embora não iguale o visual de um metal dourado com ornamentos fundidos; confirmamos sempre a adequação estética antes da amostra. Para sem aro ou bordas expostas, recomendamos **lentes em nylon** pela durabilidade e resistência à quebra; a troca de lentes deve ser feita por um ótico.

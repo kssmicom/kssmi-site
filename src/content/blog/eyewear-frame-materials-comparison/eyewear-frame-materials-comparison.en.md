@@ -111,7 +111,7 @@ Two commercial rules govern TR-90:
 
 ## Hybrid frames, rimless builds, hinges and lenses
 
-**Components do not sit in isolation: a metal front with acetate temples, a drilled rimless build, hinge barrel count and lens color minimums all reshape your final MOQ and tooling plan.**
+**Components do not sit in isolation: a metal front with acetate temples, a drilled rimless build, [hinge barrel count](/blog/eyewear-branding-logo-hardware/) and lens color minimums all reshape your final MOQ and tooling plan.**
 
 - **Hybrid constructions.** Combining a metal front with acetate or TR-90 temples balances slim front styling with warmer temple grip. Any change in material or construction creates a distinct model with its own MOQ.
 - **Rimless (drilled-lens) feasibility.** Rimless builds are standard in metal and titanium, and are also technically feasible in acetate and TR-90. However, acetate and TR-90 drilled builds do not match the look of a gold-plated metal frame with cast ornaments, so we confirm aesthetic fit honestly before sampling. For rimless or exposed-edge half-frame designs, **nylon lenses** are recommended for edge durability and shatter resistance, and lens swaps should be handled by an optician.
