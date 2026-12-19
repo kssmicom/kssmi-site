@@ -35,7 +35,6 @@ function options(args) {
     phpPort: parsePort(value('--php-port'), DEFAULT_PHP_PORT, 'local PHP port'),
     phpPortProvided: args.includes('--php-port'),
     noBrowser: args.includes('--no-browser'),
-    noGuard: args.includes('--no-guard') || process.env.KSSMI_NO_GUARD === '1',
     fresh: args.includes('--fresh'),
     task: value('--task')
   };
@@ -61,56 +60,7 @@ function statePaths(source) {
     control,
     state: path.join(control, 'state.json'),
     lock: path.join(control, 'start.lock'),
-    guardState: path.join(control, 'guard.json'),
-    guardStop: path.join(control, 'guard.stopped'),
-    guardLog: path.join(control, 'guard.log')
   };
-}
-function readGuardState(source) {
-  try {
-    const paths = statePaths(source);
-    const value = JSON.parse(fs.readFileSync(paths.guardState, 'utf8'));
-    return value.source === source && value.schema === 1 ? value : null;
-  } catch { return null; }
-}
-function writeGuardStop(source) {
-  const paths = statePaths(source);
-  fs.writeFileSync(paths.guardStop, JSON.stringify({ stoppedAt: new Date().toISOString(), byPid: process.pid }));
-}
-function clearGuardStop(source) {
-  const paths = statePaths(source);
-  try { if (fs.existsSync(paths.guardStop)) fs.unlinkSync(paths.guardStop); } catch {}
-}
-async function stopGuard(source) {
-  const paths = statePaths(source);
-  const guard = readGuardState(source);
-  if (guard && isPidAlive(guard.pid)) {
-    try { process.kill(guard.pid, 'SIGTERM'); } catch {}
-    for (let i = 0; i < 30; i++) {
-      if (!isPidAlive(guard.pid)) break;
-      await pause(100);
-    }
-  }
-  try { if (fs.existsSync(paths.guardState)) fs.unlinkSync(paths.guardState); } catch {}
-}
-async function ensureGuard(opts) {
-  if (opts.noGuard) return;
-  const paths = statePaths(opts.source);
-  if (fs.existsSync(paths.guardStop)) return;
-  const current = readGuardState(opts.source);
-  if (current && isPidAlive(current.pid)) return;
-  const fd = fs.openSync(paths.guardLog, 'a');
-  const guardArgs = [path.join(projectRoot, 'scripts/dev-guard.mjs'), '--source', opts.source, '--port', String(opts.port)];
-  if (opts.php) guardArgs.push('--php', '--php-port', String(opts.phpPort));
-  const guard = spawn(process.execPath, guardArgs, { detached: true, windowsHide: true, stdio: ['ignore', fd, fd] });
-  guard.on('error', () => {});
-  guard.unref();
-  fs.closeSync(fd);
-  for (let i = 0; i < 30; i++) {
-    const started = readGuardState(opts.source);
-    if (started && isPidAlive(started.pid)) return;
-    await pause(100);
-  }
 }
 function readState(source) {
   try {
@@ -183,8 +133,6 @@ function openBrowser(url) {
   p.unref();
 }
 async function stopOwned(source) {
-  writeGuardStop(source);
-  await stopGuard(source);
   const state = readState(source);
   const live = await control(state, 'status');
   if (!live) {
@@ -203,7 +151,6 @@ async function stopOwned(source) {
 }
 async function start(opts) {
   const paths = statePaths(opts.source);
-  clearGuardStop(opts.source);
   const current = readState(opts.source);
   const live = await control(current, 'status');
   if (current?.status === 'preparing') {
@@ -219,7 +166,6 @@ async function start(opts) {
         const latest = readState(opts.source);
         if (!latest || latest.task !== current.task || ['failed', 'stopped'].includes(latest.status)) throw new Error('The pending preview stopped or changed. See ' + path.join(current.task, 'server.log'));
         if ((await control(latest, 'status'))?.status === 'ready') {
-          await ensureGuard({ ...opts, port: latest.port, php: Boolean(latest.php), phpPort: statePhpPort(latest) || opts.phpPort });
           console.log('Ready: http://127.0.0.1:' + latest.port + (latest.php ? ' (PHP: ' + statePhpPort(latest) + ')' : ''));
           if (!opts.noBrowser) openBrowser('http://127.0.0.1:' + latest.port);
           return;
@@ -231,7 +177,6 @@ async function start(opts) {
   }
   const phpMatches = !opts.php || (Boolean(current?.php) && statePhpPort(current) === opts.phpPort);
   if (live?.status === 'ready' && current?.port === opts.port && !opts.fresh && phpMatches) {
-    await ensureGuard({ ...opts, port: current.port, php: Boolean(current.php), phpPort: statePhpPort(current) || opts.phpPort });
     console.log('Existing project preview: http://127.0.0.1:' + current.port + (current.php ? ' (PHP: ' + statePhpPort(current) + ')' : ''));
     if (!opts.noBrowser) openBrowser('http://127.0.0.1:' + current.port);
     return;
@@ -249,7 +194,6 @@ async function start(opts) {
     if (opts.port !== current.port && !(await available(opts.port))) throw unmanagedPortError(opts.port);
     if (opts.php && (!current?.php || opts.phpPort !== statePhpPort(current)) && !(await available(opts.phpPort))) throw unmanagedPortError(opts.phpPort);
     await stopOwned(opts.source);
-    clearGuardStop(opts.source);
   }
   if (!(await available(opts.port))) throw unmanagedPortError(opts.port);
   if (opts.php && !(await available(opts.phpPort))) throw unmanagedPortError(opts.phpPort);
@@ -282,7 +226,6 @@ async function start(opts) {
       if (state?.task === task) {
         const status = await control(state, 'status');
         if (status?.status === 'ready') {
-          await ensureGuard(opts);
           console.log('Ready: http://127.0.0.1:' + opts.port + (opts.php ? ' (PHP: ' + opts.phpPort + ')' : ''));
           if (!opts.noBrowser) openBrowser('http://127.0.0.1:' + opts.port);
           return;
@@ -399,8 +342,6 @@ async function main() {
   } else if (command === 'status') {
     const state = readState(opts.source);
     const live = await control(state, 'status');
-    const guard = readGuardState(opts.source);
-    const guardAlive = Boolean(guard && isPidAlive(guard.pid));
     if (live?.status === 'ready') {
       console.log('Preview: running (PID ' + state.pid + ', http://127.0.0.1:' + live.port + (live.php ? ', PHP: ' + statePhpPort(live) : '') + ')');
     } else if (state?.status === 'preparing' && isPidAlive(state.pid)) {
@@ -408,7 +349,6 @@ async function main() {
     } else {
       console.log('Preview: stopped');
     }
-    console.log(guardAlive ? 'Guard: running (PID ' + guard.pid + ')' : 'Guard: stopped');
   } else if (command === 'run') await run(opts);
   else if (command === 'start') await start(opts);
   else throw new Error('Unknown local preview command.');
@@ -416,4 +356,4 @@ async function main() {
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   main().catch(e => { console.error(e.message); process.exitCode = 1; });
 }
-export { control, readState, statePaths, isPidAlive, readGuardState };
+export { control, readState, statePaths, isPidAlive };

@@ -124,3 +124,6 @@ Local-Stop.app/
 
 # Local Google Search Console OAuth configuration and tokens
 /.gsc-local/
+
+# Local dev runtime state (control dir markers, locks, logs)
+.local-dev/
